@@ -1,0 +1,310 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1931-05-31,club-atletico-atlanta,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,boca-juniors,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,estudiantes-la-plata,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,ferro-carril-oeste,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,club-atletico-lanus,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,platense,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,quilmes-cricket-club,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-05-31,san-lorenzo-de-almagro,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-09,club-atletico-independiente,racing-club-avellaneda,1,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,argentinos-juniors,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,chacarita-juniors,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Platense
+1931-06-04,gimnasia-y-esgrima-la-plata,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,club-atletico-huracan,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,quilmes-cricket-club,club-atletico-lanus,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,racing-club-avellaneda,platense,5,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,river-plate-buenos-aires,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,talleres-remedios-de-escalada,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-04,velez-sarsfield,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,boca-juniors,quilmes-cricket-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,estudiantes-la-plata,chacarita-juniors,7,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,ferro-carril-oeste,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,club-atletico-independiente,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,platense,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,san-lorenzo-de-almagro,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,talleres-remedios-de-escalada,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-07,club-atletico-tigre,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-06-14,argentinos-juniors,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-14,chacarita-juniors,talleres-remedios-de-escalada,1,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Atlanta
+1931-06-14,ferro-carril-oeste,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-06-14,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-14,club-atletico-huracan,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-14,club-atletico-lanus,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-14,quilmes-cricket-club,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-14,racing-club-avellaneda,velez-sarsfield,6,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-14,river-plate-buenos-aires,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,club-atletico-atlanta,ferro-carril-oeste,1,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,estudiantes-la-plata,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,club-atletico-independiente,boca-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,platense,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,river-plate-buenos-aires,chacarita-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,san-lorenzo-de-almagro,racing-club-avellaneda,5,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,talleres-remedios-de-escalada,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,club-atletico-tigre,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-06-28,velez-sarsfield,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,argentinos-juniors,racing-club-avellaneda,4,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-07-05,boca-juniors,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,chacarita-juniors,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-07-05,ferro-carril-oeste,estudiantes-la-plata,2,5,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,club-atletico-huracan,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,club-atletico-independiente,club-atletico-atlanta,6,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,club-atletico-lanus,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-05,quilmes-cricket-club,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,chacarita-juniors,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Argentinos Juniors
+1931-07-09,estudiantes-la-plata,club-atletico-independiente,5,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,platense,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,racing-club-avellaneda,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,river-plate-buenos-aires,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,san-lorenzo-de-almagro,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,talleres-remedios-de-escalada,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-09,club-atletico-tigre,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-07-09,velez-sarsfield,club-atletico-lanus,3,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,club-atletico-atlanta,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,boca-juniors,velez-sarsfield,4,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,ferro-carril-oeste,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-07-12,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,club-atletico-huracan,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,club-atletico-independiente,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,club-atletico-lanus,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,platense,estudiantes-la-plata,0,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-12,quilmes-cricket-club,chacarita-juniors,6,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,argentinos-juniors,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,chacarita-juniors,ferro-carril-oeste,4,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Atlanta
+1931-07-19,gimnasia-y-esgrima-la-plata,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,racing-club-avellaneda,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,river-plate-buenos-aires,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,san-lorenzo-de-almagro,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,talleres-remedios-de-escalada,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-19,club-atletico-tigre,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-07-19,velez-sarsfield,club-atletico-atlanta,6,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,club-atletico-atlanta,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-07-26,boca-juniors,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,estudiantes-la-plata,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-07-26,club-atletico-independiente,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,club-atletico-lanus,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,platense,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,san-lorenzo-de-almagro,quilmes-cricket-club,5,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-07-26,club-atletico-tigre,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-02,argentinos-juniors,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-02,chacarita-juniors,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Atlanta
+1931-08-02,gimnasia-y-esgrima-la-plata,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-02,club-atletico-huracan,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-02,club-atletico-lanus,san-lorenzo-de-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-08-02,quilmes-cricket-club,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-02,racing-club-avellaneda,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;abandoned, no goals counted (abandoned at 1:1 in 75) (RSSSF)"
+1931-08-02,river-plate-buenos-aires,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-02,velez-sarsfield,talleres-remedios-de-escalada,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-04,racing-club-avellaneda,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;awarded to estudiantes-la-plata (lp-wp as printed), no score (RSSSF)"
+1931-08-09,club-atletico-atlanta,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,boca-juniors,club-atletico-lanus,6,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,estudiantes-la-plata,argentinos-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,club-atletico-independiente,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,platense,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,san-lorenzo-de-almagro,ferro-carril-oeste,5,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,talleres-remedios-de-escalada,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-08-09,club-atletico-tigre,chacarita-juniors,3,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-09,velez-sarsfield,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,argentinos-juniors,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,boca-juniors,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,chacarita-juniors,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Atlanta
+1931-08-16,ferro-carril-oeste,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-08-16,gimnasia-y-esgrima-la-plata,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,club-atletico-huracan,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,club-atletico-lanus,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,quilmes-cricket-club,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-16,racing-club-avellaneda,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,club-atletico-atlanta,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-08-30,estudiantes-la-plata,club-atletico-lanus,8,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,platense,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,racing-club-avellaneda,chacarita-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,river-plate-buenos-aires,argentinos-juniors,4,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,san-lorenzo-de-almagro,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,talleres-remedios-de-escalada,club-atletico-huracan,2,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,club-atletico-tigre,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-08-30,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,argentinos-juniors,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,club-atletico-atlanta,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-09-05,boca-juniors,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,ferro-carril-oeste,club-atletico-tigre,4,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,club-atletico-huracan,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,club-atletico-independiente,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,club-atletico-lanus,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-05,quilmes-cricket-club,velez-sarsfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-12,argentinos-juniors,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-12,chacarita-juniors,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Platense
+1931-09-12,estudiantes-la-plata,club-atletico-atlanta,6,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-12,racing-club-avellaneda,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-12,river-plate-buenos-aires,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-12,san-lorenzo-de-almagro,platense,4,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-12,talleres-remedios-de-escalada,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-09-12,club-atletico-tigre,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-09-12,velez-sarsfield,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-19,ferro-carril-oeste,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-09-20,club-atletico-atlanta,talleres-remedios-de-escalada,2,4,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-09-20,boca-juniors,river-plate-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;abandoned, no goals counted (abandoned at 1:1 in 26) (RSSSF)"
+1931-09-20,estudiantes-la-plata,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-20,club-atletico-huracan,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-20,club-atletico-independiente,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-20,club-atletico-lanus,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-20,platense,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-20,quilmes-cricket-club,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-14,boca-juniors,river-plate-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF)"
+1931-09-26,talleres-remedios-de-escalada,estudiantes-la-plata,4,4,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-09-27,argentinos-juniors,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-27,chacarita-juniors,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-09-27,gimnasia-y-esgrima-la-plata,club-atletico-lanus,3,5,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-27,club-atletico-huracan,quilmes-cricket-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-27,racing-club-avellaneda,club-atletico-independiente,7,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-27,river-plate-buenos-aires,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-09-27,club-atletico-tigre,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-09-27,velez-sarsfield,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-04,club-atletico-atlanta,chacarita-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Argentinos Juniors
+1931-10-04,boca-juniors,gimnasia-y-esgrima-la-plata,5,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-04,estudiantes-la-plata,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-04,ferro-carril-oeste,club-atletico-huracan,2,6,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Vélez Sarsfield
+1931-10-04,club-atletico-independiente,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-04,club-atletico-lanus,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-04,platense,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-10-04,san-lorenzo-de-almagro,talleres-remedios-de-escalada,0,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-04,club-atletico-tigre,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-11,argentinos-juniors,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-11,chacarita-juniors,estudiantes-la-plata,5,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-10-11,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-11,club-atletico-huracan,club-atletico-independiente,5,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-11,club-atletico-lanus,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;abandoned, no goals counted (abandoned at 2:3 in 88) (RSSSF)"
+1931-10-11,quilmes-cricket-club,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-10-11,racing-club-avellaneda,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-11,river-plate-buenos-aires,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-11,velez-sarsfield,san-lorenzo-de-almagro,4,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-04,club-atletico-lanus,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;awarded to ferro-carril-oeste, printed Lanus 2:3 Ferro Carril Oeste [awarded] (News Bulletin 44), kept without goals; RSSSF computes the goals 2-3 in its table (RSSSF)"
+1931-10-18,club-atletico-atlanta,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-10-18,boca-juniors,ferro-carril-oeste,3,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-18,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-18,club-atletico-independiente,club-atletico-lanus,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-18,platense,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-10-18,san-lorenzo-de-almagro,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-18,talleres-remedios-de-escalada,chacarita-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-18,club-atletico-tigre,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-18,velez-sarsfield,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-10-25,argentinos-juniors,velez-sarsfield,4,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-25,boca-juniors,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-25,chacarita-juniors,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-10-25,ferro-carril-oeste,club-atletico-atlanta,3,2,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-25,gimnasia-y-esgrima-la-plata,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-25,club-atletico-huracan,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-25,club-atletico-lanus,platense,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;abandoned at 1:1 in 49, no goals counted; Platense withdrew the match (News Bulletin 53), no award printed; the printed table counts it as a Lanus win (RSSSF)"
+1931-10-25,quilmes-cricket-club,estudiantes-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-25,racing-club-avellaneda,san-lorenzo-de-almagro,5,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-10-31,club-atletico-atlanta,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-11-01,estudiantes-la-plata,ferro-carril-oeste,8,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,platense,boca-juniors,3,5,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,racing-club-avellaneda,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,san-lorenzo-de-almagro,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,talleres-remedios-de-escalada,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,club-atletico-tigre,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-01,velez-sarsfield,club-atletico-huracan,0,0,2800,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,argentinos-juniors,san-lorenzo-de-almagro,2,4,3000,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-11-11,club-atletico-atlanta,platense,0,3,1600,SRC:https://www.rsssf.org/tablesa/arg31.html;at Argentinos Juniors
+1931-11-11,boca-juniors,club-atletico-tigre,3,2,10300,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,ferro-carril-oeste,talleres-remedios-de-escalada,3,1,1000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,gimnasia-y-esgrima-la-plata,chacarita-juniors,1,2,3900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,club-atletico-huracan,racing-club-avellaneda,2,4,10800,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,club-atletico-independiente,estudiantes-la-plata,3,2,10000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,club-atletico-lanus,velez-sarsfield,0,2,600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-11,quilmes-cricket-club,river-plate-buenos-aires,1,0,5700,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-11-15,argentinos-juniors,club-atletico-huracan,1,1,2000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,chacarita-juniors,quilmes-cricket-club,4,1,4000,SRC:https://www.rsssf.org/tablesa/arg31.html;at Platense
+1931-11-15,estudiantes-la-plata,platense,2,0,2800,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,racing-club-avellaneda,club-atletico-lanus,4,2,6100,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,river-plate-buenos-aires,ferro-carril-oeste,2,0,6000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,3,0,4900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,talleres-remedios-de-escalada,club-atletico-independiente,3,0,2600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,club-atletico-tigre,club-atletico-atlanta,1,1,500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-15,velez-sarsfield,boca-juniors,1,2,10900,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-11-22,club-atletico-atlanta,velez-sarsfield,1,1,900,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-11-22,boca-juniors,racing-club-avellaneda,0,1,34500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,estudiantes-la-plata,club-atletico-tigre,3,0,4100,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,ferro-carril-oeste,chacarita-juniors,0,0,3900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,club-atletico-huracan,san-lorenzo-de-almagro,1,1,11000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,club-atletico-independiente,river-plate-buenos-aires,2,1,12400,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,club-atletico-lanus,argentinos-juniors,1,3,600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,platense,talleres-remedios-de-escalada,2,1,3100,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-22,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,6,0,1200,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-29,argentinos-juniors,boca-juniors,0,5,12600,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-11-29,chacarita-juniors,club-atletico-independiente,1,3,6500,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-11-29,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,1,3,1600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-29,club-atletico-huracan,club-atletico-lanus,2,0,1400,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-29,quilmes-cricket-club,san-lorenzo-de-almagro,1,1,1800,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-11-29,racing-club-avellaneda,club-atletico-atlanta,4,1,3700,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-29,river-plate-buenos-aires,platense,2,5,5900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-29,talleres-remedios-de-escalada,club-atletico-tigre,2,1,1000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-11-29,velez-sarsfield,estudiantes-la-plata,3,3,5700,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-12-06,club-atletico-atlanta,argentinos-juniors,1,2,300,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-12-06,boca-juniors,club-atletico-huracan,2,1,14000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,estudiantes-la-plata,racing-club-avellaneda,6,3,12600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,ferro-carril-oeste,quilmes-cricket-club,1,0,1300,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,club-atletico-independiente,gimnasia-y-esgrima-la-plata,1,1,4000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,platense,chacarita-juniors,0,1,7300,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,san-lorenzo-de-almagro,club-atletico-lanus,4,1,2000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,talleres-remedios-de-escalada,velez-sarsfield,1,3,1000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-06,club-atletico-tigre,river-plate-buenos-aires,2,5,3500,SRC:https://www.rsssf.org/tablesa/arg31.html;at Huracán (BUE)
+1931-12-08,argentinos-juniors,estudiantes-la-plata,1,0,4200,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-08,chacarita-juniors,club-atletico-tigre,4,2,2000,SRC:https://www.rsssf.org/tablesa/arg31.html;at Platense
+1931-12-08,ferro-carril-oeste,san-lorenzo-de-almagro,1,4,2500,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-12-08,gimnasia-y-esgrima-la-plata,platense,2,1,1700,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-08,club-atletico-huracan,club-atletico-atlanta,5,0,900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-08,club-atletico-lanus,boca-juniors,5,2,6000,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-12-08,quilmes-cricket-club,club-atletico-independiente,1,2,2000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-08,racing-club-avellaneda,talleres-remedios-de-escalada,2,0,4400,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-08,river-plate-buenos-aires,velez-sarsfield,5,1,3700,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,club-atletico-atlanta,club-atletico-lanus,1,2,700,SRC:https://www.rsssf.org/tablesa/arg31.html;at Argentinos Juniors
+1931-12-13,estudiantes-la-plata,club-atletico-huracan,4,1,5600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,club-atletico-independiente,ferro-carril-oeste,2,1,3800,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,platense,quilmes-cricket-club,3,0,2200,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,river-plate-buenos-aires,racing-club-avellaneda,1,1,18500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,san-lorenzo-de-almagro,boca-juniors,0,0,32000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,talleres-remedios-de-escalada,argentinos-juniors,2,1,900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,club-atletico-tigre,gimnasia-y-esgrima-la-plata,1,2,500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-13,velez-sarsfield,chacarita-juniors,2,3,2200,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-20,argentinos-juniors,river-plate-buenos-aires,2,4,2000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-20,boca-juniors,club-atletico-atlanta,5,2,2900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-20,chacarita-juniors,racing-club-avellaneda,0,4,8600,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1931-12-20,ferro-carril-oeste,platense,2,2,700,SRC:https://www.rsssf.org/tablesa/arg31.html;at Vélez Sarsfield
+1931-12-20,club-atletico-huracan,talleres-remedios-de-escalada,4,1,1100,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-20,club-atletico-independiente,san-lorenzo-de-almagro,5,3,6800,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-20,club-atletico-lanus,estudiantes-la-plata,2,3,3200,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1931-12-20,quilmes-cricket-club,club-atletico-tigre,2,0,500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-10,gimnasia-y-esgrima-la-plata,velez-sarsfield,3,4,2000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,chacarita-juniors,argentinos-juniors,3,2,1700,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1931-12-27,estudiantes-la-plata,boca-juniors,4,1,24500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,platense,club-atletico-independiente,4,1,7500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,4,1,5500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,river-plate-buenos-aires,club-atletico-huracan,3,1,7100,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,san-lorenzo-de-almagro,club-atletico-atlanta,5,3,1500,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,talleres-remedios-de-escalada,club-atletico-lanus,3,2,2300,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,club-atletico-tigre,ferro-carril-oeste,1,3,400,SRC:https://www.rsssf.org/tablesa/arg31.html
+1931-12-27,velez-sarsfield,quilmes-cricket-club,2,0,800,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-02,boca-juniors,talleres-remedios-de-escalada,4,2,13400,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-02,quilmes-cricket-club,racing-club-avellaneda,2,0,6900,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1932-01-03,club-atletico-atlanta,estudiantes-la-plata,2,1,9600,SRC:https://www.rsssf.org/tablesa/arg31.html;at San Lorenzo de Almagro
+1932-01-03,ferro-carril-oeste,velez-sarsfield,2,2,1500,SRC:https://www.rsssf.org/tablesa/arg31.html;at River Plate
+1932-01-03,gimnasia-y-esgrima-la-plata,argentinos-juniors,0,0,1700,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-03,club-atletico-huracan,chacarita-juniors,2,0,3700,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-03,club-atletico-independiente,club-atletico-tigre,3,2,2900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-03,club-atletico-lanus,river-plate-buenos-aires,0,1,4100,SRC:https://www.rsssf.org/tablesa/arg31.html;at Racing Club
+1932-01-03,platense,san-lorenzo-de-almagro,0,2,8000,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,argentinos-juniors,quilmes-cricket-club,4,4,400,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,chacarita-juniors,club-atletico-lanus,1,0,900,SRC:https://www.rsssf.org/tablesa/arg31.html;at Boca Juniors
+1932-01-06,gimnasia-y-esgrima-la-plata,club-atletico-huracan,1,1,2100,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,river-plate-buenos-aires,boca-juniors,0,3,26200,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,racing-club-avellaneda,ferro-carril-oeste,3,2,3700,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,san-lorenzo-de-almagro,estudiantes-la-plata,3,1,9900,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,talleres-remedios-de-escalada,club-atletico-atlanta,1,2,600,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-06,velez-sarsfield,club-atletico-independiente,2,3,2200,SRC:https://www.rsssf.org/tablesa/arg31.html
+1932-01-13,club-atletico-tigre,platense,,,,"SRC:https://www.rsssf.org/tablesa/arg31.html;awarded to club-atletico-tigre (wp-lp as printed), no score (RSSSF)"

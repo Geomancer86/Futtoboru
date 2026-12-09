@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1963,1,club-atletico-independiente,26,14,9,3,53,25,37,champions (Copa Libertadores 1964),SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,2,river-plate-buenos-aires,26,13,9,4,48,23,35,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,3,racing-club-avellaneda,26,11,8,7,43,32,30,ahead of Boca on tiebreak (art. 133.b),SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,4,boca-juniors,26,12,6,8,30,29,30,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,5,club-atletico-atlanta,26,12,4,10,35,37,28,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,6,club-atletico-huracan,26,8,11,7,36,31,27,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,7,san-lorenzo-de-almagro,26,9,7,10,37,46,25,ahead of Banfield on tiebreak (art. 133.c),SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,8,banfield-athletic-club,26,7,11,8,36,27,25,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,9,estudiantes-la-plata,26,9,6,11,37,43,24,relegation suspended,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,10,rosario-central,26,6,10,10,34,43,22,ahead of Argentinos on tiebreak (art. 133.c),SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,11,argentinos-juniors,26,5,12,9,28,43,22,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,12,gimnasia-y-esgrima-la-plata,26,7,7,12,33,41,21,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,13,velez-sarsfield,26,5,10,11,32,44,20,,SRC:https://www.rsssf.org/tablesa/arg63.html
+1963,14,chacarita-juniors,26,4,10,12,25,43,18,,SRC:https://www.rsssf.org/tablesa/arg63.html

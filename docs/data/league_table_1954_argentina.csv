@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1954,1,boca-juniors,30,21,3,6,60,26,45,champions,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,2,club-atletico-independiente,30,15,11,4,61,29,41,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,3,river-plate-buenos-aires,30,16,6,8,56,37,38,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,4,platense,30,10,13,7,54,50,33,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,5,club-atletico-lanus,30,11,11,8,45,51,33,printed without a position,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,6,ferro-carril-oeste,30,8,16,6,42,41,32,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,7,san-lorenzo-de-almagro,30,12,7,11,58,48,31,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,8,chacarita-juniors,30,10,9,11,37,40,29,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,9,velez-sarsfield,30,10,8,12,50,47,28,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,10,racing-club-avellaneda,30,10,7,13,42,54,27,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,11,newells-old-boys,30,9,8,13,49,55,26,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,12,rosario-central,30,9,8,13,45,52,26,printed without a position,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,13,club-atletico-tigre,30,11,4,15,42,50,26,printed without a position,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,14,gimnasia-y-esgrima-la-plata,30,8,8,14,48,71,24,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,15,club-atletico-huracan,30,5,13,12,46,59,23,,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html
+1954,16,banfield-athletic-club,30,6,6,18,33,58,18,relegated,SRC:https://www.rsssf.org/tablesa/arg54.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1950s.html

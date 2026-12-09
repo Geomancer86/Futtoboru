@@ -1,0 +1,51 @@
+[
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [
+      "fred-dewhurst-1863",
+      "george-drummond-1865",
+      "jack-edwards-1867",
+      "archie-goodall-1865",
+      "john-goodall-1863",
+      "jack-gordon-1861",
+      "johnny-graham-1857",
+      "willie-graham-1866",
+      "robert-holmes-1867",
+      "bob-howarth-1865",
+      "jock-inglis-1859",
+      "john-angus-1867"
+    ],
+    "moves": [
+      {
+        "person": "john-angus-1867",
+        "from": "sunderland-albion",
+        "to": "preston-north-end",
+        "date": "1892-11",
+        "source": "fixture (invented for the loader test)"
+      }
+    ]
+  },
+  {
+    "club": "sunderland-albion",
+    "ground": "blue-house-field",
+    "players": [
+      "james-allan-1857",
+      "john-angus-1867",
+      "fred-mabane-1866",
+      "billy-richardson-1867",
+      "tom-pratt-1868",
+      "johnny-moore-1865",
+      "harry-garside-1866"
+    ],
+    "moves": [
+      {
+        "person": "john-angus-1867",
+        "from": "sunderland-albion",
+        "to": "preston-north-end",
+        "date": "1892-11",
+        "source": "fixture (invented for the loader test)"
+      }
+    ]
+  }
+]

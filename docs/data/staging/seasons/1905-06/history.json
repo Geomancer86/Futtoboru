@@ -1,0 +1,219 @@
+[
+  {
+    "id": "history-league-table-1905-06-first",
+    "kind": "other",
+    "date": "1906",
+    "clubs": [
+      "liverpool",
+      "preston-north-end",
+      "sheffield-wednesday",
+      "newcastle-united",
+      "ardwick",
+      "bolton-wanderers",
+      "small-heath",
+      "aston-villa",
+      "blackburn-rovers",
+      "stoke",
+      "everton",
+      "royal-arsenal",
+      "sheffield-united",
+      "sunderland",
+      "derby-county",
+      "notts-county",
+      "bury",
+      "middlesbrough",
+      "nottingham-forest",
+      "wolverhampton-wanderers"
+    ],
+    "summary": "Final 1905-06 First Division table (position, club, points): 1 liverpool 51; 2 preston-north-end 47; 3 sheffield-wednesday 44; 4 newcastle-united 43; 5 ardwick 43; 6 bolton-wanderers 41; 7 small-heath 41; 8 aston-villa 40; 9 blackburn-rovers 40; 10 stoke 39; 11 everton 37; 12 royal-arsenal 37; 13 sheffield-united 36; 14 sunderland 35; 15 derby-county 35; 16 notts-county 34; 17 bury 32; 18 middlesbrough 31; 19 nottingham-forest 31; 20 wolverhampton-wanderers 23. Champions: Liverpool (51; their 2nd title). Nottingham Forest (19th, 31) and Wolverhampton Wanderers (20th, 23) are labelled relegated on the page; Bristol City and Manchester United came up. Twenty clubs, 38 matches each. Top scorer Walter White 26. Manchester City is `ardwick`, Birmingham `small-heath`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). Points, goals and results are in docs/data/league_table_1905-06_first.csv and results_1905-06_first.csv (every result rebuilds this table). The page infobox says \"relegated = none\" while the First Division section names Forest and Wolves: the section is used."
+  },
+  {
+    "id": "history-league-table-1905-06-second",
+    "kind": "other",
+    "date": "1906",
+    "clubs": [
+      "bristol-city",
+      "newton-heath",
+      "chelsea",
+      "west-bromwich-albion",
+      "hull-city",
+      "leeds-city",
+      "leicester-fosse",
+      "grimsby-town",
+      "burnley",
+      "stockport-county",
+      "bradford-city",
+      "barnsley",
+      "lincoln-city",
+      "blackpool",
+      "gainsborough-trinity",
+      "glossop-north-end",
+      "burslem-port-vale",
+      "chesterfield-town",
+      "burton-united",
+      "clapton-orient"
+    ],
+    "summary": "Final 1905-06 Second Division table (position, club, points): 1 bristol-city 66; 2 newton-heath 62; 3 chelsea 53; 4 west-bromwich-albion 52; 5 hull-city 44; 6 leeds-city 43; 7 leicester-fosse 42; 8 grimsby-town 40; 9 burnley 38; 10 stockport-county 35; 11 bradford-city 34; 12 barnsley 33; 13 lincoln-city 30; 14 blackpool 29; 15 gainsborough-trinity 28; 16 glossop-north-end 28; 17 burslem-port-vale 28; 18 chesterfield-town 28; 19 burton-united 26; 20 clapton-orient 21. Champions: Bristol City (66; their first title), promoted with Manchester United (62). 15th to 18th all on 28 points (positions as printed, by goal average). Bottom three Chesterfield Town (18th), Burton United (19th) and Clapton Orient (20th, 21 points) are marked \"Re-elected\" on the page. Twenty clubs in their first season at that size; five were new: Chelsea (3rd), Hull City (5th), Leeds City (6th), Stockport County (10th) and Clapton Orient. Top scorer William Maxwell (Bristol City) 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). Manchester United is staged as `newton-heath`, Glossop `glossop-north-end`, Chesterfield `chesterfield-town`. The page lists Clapton Orient both as a new club and as re-elected; Chesterfield (18th) is also labelled re-elected: both printed as they are."
+  },
+  {
+    "id": "history-fa-cup-final-1905-06",
+    "date": "1906-04-21",
+    "clubs": [
+      "everton",
+      "newcastle-united"
+    ],
+    "summary": "1905-06 FA Cup final: Everton 1-0 Newcastle United, Crystal Palace, Sat 21 April 1906 (75,609; referee F. Kirkham, Preston; Alex Young 77; kick-off 15:29). Semi-finals 31 March 1906: Everton 2-0 Liverpool (Villa Park, Birmingham), Newcastle United 2-0 Woolwich Arsenal (Victoria Ground, Stoke). Round 1 proper 13 January 1906 (64 clubs, 32 ties).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17). Everton's first FA Cup. Manchester United is `newton-heath`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-fa-cup-rules-1905-06",
+    "kind": "other",
+    "date": "1905",
+    "clubs": [
+      "crystal-palace",
+      "chelsea"
+    ],
+    "summary": "FA Cup 1905-06: the FA cut the places for non-League clubs in the qualifying rounds, abolished the intermediate round and let at most 24 non-League clubs into round 1 proper; eleven Southern League clubs had byes, giving 64 clubs. After Crystal Palace beat Chelsea 7-1 in the third qualifying round (Saturday 18 November 1905 on the printed calendar) while Chelsea fielded reserves in a League match, the FA changed its rules so that clubs must field their strongest side in the Cup. Replays were played at the second-named club's ground; a replay level after 90 minutes went to 30 minutes of extra time.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_FA_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "Reference only (D17). The day of the FA decision is not printed (year only; the match day is the earliest it can be). Era events fa-1905-cup-strongest-side and fa-1905-cup-qualifying-cut."
+  },
+  {
+    "id": "history-agm-1905-elections",
+    "kind": "agm",
+    "date": "1905-05-29",
+    "clubs": [
+      "chelsea",
+      "hull-city",
+      "leeds-city",
+      "clapton-orient",
+      "stockport-county",
+      "burton-united",
+      "doncaster-rovers",
+      "liverpool",
+      "bolton-wanderers"
+    ],
+    "summary": "Football League annual meeting of 29 May 1905 (printed on the Chelsea history page: \"Their candidacy was endorsed at the Football League AGM on 29 May 1905\"). The League grew from 36 to 40 clubs (1905-06 in English football page) and five clubs were elected: Chelsea, Hull City, Leeds City, Clapton Orient and Stockport County; each division then had 20 clubs (Liverpool and Bolton Wanderers promoted from the Second Division, Burton United re-elected, Doncaster Rovers out, nobody relegated from the First Division in 1905).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_in_English_football",
+      "https://en.wikipedia.org/wiki/History_of_Chelsea_F.C._(1905%E2%80%931952)",
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+    ],
+    "notes": "Reference only (D17). Only the 29 May day (Chelsea page) is printed; the Hull City, Leeds City and Leyton Orient pages print the year only and no page read prints a vote count, venue or proposer. An earlier staged event (press-1905-clapton-orient-elected-football-league) carries vote counts (Leeds City 25, Port Vale 21, Chelsea 20, Hull City 18, Stockport County 3, Clapton Orient 1) that this lane could not re-read on any page, so they are not repeated here."
+  },
+  {
+    "id": "history-election-1905-chelsea",
+    "kind": "election",
+    "date": "1905-05-29",
+    "clubs": [
+      "chelsea"
+    ],
+    "summary": "Chelsea elected to the Football League Second Division for 1905-06. Founded 10 March 1905 at The Rising Sun pub (Chelsea F.C. page) after Fulham declined to lease Stamford Bridge to Gus Mears; the Southern League turned them down, so they applied to the Football League; \"Their candidacy was endorsed at the Football League AGM on 29 May 1905\". Third in their first season (53 points). Day printed (Chelsea history page); no votes printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chelsea_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League",
+      "https://en.wikipedia.org/wiki/History_of_Chelsea_F.C._(1905%E2%80%931952)"
+    ],
+    "notes": "Reference only (D17). The 29 May day is also on the History of Chelsea F.C. (1905-1952) page. No vote count printed on the pages read."
+  },
+  {
+    "id": "history-election-1905-hull-city",
+    "kind": "election",
+    "date": "1905",
+    "clubs": [
+      "hull-city"
+    ],
+    "summary": "Hull City elected to the Football League Second Division for 1905-06. Admitted to the Second Division for 1905-06 after 44 friendlies in 1904-05 (Hull City page; year only). First League game: a 4-1 home win over Barnsley (date not printed on the page read). 5th in 1905-06 (44 points).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). No vote count printed on the pages read."
+  },
+  {
+    "id": "history-election-1905-leeds-city",
+    "kind": "election",
+    "date": "1905",
+    "clubs": [
+      "leeds-city"
+    ],
+    "summary": "Leeds City elected to the Football League Second Division for 1905-06. Elected to the Football League in 1905 (Leeds City page; year only; formed 1904). 6th in 1905-06 (43 points).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_City_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). No vote count printed on the pages read."
+  },
+  {
+    "id": "history-election-1905-clapton-orient",
+    "kind": "election",
+    "date": "1905",
+    "clubs": [
+      "clapton-orient"
+    ],
+    "summary": "Clapton Orient elected to the Football League Second Division for 1905-06. Elected to the Football League in 1905 (Leyton Orient page: \"elected into the Football League in 1905\"; year only). 20th in 1905-06 (21 points) and re-elected in 1906.",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton_Orient_F.C.",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). No vote count printed on the pages read."
+  },
+  {
+    "id": "history-election-1905-stockport-county",
+    "kind": "election",
+    "date": "1905",
+    "clubs": [
+      "stockport-county"
+    ],
+    "summary": "Stockport County elected to the Football League Second Division for 1905-06. Out of the League since failing re-election in 1904; listed among the five clubs elected for 1905-06 (1905-06 in English football page; year only). 10th in 1905-06 (35 points).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_in_English_football",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). No vote count printed on the pages read."
+  },
+  {
+    "id": "history-reelection-1906",
+    "kind": "re-election",
+    "date": "1906",
+    "clubs": [
+      "chesterfield-town",
+      "burton-united",
+      "clapton-orient",
+      "nottingham-forest",
+      "wolverhampton-wanderers",
+      "bristol-city",
+      "newton-heath"
+    ],
+    "summary": "End of 1905-06 (Wikipedia League page): Chesterfield Town (18th, 28 points), Burton United (19th, 26) and Clapton Orient (20th, 21) are marked \"Re-elected\"; the League stayed at 40 clubs. Nottingham Forest and Wolverhampton Wanderers were relegated from the First Division and Bristol City and Manchester United (staged `newton-heath`) promoted.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). No page read gives the date of the 1906 annual meeting, votes or candidates (year only)."
+  }
+]

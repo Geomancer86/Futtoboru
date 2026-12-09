@@ -1,0 +1,163 @@
+[
+  {
+    "club": "chelsea",
+    "players": [
+      "dmitri-kharine-1968",
+      "steve-clarke-1963",
+      "erland-johnsen-1967",
+      "jakob-kjeldbjerg-1969",
+      "frank-sinclair-1971",
+      "eddie-newton-1971",
+      "craig-burley-1971",
+      "dennis-wise-1966",
+      "gavin-peacock-1967",
+      "john-spencer-1970",
+      "mark-stein-1966",
+      "glenn-hoddle-1957",
+      "tony-cascarino-1962",
+      "kevin-hitchcock-1962"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for FA Cup 1994 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "peter-schmeichel-1963",
+      "paul-parker-1964",
+      "steve-bruce-1960",
+      "gary-pallister-1965",
+      "denis-irwin-1965",
+      "andrei-kanchelskis-1969",
+      "paul-ince-1967",
+      "roy-keane-1971",
+      "ryan-giggs-1973",
+      "mark-hughes-1963",
+      "eric-cantona-1966",
+      "lee-sharpe-1971",
+      "brian-mcclair-1963",
+      "gary-walsh-1968"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for FA Cup 1994 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "lee-dixon-1964",
+      "tony-adams-1966",
+      "steve-bould-1962",
+      "nigel-winterburn-1963",
+      "steve-morrow-1970",
+      "paul-davis-1961",
+      "ian-selley-1974",
+      "kevin-campbell-1970",
+      "paul-merson-1968",
+      "alan-smith-1962",
+      "eddie-mcgoldrick-1965",
+      "andy-linighan-1962",
+      "alan-miller-1970",
+      "ray-parlour-1973",
+      "paul-dickov-1972"
+    ],
+    "ground": "highbury",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for CWC 1994 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "ally-maxwell-1965",
+      "david-robertson-1968",
+      "richard-gough-1962",
+      "dave-mcpherson-1964",
+      "stuart-mccall-1964",
+      "trevor-steven-1963",
+      "ian-ferguson-1967",
+      "ian-durrant-1966",
+      "mark-hateley-1961",
+      "colin-scott-1970",
+      "ally-mccoist-1962",
+      "neil-murray-1973",
+      "gordon-durie-1965",
+      "duncan-ferguson-1971"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "jim-leighton-1958",
+      "willie-miller-1969",
+      "graham-mitchell-1962",
+      "david-farrell-1969",
+      "steven-tweed-1972",
+      "gordon-hunter-1967",
+      "kevin-mcallister-1962",
+      "brian-hamilton-1967",
+      "keith-wright-1965",
+      "darren-jackson-1966",
+      "michael-o-neill-1969",
+      "chris-reid-1971",
+      "dave-beaumont-1963",
+      "gareth-evans-1967"
+    ],
+    "ground": "easter-road",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "dundee-united",
+    "players": [
+      "maurice-malpas-1962",
+      "brian-welsh-1969",
+      "jim-mcinally-1964",
+      "david-bowman-1964",
+      "david-hannah-1973",
+      "alex-cleland-1865",
+      "christian-dailly-1973",
+      "craig-brewster-1966",
+      "andy-mclaren-1973",
+      "gary-bollan-1973"
+    ],
+    "ground": "tannadice-park",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "sebastiano-rossi-1964",
+      "mauro-tassotti-1960",
+      "filippo-galli-1963",
+      "paolo-maldini-1968",
+      "christian-panucci-1973",
+      "zvonimir-boban-1968",
+      "demetrio-albertini-1971",
+      "marcel-desailly-1968",
+      "roberto-donadoni-1963",
+      "dejan-savicevic-1966",
+      "daniele-massaro-1961",
+      "stefano-nava-1969"
+    ],
+    "notes": "R-227: the 1994 Champions League final (XI and the used substitute; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1994_UEFA_Champions_League_final."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "andoni-zubizarreta-1961",
+      "albert-ferrer-1970",
+      "pep-guardiola-1971",
+      "ronald-koeman-1963",
+      "miguel-angel-nadal-1966",
+      "jose-mari-bakero-1963",
+      "sergi-barjuan-fc-barcelona-1865",
+      "hristo-stoichkov-1966",
+      "guillermo-amor-1967",
+      "romario-1966",
+      "txiki-begiristain-1964",
+      "eusebio-sacristan-1964",
+      "quique-estebaranz-1965"
+    ],
+    "notes": "R-227: the 1994 Champions League final (XI and the two used substitutes; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1994_UEFA_Champions_League_final."
+  }
+]

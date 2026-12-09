@@ -1,0 +1,35 @@
+{
+  "club": {
+    "buenos-aires-english-high-school": {
+      "hook": "El equipo del colegio de Watson Hutton, antecesor de Alumni.",
+      "history": [
+        "Alexander Watson Hutton abrió el Buenos Aires English High School en 1884 e incorporó el fútbol a la enseñanza. Sus alumnos jugaron la liga de 1893, pero el equipo se retiró tras ocho partidos. No jugó en 1894, fue último en 1895 y en 1898 se convirtió en English High School Athletic Club, luego Alumni."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+        "https://es.wikipedia.org/wiki/Argentine_Association_Football_League"
+      ]
+    },
+    "flores-athletic": {
+      "hook": "Un club de Caballito sobre el viejo campo de polo, subcampeón de la primera liga oficial.",
+      "history": [
+        "Flores Athletic aparece por primera vez en The Standard el 15 de enero de 1893. Jugaba en el Flores Old Ground de Caballito, el terreno del primer partido de polo del país. Debutó el 22 de abril de 1893 con una derrota 4-2 ante Quilmes Rovers y fue segundo ese año. Se disolvió hacia 1907."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "lomas-athletic": {
+      "hook": "El club del colegio inglés de Lomas de Zamora que ganó los primeros campeonatos de la AFA.",
+      "history": [
+        "Lomas Athletic nació el 15 de marzo de 1891 como Lomas Academy Athletic Club, fundado por alumnos y exalumnos de la Lomas Academy; su primer presidente fue Thomas Dodds. Pocos años después adoptó el nombre actual.",
+        "Cuando Alexander Watson Hutton fundó en febrero de 1893 la nueva Argentine Association Football League, Lomas se sumó y ganó el primer campeonato con 15 puntos en 8 partidos; W. Leslie fue el goleador. Repitió en 1894 y 1895. La sección de fútbol se cerró en 1909."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Lomas_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    }
+  }
+}

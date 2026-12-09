@@ -1,0 +1,157 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1920-03-21,banfield-athletic-club,nueva-chicago,3,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-21,boca-juniors,porteno-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-21,club-atletico-del-plata,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-21,club-atletico-huracan,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-21,hispano-argentino,palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-03-21,sportivo-palermo-buenos-aires,club-atletico-lanus,2,6,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-28,nueva-chicago,club-atletico-lanus,0,4,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-28,palermo-buenos-aires,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-28,sportivo-barracas,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-03-28,sportivo-del-norte,club-atletico-del-plata,1,5,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-01,boca-juniors,sportivo-del-norte,6,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-01,club-atletico-del-plata,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-01,estudiantes-la-plata,palermo-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-01,club-atletico-lanus,hispano-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-04-01,nueva-chicago,porteno-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to porteno-athletic-club (lp-wp as printed), no score (RSSSF); Nueva Chicago forfeited (RSSSF)"
+1920-04-01,sportivo-palermo-buenos-aires,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-04,banfield-athletic-club,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-04,club-atletico-del-plata,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-04,porteno-athletic-club,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-04,hispano-argentino,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-04-04,sportivo-barracas,palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-04,sportivo-del-norte,sportivo-palermo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-11,banfield-athletic-club,porteno-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-11,boca-juniors,sportivo-palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-11,club-atletico-del-plata,palermo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-11,estudiantes-la-plata,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-11,club-atletico-huracan,nueva-chicago,4,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-11,club-atletico-lanus,sportivo-del-norte,5,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-25,estudiantes-la-plata,club-atletico-del-plata,6,3,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-25,nueva-chicago,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-25,porteno-athletic-club,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-04-25,hispano-argentino,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-04-25,sportivo-del-norte,palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-02,banfield-athletic-club,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-02,estudiantes-la-plata,sportivo-del-norte,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-02,club-atletico-huracan,palermo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-02,nueva-chicago,sportivo-barracas,3,3,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-02,hispano-argentino,porteno-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-05-02,sportivo-palermo-buenos-aires,club-atletico-del-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-13,banfield-athletic-club,sportivo-palermo-buenos-aires,6,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-13,estudiantes-la-plata,hispano-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-05-16,club-atletico-lanus,club-atletico-del-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-16,nueva-chicago,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-16,porteno-athletic-club,palermo-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-16,hispano-argentino,sportivo-del-norte,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-05-16,sportivo-barracas,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-23,club-atletico-del-plata,porteno-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-23,estudiantes-la-plata,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-23,palermo-buenos-aires,banfield-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-23,hispano-argentino,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-05-23,sportivo-del-norte,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-23,club-atletico-lanus,boca-juniors,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to boca-juniors (lp-wp as printed), no score (RSSSF); reprogrammed, never played because Lanus disaffiliated (RSSSF)"
+1920-05-30,banfield-athletic-club,sportivo-del-norte,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-30,boca-juniors,club-atletico-del-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-30,club-atletico-huracan,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-30,palermo-buenos-aires,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-30,porteno-athletic-club,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-05-30,hispano-argentino,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-06-06,nueva-chicago,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-06,sportivo-barracas,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-06,sportivo-palermo-buenos-aires,porteno-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-13,banfield-athletic-club,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-13,boca-juniors,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-13,club-atletico-del-plata,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-13,nueva-chicago,palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-13,porteno-athletic-club,sportivo-del-norte,1,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-13,sportivo-palermo-buenos-aires,hispano-argentino,0,6,,SRC:https://www.rsssf.org/tablesa/arg20.html;Sportivo Almagro
+1920-06-20,estudiantes-la-plata,banfield-athletic-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-20,sportivo-barracas,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-20,nueva-chicago,club-atletico-huracan,2,0,,"SRC:https://www.rsssf.org/tablesa/arg20.html;original fixture abandoned, played alongside the second round (RSSSF)"
+1920-06-20,club-atletico-del-plata,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-27,club-atletico-lanus,palermo-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-27,hispano-argentino,club-atletico-huracan,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-huracan (lp-wp as printed), no score (RSSSF); Sportivo Almagro; reprogrammed, never played because Sportivo Almagro disaffiliated (RSSSF)"
+1920-06-27,club-atletico-del-plata,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-del-plata (wp-lp as printed), no score (RSSSF); Sportivo Almagro forfeited (RSSSF)"
+1920-06-27,club-atletico-huracan,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-27,sportivo-palermo-buenos-aires,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-06-27,sportivo-barracas,sportivo-del-norte,5,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-07-04,boca-juniors,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-07-04,estudiantes-la-plata,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-07-04,sportivo-barracas,club-atletico-del-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-07-04,porteno-athletic-club,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-08-01,club-atletico-del-plata,sportivo-del-norte,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-08-01,club-atletico-huracan,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-08-01,palermo-buenos-aires,sportivo-barracas,5,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-08-01,porteno-athletic-club,sportivo-palermo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-17,club-atletico-huracan,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-17,nueva-chicago,club-atletico-del-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-17,porteno-athletic-club,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-17,sportivo-palermo-buenos-aires,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-24,banfield-athletic-club,club-atletico-del-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-24,estudiantes-la-plata,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-24,sportivo-barracas,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-24,sportivo-del-norte,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-24,sportivo-palermo-buenos-aires,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-31,boca-juniors,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-31,sportivo-barracas,estudiantes-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-10-31,sportivo-del-norte,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-11-21,estudiantes-la-plata,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-11-28,sportivo-palermo-buenos-aires,banfield-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-05,club-atletico-del-plata,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-05,club-atletico-huracan,sportivo-palermo-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-12,club-atletico-del-plata,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-12,sportivo-barracas,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-12,sportivo-del-norte,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-19,boca-juniors,nueva-chicago,7,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-19,estudiantes-la-plata,porteno-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-19,club-atletico-huracan,club-atletico-del-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg20.html;Del Plata abandoned at 75 minutes in protest of the penalty kick that made it 3-2 (RSSSF); score stood
+1920-12-26,club-atletico-huracan,sportivo-del-norte,6,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920-12-26,porteno-athletic-club,club-atletico-del-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1921-01-02,banfield-athletic-club,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to banfield-athletic-club (wp-lp as printed), no score (RSSSF); Estudiantes LP forfeited (RSSSF)"
+1921-01-02,boca-juniors,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1921-01-02,club-atletico-huracan,porteno-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-huracan (wp-lp as printed), no score (RSSSF); Porteno forfeited (RSSSF)"
+1921-01-09,banfield-athletic-club,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1921-01-09,porteno-athletic-club,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-barracas (lp-wp as printed), no score (RSSSF); Porteno forfeited; played as a friendly (1-2) (RSSSF)"
+,club-atletico-lanus,sportivo-barracas,1,0,,"SRC:https://www.rsssf.org/tablesa/arg20.html;date printed as unknown (RSSSF), Round 6"
+,sportivo-palermo-buenos-aires,sportivo-del-norte,1,1,,SRC:https://www.rsssf.org/tablesa/arg20.html;no date printed (RSSSF)
+,estudiantes-la-plata,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg20.html;no date printed; Palermo disaffiliated after this game (RSSSF)
+,sportivo-del-norte,banfield-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg20.html;no date printed (RSSSF)
+,nueva-chicago,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to nueva-chicago (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,nueva-chicago,sportivo-palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to nueva-chicago (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,porteno-athletic-club,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to porteno-athletic-club (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-del-norte,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-del-norte (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-del-norte,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-del-norte (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-palermo-buenos-aires,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-barracas (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,banfield-athletic-club,palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to banfield-athletic-club (wp-lp as printed), no score (RSSSF); point awarding (Palermo disaffiliated, RSSSF)"
+,banfield-athletic-club,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to banfield-athletic-club (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,boca-juniors,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,boca-juniors,palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,boca-juniors,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-del-plata,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-del-plata (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-huracan,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-huracan (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-lanus,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to banfield-athletic-club (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-lanus,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to estudiantes-la-plata (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-lanus,club-atletico-huracan,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-huracan (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-lanus,nueva-chicago,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to nueva-chicago (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-lanus,porteno-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to porteno-athletic-club (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,club-atletico-lanus,sportivo-palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-palermo-buenos-aires (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,nueva-chicago,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to nueva-chicago (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,palermo-buenos-aires,club-atletico-del-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-del-plata (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,palermo-buenos-aires,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to estudiantes-la-plata (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,palermo-buenos-aires,club-atletico-huracan,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-huracan (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,palermo-buenos-aires,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;both teams lost the points (lp-lp as printed), no score (RSSSF); both teams lost points (RSSSF)"
+,palermo-buenos-aires,nueva-chicago,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to nueva-chicago (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,palermo-buenos-aires,porteno-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to porteno-athletic-club (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,palermo-buenos-aires,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;both teams lost the points (lp-lp as printed), no score (RSSSF); both teams lost points (RSSSF)"
+,palermo-buenos-aires,sportivo-del-norte,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-del-norte (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,porteno-athletic-club,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to porteno-athletic-club (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,hispano-argentino,club-atletico-del-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to club-atletico-del-plata (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,hispano-argentino,estudiantes-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to estudiantes-la-plata (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,hispano-argentino,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;both teams lost the points (lp-lp as printed), no score (RSSSF); both teams lost points (RSSSF)"
+,hispano-argentino,sportivo-palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-palermo-buenos-aires (lp-wp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-barracas,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-barracas (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-barracas,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-barracas (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-del-norte,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-del-norte (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-del-norte,hispano-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-del-norte (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"
+,sportivo-palermo-buenos-aires,palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg20.html;awarded to sportivo-palermo-buenos-aires (wp-lp as printed), no score (RSSSF); point awarding (RSSSF)"

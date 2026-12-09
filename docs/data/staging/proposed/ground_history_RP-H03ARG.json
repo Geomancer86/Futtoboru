@@ -1,0 +1,50 @@
+{
+  "_comment": "H03ARG-DATA: RP-H03ARG2 attendances at Argentine grounds as ground-history rows (shape of ground_history_RP-H03.json). Independiente's three crowds are staged recordGate rows (the D67 capacity floor); River's 1966 crowd is a notes-only row (a recordGate row would floor the 1965 capacity).",
+  "rows": [
+    {
+      "ground": "club-atletico-independiente-ground",
+      "season": "1965",
+      "capacity": null,
+      "recordGate": [
+        {
+          "crowd": 80000,
+          "date": "1964-08-12",
+          "match": "Independiente 1-0 Nacional, Copa de Campeones de America 1964 final, second leg, Estadio La Doble Visera, Avellaneda",
+          "quote": "Asistencia: 80 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 65000,
+          "date": "1964-09-09",
+          "match": "Independiente 1-0 Internazionale, Copa Intercontinental 1964 first leg, Estadio de la Doble Visera",
+          "quote": "Asistencia: 65 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        },
+        {
+          "crowd": 45000,
+          "date": "1965-04-09",
+          "match": "Independiente 1-0 Penarol, Copa Libertadores 1965 final first leg, Estadio de la Doble Visera",
+          "quote": "Asistencia: 45 000 espectadores",
+          "notes": "match attendance, not a stated record"
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1964",
+        "https://es.wikipedia.org/wiki/Final_de_la_Copa_Libertadores_1965"
+      ],
+      "confidence": "medium",
+      "notes": "H03ARG-DATA (RP-H03ARG2, both reads agree): three Doble Visera crowds 1964-65 as staged rows, match attendance, not a stated record and not a capacity; the D67 rule floors the generated 1965 capacity at the largest (80,000 on 1964-08-12). Not on the core ground record."
+    },
+    {
+      "ground": "river-plate-buenos-aires-ground",
+      "season": "1965",
+      "capacity": null,
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1966"
+      ],
+      "confidence": "unverified",
+      "notes": "H03ARG-DATA (RP-H03ARG2, both reads agree): notes only, dated after the 1965 start (no recordGate row: it would floor the 1965 capacity): 99,739 at River Plate 3-2 Penarol, Copa Libertadores 1966 final second leg, 18 May 1966 ('Asistencia: 99 739 espectadores'); a match attendance, not called a record."
+    }
+  ]
+}

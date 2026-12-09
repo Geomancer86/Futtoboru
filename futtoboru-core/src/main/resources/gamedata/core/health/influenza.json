@@ -1,0 +1,79 @@
+[
+  {
+    "id": "russian-flu-1889-90",
+    "name": "Russian influenza",
+    "arrivals": [
+      {"region": "london", "date": "1889-12-09"},
+      {"region": "birmingham", "date": "1889-12-23"},
+      {"region": "derby-nottingham", "date": "1889-12-23"},
+      {"region": "stoke", "date": "1889-12-26"},
+      {"region": "liverpool", "date": "1889-12-26"},
+      {"region": "lancashire", "date": "1889-12-30"},
+      {"region": "sheffield", "date": "1889-12-30"},
+      {"region": "lincolnshire", "date": "1890-01-02"},
+      {"region": "north-east", "date": "1890-01-06"},
+      {"region": "north-wales", "date": "1890-01-06"},
+      {"region": "ulster", "date": "1890-01-09"},
+      {"region": "scotland-west", "date": "1890-01-06"},
+      {"region": "scotland-east", "date": "1890-01-06"}
+    ],
+    "weeks": 5,
+    "share": 0.15,
+    "minDays": 4,
+    "maxDays": 10,
+    "confidence": "placeholder",
+    "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3867475",
+      "https://en.wikipedia.org/wiki/1889%E2%80%931890_flu_pandemic"
+    ],
+    "notes": "FLU-01 (D-5 = A, D30). Sourced: London in mid-December 1889, the whole of Britain within about three months, peak in January 1890, each place hit for 4-6 weeks, about 25% of London sick (docs/data/history/VICES_HEALTH_1888-92.md items 10-11, S12). Placeholder: the arrival day per region (spread outward from London over about four weeks), the share of a squad down over the wave (15%, range 8-25%) and 4-10 days out per case. No football postponement is sourced (S13), so fixtures stand."
+  },
+  {
+    "id": "russian-flu-1891",
+    "name": "Influenza (second wave)",
+    "arrivals": [
+      {"region": "lincolnshire", "date": "1891-02-02"},
+      {"region": "sheffield", "date": "1891-02-16"},
+      {"region": "derby-nottingham", "date": "1891-02-23"},
+      {"region": "birmingham", "date": "1891-03-02"},
+      {"region": "london", "date": "1891-03-09"}
+    ],
+    "weeks": 5,
+    "share": 0.08,
+    "minDays": 4,
+    "maxDays": 10,
+    "confidence": "placeholder",
+    "sources": [
+      "https://whodoyouthinkyouaremagazine.com/news/before-the-coronavirus-there-was-russian-flu"
+    ],
+    "notes": "FLU-01: the second wave began at Hull in February 1891 and went through North Lincolnshire to Sheffield, Leeds, Bradford, Nottingham, Birmingham and London (staging era event press-1891-flu-second-wave-hull, R-12). Placeholder: the day per region and the share (weaker than the first wave)."
+  },
+  {
+    "id": "russian-flu-1891-92",
+    "name": "Influenza (third wave)",
+    "arrivals": [
+      {"region": "london", "date": "1891-12-28"},
+      {"region": "birmingham", "date": "1892-01-04"},
+      {"region": "derby-nottingham", "date": "1892-01-04"},
+      {"region": "stoke", "date": "1892-01-07"},
+      {"region": "sheffield", "date": "1892-01-07"},
+      {"region": "liverpool", "date": "1892-01-11"},
+      {"region": "lancashire", "date": "1892-01-11"},
+      {"region": "lincolnshire", "date": "1892-01-11"},
+      {"region": "north-east", "date": "1892-01-14"},
+      {"region": "north-wales", "date": "1892-01-14"},
+      {"region": "ulster", "date": "1892-01-18"},
+      {"region": "scotland-west", "date": "1892-01-14"},
+      {"region": "scotland-east", "date": "1892-01-14"}
+    ],
+    "weeks": 5,
+    "share": 0.1,
+    "minDays": 4,
+    "maxDays": 10,
+    "confidence": "placeholder",
+    "sources": [
+      "https://whodoyouthinkyouaremagazine.com/news/before-the-coronavirus-there-was-russian-flu"
+    ],
+    "notes": "FLU-01: the third wave ran through January and February 1892, about 25,000 deaths (staging era event press-1892-flu-third-wave, R-12). Placeholder: the day per region and the share."
+  }
+]

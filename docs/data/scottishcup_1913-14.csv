@@ -1,0 +1,11 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+QF,,motherwell,celtic,1,3,,,"https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup;the page labels the round ""fourth round"" and prints no date, venue or attendance; rounds 1 to 3 are not on the page"
+QF,,st-mirren,partick-thistle,1,0,,,"https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup;the page labels the round ""fourth round"" and prints no date, venue or attendance; rounds 1 to 3 are not on the page"
+QF,,queens-park,hibernian,1,3,,,"https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup;the page labels the round ""fourth round"" and prints no date, venue or attendance; rounds 1 to 3 are not on the page"
+QF,,third-lanark,stevenston-united,1,1,,,"https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup;the page labels the round ""fourth round"" and prints no date, venue or attendance; rounds 1 to 3 are not on the page; the page prints three scores in one cell (1-1 0-0 1-0) without labels or venues: read in the printed order as tie, replay, second replay; Third Lanark played the semi-final"
+QFr,,third-lanark,stevenston-united,0,0,,,"https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup;the page labels the round ""fourth round"" and prints no date, venue or attendance; rounds 1 to 3 are not on the page; second score of the cell ""1-1 0-0 1-0""; which side was at home is not printed"
+QFr2,,third-lanark,stevenston-united,1,0,,,"https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup;the page labels the round ""fourth round"" and prints no date, venue or attendance; rounds 1 to 3 are not on the page; third score of the cell ""1-1 0-0 1-0""; which side was at home is not printed"
+SF,1914-03-28,celtic,third-lanark,2,0,50000,"Ibrox, Glasgow",https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup
+SF,1914-03-28,hibernian,st-mirren,3,1,30000,"Tynecastle, Edinburgh",https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup
+F,1914-04-11,celtic,hibernian,0,0,56000,"Ibrox Park, Glasgow",https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup
+Fr,1914-04-16,celtic,hibernian,4,1,40000,"Ibrox Park, Glasgow",https://en.wikipedia.org/wiki/1913%E2%80%9314_Scottish_Cup

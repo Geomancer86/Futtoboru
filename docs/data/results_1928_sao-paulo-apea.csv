@@ -1,0 +1,49 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1928-06-03,portuguesa-sao-paulo,sport-club-corinthians-paulista,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-03,club-athletico-ypiranga-sao-paulo,esporte-clube-sirio,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-10,palestra-italia-sao-paulo,portuguesa-sao-paulo,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-10,guarani-campinas,santos-futebol-clube,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-17,sport-club-corinthians-paulista,esporte-clube-sirio,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-17,guarani-campinas,palestra-italia-sao-paulo,3,5,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-17,portuguesa-sao-paulo,club-athletico-ypiranga-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-06-24,esporte-clube-sirio,guarani-campinas,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-07-01,palestra-italia-sao-paulo,comercial-futebol-clube-ribeirao-preto,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm; printed score 1-1; void: Comercial (RP) abandoned the league and the printed table cancels its matches
+1928-07-08,portuguesa-sao-paulo,santos-futebol-clube,0,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-07-08,club-athletico-ypiranga-sao-paulo,sport-club-corinthians-paulista,1,5,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-07-08,comercial-futebol-clube-ribeirao-preto,guarani-campinas,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm; printed score 3-1; void: Comercial (RP) abandoned the league and the printed table cancels its matches
+1928-07-14,portuguesa-sao-paulo,comercial-futebol-clube-ribeirao-preto,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm; printed score 1-3; void: Comercial (RP) abandoned the league and the printed table cancels its matches
+1928-07-15,guarani-campinas,club-athletico-ypiranga-sao-paulo,5,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-07-15,palestra-italia-sao-paulo,esporte-clube-sirio,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-07-22,comercial-futebol-clube-ribeirao-preto,esporte-clube-sirio,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm; printed score 1-3; void: Comercial (RP) abandoned the league and the printed table cancels its matches
+1928-07-29,palestra-italia-sao-paulo,portuguesa-sao-paulo,6,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-05,guarani-campinas,portuguesa-sao-paulo,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-05,esporte-clube-sirio,santos-futebol-clube,1,7,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-12,palestra-italia-sao-paulo,club-athletico-ypiranga-sao-paulo,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-19,portuguesa-sao-paulo,esporte-clube-sirio,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-19,santos-futebol-clube,sport-club-corinthians-paulista,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-26,club-athletico-ypiranga-sao-paulo,guarani-campinas,0,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-26,santos-futebol-clube,palestra-italia-sao-paulo,2,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-08-26,comercial-futebol-clube-ribeirao-preto,sport-club-corinthians-paulista,,,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm; printed: match interrupted, no score; void: Comercial (RP) abandoned the championship and the printed table drops it"
+1928-09-02,sport-club-corinthians-paulista,guarani-campinas,5,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-09-02,santos-futebol-clube,club-athletico-ypiranga-sao-paulo,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-09-16,santos-futebol-clube,portuguesa-sao-paulo,10,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-09-23,sport-club-corinthians-paulista,palestra-italia-sao-paulo,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-09-23,guarani-campinas,esporte-clube-sirio,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-09-30,santos-futebol-clube,guarani-campinas,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-09-30,club-athletico-ypiranga-sao-paulo,portuguesa-sao-paulo,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-07,palestra-italia-sao-paulo,esporte-clube-sirio,6,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-07,santos-futebol-clube,club-athletico-ypiranga-sao-paulo,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-07,guarani-campinas,sport-club-corinthians-paulista,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-14,santos-futebol-clube,esporte-clube-sirio,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-14,portuguesa-sao-paulo,palestra-italia-sao-paulo,1,6,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-21,sport-club-corinthians-paulista,club-athletico-ypiranga-sao-paulo,5,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-21,portuguesa-sao-paulo,guarani-campinas,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-28,sport-club-corinthians-paulista,esporte-clube-sirio,6,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-10-28,palestra-italia-sao-paulo,guarani-campinas,4,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-11-11,portuguesa-sao-paulo,esporte-clube-sirio,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-11-11,sport-club-corinthians-paulista,santos-futebol-clube,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-11-15,club-athletico-ypiranga-sao-paulo,esporte-clube-sirio,3,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-11-18,palestra-italia-sao-paulo,santos-futebol-clube,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-11-25,sport-club-corinthians-paulista,portuguesa-sao-paulo,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-12-02,club-athletico-ypiranga-sao-paulo,palestra-italia-sao-paulo,1,9,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928-12-16,palestra-italia-sao-paulo,sport-club-corinthians-paulista,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm

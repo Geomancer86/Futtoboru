@@ -1,0 +1,33 @@
+{
+  "id": "1941-42",
+  "name": "1941-42 Season",
+  "description": "Staged pack for the 1941-42 season: the Mexico City Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1941-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex42.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1941-42",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1941-42 Liga Mayor del Distrito Federal",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "atlante-mexico-city",
+        "moctezuma-orizaba",
+        "necaxa-mexico-city",
+        "marte-mexico-city",
+        "seleccion-jalisco-guadalajara",
+        "club-america-mexico-city",
+        "asturias-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex42.html"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows plus the title playoff (10 May 1942, Espana 5-4 Atlante, not counted in the table). Espana champions, level on 18 with Atlante. 10 Aug 1941-3 May 1942; interrupted 4 Jan-22 Feb 1942 (visit of San Lorenzo de Almagro). Postponed round-10 (9 Oct) and round-19 (26 Feb) matches staged under their played dates. Table equals the rows for every club. Copa Mexico (Atlante) and Campeon de Campeones not staged."
+    }
+  ]
+}

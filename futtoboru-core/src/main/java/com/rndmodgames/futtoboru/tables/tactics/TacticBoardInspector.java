@@ -1,0 +1,66 @@
+package com.rndmodgames.futtoboru.tables.tactics;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.List;
+import java.util.function.Predicate;
+
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.engine.positions.PlacesFit;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * TB-04 (D90): the pure side of the board's inspector. The best men for a place are ranked by the squad depth chart's own
+ * fit ({@link PlacesFit}, the team sheet's ratings), and each is told in the game's words and 1-5 stars (D46: the club's
+ * own men are known fully, so the stars are exact). No rule lives in the widget.
+ */
+public final class TacticBoardInspector {
+
+    /** how many men the inspector offers */
+    public static final int BEST = 3;
+
+    private TacticBoardInspector() {
+    }
+
+    /** One man's fit for a place: the figure behind the word and the stars. */
+    public record Fit(Player man, double value) {
+    }
+
+    /**
+     * The best {@link #BEST} of {@code men} for {@code place}, best first (ties to the lower id), among those {@code ok}
+     * accepts (availability, legality).
+     */
+    public static List<Fit> best(List<Player> men, Position place, Predicate<Player> ok) {
+        List<Fit> fits = new ArrayList<>();
+        for (Player p : men) {
+            if (p != null && p.getId() != null && ok.test(p)) {
+                fits.add(new Fit(p, PlacesFit.INSTANCE.fit(p, place)));
+            }
+        }
+        fits.sort(Comparator.comparingDouble((Fit f) -> -f.value()).thenComparing(f -> f.man().getId()));
+        return fits.size() > BEST ? new ArrayList<>(fits.subList(0, BEST)) : fits;
+    }
+
+    /** the band word of a fit ("good") */
+    public static String word(double value) {
+        return LanguageModLoader.getValue(Perception.bandKey(Perception.exact((float) value)));
+    }
+
+    /** the exact stars of a fit of the club's own man */
+    public static PerceptionStars.Rating stars(double value) {
+        return PerceptionStars.exact((float) value);
+    }
+
+    /** the first day of the modern book's season, as the year the greyed orders say ("from 1958") */
+    public static String modernFrom() {
+        return String.valueOf(com.rndmodgames.futtoboru.engine.tactics.TacticWords.modernFrom());
+    }
+
+    static LocalDate dayOf(com.rndmodgames.futtoboru.system.SaveGame save) {
+        return save != null && save.getGameDate() != null ? save.getGameDate().toLocalDate() : null;
+    }
+}

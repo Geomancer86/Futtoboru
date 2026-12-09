@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1934-35,1,brentford,42,26,9,7,93,48,61,champions; promoted,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,2,bolton-wanderers,42,26,4,12,96,48,56,promoted,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,3,west-ham-united,42,26,4,12,80,63,56,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,4,blackpool,42,21,11,10,79,57,53,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,5,newton-heath,42,23,4,15,76,55,50,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,6,newcastle-united,42,22,4,16,89,68,48,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,7,fulham,42,17,12,13,76,56,46,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,8,plymouth-argyle,42,19,8,15,75,64,46,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,9,nottingham-forest,42,17,8,17,76,70,42,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,10,bury,42,19,4,19,62,73,42,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,11,sheffield-united,42,16,9,17,79,70,41,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,12,burnley,42,16,9,17,63,73,41,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,13,hull-city,42,16,8,18,63,74,40,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,14,norwich-city,42,14,11,17,71,61,39,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,15,bradford-park-avenue,42,11,16,15,55,63,38,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,16,barnsley,42,13,12,17,60,83,38,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,17,swansea-town,42,14,8,20,56,67,36,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,18,burslem-port-vale,42,11,12,19,55,74,34,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,19,southampton,42,11,12,19,46,75,34,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,20,bradford-city,42,12,8,22,50,68,32,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,21,oldham-athletic,42,10,6,26,56,95,26,relegated,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,22,notts-county,42,9,7,26,46,97,25,relegated,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "status": "placeholder",
+  "note": "SND-03 (MATCH_SOUND 2.4): crowd era profiles, data only; a row holds from its season start year until the next row. Numbers are placeholder (D30); a pack may add a row.",
+  "eras": [
+    {
+      "id": "victorian",
+      "from": 1888,
+      "refGate": 10000,
+      "homeShare": 0.95,
+      "layers": [
+        "bed_murmur",
+        "bed_excite",
+        "bed_jeer"
+      ],
+      "rattles": false,
+      "jeerWhistles": false,
+      "fullTimeBlasts": 1,
+      "whistleFromTouchline": true,
+      "frame": "wood",
+      "net": false
+    },
+    {
+      "id": "sixties",
+      "from": 1965,
+      "refGate": 40000,
+      "homeShare": 0.875,
+      "layers": [
+        "bed_murmur",
+        "bed_excite",
+        "bed_jeer",
+        "chant"
+      ],
+      "rattles": true,
+      "jeerWhistles": true,
+      "fullTimeBlasts": 3,
+      "whistleFromTouchline": false,
+      "frame": "wood",
+      "net": true
+    }
+  ]
+}

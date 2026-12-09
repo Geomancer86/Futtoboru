@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1961,1,cerro-porteno,20,11,6,3,43,19,28,Championship Playoff; champions after the playoff (printed),SRC:https://www.rsssf.org/tablesp/para61.html
+1961,2,olimpia-asuncion,20,12,4,4,39,19,28,Championship Playoff,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,3,sportivo-luqueno,20,12,4,4,42,23,28,Championship Playoff,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,4,guarani-asuncion,20,9,9,2,40,29,27,,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,5,libertad-asuncion,20,9,6,5,36,29,24,,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,6,nacional-asuncion,20,6,8,6,30,26,18,,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,7,river-plate-asuncion,20,4,8,8,21,29,16,,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,8,san-lorenzo-paraguay,20,4,6,10,22,39,14,,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,9,sol-de-america-asuncion,20,5,3,12,30,43,13,,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,10,presidente-hayes-asuncion,20,2,7,11,25,47,11,Playoff against 11th Place (printed); remains in the first level after the playoff,SRC:https://www.rsssf.org/tablesp/para61.html
+1961,11,atletico-tembetary-paraguay,20,4,3,13,25,50,11,Playoff against 11th Place (printed); promotion/relegation playoff against Rubio Nu,SRC:https://www.rsssf.org/tablesp/para61.html

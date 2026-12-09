@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1890-91,1,linfield,14,12,1,1,89,18,25,"champions",SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,2,ulster,14,9,3,2,72,39,21,"printed GA 39; the 49-match grid gives 37 (kept as printed)",SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,3,distillery,14,9,1,4,46,37,19,"printed GF 46; the grid gives 45 (kept as printed)",SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,4,cliftonville,14,7,3,4,37,46,17,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,5,glentoran,14,6,1,7,39,38,13,"printed GF 39; the grid gives 38 (kept as printed)",SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,6,oldpark,14,4,2,8,22,48,10,,SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,7,clarence,14,3,1,10,21,49,7,"page labels the row Withdrew",SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League
+1890-91,8,milford,14,0,0,14,10,61,0,"resigned 20 Jan 1891 with five games to play; awarded to opponents as 0-0",SRC:https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League

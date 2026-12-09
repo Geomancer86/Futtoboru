@@ -85,14 +85,14 @@ class LocomotionSystemTest {
         BodyComponent b = Bodies.body(e);
         AthleteComponent a = Bodies.athlete(e);
         Bodies.cmd(e).set(0, 20);
-        double heading = b.facing;
+        double heading = b.facing();
         for (int t = 1; t < 600; t++) {
             double v = b.speed();
             w.tick();
-            double step = Math.abs(LocomotionSystem.wrap(b.facing - heading));
+            double step = Math.abs(LocomotionSystem.wrap(b.facing() - heading));
             assertTrue(step <= a.turnRate(v) * w.tickSeconds() + EPS, "turn step " + step + " at " + v);
             maxTurnStep[0] = Math.max(maxTurnStep[0], step);
-            heading = b.facing;
+            heading = b.facing();
             if (Math.abs(LocomotionSystem.wrap(heading - StrictMath.PI / 2)) < StrictMath.toRadians(5)
                     && b.speed() > 0.5) {
                 return t;
@@ -254,6 +254,37 @@ class LocomotionSystemTest {
         assertEquals(0, Bodies.body(off).x, 0);
         assertEquals(0, Bodies.body(down).downTicks);
         assertTrue(Bodies.body(down).x > 0 && Bodies.body(down).x < Bodies.body(ok).x);
+    }
+
+    /** The turn of a tick as the code before E-19b-5 decided it (atan2 for every unaligned body). */
+    static double turnStepByAtan2(double cross, double dot, double maxTurn) {
+        boolean aligned = dot > 0 && Math.abs(cross) <= 0.99 * maxTurn * dot;
+        double delta = aligned ? 0 : StrictMath.atan2(cross, dot);
+        return delta <= maxTurn && delta >= -maxTurn ? Double.NaN : (delta > 0 ? maxTurn : -maxTurn);
+    }
+
+    @Test
+    void theCosineTurnTestDecidesExactlyAsAtan2() {
+        java.util.SplittableRandom r = new java.util.SplittableRandom(19);
+        double[] limits = {0, 1e-4, 0.05, 0.3, 1.0, Math.PI / 2};
+        for (int k = 0; k < 400_000; k++) {
+            double a = (r.nextDouble() * 2 - 1) * Math.PI;
+            double h = (r.nextDouble() * 2 - 1) * Math.PI;
+            double maxTurn = k % 3 == 0 ? limits[k % limits.length] : r.nextDouble() * Math.PI / 2;
+            if (k % 5 == 0) {
+                a = h + (r.nextBoolean() ? 1 : -1) * (maxTurn + (r.nextDouble() - 0.5) * 1e-5); // near the limit
+            }
+            double hx = Math.cos(h), hy = Math.sin(h), dx = Math.cos(a), dy = Math.sin(a);
+            double cross = hx * dy - hy * dx;
+            double dot = hx * dx + hy * dy;
+            assertEquals(Double.doubleToRawLongBits(turnStepByAtan2(cross, dot, maxTurn)),
+                    Double.doubleToRawLongBits(LocomotionSystem.turnStep(cross, dot, maxTurn)),
+                    "cross " + cross + " dot " + dot + " max " + maxTurn);
+        }
+        for (double z : new double[] {0.0, -0.0}) { // straight behind: atan2 gives +-pi by the sign of zero
+            assertEquals(Double.doubleToRawLongBits(turnStepByAtan2(z, -1, 0.2)),
+                    Double.doubleToRawLongBits(LocomotionSystem.turnStep(z, -1, 0.2)));
+        }
     }
 
     static double max(double[] v) {

@@ -1,0 +1,28 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberaman-athletic,rogerstone,2,1,,,https://www.rsssf.org/tablesw/wal1902.html;protest by Rogerstone dismissed
+R1,,porth,barry-unionists-athletic,3,0,,,https://www.rsssf.org/tablesw/wal1902.html;replay ordered after protest on size of ground
+R1r,,barry-unionists-athletic,porth,0,1,,,https://www.rsssf.org/tablesw/wal1902.html
+R2,,chester,broughton-united,,,,,https://www.rsssf.org/tablesw/wal1902.html;printed o/w (walkover); Broughton United advance
+R2,,towyn-rovers,aberystwyth-town,0,1,,,https://www.rsssf.org/tablesw/wal1902.html
+R2,,knighton,llandrindod-wells-fc,0,3,,,https://www.rsssf.org/tablesw/wal1902.html
+R2,,aberaman-athletic,porth,2,0,,,https://www.rsssf.org/tablesw/wal1902.html
+R3,,chirk,royal-welsh-warehouse-newtown,1,1,,,https://www.rsssf.org/tablesw/wal1902.html
+R3,,rhyl-1900,llandrindod-wells-fc,7,0,,,"https://www.rsssf.org/tablesw/wal1902.html;abandoned at 7-0 in 58 minutes, result stood"
+R3,,portmadoc,aberystwyth-town,2,2,,,https://www.rsssf.org/tablesw/wal1902.html
+R3,,aberaman-athletic,bangor,2,0,,,https://www.rsssf.org/tablesw/wal1902.html
+R3,,wellington-town,oswestry-united,3,1,,,https://www.rsssf.org/tablesw/wal1902.html
+R3,,carnarvon-ironopolis,aberdare-athletic,,,,,https://www.rsssf.org/tablesw/wal1902.html;printed w/o (walkover); Carnarvon Ironopolis advance
+R3,,broughton-united,welshpool,0,2,,,https://www.rsssf.org/tablesw/wal1902.html
+R3,,druids,wrexham,0,2,,,https://www.rsssf.org/tablesw/wal1902.html
+R3r,,royal-welsh-warehouse-newtown,chirk,6,1,,,https://www.rsssf.org/tablesw/wal1902.html
+R3r,,portmadoc,aberystwyth-town,1,1,,,https://www.rsssf.org/tablesw/wal1902.html
+R3r2,,portmadoc,aberystwyth-town,2,1,,,https://www.rsssf.org/tablesw/wal1902.html;printed under the heading Round 2 Second Replay
+QF,,royal-welsh-warehouse-newtown,wrexham,1,1,,,https://www.rsssf.org/tablesw/wal1902.html
+QF,,rhyl-1900,wellington-town,2,3,,,https://www.rsssf.org/tablesw/wal1902.html
+QF,,carnarvon-ironopolis,portmadoc,5,1,,,https://www.rsssf.org/tablesw/wal1902.html
+QF,,aberaman-athletic,welshpool,1,2,,,https://www.rsssf.org/tablesw/wal1902.html
+QFr,,royal-welsh-warehouse-newtown,wrexham,1,1,,,https://www.rsssf.org/tablesw/wal1902.html
+QFr2,,royal-welsh-warehouse-newtown,wrexham,1,5,,,https://www.rsssf.org/tablesw/wal1902.html
+SF,,welshpool,wellington-town,0,2,Oswestry United,,https://www.rsssf.org/tablesw/wal1902.html
+SF,,carnarvon-ironopolis,wrexham,1,3,Rhyl,,https://www.rsssf.org/tablesw/wal1902.html
+F,1902-03-31,wrexham,wellington-town,0,1,6000,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1902.html

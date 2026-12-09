@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,dukla-prague,26,13,7,6,40,23,33,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,2,sparta-prague,26,13,7,6,47,30,33,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,3,slavia-prague,26,12,9,5,35,24,33,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,4,fk-inter-bratislava,26,10,10,6,36,30,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,5,tts-trencin,26,10,8,8,27,21,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,6,spartak-trnava,26,12,3,11,34,26,27,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,7,slovan-bratislava,26,9,7,10,34,29,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,8,fc-hradec-kralove,26,8,9,9,29,34,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,9,fc-vss-kosice,26,8,8,10,26,31,24,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,10,fc-zbrojovka-brno,26,5,12,9,21,31,22,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,11,fk-teplice,26,9,4,13,20,36,22,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,12,fc-lokomotiva-kosice,26,7,8,11,19,39,22,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,13,fc-banik-ostrava,26,8,5,13,36,38,21,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League
+1965-66,14,fc-tatran-presov,26,5,9,12,24,36,19,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League

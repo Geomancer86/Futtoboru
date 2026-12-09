@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,aberdeen,airdrieonians,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,albion-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,ayr-united,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-09-10,aberdeen,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,aberdeen,clyde,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,clydebank,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,dumbarton,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,hamilton-academical,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,heart-of-midlothian,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,hibernian,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,kilmarnock,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,greenock-morton,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,queens-park,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,raith-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-05,aberdeen,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,aberdeen,st-mirren,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,aberdeen,third-lanark,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,aberdeen,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-08-24,airdrieonians,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,airdrieonians,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,clydebank,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,dumbarton,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,dundee,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,falkirk,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,heart-of-midlothian,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,hibernian,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,greenock-morton,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,queens-park,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,raith-rovers,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-10-15,airdrieonians,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,airdrieonians,st-mirren,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,airdrieonians,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,aberdeen,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,airdrieonians,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,ayr-united,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-15,albion-rovers,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,albion-rovers,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,clydebank,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,falkirk,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,heart-of-midlothian,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,hibernian,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,kilmarnock,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,greenock-morton,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,motherwell,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,queens-park,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,raith-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-12-17,albion-rovers,rangers,0,5,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,albion-rovers,st-mirren,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,albion-rovers,third-lanark,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,albion-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-12-10,ayr-united,celtic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,ayr-united,clyde,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,clydebank,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,dumbarton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,dundee,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,hamilton-academical,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,hibernian,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,kilmarnock,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,greenock-morton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,queens-park,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,raith-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-01-07,ayr-united,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,ayr-united,st-mirren,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,ayr-united,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-01-21,celtic,aberdeen,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-12-03,celtic,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-10-15,celtic,albion-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-10-29,celtic,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-02-18,celtic,clyde,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-12-17,celtic,clydebank,6,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-09-06,celtic,dumbarton,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-04-08,celtic,dundee,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-12-24,celtic,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-03-01,celtic,hamilton-academical,4,0,,"SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season"
+1921-11-05,celtic,heart-of-midlothian,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,celtic,hibernian,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-03-11,celtic,kilmarnock,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-09-26,celtic,greenock-morton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-03-15,celtic,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-04-17,celtic,partick-thistle,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-11-19,celtic,queens-park,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-08-15,celtic,raith-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-01-02,celtic,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-10-04,celtic,st-mirren,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1922-01-07,celtic,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,clyde,aberdeen,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,airdrieonians,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-01-03,clyde,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,clyde,clydebank,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,dumbarton,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,dundee,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,falkirk,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,kilmarnock,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,greenock-morton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,partick-thistle,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,queens-park,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,raith-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-29,clyde,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,clyde,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clyde,third-lanark,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,airdrieonians,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,albion-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,ayr-united,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-01-14,clydebank,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,clydebank,clyde,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,dumbarton,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,dundee,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,kilmarnock,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,greenock-morton,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,partick-thistle,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,queens-park,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,raith-rovers,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-08-20,clydebank,rangers,1,7,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,clydebank,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,clydebank,third-lanark,0,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,aberdeen,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,albion-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,ayr-united,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-09-24,dumbarton,celtic,0,5,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,dumbarton,clyde,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,clydebank,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,dundee,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,hamilton-academical,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,kilmarnock,5,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,greenock-morton,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,motherwell,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,partick-thistle,1,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,queens-park,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,raith-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-08,dumbarton,rangers,0,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,dumbarton,st-mirren,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dumbarton,third-lanark,3,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,airdrieonians,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,albion-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,ayr-united,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-10-08,dundee,celtic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,dundee,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,clydebank,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,dumbarton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,falkirk,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,hamilton-academical,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,heart-of-midlothian,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,hibernian,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,kilmarnock,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,greenock-morton,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,motherwell,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,partick-thistle,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,queens-park,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,raith-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-11-05,dundee,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,dundee,st-mirren,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,dundee,third-lanark,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,airdrieonians,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,albion-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,ayr-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-03-18,falkirk,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,falkirk,clyde,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,clydebank,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,dumbarton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,hamilton-academical,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,heart-of-midlothian,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,hibernian,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,kilmarnock,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,greenock-morton,7,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,motherwell,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,partick-thistle,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,queens-park,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,raith-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-12-03,falkirk,rangers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,falkirk,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,falkirk,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,aberdeen,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,albion-rovers,5,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,ayr-united,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-12-31,hamilton-academical,celtic,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,hamilton-academical,clyde,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,clydebank,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,dundee,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,heart-of-midlothian,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,hibernian,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,kilmarnock,7,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,greenock-morton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,motherwell,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,partick-thistle,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,queens-park,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,raith-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-01-21,hamilton-academical,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,hamilton-academical,st-mirren,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hamilton-academical,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,airdrieonians,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,albion-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,ayr-united,6,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-03-25,heart-of-midlothian,celtic,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,heart-of-midlothian,clyde,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,clydebank,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,dumbarton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,dundee,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,falkirk,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,hamilton-academical,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,hibernian,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,kilmarnock,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,greenock-morton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,motherwell,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,partick-thistle,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,queens-park,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,raith-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-09-19,heart-of-midlothian,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,heart-of-midlothian,st-mirren,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,heart-of-midlothian,third-lanark,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,aberdeen,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,airdrieonians,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,albion-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,ayr-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-09-19,hibernian,celtic,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,hibernian,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,clydebank,6,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,dumbarton,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,dundee,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,kilmarnock,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,greenock-morton,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,motherwell,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,partick-thistle,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,queens-park,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,raith-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-12-24,hibernian,rangers,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,hibernian,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,hibernian,third-lanark,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,aberdeen,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,airdrieonians,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,ayr-united,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-11-12,kilmarnock,celtic,4,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,kilmarnock,clyde,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,clydebank,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,dundee,5,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,falkirk,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,hamilton-academical,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,heart-of-midlothian,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,greenock-morton,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,motherwell,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,queens-park,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,raith-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-24,kilmarnock,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,kilmarnock,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,kilmarnock,third-lanark,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,airdrieonians,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,albion-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-29,greenock-morton,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,greenock-morton,clyde,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,clydebank,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,falkirk,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,hibernian,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,kilmarnock,5,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,motherwell,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,partick-thistle,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,queens-park,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,raith-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-11-19,greenock-morton,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,greenock-morton,st-mirren,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,greenock-morton,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,aberdeen,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,airdrieonians,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,albion-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,ayr-united,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-11-26,motherwell,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,motherwell,clyde,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,clydebank,5,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,dumbarton,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,falkirk,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,hamilton-academical,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,heart-of-midlothian,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,hibernian,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,kilmarnock,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,greenock-morton,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,partick-thistle,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,queens-park,5,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,raith-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-02-04,motherwell,rangers,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,motherwell,st-mirren,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,motherwell,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,aberdeen,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,airdrieonians,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,albion-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,ayr-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-02-04,partick-thistle,celtic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,partick-thistle,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,clydebank,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,dumbarton,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,dundee,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,greenock-morton,3,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,motherwell,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,queens-park,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,raith-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-02-18,partick-thistle,rangers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,partick-thistle,st-mirren,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,partick-thistle,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,aberdeen,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,airdrieonians,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,albion-rovers,0,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,ayr-united,1,6,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-01,queens-park,celtic,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,queens-park,clyde,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,clydebank,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,dumbarton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,dundee,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,falkirk,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,hamilton-academical,1,5,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,heart-of-midlothian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,hibernian,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,kilmarnock,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,greenock-morton,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,partick-thistle,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,raith-rovers,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-10-29,queens-park,rangers,2,4,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,queens-park,st-mirren,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,queens-park,third-lanark,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,albion-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,ayr-united,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-08-27,raith-rovers,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,raith-rovers,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,clydebank,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,dundee,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,falkirk,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,hamilton-academical,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,heart-of-midlothian,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,hibernian,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,kilmarnock,4,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,greenock-morton,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,motherwell,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,partick-thistle,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,queens-park,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-04-03,raith-rovers,rangers,0,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,raith-rovers,st-mirren,2,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,raith-rovers,third-lanark,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-09-24,rangers,aberdeen,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-04-22,rangers,airdrieonians,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-08-23,rangers,albion-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-04-01,rangers,ayr-united,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-10-22,rangers,celtic,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+1921-09-26,rangers,clyde,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-02-21,rangers,clydebank,6,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-11-12,rangers,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-12-26,rangers,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-02-28,rangers,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-11-26,rangers,hamilton-academical,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-10-08,rangers,heart-of-midlothian,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-03-28,rangers,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-09-10,rangers,kilmarnock,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-03-04,rangers,greenock-morton,3,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-08-27,rangers,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-01-03,rangers,partick-thistle,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-04-17,rangers,queens-park,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1922-01-14,rangers,raith-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-12-31,rangers,st-mirren,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+1921-12-10,rangers,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,st-mirren,aberdeen,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,airdrieonians,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,albion-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,ayr-united,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-02-14,st-mirren,celtic,0,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,st-mirren,clyde,6,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,clydebank,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,dumbarton,4,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,dundee,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,falkirk,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,hamilton-academical,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,hibernian,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,kilmarnock,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,greenock-morton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,motherwell,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,queens-park,5,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,st-mirren,raith-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-09-03,st-mirren,rangers,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,st-mirren,third-lanark,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,aberdeen,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,airdrieonians,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,albion-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,ayr-united,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1922-03-04,third-lanark,celtic,0,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Celtic_F.C._season
+,third-lanark,clyde,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,clydebank,4,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,dumbarton,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,falkirk,1,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,hamilton-academical,2,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,heart-of-midlothian,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,hibernian,2,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,kilmarnock,2,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,greenock-morton,3,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,motherwell,4,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,partick-thistle,1,2,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,queens-park,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+,third-lanark,raith-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One
+1921-08-16,third-lanark,rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One date:https://en.wikipedia.org/wiki/1921%E2%80%9322_Rangers_F.C._season
+,third-lanark,st-mirren,0,1,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Scottish_Division_One

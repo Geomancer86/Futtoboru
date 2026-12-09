@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1916-17,1,real-club-espana-mexico-city,10,6,3,1,17,10,15,"champions; RSSSF history table prints GF-GA as ""17-10""; printed ""Espanola FC""",SRC:https://www.rsssf.org/tablesm/mexhist.html
+1916-17,2,cf-pachuca,10,6,2,2,16,8,14,,SRC:https://www.rsssf.org/tablesm/mexhist.html
+1916-17,3,germania-fv-mexico-city,10,5,0,5,11,10,10,,SRC:https://www.rsssf.org/tablesm/mexhist.html
+1916-17,4,club-mexico-city-1910,10,4,1,5,12,12,9,,SRC:https://www.rsssf.org/tablesm/mexhist.html
+1916-17,5,deportivo-espanol-mexico-city,10,3,1,6,10,13,7,,SRC:https://www.rsssf.org/tablesm/mexhist.html
+1916-17,6,espana-b-mexico-city,10,2,1,7,6,19,5,"printed ""Espanola B""",SRC:https://www.rsssf.org/tablesm/mexhist.html
+1916-17,7,junior-club-mexico-city,,,,,,,,withdrew over disagreements with the league; all its matches annulled,SRC:https://www.rsssf.org/tablesm/mexhist.html

@@ -19,6 +19,8 @@ public final class ViewTransform {
     double currX, currY, currZ;
     /** The tick of {@code curr*}; -1 before the first capture. */
     long tick = -1;
+    /** Position in {@link InterpolationPass} order (the entity index of a {@link ReplayBuffer} frame). */
+    int liveIndex;
 
     /** Interpolated position for this frame, metres. */
     public float x, y, z;

@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ballymena,cliftonville,2,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,derry-city,glentoran-ii,2,0,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,distillery,bangor-ni,1,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,glenavon,broadway-united,4,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,glentoran,ards,7,4,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,larne,linfield,2,4,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,newry-town,coleraine,1,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+R1,,portadown,belfast-celtic,2,4,,,"https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup; printed 'Belfast Celti' (name cut off), read as Belfast Celtic"
+QF,,bangor-ni,ballymena,2,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+QF,,belfast-celtic,linfield,2,3,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+QF,,derry-city,glenavon,5,0,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+QF,,glentoran,coleraine,6,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+QFr,,ballymena,bangor-ni,2,0,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+SF,,ballymena,derry-city,2,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+SF,,linfield,glentoran,5,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup
+F,1931-03-28,linfield,ballymena,3,0,20000,"The Oval, Belfast","https://en.wikipedia.org/wiki/1930%E2%80%9331_Irish_Cup; page: Hewitt 65, Houston 80, McCracken 83 for Linfield; referee H.E. Hull"

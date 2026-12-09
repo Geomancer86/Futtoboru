@@ -1,0 +1,181 @@
+[
+  {
+    "id": "history-league-table-1922-23-first",
+    "kind": "other",
+    "date": "1923",
+    "clubs": [
+      "liverpool",
+      "sunderland",
+      "huddersfield-town",
+      "newcastle-united",
+      "everton",
+      "aston-villa",
+      "west-bromwich-albion",
+      "ardwick",
+      "cardiff-city",
+      "sheffield-united",
+      "royal-arsenal",
+      "tottenham-hotspur",
+      "bolton-wanderers",
+      "blackburn-rovers",
+      "burnley",
+      "preston-north-end",
+      "small-heath",
+      "middlesbrough",
+      "chelsea",
+      "nottingham-forest",
+      "stoke",
+      "oldham-athletic"
+    ],
+    "summary": "Final 1922-23 First Division table (position, club, points): 1 liverpool 60; 2 sunderland 54; 3 huddersfield-town 53; 4 newcastle-united 48; 5 everton 47; 6 aston-villa 46; 7 west-bromwich-albion 45; 8 ardwick 45; 9 cardiff-city 43; 10 sheffield-united 42; 11 royal-arsenal 42; 12 tottenham-hotspur 41; 13 bolton-wanderers 40; 14 blackburn-rovers 40; 15 burnley 38; 16 preston-north-end 37; 17 small-heath 37; 18 middlesbrough 36; 19 chelsea 36; 20 nottingham-forest 34; 21 stoke 30; 22 oldham-athletic 30.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1922-23_first.csv."
+  },
+  {
+    "id": "history-league-table-1922-23-second",
+    "kind": "other",
+    "date": "1923",
+    "clubs": [
+      "notts-county",
+      "west-ham-united",
+      "leicester-fosse",
+      "newton-heath",
+      "blackpool",
+      "bury",
+      "leeds-united",
+      "sheffield-wednesday",
+      "barnsley",
+      "fulham",
+      "southampton",
+      "hull-city",
+      "south-shields",
+      "derby-county",
+      "bradford-city",
+      "crystal-palace",
+      "burslem-port-vale",
+      "coventry-city",
+      "clapton-orient",
+      "stockport-county",
+      "rotherham-county",
+      "wolverhampton-wanderers"
+    ],
+    "summary": "Final 1922-23 Second Division table (position, club, points): 1 notts-county 53; 2 west-ham-united 51; 3 leicester-fosse 51; 4 newton-heath 48; 5 blackpool 47; 6 bury 47; 7 leeds-united 47; 8 sheffield-wednesday 46; 9 barnsley 45; 10 fulham 44; 11 southampton 42; 12 hull-city 42; 13 south-shields 40; 14 derby-county 39; 15 bradford-city 37; 16 crystal-palace 37; 17 burslem-port-vale 37; 18 coventry-city 37; 19 clapton-orient 36; 20 stockport-county 36; 21 rotherham-county 35; 22 wolverhampton-wanderers 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1922-23_second.csv."
+  },
+  {
+    "id": "history-league-table-1922-23-third-north",
+    "kind": "other",
+    "date": "1923",
+    "clubs": [
+      "nelson",
+      "bradford-park-avenue",
+      "walsall",
+      "chesterfield-fc",
+      "wigan-borough",
+      "crewe-alexandra",
+      "halifax-town",
+      "accrington-stanley",
+      "darlington",
+      "wrexham",
+      "stalybridge-celtic",
+      "rochdale",
+      "lincoln-city",
+      "grimsby-town",
+      "hartlepools-united",
+      "tranmere-rovers",
+      "southport-central",
+      "barrow",
+      "ashington",
+      "durham-city"
+    ],
+    "summary": "Final 1922-23 Third Division North table (position, club, points): 1 nelson 51; 2 bradford-park-avenue 47; 3 walsall 46; 4 chesterfield-fc 45; 5 wigan-borough 44; 6 crewe-alexandra 43; 7 halifax-town 41; 8 accrington-stanley 41; 9 darlington 40; 10 wrexham 38; 11 stalybridge-celtic 36; 12 rochdale 36; 13 lincoln-city 36; 14 grimsby-town 33; 15 hartlepools-united 32; 16 tranmere-rovers 32; 17 southport-central 31; 18 barrow 30; 19 ashington 30; 20 durham-city 28.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1922-23_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1922-23-third-south",
+    "kind": "other",
+    "date": "1923",
+    "clubs": [
+      "bristol-city",
+      "plymouth-argyle",
+      "swansea-town",
+      "brighton-and-hove-albion",
+      "luton-town",
+      "millwall-athletic",
+      "portsmouth",
+      "northampton-town",
+      "swindon-town",
+      "watford",
+      "queens-park-rangers",
+      "charlton-athletic",
+      "bristol-rovers",
+      "brentford",
+      "southend-united",
+      "new-brompton",
+      "merthyr-town",
+      "norwich-city",
+      "reading",
+      "exeter-city",
+      "aberdare-athletic",
+      "newport-county"
+    ],
+    "summary": "Final 1922-23 Third Division South table (position, club, points): 1 bristol-city 59; 2 plymouth-argyle 53; 3 swansea-town 53; 4 brighton-and-hove-albion 51; 5 luton-town 49; 6 millwall-athletic 46; 7 portsmouth 46; 8 northampton-town 45; 9 swindon-town 45; 10 watford 44; 11 queens-park-rangers 42; 12 charlton-athletic 42; 13 bristol-rovers 42; 14 brentford 38; 15 southend-united 37; 16 new-brompton 37; 17 merthyr-town 36; 18 norwich-city 36; 19 reading 34; 20 exeter-city 33; 21 aberdare-athletic 29; 22 newport-county 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1922-23_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1922-23",
+    "date": "1923-04-28",
+    "clubs": [
+      "bolton-wanderers",
+      "west-ham-united"
+    ],
+    "summary": "1922-23 FA Cup final: Bolton Wanderers 2-0 West Ham United, Wembley Stadium, London, Sat 28 April 1923 (126,047 official); Jack 2 minutes, Jack Smith 53 minutes; referee D. H. Asson. Semi-finals Sat 24 March 1923: Bolton Wanderers 1-0 Sheffield United at Old Trafford, Manchester; West Ham United 5-2 Derby County at Stamford Bridge, London.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1922-23.csv."
+  },
+  {
+    "id": "history-promotion-relegation-1923",
+    "kind": "other",
+    "date": "1923",
+    "clubs": [
+      "stoke",
+      "oldham-athletic",
+      "notts-county",
+      "west-ham-united",
+      "rotherham-county",
+      "wolverhampton-wanderers",
+      "nelson",
+      "bristol-city",
+      "ashington",
+      "durham-city",
+      "exeter-city",
+      "newport-county",
+      "stalybridge-celtic"
+    ],
+    "summary": "End of 1922-23 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Stoke, Oldham Athletic); Second Division champions Notts County and second West Ham United promoted, 21st and 22nd Rotherham County and Wolverhampton Wanderers relegated; Third Division North champions Nelson and Third Division South champions Bristol City promoted; the bottom two of the North (Ashington, Durham City) and of the South (Exeter City, Newport County) in re-election places; Stalybridge Celtic, 11th in the North, marked as resigned from the League (staged era event league-1923-stalybridge-celtic-resign).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the outcome of the re-elections and the meeting day are not in the sources read (year only)."
+  }
+]

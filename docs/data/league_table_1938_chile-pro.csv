@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1938,1,magallanes,12,7,2,3,41,28,16,champions,SRC:https://www.rsssf.org/tablesc/chile38.html
+1938,2,audax-italiano,12,7,1,4,32,23,15,,SRC:https://www.rsssf.org/tablesc/chile38.html
+1938,3,colo-colo,12,7,0,5,57,39,14,,SRC:https://www.rsssf.org/tablesc/chile38.html
+1938,4,union-espanola,12,6,1,5,25,24,13,,SRC:https://www.rsssf.org/tablesc/chile38.html
+1938,5,santiago-morning,12,5,2,5,33,44,12,,SRC:https://www.rsssf.org/tablesc/chile38.html
+1938,6,badminton-santiago,12,4,0,8,45,53,8,,SRC:https://www.rsssf.org/tablesc/chile38.html
+1938,7,universidad-de-chile,12,2,2,8,17,39,6,,SRC:https://www.rsssf.org/tablesc/chile38.html

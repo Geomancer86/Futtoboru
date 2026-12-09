@@ -24,6 +24,15 @@ public final class KitParams {
         return new KitParams();
     }
 
+    /** The kit of an era (F-05): boot mass (g to kg), wet gain, shin pad share. */
+    public static KitParams fromEra(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era) {
+        KitParams k = new KitParams();
+        k.bootMassDryKg = era.getDouble("kit.bootMassG") / 1000.0;
+        k.bootWetGain = era.getDouble("kit.bootWetGain");
+        k.shinPadShare = era.getDouble("kit.shinPadShare");
+        return k.validate();
+    }
+
     public KitParams validate() {
         if (!(bootMassDryKg > 0 && bootWetGain >= 0 && bootSoakTauMin > 0 && studs != null && shinPadShare >= 0
                 && shinPadShare <= 1 && shinPadMassKg >= 0)) {

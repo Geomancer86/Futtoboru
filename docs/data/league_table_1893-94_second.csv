@@ -1,0 +1,16 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1893-94,1,liverpool,28,22,6,0,77,18,50,champions; test match v Newton Heath won 2-0: elected to First Division,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,2,small-heath,28,21,0,7,103,44,42,test match v Darwen won 3-1: elected to First Division,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,3,notts-county,28,18,3,7,70,31,39,test match v Preston North End lost 0-4: stayed down,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,4,newcastle-united,28,15,6,7,66,39,36,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,5,grimsby-town,28,15,2,11,71,58,32,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,6,burton-swifts,28,14,3,11,79,61,31,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,7,burslem-port-vale,28,13,4,11,66,64,30,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,8,lincoln-city,28,11,6,11,59,58,28,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,9,royal-arsenal,28,12,4,12,52,55,28,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,10,walsall,28,10,3,15,51,61,23,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,11,middlesbrough-ironopolis,28,8,4,16,37,72,20,dissolved at end of season,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,12,crewe-alexandra,28,6,7,15,42,73,19,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,13,ardwick,28,8,2,18,47,71,18,,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,14,rotherham-town,28,6,3,19,44,91,15,re-elected,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League
+1893-94,15,northwich-victoria,28,3,3,22,30,98,9,resigned from the League,SRC:https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League

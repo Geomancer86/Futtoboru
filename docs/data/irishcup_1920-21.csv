@@ -1,0 +1,15 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,bohemians,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+R1,,distillery,forth-river,0,1,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+R1,,glentoran,belfast-united,2,1,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+R1,,linfield,cliftonville,2,0,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+R1,,queens-island,brantwood,1,2,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup; Glenavon and St James's Gate drew byes
+R1r,,shelbourne,bohemians,0,1,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup; page text bolds Bohemians as winner of the replay but its quarter-finals list Shelbourne (raw wikitext re-read): kept as printed
+QF,,glenavon,linfield,1,0,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+QF,,glentoran,forth-river,2,1,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+QF,,shelbourne,st-jamess-gate,0,0,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup; Brantwood drew a bye
+QFr,,st-jamess-gate,shelbourne,1,2,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+SF,,glentoran,brantwood,4,3,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+SF,,glenavon,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup
+SFr,1921-03-17,shelbourne,glenavon,,,,,"https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup; replay ordered for Belfast on this day; not played, Shelbourne refused and Glenavon advanced (event press-1921-shelbourne-refuse-belfast-replay); the replay is not in the page's results table"
+F,1921-03-26,glentoran,glenavon,2,0,,"Windsor Park, Belfast","https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_Cup; page: scorers Crooks and Snape, referee J. Sanderson; no attendance printed"

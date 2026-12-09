@@ -1,0 +1,1121 @@
+{
+  "_comment": "RES-ARG-GROUNDS-A2: Primera B grounds 1965-72 + dated match crowds at Primera A grounds. es/en Wikipedia via WebFetch, one request per step, no Wikidata, no curl. A crowd is a lower bound (\"at least N, v X, date\"). capacity stays null: no whole-ground figure with a 1965-72 year was printed anywhere read. verified = both reads agree; one read = second read not done. Ground ids of new rows are proposed slugs (club id + \"-ground\").",
+  "rows": [
+    {
+      "ground": "argentinos-juniors-ground",
+      "club": "argentinos-juniors",
+      "name_1965": "Estadio Asociación Atlética Argentinos Juniors (1940-1983, es infobox)",
+      "name_1965_verified": "verified (2 reads)",
+      "period_name": "La Paternal (popular)",
+      "barrio": "Villa General Mitre (popularly La Paternal), Gavilán 2151",
+      "capacity": null,
+      "capacity_dated_outside_window": [
+        {
+          "value": 22063,
+          "year": 2023,
+          "note": "current stadium, not used"
+        },
+        {
+          "value": 10000,
+          "years": "1925-1937",
+          "note": "earlier ground on Ferrocarril del Pacifico land, not the 1940 stadium"
+        }
+      ],
+      "record_attendance": null,
+      "record": null,
+      "opened": "1940-04-27",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1939,
+          "what": "ground rented at Medanos (now Juan Agustin Garcia) and Boyacá; construction began"
+        },
+        {
+          "year": 1996,
+          "what": "the plank stadium (estadio de tablones) demolished, cement stadium begun at once (after window)"
+        }
+      ],
+      "shared": [
+        {
+          "club": "Ferro Carril Oeste (Argentinos as tenant)",
+          "years": "home matches moved to Ferro from 1983 (after window)"
+        }
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Diego_Armando_Maradona_(Argentina)"
+      ],
+      "conflicts": [],
+      "note": "es page \"Estadio Diego Armando Maradona (Argentina)\" read twice (the plain title Estadio_Diego_Armando_Maradona is a disambiguation). Opened 27 Apr 1940 v Barracas Central 2-1. 1981 stopped being used for first division, 1983 moved to Ferro (page text). No 1960s-70s capacity, stands, floodlights, record or surface printed; unsearched elsewhere.",
+      "verified": "verified",
+      "verified_fields": {
+        "opening 1940-04-27 and 2-1": "verified",
+        "former name 1940-1983": "verified",
+        "barrio": "verified"
+      },
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "deportivo-moron-ground",
+      "club": "deportivo-moron",
+      "name_1965": "Estadio Francisco Urbano (1956-2013)",
+      "name_1965_verified": "verified (2 reads)",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1956-04-21",
+      "terraces_seats": "3 stands: two popular and one platea (es Francisco Urbano)",
+      "floodlights_from": {
+        "value": "1968-12-30",
+        "what": "torres de iluminacion artificial inaugurated"
+      },
+      "surface": null,
+      "works": [
+        {
+          "year": 1956,
+          "what": "first wooden stand, capacity 1,500 (1956-57)"
+        },
+        {
+          "year": 1958,
+          "what": "second stand section on Humberto Primo street, capacity raised to 5,000"
+        },
+        {
+          "year": 1961,
+          "what": "cement stands for 10,000 inaugurated 9 Jul 1961 in a friendly v Atlanta (first official match 22 Jul 1961)"
+        },
+        {
+          "year": 1964,
+          "what": "popular cement stand behind the goal facing the railway inaugurated 16 May 1964"
+        },
+        {
+          "year": 1967,
+          "what": "first Olympic pool in the west"
+        },
+        {
+          "year": 1969,
+          "what": "cement stand on Almirante Brown street completed 21 May 1969"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Francisco_Urbano",
+        "https://es.wikipedia.org/wiki/Estadio_Nuevo_Francisco_Urbano"
+      ],
+      "conflicts": [
+        {
+          "what": "infobox \"19.000 espectadores\" has no year; not used"
+        }
+      ],
+      "note": "Old ground Almirante Brown y La Roche, address Almirante Brown 1211, used 1956-2013 (last match 26 May 2013, demolished 14 Sep 2013). The 2013 Nuevo Francisco Urbano (opened 26 Jul 2013, ~32,000) is outside the window. Opening 21 Apr 1956 vs \"se inauguro el Estadio Francisco Urbano\" 9 Jul 1961 (with cement stands): both printed, kept. Lights and cement-stand dates read twice.",
+      "verified": "verified",
+      "verified_fields": {
+        "lights 1968-12-30": "verified",
+        "1961 10,000": "verified",
+        "1964/1969 stands": "verified"
+      },
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": [
+        {
+          "value": 10000,
+          "year": 1961,
+          "quote": "tribunas de cemento con capacidad para 10 000 personas",
+          "meaning": "capacity of the cement stands at the 1961 inauguration (anchor, not a whole-ground figure)",
+          "verified": "verified (2 reads)"
+        },
+        {
+          "value": 5000,
+          "year": 1958,
+          "quote": "aumentaria la capacidad a 5.000 simpatizantes",
+          "verified": "one read"
+        }
+      ]
+    },
+    {
+      "ground": "los-andes-ground",
+      "club": "los-andes",
+      "name_1965": "Estadio Eduardo Gallardon (name in 1960s-70s not printed)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1940-09-28",
+      "terraces_seats": "cement terrace of 16 steps, later 16 more added in the centre (undated)",
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Los_Andes"
+      ],
+      "conflicts": [],
+      "note": "es club article, first 100,000 chars only. Address Avenida Santa Fe 159, Lomas de Zamora. Construction began 1940, infobox opened 28 Sep 1940. Infobox capacity 35,000 has no year: unused. No lights date, record or surface printed. Page does not name an \"Estadio Eva Peron\".",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "all-boys-ground",
+      "club": "all-boys",
+      "name_1965": "Estadio All Boys (1963-1982, es infobox; renamed Islas Malvinas after 1982)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Monte Castro (address Mercedes 1951), popularly Floresta",
+      "capacity": null,
+      "capacity_dated_outside_window": [
+        {
+          "value": 21247,
+          "year": 2007,
+          "note": "after 2007 works, after window"
+        },
+        {
+          "value": 12000,
+          "years": "late 1980s",
+          "note": "about, after window"
+        }
+      ],
+      "record_attendance": null,
+      "record": null,
+      "opened": "1963-09-28",
+      "terraces_seats": "two lateral stands at opening (later additions after window)",
+      "floodlights_from": null,
+      "surface": "Grass (current, 102 x 66 m)",
+      "works": [
+        {
+          "year": 2006,
+          "what": "wooden stand on Chivilcoy dismantled (after window)"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Islas_Malvinas"
+      ],
+      "conflicts": [],
+      "note": "Opened with a win over Deportivo Riestra. Page says a new lighting system was installed 2008 allowing night matches; no earlier lights date printed, so floodlights_from stays null (never inferred). Infobox 21,000 undated, unused. Page itself inconsistent on Tribuna Miranda dates (2001 vs mid-2004).",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "arsenal-sarandi-ground",
+      "club": "arsenal-sarandi",
+      "name_1965": "Estadio del Arsenal Futbol Club (1954-2004, es infobox)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Sarandi, Avellaneda partido (Grondona 3660)",
+      "capacity": null,
+      "capacity_dated_outside_window": [
+        {
+          "value": 18500,
+          "year": null,
+          "note": "current, undated, unused"
+        }
+      ],
+      "record_attendance": null,
+      "record": null,
+      "opened": "1964-08-22",
+      "terraces_seats": "first stadium: a 70 m stand of 15 steps bought from Banfield, capacity 5,900 (undated)",
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1962,
+          "what": "construction began 11 Oct 1962"
+        },
+        {
+          "year": 2004,
+          "what": "new Julio H. Grondona stadium opened 7 Aug 2004 (after window)"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Julio_Humberto_Grondona"
+      ],
+      "conflicts": [
+        {
+          "what": "former-name range 1954-2004 vs first stadium inaugurated 22 Aug 1964: both printed"
+        }
+      ],
+      "note": "es page one read. First stadium capacity 5,900 has no year (unused as capacity). No lights, record or surface for the 1960s-70s printed (current grass only).",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "temperley-ground",
+      "club": "temperley",
+      "name_1965": "Estadio Alfredo Beranger (name in 1960s-70s not printed)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Turdera, Lomas de Zamora partido (Av. 9 de Julio 360)",
+      "capacity": null,
+      "capacity_dated_outside_window": [
+        {
+          "value": 18000,
+          "year": 2026,
+          "note": "current"
+        }
+      ],
+      "record_attendance": null,
+      "record": null,
+      "opened": "1924-04-13",
+      "terraces_seats": null,
+      "floodlights_from": {
+        "value": "2005",
+        "what": "obra de iluminacion 2005, first official night match 2005/06; no earlier lights date printed (not inferred)"
+      },
+      "surface": "Grass (current, 102 x 68 m)",
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estadio_Alfredo_Beranger"
+      ],
+      "conflicts": [
+        {
+          "what": "infobox 26,500 vs text 18,000 (2026): both after window, unused"
+        }
+      ],
+      "note": "es page one read. 2012 wooden platea replaced with 2,000 plastic seats (after window).",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "talleres-remedios-de-escalada-ground",
+      "club": "talleres-remedios-de-escalada",
+      "name_1965": "Estadio Pablo Comelli (name date not printed)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Remedios de Escalada, Lanus partido",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1926 (infobox, year only)",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
+      ],
+      "conflicts": [],
+      "note": "es club article, first 100,000 chars only. 18,000 capacity undated, unused. Page says there is an artificial lighting system but gives no date. Pitch 96.8 x 68 m, sprinkler irrigation (current).",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "sportivo-dock-sud-ground",
+      "club": "sportivo-dock-sud",
+      "name_1965": "Estadio de los Inmigrantes",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Dock Sud, Avellaneda (Debenedetti y Ingeniero Huergo, Av. Agustin Debenedetti 2055)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1926-12-12",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_Dock_Sud"
+      ],
+      "conflicts": [
+        {
+          "what": "capacity 6,500 (lead/infobox) vs 9,500 (stadium section), both undated, unused"
+        }
+      ],
+      "note": "es club article one read. Reinforced-concrete stand 20 Jun 2009 and cement platea 20 Oct 2014 (after window). No lights, record or surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "el-porvenir-ground",
+      "club": "el-porvenir",
+      "name_1965": "Estadio Gildo Francisco Ghersinich (old ground used until 1968)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Gerli, Lanus partido",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1942-04-04",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1943,
+          "what": "enlarged to host 10,000 spectators"
+        },
+        {
+          "year": 1968,
+          "what": "old ground \"was used until 1968\""
+        },
+        {
+          "year": 1971,
+          "what": "current stadium inaugurated 24 Apr 1971 (first match v Defensores de Almagro 1-1)"
+        }
+      ],
+      "shared": [
+        {
+          "club": "San Telmo played here during its 2006-2011 closure (after window)"
+        }
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Club_El_Porvenir"
+      ],
+      "conflicts": [
+        {
+          "what": "es article Club_At%C3%A9tico_El_Porvenir returned 404 (dead, not retried); a WebSearch snippet named the ground Gildo Francisco Ghersinich, confirmed by the en page read"
+        }
+      ],
+      "note": "en Club El Porvenir one read. Infobox 14,000 undated, unused. Which ground El Porvenir used 1969-70 is not printed; after 24 Apr 1971 the new stadium.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": [
+        {
+          "value": 10000,
+          "year": 1943,
+          "quote": "enlarged in 1943 to host 10,000 spectators",
+          "verified": "one read",
+          "meaning": "of the 1942 ground, before window"
+        }
+      ]
+    },
+    {
+      "ground": "excursionistas-ground",
+      "club": "excursionistas",
+      "name_1965": "Estadio de Excursionistas (no official name; \"El Coliseo del Bajo Belgrano\", \"Pampa y Minones\")",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Bajo Belgrano, Belgrano (La Pampa 1376)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1912-04-14",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Excursionistas"
+      ],
+      "conflicts": [
+        {
+          "what": "capacity 6,218 (infobox) vs \"unos 8.000\" (text), undated, unused"
+        }
+      ],
+      "note": "es club article, first 100,000 chars only. \"Reinauguracion\" 23 Apr 2015 (after window). No lights, record, surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "defensores-de-belgrano-ground",
+      "club": "defensores-de-belgrano",
+      "name_1965": "Estadio Juan Pasquale (\"el nido del Dragon\")",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Nunez (Comodoro Rivadavia 1450 esq. Av. del Libertador)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1910-05-25",
+      "terraces_seats": "west end Marquitos Zucker 4,500 (15 steps), visitors Rodolfo Cesar Chiti 3,500 (12 steps), plateas 1,000 (all undated)",
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Defensores_de_Belgrano"
+      ],
+      "conflicts": [
+        {
+          "what": "capacity 10,000 (infobox) vs 9,000 (text), undated, unused"
+        }
+      ],
+      "note": "es club article one read, first 100,000 chars. Pitch 98 x 68 m. No lights, works, record, surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "deportivo-espanol-ground",
+      "club": "deportivo-espanol",
+      "name_1965": "ground 1965-72 NOT identified; the Estadio Espana / Nueva Espana (Parque Avellaneda) opened 11 Feb 1981",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": [
+        {
+          "value": 18000,
+          "year": 1981,
+          "note": "at the 1981 opening, after window"
+        }
+      ],
+      "record_attendance": null,
+      "record": null,
+      "opened": "1981-02-11 (after window)",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Espa%C3%B1ol_(Buenos_Aires)"
+      ],
+      "conflicts": [],
+      "note": "es club article, first 100,000 chars only: no pre-1981 ground named. Floodlights 1996 (after window). Searched; 1965-72 home ground left open.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "san-telmo-ground",
+      "club": "san-telmo",
+      "name_1965": "Estadio Dr. Osvaldo Baletto",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Dock Sud, Avellaneda (General Rivas 512 / Vieytes y Las Heras)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1929 (16 Nov per infobox, 24 Nov 1929 per text; opening v Alvear 3-3)",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1957,
+          "what": "wooden end stands for 15,000 built 1957-58"
+        },
+        {
+          "year": 1963,
+          "what": "old main platea (Alberto Iaccarino) with press booths inaugurated"
+        },
+        {
+          "year": 1996,
+          "what": "platea rebuilt in concrete (after window)"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_San_Telmo"
+      ],
+      "conflicts": [
+        {
+          "what": "opening 16 Nov vs 24 Nov 1929 on the same page"
+        },
+        {
+          "what": "land bought 1926; the page dates the move to Isla Maciel to 1926 in one section and 1929 in another"
+        }
+      ],
+      "note": "es club article one read, first 100,000 chars. Ground closed 11 Feb 2006 to 15 Oct 2011 (after window). No lights, record or surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": [
+        {
+          "value": 15000,
+          "year": "1957-58",
+          "quote": "tribunas cabeceras de madera ... para 15000 personas",
+          "meaning": "end stands built for 15,000, paraphrased from the extraction; the \"up to 15,000\" capacity is undated",
+          "verified": "one read"
+        }
+      ]
+    },
+    {
+      "ground": "sarmiento-junin-ground",
+      "club": "sarmiento-junin",
+      "name_1965": "Estadio Eva Peron",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": [
+        {
+          "value": 17556,
+          "year": 2016,
+          "note": "to 2016, a figure for the long period before; \"hasta 2016\" is not a window year"
+        }
+      ],
+      "record_attendance": null,
+      "record": null,
+      "opened": "1951-07-09",
+      "terraces_seats": "palcos, platea cubierta, platea descubierta, tribunas populares (current)",
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Sarmiento_(Jun%C3%ADn)"
+      ],
+      "conflicts": [
+        {
+          "what": "es Estadio_Eva_Peron_(Junin) title returned 404 (dead, not retried); data from the club article"
+        }
+      ],
+      "note": "Address Necochea 25, east Junin. A 22,000 crowd \"only equalled in the deciding promotion match of 1980\" (match not dated or located on the page). No lights, surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "villa-dalmine-ground",
+      "club": "villa-dalmine",
+      "name_1965": "El Coliseo de Mitre y Puccini (infobox)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Barrio Dalmine, Campana (Av. Mitre 1751)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1961 (infobox, year only)",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Villa_D%C3%A1lmine"
+      ],
+      "conflicts": [],
+      "note": "es club article first 100,000 chars. 11,000 capacity undated, unused. No lights, record, surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "central-cordoba-rosario-ground",
+      "club": "central-cordoba-rosario",
+      "name_1965": "Gabino Sosa (the name since 7 Nov 1969)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Tablada, Rosario (Juan Manuel de Rosas y Virasoro)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1907 (infobox); remodelacion 1959",
+      "terraces_seats": "tablones in the oldest section (Galvez / Juan Manuel de Rosas side)",
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1959,
+          "what": "remodelacion (infobox, no detail)"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Central_C%C3%B3rdoba_(Rosario)"
+      ],
+      "conflicts": [],
+      "note": "es club article first 100,000 chars. Infobox capacity 17,025 undated, unused. Named Estadio Gabino Sosa since 7 Nov 1969 per the history section. No lights, record, surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "argentino-de-quilmes-ground",
+      "club": "argentino-de-quilmes",
+      "name_1965": "Doctor Isidoro Iriarte (\"Barranca Quilmena\"; named so from 2025)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1906 (text); main platea inaugurated 10 Apr 1927",
+      "terraces_seats": "first all-material covered stand in Argentina (1927), zinc roof; seats from the old Racing Club ground",
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1927,
+          "what": "platea principal of cement with zinc roof inaugurated 10 Apr 1927"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Argentino_de_Quilmes"
+      ],
+      "conflicts": [],
+      "note": "es club article first 100,000 chars. Capacity 5,000 undated, unused. Address Cevallos 548, Alsina y Cevallos. Lights are mentioned only for the Microestadio (separate venue).",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "comunicaciones-ground",
+      "club": "comunicaciones",
+      "name_1965": "Estadio Alfredo Ramos",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": "Agronomia, Buenos Aires (Av. San Martin 5125)",
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "1962-09-29",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Comunicaciones"
+      ],
+      "conflicts": [],
+      "note": "es club article first 100,000 chars. Capacity 3,500 undated, unused. No lights, record, surface printed.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "deportivo-italiano-ground",
+      "club": "deportivo-italiano",
+      "name_1965": "no own stadium 1965-72 printed (club = Sportivo Italiano, officially \"Deportivo Italiano\" from 7 Jul 1978)",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": "Estadio Republica de Italia 2005-10-10 (after window)",
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [
+        {
+          "year": 1968,
+          "what": "club bought almost 3 ha in Bella Vista (1968); Parque Almirante Brown concession revoked by decree 1968"
+        }
+      ],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Sportivo_Italiano"
+      ],
+      "conflicts": [
+        {
+          "what": "identity: roster \"Deportivo Italiano\" is matched to the Sportivo Italiano page only by the 1978 name; a first fetch of es Club_Deportivo_Italiano returned the Uruguayan club and is discarded"
+        }
+      ],
+      "note": "Page names no home ground for the window (rented stadia). Found via one WebSearch to locate the club page.",
+      "verified": "one read",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "river-plate-buenos-aires-ground",
+      "club": "river-plate-buenos-aires",
+      "name_1965": "crowds only, see RES-ARG-GROUNDS-A for the ground facts",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": null,
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1965"
+      ],
+      "conflicts": [],
+      "note": "Crowds-only row added by RES-ARG-GROUNDS-A2 (ground facts live in RES-ARG-GROUNDS-A). Each crowd read twice. Other Argentine matches of these tournaments print no figure on the pages read.",
+      "verified": "verified",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 45000,
+          "date": "1965-03-24",
+          "match": "Independiente 2-0 Boca Juniors (Libertadores 1965 semifinal), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 45 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 50000,
+          "date": "1965-03-28",
+          "match": "Boca Juniors 1-0 Independiente (Libertadores 1965 semifinal), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 50 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 80000,
+          "date": "1965-03-31",
+          "match": "Penarol 2-1 Santos (Libertadores 1965 semifinal playoff), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 80 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 60000,
+          "date": "1965-04-05",
+          "match": "Independiente 0-0 Boca Juniors (Libertadores 1965 semifinal playoff), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 60 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 99739,
+          "date": "1966-05-18",
+          "match": "River Plate 3-2 Penarol (Libertadores 1966 final, 2nd leg), Estadio Monumental",
+          "quote": "Asistencia: 99 739 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1966",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 50000,
+          "date": "1968-04-27",
+          "match": "Racing Club 1-1 Estudiantes (Libertadores 1968 semifinal playoff, aet), Estadio Monumental (neutral venue)",
+          "quote": "Asistencia: 50 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 48000,
+          "date": "1970-05-07",
+          "match": "River Plate 0-1 Estudiantes (Libertadores 1970 semifinal), Estadio Monumental",
+          "quote": "Asistencia: 48 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1970",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        }
+      ],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "club-atletico-independiente-ground",
+      "club": "club-atletico-independiente",
+      "name_1965": "crowds only, see RES-ARG-GROUNDS-A for the ground facts",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": null,
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1964"
+      ],
+      "conflicts": [],
+      "note": "Crowds-only row added by RES-ARG-GROUNDS-A2 (ground facts live in RES-ARG-GROUNDS-A). Each crowd read twice. Other Argentine matches of these tournaments print no figure on the pages read.",
+      "verified": "verified",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 60000,
+          "date": "1964-07-22",
+          "match": "Independiente 2-1 Santos (Libertadores 1964 semifinal), La Doble Visera (before window)",
+          "quote": "Asistencia: 60 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 80000,
+          "date": "1964-08-12",
+          "match": "Independiente 1-0 Nacional (Libertadores 1964 final, 2nd leg), La Doble Visera (before window)",
+          "quote": "Asistencia: 80 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1964",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 45000,
+          "date": "1965-04-09",
+          "match": "Independiente 1-0 Penarol (Libertadores 1965 final, 1st leg), La Doble Visera",
+          "quote": "Asistencia: 45 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1965",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 55000,
+          "date": "1972-05-24",
+          "match": "Independiente 2-1 Universitario (Libertadores 1972 final, 2nd leg), La Doble Visera",
+          "quote": "Asistencia: 55 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1972",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 60000,
+          "date": "1972-09-06",
+          "match": "Independiente v Ajax (Intercontinental 1972, 1st leg), La Doble Visera",
+          "quote": "\"Estadio La Doble Visera, Avellaneda - 60 000 espectadores\"",
+          "source": "https://es.wikipedia.org/wiki/Copa_Intercontinental_1972",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        }
+      ],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "racing-club-avellaneda-ground",
+      "club": "racing-club-avellaneda",
+      "name_1965": "crowds only, see RES-ARG-GROUNDS-A for the ground facts",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": null,
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1968"
+      ],
+      "conflicts": [],
+      "note": "Crowds-only row added by RES-ARG-GROUNDS-A2 (ground facts live in RES-ARG-GROUNDS-A). Each crowd read twice. Other Argentine matches of these tournaments print no figure on the pages read.",
+      "verified": "verified",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 45000,
+          "date": "1968-04-18",
+          "match": "Racing Club 2-0 Estudiantes (Libertadores 1968 semifinal), El Cilindro",
+          "quote": "Asistencia: 45 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 120000,
+          "date": "1967-11-01",
+          "match": "Racing Club 2-1 Celtic (Intercontinental 1967, 2nd leg), El Cilindro",
+          "quote": "Asistencia: 120 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Intercontinental_1967",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 5000,
+          "date": "1970-05-14",
+          "match": "Penarol 2-2 Universidad de Chile (Libertadores 1970 semifinal playoff, aet), El Cilindro (neutral venue)",
+          "quote": "Asistencia: 5 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1970",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        }
+      ],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "estudiantes-la-plata-ground",
+      "club": "estudiantes-la-plata",
+      "name_1965": "crowds only, see RES-ARG-GROUNDS-A for the ground facts",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": null,
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Libertadores_1968"
+      ],
+      "conflicts": [],
+      "note": "Crowds-only row added by RES-ARG-GROUNDS-A2 (ground facts live in RES-ARG-GROUNDS-A). Each crowd read twice. Other Argentine matches of these tournaments print no figure on the pages read.",
+      "verified": "verified",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 45000,
+          "date": "1968-04-24",
+          "match": "Estudiantes 3-0 Racing Club (Libertadores 1968 semifinal), Estadio Jorge Luis Hirschi (1 y 57)",
+          "quote": "Asistencia: 45 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 35000,
+          "date": "1968-05-02",
+          "match": "Estudiantes 2-1 Palmeiras (Libertadores 1968 final, 1st leg), Hirschi",
+          "quote": "Asistencia: 35 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1968",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 40000,
+          "date": "1970-05-15",
+          "match": "Estudiantes 3-1 River Plate (Libertadores 1970 semifinal), Hirschi",
+          "quote": "Asistencia: 40 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1970",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 40000,
+          "date": "1970-05-21",
+          "match": "Estudiantes 1-0 Penarol (Libertadores 1970 final, 1st leg), Hirschi",
+          "quote": "Asistencia: 40 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1970",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 30000,
+          "date": "1971-05-26",
+          "match": "Estudiantes 1-0 Nacional (Libertadores 1971 final, 1st leg), Hirschi",
+          "quote": "Asistencia: 30 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Libertadores_1971",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        }
+      ],
+      "capacity_anchors": []
+    },
+    {
+      "ground": "boca-juniors-ground",
+      "club": "boca-juniors",
+      "name_1965": "crowds only, see RES-ARG-GROUNDS-A for the ground facts",
+      "name_1965_verified": "one read",
+      "period_name": null,
+      "barrio": null,
+      "capacity": null,
+      "capacity_dated_outside_window": null,
+      "record_attendance": null,
+      "record": null,
+      "opened": null,
+      "terraces_seats": null,
+      "floodlights_from": null,
+      "surface": null,
+      "works": [],
+      "shared": [],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Intercontinental_1968"
+      ],
+      "conflicts": [],
+      "note": "Crowds-only row added by RES-ARG-GROUNDS-A2 (ground facts live in RES-ARG-GROUNDS-A). Each crowd read twice. Other Argentine matches of these tournaments print no figure on the pages read.",
+      "verified": "verified",
+      "verified_fields": {},
+      "second_read": "not done unless stated in verified_fields",
+      "crowds_1965_72": [
+        {
+          "crowd": 65134,
+          "date": "1968-09-25",
+          "match": "Estudiantes 1-0 Manchester United (Intercontinental 1968, 1st leg), La Bombonera",
+          "quote": "Asistencia: 65 134 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Intercontinental_1968",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 45000,
+          "date": "1969-10-22",
+          "match": "Estudiantes 2-1 Milan (Intercontinental 1969, 2nd leg), La Bombonera (year from the page title; the date line prints \"22 de octubre\")",
+          "quote": "Asistencia: 45 000 espectadores",
+          "source": "https://es.wikipedia.org/wiki/Copa_Intercontinental_1969",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        },
+        {
+          "crowd": 50500,
+          "date": "1970-08-25",
+          "match": "Estudiantes 2-2 Feyenoord (Intercontinental 1970, 1st leg), La Bombonera",
+          "quote": "\"Estadio La Bombonera, Buenos Aires - 50 500 espectadores\"",
+          "source": "https://es.wikipedia.org/wiki/Copa_Intercontinental_1970",
+          "verified": "verified (2 reads)",
+          "meaning": "lower bound: at least this many, v the match, on that date"
+        }
+      ],
+      "capacity_anchors": []
+    }
+  ]
+}

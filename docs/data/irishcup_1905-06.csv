@@ -1,0 +1,13 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,linfield,2,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+R1,,bohemians,royal-irish-regiment,1,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+R1,,cork-celtic-1905,shelbourne,1,3,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+R1,,freebooters,cameron-highlanders,2,4,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+R1,,glentoran,distillery,2,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+R1r,,royal-irish-regiment,bohemians,2,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup;the page prints this replay as a Royal Irish Regiment win (bold) but then lists Bohemians in the quarter-finals on a bye and Royal Irish Regiment nowhere; kept as printed
+QF,,belfast-celtic,cameron-highlanders,3,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+QF,,cliftonville,st-columbs-hall-celtic,0,1,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+QF,,glentoran,shelbourne,0,2,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+SF,,belfast-celtic,bohemians,2,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+SF,,shelbourne,st-columbs-hall-celtic,3,0,,,https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup
+F,1906-04-28,shelbourne,belfast-celtic,2,0,8000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1905%E2%80%9306_Irish_Cup;season page prints no attendance, 8,000 from the staged final event; scorer James Owens 2 (one penalty) not copied"

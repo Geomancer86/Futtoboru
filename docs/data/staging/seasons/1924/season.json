@@ -1,0 +1,497 @@
+{
+  "id": "1924",
+  "name": "1924 Season",
+  "description": "Staged pack for the 1924 season (calendar-year season): the Uruguayan Primera Division of the AUF and the dissident FUF league (rules and reference; start state stays 1888-89).",
+  "start": "1924-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesu/uruhist.html",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1924"
+  ],
+  "countries": [
+    "uruguay",
+    "brazil",
+    "argentina",
+    "chile",
+    "paraguay",
+    "bolivia",
+    "venezuela",
+    "ecuador"
+  ],
+  "editions": [
+    {
+      "id": "uruguayan-primera-division-1924",
+      "competition": "uruguayan-primera-division",
+      "name": "1924 Uruguayan Primera Division",
+      "participants": [
+        "nacional-uruguay",
+        "bella-vista-montevideo",
+        "rampla-juniors-montevideo",
+        "centro-atletico-fenix",
+        "racing-club-montevideo",
+        "montevideo-wanderers-uruguay",
+        "uruguay-onward-montevideo",
+        "belgrano-montevideo",
+        "lito-montevideo",
+        "liverpool-montevideo",
+        "universal-montevideo",
+        "charley-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1924"
+      ],
+      "notes": "Twelve clubs, 22 rounds (132 matches, 267 goals); Nacional champions, no promotion or relegation (RSSSF). Penarol and Central were not in this league (they played the FUF). No results rows: no page read prints this league's matches."
+    },
+    {
+      "id": "uruguayan-fuf-primera-division-1924",
+      "competition": "uruguayan-fuf-primera-division",
+      "name": "1924 Uruguayan FUF Primera Division",
+      "participants": [
+        "curcc",
+        "atletico-wanderers-montevideo",
+        "atletico-lito-montevideo",
+        "olimpia-montevideo",
+        "defensor-montevideo",
+        "rosarino-central-montevideo",
+        "sud-america-montevideo",
+        "central-football-club-montevideo",
+        "misiones-football-club-montevideo",
+        "penarol-del-plata-montevideo",
+        "solferino-montevideo",
+        "uruguayo-montevideo",
+        "las-piedras-futbol-club",
+        "colon-montevideo",
+        "roberto-chery-montevideo",
+        "atletico-charley-montevideo",
+        "roland-moor-montevideo"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesu/uruhist.html",
+        "https://1891.uy/campeonatos/1/1924/partidos"
+      ],
+      "notes": "Dissident FUF league: 17 clubs, 32 matches each; Penarol champions (RSSSF). Rows staged: the 33 Penarol rows (1891.uy): 32 counted (26-5-1, GF 82, GA 13) and one void row without goals (4 May 1924 v Uruguayo, annulled, replayed 7 Jun 1925). Printed table 25-6-1, 80-14. The season ran into 1925 (last match 7 Jun 1925); RSSSF lists no 1925 championship at all. The RSSSF GA column sums to 638 against 648 GF (the page prints 648 goals): printed as is."
+    },
+    {
+      "id": "campeonato-carioca-1924",
+      "competition": "campeonato-carioca",
+      "name": "1924 Campeonato Carioca (LMDT Serie A)",
+      "participants": [
+        "vasco-da-gama",
+        "villa-isabel-rio",
+        "palmeiras-rio",
+        "river-rio",
+        "carioca-rio",
+        "andarahy-rio",
+        "mackenzie-rio",
+        "mangueira-rio"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+      ],
+      "notes": "LMDT Serie A only: 8 clubs, 14 matches each, 56 rows; Vasco won all 14 and the LMDT final phase (the two rounds are in the _playoff file). One walkover (Carioca-Villa Isabel, 2 Nov) is a row without goals. Series B and C of the LMDT are not staged. Rival league: campeonato-carioca-amea. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-carioca-amea-1924",
+      "competition": "campeonato-carioca-amea",
+      "name": "1924 Campeonato Carioca (AMEA)",
+      "participants": [
+        "sport-club-brasil-rio",
+        "america-football-club-rio",
+        "bangu-athletic-club",
+        "fluminense-football-club",
+        "botafogo-football-club",
+        "sao-cristovao-rio",
+        "helenico-rio",
+        "clube-de-regatas-do-flamengo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablesr/rj1924.htm"
+      ],
+      "notes": "AMEA league: 8 clubs, 14 matches each, 56 rows; Fluminense champions (the 12 Oct Fluminense 7-0 SC Brasil match is both the title match on the page and a league row, entered once). Table equals the rows for every club. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "campeonato-paulista-apea-1924",
+      "competition": "campeonato-paulista-apea",
+      "name": "1924 Campeonato Paulista (APEA)",
+      "participants": [
+        "sport-club-corinthians-paulista",
+        "portuguesa-sao-paulo",
+        "germania-sao-paulo",
+        "internacional-sao-paulo",
+        "club-athletico-ypiranga-sao-paulo",
+        "athletica-das-palmeiras-sao-paulo",
+        "associacao-atletica-sao-bento-sao-paulo",
+        "bras-sao-paulo",
+        "esporte-clube-sirio",
+        "santos-futebol-clube",
+        "clube-athletico-paulistano",
+        "palestra-italia-sao-paulo"
+      ],
+      "sources": [
+        "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+      ],
+      "notes": "First round of 11 clubs, then a second round of 8; Palestra Italia abandoned on 3 May (two void rows); Corinthians champions. The three-way tie-break for the 7th and 8th places (12, 19, 26 Oct) is in the _playoff file. Two walkovers (printed 0 x WO, marker on Portuguesa) are rows without goals. Competition assumed APEA as in 1917-1920; the page lists no other league. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-aam-primera-division-1924",
+      "competition": "argentine-aam-primera-division",
+      "name": "1924 Argentine Asociacion Amateurs Primera Division",
+      "participants": [
+        "san-lorenzo-de-almagro",
+        "gimnasia-y-esgrima-la-plata",
+        "club-atletico-independiente",
+        "platense",
+        "river-plate-buenos-aires",
+        "racing-club-avellaneda",
+        "club-atletico-tigre",
+        "sportivo-buenos-aires",
+        "club-atletico-san-isidro",
+        "estudiantes-la-plata",
+        "club-atletico-defensores-de-belgrano",
+        "banfield-athletic-club",
+        "club-atletico-atlanta",
+        "sportivo-palermo-buenos-aires",
+        "barracas-central",
+        "club-atletico-lanus",
+        "velez-sarsfield",
+        "hispano-argentino",
+        "estudiantil-porteno",
+        "club-atletico-liberal-argentino",
+        "argentino-del-sud",
+        "quilmes-cricket-club",
+        "ferro-carril-oeste",
+        "estudiantes-buenos-aires"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg24.html"
+      ],
+      "notes": "The Asociacion Amateurs de Football Primera Division 1924 (RSSSF arg24.html): 24 clubs, 23 matches each, San Lorenzo champions with 39 points. Argentino del Sud had 2 points deducted (printed). Positions 21-23 (Argentino del Sud, Quilmes, Ferro Carril Oeste) played a relegation play-off in January-February 1925; the association then changed the rules and Quilmes and Estudiantes BA stayed up (RSSSF). Sportivo Almagro is mapped to hispano-argentino (as R-832, the 1923 Hispano Argentino); Estudiantes BA to estudiantes-buenos-aires. Awards, forfeits and matches suspended and decided on points are rows without goals (the printed table counts the goals of two of them); matches suspended and continued are a row without goals plus the later row. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "argentine-primera-division-1924",
+      "competition": "argentine-primera-division",
+      "name": "1924 Argentine Primera Division (Copa Campeonato)",
+      "participants": [
+        "boca-juniors",
+        "club-atletico-temperley",
+        "sportivo-dock-sud",
+        "all-boys",
+        "club-el-porvenir",
+        "sportivo-barracas",
+        "club-atletico-huracan",
+        "nueva-chicago",
+        "boca-alumni",
+        "club-san-fernando",
+        "argentino-de-banfield",
+        "argentinos-juniors",
+        "platense-ii-buenos-aires",
+        "sportivo-del-norte",
+        "palermo-buenos-aires",
+        "sportsman-buenos-aires",
+        "argentino-de-quilmes",
+        "club-atletico-alvear",
+        "porteno-athletic-club",
+        "club-progresista",
+        "club-atletico-del-plata",
+        "sportivo-villa-urquiza"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg24.html"
+      ],
+      "notes": "The AAF Copa Campeonato 1924 (RSSSF arg24.html): 22 clubs, 226 matches played or awarded (RSSSF numbers 27 rounds, with unequal numbers of matches), Boca Juniors champions with 37 points; five matches were never disputed (All Boys-Boca Juniors, Alvear-Huracan, Huracan-Porteno, Progresista-Boca Juniors, Huracan-Sportsman: no rows). Argentinos Juniors withdrew (one award), Platense II withdrew (one award), one match suspended and decided on points. Sportsman is a new club record; Platense (BA, printed 'Platense II' in the table) is mapped to platense-ii-buenos-aires. Points 2 a win, 1 a draw. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03)."
+    },
+    {
+      "id": "paraguayan-primera-division-1924",
+      "competition": "paraguayan-primera-division",
+      "name": "1924 Paraguayan Liga (Copa El Diario)",
+      "participants": [
+        "nacional-asuncion",
+        "libertad-asuncion",
+        "olimpia-asuncion",
+        "river-plate-asuncion",
+        "guarani-asuncion",
+        "sol-de-america-asuncion",
+        "presidente-hayes-asuncion",
+        "cerro-porteno",
+        "atlantida-sport-club-asuncion",
+        "general-caballero-asuncion",
+        "sastre-sport-asuncion"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesp/parahist.html"
+      ],
+      "notes": "Eleven clubs, single round of 10 each (110 points). RSSSF prints Nacional P10 W9 D0 L1 26-8 18 and its 10 rows (equal; one bye on 7 Sep); bracketed figures of the Nacional club website differ for eight clubs: exception. Nacional champions. General Caballero and Sastre Sport relegated. Tables read through the fetch tool's summariser (RSSSF refuses verbatim quotes); the 1917 and 1918 tables were cross-checked on es Wikipedia."
+    },
+    {
+      "id": "football-association-of-chile-championship-1924",
+      "competition": "football-association-of-chile-championship",
+      "name": "1924 Football Association of Chile (Valparaiso) league",
+      "participants": [
+        "la-cruz-valparaiso"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+      ],
+      "notes": "Champion only, no CSV: La Cruz FC (RSSSF Liga de Valparaiso 1898-1935, read through the fetch summariser; no table or results printed). es Wikipedia La Cruz Football Club lists this title."
+    },
+    {
+      "id": "santiago-football-association-league-1924",
+      "competition": "santiago-football-association-league",
+      "name": "1924 Asociacion de Football de Santiago",
+      "participants": [
+        "jorge-v-santiago",
+        "brigada-central-santiago",
+        "union-espanola"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago"
+      ],
+      "notes": "Champion only (no CSV): Copa Republica Jorge V (runner-up Brigada Central); Copa Chile Union Deportiva Espanola (runner-up Santiago). No season page on es Wikipedia; list of champions of the Asociacion de Football de Santiago only."
+    },
+    {
+      "id": "la-paz-football-association-championship-1924",
+      "competition": "la-paz-football-association-championship",
+      "name": "1924 La Paz Football Association Championship",
+      "participants": [
+        "the-strongest",
+        "universitario-de-la-paz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesb/boldeptchamp.html",
+        "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+      ],
+      "notes": "Champion and runner-up only (RSSSF list of champions and es Wikipedia \"Competiciones oficiales del fútbol paceño\" agree); no table, matches, dates or participant list printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "venezuelan-primera-division-1924",
+      "competition": "venezuelan-primera-division",
+      "name": "1924 Venezuelan Primera División (amateur)",
+      "participants": [
+        "centro-atletico-sport-club-caracas",
+        "atletico-vargas-litoral"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1924_(Venezuela)"
+      ],
+      "notes": "4th edition; Centro Atlético from Caracas, Atlético Vargas from the Litoral (Maiquetía). Third-division clubs named (Loyola, Venzóleo, Nueva Esparta, Campeador, Liceo San José) and La Salle (youth) are not staged as participants. No table, results or dates. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    },
+    {
+      "id": "guayaquil-amateur-championship-1924",
+      "competition": "guayaquil-amateur-championship",
+      "name": "1924 Campeonato Amateur de Guayaquil",
+      "participants": [
+        "racing-club-guayaquil",
+        "sporting-packard-guayaquil"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+      ],
+      "notes": "Third and fourth \"Sin datos\". Only the placings of the es Wikipedia results table are printed (no references, no per-season page, no matches or tables). Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-04",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1924/partidos",
+          "notes": "First printed match 1924-05-04 (Penarol round 1). Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Only the FUF league has printed dates (Penarol rows); the AUF league prints none.  Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://1891.uy/campeonatos/1/1924/partidos",
+          "notes": "Last printed match within the year 1924-12-28. Dates are printed for the Penarol matches only (1891.uy club database), so these are that club's first and last dates, not the league's. Only the FUF league has printed dates (Penarol rows); the AUF league prints none.  Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://1891.uy/campeonatos/1/1924/partidos",
+          "https://www.rsssf.org/tablesu/uruhist.html"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "brazil",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-20",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+          "notes": "First match printed 1924-04-20 (earliest of the editions). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+          "notes": "Last match printed 1924-12-28 within the year (latest of the editions; some matches fall in the next January or later). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+          "http://www.rsssfbrasil.com/tablessz/sp1924.htm"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted). Rio and Sao Paulo leagues ran in parallel; the bounds cover all of them."
+    },
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-06",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg24.html",
+          "notes": "First matches printed 1924-04-06 (Asociacion Amateurs; the AAF Copa Campeonato starts 1924-04-13). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-28",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg24.html",
+          "notes": "Last league match printed within the calendar year 1924-12-28 (AAF); one AAF match is printed 1925-01-04 and the Amateurs relegation play-off runs 1925-01-11 to 1925-02-15 (RSSSF). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg24.html"
+        ],
+        "notes": "Matches on Sundays, with a few midweek dates printed (AAF round 6 on Thursday 29 May); no no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
+    },
+    {
+      "country": "chile",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-28",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "09-30",
+          "weekday": "saturday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "notes": "Not printed in the pages read; placeholder bounds copied from the 1915 Chilean entry (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+          "https://www.rsssf.org/tablesc/chilevalparaiso.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
+    },
+    {
+      "country": "paraguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "06-22",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Earliest printed row/date 22.06 of 1924 (RSSSF, no year); the true opening is not printed; weekday is the calendar day, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesp/parahist.html",
+          "notes": "Not printed in the sources read; placeholder bound (D30), weekday not printed. The calendar-year season has no later bound."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesp/parahist.html"
+        ],
+        "notes": "Dates of most matches not printed in the sources read."
+      },
+      "notes": "Calendar-year season: label 1924, every month in the start year (inverted)."
+    },
+    {
+      "country": "bolivia",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://www.rsssf.org/tablesb/boldeptchamp.html",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesb/boldeptchamp.html"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "venezuela",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "01-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1924_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1924_(Venezuela)",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1924_(Venezuela)"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    },
+    {
+      "country": "ecuador",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-01",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "sunday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil",
+          "notes": "Not printed in the source; placeholder bound (D30), weekday not printed."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+        ],
+        "notes": "No match date is printed; the bounds are the period printed by the source where marked unverified, else placeholders."
+      },
+      "notes": "Calendar-year season: label = start year, every month in the start year (inverted)."
+    }
+  ]
+}

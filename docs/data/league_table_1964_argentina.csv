@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1964,1,boca-juniors,30,17,10,3,35,15,44,champions,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,2,club-atletico-independiente,30,15,8,7,44,26,38,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,3,river-plate-buenos-aires,30,13,11,6,42,30,37,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,4,san-lorenzo-de-almagro,30,12,12,6,46,31,36,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,5,club-atletico-atlanta,30,12,11,7,46,42,35,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,6,banfield-athletic-club,30,11,10,9,34,32,32,level on points with Racing; ahead on head-to-head (Art. 133.c),SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,7,racing-club-avellaneda,30,12,8,10,45,37,32,level on points with Banfield; head-to-head (Art. 133.c),SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,8,velez-sarsfield,30,12,7,11,43,36,31,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,9,club-atletico-huracan,30,10,9,11,38,36,29,level on points with Ferro Carril Oeste; ahead on head-to-head (Art. 133.c),SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,10,ferro-carril-oeste,30,9,11,10,33,33,29,level on points with Huracan; head-to-head (Art. 133.c),SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,11,rosario-central,30,7,14,9,37,38,28,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,12,chacarita-juniors,30,9,9,12,32,48,27,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,13,gimnasia-y-esgrima-la-plata,30,6,13,11,27,36,25,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,14,estudiantes-la-plata,30,6,12,12,36,47,24,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,15,argentinos-juniors,30,4,9,17,26,45,17,,SRC:https://www.rsssf.org/tablesa/arg64.html
+1964,16,newells-old-boys,30,1,14,15,19,51,16,,SRC:https://www.rsssf.org/tablesa/arg64.html

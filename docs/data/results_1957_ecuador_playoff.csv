@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,valdez-sporting-club,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957;cuadrangular fecha 1; no date printed
+,emelec,everest-guayaquil,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957;cuadrangular fecha 1; no date printed
+,everest-guayaquil,barcelona-sc,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957;cuadrangular fecha 2; no date printed
+,emelec,valdez-sporting-club,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957;cuadrangular fecha 2; no date printed
+,barcelona-sc,emelec,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957;cuadrangular fecha 3; no date printed
+,everest-guayaquil,valdez-sporting-club,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1957;cuadrangular fecha 3; no date printed

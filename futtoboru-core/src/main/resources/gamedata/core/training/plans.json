@@ -1,0 +1,18 @@
+[
+  {
+    "id": "era-1880s",
+    "from": 1880,
+    "until": 1914,
+    "monday": "rest",
+    "tuesday": "walking",
+    "wednesday": "sprints",
+    "thursday": "ball-practice",
+    "friday": "skipping",
+    "saturday": "rest",
+    "intensity": "normal",
+    "cupWeek": true,
+    "confidence": "estimate",
+    "sources": ["https://spartacus-educational.com/Fcoaching.htm", "https://bluecorrespondent.co.uk/1888-89/august1888.html"],
+    "notes": "G-09: the week an AI club's trainer sets (and the player's club's until he sets his own), Monday to Saturday (Sunday is always rest; no session on a match day). Walks, sprints, skipping and little ball work as in RECRUITMENT_1888-1900.md 6.6; rest after Saturday's match. The weekday order is an estimate. cupWeek: the club may take a special week away before a cup tie (Villa 1887, Liverpool 1899)."
+  }
+]

@@ -1,0 +1,594 @@
+{
+  "_comment": "R-426: club officials of the 1888-93 Football League clubs as printed by pages fetched in this lane. namePrinted = the form printed; from/until only where printed. Surname-only and initial-only mentions are NOT here: see RESEARCH.md.",
+  "confidence": "unverified",
+  "officials": [
+    {
+      "id": "john-houlding-1833-everton-president-undated",
+      "club": "everton",
+      "seasons": [
+        "1889-90"
+      ],
+      "role": "president",
+      "person": "john-houlding-1833",
+      "namePrinted": "Mr. J. Houlding",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://www.bluecorrespondent.co.uk/1889-90/may1890.html"
+      ],
+      "notes": "Liverpool Mercury 3 May 1890: 'the unavoidable absence of the president, Mr. J. Houlding'. Tom Haworth acted as chairman at the same dinner (an evening, not an office)."
+    },
+    {
+      "id": "john-houlding-1833-everton-president-1891-05-15",
+      "club": "everton",
+      "seasons": [
+        "1890-91"
+      ],
+      "role": "president",
+      "person": "john-houlding-1833",
+      "namePrinted": "Mr. John Houlding",
+      "from": "1891-05-15",
+      "until": "1891-05-15",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.bluecorrespondent.co.uk/1890-91/may1891.html"
+      ],
+      "notes": "Chaired the AGM of 15 May 1891 and was re-elected president (Liverpool Football Echo 16 May 1891)."
+    },
+    {
+      "id": "john-houlding-1833-everton-chairman-c.1884",
+      "club": "everton",
+      "seasons": [
+        "1888-89",
+        "1889-90",
+        "1890-91",
+        "1891-92"
+      ],
+      "role": "chairman",
+      "person": "john-houlding-1833",
+      "namePrinted": "Houlding",
+      "from": "c.1884",
+      "until": "1892-01",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.toffeeweb.com/club/business/chairmen/",
+        "https://en.wikipedia.org/wiki/George_Mahon_(Everton_F.C._chairman)"
+      ],
+      "notes": "toffeeweb 'c 1884 - Jan 1892'; the Wikipedia chairmen list prints 'Houlding (1884-92)'."
+    },
+    {
+      "id": "william-jackson-1850-everton-chairman-1892-01",
+      "club": "everton",
+      "seasons": [
+        "1891-92"
+      ],
+      "role": "chairman",
+      "person": "william-jackson-1850",
+      "namePrinted": "William Jackson",
+      "from": "1892-01",
+      "until": "1892-05",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.toffeeweb.com/club/business/chairmen/"
+      ],
+      "notes": "Shared the chairmanship of club meetings with George Mahon (toffeeweb); Wikipedia prints 'Jackson (1892)'."
+    },
+    {
+      "id": "george-mahon-1853-everton-chairman-1892-05",
+      "club": "everton",
+      "seasons": [
+        "1892-93"
+      ],
+      "role": "chairman",
+      "person": "george-mahon-1853",
+      "namePrinted": "George Mahon",
+      "from": "1892-05",
+      "until": "1895-06",
+      "confidence": "unverified",
+      "sources": [
+        "https://www.toffeeweb.com/club/business/chairmen/",
+        "https://en.wikipedia.org/wiki/George_Mahon_(Everton_F.C._chairman)"
+      ],
+      "notes": "Infobox '1892-1895, ?-1908'. Elected to the committee in 1889 (Founding Fathers page); the Wikipedia Everton page calls him the club's first chairman: the two pages disagree with toffeeweb's list on who came first, kept as printed."
+    },
+    {
+      "id": "william-mcgregor-1846-aston-villa-president-undated",
+      "club": "aston-villa",
+      "seasons": [
+        "1887-88",
+        "1888-89"
+      ],
+      "role": "president",
+      "person": "william-mcgregor-1846",
+      "namePrinted": "William McGregor",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aston_Villa_F.C._in_the_1880s"
+      ],
+      "notes": "Described as Villa's President in the 1887-88 section; also a committee member who helped select the team. No dates printed."
+    },
+    {
+      "id": "frederick-william-rinder-1858-aston-villa-committee-undated",
+      "club": "aston-villa",
+      "seasons": [
+        "1888-89",
+        "1889-90",
+        "1890-91",
+        "1891-92"
+      ],
+      "role": "committee member",
+      "person": "frederick-william-rinder-1858",
+      "namePrinted": "Fred Rinder",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Aston_Villa_F.C._in_the_1880s"
+      ],
+      "notes": "Named as a committee member who selected the team; no dates printed (club member from 1881)."
+    },
+    {
+      "id": "frederick-william-rinder-1858-aston-villa-financial-1892",
+      "club": "aston-villa",
+      "seasons": [
+        "1892-93"
+      ],
+      "role": "financial secretary",
+      "person": "frederick-william-rinder-1858",
+      "namePrinted": "Frederick Rinder",
+      "from": "1892",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frederick_Rinder",
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Aston_Villa_F.C._season"
+      ],
+      "notes": "'the club's financial secretary in 1892'; in February 1893, after the Barwick Street meeting, all fourteen committee members resigned and a committee of five led by Rinder replaced them (no day printed)."
+    },
+    {
+      "id": "charles-clegg-1850-sheffield-united-president-1889-03-22",
+      "club": "sheffield-united",
+      "seasons": [
+        "1888-89",
+        "1889-90",
+        "1890-91",
+        "1891-92",
+        "1892-93"
+      ],
+      "role": "president and chairman",
+      "person": "charles-clegg-1850",
+      "namePrinted": "Sir Charles Clegg",
+      "from": "1889-03-22",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charles_Clegg_(footballer)"
+      ],
+      "notes": "Proposed the club as president of the Sheffield United Cricket Club; the club was formed 22 March 1889 at the Adelphi Hotel and he 'became its president and chairman'. The season infoboxes print Michael Ellison as chairman: two chairman claims, both kept."
+    },
+    {
+      "id": "michael-ellison-1850-sheffield-united-chairman-undated",
+      "club": "sheffield-united",
+      "seasons": [
+        "1889-90",
+        "1890-91",
+        "1892-93"
+      ],
+      "role": "chairman",
+      "person": "michael-ellison-1850",
+      "namePrinted": "Michael Ellison",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Sheffield_United_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Sheffield_United_F.C._season",
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Sheffield_United_F.C._season"
+      ],
+      "notes": "Season infoboxes only; the 1891-92 page was not read."
+    },
+    {
+      "id": "joseph-wostinholm-1836-sheffield-united-secretary-1889",
+      "club": "sheffield-united",
+      "seasons": [
+        "1889-90",
+        "1890-91",
+        "1891-92",
+        "1892-93"
+      ],
+      "role": "secretary",
+      "person": "joseph-wostinholm-1836",
+      "namePrinted": "Joseph Wostinholm",
+      "from": "1889",
+      "until": "1899",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joseph_Wostinholm",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Sheffield_United_F.C._season"
+      ],
+      "notes": "'club secretary of Sheffield United from its formation in 1889 until 1899'; handled transfers, contracts and fixtures (the club had no manager)."
+    },
+    {
+      "id": "charles-clegg-1850-sheffield-wednesday-chairman-undated",
+      "club": "sheffield-wednesday",
+      "seasons": [],
+      "role": "chairman",
+      "person": "charles-clegg-1850",
+      "namePrinted": "Sir Charles Clegg",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Charles_Clegg_(footballer)"
+      ],
+      "notes": "'Chairman in the mid-1880s' (no exact date); later also president."
+    },
+    {
+      "id": "john-holmes-1865-sheffield-wednesday-president-undated",
+      "club": "sheffield-wednesday",
+      "seasons": [
+        "1886-87"
+      ],
+      "role": "president",
+      "person": "john-holmes-1865",
+      "namePrinted": "John Holmes",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C."
+      ],
+      "notes": "'Wednesday's president at the time' of the 1886-87 professionalism dispute (club turned professional 22 April 1887); no start or end date printed."
+    },
+    {
+      "id": "william-clegg-1852-sheffield-wednesday-president-undated",
+      "club": "sheffield-wednesday",
+      "seasons": [],
+      "role": "president",
+      "person": "william-clegg-1852",
+      "namePrinted": "William Clegg",
+      "from": null,
+      "until": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/William_Clegg_(footballer)"
+      ],
+      "notes": "Page says he became president of Sheffield Wednesday, no dates; season range is NOT printed, the first season listed is only a placeholder for the era. Treat as undated."
+    },
+    {
+      "id": "henry-jackson-1865-west-bromwich-albion-chairman-undated",
+      "club": "west-bromwich-albion",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "chairman",
+      "person": "henry-jackson-1865",
+      "namePrinted": "Henry Jackson",
+      "from": null,
+      "until": "1888",
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season"
+      ],
+      "notes": "Infobox 'Henry Jackson/Edward W. Heelis', footnote: Heelis succeeded Jackson during 1888. Identity with the secretary-manager Henry Jackson (1892-94, staged as henry-jackson-1865) is not stated by any page: id reused on name + club + era, flagged."
+    },
+    {
+      "id": "edward-w-heelis-1850-west-bromwich-albion-chairman-1888",
+      "club": "west-bromwich-albion",
+      "seasons": [
+        "1888-89",
+        "1889-90",
+        "1890-91"
+      ],
+      "role": "chairman",
+      "person": "edward-w-heelis-1850",
+      "namePrinted": "Edward W. Heelis",
+      "from": "1888",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season"
+      ],
+      "notes": "Infobox 1889-90 'Edward W. Heelis' (cites Matthews 2005 p.267); 1890-91 prints 'Edward W. Heelis/Henry Jackson'."
+    },
+    {
+      "id": "henry-jackson-1865-west-bromwich-albion-chairman-undated-2",
+      "club": "west-bromwich-albion",
+      "seasons": [
+        "1890-91",
+        "1891-92"
+      ],
+      "role": "chairman",
+      "person": "henry-jackson-1865",
+      "namePrinted": "Henry Jackson",
+      "from": null,
+      "until": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_West_Bromwich_Albion_F.C._season",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season"
+      ],
+      "notes": "Printed second after Heelis in 1890-91 and first before Salter in 1891-92; the pages do not say who held it when. Same id caveat as above."
+    },
+    {
+      "id": "george-salter-1850-west-bromwich-albion-chairman-undated",
+      "club": "west-bromwich-albion",
+      "seasons": [
+        "1891-92",
+        "1892-93"
+      ],
+      "role": "chairman",
+      "person": "george-salter-1850",
+      "namePrinted": "George Salter",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_West_Bromwich_Albion_F.C._season",
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_West_Bromwich_Albion_F.C._season"
+      ],
+      "notes": "1891-92 infobox 'Henry Jackson/George Salter'; 1892-93 'George Salter'."
+    },
+    {
+      "id": "wyatt-granger-1850-burnley-chairman-undated",
+      "club": "burnley",
+      "seasons": [
+        "1888-89",
+        "1889-90",
+        "1890-91",
+        "1891-92"
+      ],
+      "role": "chairman",
+      "person": "wyatt-granger-1850",
+      "namePrinted": "Wyatt Granger",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Burnley_F.C._season",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Burnley_F.C._season"
+      ],
+      "notes": "Infoboxes ('B Wyatt Granger' in 1888-89). The 1892-93 page was not found."
+    },
+    {
+      "id": "walter-w-hart-1850-small-heath-chairman-1888",
+      "club": "small-heath",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "chairman",
+      "person": "walter-w-hart-1850",
+      "namePrinted": "Walter Hart",
+      "from": "1888",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Birmingham_City_F.C._(1875%E2%80%931965)"
+      ],
+      "notes": "Suggested the club become a limited company in 1888 and was its first chairman of the board; former honorary secretary; president of the Birmingham FA."
+    },
+    {
+      "id": "walter-w-hart-1850-small-heath-chairman-undated",
+      "club": "small-heath",
+      "seasons": [
+        "1890-91",
+        "1891-92",
+        "1892-93"
+      ],
+      "role": "chairman",
+      "person": "walter-w-hart-1850",
+      "namePrinted": "Walter W. Hart",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season",
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Small_Heath_F.C._season"
+      ],
+      "notes": "Infoboxes."
+    },
+    {
+      "id": "alfred-jones-1865-small-heath-honorary-1888",
+      "club": "small-heath",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "honorary secretary",
+      "person": "alfred-jones-1865",
+      "namePrinted": "Alfred Jones",
+      "from": "1888",
+      "until": "1892",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Birmingham_City_F.C._(1875%E2%80%931965)"
+      ],
+      "notes": "Honorary secretary at the 1888 incorporation; the directors appointed him the club's first paid secretary in 1892 (existing R-04 row covers the paid post)."
+    },
+    {
+      "id": "william-starling-1850-small-heath-director-1888",
+      "club": "small-heath",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "director (initial subscriber)",
+      "person": "william-starling-1850",
+      "namePrinted": "William Starling",
+      "from": "1888",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Birmingham_City_F.C._(1875%E2%80%931965)"
+      ],
+      "notes": "One of seven initial subscribers to the 1888 memorandum."
+    },
+    {
+      "id": "william-starling-1850-football-league-management-1892",
+      "club": "football-league",
+      "seasons": [
+        "1892-93"
+      ],
+      "role": "management committee member (Second Division representative)",
+      "person": "william-starling-1850",
+      "namePrinted": "William Starling",
+      "from": "1892",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Birmingham_City_F.C._(1875%E2%80%931965)"
+      ],
+      "notes": "Elected in 1892 as one of two Second Division representatives."
+    },
+    {
+      "id": "a-h-albut-1865-newton-heath-secretary-1892",
+      "club": "newton-heath",
+      "seasons": [
+        "1892-93"
+      ],
+      "role": "secretary",
+      "person": "a-h-albut-1865",
+      "namePrinted": "A. H. Albut",
+      "from": "1892",
+      "until": "1900-05-26",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A._H._Albut",
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Newton_Heath_F.C._season",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Newton_Heath_LYR_F.C._season"
+      ],
+      "notes": "Wikipedia: Alfred Hubert Albut, born 1849 Bromsgrove, died 1916, secretary 1892-1900 ('remained in the post until 26 May 1900'); the staged row says 1889 (CORRECTION proposed: from 1892, id alfred-hubert-albut-1849 would replace a-h-albut-1865). The 1891-92 season page prints him in the infobox too."
+    },
+    {
+      "id": "elijah-watkins-1850-royal-arsenal-secretary-undated",
+      "club": "royal-arsenal",
+      "seasons": [
+        "1888-89",
+        "1889-90",
+        "1890-91",
+        "1891-92",
+        "1892-93"
+      ],
+      "role": "secretary (duties)",
+      "person": "elijah-watkins-1850",
+      "namePrinted": "Elijah 'George' Watkins",
+      "from": null,
+      "until": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://blog.woolwicharsenal.co.uk/archives/703"
+      ],
+      "notes": "Blog: the club was informal, 'no chairman'; the most senior official carried out the duties of secretary; called Arsenal's first secretary. Dates not printed and the same blog says the story is contested."
+    },
+    {
+      "id": "john-wilkinson-humble-1862-royal-arsenal-director-1893",
+      "club": "royal-arsenal",
+      "seasons": [
+        "1892-93"
+      ],
+      "role": "director",
+      "person": "john-wilkinson-humble-1862",
+      "namePrinted": "Jack Humble",
+      "from": "1893",
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jack_Humble"
+      ],
+      "notes": "'By this time [1893] Humble had become a full director'; at the 1891 AGM he proposed turning professional (no office named); founding member 1886."
+    },
+    {
+      "id": "harry-radford-1851-nottingham-forest-secretary-1889-08",
+      "club": "nottingham-forest",
+      "seasons": [
+        "1889-90",
+        "1890-91",
+        "1891-92",
+        "1892-93"
+      ],
+      "role": "secretary",
+      "person": "harry-radford-1851",
+      "namePrinted": "Harry Radford",
+      "from": "1889-08",
+      "until": "1897",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Harry_Radford_(football_manager)"
+      ],
+      "notes": "'appointed as the club's secretary in August 1889'; the managers list prints 'Radford (1889-97)', the article body does not call him manager."
+    },
+    {
+      "id": "john-strawson-1865-lincoln-city-honorary-undated",
+      "club": "lincoln-city",
+      "seasons": [
+        "1892-93"
+      ],
+      "role": "honorary secretary",
+      "person": "john-strawson-1865",
+      "namePrinted": "Jack Strawson",
+      "from": null,
+      "until": null,
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1892%E2%80%9393_Lincoln_City_F.C._season"
+      ],
+      "notes": "Infobox 'Honorary Secretary: Jack Strawson' (existing R-04 row: secretary-manager from 1892-09). Jack taken as John (same id)."
+    },
+    {
+      "id": "james-allan-1857-sunderland-founder-1879",
+      "club": "sunderland",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "founder (organiser)",
+      "person": "james-allan-1857",
+      "namePrinted": "James Allan",
+      "from": "1879",
+      "until": "1888",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Sunderland_A.F.C."
+      ],
+      "notes": "'Originally organised in 1879 by James Allan'; 'Founder James Allan left Sunderland in 1888' (he founded Sunderland Albion 13 Mar 1888, same id as staged)."
+    },
+    {
+      "id": "enoch-hood-1850-burslem-port-vale-founder-undated",
+      "club": "burslem-port-vale",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "founder",
+      "person": "enoch-hood-1850",
+      "namePrinted": "Enoch Hood",
+      "from": null,
+      "until": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Port_Vale_F.C."
+      ],
+      "notes": "Described as the club's founder; captain of the first recorded line-up 9 Dec 1882; no dates of an office."
+    },
+    {
+      "id": "joey-law-1850-burslem-port-vale-trainer-1888",
+      "club": "burslem-port-vale",
+      "seasons": [
+        "1888-89"
+      ],
+      "role": "trainer",
+      "person": "joey-law-1850",
+      "namePrinted": "Joey Law",
+      "from": "1888",
+      "until": null,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/History_of_Port_Vale_F.C."
+      ],
+      "notes": "'first professional trainer' hired from West Bromwich Albion 'around 1888'."
+    }
+  ]
+}

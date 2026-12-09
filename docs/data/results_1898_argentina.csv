@@ -1,0 +1,43 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1898-05-01,belgrano-athletic-club,united-banks,2,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-08,belgrano-athletic-club,palermo-athletic-club,7,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-15,banfield-athletic-club,lomas-athletic,0,4,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-15,palermo-athletic-club,lanus-athletic-club,0,8,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Flores Athletic Club
+1898-05-19,banfield-athletic-club,palermo-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-19,lobos-athletic-club,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-19,lomas-athletic,united-banks,1,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-22,banfield-athletic-club,lobos-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-22,lomas-athletic,belgrano-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-25,belgrano-athletic-club,banfield-athletic-club,,,,SRC:https://www.rsssf.org/tablesa/arg1898.html;not played (RSSSF): walkover wp-lp to Belgrano Athletic; no score
+1898-05-25,lobos-athletic-club,palermo-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-25,lomas-athletic,lanus-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-05-29,palermo-athletic-club,lomas-athletic,0,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Flores Athletic Club
+1898-05-29,united-banks,lanus-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Barker Memorial School
+1898-06-05,lanus-athletic-club,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-09,lanus-athletic-club,banfield-athletic-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-09,lobos-athletic-club,lomas-athletic,1,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-12,banfield-athletic-club,united-banks,0,7,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-19,lomas-athletic,banfield-athletic-club,,,,SRC:https://www.rsssf.org/tablesa/arg1898.html;not played (RSSSF): walkover wp-lp to Lomas Athletic; no score
+1898-06-19,palermo-athletic-club,belgrano-athletic-club,1,8,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Belgrano Athletic Club
+1898-06-24,belgrano-athletic-club,lomas-athletic,0,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-24,lobos-athletic-club,lanus-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-24,palermo-athletic-club,united-banks,3,4,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Flores Athletic Club
+1898-06-26,lomas-athletic,palermo-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-06-26,united-banks,lobos-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Lomas Athletic Club
+1898-06-29,belgrano-athletic-club,lobos-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-07-03,banfield-athletic-club,lanus-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-07-03,united-banks,lomas-athletic,0,3,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Lomas Athletic Club
+,banfield-athletic-club,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1898.html;awarded to Belgrano Athletic (lp-wp), printed under ""[>Jul 3]"" with no date or score; date left blank"
+,lobos-athletic-club,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1898.html;awarded to Lobos Athletic (wp-lp), printed under ""[>Jul 3]"" with no date or score; date left blank"
+,palermo-athletic-club,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1898.html;awarded to Palermo Athletic (wp-lp), printed under ""[>Jul 3]"" with no date or score; date left blank"
+,united-banks,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1898.html;awarded to United Banks (wp-lp), printed under ""[>Jul 3]"" with no date or score; date left blank"
+1898-07-09,lanus-athletic-club,united-banks,5,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-07-09,lomas-athletic,lobos-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-07-24,lanus-athletic-club,lobos-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-07-24,united-banks,belgrano-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Lomas Athletic Club
+1898-07-31,belgrano-athletic-club,lanus-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-08-07,lanus-athletic-club,palermo-athletic-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-08-14,lanus-athletic-club,lomas-athletic,0,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-08-14,lobos-athletic-club,united-banks,2,0,,SRC:https://www.rsssf.org/tablesa/arg1898.html
+1898-08-21,palermo-athletic-club,lobos-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg1898.html;at Flores Athletic Club
+1898-08-28,united-banks,palermo-athletic-club,2,0,,"SRC:https://www.rsssf.org/tablesa/arg1898.html;at Barker Memorial School, lasted 60 minutes"

@@ -1,0 +1,27 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,dublin-association,glentoran,0,4,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,ulster,distillery,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup;walkover advanced: Distillery (bold in source)
+R1,,linfield,cliftonville,3,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,belfast-ymca,mossley,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup;walkover advanced: YMCA (bold in source)
+R1,,whiteabbey,dublin-university,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup;walkover advanced: Whiteabbey (bold in source)
+R1,,belfast-athletics,united-steamship,16,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,oldpark,clarence,5,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,rock,kilrea,2,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,st-columbs-court,magherafelt,3,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,limavady,portrush,7,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,hilden,seapatrick,13,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R1,,banbridge,milford,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup;walkover advanced: Milford (bold in source)
+R1r,,kilrea,rock,,,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup;walkover advanced: Kilrea (bold in source)
+R2,,whiteabbey,oldpark,1,6,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R2,,glentoran,belfast-athletics,2,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup;Belfast Athletics left the pitch (weather); replay ordered
+R2,,belfast-ymca,montalto,8,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R2,,distillery,linfield,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R2,,kilrea,limavady,0,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R2,,hilden,milford,3,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R2r,,belfast-athletics,glentoran,0,2,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R3,,distillery,oldpark,10,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R3,,glentoran,limavady,8,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+R3,,st-columbs-court,belfast-ymca,1,3,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+SF,,belfast-ymca,glentoran,3,1,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+SF,,distillery,hilden,13,0,,,https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup
+F,1889-03-16,distillery,belfast-ymca,5,4,3500,"Ulster Cricket Ground, Belfast",https://en.wikipedia.org/wiki/1888%E2%80%9389_Irish_Cup

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
-import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.rndmodgames.localization.LanguageModLoader;
 import java.util.ArrayList;
@@ -20,8 +21,8 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * Cup Draw Screen Table v1.0
@@ -51,9 +52,10 @@ public class CupDrawScreenTable extends VisTable {
     private VisScrollPane contentScrollPane;
     private VisTable contentTable;
     private VisTable fixturesTable;
+    /** PT-B02: the actions sit in a fixed bar above the list, visible at 1280x720 without scrolling */
+    private final VisTable actionBar = new VisTable();
     private VisTextButton nextButton;
     private VisTextButton drawAllButton;
-    private VisTextButton continueButton;
     
     public CupDrawScreenTable(Game parent) {
         super(true);
@@ -64,9 +66,11 @@ public class CupDrawScreenTable extends VisTable {
         // Create scrollable content table
         contentTable = new VisTable(true);
         contentTable.top(); // V-01: the draw starts under the top bar, not mid-screen
-        contentScrollPane = new VisScrollPane(contentTable);
+        contentScrollPane = UiScroll.vertical(contentTable);
         contentScrollPane.setFadeScrollBars(false);
+        contentScrollPane.setScrollingDisabled(true, false); // U-20 lane C: no sideways scroll, the list is narrow
         
+        this.add(actionBar).growX().left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
         this.add(contentScrollPane).grow().fill();
     }
     
@@ -141,26 +145,19 @@ public class CupDrawScreenTable extends VisTable {
         roundFixtures = new ArrayList<>();
         drawOrder = new ArrayList<>();
         if (currentEdition == null) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: currentEdition is null!");
             return;
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Collecting fixtures for edition: " + currentEdition.getName() + " (ID: " + currentEdition.getId() + ")");
-        
+
         // Find all matches for this edition that haven't been played
         List<Match> editionMatches = new ArrayList<>();
-        int totalClubsChecked = 0;
-        int matchesFoundForEdition = 0;
-        
+
         for (Club club : currentGame.getAllClubs()) {
-            totalClubsChecked++;
             if (club != null && club.getScheduledMatches() != null) {
                 for (Match match : club.getScheduledMatches()) {
-                    if (match != null && 
-                        match.getCompetitionEditionId() != null && 
+                    if (match != null &&
+                        match.getCompetitionEditionId() != null &&
                         match.getCompetitionEditionId().equals(currentEdition.getId())) {
-                        
-                        matchesFoundForEdition++;
+
                         if (!match.getIsPlayed() && !editionMatches.contains(match)) {
                             editionMatches.add(match);
                         }
@@ -168,33 +165,10 @@ public class CupDrawScreenTable extends VisTable {
                 }
             }
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Checked " + totalClubsChecked + " clubs, found " + matchesFoundForEdition + " total matches for edition, " + editionMatches.size() + " are unplayed.");
-        
-        // If no matches exist, generate the draw now
+
+        // BUG-07b: opening the screen only reads; the draw is made by the engine (AuthorityManager) or the button
+
         if (editionMatches.isEmpty()) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: No matches found for this edition, generating draw now...");
-            generateCupDraw();
-            // Re-collect matches after generation - refresh currentGame reference first
-            currentGame = game.getSession().getGame();
-            editionMatches = new ArrayList<>();
-            for (Club club : currentGame.getAllClubs()) {
-                if (club != null && club.getScheduledMatches() != null) {
-                    for (Match match : club.getScheduledMatches()) {
-                        if (match != null && 
-                            match.getCompetitionEditionId() != null && 
-                            match.getCompetitionEditionId().equals(currentEdition.getId()) &&
-                            !match.getIsPlayed() && !editionMatches.contains(match)) {
-                            editionMatches.add(match);
-                        }
-                    }
-                }
-            }
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: After generation, found " + editionMatches.size() + " matches");
-        }
-        
-        if (editionMatches.isEmpty()) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: Still no matches after generation attempt!");
             return;
         }
         
@@ -202,31 +176,30 @@ public class CupDrawScreenTable extends VisTable {
         // first draw; P2-14: a later round of a cup drawn round by round). Replays are not part of a draw.
         int maxRound = 0;
         for (Match m : editionMatches) {
+            // FIX-CUPDRAW: a round of an open draw not drawn yet (its clubs only placed) is no draw to show
+            if (m.getRound() != null && currentEdition.isOpenDraw() && m.getRound() > currentEdition.getDrawnRounds()) {
+                continue;
+            }
             if (m.getRound() != null && m.getHomeClubId() != null && m.getAwayClubId() != null
-                    && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))
+                    && !com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m)
                     && (maxRound == 0 || m.getRound() < maxRound)) {
                 maxRound = m.getRound();
             }
         }
 
-        // If no round found, default to round 1 (first round)
+        // FIX-CUPDRAW: no drawn round with an unplayed tie: nothing to show (the screen says when the next draw is)
         if (maxRound == 0) {
-            maxRound = 1;
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: No round found in matches, defaulting to round 1");
+            return;
         }
-
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Round drawn: " + maxRound);
 
         // Collect the ties of that round (for the draw screen)
         for (Match m : editionMatches) {
             if (m.getRound() != null && m.getRound() == maxRound
-                    && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))) {
+                    && !com.rndmodgames.futtoboru.engine.cup.CupBracketManager.isFollowUp(m)) {
                 roundFixtures.add(m);
             }
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Collected " + roundFixtures.size() + " matches for round " + maxRound);
-        
+
         // Build draw order: teams in the order they were drawn (team1, team2, team3, team4...)
         // This allows revealing teams one by one like Football Manager
         // Extract teams from matches in order: home1, away1, home2, away2, etc.
@@ -240,9 +213,7 @@ public class CupDrawScreenTable extends VisTable {
                 drawOrder.add(match.getAwayClubId());
             }
         }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Built drawOrder with " + drawOrder.size() + " teams");
-        
+
         // Sort matches for deterministic display (e.g. by home club name)
         Collections.sort(roundFixtures, (m1, m2) -> {
             Club c1 = currentGame.getClubById(m1.getHomeClubId());
@@ -256,6 +227,12 @@ public class CupDrawScreenTable extends VisTable {
     }
     
     private String getRoundName(int roundNumber, int participants) {
+        // CUP-02: an edition with qualifying rounds names them and counts the proper rounds after them
+        int qualifying = currentEdition != null ? currentEdition.getQualifyingRounds() : 0;
+        if (roundNumber <= qualifying) {
+            return LanguageModLoader.format("msg_round_qualifying", roundNumber);
+        }
+        roundNumber -= qualifying;
         if (participants == 2) return LanguageModLoader.getValue("draw_round_final");
         if (participants == 4) return LanguageModLoader.getValue("draw_round_semi_final");
         if (participants == 8) return LanguageModLoader.getValue("draw_round_quarter_final");
@@ -270,201 +247,84 @@ public class CupDrawScreenTable extends VisTable {
         return LanguageModLoader.format("draw_round_n", roundNumber);
     }
     
-    /**
-     * Generate the cup draw if matches don't exist yet
-     */
+    /** Generate the cup draw if matches don't exist yet; PT-B02: engine-side, a drawn edition is never drawn again */
     private void generateCupDraw() {
         if (currentCup == null || currentEdition == null) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: Cannot generate draw - cup or edition is null");
             return;
         }
-        
-        if (currentEdition.getParticipantClubsIds() == null || currentEdition.getParticipantClubsIds().isEmpty()) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: Cannot generate draw - no participants");
-            return;
-        }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: *** GENERATING COMPLETE CUP BRACKET *** for " + currentCup.getName());
-        
-        // CRITICAL FIX: Use CupBracketGenerator to generate COMPLETE bracket (all rounds)
-        // NOT CompetitionScheduler which only generates Round 1
-        java.time.LocalDateTime currentDate = currentGame.getGameDate();
-        java.time.LocalDateTime firstRoundDate = currentDate.plusWeeks(2);
-        int weeksBetweenRounds = 2;
-        
-        com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator bracketGenerator = 
-            new com.rndmodgames.futtoboru.engine.cup.CupBracketGenerator(currentGame.getIdAllocator(),
-                Futtoboru.randomOf(game).fork("cup-draw:" + currentCup.getId() + ":" + currentEdition.getId()));
-        
-        List<Match> allMatches = bracketGenerator.generateCompleteBracket(
-            currentEdition.getParticipantClubsIds(),
-            currentCup.getId(),
-            currentEdition.getId(),
-            firstRoundDate,
-            weeksBetweenRounds
-        );
-        
-        if (allMatches == null || allMatches.isEmpty()) {
-            Log.info(Log.UI_DRAW, "CupDrawScreenTable: ERROR - Bracket generation returned no matches!");
-            return;
-        }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Generated " + allMatches.size() + " total matches (all rounds)");
-        
-        // Process all matches and add to clubs (same logic as AuthorityManager)
-        int round1Count = 0;
-        int round2PlusCount = 0;
-        
-        for (Match match : allMatches) {
-            if (match == null) continue;
-            
-            if (match.getRound() != null && match.getRound() == 1) {
-                round1Count++;
-                // Round 1: Add to specific clubs
-                if (match.getHomeClubId() != null && match.getAwayClubId() != null) {
-                    Club homeClub = currentGame.getClubById(match.getHomeClubId());
-                    Club awayClub = currentGame.getClubById(match.getAwayClubId());
-                    
-                    if (homeClub != null) {
-                        if (homeClub.getScheduledMatches() == null) {
-                            homeClub.setScheduledMatches(new ArrayList<>());
-                        }
-                        // Use ID-based check
-                        boolean alreadyAdded = false;
-                        for (Match m : homeClub.getScheduledMatches()) {
-                            if (m != null && m.getId() != null && m.getId().equals(match.getId())) {
-                                alreadyAdded = true;
-                                break;
-                            }
-                        }
-                        if (!alreadyAdded) {
-                            homeClub.getScheduledMatches().add(match);
-                        }
-                    }
-                    if (awayClub != null) {
-                        if (awayClub.getScheduledMatches() == null) {
-                            awayClub.setScheduledMatches(new ArrayList<>());
-                        }
-                        // Use ID-based check
-                        boolean alreadyAdded = false;
-                        for (Match m : awayClub.getScheduledMatches()) {
-                            if (m != null && m.getId() != null && m.getId().equals(match.getId())) {
-                                alreadyAdded = true;
-                                break;
-                            }
-                        }
-                        if (!alreadyAdded) {
-                            awayClub.getScheduledMatches().add(match);
-                        }
-                    }
-                }
-            } else if (match.getRound() != null && match.getRound() > 1) {
-                // Future rounds: Add to ALL participating clubs
-                round2PlusCount++;
-                int addedCount = 0;
-                for (Long clubId : currentEdition.getParticipantClubsIds()) {
-                    Club club = currentGame.getClubById(clubId);
-                    if (club != null) {
-                        if (club.getScheduledMatches() == null) {
-                            club.setScheduledMatches(new ArrayList<>());
-                        }
-                        // Use ID-based check
-                        boolean alreadyAdded = false;
-                        for (Match m : club.getScheduledMatches()) {
-                            if (m != null && m.getId() != null && m.getId().equals(match.getId())) {
-                                alreadyAdded = true;
-                                break;
-                            }
-                        }
-                        if (!alreadyAdded) {
-                            club.getScheduledMatches().add(match);
-                            addedCount++;
-                        }
-                    }
-                }
-                Log.info(Log.UI_DRAW, "CupDrawScreenTable: Added Round " + match.getRound() + " match " + 
-                    match.getBracketPath() + " to " + addedCount + " clubs");
-            }
-        }
-        
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: *** COMPLETE BRACKET ADDED *** Round 1: " + round1Count + 
-            " matches, Round 2+: " + round2PlusCount + " matches");
-        
-        // Update participant count
-        int totalParticipants = currentEdition.getParticipantClubsIds() != null ? 
-            currentEdition.getParticipantClubsIds().size() : allMatches.size() * 2;
-        currentEdition.setParticipantClubs(totalParticipants);
+        com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.draw(currentGame, currentCup, currentEdition,
+            currentGame.getGameDate().plusWeeks(2), 2,
+            Futtoboru.randomOf(game).fork("cup-draw:" + currentCup.getId() + ":" + currentEdition.getId()));
     }
-    
+
+    /**
+     * PT1-08: the bar's one main button ("Make the draw") pressed on this screen: the draw is made when still due
+     * (once, {@link com.rndmodgames.futtoboru.engine.cup.CupDrawGuard}) and every tie comes out of the hat at once.
+     *
+     * @return true when the screen showed the whole draw; false when there is nothing to draw here
+     */
+    public boolean drawAll() {
+        if (currentCup == null || currentEdition == null || allRevealed) {
+            return false;
+        }
+        if (drawOrder == null || drawOrder.isEmpty()) {
+            if (!com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)) {
+                generateCupDraw();
+            }
+            collectRoundFixtures();
+            if (!com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)) {
+                return false; // never skipped: no ties, no Continue
+            }
+        }
+        allRevealed = true;
+        currentRevealedIndex = drawOrder != null ? drawOrder.size() : 0;
+        updateDynamicComponents();
+        return true;
+    }
+
     public void updateDynamicComponents() {
+        actionBar.clear();
         contentTable.clear();
-        
+        contentTable.top().left();
+        contentTable.defaults().left();
+        float pad = UiTheme.space("sm");
+
         if (currentCup == null || currentEdition == null) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_no_cup_selected"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(new WrapLabel(LanguageModLoader.getValue("draw_no_cup_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
-        
-        // Title
-        VisLabel titleLabel = new VisLabel(LanguageModLoader.format("draw_cup_title", currentCup.getName(), roundName));
-        titleLabel.setFontScale(UiTheme.fontScale("title"));
-        contentTable.add(titleLabel).pad(UiTheme.space("sm")).row();
-        
-        contentTable.addSeparator().pad(UiTheme.space("xs")).row();
-        
-        // Instructions
-        contentTable.add(new VisLabel(LanguageModLoader.format("draw_cup_revealing", roundName))).pad(UiTheme.space("xs")).row();
-        contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_cup_hint"))).pad(UiTheme.space("xs")).row();
-        
-        contentTable.add().height(UiTheme.space("sm")).row();
-        
-        // Draw table - shows teams being drawn one by one
-        fixturesTable = new VisTable(true);
-        fixturesTable.add(new VisLabel(LanguageModLoader.getValue("draw_team"))).width(UiTheme.size("col.wide")).row();
-        fixturesTable.addSeparator().row();
-        
-        // Show revealed teams
-        int revealedCount = allRevealed ? (drawOrder != null ? drawOrder.size() : 0) : currentRevealedIndex;
-        if (drawOrder != null) {
-            for (int i = 0; i < revealedCount && i < drawOrder.size(); i++) {
-                Long teamId = drawOrder.get(i);
-                Club club = currentGame.getClubById(teamId);
-                
-                if (club != null) {
-                    VisLabel teamLabel = new VisLabel((i + 1) + ". " + club.getName());
-                    // If this is the second team in a pair, show it as opponent
-                    if (i > 0 && i % 2 == 1) {
-                        teamLabel.setColor(UiTheme.color("draw.opponent")); // Light green for opponent
-                        fixturesTable.add(teamLabel).width(UiTheme.size("col.wide")).pad(UiTheme.space("xxs")).row();
-                        // Add separator line for completed matchup
-                        fixturesTable.addSeparator().row();
-                    } else {
-                        fixturesTable.add(teamLabel).width(UiTheme.size("col.wide")).pad(UiTheme.space("xxs")).row();
-                    }
-                }
-            }
-            
-            // Show "???" for unrevealed teams
-            if (!allRevealed && currentRevealedIndex < drawOrder.size()) {
-                fixturesTable.add(new VisLabel("???")).width(UiTheme.size("col.wide")).pad(UiTheme.space("xxs")).row();
-                fixturesTable.add(new VisLabel(LanguageModLoader.format("draw_more_teams", drawOrder.size() - currentRevealedIndex))).pad(UiTheme.space("xs")).row();
+
+        // FIX-CUPDRAW: nothing drawn to show and no draw due today: one line saying when the next draw is (the panel
+        // was blank, or offered to make a draw that is not due)
+        if (drawOrder == null || drawOrder.isEmpty()) {
+            java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+            java.time.LocalDate next = com.rndmodgames.futtoboru.engine.AuthorityManager.nextDrawDay(currentGame,
+                    currentCup, currentEdition, today);
+            if (com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)
+                    || (next != null && next.isAfter(today))) {
+                String name = currentEdition.getName() != null ? currentEdition.getName() : currentCup.getName();
+                contentTable.add(CompetitionUi.title(name)).padLeft(pad).padTop(pad).row();
+                contentTable.add(new WrapLabel(nextDrawText(next))).growX().padLeft(pad).padTop(UiTheme.space("xs"))
+                        .row();
+                return;
             }
         }
-        
-        contentTable.add(fixturesTable).growX().pad(UiTheme.space("sm")).row();
-        
-        contentTable.add().height(UiTheme.space("lg")).row();
-        
+
+        // Title, the hint, then the actions (U-20 lane C: above the list, so they never sit off screen)
+        contentTable.add(CompetitionUi.title(LanguageModLoader.format("draw_cup_title", currentCup.getName(), roundName)))
+            .padLeft(pad).padTop(pad).row();
+        contentTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_cup_revealing", roundName))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+        if (!allRevealed) {
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_cup_hint"))).padLeft(pad).row();
+        }
+
         // Buttons
-        VisTable buttonTable = new VisTable(true);
-        
-        // Debug: Log button state
-        Log.info(Log.UI_DRAW, "CupDrawScreenTable: Button state - allRevealed: " + allRevealed + 
-            ", drawOrder: " + (drawOrder != null ? drawOrder.size() + " teams" : "null") + 
-            ", currentRevealedIndex: " + currentRevealedIndex);
-        
+        VisTable buttonTable = new VisTable();
+
         // Show draw buttons if draw is not complete and we have teams to reveal
         if (!allRevealed && drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex < drawOrder.size()) {
             nextButton = new VisTextButton(LanguageModLoader.getValue("draw_next"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(nextButton, "tip_ux_draw_next");
             nextButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -475,9 +335,10 @@ public class CupDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(nextButton).pad(UiTheme.space("xs"));
-            
-            drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"));
+            buttonTable.add(nextButton).padRight(UiTheme.space("xs"));
+
+            drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(drawAllButton, "tip_ux_draw_all");
             drawAllButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
@@ -486,42 +347,76 @@ public class CupDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(drawAllButton).pad(UiTheme.space("xs"));
+            buttonTable.add(drawAllButton).padRight(UiTheme.space("xs"));
         } else if (drawOrder == null || drawOrder.isEmpty()) {
             // If no draw order, show a message and allow manual generation
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_generating"))).pad(UiTheme.space("sm")).row();
-            VisTextButton generateButton = new VisTextButton(LanguageModLoader.getValue("draw_generate"));
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_generating"))).padLeft(pad).padTop(pad).row();
+            // PT-B02: once drawn the button stays, disabled, as "Drawn" (also after leaving the screen or a load)
+            boolean drawn = com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition);
+            VisTextButton generateButton = new VisTextButton(drawn ? LanguageModLoader.getValue("draw_done") : LanguageModLoader.getValue("draw_generate"), CompetitionUi.PRIMARY);
+            generateButton.setDisabled(drawn);
             generateButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    if (com.rndmodgames.futtoboru.engine.cup.CupDrawGuard.isDrawn(currentGame, currentEdition)) {
+                        return;
+                    }
                     generateCupDraw();
                     collectRoundFixtures(); // Re-collect after generation
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(generateButton).pad(UiTheme.space("xs"));
+            buttonTable.add(generateButton).padRight(UiTheme.space("xs"));
         }
-        
+
+        // PT1-08: the whole draw shown = the draw is made: the bar's one main button turns back into Continue (no
+        // second Continue here beside a Draw button)
         if (allRevealed || (drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex >= drawOrder.size())) {
-            continueButton = new VisTextButton(LanguageModLoader.getValue("continue_game"));
-            continueButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
-                    markDrawMessageAsComplete();
-                    if (menuManager != null) {
-                        menuManager.setActiveMainScreen(GameScreenId.INBOX);
-                    }
-                    if (game.getGameEngine() != null) {
-                        game.getGameEngine().getNextGameAction();
-                    }
-                }
-            });
-            buttonTable.add(continueButton).pad(UiTheme.space("xs"));
+            markDrawMessageAsComplete();
         }
-        
-        contentTable.add(buttonTable).pad(UiTheme.space("sm")).row();
+        actionBar.add(buttonTable).left();
+
+        // The ties: the teams come out of the hat in pairs (home, away), shown as a two-column fixture list
+        contentTable.add(CompetitionUi.heading(roundName)).growX().pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+        fixturesTable = new VisTable();
+        fixturesTable.top().left();
+        Club own = currentGame.getCurrentClub();
+        int revealedCount = allRevealed ? (drawOrder != null ? drawOrder.size() : 0) : currentRevealedIndex;
+        if (drawOrder != null) {
+            for (int i = 0; i < revealedCount && i < drawOrder.size(); i += 2) {
+                Club home = currentGame.getClubById(drawOrder.get(i));
+                Club away = i + 1 < revealedCount && i + 1 < drawOrder.size() ? currentGame.getClubById(drawOrder.get(i + 1)) : null;
+                CompetitionUi.fixture(fixturesTable, home, away, away == null ? "– ?" : "–", own);
+            }
+            if (!allRevealed && currentRevealedIndex < drawOrder.size()) {
+                fixturesTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_more_teams", drawOrder.size() - currentRevealedIndex)))
+                    .colspan(3).left().padTop(UiTheme.space("sm")).row();
+            }
+        }
+        contentTable.add(fixturesTable).padLeft(pad).row();
+        contentTable.add().height(UiTheme.space("lg")).row();
     }
     
+    /** FIX-CUPDRAW: "No draw to make yet: next draw on 7 January 1889" (no date: every round is drawn) */
+    public static String nextDrawText(java.time.LocalDate next) {
+        if (next == null) {
+            return LanguageModLoader.getValue("draw_cup_none_left");
+        }
+        return LanguageModLoader.format("draw_cup_next_on", com.rndmodgames.futtoboru.engine.messages.MessageManager
+                .formatDay(next.getDayOfMonth(), next.getMonthValue(), next.getYear()));
+    }
+
+    /** For tests: the text of the screen's labels */
+    public String text() {
+        StringBuilder out = new StringBuilder();
+        for (com.badlogic.gdx.scenes.scene2d.Actor a : contentTable.getChildren()) {
+            if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.Label) {
+                out.append(((com.badlogic.gdx.scenes.scene2d.ui.Label) a).getText()).append('\n');
+            }
+        }
+        return out.toString();
+    }
+
     private void markDrawMessageAsComplete() {
         if (currentGame == null || currentGame.getAllMessages() == null) return;
         

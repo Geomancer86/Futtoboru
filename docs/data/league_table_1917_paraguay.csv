@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1917,1,olimpia-asuncion,14,,,,,,23,"RSSSF prints '14 pts 23' read as played, points; es Wikipedia PJ 14, Pts 23. First of the first-division table; the title went to Libertad (Transitoria champion) in the final",SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,2,river-plate-asuncion,14,,,,,,19,,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,3,cerro-porteno,14,,,,,,18,,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,4,guarani-asuncion,,,,,,,,no played or points printed (listing order),SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,5,nacional-asuncion,,,,,,,,no played or points printed (listing order),SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,6,mariscal-lopez-asuncion,,,,,,,,no played or points printed (listing order),SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,7,marte-atletico-asuncion,,,,,,,,no played or points printed (listing order),SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917
+1917,8,sol-de-america-asuncion,,,,,,,,no played or points printed,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1917

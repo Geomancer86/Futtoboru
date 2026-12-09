@@ -1,0 +1,31 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1908-05-03,paysandu-cricket-club,fluminense-football-club,1,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-05-10,america-football-club-rio,riachuelo-rio,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-05-10,rio-cricket-and-athletic-association,botafogo-football-club,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-05-17,america-football-club-rio,paysandu-cricket-club,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-05-24,fluminense-football-club,rio-cricket-and-athletic-association,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-05-31,botafogo-football-club,riachuelo-rio,5,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-06-07,america-football-club-rio,rio-cricket-and-athletic-association,1,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-06-14,fluminense-football-club,botafogo-football-club,4,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-06-21,rio-cricket-and-athletic-association,paysandu-cricket-club,5,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-06-28,botafogo-football-club,america-football-club-rio,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-07-05,fluminense-football-club,riachuelo-rio,11,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; Riachuelo protested a penalty and abandoned the championship (printed note)
+1908-07-19,fluminense-football-club,america-football-club-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-07-19,rio-cricket-and-athletic-association,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to rio-cricket-and-athletic-association as printed, no score printed; Riachuelo did not attend (printed 0-WO)"
+1908-07-26,paysandu-cricket-club,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to paysandu-cricket-club as printed, no score printed; printed 0-WO"
+1908-08-02,rio-cricket-and-athletic-association,fluminense-football-club,0,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-08-09,america-football-club-rio,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to america-football-club-rio as printed, no score printed; printed 0-WO"
+1908-08-09,paysandu-cricket-club,botafogo-football-club,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to botafogo-football-club as printed, no score printed; printed WO-0 (Paysandu did not attend); RSSSF note ""Score awarded: 0-2"", which the printed table GF/GA does not include"
+1908-08-16,fluminense-football-club,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to fluminense-football-club as printed, no score printed; printed 0-WO"
+1908-08-23,paysandu-cricket-club,rio-cricket-and-athletic-association,0,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-08-30,america-football-club-rio,botafogo-football-club,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-09-06,america-football-club-rio,fluminense-football-club,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-09-13,paysandu-cricket-club,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to paysandu-cricket-club as printed, no score printed; printed 0-WO"
+1908-09-13,botafogo-football-club,rio-cricket-and-athletic-association,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to botafogo-football-club as printed, no score printed; Rio Cricket did not show up (printed note)"
+1908-09-20,botafogo-football-club,paysandu-cricket-club,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm
+1908-09-27,rio-cricket-and-athletic-association,america-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to america-football-club-rio as printed, no score printed; printed WO-0 beside Rio Cricket; RSSSF notes a training match (America 4-1) was often mistaken for this championship match"
+1908-09-27,botafogo-football-club,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to botafogo-football-club as printed, no score printed; printed 0-WO"
+1908-10-04,fluminense-football-club,paysandu-cricket-club,6,1,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; RSSSF notes press reports (Gazeta de Noticias, A Imprensa) that Paysandu did not attend; the match, the 6-1 and the title-match report are printed"
+1908-10-18,rio-cricket-and-athletic-association,riachuelo-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to rio-cricket-and-athletic-association as printed, no score printed; printed 0-WO"
+1908-10-18,paysandu-cricket-club,america-football-club-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm; walkover awarded to america-football-club-rio as printed, no score printed; Paysandu did not show up (printed note)"
+1908-11-01,botafogo-football-club,fluminense-football-club,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1908.htm

@@ -1,0 +1,638 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1928-04-15,club-atletico-huracan,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,racing-club-avellaneda,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,excursionistas-buenos-aires,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,ferro-carril-oeste,estudiantil-porteno,7,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,gimnasia-y-esgrima-la-plata,estudiantes-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,club-atletico-san-isidro,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,argentinos-juniors,sportivo-palermo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,club-atletico-lanus,argentino-de-banfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-04-15,platense,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,chacarita-juniors,porteno-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,banfield-athletic-club,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,river-plate-buenos-aires,club-atletico-liberal-argentino,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,sportivo-barracas,argentino-del-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,club-almagro,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,velez-sarsfield,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,sportivo-buenos-aires,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,club-atletico-tigre,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-15,argentino-de-quilmes,barracas-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-22,estudiantes-la-plata,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended at 65; continued on 29 April; printed 3-2)"
+1928-04-29,argentino-de-quilmes,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,barracas-central,club-atletico-tigre,3,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,club-atletico-independiente,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,club-atletico-defensores-de-belgrano,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,san-lorenzo-de-almagro,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-04-29,estudiantes-la-plata,sportivo-barracas,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;continuation of ELP-SB 04-22 (RSSSF)
+1928-04-29,argentino-del-sud,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1928-04-29,club-atletico-liberal-argentino,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,talleres-remedios-de-escalada,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,porteno-athletic-club,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,club-atletico-atlanta,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,argentino-de-banfield,argentinos-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,sportivo-palermo-buenos-aires,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,club-el-porvenir,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-04-29,estudiantes-buenos-aires,ferro-carril-oeste,2,4,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-04-29,estudiantil-porteno,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-04-29,club-san-fernando,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,club-atletico-huracan,club-san-fernando,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,racing-club-avellaneda,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,excursionistas-buenos-aires,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,ferro-carril-oeste,club-el-porvenir,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,club-atletico-san-isidro,argentino-de-banfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,argentinos-juniors,club-atletico-atlanta,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,club-atletico-lanus,porteno-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-05-05,platense,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,chacarita-juniors,club-atletico-liberal-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,banfield-athletic-club,argentino-del-sud,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,river-plate-buenos-aires,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,club-almagro,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,velez-sarsfield,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,sportivo-buenos-aires,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-05-05,club-atletico-tigre,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,argentino-de-quilmes,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,barracas-central,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,club-atletico-independiente,club-almagro,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,club-atletico-defensores-de-belgrano,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,estudiantes-la-plata,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,argentino-del-sud,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1928-06-10,club-atletico-liberal-argentino,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,porteno-athletic-club,argentinos-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,club-atletico-atlanta,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,argentino-de-banfield,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-10,club-el-porvenir,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-06-10,estudiantes-buenos-aires,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended at 87; continued on 7 April 1929; at Almagro; printed 1-2)"
+1928-06-10,estudiantil-porteno,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,club-san-fernando,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,quilmes-cricket-club,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,racing-club-avellaneda,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,excursionistas-buenos-aires,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,club-atletico-san-isidro,porteno-athletic-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,argentinos-juniors,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,club-atletico-lanus,club-atletico-liberal-argentino,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-06-17,platense,argentino-del-sud,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,chacarita-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,banfield-athletic-club,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Huracán
+1928-06-17,river-plate-buenos-aires,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,sportivo-barracas,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,club-almagro,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,velez-sarsfield,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,sportivo-buenos-aires,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-17,ferro-carril-oeste,argentino-de-banfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,sportivo-buenos-aires,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,club-atletico-tigre,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,argentino-de-quilmes,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,barracas-central,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,club-atletico-independiente,river-plate-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,club-atletico-defensores-de-belgrano,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,san-lorenzo-de-almagro,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-06-24,estudiantes-la-plata,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,argentino-del-sud,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1928-06-24,club-atletico-liberal-argentino,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,talleres-remedios-de-escalada,club-atletico-san-isidro,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,porteno-athletic-club,gimnasia-y-esgrima-la-plata,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,club-atletico-atlanta,ferro-carril-oeste,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,argentino-de-banfield,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-06-24,club-el-porvenir,quilmes-cricket-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-06-24,estudiantes-buenos-aires,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-07-01,club-atletico-huracan,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,boca-juniors,estudiantes-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,quilmes-cricket-club,sportivo-palermo-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,racing-club-avellaneda,argentino-de-banfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,excursionistas-buenos-aires,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,gimnasia-y-esgrima-la-plata,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,argentinos-juniors,argentino-del-sud,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,club-atletico-lanus,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-07-01,chacarita-juniors,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,banfield-athletic-club,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,river-plate-buenos-aires,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,sportivo-barracas,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-01,velez-sarsfield,sportivo-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,sportivo-buenos-aires,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,club-atletico-tigre,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,barracas-central,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,club-atletico-defensores-de-belgrano,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,estudiantes-la-plata,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,club-atletico-liberal-argentino,gimnasia-y-esgrima-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended at 53; continued on 10 March 1929; printed 1-0)"
+1928-07-15,porteno-athletic-club,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,argentino-de-banfield,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,sportivo-palermo-buenos-aires,club-san-fernando,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-15,estudiantes-buenos-aires,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-07-22,club-atletico-huracan,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,estudiantil-porteno,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,boca-juniors,sportivo-palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,club-san-fernando,argentino-de-banfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,quilmes-cricket-club,club-atletico-atlanta,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: finished at 80
+1928-07-22,racing-club-avellaneda,porteno-athletic-club,6,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,excursionistas-buenos-aires,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,ferro-carril-oeste,club-atletico-liberal-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,gimnasia-y-esgrima-la-plata,argentino-del-sud,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,club-atletico-san-isidro,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,argentinos-juniors,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,club-atletico-lanus,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-07-22,platense,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,chacarita-juniors,barracas-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,banfield-athletic-club,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,river-plate-buenos-aires,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,sportivo-barracas,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-22,club-almagro,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-almagro,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,velez-sarsfield,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,sportivo-buenos-aires,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-atletico-tigre,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,argentino-de-quilmes,chacarita-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,barracas-central,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-atletico-independiente,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-atletico-defensores-de-belgrano,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,san-lorenzo-de-almagro,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-07-29,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,argentino-del-sud,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-atletico-liberal-argentino,excursionistas-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,talleres-remedios-de-escalada,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,porteno-athletic-club,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-atletico-atlanta,club-san-fernando,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,argentino-de-banfield,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Huracán
+1928-07-29,sportivo-palermo-buenos-aires,estudiantil-porteno,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-07-29,club-el-porvenir,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-08-12,club-atletico-huracan,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,estudiantes-buenos-aires,sportivo-palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-08-12,estudiantil-porteno,argentino-de-banfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,boca-juniors,club-atletico-atlanta,8,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,club-san-fernando,porteno-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,quilmes-cricket-club,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,racing-club-avellaneda,club-atletico-liberal-argentino,5,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,excursionistas-buenos-aires,argentino-del-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,club-atletico-san-isidro,club-atletico-defensores-de-belgrano,5,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,argentinos-juniors,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,club-atletico-lanus,barracas-central,5,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-08-12,platense,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,chacarita-juniors,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,banfield-athletic-club,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,river-plate-buenos-aires,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-12,sportivo-barracas,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,sportivo-barracas,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,club-almagro,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,velez-sarsfield,banfield-athletic-club,3,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,sportivo-buenos-aires,chacarita-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,club-atletico-tigre,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,argentino-de-quilmes,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,barracas-central,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,club-atletico-independiente,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,san-lorenzo-de-almagro,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1928-08-19,estudiantes-la-plata,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,argentino-del-sud,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1928-08-19,club-atletico-liberal-argentino,quilmes-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,talleres-remedios-de-escalada,club-san-fernando,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,club-atletico-atlanta,estudiantil-porteno,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,argentino-de-banfield,estudiantes-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-19,sportivo-palermo-buenos-aires,club-el-porvenir,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,club-el-porvenir,argentino-de-banfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-08-26,estudiantes-buenos-aires,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-08-26,estudiantil-porteno,porteno-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,boca-juniors,talleres-remedios-de-escalada,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,club-san-fernando,club-atletico-liberal-argentino,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,quilmes-cricket-club,argentino-del-sud,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,racing-club-avellaneda,estudiantes-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,excursionistas-buenos-aires,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,gimnasia-y-esgrima-la-plata,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,club-atletico-san-isidro,barracas-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,argentinos-juniors,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,club-atletico-lanus,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-08-26,platense,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,chacarita-juniors,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,banfield-athletic-club,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-08-26,river-plate-buenos-aires,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,river-plate-buenos-aires,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,sportivo-buenos-aires,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,barracas-central,gimnasia-y-esgrima-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,argentino-del-sud,club-san-fernando,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,club-atletico-liberal-argentino,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,porteno-athletic-club,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,club-atletico-atlanta,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-02,estudiantes-la-plata,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,club-atletico-huracan,argentino-de-banfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,sportivo-palermo-buenos-aires,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,club-el-porvenir,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-09-09,estudiantes-buenos-aires,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-09-09,estudiantil-porteno,club-atletico-liberal-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,boca-juniors,argentino-del-sud,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Independiente
+1928-09-09,club-san-fernando,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,quilmes-cricket-club,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,racing-club-avellaneda,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,excursionistas-buenos-aires,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,ferro-carril-oeste,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,gimnasia-y-esgrima-la-plata,argentino-de-quilmes,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,club-atletico-san-isidro,club-atletico-tigre,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,argentinos-juniors,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,club-atletico-lanus,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-09-09,platense,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,chacarita-juniors,sportivo-barracas,2,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-09,banfield-athletic-club,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,banfield-athletic-club,club-atletico-huracan,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,river-plate-buenos-aires,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,sportivo-barracas,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,club-almagro,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,velez-sarsfield,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,sportivo-buenos-aires,club-atletico-san-isidro,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,club-atletico-tigre,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,argentino-de-quilmes,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,barracas-central,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,club-atletico-independiente,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,club-atletico-defensores-de-belgrano,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,san-lorenzo-de-almagro,club-san-fernando,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-09-16,estudiantes-la-plata,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,argentino-del-sud,estudiantil-porteno,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,club-atletico-liberal-argentino,estudiantes-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,talleres-remedios-de-escalada,club-el-porvenir,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,porteno-athletic-club,sportivo-palermo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-16,club-atletico-atlanta,argentino-de-banfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,club-atletico-huracan,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,argentino-de-banfield,porteno-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,sportivo-palermo-buenos-aires,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,club-el-porvenir,club-atletico-liberal-argentino,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-09-23,estudiantes-buenos-aires,argentino-del-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-09-23,estudiantil-porteno,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,boca-juniors,san-lorenzo-de-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1928-09-23,club-san-fernando,club-atletico-defensores-de-belgrano,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,quilmes-cricket-club,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,racing-club-avellaneda,barracas-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,excursionistas-buenos-aires,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,ferro-carril-oeste,club-atletico-tigre,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,gimnasia-y-esgrima-la-plata,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,club-atletico-san-isidro,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,argentinos-juniors,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,club-atletico-lanus,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-09-23,platense,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-09-23,chacarita-juniors,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,chacarita-juniors,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,banfield-athletic-club,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,river-plate-buenos-aires,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,sportivo-barracas,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,club-almagro,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,sportivo-buenos-aires,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,club-atletico-tigre,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,argentino-de-quilmes,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,barracas-central,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,club-atletico-independiente,club-san-fernando,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,club-atletico-defensores-de-belgrano,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,san-lorenzo-de-almagro,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-10-21,estudiantes-la-plata,estudiantes-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,argentino-del-sud,club-el-porvenir,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1928-10-21,club-atletico-liberal-argentino,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-21,talleres-remedios-de-escalada,argentino-de-banfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,club-atletico-huracan,porteno-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,club-atletico-atlanta,talleres-remedios-de-escalada,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,argentino-de-banfield,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,sportivo-palermo-buenos-aires,argentino-del-sud,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,club-el-porvenir,estudiantes-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-10-28,estudiantes-buenos-aires,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-10-28,estudiantil-porteno,club-atletico-defensores-de-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,boca-juniors,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: suspended at 74; not continued
+1928-10-28,club-san-fernando,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,quilmes-cricket-club,argentino-de-quilmes,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,racing-club-avellaneda,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,excursionistas-buenos-aires,sportivo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,ferro-carril-oeste,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,gimnasia-y-esgrima-la-plata,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,club-atletico-san-isidro,sportivo-barracas,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,argentinos-juniors,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-10-28,club-atletico-lanus,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-10-28,platense,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,platense,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,chacarita-juniors,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,banfield-athletic-club,argentinos-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,river-plate-buenos-aires,club-atletico-san-isidro,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,sportivo-barracas,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,club-almagro,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,velez-sarsfield,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,sportivo-buenos-aires,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,club-atletico-tigre,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,argentino-de-quilmes,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,barracas-central,boca-juniors,0,6,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Huracán
+1928-11-04,club-atletico-independiente,estudiantil-porteno,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,san-lorenzo-de-almagro,club-el-porvenir,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-11-04,estudiantes-la-plata,sportivo-palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,argentino-del-sud,argentino-de-banfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,club-atletico-liberal-argentino,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-04,talleres-remedios-de-escalada,porteno-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,club-atletico-huracan,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,porteno-athletic-club,club-atletico-liberal-argentino,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,club-atletico-atlanta,argentino-del-sud,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,argentino-de-banfield,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,sportivo-palermo-buenos-aires,san-lorenzo-de-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,club-el-porvenir,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-11-11,estudiantes-buenos-aires,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-11-11,estudiantil-porteno,barracas-central,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,boca-juniors,argentino-de-quilmes,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,club-san-fernando,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,quilmes-cricket-club,sportivo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,racing-club-avellaneda,velez-sarsfield,7,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,excursionistas-buenos-aires,club-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended; played again on 31 March 1929; printed 0-0)"
+1928-11-11,ferro-carril-oeste,sportivo-barracas,5,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,club-atletico-san-isidro,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-11,argentinos-juniors,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,club-atletico-lanus,club-atletico-huracan,2,7,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-11-18,platense,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,chacarita-juniors,club-atletico-san-isidro,3,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,river-plate-buenos-aires,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,sportivo-barracas,excursionistas-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,club-almagro,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,velez-sarsfield,quilmes-cricket-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,sportivo-buenos-aires,club-san-fernando,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,club-atletico-tigre,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1928-11-18,argentino-de-quilmes,estudiantil-porteno,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,barracas-central,estudiantes-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,club-atletico-independiente,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,club-atletico-defensores-de-belgrano,sportivo-palermo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,san-lorenzo-de-almagro,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1928-11-18,estudiantes-la-plata,club-atletico-atlanta,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-18,argentino-del-sud,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-24,racing-club-avellaneda,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,club-atletico-huracan,club-atletico-liberal-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,porteno-athletic-club,estudiantes-la-plata,0,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,club-atletico-atlanta,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,sportivo-palermo-buenos-aires,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,club-el-porvenir,barracas-central,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-11-25,estudiantes-buenos-aires,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-11-25,boca-juniors,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,excursionistas-buenos-aires,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,ferro-carril-oeste,banfield-athletic-club,5,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-11-25,argentinos-juniors,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-01,velez-sarsfield,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-02,club-atletico-lanus,club-atletico-san-isidro,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-12-02,banfield-athletic-club,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-02,argentino-de-quilmes,club-el-porvenir,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-02,club-atletico-independiente,argentino-de-banfield,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-02,estudiantes-la-plata,talleres-remedios-de-escalada,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-02,argentino-del-sud,club-atletico-liberal-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,club-atletico-huracan,argentino-del-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,club-atletico-liberal-argentino,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,talleres-remedios-de-escalada,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,porteno-athletic-club,club-atletico-defensores-de-belgrano,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,club-atletico-atlanta,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,argentino-de-banfield,barracas-central,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,sportivo-palermo-buenos-aires,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,club-el-porvenir,club-atletico-tigre,2,5,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-12-09,estudiantes-buenos-aires,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1928-12-09,estudiantil-porteno,velez-sarsfield,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,boca-juniors,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,club-san-fernando,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,quilmes-cricket-club,river-plate-buenos-aires,2,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,racing-club-avellaneda,banfield-athletic-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,excursionistas-buenos-aires,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,ferro-carril-oeste,platense,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-09,club-atletico-san-isidro,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Platense
+1928-12-09,gimnasia-y-esgrima-la-plata,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;awarded to gimnasia-y-esgrima-la-plata (wp-lp as printed), no score (RSSSF);printed note: Lanús withdrew"
+1928-12-15,argentinos-juniors,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,club-atletico-san-isidro,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,club-atletico-lanus,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1928-12-16,platense,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,chacarita-juniors,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1928-12-16,banfield-athletic-club,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,river-plate-buenos-aires,club-san-fernando,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,sportivo-barracas,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,velez-sarsfield,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,sportivo-buenos-aires,club-el-porvenir,3,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,club-atletico-tigre,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,argentino-de-quilmes,argentino-de-banfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,barracas-central,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,club-atletico-independiente,porteno-athletic-club,7,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,club-atletico-defensores-de-belgrano,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-16,estudiantes-la-plata,argentino-del-sud,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,club-atletico-huracan,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,argentino-del-sud,san-lorenzo-de-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,club-atletico-liberal-argentino,club-atletico-defensores-de-belgrano,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,talleres-remedios-de-escalada,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,porteno-athletic-club,barracas-central,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended at 51; continued on 7 July 1929; printed 1-1)"
+1928-12-23,argentino-de-banfield,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,club-el-porvenir,velez-sarsfield,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-12-23,estudiantil-porteno,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,boca-juniors,river-plate-buenos-aires,6,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,club-san-fernando,banfield-athletic-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,quilmes-cricket-club,chacarita-juniors,7,5,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,racing-club-avellaneda,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,excursionistas-buenos-aires,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,ferro-carril-oeste,argentinos-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-23,gimnasia-y-esgrima-la-plata,club-atletico-san-isidro,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,gimnasia-y-esgrima-la-plata,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: suspended at 40; not continued
+1928-12-30,club-atletico-san-isidro,ferro-carril-oeste,1,6,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,argentinos-juniors,excursionistas-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended at 21; continued on 24 March 1929; printed 1-0)"
+1928-12-30,club-atletico-lanus,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1928-12-30,platense,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,chacarita-juniors,club-san-fernando,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,banfield-athletic-club,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1928-12-30,river-plate-buenos-aires,estudiantil-porteno,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Palermo
+1928-12-30,sportivo-barracas,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,club-almagro,club-el-porvenir,2,6,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,sportivo-buenos-aires,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,club-atletico-tigre,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928-12-30,barracas-central,talleres-remedios-de-escalada,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;suspended, then continued or played again (RSSSF): the played match is the later row; no goals here (suspended; played again on 24 March 1929; printed 0-0)"
+1929-01-06,club-almagro,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-01-06,club-atletico-independiente,club-atletico-liberal-argentino,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-01-06,club-atletico-defensores-de-belgrano,argentino-del-sud,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,club-atletico-huracan,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,argentino-del-sud,club-atletico-independiente,0,5,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,talleres-remedios-de-escalada,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,porteno-athletic-club,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,club-atletico-atlanta,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,argentino-de-banfield,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,sportivo-palermo-buenos-aires,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,estudiantes-buenos-aires,river-plate-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1929-03-03,estudiantil-porteno,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,boca-juniors,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: finished at 83
+1929-03-03,club-san-fernando,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,quilmes-cricket-club,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,racing-club-avellaneda,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Independiente
+1929-03-03,excursionistas-buenos-aires,club-atletico-san-isidro,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-03,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,3,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,quilmes-cricket-club,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1929-03-10,sportivo-palermo-buenos-aires,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1929-03-10,ferro-carril-oeste,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,club-almagro,club-atletico-tigre,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,club-san-fernando,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,club-atletico-liberal-argentino,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;continuation of LIB-GLP 1928-07-15 (RSSSF)
+1929-03-10,velez-sarsfield,club-atletico-huracan,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,club-atletico-independiente,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,san-lorenzo-de-almagro,club-atletico-lanus,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,talleres-remedios-de-escalada,estudiantil-porteno,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,club-atletico-san-isidro,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-10,club-atletico-defensores-de-belgrano,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,boca-juniors,racing-club-avellaneda,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,gimnasia-y-esgrima-la-plata,sportivo-palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,platense,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,talleres-remedios-de-escalada,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,club-almagro,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,argentino-de-quilmes,porteno-athletic-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-17,club-el-porvenir,sportivo-barracas,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1929-03-24,club-atletico-tigre,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,sportivo-palermo-buenos-aires,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,estudiantil-porteno,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Independiente
+1929-03-24,club-atletico-san-isidro,club-atletico-liberal-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,argentino-de-quilmes,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,club-atletico-atlanta,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,club-atletico-lanus,platense,5,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,gimnasia-y-esgrima-la-plata,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,argentino-de-banfield,club-atletico-defensores-de-belgrano,5,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,san-lorenzo-de-almagro,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,sportivo-barracas,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-24,estudiantes-buenos-aires,club-almagro,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1929-03-24,argentinos-juniors,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;continuation of ARJ-EXC 1928-12-30 (RSSSF)
+1929-03-24,barracas-central,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;replay of BC-TRE 1928-12-30 (RSSSF)
+1929-03-24,club-atletico-liberal-argentino,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1929-03-28,club-san-fernando,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-28,sportivo-palermo-buenos-aires,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,club-el-porvenir,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1929-03-31,club-atletico-huracan,sportivo-palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,ferro-carril-oeste,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,velez-sarsfield,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,porteno-athletic-club,club-atletico-atlanta,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,estudiantil-porteno,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,excursionistas-buenos-aires,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;replay of EXC-ALM 1928-11-11 (RSSSF)
+1929-03-31,river-plate-buenos-aires,racing-club-avellaneda,4,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-03-31,san-lorenzo-de-almagro,estudiantes-la-plata,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,talleres-remedios-de-escalada,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,estudiantes-buenos-aires,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;continuation of EBA-RAC 1928-06-10; at Almagro (RSSSF)
+1929-04-07,argentino-del-sud,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,porteno-athletic-club,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1929-04-07,club-atletico-independiente,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,banfield-athletic-club,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,quilmes-cricket-club,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,argentinos-juniors,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1929-04-07,barracas-central,sportivo-palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,san-lorenzo-de-almagro,club-atletico-liberal-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-07,estudiantes-la-plata,club-atletico-defensores-de-belgrano,10,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,san-lorenzo-de-almagro,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,boca-juniors,club-san-fernando,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,club-atletico-tigre,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,argentino-de-quilmes,club-atletico-san-isidro,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,sportivo-barracas,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,talleres-remedios-de-escalada,argentino-del-sud,5,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-14,velez-sarsfield,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,excursionistas-buenos-aires,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,gimnasia-y-esgrima-la-plata,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,club-atletico-san-isidro,club-san-fernando,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,argentinos-juniors,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Sportivo Barracas
+1929-04-21,club-atletico-lanus,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,platense,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,chacarita-juniors,club-el-porvenir,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,banfield-athletic-club,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,river-plate-buenos-aires,argentino-de-banfield,5,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,club-almagro,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,velez-sarsfield,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,sportivo-buenos-aires,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1929-04-21,club-atletico-tigre,argentino-del-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,argentino-de-quilmes,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-21,barracas-central,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,club-atletico-huracan,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,san-lorenzo-de-almagro,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,argentino-de-banfield,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,club-atletico-liberal-argentino,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1929-04-28,platense,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,chacarita-juniors,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,club-almagro,club-san-fernando,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,sportivo-buenos-aires,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1929-04-28,club-atletico-tigre,estudiantes-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,club-atletico-atlanta,argentino-de-quilmes,4,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-04-28,club-atletico-independiente,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,club-atletico-huracan,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,san-lorenzo-de-almagro,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,estudiantes-la-plata,barracas-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,argentino-del-sud,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,club-atletico-liberal-argentino,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1929-05-05,talleres-remedios-de-escalada,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,porteno-athletic-club,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,club-atletico-atlanta,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,argentino-de-banfield,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,sportivo-palermo-buenos-aires,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,club-el-porvenir,banfield-athletic-club,0,6,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Del Plata
+1929-05-05,estudiantes-buenos-aires,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1929-05-05,estudiantil-porteno,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,boca-juniors,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,club-san-fernando,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,quilmes-cricket-club,club-atletico-san-isidro,9,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-05,excursionistas-buenos-aires,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-09,ferro-carril-oeste,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1929-05-09,sportivo-barracas,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,ferro-carril-oeste,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at San Lorenzo de Almagro
+1929-05-12,gimnasia-y-esgrima-la-plata,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,club-atletico-san-isidro,racing-club-avellaneda,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,argentinos-juniors,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,club-atletico-lanus,club-san-fernando,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,platense,boca-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,chacarita-juniors,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,river-plate-buenos-aires,club-el-porvenir,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,sportivo-barracas,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,club-almagro,argentino-de-banfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,velez-sarsfield,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,sportivo-buenos-aires,porteno-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1929-05-12,club-atletico-tigre,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,argentino-de-quilmes,club-atletico-liberal-argentino,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,barracas-central,argentino-del-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,club-atletico-independiente,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-12,club-atletico-defensores-de-belgrano,san-lorenzo-de-almagro,1,5,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,club-atletico-huracan,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,club-atletico-defensores-de-belgrano,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,san-lorenzo-de-almagro,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,estudiantes-la-plata,club-atletico-tigre,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,argentino-del-sud,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,club-atletico-liberal-argentino,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1929-05-19,talleres-remedios-de-escalada,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,porteno-athletic-club,sportivo-barracas,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,club-atletico-atlanta,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,argentino-de-banfield,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,sportivo-palermo-buenos-aires,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,club-el-porvenir,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Ferro Carril Oeste
+1929-05-19,estudiantes-buenos-aires,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1929-05-19,estudiantil-porteno,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,boca-juniors,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,club-san-fernando,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,quilmes-cricket-club,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-05-19,racing-club-avellaneda,excursionistas-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,racing-club-avellaneda,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,excursionistas-buenos-aires,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,ferro-carril-oeste,club-san-fernando,4,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,gimnasia-y-esgrima-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,club-atletico-san-isidro,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,argentinos-juniors,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,club-atletico-lanus,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,platense,sportivo-palermo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,chacarita-juniors,argentino-de-banfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,banfield-athletic-club,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Talleres RE
+1929-06-23,river-plate-buenos-aires,porteno-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,sportivo-barracas,talleres-remedios-de-escalada,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,club-almagro,club-atletico-liberal-argentino,3,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,velez-sarsfield,argentino-del-sud,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,sportivo-buenos-aires,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Boca Juniors
+1929-06-23,club-atletico-tigre,san-lorenzo-de-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;decided on points for club-atletico-tigre (printed 1-1), no goals here (RSSSF);printed note: suspended at 43; not continued, Tigre won points"
+1929-06-23,argentino-de-quilmes,club-atletico-defensores-de-belgrano,5,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-23,barracas-central,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,barracas-central,club-atletico-huracan,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at River Plate
+1929-06-30,club-atletico-independiente,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,club-atletico-defensores-de-belgrano,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,san-lorenzo-de-almagro,sportivo-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,estudiantes-la-plata,velez-sarsfield,6,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,argentino-del-sud,club-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg28.html;both clubs withdrew; both lost points (lp-lp as printed), no score (RSSSF);printed note: Argentino del Sud and Almagro withdrew; both lost points"
+1929-06-30,club-atletico-liberal-argentino,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Argentinos Juniors
+1929-06-30,talleres-remedios-de-escalada,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,porteno-athletic-club,banfield-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,club-atletico-atlanta,chacarita-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,argentino-de-banfield,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,sportivo-palermo-buenos-aires,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,club-el-porvenir,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Del Plata
+1929-06-30,estudiantes-buenos-aires,club-atletico-san-isidro,0,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Almagro
+1929-06-30,estudiantil-porteno,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,boca-juniors,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,club-san-fernando,excursionistas-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-06-30,quilmes-cricket-club,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-07-06,ferro-carril-oeste,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-07-07,sportivo-barracas,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-07-07,club-atletico-defensores-de-belgrano,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1929-07-07,porteno-athletic-club,barracas-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg28.html;continuation of POR-BC 1928-12-23 (RSSSF)
+1929-07-07,banfield-athletic-club,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg28.html;printed note: at Racing Club

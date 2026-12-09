@@ -1,0 +1,237 @@
+[
+  {
+    "id": "93rd-highland-regiment",
+    "name": "93rd Highland Regiment",
+    "fullName": "93rd Highland Regiment Football Club",
+    "founded": 1872,
+    "country": "scotland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+    ],
+    "nicknames": [
+      {
+        "name": "The Highlanders",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C."
+        ]
+      },
+      {
+        "name": "The Kilties",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/93rd_Highland_Regiment_F.C."
+        ]
+      }
+    ],
+    "notes": "CLUB-STAGE (unverified): the football team of the 93rd (Sutherland) Highlanders, a Scottish infantry regiment; founded 1872 as a rugby club, the regiment having played a form of football since 1851. It has no fixed home: it played where the regiment was posted (Aldershot in 1872-73 and 1890-91, Simla 1891-93, Edinburgh 1893-95, Maryhill Barracks, Stirling Castle, Fort George later). Amateur (a regimental side; no fees). Army Cup winners 1888-89 and 1897-98, runners-up 1890-91. FA Cup 1890-91: four qualifying wins (over Luton Town, Watford, Swindon Town, Ipswich Town), then lost 0-2 away to Sunderland Albion (about 2,000 present, regimental pipers attended); its goalkeeper Robertson signed for Sunderland for 1891-92. Later played in the Highland League (7th of 9 in 1912-13). Country is scotland by regiment; the club played in Aldershot, England, in 1890-91. Colours not found. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
+  },
+  {
+    "id": "ardwick",
+    "name": "Ardwick",
+    "fullName": "Ardwick Association Football Club",
+    "founded": 1880,
+    "country": "england",
+    "origin": "church",
+    "nameHistory": [
+      {
+        "name": "St. Mark's (West Gorton)",
+        "from": 1880,
+        "to": 1887,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      },
+      {
+        "name": "Ardwick Association Football Club",
+        "from": 1887,
+        "to": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      },
+      {
+        "name": "Manchester City",
+        "from": 1894,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick_A.F.C.",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)",
+      "https://en.wikipedia.org/wiki/Manchester_City_F.C."
+    ],
+    "notes": "Founded 1880 as St. Mark's (West Gorton), Ardwick AFC from 1887, Manchester City from 16 April 1894. Joined the Football Alliance for 1891-92 (7th) and the League's new Second Division in 1892. Origin 'church' follows the St. Mark's church name (the page fetched states the name, not the origin in words). | R-80: Hyde Road (hyde-road) throughout 1892-1914: Chesters Brewery stands, 40,000 capacity by 1904, 1913 cup-tie record 41,709 (see the ground's notes). Squads of 1901-02 to 1902-03 with no ground belong at hyde-road. | Colours 1892-93 (R-456): 'evidence that the club has worn blue since 1892 or earlier' (sky blue home shirts adopted 1894 as Manchester City); 1884 reports of black jerseys with a white cross; scarlet and black as West Gorton (undated). 1888-91 not stated"
+  },
+  {
+    "id": "casuals",
+    "name": "Casuals",
+    "fullName": "Casuals Football Club",
+    "country": "england",
+    "founded": 1883,
+    "origin": "old-boys",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casuals_F.C."
+    ],
+    "notes": "Amateur club founded 1883 for old boys of Eton, Westminster and Charterhouse, later any public school or university men. Wandsworth Common first, Wormwood Scrubs from 1890. For the 1890 FA Cup merged with Old Carthusians. Merged with Corinthian in 1939."
+  },
+  {
+    "id": "clarence",
+    "name": "Clarence",
+    "fullName": "Clarence Football Club",
+    "founded": 1882,
+    "country": "ireland",
+    "origin": "church",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clarence_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1882 in Belfast, tied to the Church of Ireland Young Men's Society (named after Clarence Place Hall; the link ended at the start of 1890-91). League founder member (7th in 1890-91); withdrew 1 September 1891; wound up 30 June 1892."
+  },
+  {
+    "id": "crusaders",
+    "name": "Crusaders",
+    "fullName": "Crusaders Football Club",
+    "founded": 1877,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+    ],
+    "nameHistory": [
+      {
+        "name": "Brentwood F.C.",
+        "from": 1877,
+        "to": 1886,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)"
+        ]
+      },
+      {
+        "name": "Crusaders",
+        "from": 1886,
+        "to": 1896,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Brentwood_F.C._(1877)"
+        ]
+      }
+    ],
+    "notes": "R-393: the 1890-91 FA Cup page links the Crusaders first-round tie (17 Jan 1891, 0-2 v Birmingham St George's) to Brentwood F.C. (1877), so the staged id is confirmed by the page (not an inference); the Crusaders F.C. (England) 1859 club is a different club."
+  },
+  {
+    "id": "glentoran",
+    "name": "Glentoran",
+    "fullName": "Glentoran Football Club",
+    "founded": 1882,
+    "country": "ireland",
+    "origin": "works",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glentoran_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1882 in East Belfast; Harland and Wolff shipyard workers. Limited company 1889. League founder member; 5th in 1890-91, 4th in 1891-92 (81 goals); fined GBP 15 for refusing a fixture v Distillery. R-273: moved Ormeau Park 1882-86, Westbourne 1886-92, the Oval from 1892; limited company 1889 (Pirrie, Wolff); nicknames The Glens, Cock and Hens; first league title 1894; 23 league titles per the club page; Vienna Cup 1914; never relegated."
+  },
+  {
+    "id": "kidderminster",
+    "name": "Kidderminster",
+    "fullName": "Kidderminster Football Club",
+    "founded": 1890,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup"
+    ],
+    "nameHistory": [
+      {
+        "name": "Kidderminster F.C.",
+        "from": 1890,
+        "to": 1891,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C."
+        ]
+      }
+    ],
+    "notes": "CLUB-STAGE (unverified): Kidderminster, Worcestershire. Formed in 1890 by the merger of Kidderminster Harriers (formed 1886 from an athletics and rugby club, association rules from 1886-87; Aggborough from 1887-88, earlier Chester Road) and Kidderminster Olympic (1887); both were founder members of the Birmingham and District League in 1889. Kidderminster F.C. ran on a full professional basis (professional, sourced) and joined the Midland League; debts of 369 pounds led it to resign and wind up in March 1891, after which Harriers returned as an amateur club in 1891-92. FA Cup 1890-91: four qualifying wins, then lost 1-3 away to Darwen; it protested the pitch, the tie was replayed and lost 0-13. Ground: Aggborough (capacity and opening date not found). Nicknames of the Harriers: the Carpetmen, the Reds. Colours not described. Source: the page(s) named in sources, read through the fetch tool. Alias check: no staged or core id."
+  },
+  {
+    "id": "kidderminster-olympic",
+    "name": "Kidderminster Olympic",
+    "fullName": "Kidderminster Olympic Football Club",
+    "country": "england",
+    "founded": 1887,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bill_Hodder",
+      "https://en.wikipedia.org/wiki/Kidderminster_Harriers_F.C."
+    ],
+    "notes": "R-462 (unverified): Worcestershire club; the staged `kidderminster` record's notes (Kidderminster Harriers page) say Kidderminster Olympic (1887) merged with Harriers in 1890 into Kidderminster F.C. Bill Hodder's article has him at Kidderminster Olympic from 1889 to January 1891 (that date after the merger year: the article does not explain). Staged only as the origin club of the Hodder move."
+  },
+  {
+    "id": "loughborough-town",
+    "name": "Loughborough Town",
+    "fullName": "Loughborough Town Football Club",
+    "country": "england",
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html",
+      "https://en.wikipedia.org/wiki/Derby_Midland_F.C."
+    ],
+    "notes": "Midland League newly admitted 1890-91; 8th in 1891-92. Beat Derby Midland in the 1890-91 FA Cup first qualifying round."
+  },
+  {
+    "id": "middlesbrough-ironopolis",
+    "name": "Middlesbrough Ironopolis",
+    "fullName": "Middlesbrough Ironopolis Football Club",
+    "country": "england",
+    "founded": 1889,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C.",
+      "https://en.wikipedia.org/wiki/1890–91_Northern_Football_League"
+    ],
+    "notes": "Founded 1889 by members of Middlesbrough FC wanting a professional club; Paradise Ground on Linthorpe Road (capacity 14,000 in the infobox). Northern League champions 1890-91, 1891-92, 1892-93. 1892 First Division application: one vote. Dissolved 1894."
+  },
+  {
+    "id": "milford",
+    "name": "Milford",
+    "fullName": "Milford Football Club",
+    "founded": 1885,
+    "country": "ireland",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1885 in the village of Milford, Co. Armagh (not Belfast). League founder member for 1890-91 only; resigned 20 January 1891, 0 points. Midland League until 1896. Its goalkeeper William McCrum proposed the penalty kick in 1890."
+  },
+  {
+    "id": "oldpark",
+    "name": "Oldpark",
+    "fullName": "Oldpark Football Club",
+    "founded": 1880,
+    "country": "ireland",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oldpark_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League"
+    ],
+    "notes": "Founded 1880 by members of Oldpark Cricket Club, north Belfast ('the Lambs'). IFA and League founder member; 6th in 1890-91; resigned 20 April 1892 after hostility over playing Distillery (the club folded in 1892)."
+  },
+  {
+    "id": "wishaw-thistle",
+    "name": "Wishaw Thistle",
+    "fullName": "Wishaw Thistle Football Club",
+    "founded": 1884,
+    "country": "scotland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wishaw_Thistle_F.C."
+    ],
+    "notes": "R-66: founded 1884 as a junior club (Scottish Junior Cup 1887-88), senior from 1888-89. Old Public Park from 1888 (about 5,000), lost to a new road in 1900. Scottish Football Alliance winners 1894-95 and 1895-96; lost the 1896 vote to join the Scottish League. Wound up 1900 (replaced by Wishaw United)."
+  }
+]

@@ -15,7 +15,7 @@
       "https://bluecorrespondent.co.uk/1888-89/august1888.html",
       "https://bluecorrespondent.co.uk/1888-89/september1888.html"
     ],
-    "notes": "Shillings a week. Season wage 20-50s and summer pay 20s for a good man are sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.2: Everton offered Holt 45s a week in the season and 20s in the summer, Aug 1888; Ross's retaining fee implies about 50s). Amateurs take no wage (4.5); their weekly expenses, the summer lower bound, the shares and the squad sizes are placeholders (D30 A3)."
+    "notes": "generated D65 (R-812): Shillings a week. Season wage 20-50s and summer pay 20s for a good man are sourced (docs/data/history/RECRUITMENT_1888-1900.md 4.2: Everton offered Holt 45s a week in the season and 20s in the summer, Aug 1888; Ross's retaining fee implies about 50s). Amateurs take no wage (4.5); their weekly expenses, the summer lower bound, the shares and the squad sizes are placeholders (D30 A3)."
   },
   {
     "standing": "other",
@@ -32,14 +32,18 @@
     "sources": [
       "https://bluecorrespondent.co.uk/1888-89/august1888.html"
     ],
-    "notes": "Clubs outside the Football League (FA Cup entrants): lower wages than a League club. Every figure is a placeholder (D30 A3); G-12a: the season wage follows R-02 band-small in recruitment/wages.json (5s-25s, a few shillings a match plus a job found; South Shore paid half-a-crown a match, docs/data/history/clubs/south-shore.md), summer pay below it."
+    "notes": "generated D65 (R-812): Clubs outside the Football League (FA Cup entrants): lower wages than a League club. Every figure is a placeholder (D30 A3); G-12a: the season wage follows R-02 band-small in recruitment/wages.json (5s-25s, a few shillings a match plus a job found; South Shore paid half-a-crown a match, docs/data/history/clubs/south-shore.md), summer pay below it."
   },
   {
     "standing": "amateur",
     "clubs": [
       "old-carthusians",
       "old-westminsters",
-      "old-brightonians"
+      "old-brightonians",
+      "swifts",
+      "chatham-town",
+      "heeley",
+      "derby-junction"
     ],
     "professionalShare": 0,
     "seasonWageMin": 0,
@@ -54,8 +58,12 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C.",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C.",
-      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
+      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C.",
+      "https://en.wikipedia.org/wiki/Swifts_F.C.",
+      "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
+      "https://en.wikipedia.org/wiki/Heeley_F.C.",
+      "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
     ],
-    "notes": "Public-school old boys' clubs: amateurs only, no professional forms. Expenses and squad sizes are placeholders."
+    "notes": "Public-school old boys' clubs and the amateur clubs of the club histories (Swifts, Chatham, Heeley, Derby Junction: docs/data/history/clubs/): amateurs only, no professional forms; they do not apply to the professional League (FIX-APPLICANTS). Expenses and squad sizes are placeholders."
   }
 ]

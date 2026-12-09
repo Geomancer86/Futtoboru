@@ -1,0 +1,199 @@
+[
+  {
+    "club": "newcastle-united",
+    "players": [
+      "jack-fairbrother-1917",
+      "bobby-cowell-1922",
+      "bobby-corbett-1922",
+      "joe-harvey-1918",
+      "frank-brennan-1924",
+      "charlie-crowe-1924",
+      "tommy-walker-1923",
+      "ernie-taylor-1925",
+      "jackie-milburn-1924",
+      "george-robledo-1926",
+      "bobby-mitchell-1924"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-154: the XI of the 1951 FA Cup final only (marked); winners 2-0; manager Stan Seymour; Joe Harvey captain. The page prints the bold heading \"Blackpool\" above Newcastle's XI and no heading above Blackpool's: assigned by the scorer (Milburn), Slater (Blackpool) and the managers."
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "george-farm-1924",
+      "eddie-shimwell-1920",
+      "tommy-garrett-1926",
+      "harry-johnston-1919",
+      "eric-hayward-1917",
+      "hugh-kelly-1865",
+      "stanley-matthews-1915",
+      "jackie-mudie-1930",
+      "stan-mortensen-1921",
+      "bill-slater-1927",
+      "bill-perry-1930"
+    ],
+    "ground": "bloomfield-road",
+    "notes": "R-154: the XI of the 1951 FA Cup final only (marked); runners-up; manager Joe Smith."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 34 goals (top scorer of the league)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "karl-aage-hansen-1921",
+      "giampiero-boniperti-1928",
+      "john-hansen-1924"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (K. A. Hansen 24, Boniperti 22, J. Hansen 20 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "benito-lorenzi-1925"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Lorenzi 21 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Zarra 38 goals (top scorer of La Liga; club printed Atlético Bilbao)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "cesar-rodriguez-alvarez-1920"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (César Rodríguez 29 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1950%E2%80%9351_Serie_A, https://en.wikipedia.org/wiki/1950%E2%80%9351_La_Liga"
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "sean-fallon-1922",
+      "alex-rollo-1926",
+      "bobby-evans-1927",
+      "alec-boden-1925",
+      "joe-baillie-1929",
+      "jock-weir-1923",
+      "bobby-collins-1931",
+      "john-mcphail-1923",
+      "bertie-peacock-1928",
+      "charlie-tully-1924",
+      "george-hunter-1930"
+    ],
+    "notes": "R-158: the XI of the 1951 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1951_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "john-johnston-1921",
+      "willie-kilmarnock-1922",
+      "archie-shaw-1922",
+      "don-mcleod-1917",
+      "andy-paton-1923",
+      "willie-redpath-1922",
+      "wilson-humphries-1928",
+      "jim-forrest-1927",
+      "archie-kelly-1921",
+      "jimmy-watson-1924",
+      "johnny-aitkenhead-1923"
+    ],
+    "notes": "R-158: the XI of the 1951 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1951_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "lucien-schaeffer-1928",
+      "rene-demaret-1922",
+      "rene-hauss-1927",
+      "michal-wawrzyniak-1922",
+      "raymond-krug-1924",
+      "aleksandrs-vanags-1919",
+      "michel-jacques-1924",
+      "rene-bihel-1916",
+      "claude-battistella-1928",
+      "edmond-haan-1924",
+      "andre-nagy-1865"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1951 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1950-1951 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "us-valenciennes-anzin",
+    "players": [
+      "felix-witkowski-1923",
+      "antoine-pazur-1931",
+      "simon-blaczyk-1928",
+      "marcel-gaillard-1923",
+      "gregoire-izidorzyk-1927",
+      "emile-wassmer-1930",
+      "marcel-leturgeon-1924",
+      "marius-roze-1928",
+      "carlos-verdeal-1865",
+      "emile-vrand-1928",
+      "pierre-goffart-1928"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1951 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1950-1951 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "1-fc-kaiserslautern",
+    "players": [
+      "karl-adam-1924",
+      "helmut-rasch-1927",
+      "werner-kohlmeyer-1924",
+      "ernst-liebrich-1923",
+      "werner-liebrich-1927",
+      "heinz-jergens-1923",
+      "horst-eckel-1932",
+      "fritz-walter-1920",
+      "ottmar-walter-1924",
+      "werner-bassler-1921",
+      "bernhard-fuchs-1922"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1951-06-30 (1. FC Kaiserslautern 2-1 Preußen Münster, winners); line-up as printed in page order; coach Richard Schneider."
+  },
+  {
+    "club": "preussen-muenster",
+    "players": [
+      "otto-mierzowski-1924",
+      "walter-lesch-1923",
+      "alois-schulte-1922",
+      "josef-rickmann-1920",
+      "kurt-pohnke-1925",
+      "rolf-lezgus-1922",
+      "felix-gerritzen-1927",
+      "alfred-preissler-1921",
+      "rudolf-schulz-1926",
+      "siegfried-rachuba-1922",
+      "josef-lammers-1922"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1951-06-30 (1. FC Kaiserslautern 2-1 Preußen Münster, beaten finalists); line-up as printed in page order; coach Willi Multhaup."
+  },
+  {
+    "club": "sk-rapid-wien",
+    "players": [
+      "walter-zeman-1927",
+      "josef-musil-1920",
+      "max-merkel-1918",
+      "karl-jestrab-1907",
+      "leopold-gernhardt-1920",
+      "franz-golobic-1922",
+      "ernst-happel-1925",
+      "erich-muller-1865",
+      "karl-giesser-1928",
+      "gerhard-hanappi-1929",
+      "alfred-korner-1926",
+      "robert-korner-1924",
+      "erich-probst-1927",
+      "robert-dienst-1928",
+      "johann-riegler-1929",
+      "alfred-teinitzer-1929"
+    ],
+    "notes": "R-159 (de.wikipedia Österreichische Fußballmeisterschaft 1950/51): the Meistermannschaft of the Staatsliga A champions 1950-51 (16 men as printed, no positions); coach Johann Pesser."
+  }
+]

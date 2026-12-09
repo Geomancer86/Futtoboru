@@ -11,7 +11,7 @@
       "jack-gordon-1861",
       "johnny-graham-1857",
       "willie-graham-1866",
-      "robert-holmes-1867",
+      "bob-holmes-1867",
       "bob-howarth-1865",
       "jock-inglis-1859",
       "robert-mills-roberts-1862",
@@ -31,7 +31,7 @@
       "jack-gordon-1861": 2,
       "johnny-graham-1857": 2,
       "willie-graham-1866": 1,
-      "robert-holmes-1867": 2,
+      "bob-holmes-1867": 2,
       "bob-howarth-1865": 3,
       "jock-inglis-1859": 1,
       "robert-mills-roberts-1862": 3,
@@ -51,7 +51,7 @@
       "jack-gordon-1861": { "position": "right-wing", "source": "players-1888-89-line" },
       "johnny-graham-1857": { "position": "half-back", "source": "players-1888-89" },
       "willie-graham-1866": { "position": "half-back", "source": "wp-season-1888-89" },
-      "robert-holmes-1867": { "position": "full-back", "source": "players-1888-89" },
+      "bob-holmes-1867": { "position": "full-back", "source": "players-1888-89" },
       "bob-howarth-1865": { "position": "full-back", "source": "players-1888-89" },
       "jock-inglis-1859": { "position": "centre-forward", "source": "wp-season-1888-89-line" },
       "robert-mills-roberts-1862": { "position": "goalkeeper", "source": "players-1888-89" },
@@ -61,6 +61,29 @@
       "sam-thomson-1862": { "position": "right-wing", "source": "players-1888-89-line" },
       "james-trainer-1863": { "position": "goalkeeper", "source": "players-1888-89" },
       "richard-whittle-1864": { "position": "full-back", "source": "wp-season-1888-89" }
+    },
+    "footballIq": {
+      "fred-dewhurst-1863": { "value": 16, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final, schoolmaster, 9 England caps", "confidence": "placeholder" }
+    },
+    "ratings": {
+      "fred-dewhurst-1863": { "tier": 5, "roles": ["clever-passer", "captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Fred_Dewhurst, W:1889_FA_Cup_final; 9 England caps 1886-89 and 11 goals; 12 League goals; captain in the 1889 Final" },
+      "george-drummond-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Drummond_(footballer,_born_1865); 12 League and 4 Cup apps at left wing and half-back" },
+      "jack-edwards-1867": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Graham_(footballer,_born_1866), W:Jack_Edwards_(footballer,_born_1867), W:Jock_Inglis, W:Richard_Whittle; bit-part or minor appearances (rated 1)" },
+      "archie-goodall-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Archie_Goodall; 2 League apps, 1 goal, then to Villa on 1 Oct 1888" },
+      "john-goodall-1863": { "tier": 4, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Goodall; England cap 1888 (14 by 1898); top scorer of the first League season, 21 goals" },
+      "jack-gordon-1861": { "tier": 3, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Gordon_(footballer,_born_1863); 10 League goals incl. a hat-trick at Notts County; winger" },
+      "johnny-graham-1857": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Johnny_Graham_(footballer,_born_1857); Scotland cap 1884; ever-present in the Double season" },
+      "willie-graham-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Graham_(footballer,_born_1866), W:Jack_Edwards_(footballer,_born_1867), W:Jock_Inglis, W:Richard_Whittle; bit-part or minor appearances (rated 1)" },
+      "bob-holmes-1867": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Holmes_(footballer); England caps from 1888 (7 by 1895); ever-present, 22 League games; RAT-02 caps check: 1 England cap by 1889 (debut 7 Apr 1888, EFO match 34; not capped in 1889) (tier 4 to 3)" },
+      "bob-howarth-1865": { "tier": 4, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Howarth; 4 England caps from 1886; 18 League and 5 Cup apps at back" },
+      "jock-inglis-1859": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Graham_(footballer,_born_1866), W:Jack_Edwards_(footballer,_born_1867), W:Jock_Inglis, W:Richard_Whittle; bit-part or minor appearances (rated 1)" },
+      "robert-mills-roberts-1862": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Mills-Roberts; Wales amateur keeper (8 caps); kept goal in all five Cup ties without conceding" },
+      "sandy-robertson-1860": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Sandy_Robertson_(footballer,_born_1860); 21 of 22 League games and 3 goals at half-back" },
+      "jimmy-ross-1866": { "tier": 4, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jimmy_Ross_(footballer,_born_1866); 19 League goals (second in the League); 7 goals v Hyde 1887; nicknamed Little Demon" },
+      "david-russel-1863": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:David_Russell_(Scottish_footballer); tough-tackling centre-half, 18 apps; scored the semi-final winner" },
+      "sam-thomson-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Sammy_Thomson; 2 Scotland caps 1884; scored the third in the Final" },
+      "james-trainer-1863": { "tier": 4, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:James_Trainer; Wales caps from 1887 (20 by 1899); 20 League games in goal" },
+      "richard-whittle-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Graham_(footballer,_born_1866), W:Jack_Edwards_(footballer,_born_1867), W:Jock_Inglis, W:Richard_Whittle; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -126,13 +149,36 @@
       "jimmy-warner-1865": { "position": "goalkeeper", "source": "players-1888-89" },
       "arthur-wollaston-1865": { "position": "half-back", "source": "wp-season-1888-89" },
       "harry-yates-1861": { "position": "half-back", "source": "players-1888-89" },
-      "bob-thomas-1867": { "position": "left-wing", "source": "placeholder" }
+      "bob-thomas-1867": { "position": "full-back", "source": "wp-player" }
     },
     "dribbling": {
       "archie-hunter-1859": {
         "value": 18,
         "source": "docs/data/history/clubs/aston-villa.md: called \"a prince of dribblers\" (https://en.wikipedia.org/wiki/Archie_Hunter)"
       }
+    },
+    "footballIq": {
+      "archie-hunter-1859": { "value": 17, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain of the 1887 Cup winners, \"The Old Warhorse\"", "confidence": "placeholder" }
+    },
+    "ratings": {
+      "albert-allen-1867": { "tier": 4, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Allen; England cap 1888 with a hat-trick; top scorer, 19 goals, incl. the first League hat-trick" },
+      "walter-ashmore-1861": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "albert-brown-1862": { "tier": 3, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Brown_(footballer,_born_1862); right winger (Albert Brown), 1887 Cup winner, ever-present, 7 goals" },
+      "john-burton-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Burton_(footballer,_born_1863); wing-half and 1887 Cup finalist" },
+      "frank-coulton-1866": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Frank_Coulton; stylish full-back, 19 League and 2 Cup apps" },
+      "gershom-cox-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Gershom_Cox; ever-present full-back" },
+      "frankie-dawson-1862": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-devey-1864": { "tier": 3, "roles": ["commanding-centre-half"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Devey; centre-half, missed one game" },
+      "arthur-dixon-1867": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "batty-garvey-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "archie-goodall-1865": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Archie_Goodall; 7 goals in 14 games after joining on 1 Oct 1888" },
+      "tommy-green-1863": { "tier": 4, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Green_(footballer,_born_1863); 15 goals in 22 games, scored Villa's first League goal" },
+      "thomas-harrison-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "dennis-hodgetts-1863": { "tier": 4, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Dennis_Hodgetts; scored the first goal of the 1887 Final; England cap 1888 (6 by 1894); 10 goals in 1888-89" },
+      "archie-hunter-1859": { "tier": 5, "roles": ["prolific-scorer", "captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Archie_Hunter; captain of the 1887 Cup winners, scorer in every round, club-record 36 FA Cup goals; Football League 100 Legend" },
+      "jimmy-warner-1865": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jimmy_Warner; 1887 Cup winner; 21 League apps in goal" },
+      "arthur-wollaston-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-yates-1861": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Yates_(footballer,_born_1861); defensive wing-half, 1887 Cup winner, 13 apps" }
     }
   },
   {
@@ -200,6 +246,30 @@
       "nick-anderson-1867": { "position": "centre-forward", "source": "wp-season-1888-89-line" },
       "r-dudley-1865": { "position": "half-back", "source": "wp-season-1888-89" },
       "t-tomkyes-1866": { "position": "left-wing", "source": "wp-season-1888-89-line" }
+    },
+    "footballIq": {
+      "john-brodie-1862": { "value": 15, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in the 1889 Final and England captain on his debut", "confidence": "placeholder" }
+    },
+    "ratings": {
+      "harry-wood-1868": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Wood_(footballer,_born_1868); top scorer with 13 goals" },
+      "john-brodie-1862": { "tier": 3, "roles": ["captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Brodie_(footballer,_born_1862); England captain on his 1889 debut (3 caps), Wolves captain in the 1889 Final; 11 League goals; RAT-02 caps check: 2 England caps by April 1889 (debut Feb 1889, EFO matches 36-37), the third came later (tier 4 to 3)" },
+      "tommy-knight-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Knight_(footballer); inside-right, 7 League and 5 Cup goals" },
+      "dickie-baugh-1864": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Dickie_Baugh; right-back, England caps from 1886 (2), ever-present" },
+      "harry-allen-1866": { "tier": 4, "roles": ["commanding-centre-half"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Allen_(footballer,_born_1866); centre-half, England caps from 1888 (5 by 1890), ever-present" },
+      "charlie-mason-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Mason_(footballer,_born_1863); full-back and founder member, England caps from 1887 (3), nearly 300 games; RAT-02 caps check: 2 England caps by 1889 (1887 and Feb 1888, EFO match 32; the third in 1890) (tier 4 to 3)" },
+      "david-wykes-1867": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:David_Wykes; 4 League and 3 Cup goals after joining Aug 1888" },
+      "jack-baynton-1859": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Baynton; goalkeeper, 18 apps, played in the 1889 Final" },
+      "albert-fletcher-1867": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Fletcher_(footballer,_born_1867); right-half; England cap 1889" },
+      "arthur-lowder-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Arthur_Lowder; left-half; England cap Feb 1889" },
+      "alec-cannon-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "william-rose-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "walter-white-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "tommy-hunter-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Hunter_(footballer); winger, 20 apps, 4 goals, played in the Final" },
+      "joe-cooper-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Cooper_(footballer,_born_1865); inside forward, 21 apps, 6 goals" },
+      "john-benton-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "nick-anderson-1867": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "r-dudley-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "t-tomkyes-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -264,7 +334,7 @@
       "joe-beverley-1856": { "position": "full-back", "source": "players-1888-89" },
       "james-brown-1865": { "position": "inside-right", "source": "wp-season-1888-89-line" },
       "jimmy-douglas-1859": { "position": "half-back", "source": "players-1888-89" },
-      "james-duerden-1866": { "position": "inside-right", "source": "placeholder" },
+      "james-duerden-1866": { "position": "left-wing", "source": "wp-player" },
       "harry-fecitt-1864": { "position": "inside-right", "source": "players-1888-89-line" },
       "john-forbes-1862": { "position": "full-back", "source": "players-1888-89" },
       "jimmy-forrest-1864": { "position": "half-back", "source": "players-1888-89" },
@@ -286,6 +356,31 @@
         "value": 18,
         "source": "docs/data/history/PLAYERS_1888-89.md: nickname \"Prince of Dribblers\" (https://en.wikipedia.org/wiki/Jack_Southworth)"
       }
+    },
+    "ratings": {
+      "willie-almond-1868": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Willie_Almond; centre-half, 21 apps" },
+      "herby-arthur-1863": { "tier": 4, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Herby_Arthur; 7 England caps 1885-87, three Cup wins by 1886" },
+      "john-barton-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "james-beresford-1860": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; 12 apps, 4 goals" },
+      "joe-beverley-1856": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Beverley; 3 England caps 1884, full-back" },
+      "james-brown-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "jimmy-douglas-1859": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jimmy_Douglas_(Scottish_footballer); half-back, Scotland cap 1880, at the club since 1880" },
+      "james-duerden-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-fecitt-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Fecitt; 1885/86 Cup winner, 12 League goals" },
+      "john-forbes-1862": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: https://spartacus-educational.com/BLACKBforbes.htm; full-back, 5 Scotland caps" },
+      "jimmy-forrest-1864": { "tier": 5, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jimmy_Forrest_(footballer), https://www.brfcs.com/player-archive/james-henry-forrest/; first professional to play for England, caps from 1884 (11 by 1890), Cup winner 1884-86" },
+      "robert-haresnape-1866": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Haresnape; winger, hat-trick in the 8-1 v Villa" },
+      "william-holden-1860": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "billy-mcowen-1871": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "w-mitchell-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "robert-porter-1867": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "jack-southworth-1866": { "tier": 4, "roles": ["prolific-scorer", "skilful-dribbler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Southworth; 17 League and 4 Cup goals, four v Villa; nicknamed Prince of Dribblers; England caps from 1889" },
+      "james-southworth-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:James_Southworth; left-back, 19 apps" },
+      "james-stothert-1870": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "fergus-suter-1857": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Fergus_Suter; one League game in 1888-89; earlier four Finals, three wins" },
+      "william-townley-1866": { "tier": 3, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Townley; left winger, 8 League goals; England caps from 1889" },
+      "nat-walton-1867": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Nat_Walton; 1886 Cup winner, 10 League goals" },
+      "bernard-whittaker-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -310,7 +405,7 @@
       "w-flitcroft-1864",
       "d-mercer-1865",
       "john-mitchell-1861",
-      "jimmy-turner-1865",
+      "jimmy-turner-1865-2",
       "e-siddons-1866",
       "w-simmers-1865",
       "frank-dyer-1867",
@@ -336,7 +431,7 @@
       "w-flitcroft-1864": 1,
       "d-mercer-1865": 1,
       "john-mitchell-1861": 1,
-      "jimmy-turner-1865": 1,
+      "jimmy-turner-1865-2": 1,
       "e-siddons-1866": 1,
       "w-simmers-1865": 1,
       "frank-dyer-1867": 1,
@@ -362,12 +457,38 @@
       "w-flitcroft-1864": { "position": "full-back", "source": "wp-season-1888-89" },
       "d-mercer-1865": { "position": "full-back", "source": "wp-season-1888-89" },
       "john-mitchell-1861": { "position": "full-back", "source": "wp-season-1888-89" },
-      "jimmy-turner-1865": { "position": "left-wing", "source": "wp-season-1888-89-line" },
+      "jimmy-turner-1865-2": { "position": "left-wing", "source": "wp-season-1888-89-line" },
       "e-siddons-1866": { "position": "full-back", "source": "wp-season-1888-89" },
       "w-simmers-1865": { "position": "full-back", "source": "wp-season-1888-89" },
       "frank-dyer-1867": { "position": "inside-right", "source": "wp-season-1888-89-line" },
       "h-mcguinness-1866": { "position": "inside-left", "source": "wp-season-1888-89-line" },
       "jim-parkinson-1865": { "position": "full-back", "source": "wp-season-1888-89" }
+    },
+    "ratings": {
+      "james-brogan-1864": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:James_Brogan_(footballer,_born_1865); ever-present top scorer, 13 goals" },
+      "kenny-davenport-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Kenny_Davenport; England caps 1885 and 1890; ever-present, 11 goals; scored the first League goal" },
+      "john-milne-1866": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Milne_(English_footballer); ever-present, 6 goals" },
+      "david-weir-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Davie_Weir_(footballer); ever-present, 10 goals incl. a hat-trick; England caps from 1889" },
+      "bob-roberts-1864": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Roberts_(footballer,_born_1864); wing-half, 9 Wales caps (career); ever-present" },
+      "alexander-barbour-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alexander_Barbour; 1885 Scottish Cup winner, 1 Scotland cap; 9 goals in 14" },
+      "harry-tyrer-1868": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Tyrer_(footballer,_born_1868); bit-part or minor appearances (rated 1)" },
+      "peter-bullough-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Peter_Bullough; right-half, 15 apps" },
+      "charlie-harrison-1861": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Harrison_(footballer,_born_1861); goalkeeper, 19 apps" },
+      "di-jones-1867": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Di_Jones; left-back, two Welsh Cups with Chirk" },
+      "bethel-robinson-1861": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bethel_Robinson; full-back, 16-18 apps" },
+      "thomas-coupar-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "g-owen-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "j-scowcroft-1861": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "sam-gillam-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "w-flitcroft-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "d-mercer-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "john-mitchell-1861": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "jimmy-turner-1865-2": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "e-siddons-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "w-simmers-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "frank-dyer-1867": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "h-mcguinness-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "jim-parkinson-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -438,6 +559,28 @@
       "luther-walker-1862": { "position": "full-back", "source": "wp-season-1888-89" },
       "joe-wilson-1865": { "position": "left-wing", "source": "players-1888-89" },
       "george-woodhall-1864": { "position": "centre-forward", "source": "players-1888-89-line" }
+    },
+    "ratings": {
+      "billy-bassett-1869": { "tier": 4, "roles": ["fast-winger", "skilful-dribbler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Bassett; star of the 1888 Cup final, England cap 1888 (16 by 1896), joint top scorer with 11 goals" },
+      "jem-bayliss-1865": { "tier": 3, "roles": ["captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jem_Bayliss, https://spartacus-educational.com/Fwba.htm; captained the 1888 Cup winners and opened the scoring in the Final" },
+      "fredrick-crabtree-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-green-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; full-back, 9 League and 4 Cup apps" },
+      "george-haynes-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "billy-hendry-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Hendry; centre-forward, 16 apps" },
+      "ezra-horton-1864": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Ezra_Horton; defensive right-half nicknamed Ironsides, three Finals" },
+      "jack-horton-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Horton_(footballer,_born_1866); full-back, 19 apps" },
+      "albert-millard-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harold-oliver-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "tom-pearson-1866": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tom_Pearson_(footballer); inside left in the 1887 and 1888 Finals, ever-present, joint top scorer 11" },
+      "charlie-perry-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Perry_(footballer,_born_1866); centre-half, 1888 Cup winner" },
+      "walter-perry-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Walter_Perry_(footballer); 4 League and 6 Cup goals" },
+      "alexander-ramsey-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "bob-roberts-1859": { "tier": 3, "roles": ["tall-goalkeeper", "safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Roberts_(footballer,_born_1859); 6 ft 4 in keeper, England 1887, 1888, 1890, 1888 Cup winner, ever-present; RAT-02 caps check: 2 England caps by 1889 (1887 and 7 Apr 1888, EFO match 34); the third was 1890 (tier 4 to 3)" },
+      "charlie-shaw-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "george-timmins-1863": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Timmins_(footballer); left-half, three Finals, ever-present, called a hard, fearless man" },
+      "luther-walker-1862": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; full-back, 12 apps" },
+      "joe-wilson-1865": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Wilson_(footballer,_born_1861); outside left, 1888 Cup winner, scored the club's first League goal" },
+      "george-woodhall-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Woodhall; scored the 1888 Final winner; 2 England caps 1888" }
     }
   },
   {
@@ -514,6 +657,30 @@
       "arthur-wilkinson-1865": { "position": "right-wing", "source": "wp-player" },
       "jonathan-wilkinson-1864": { "position": "half-back", "source": "wp-season-1888-89" },
       "j-woods-1865": { "position": "half-back", "source": "wp-season-1888-89" }
+    },
+    "ratings": {
+      "billy-barbour-1865": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Barbour; top scorer, 13 goals" },
+      "jim-bonar-1866": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jim_Bonar; forward, 17 apps" },
+      "bob-brand-1865": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Brand; 11 goals in 16, the club's first League hat-trick" },
+      "peter-chippendale-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "hugh-galbraith-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "pat-gallocher-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "george-haworth-1863": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Haworth; half-back since 1882, England caps from 1887 (5), 1885 Cup winner on loan" },
+      "j-holden-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "johnny-horne-1862": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Johnny_Horne; ever-present amateur keeper, held Preston goalless" },
+      "john-kirkham-1869": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_B._Kirkham; 12 goals in 19 games, two on debut" },
+      "joe-lofthouse-1864": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Lofthouse; winger, 7 England caps 1885-87, four Cups with Blackburn" },
+      "robert-macbeth-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "john-mclellan-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_McLellan_(footballer); full-back from Hearts" },
+      "henry-parkinson-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "luther-pemberton-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; half-back, 16 apps" },
+      "j-robertson-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "stephen-smith-singleton-1863": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "john-stevenson-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Stevenson_(footballer,_born_1862); ever-present full-back" },
+      "james-tattersall-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:James_Tattersall; defender, about 100 League apps to 1893" },
+      "arthur-wilkinson-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "jonathan-wilkinson-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "j-woods-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -544,7 +711,7 @@
       "george-davie-1865",
       "mike-higgins-1865",
       "robert-jones-1864",
-      "bob-kelso-1863",
+      "bob-kelso-1865",
       "jack-keys-1865",
       "r-morris-1865",
       "henry-parkinson-1865",
@@ -557,6 +724,8 @@
       "joe-davies-1870"
     ],
     "fanTiers": {
+      "joe-davies-1870": 1,
+      "frank-sugg-1862": 2,
       "edgar-chadwick-1869": 1,
       "johnny-holt-1865": 1,
       "george-dobson-1862": 3,
@@ -581,7 +750,7 @@
       "george-davie-1865": 1,
       "mike-higgins-1865": 1,
       "robert-jones-1864": 1,
-      "bob-kelso-1863": 1,
+      "bob-kelso-1865": 1,
       "jack-keys-1865": 1,
       "r-morris-1865": 1,
       "henry-parkinson-1865": 1,
@@ -616,7 +785,7 @@
       "george-davie-1865": { "position": "centre-forward", "source": "wp-season-1888-89" },
       "mike-higgins-1865": { "position": "half-back", "source": "wp-season-1888-89" },
       "robert-jones-1864": { "position": "full-back", "source": "wp-season-1888-89" },
-      "bob-kelso-1863": { "position": "full-back", "source": "wp-season-1888-89" },
+      "bob-kelso-1865": { "position": "full-back", "source": "wp-season-1888-89" },
       "jack-keys-1865": { "position": "centre-forward", "source": "wp-season-1888-89" },
       "r-morris-1865": { "position": "centre-forward", "source": "wp-season-1888-89" },
       "henry-parkinson-1865": { "position": "half-back", "source": "wp-season-1888-89" },
@@ -627,6 +796,46 @@
       "walter-wilson-1864": { "position": "full-back", "source": "wp-season-1888-89" },
       "frank-sugg-1862": { "position": "centre-forward", "source": "wp-season-1888-89" },
       "joe-davies-1870": { "position": "right-wing", "source": "wp-season-1888-89" }
+    },
+    "footballIq": {
+      "nick-ross-1863": { "value": 18, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: Preston's captain, called a \"footballing genius\" by William Pickford (1906)", "confidence": "placeholder" }
+    },
+    "ratings": {
+      "joe-davies-1870": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joe_Davies_(footballer,_born_1870); 8 apps and 2 goals; first of 11 Wales caps on 15 Apr 1889 (1 cap by the end of 1888-89, tier 3 rule 1-2 caps) (RAT-02)" },
+      "frank-sugg-1862": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Frank_Sugg; 9 of 22 League games at centre forward, no League goal; Burnley and Wednesday captain earlier; no football caps (RAT-02)" },
+      "edgar-chadwick-1869": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Edgar_Chadwick; inside left, ever-present top scorer (6)" },
+      "johnny-holt-1865": { "tier": 2, "roles": ["commanding-centre-half"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Johnny_Holt; 5 ft 5 in centre-half signed from Bootle in 1888, known for crafty fouls" },
+      "george-dobson-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Dobson_(footballer,_born_1862); right-back, about 130 pre-League games" },
+      "robert-smalley-1865": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Smalley; first-choice goalkeeper since Oct 1887" },
+      "nick-ross-1863": { "tier": 4, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Nick_Ross_(footballer,_born_1862); Preston's captain and star, called a footballing genius by Pickford (1906); first full-back to score in the League" },
+      "john-weir-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Weir_(footballer); half-back, 16 apps" },
+      "george-farmer-1865": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Farmer_(Welsh_footballer); wing-half, 2 Wales caps, at the club since 1885" },
+      "robert-watson-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Watson_(footballer); inside right, 18 apps, 4-5 goals" },
+      "james-costley-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "alec-dick-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alec_Dick_(footballer); full-back, Everton's first Scottish professional" },
+      "david-waugh-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "william-brown-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "alex-mckinnon-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "alf-milward-1865": { "tier": 2, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alf_Milward; outside left, debut Nov 1888" },
+      "jack-angus-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "george-fleming-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "charles-jolliffe-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "william-lewis-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "william-briscoe-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "albert-chadwick-1866": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "jas-coyne-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "george-davie-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page, evertonresults; bit-part or minor appearances (rated 1)" },
+      "mike-higgins-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "robert-jones-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "bob-kelso-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "jack-keys-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "r-morris-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "henry-parkinson-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "hugh-pollock-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "roberts-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "george-stephenson-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-warmby-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "walter-wilson-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -686,14 +895,38 @@
       "walter-cox-1865": { "position": "goalkeeper", "source": "players-1888-89" },
       "william-tait-1864": { "position": "inside-left", "source": "players-1888-89-line" },
       "ross-mcmahon-1865": { "position": "centre-forward", "source": "players-1888-89" },
-      "thomas-midgley-1860": { "position": "full-back", "source": "placeholder" },
+      "thomas-midgley-1860": { "position": "inside-left", "source": "wp-player-line" },
       "alec-brady-1865": { "position": "inside-right", "source": "players-1888-89-line" },
       "fred-poland-1865": { "position": "centre-forward", "source": "players-1888-89" },
       "william-mckay-1865": { "position": "inside-left", "source": "players-1888-89-line" },
       "william-brady-1870": { "position": "right-wing", "source": "players-1888-89-line" },
       "robert-kay-1865": { "position": "goalkeeper", "source": "players-1888-89" },
       "william-smith-1865": { "position": "goalkeeper", "source": "players-1888-89" },
-      "robert-duckworth-1865": { "position": "right-wing", "source": "placeholder" }
+      "robert-duckworth-1865": { "position": "inside-right", "source": "wp-player" }
+    },
+    "footballIq": {
+      "dan-friel-1860": { "value": 15, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: club captain since 1883, 300+ games", "confidence": "placeholder" }
+    },
+    "ratings": {
+      "dan-friel-1860": { "tier": 3, "roles": ["captain-leader"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Dan_Friel; centre-half and captain since 1883, the only ever-present" },
+      "john-yates-1861": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Yates_(footballer,_born_1861); left winger, 1883 Cup winner with Olympic, 5 goals; England cap 1889 with a hat-trick" },
+      "pat-gallocher-1865": { "tier": 3, "roles": ["fast-winger", "skilful-dribbler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Pat_Gallocher; quick, tricky inside forward; scored the first League goal; top scorer in all competitions (9)" },
+      "sandy-lang-1865": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Sandy_Lang; full-back and captain, 21 apps" },
+      "william-bury-1865": { "tier": 2, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Bury_(footballer); hard-tackling full-back, 20 apps" },
+      "jack-keenan-1865": { "tier": 3, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Keenan_(footballer); strong half-back, 20 apps, close to an England cap" },
+      "bill-mcfettridge-1865": { "tier": 2, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bill_McFettridge; robust half-back, 16 apps" },
+      "jack-abrahams-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Abrahams; wing-half, 13 apps" },
+      "walter-cox-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Walter_Cox_(footballer,_born_1863); goalkeeper, 13 League games and both Cup ties" },
+      "william-tait-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Tait_(footballer); inside forward, scored the first League hat-trick before leaving in October" },
+      "ross-mcmahon-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Ross_McMahon; bit-part or minor appearances (rated 1)" },
+      "thomas-midgley-1860": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Thomas_Midgley_(footballer); bit-part or minor appearances (rated 1)" },
+      "alec-brady-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alec_Brady; inside forward, credited with 7 League goals" },
+      "fred-poland-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Fred_Poland; centre forward, 9 apps, 5 goals" },
+      "william-mckay-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_McKay_(footballer); inside forward, 7 goals in 14 apps" },
+      "william-brady-1870": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Brady_(footballer); bit-part or minor appearances (rated 1)" },
+      "robert-kay-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Robert_Kay_(footballer); bit-part or minor appearances (rated 1)" },
+      "william-smith-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Smith_(footballer,_born_1865); bit-part or minor appearances (rated 1)" },
+      "robert-duckworth-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: REVIEW_1888-89_FINDINGS.md; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -778,6 +1011,28 @@
       "benjamin-spilsbury-1865": { "position": "inside-right", "source": "wp-player" },
       "albert-williamson-1864": { "position": "half-back", "source": "players-1888-89" },
       "levi-wright-1864": { "position": "half-back", "source": "wp-season-1888-89" }
+    },
+    "ratings": {
+      "george-bakewell-1865": { "tier": 2, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Bakewell; thin and fast winger, 16 apps, 6 goals" },
+      "william-chatterton-1861": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Chatterton; 5 apps, 1 goal" },
+      "lewis-cooper-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Lewis_Cooper; forward, 8 goals in 15" },
+      "archibald-ferguson-1863": { "tier": 2, "roles": ["long-kicker"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Archibald_Ferguson; full-back and a long kicker, 16 apps" },
+      "alex-higgins-1863": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alex_Higgins_(footballer,_born_1863); Scotland cap 1885 with a hat-trick; top scorer, 11 goals" },
+      "william-hopewell-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "arthur-latham-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Arthur_Latham_(footballer); full-back, 20 apps" },
+      "john-lees-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "joseph-marshall-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Joseph_Marshall_(footballer); goalkeeper, 16 apps" },
+      "isaac-monks-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "haydn-morley-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Haydn_Morley; left-back, 4 apps and 2 Cup ties" },
+      "thomas-needham-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "ruben-pitman-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-plackett-1866": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Plackett; 16 apps, 2 goals" },
+      "lawrence-plackett-1869": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Lawrence_Plackett; ever-present, 7 goals" },
+      "walter-roulstone-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Walter_Roulstone; left half, 21 apps" },
+      "j-smith-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "benjamin-spilsbury-1865": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Benjamin_Spilsbury; amateur with 3 England caps; one League game" },
+      "albert-williamson-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Williamson; right half, 19 apps" },
+      "levi-wright-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Levi_Wright; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -804,7 +1059,7 @@
       "bob-jardine-1864",
       "jt-marshall-1864",
       "billy-may-1864",
-      "edward-may-1865",
+      "teddy-may-1865",
       "tom-mclean-1863",
       "albert-moore-1865",
       "haydn-morley-1864",
@@ -821,6 +1076,9 @@
       "tom-widdowson-1863"
     ],
     "fanTiers": {
+      "fred-weightman-1865": 1,
+      "hugh-owen-1864": 1,
+      "charles-dobson-1865": 2,
       "thomas-allin-1865": 1,
       "george-brown-1863": 1,
       "john-clements-1864": 1,
@@ -835,7 +1093,7 @@
       "harry-jackson-1865": 1,
       "bob-jardine-1864": 1,
       "billy-may-1864": 1,
-      "edward-may-1865": 1,
+      "teddy-may-1865": 1,
       "tom-mclean-1863": 1,
       "albert-moore-1865": 2,
       "alf-shelton-1865": 2,
@@ -867,7 +1125,7 @@
       "bob-jardine-1864": { "position": "right-wing", "source": "players-1888-89-line" },
       "jt-marshall-1864": { "position": "inside-left", "source": "wp-season-1888-89-line" },
       "billy-may-1864": { "position": "half-back", "source": "wp-season-1888-89" },
-      "edward-may-1865": { "position": "left-wing", "source": "players-1888-89" },
+      "teddy-may-1865": { "position": "left-wing", "source": "players-1888-89" },
       "tom-mclean-1863": { "position": "full-back", "source": "players-1888-89" },
       "albert-moore-1865": { "position": "centre-forward", "source": "players-1888-89-line" },
       "haydn-morley-1864": { "position": "full-back", "source": "players-1888-89" },
@@ -882,6 +1140,33 @@
       "edwin-wardle-1864": { "position": "half-back", "source": "wp-season-1888-89" },
       "fred-weightman-1865": { "position": "inside-right", "source": "wp-season-1888-89-line" },
       "tom-widdowson-1863": { "position": "goalkeeper", "source": "players-1888-89" }
+    },
+    "ratings": {
+      "haydn-morley-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Haydn_Morley; left-back, 2 League apps for Notts County and 4 League apps and 2 Cup ties for Derby in 1888-89, same man and tier as his Derby entry; no caps (RAT-02)" },
+      "thomas-allin-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "george-brown-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_H._Brown_(footballer); wing half, 19 apps" },
+      "john-clements-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:John_Clements_(footballer); full-back, 12 League apps plus Cup" },
+      "henry-cursham-1863": { "tier": 4, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Cursham; 8 England caps 1880-84 and the FA Cup scoring record (49); only 8 League apps in 1888-89" },
+      "harry-daft-1866": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Daft; outside left, joint top scorer (9); England cap Mar 1889" },
+      "herbert-emmitt-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "william-gunn-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Gunn_(cricketer); 2 England football caps 1884; 1 League app" },
+      "frank-guttridge-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Frank_Guttridge; full-back, 17 apps" },
+      "ted-harker-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "bill-hodder-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bill_Hodder; forward, 20 apps, 3 goals" },
+      "jack-holland-1861": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Holland_(footballer,_born_1861); goalkeeper, 9 apps" },
+      "harry-jackson-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Harry_Jackson_(footballer,_born_1864); bit-part or minor appearances (rated 1)" },
+      "bob-jardine-1864": { "tier": 3, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Jardine; joint top scorer (9), first man to score five in a League game" },
+      "billy-may-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "teddy-may-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Teddy_May; left winger, 11 apps, 3 goals" },
+      "tom-mclean-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; full-back, 12 apps" },
+      "albert-moore-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Moore_(footballer,_born_1863); forward, scored the first League goal" },
+      "alf-shelton-1865": { "tier": 3, "roles": ["tireless-runner"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alf_Shelton; left half known for stamina and heading, 21 apps; England caps from 1889" },
+      "charlie-shelton-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charlie_Shelton; left half, England cap 1888, 15 apps" },
+      "mordecai-sherwin-1862": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Mordecai_Sherwin; goalkeeper called the idol of the crowd; 3 Cup ties and 1 League game" },
+      "herbert-snook-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "ben-warburton-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "edwin-wardle-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "tom-widdowson-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tom_Widdowson; goalkeeper, 12 apps" }
     }
   },
   {
@@ -895,7 +1180,7 @@
       "alf-underwood-1869",
       "albert-bourne-1865",
       "edgar-montford-1864",
-      "bob-ramsay-1863",
+      "bob-ramsay-1865",
       "george-shutt-1864",
       "elijah-smith-1863",
       "billy-hendry-1865",
@@ -922,11 +1207,12 @@
       "bill-smalley-1865"
     ],
     "fanTiers": {
+      "charlie-hassall-1864": 1,
       "bill-rowley-1863": 3,
       "wilf-merritt-1865": 1,
       "tommy-clare-1865": 3,
       "alf-underwood-1869": 2,
-      "bob-ramsay-1863": 2,
+      "bob-ramsay-1865": 2,
       "george-shutt-1864": 3,
       "elijah-smith-1863": 2,
       "billy-hendry-1865": 1,
@@ -953,7 +1239,7 @@
       "alf-underwood-1869": { "position": "full-back", "source": "players-1888-89" },
       "albert-bourne-1865": { "position": "full-back", "source": "wp-season-1888-89" },
       "edgar-montford-1864": { "position": "full-back", "source": "wp-season-1888-89" },
-      "bob-ramsay-1863": { "position": "full-back", "source": "players-1888-89" },
+      "bob-ramsay-1865": { "position": "full-back", "source": "players-1888-89" },
       "george-shutt-1864": { "position": "half-back", "source": "players-1888-89" },
       "elijah-smith-1863": { "position": "half-back", "source": "players-1888-89" },
       "billy-hendry-1865": { "position": "full-back", "source": "players-1888-89-line" },
@@ -978,6 +1264,33 @@
       "billy-hutchinson-1865": { "position": "right-wing", "source": "wp-player" },
       "thomas-moore-1865": { "position": "centre-forward", "source": "wp-player" },
       "bill-smalley-1865": { "position": "inside-right", "source": "wp-season-1888-89-line" }
+    },
+    "footballIq": {
+      "tommy-clare-1865": { "value": 14, "source": "generated D65 (R-812): band from the sourced captaincy fact; docs/data/history/PLAYERS_1888-89.md: captain in 1888, 4 England caps", "confidence": "placeholder" }
+    },
+    "ratings": {
+      "bill-rowley-1863": { "tier": 3, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bill_Rowley; keeper, England cap 1889, 21 apps" },
+      "wilf-merritt-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "tommy-clare-1865": { "tier": 3, "roles": ["captain-leader", "tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tommy_Clare; right-back and captain 1888, England caps from 1889 (4); RAT-02 caps check: 1 England cap by 1889 (debut 2 Mar 1889, EFO match 36); the other 3 are 1892-94 (tier 4 to 3)" },
+      "alf-underwood-1869": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alf_Underwood; left-back at 19, ever-present" },
+      "bob-ramsay-1865": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Ramsay_(footballer); full-back/half-back, 21 apps" },
+      "george-shutt-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Shutt; half-back, England cap 1886, 21 apps" },
+      "elijah-smith-1863": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Elijah_Smith_(footballer); half-back at the club since 1883, 21 apps" },
+      "billy-hendry-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Hendry; bit-part or minor appearances (rated 1)" },
+      "bob-mcskimming-1864": { "tier": 3, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_McSkimming; forward and sprinter, ever-present top scorer (6)" },
+      "alf-edge-1865": { "tier": 2, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Alf_Edge; quick, versatile inside forward, 20 apps, 3 goals" },
+      "bob-milarvie-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bob_Milarvie; forward, 15 apps, 5 goals" },
+      "billy-tunnicliffe-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Tunnicliffe_(footballer,_born_1864); bit-part or minor appearances (rated 1)" },
+      "jimmy-sloane-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jimmy_Sloane; centre forward, 11 apps, 2 goals" },
+      "frank-staton-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Frank_Staton; bit-part or minor appearances (rated 1)" },
+      "george-lawton-1864": { "tier": 2, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:George_Lawton_(footballer,_born_1862); right winger, 13 apps" },
+      "jimmy-sayer-1865": { "tier": 3, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jimmy_Sayer; outside right nicknamed Greyhound for his pace, England cap 1887; 7 apps" },
+      "george-slater-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "harry-montford-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "tom-wainwright-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "bob-barr-1864": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "alfred-dempsey-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: season page; bit-part or minor appearances (rated 1)" },
+      "bill-smalley-1865": { "tier": 1, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Bill_Smalley; bit-part or minor appearances (rated 1)" }
     }
   },
   {
@@ -1011,6 +1324,9 @@
       "horatio-davies-1866": { "position": "half-back", "source": "placeholder" },
       "edgar-phillips-1864": { "position": "full-back", "source": "placeholder" },
       "timothy-king-1862": { "position": "half-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "william-moon-1868": { "tier": 4, "roles": ["safe-goalkeeper"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Moon; goalkeeper, first capped 1888 (7 caps)" }
     }
   },
   {
@@ -1044,6 +1360,9 @@
       "joseph-johnson-1868": { "position": "half-back", "source": "placeholder" },
       "noah-carter-1865": { "position": "full-back", "source": "placeholder" },
       "tom-jones-1866": { "position": "full-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "bambridge-charles-1858": { "tier": 5, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charles_Bambridge; very fast winger, 18 England caps 1879-87, twice captain; near the end of his career" }
     }
   },
   {
@@ -1137,6 +1456,9 @@
       "arthur-leighton-1863": { "position": "half-back", "source": "placeholder" },
       "mark-wright-1861": { "position": "full-back", "source": "placeholder" },
       "nathan-carter-1865": { "position": "full-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "tinsley-lindley-1865": { "tier": 5, "roles": ["prolific-scorer"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Tinsley_Lindley; amateur England centre forward, 14 goals in 13 internationals" }
     }
   },
   {
@@ -1170,6 +1492,9 @@
       "william-mcvicker-1867": { "position": "half-back", "source": "placeholder" },
       "joseph-thomas-1867": { "position": "full-back", "source": "placeholder" },
       "elijah-walker-1861": { "position": "half-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "jack-peden-1863": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Jack_Peden; outside left from 1886, Ireland caps (24 career)" }
     }
   },
   {
@@ -1235,6 +1560,9 @@
       "frank-sissons-1865": { "position": "inside-right", "source": "placeholder" },
       "walter-gillam-1866": { "position": "half-back", "source": "placeholder" },
       "john-campbell-1869": { "position": "half-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "andrew-watson-1856": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Andrew_Watson_(footballer,_born_1856); 3 Scotland caps 1881-82, probably paid by Bootle from 1887" }
     }
   },
   {
@@ -1422,6 +1750,9 @@
       "albert-carter-1866": { "position": "half-back", "source": "placeholder" },
       "jeremiah-smith-1867": { "position": "full-back", "source": "placeholder" },
       "nathaniel-harris-1864": { "position": "half-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "william-bell-1860": { "tier": 4, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:William_Bell_(Welsh_footballer); Crewe's first international, 5 Wales caps 1881-86" }
     }
   },
   {
@@ -1455,6 +1786,11 @@
       "george-gillingham-1865": { "position": "half-back", "source": "placeholder" },
       "percy-walters-1863": { "position": "full-back", "source": "wp-player" },
       "arthur-walters-1864": { "position": "full-back", "source": "wp-player" }
+    },
+    "ratings": {
+      "charles-wreford-brown-1866": { "tier": 3, "roles": ["commanding-centre-half"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Charles_Wreford-Brown; centre-half, England caps from 1889" },
+      "percy-walters-1863": { "tier": 5, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Percy_Walters; England full-back, 13 caps, 5 as captain" },
+      "arthur-walters-1864": { "tier": 4, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Percy_Walters; Percy's partner in England's leading full-back pair" }
     }
   },
   {
@@ -1518,6 +1854,9 @@
       "seth-wilson-1864": { "position": "half-back", "source": "placeholder" },
       "james-baker-1861": { "position": "full-back", "source": "placeholder" },
       "simon-evans-1861": { "position": "half-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "fred-geary-1868": { "tier": 2, "roles": ["fast-winger"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Fred_Geary; fast centre forward" }
     }
   },
   {
@@ -1555,6 +1894,10 @@
       "tom-cawley-1866": { "position": "full-back", "source": "placeholder" },
       "albert-mumford-1865": { "position": "half-back", "source": "placeholder" },
       "michael-whitham-1867": { "position": "full-back", "source": "wp-player" }
+    },
+    "ratings": {
+      "teddy-brayshaw-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Teddy_Brayshaw; centre-half, England cap 1887" },
+      "billy-betts-1864": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Billy_Betts; centre-half and England international" }
     }
   },
   {
@@ -1649,6 +1992,9 @@
       "george-short-1866": { "position": "half-back", "source": "placeholder" },
       "ted-hill-1865": { "position": "full-back", "source": "placeholder" },
       "jonah-edwards-1868": { "position": "inside-right", "source": "placeholder" }
+    },
+    "ratings": {
+      "caesar-jenkyns-1866": { "tier": 2, "roles": ["tough-tackler"], "source": "docs/data/history/PLAYERS_1888-89.md: W:Caesar_Jenkyns; rugged defender who joined in 1888" }
     }
   },
   {
@@ -1683,6 +2029,10 @@
       "oliver-lewis-1869": { "position": "left-wing", "source": "placeholder" },
       "fred-martin-1861": { "position": "half-back", "source": "placeholder" },
       "ben-lee-1865": { "position": "half-back", "source": "placeholder" }
+    },
+    "ratings": {
+      "albert-aldridge-1863": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Aldridge; England full-back, 1888 Cup winner with WBA" },
+      "alf-jones-1861": { "tier": 3, "roles": [], "source": "docs/data/history/PLAYERS_1888-89.md: W:Albert_Aldridge; England full-back" }
     }
   },
   {
@@ -1713,6 +2063,3641 @@
       "rowland-morgan-1863": { "position": "half-back", "source": "placeholder" },
       "jabez-cooper-1868": { "position": "full-back", "source": "placeholder" },
       "bernard-baker-1862": { "position": "half-back", "source": "placeholder" }
+    }
+  },
+  {
+    "club": "abercorn",
+    "ground": "underwood-park",
+    "players": [
+      "james-fleming-1865",
+      "andrew-cuthbertson-1865",
+      "david-cuthbertson-1865",
+      "james-johnston-1865",
+      "james-bowie-1865",
+      "john-reid-1865",
+      "alex-wallace-1865",
+      "thomas-nicol-1865",
+      "peter-mclaren-1865",
+      "robert-buchanan-1867",
+      "john-bonnar-1865",
+      "bob-barr-1865",
+      "john-mcintyre-abercorn-1865",
+      "william-clark-abercorn-1865",
+      "john-k-black-abercorn-1865",
+      "james-fulton-abercorn-1865",
+      "george-buchanan-abercorn-1865",
+      "john-goudie-abercorn-1865",
+      "john-paterson-abercorn-1865",
+      "alex-inglis-abercorn-1865",
+      "archie-mcauley-abercorn-1865",
+      "william-fulton-abercorn-1865",
+      "alex-martin-abercorn-1865",
+      "john-allander-abercorn-1865"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Abercorn line-ups on the London Hearts pages (28 Mar, 25 Apr 1891); the two pages give the same eleven. Not the full squad. Sources: https://londonhearts.com/scores/games/189103281.html, https://londonhearts.com/scores/games/189104251.html. R-443: Bob Barr (Robert Barr, b. Apr 1865 Kilmarnock): Abercorn 1889-1894 per his Wikipedia infobox and text - https://en.wikipedia.org/wiki/Bob_Barr_(football) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "james-fleming-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-cuthbertson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "david-cuthbertson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-johnston-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-bowie-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-reid-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-wallace-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "thomas-nicol-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "peter-mclaren-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-buchanan-1867": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-bonnar-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "bob-barr-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-mcintyre-abercorn-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-clark-abercorn-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-k-black-abercorn-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-fulton-abercorn-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "george-buchanan-abercorn-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-goudie-abercorn-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-paterson-abercorn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-inglis-abercorn-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "archie-mcauley-abercorn-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-fulton-abercorn-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-martin-abercorn-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-allander-abercorn-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "cambuslang",
+    "ground": "whitefield-park",
+    "players": [
+      "sydney-ross-1865",
+      "william-smith-1865-2",
+      "james-collins-1865",
+      "john-russell-1865",
+      "andrew-jackson-1865",
+      "jimmy-jamieson-1865",
+      "james-low-1865",
+      "john-buchanan-1865",
+      "allan-maxwell-1865",
+      "hugh-gourlay-1865",
+      "robert-brown-1865",
+      "archibald-scoular-1865",
+      "robert-guy-1865",
+      "james-ramsay-1865",
+      "ebenezer-white-1864",
+      "philip-walker-1864"
+    ],
+    "positions": {
+      "sydney-ross-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-smith-1865-2": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-collins-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-russell-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-jackson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jimmy-jamieson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-low-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-buchanan-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "allan-maxwell-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "hugh-gourlay-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-brown-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "archibald-scoular-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "robert-guy-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-ramsay-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "ebenezer-white-1864": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "philip-walker-1864": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ebenezer-white-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "philip-walker-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Cambuslang line-ups on the London Hearts pages (14 Feb, 2 May 1891). Not the full squad. Sources: https://londonhearts.com/scores/games/189102141.html, https://londonhearts.com/scores/games/189105021.html.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "celtic",
+    "ground": "celtic-park-1888",
+    "players": [
+      "james-bell-1865",
+      "jerry-reynolds-1867",
+      "mick-mckeown-1865",
+      "willie-maley-1868",
+      "james-kelly-1865",
+      "james-mclaren-1865",
+      "john-madden-1865",
+      "peter-dowds-1871",
+      "michael-dunbar-1865",
+      "bernard-crossan-1865",
+      "patrick-gallacher-1865",
+      "james-boyle-1865",
+      "john-campbell-1872",
+      "jacob-shaw-1868",
+      "ernest-ward-1866",
+      "jabez-martin-1862"
+    ],
+    "positions": {
+      "james-bell-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jerry-reynolds-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "mick-mckeown-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "willie-maley-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-kelly-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mclaren-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-madden-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "peter-dowds-1871": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "michael-dunbar-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "bernard-crossan-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "patrick-gallacher-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-boyle-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-campbell-1872": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jacob-shaw-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ernest-ward-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jabez-martin-1862": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jacob-shaw-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ernest-ward-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jabez-martin-1862": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: 3rd in 1890-91 after a 4-point deduction. Celtic line-ups printed on the two London Hearts match pages (23 Aug 1890, 28 Feb 1891) plus Wikipedia career spans (Campbell 1890-95). Not the full squad. Sources: https://londonhearts.com/scores/games/189008231.html, https://londonhearts.com/scores/games/189102281.html. | PREP-DEDUPE2: removed willie-groves-1865 (wrong listing for 1890-91: at West Bromwi) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "cowlairs",
+    "ground": "gourlay-park",
+    "players": [
+      "thomas-duff-1865",
+      "william-mcleod-1865",
+      "james-masterton-1865",
+      "james-mcpherson-1865",
+      "james-binks-1865",
+      "andrew-dickson-1865",
+      "thomas-henderson-1865",
+      "andrew-bishop-1865",
+      "thomas-lyle-1865",
+      "john-shanks-1865",
+      "christopher-wright-1864",
+      "emanuel-lee-1867",
+      "job-lee-1863",
+      "reuben-taylor-1868",
+      "phillip-shaw-1868",
+      "patrick-williams-1869"
+    ],
+    "positions": {
+      "thomas-duff-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-mcleod-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-masterton-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcpherson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "james-binks-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "andrew-dickson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-henderson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-bishop-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "thomas-lyle-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-shanks-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "christopher-wright-1864": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "emanuel-lee-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "job-lee-1863": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "reuben-taylor-1868": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "phillip-shaw-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "patrick-williams-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "christopher-wright-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "emanuel-lee-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "job-lee-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "reuben-taylor-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "phillip-shaw-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "patrick-williams-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Last in 1890-91 (4 points docked). Cowlairs line-ups on the London Hearts pages (13 Sep 1890, 7 Mar 1891); surname-only entries skipped. Not the full squad. Sources: https://londonhearts.com/scores/games/189009131.html, https://londonhearts.com/scores/games/189103071.html.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "dumbarton",
+    "ground": "boghead-park",
+    "players": [
+      "john-mcleod-1866",
+      "john-hannah-1865",
+      "alex-mcdonald-1865",
+      "alex-miller-1865",
+      "daniel-watson-1865",
+      "dickie-boyle-1869",
+      "leitch-keir-1861",
+      "alex-lang-1865",
+      "james-mcnaught-1870",
+      "jack-bell-1868",
+      "james-galbraith-1865",
+      "alex-hutcheson-1865",
+      "hugh-mair-1865",
+      "jack-taylor-1872",
+      "william-thomson-1865",
+      "john-miller-1870",
+      "john-daniel-taylor-1865",
+      "thomas-mcmillan-1865",
+      "duncan-stewart-1860"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Dumbarton_F.C._season. The page's appearance table was only partly read: 16 of what is probably ~20 players (the rows between Alex Miller and Daniel Watson were missing from the fetch). Jack Taylor (28 goals) is the top scorer. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the l) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "john-mcleod-1866": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-hannah-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-mcdonald-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-miller-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-watson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dickie-boyle-1869": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "leitch-keir-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-lang-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-mcnaught-1870": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jack-bell-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-galbraith-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alex-hutcheson-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hugh-mair-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jack-taylor-1872": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-thomson-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "john-miller-1870": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-daniel-taylor-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-mcmillan-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "duncan-stewart-1860": {
+        "position": "half-back",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "heart-of-midlothian",
+    "ground": "tynecastle-park",
+    "players": [
+      "jock-fairbairn-1871",
+      "hugh-mackay-1865",
+      "willie-gibson-1865",
+      "jimmy-adams-1864",
+      "george-goodfellow-1865",
+      "james-cairns-1865",
+      "andrew-foyers-1865",
+      "isaac-begbie-1868",
+      "john-mcpherson-1863",
+      "johnny-hill-1860",
+      "willie-taylor-1869",
+      "willie-mason-1865",
+      "davie-russell-1871",
+      "tommy-jenkinson-1865",
+      "jimmy-common-1865",
+      "george-scott-1865",
+      "davie-baird-1869",
+      "davie-ross-1865",
+      "john-stirling-1865",
+      "john-waterston-1865",
+      "caury-lumsden-1865",
+      "robert-boyd-1867",
+      "robert-somerville-1865",
+      "william-young-1865",
+      "thomas-lamb-1865",
+      "rab-henderson-1865",
+      "james-fraser-1868"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Scottish Cup winners 1891 (final v Dumbarton, line-up on the Wikipedia final page), 6th in the League. Names from the Hearts line-ups printed on the London Hearts match pages (league games, the final) and the Wikipedia Hearts players list; surname-only or initial-only entries (Fleming, Hastie, Crawford, A Wilson) skipped. Not every player of the season is here. Sources: https://londonhearts.com/sc) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "jock-fairbairn-1871": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "hugh-mackay-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "willie-gibson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jimmy-adams-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "george-goodfellow-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-cairns-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-foyers-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "isaac-begbie-1868": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-mcpherson-1863": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "johnny-hill-1860": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "willie-taylor-1869": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "willie-mason-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "davie-russell-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "tommy-jenkinson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jimmy-common-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-scott-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "davie-baird-1869": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "davie-ross-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-stirling-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-waterston-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "caury-lumsden-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-boyd-1867": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-somerville-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-young-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "thomas-lamb-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "rab-henderson-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-fraser-1868": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "rangers",
+    "ground": "ibrox-park-1887",
+    "players": [
+      "david-mitchell-1866",
+      "john-mcpherson-1865",
+      "percy-hislop-1865",
+      "david-reid-1865",
+      "donald-gow-1868",
+      "robert-marshall-1865",
+      "andrew-mccreadie-1863",
+      "hugh-mccreadie-1874",
+      "james-henderson-1865",
+      "william-hodge-1865",
+      "james-mcintyre-1865",
+      "john-muir-1865",
+      "thomas-wyllie-1865",
+      "archibald-mckenzie-1865",
+      "john-white-1865",
+      "william-wilson-1865",
+      "neil-kerr-1871"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Joint champions 1890-91. Source: https://en.wikipedia.org/wiki/1890%E2%80%9391_Rangers_F.C._season. All 17 men of the page's appearance table. Donald Gow is the id staged in incoming/1891-92 (he moved to Sunderland in 1891). Placeholders (1865) are men with no birth year found.) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "david-mitchell-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-mcpherson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "percy-hislop-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "david-reid-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "donald-gow-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-marshall-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-mccreadie-1863": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hugh-mccreadie-1874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-henderson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-hodge-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "james-mcintyre-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "john-muir-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-wyllie-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "archibald-mckenzie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-white-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-wilson-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "neil-kerr-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "renton",
+    "ground": "tontine-park",
+    "players": [
+      "james-mcbride-1865",
+      "jesse-cooper-1862",
+      "edgar-bennett-1870",
+      "isaiah-thompson-1866",
+      "abel-evans-1869",
+      "aaron-martin-1861",
+      "jonas-clarke-1870",
+      "levi-moore-1864",
+      "enoch-evans-1871",
+      "ralph-jackson-1864",
+      "francis-williams-1863",
+      "bernard-thomas-1870",
+      "job-jackson-1870",
+      "fred-davies-1864",
+      "jabez-parker-1868",
+      "ellis-harris-1863"
+    ],
+    "positions": {
+      "james-mcbride-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jesse-cooper-1862": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edgar-bennett-1870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "isaiah-thompson-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "abel-evans-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "aaron-martin-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jonas-clarke-1870": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "levi-moore-1864": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "enoch-evans-1871": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ralph-jackson-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francis-williams-1863": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "bernard-thomas-1870": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "job-jackson-1870": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "fred-davies-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jabez-parker-1868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ellis-harris-1863": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "jesse-cooper-1862": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edgar-bennett-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaiah-thompson-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "abel-evans-1869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "aaron-martin-1861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jonas-clarke-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "levi-moore-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enoch-evans-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ralph-jackson-1864": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francis-williams-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "bernard-thomas-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "job-jackson-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fred-davies-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jabez-parker-1868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ellis-harris-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: R-453: Wikipedia James McBride (footballer): Renton 1890-1892 (infobox), born Renton 30 Dec 1873. Not a full squad. Source: https://en.wikipedia.org/wiki/James_McBride_(footballer)) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "st-mirren",
+    "ground": "west-march",
+    "players": [
+      "james-cameron-1865",
+      "alexander-mcbain-1865",
+      "john-mccartney-1865",
+      "andrew-campbell-brown-1865",
+      "edward-mcbain-1865",
+      "james-morrison-1865",
+      "james-mcaulay-1865",
+      "alex-wylie-1865",
+      "james-dunlop-1865",
+      "john-douglas-1865",
+      "dan-mcphee-1865",
+      "robert-mcfarlane-1865-2",
+      "john-bowles-st-mirren-1865",
+      "harry-brandon-st-mirren-1865",
+      "james-brandon-1865",
+      "john-deans-st-mirren-1865",
+      "tom-dunbar-1865",
+      "joseph-foran-st-mirren-1865",
+      "richard-hunter-1865",
+      "thomas-johnstone-1865",
+      "william-mcbain-1865",
+      "john-paterson-1865",
+      "alex-smith-st-mirren-1865"
+    ],
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: St Mirren line-ups on the London Hearts pages (21 Feb, 11 Apr 1891); surname-only entries skipped. The St Mirren Robert McFarlane (page marks him with a count of 10) is kept apart from the 3rd Lanark man of the same name. Not the full squad. Sources: https://londonhearts.com/scores/games/189102211.html, https://londonhearts.com/scores/games/189104111.html. R-446: only the men added by this lane (f) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders).",
+    "positions": {
+      "james-cameron-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alexander-mcbain-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-mccartney-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-campbell-brown-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edward-mcbain-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-morrison-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcaulay-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "alex-wylie-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-dunlop-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "john-douglas-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dan-mcphee-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "robert-mcfarlane-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-bowles-st-mirren-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "harry-brandon-st-mirren-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-brandon-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-deans-st-mirren-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "tom-dunbar-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joseph-foran-st-mirren-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "richard-hunter-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "thomas-johnstone-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "william-mcbain-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-paterson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-smith-st-mirren-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    }
+  },
+  {
+    "club": "third-lanark",
+    "ground": "cathkin-park-old",
+    "players": [
+      "robert-downie-1867",
+      "andrew-thomson-1865",
+      "hugh-fleming-smith-1865",
+      "robert-scott-1865",
+      "william-love-1865",
+      "william-lapsley-1865",
+      "william-thomson-1865-2",
+      "andrew-johnstone-1865",
+      "neil-mcinnes-1865",
+      "james-burke-1865",
+      "robert-mcfarlane-1865",
+      "alex-lochhead-1863",
+      "william-wilson-1865-2",
+      "william-johnstone-1864",
+      "sampson-lewis-1867",
+      "jeremiah-williams-1865"
+    ],
+    "positions": {
+      "robert-downie-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-thomson-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-fleming-smith-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-scott-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-love-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-lapsley-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-thomson-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "andrew-johnstone-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "neil-mcinnes-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-burke-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-mcfarlane-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-lochhead-1863": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-wilson-1865-2": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-johnstone-1864": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sampson-lewis-1867": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jeremiah-williams-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "sampson-lewis-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jeremiah-williams-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: 3rd Lanark 1890-91 (4 points docked). From the 3rd Lanark line-ups on the London Hearts pages (31 Jan, 21 Mar, 18 Apr 1891) and the Wikipedia 3rd Lanark players list (William Johnstone 1884-94, Lochhead 1888-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189101311.html, https://londonhearts.com/scores/games/189103211.html, https://londonhearts.com/scores/games/189104181.ht) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "vale-of-leven",
+    "ground": "millburn-park",
+    "players": [
+      "james-wilson-1865",
+      "andrew-whitelaw-1865",
+      "james-sharp-1865",
+      "robert-mcleod-1865",
+      "john-nicol-1865",
+      "andrew-paterson-1865",
+      "john-cowan-1865",
+      "gilbert-rankin-1870",
+      "thomas-graham-1865",
+      "james-buchanan-1865-2",
+      "daniel-bruce-1865",
+      "malcolm-mcvean-1871",
+      "john-gallacher-1865",
+      "john-darroch-1865",
+      "jimmy-mclachlan-1865-2",
+      "william-jackson-1869"
+    ],
+    "positions": {
+      "james-wilson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "andrew-whitelaw-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-sharp-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-mcleod-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-nicol-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-paterson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-cowan-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "gilbert-rankin-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "thomas-graham-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "james-buchanan-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-bruce-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "malcolm-mcvean-1871": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-gallacher-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-darroch-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "jimmy-mclachlan-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "william-jackson-1869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "william-jackson-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "notes": "SCO-1890 (D58/D60 P2): a Scottish League founder. The squad of 1890-91 (staging: Vale of Leven line-ups on the London Hearts pages (25 Oct 1890, 9 May 1891); Rankin (Wikipedia: Vale 1887-92) and McVean (Vale 1890-91). Not the full squad. Sources: https://londonhearts.com/scores/games/189010251.html, https://londonhearts.com/scores/games/189105091.html. R-453: Wikipedia Jimmy McLachlan: Vale of Leven 1890-1893 (infobox). Source: https://en.wikipedia.org/wiki/Jimmy_McLachlan) The club enters the world on the League's founding day (competitions.json `founded`), not in 1888; men short of 16 are generated fillers (placeholders)."
+  },
+  {
+    "club": "leith-athletic",
+    "players": [
+      "matthew-mcqueen-1865",
+      "robert-clements-1865",
+      "alex-gibson-1865",
+      "james-white-1865",
+      "george-anderson-1865",
+      "john-dewar-1865",
+      "alex-mcleod-1865",
+      "robert-laing-1865",
+      "hugh-mcqueen-1865",
+      "robert-burnside-1865",
+      "robert-mccartney-1865",
+      "adam-tait-1865",
+      "james-blessington-1865",
+      "james-henderson-1865-2",
+      "alex-mathieson-1865",
+      "george-mcmillan-1865"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-11: added from the Home Championship line-ups of 1890-91 (club as named in the cap source). R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189008091.html, https://londonhearts.com/scores/games/189011221.html, https://londonhearts.com/scores/games/189012061.html, https://londonhearts.com/scores/games/189105161.html, https://londonhearts.com/scores/games/189106061.html, https://londonhearts.com/scores/games/189106271.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "bank-park",
+    "positions": {
+      "matthew-mcqueen-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "robert-clements-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "alex-gibson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-white-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-anderson-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "john-dewar-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-mcleod-1865": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "robert-laing-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-mcqueen-1865": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "robert-burnside-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "robert-mccartney-1865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "adam-tait-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-blessington-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-henderson-1865-2": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alex-mathieson-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "george-mcmillan-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "matthew-mcqueen-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-clements-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alex-gibson-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-white-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "george-anderson-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-dewar-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alex-mcleod-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-laing-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "hugh-mcqueen-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-burnside-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-mccartney-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "adam-tait-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-blessington-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-henderson-1865-2": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alex-mathieson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "george-mcmillan-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "charles-kelly-1865-2",
+      "john-quigley-1865",
+      "hugh-mcaulay-1865",
+      "james-quigley-1865",
+      "sandy-mcmahon-1870",
+      "james-blessington-1865",
+      "james-mcghee-1865-2",
+      "mick-mckeown-1865",
+      "jonah-parker-g778",
+      "theophilus-griffiths-g779",
+      "louis-ward-g780"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011011.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189008061.html, https://londonhearts.com/scores/games/189010111.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "hibernian-ground",
+    "positions": {
+      "charles-kelly-1865-2": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-quigley-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hugh-mcaulay-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-quigley-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sandy-mcmahon-1870": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-blessington-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-mcghee-1865-2": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "mick-mckeown-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jonah-parker-g778": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "theophilus-griffiths-g779": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "louis-ward-g780": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "charles-kelly-1865-2": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-quigley-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "hugh-mcaulay-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-quigley-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sandy-mcmahon-1870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-blessington-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-mcghee-1865-2": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mick-mckeown-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jonah-parker-g778": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "theophilus-griffiths-g779": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "louis-ward-g780": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "kilmarnock",
+    "ground": "rugby-park-1877",
+    "players": [
+      "james-campbell-1869",
+      "stephen-thompson-g781",
+      "ralph-hill-g782",
+      "herbert-harris-g783",
+      "rees-jones-g784",
+      "sampson-jones-g785",
+      "joshua-prince-g786",
+      "elijah-parker-g787",
+      "israel-taylor-g788",
+      "stephen-davies-g789",
+      "jeremiah-brown-g790"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-29: only the men a source places at this club in a Home Championship XI of 1890-91 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "james-campbell-1869": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "stephen-thompson-g781": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ralph-hill-g782": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "herbert-harris-g783": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "rees-jones-g784": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "sampson-jones-g785": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joshua-prince-g786": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "elijah-parker-g787": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "israel-taylor-g788": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "stephen-davies-g789": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jeremiah-brown-g790": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-campbell-1869": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "stephen-thompson-g781": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ralph-hill-g782": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-harris-g783": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "rees-jones-g784": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-jones-g785": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joshua-prince-g786": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "elijah-parker-g787": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-taylor-g788": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "stephen-davies-g789": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jeremiah-brown-g790": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "mossend-swifts",
+    "ground": "mossend-park",
+    "players": [
+      "robert-boyd-1867",
+      "christopher-clarke-g791",
+      "ellis-lee-g792",
+      "frederick-morris-g793",
+      "henry-clark-g794",
+      "michael-white-g795",
+      "dan-harris-g796",
+      "adam-martin-g797",
+      "allen-wilson-g798",
+      "joseph-wright-g799",
+      "jacob-cooper-g800"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-29: only the men a source places at this club in a Home Championship XI of 1890-91 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "robert-boyd-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "christopher-clarke-g791": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ellis-lee-g792": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "frederick-morris-g793": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "henry-clark-g794": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "michael-white-g795": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-harris-g796": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "adam-martin-g797": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "allen-wilson-g798": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "joseph-wright-g799": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jacob-cooper-g800": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "robert-boyd-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "christopher-clarke-g791": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ellis-lee-g792": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "frederick-morris-g793": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "henry-clark-g794": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "michael-white-g795": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-harris-g796": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "adam-martin-g797": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "allen-wilson-g798": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-wright-g799": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jacob-cooper-g800": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "humphrey-jones-1862",
+      "thomas-robertson-1863",
+      "robert-smellie-1867",
+      "walter-arnott-1861",
+      "william-berry-1867",
+      "george-gillespie-1858",
+      "william-gulliland-1871",
+      "donald-sillars-1868",
+      "thomas-waddell-1870",
+      "william-sellar-1864",
+      "tom-smith-g801"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-29: only the men a source places at this club in a Home Championship XI of 1890-91 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "humphrey-jones-1862": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "thomas-robertson-1863": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "robert-smellie-1867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "walter-arnott-1861": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "william-berry-1867": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "george-gillespie-1858": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-gulliland-1871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "donald-sillars-1868": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "thomas-waddell-1870": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "william-sellar-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "tom-smith-g801": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "humphrey-jones-1862": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-robertson-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "robert-smellie-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "walter-arnott-1861": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-berry-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "george-gillespie-1858": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-gulliland-1871": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "donald-sillars-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-waddell-1870": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-sellar-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "tom-smith-g801": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "john-mccorkindale-1865",
+      "roddy-mcleod-1865",
+      "william-paul-1866",
+      "horatio-roberts-g802",
+      "archibald-watson-g803",
+      "james-ward-g804",
+      "nathan-hill-g805",
+      "joseph-jackson-g806",
+      "nicholas-davies-g807",
+      "bernard-clarke-g808",
+      "andrew-griffiths-g809"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. Roddy McLeod: Partick Thistle 1889-91 per his Wikipedia page (not capped). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): william-paul-1866. Sources: https://en.wikipedia.org/wiki/Willie_Paul_(footballer) ; https://www.wikidata.org/wiki/Q8016673) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "partick-thistle-ground",
+    "positions": {
+      "john-mccorkindale-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "roddy-mcleod-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-paul-1866": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "horatio-roberts-g802": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "archibald-watson-g803": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "james-ward-g804": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nathan-hill-g805": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "joseph-jackson-g806": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nicholas-davies-g807": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "bernard-clarke-g808": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "andrew-griffiths-g809": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-mccorkindale-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roddy-mcleod-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-paul-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "horatio-roberts-g802": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "archibald-watson-g803": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-ward-g804": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nathan-hill-g805": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-jackson-g806": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nicholas-davies-g807": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "bernard-clarke-g808": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "andrew-griffiths-g809": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "east-stirlingshire",
+    "ground": "merchiston-park",
+    "players": [
+      "archibald-ritchie-1868",
+      "john-mercer-1865",
+      "andrew-inch-1865",
+      "william-kadie-1865",
+      "john-hastings-1865",
+      "thomas-howden-1865",
+      "sam-cook-g810",
+      "sampson-ward-g811",
+      "emanuel-shaw-g812",
+      "lewis-bennett-g813",
+      "ebenezer-allen-g814"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189012201.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "archibald-ritchie-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "john-mercer-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-inch-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "william-kadie-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-hastings-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "thomas-howden-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "sam-cook-g810": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sampson-ward-g811": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "emanuel-shaw-g812": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "lewis-bennett-g813": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ebenezer-allen-g814": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "archibald-ritchie-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-mercer-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "andrew-inch-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-kadie-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-hastings-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-howden-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sam-cook-g810": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-ward-g811": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "emanuel-shaw-g812": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "lewis-bennett-g813": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ebenezer-allen-g814": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "kilbirnie",
+    "players": [
+      "frank-watt-1865",
+      "sydney-baker-g815",
+      "john-hall-g816",
+      "joseph-allen-g817",
+      "seth-griffiths-g818",
+      "herbert-martin-g819",
+      "dan-carter-g820",
+      "edward-moore-g821",
+      "frederick-white-g822",
+      "archibald-martin-g823",
+      "joseph-phillips-g824"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "kilbirnie-ground",
+    "positions": {
+      "frank-watt-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "sydney-baker-g815": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-hall-g816": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-allen-g817": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "seth-griffiths-g818": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "herbert-martin-g819": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-carter-g820": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "edward-moore-g821": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "frederick-white-g822": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "archibald-martin-g823": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "joseph-phillips-g824": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "frank-watt-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sydney-baker-g815": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-hall-g816": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-allen-g817": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "seth-griffiths-g818": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-martin-g819": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-carter-g820": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edward-moore-g821": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "frederick-white-g822": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "archibald-martin-g823": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-phillips-g824": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "montrose",
+    "ground": "links-park-1887",
+    "players": [
+      "alexander-keiller-1867",
+      "levi-jones-g825",
+      "thomas-thompson-g826",
+      "allen-moore-g827",
+      "james-jones-g828",
+      "ralph-baker-g829",
+      "archibald-morgan-g830",
+      "sampson-watson-g831",
+      "daniel-jones-g832",
+      "ellis-ward-g833",
+      "timothy-shaw-g834"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "alexander-keiller-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "levi-jones-g825": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "thomas-thompson-g826": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "allen-moore-g827": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "james-jones-g828": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ralph-baker-g829": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "archibald-morgan-g830": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "sampson-watson-g831": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "daniel-jones-g832": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "ellis-ward-g833": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "timothy-shaw-g834": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "alexander-keiller-1867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-jones-g825": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "thomas-thompson-g826": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "allen-moore-g827": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-jones-g828": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ralph-baker-g829": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "archibald-morgan-g830": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-watson-g831": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "daniel-jones-g832": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ellis-ward-g833": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "timothy-shaw-g834": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "hurlford",
+    "players": [
+      "thomas-hamilton-1872",
+      "eli-bennett-g835",
+      "andrew-harrison-g836",
+      "christopher-edwards-g837",
+      "israel-griffiths-g838",
+      "harry-parker-g839",
+      "ellis-morgan-g840",
+      "levi-robinson-g841",
+      "rowland-johnson-g842",
+      "lawrence-bennett-g843",
+      "edmund-hughes-g844"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "hurlford-ground",
+    "positions": {
+      "thomas-hamilton-1872": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "eli-bennett-g835": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "andrew-harrison-g836": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "christopher-edwards-g837": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "israel-griffiths-g838": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "harry-parker-g839": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ellis-morgan-g840": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "levi-robinson-g841": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "rowland-johnson-g842": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "lawrence-bennett-g843": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edmund-hughes-g844": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "thomas-hamilton-1872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "eli-bennett-g835": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "andrew-harrison-g836": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "christopher-edwards-g837": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-griffiths-g838": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "harry-parker-g839": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ellis-morgan-g840": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-robinson-g841": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "rowland-johnson-g842": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "lawrence-bennett-g843": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edmund-hughes-g844": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "greenock-morton",
+    "players": [
+      "thomas-simpson-1865",
+      "adam-elliot-1865",
+      "james-coates-1865",
+      "roger-brown-g845",
+      "ambrose-wood-g846",
+      "herbert-jackson-g847",
+      "israel-williams-g848",
+      "enoch-brown-g849",
+      "paul-prince-g850",
+      "abel-allen-g851",
+      "ezra-morris-g852"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189011291.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "greenock-morton-ground",
+    "positions": {
+      "thomas-simpson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "adam-elliot-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "james-coates-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roger-brown-g845": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "ambrose-wood-g846": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "herbert-jackson-g847": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "israel-williams-g848": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "enoch-brown-g849": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "paul-prince-g850": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "abel-allen-g851": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ezra-morris-g852": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "thomas-simpson-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "adam-elliot-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-coates-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roger-brown-g845": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ambrose-wood-g846": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-jackson-g847": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-williams-g848": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "enoch-brown-g849": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "paul-prince-g850": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "abel-allen-g851": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ezra-morris-g852": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "john-miller-1865",
+      "james-gray-1865",
+      "john-anderson-1865",
+      "john-lappin-1865",
+      "john-gray-1865",
+      "sampson-clark-g853",
+      "richard-taylor-g854",
+      "leonard-baker-g855",
+      "gilbert-king-g856",
+      "benjamin-wood-g857",
+      "matthew-phillips-g858"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189101101.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "motherwell-ground",
+    "positions": {
+      "john-miller-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "james-gray-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "john-anderson-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-lappin-1865": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "john-gray-1865": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "sampson-clark-g853": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "richard-taylor-g854": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "leonard-baker-g855": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "gilbert-king-g856": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "benjamin-wood-g857": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "matthew-phillips-g858": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-miller-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-gray-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-anderson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-lappin-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-gray-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "sampson-clark-g853": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "richard-taylor-g854": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "leonard-baker-g855": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "gilbert-king-g856": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "benjamin-wood-g857": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "matthew-phillips-g858": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "raith-rovers",
+    "players": [
+      "thomas-nelson-1865",
+      "alexander-robertson-hall-1865",
+      "william-dall-1865",
+      "john-cameron-1865-2",
+      "leonard-baker-g859",
+      "william-hall-g860",
+      "morris-hughes-g861",
+      "hugh-shaw-g862",
+      "isaac-walker-g863",
+      "amos-bennett-g864",
+      "daniel-thomas-g865"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1890-91; not a full squad. Sources: https://londonhearts.com/scores/games/189009061.html) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "raith-rovers-ground",
+    "positions": {
+      "thomas-nelson-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alexander-robertson-hall-1865": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "william-dall-1865": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-cameron-1865-2": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "leonard-baker-g859": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "william-hall-g860": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "morris-hughes-g861": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hugh-shaw-g862": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "isaac-walker-g863": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "amos-bennett-g864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "daniel-thomas-g865": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "thomas-nelson-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "alexander-robertson-hall-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-dall-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-cameron-1865-2": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "leonard-baker-g859": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "william-hall-g860": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "morris-hughes-g861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "hugh-shaw-g862": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "isaac-walker-g863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "amos-bennett-g864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "daniel-thomas-g865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "ayr",
+    "ground": "somerset-park",
+    "players": [
+      "james-logan-1865",
+      "ephraim-walker-g866",
+      "lewis-clarke-g867",
+      "oliver-martin-g868",
+      "oliver-davis-g869",
+      "roger-jackson-g870",
+      "nathaniel-wilson-g871",
+      "seth-hill-g872",
+      "theophilus-jones-g873",
+      "dennis-lee-g874",
+      "cornelius-wright-g875"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "james-logan-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ephraim-walker-g866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "lewis-clarke-g867": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "oliver-martin-g868": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "oliver-davis-g869": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "roger-jackson-g870": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nathaniel-wilson-g871": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "seth-hill-g872": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "theophilus-jones-g873": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "dennis-lee-g874": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "cornelius-wright-g875": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-logan-1865": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ephraim-walker-g866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "lewis-clarke-g867": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "oliver-martin-g868": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "oliver-davis-g869": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "roger-jackson-g870": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nathaniel-wilson-g871": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "seth-hill-g872": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "theophilus-jones-g873": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dennis-lee-g874": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "cornelius-wright-g875": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "alloa-athletic",
+    "players": [
+      "james-hepburn-1865",
+      "moses-thompson-g876",
+      "levi-shaw-g877",
+      "dennis-martin-g878",
+      "israel-turner-g879",
+      "clement-white-g880",
+      "solomon-taylor-g881",
+      "owen-robinson-g882",
+      "nathan-williams-g883",
+      "herbert-wilson-g884",
+      "phillip-ward-g885"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "ground": "alloa-athletic-ground",
+    "positions": {
+      "james-hepburn-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "moses-thompson-g876": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "levi-shaw-g877": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-martin-g878": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "israel-turner-g879": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "clement-white-g880": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "solomon-taylor-g881": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "owen-robinson-g882": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nathan-williams-g883": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "herbert-wilson-g884": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "phillip-ward-g885": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-hepburn-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "moses-thompson-g876": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-shaw-g877": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dennis-martin-g878": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-turner-g879": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "clement-white-g880": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "solomon-taylor-g881": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "owen-robinson-g882": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "nathan-williams-g883": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "herbert-wilson-g884": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "phillip-ward-g885": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "linthouse",
+    "ground": "langlands-park",
+    "players": [
+      "william-bowie-1865",
+      "dan-clarke-g886",
+      "luke-wilson-g887",
+      "jesse-parker-g888",
+      "jonas-morgan-g889",
+      "moses-robinson-g890",
+      "edmund-lee-g891",
+      "timothy-moore-g892",
+      "solomon-davis-g893",
+      "david-harris-g894",
+      "leonard-wilson-g895"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "william-bowie-1865": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "dan-clarke-g886": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luke-wilson-g887": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jesse-parker-g888": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "jonas-morgan-g889": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "moses-robinson-g890": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edmund-lee-g891": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "timothy-moore-g892": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "solomon-davis-g893": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "david-harris-g894": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "leonard-wilson-g895": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "william-bowie-1865": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-clarke-g886": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "luke-wilson-g887": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jesse-parker-g888": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jonas-morgan-g889": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "moses-robinson-g890": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edmund-lee-g891": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "timothy-moore-g892": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "solomon-davis-g893": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "david-harris-g894": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "leonard-wilson-g895": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "royal-albert",
+    "ground": "raploch-park",
+    "players": [
+      "john-clelland-1863",
+      "louis-watson-g896",
+      "walter-lewis-g897",
+      "jesse-roberts-g898",
+      "peter-johnson-g899",
+      "abel-allen-g900",
+      "edward-bennett-g901",
+      "jeremiah-hill-g902",
+      "benjamin-clark-g903",
+      "rowland-evans-g904",
+      "richard-thomas-g905"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "john-clelland-1863": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "louis-watson-g896": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "walter-lewis-g897": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jesse-roberts-g898": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "peter-johnson-g899": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "abel-allen-g900": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edward-bennett-g901": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "jeremiah-hill-g902": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "benjamin-clark-g903": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "rowland-evans-g904": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "richard-thomas-g905": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "john-clelland-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "louis-watson-g896": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "walter-lewis-g897": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jesse-roberts-g898": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-johnson-g899": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "abel-allen-g900": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edward-bennett-g901": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "jeremiah-hill-g902": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "benjamin-clark-g903": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "rowland-evans-g904": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "richard-thomas-g905": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "moffat",
+    "ground": "well-village-cricket-field",
+    "players": [
+      "james-fraser-1868",
+      "ernest-prince-g906",
+      "levi-king-g907",
+      "john-hill-g908",
+      "emanuel-wood-g909",
+      "matthew-evans-g910",
+      "dan-lewis-g911",
+      "eli-morris-g912",
+      "ebenezer-morgan-g913",
+      "peter-hill-g914",
+      "levi-baker-g915"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "james-fraser-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "ernest-prince-g906": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "levi-king-g907": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "john-hill-g908": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "emanuel-wood-g909": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "matthew-evans-g910": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dan-lewis-g911": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "eli-morris-g912": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ebenezer-morgan-g913": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "peter-hill-g914": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "levi-baker-g915": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "james-fraser-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ernest-prince-g906": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-king-g907": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "john-hill-g908": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "emanuel-wood-g909": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "matthew-evans-g910": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "dan-lewis-g911": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "eli-morris-g912": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "ebenezer-morgan-g913": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "peter-hill-g914": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "levi-baker-g915": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
+    }
+  },
+  {
+    "club": "dykebar",
+    "ground": "thistle-park-paisley",
+    "players": [
+      "william-paul-1867",
+      "frank-watson-g916",
+      "israel-ward-g917",
+      "james-roberts-g918",
+      "elijah-green-g919",
+      "mark-cooper-g920",
+      "evan-johnson-g921",
+      "joe-martin-g922",
+      "joseph-james-g923",
+      "owen-bennett-g924",
+      "edward-parker-g925"
+    ],
+    "notes": "PACK-89 (producer's pick): a Scottish club outside the Scottish League in 1890-91. The squad of 1890-91 (staging: R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad.) The club enters the world on the League's founding day (competitions.json `leaguelessClubs`), not in 1888, and plays friendlies and local cups with no table row; men short of 11 are generated fillers (D65).",
+    "positions": {
+      "william-paul-1867": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "frank-watson-g916": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "israel-ward-g917": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "james-roberts-g918": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "elijah-green-g919": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "mark-cooper-g920": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "evan-johnson-g921": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "joe-martin-g922": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joseph-james-g923": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "owen-bennett-g924": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "edward-parker-g925": {
+        "position": "left-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "william-paul-1867": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "frank-watson-g916": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "israel-ward-g917": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "james-roberts-g918": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "elijah-green-g919": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "mark-cooper-g920": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "evan-johnson-g921": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joe-martin-g922": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "joseph-james-g923": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "owen-bennett-g924": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      },
+      "edward-parker-g925": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D65: placeholder band (RAT-02)"
+      }
     }
   }
 ]

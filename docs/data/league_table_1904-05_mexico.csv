@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1904-05,1,cf-pachuca,8,5,2,1,9,3,12,champions; goal average 3.00,SRC:https://www.rsssf.org/tablesm/mex1905.html
+1904-05,2,british-club-mexico-city,8,6,0,2,14,9,12,goal average 1.55,SRC:https://www.rsssf.org/tablesm/mex1905.html
+1904-05,3,reforma-athletic-club-mexico-city,8,4,2,2,14,9,10,goal average 1.55,SRC:https://www.rsssf.org/tablesm/mex1905.html
+1904-05,4,san-pedro-golf-club,8,2,2,4,8,13,6,"printed ""San Pedro GC""",SRC:https://www.rsssf.org/tablesm/mex1905.html
+1904-05,5,puebla-athletic-club,8,0,0,8,0,11,0,,SRC:https://www.rsssf.org/tablesm/mex1905.html

@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1919,1,racing-club-avellaneda,13,13,0,0,43,10,26,champions,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,2,velez-sarsfield,13,8,2,3,21,10,18,joined the Asociacion Amateurs on 8 October and was expelled from the Asociacion Argentina on 24 October (RSSSF),SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,3,club-atletico-atlanta,13,7,2,4,29,17,16,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,4,river-plate-buenos-aires,13,6,4,3,16,11,16,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,5,club-atletico-defensores-de-belgrano,13,6,4,3,20,18,16,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,6,san-lorenzo-de-almagro,13,5,3,5,22,20,13,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,7,gimnasia-y-esgrima-la-plata,13,6,1,6,18,19,13,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,8,club-atletico-independiente,13,5,2,6,22,20,12,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,9,platense,13,5,2,6,22,24,12,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,10,sportivo-barracas,13,5,2,6,20,23,12,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,11,estudiantil-porteno,13,4,3,6,19,21,11,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,12,club-atletico-tigre,13,4,1,8,17,23,9,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,13,club-atletico-san-isidro,13,2,1,10,14,27,5,,SRC:https://www.rsssf.org/tablesa/arg19.html
+1919,14,atletico-estudiantes-buenos-aires,13,1,1,11,8,48,3,,SRC:https://www.rsssf.org/tablesa/arg19.html

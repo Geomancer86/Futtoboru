@@ -1,0 +1,15 @@
+[
+  {
+    "id": "natdesk-1965-04-24-scotland-v-england",
+    "date": "1965-04-24",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Test Ground",
+    "competition": "NAT-14a test friendly",
+    "confidence": "placeholder",
+    "sources": [
+      "fictional: NAT-14a test data"
+    ],
+    "notes": "NAT-14a: a made-up fixture for the national-desk career test. No result is kept (D17)."
+  }
+]

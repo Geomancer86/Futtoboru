@@ -63,6 +63,8 @@ public class JobOpening implements Serializable {
      * Selected candidate (if filled)
      */
     private Long selectedCandidateId; // null if not filled
+    /** D36-9b: the post's holder left on his own: the club waits for the advert's deadline (else it refills at once) */
+    private boolean heldOpen;
     
     // Constructors
     public JobOpening() {
@@ -174,6 +176,14 @@ public class JobOpening implements Serializable {
         this.applicationIds = applicationIds;
     }
     
+    public boolean isHeldOpen() {
+        return heldOpen;
+    }
+
+    public void setHeldOpen(boolean heldOpen) {
+        this.heldOpen = heldOpen;
+    }
+
     public Long getSelectedCandidateId() {
         return selectedCandidateId;
     }

@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1959,1,millonarios,44,22,14,8,85,52,58,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,2,independiente-medellin,44,20,12,12,84,66,52,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,3,deportivo-cali,44,18,14,12,81,64,50,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,4,deportivo-pereira,43,18,10,15,94,91,46,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,5,atletico-nacional,43,16,10,17,87,87,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,6,santa-fe,42,15,12,15,78,68,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,7,cucuta-deportivo,44,13,16,15,80,85,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,8,deportes-quindio,44,13,14,17,60,70,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,9,atletico-bucaramanga,44,14,11,19,67,78,39,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,10,union-magdalena,44,13,12,19,52,72,38,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,11,deportes-tolima,44,12,14,18,78,95,38,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959
+1959,12,america-de-cali,44,12,13,19,71,89,37,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1959

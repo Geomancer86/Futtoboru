@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1960,1,club-atletico-independiente,30,17,7,6,49,33,41,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,2,river-plate-buenos-aires,30,16,7,7,46,29,39,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,3,argentinos-juniors,30,15,9,6,68,48,39,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,4,racing-club-avellaneda,30,14,9,7,72,43,37,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,5,boca-juniors,30,13,11,6,58,36,37,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,6,san-lorenzo-de-almagro,30,14,8,8,71,45,36,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,7,velez-sarsfield,30,12,9,9,48,46,33,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,8,rosario-central,30,10,9,11,55,71,29,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,9,chacarita-juniors,30,9,10,11,50,53,28,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,10,club-atletico-huracan,30,10,8,12,48,45,28,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,11,club-atletico-atlanta,30,8,11,11,49,56,27,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,12,gimnasia-y-esgrima-la-plata,30,9,7,14,50,60,25,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,13,estudiantes-la-plata,30,9,5,16,44,69,23,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,14,club-atletico-lanus,30,5,11,14,38,54,21,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,15,ferro-carril-oeste,30,5,9,16,28,58,19,,SRC:https://www.rsssf.org/tablesa/arg60.html
+1960,16,newells-old-boys,30,6,6,18,38,66,18,relegated,SRC:https://www.rsssf.org/tablesa/arg60.html

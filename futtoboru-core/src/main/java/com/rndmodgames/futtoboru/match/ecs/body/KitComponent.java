@@ -22,6 +22,8 @@ public final class KitComponent implements Component, HashedComponent {
     public double exposureMin;
     /** Current mass of one boot, kg. */
     public double bootMassKg;
+    /** PERF-1: the exposure {@link #bootMassKg} was last computed at (NaN: never); not state, not hashed. */
+    private double soakedAt = Double.NaN;
 
     public KitComponent(double bootMassDryKg, double bootWetGain, double bootSoakTauMin, Studs studs,
             boolean shinPads, double shinPadMassKg) {
@@ -46,6 +48,10 @@ public final class KitComponent implements Component, HashedComponent {
     /** Soaks the boots for {@code seconds} at {@code wetness} (0..1): first order toward dry x (1 + wet gain). */
     public void soak(double wetness, double seconds) {
         exposureMin += wetness * seconds / 60.0;
+        if (exposureMin == soakedAt) {
+            return; // PERF-1: a dry tick leaves the exposure, so the boot mass is what the last exp gave
+        }
+        soakedAt = exposureMin;
         double saturation = 1 - StrictMath.exp(-exposureMin / bootSoakTauMin);
         bootMassKg = bootMassDryKg * (1 + bootWetGain * saturation);
     }

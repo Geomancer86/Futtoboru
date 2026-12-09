@@ -1,0 +1,169 @@
+{
+  "id": "1912-13",
+  "name": "1912-13 Season",
+  "description": "The 1912-13 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1912-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League",
+    "https://en.wikipedia.org/wiki/1912%E2%80%9313_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1912-13",
+      "competition": "football-league",
+      "name": "1912-13 Football League First Division",
+      "participants": [
+        "sunderland",
+        "aston-villa",
+        "sheffield-wednesday",
+        "newton-heath",
+        "blackburn-rovers",
+        "ardwick",
+        "derby-county",
+        "bolton-wanderers",
+        "oldham-athletic",
+        "west-bromwich-albion",
+        "everton",
+        "liverpool",
+        "bradford-city",
+        "newcastle-united",
+        "sheffield-united",
+        "middlesbrough",
+        "tottenham-hotspur",
+        "chelsea",
+        "notts-county",
+        "royal-arsenal"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1912-13_first.csv, reproduced from the 380 results in code). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1912-13",
+      "competition": "football-league-second",
+      "name": "1912-13 Football League Second Division",
+      "participants": [
+        "preston-north-end",
+        "burnley",
+        "small-heath",
+        "barnsley",
+        "huddersfield-town",
+        "leeds-city",
+        "grimsby-town",
+        "lincoln-city",
+        "fulham",
+        "wolverhampton-wanderers",
+        "bury",
+        "hull-city",
+        "bradford-park-avenue",
+        "clapton-orient",
+        "leicester-fosse",
+        "bristol-city",
+        "nottingham-forest",
+        "glossop-north-end",
+        "stockport-county",
+        "blackpool"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1912-13_second.csv and the footballsite club pages; the 380 Second Division results were not found (RSSSF and footballsite have none, Wikipedia has no grid), so only the table is staged, cross-checked against RSSSF). Glossop is `glossop-north-end`, Birmingham `small-heath`, Bradford (Park Avenue) `bradford-park-avenue`, Woolwich Arsenal `royal-arsenal`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1912-13",
+      "competition": "fa-cup",
+      "name": "1912-13 FA Cup",
+      "participants": [
+        "chesterfield-town",
+        "nottingham-forest",
+        "liverpool",
+        "bristol-city",
+        "rochdale",
+        "swindon-town",
+        "south-shields",
+        "gainsborough-trinity",
+        "southampton",
+        "bury",
+        "stoke",
+        "reading",
+        "new-brompton",
+        "barnsley",
+        "blackburn-rovers",
+        "northampton-town",
+        "sheffield-wednesday",
+        "grimsby-town",
+        "wolverhampton-wanderers",
+        "london-caledonians",
+        "west-bromwich-albion",
+        "west-ham-united",
+        "sunderland",
+        "clapton-orient",
+        "derby-county",
+        "aston-villa",
+        "everton",
+        "stockport-county",
+        "leicester-fosse",
+        "norwich-city",
+        "newcastle-united",
+        "bradford-city",
+        "tottenham-hotspur",
+        "blackpool",
+        "ardwick",
+        "small-heath",
+        "queens-park-rangers",
+        "halifax-town",
+        "fulham",
+        "hull-city",
+        "bristol-rovers",
+        "notts-county",
+        "portsmouth",
+        "brighton-and-hove-albion",
+        "newton-heath",
+        "coventry-city",
+        "plymouth-argyle",
+        "preston-north-end",
+        "millwall-athletic",
+        "middlesbrough",
+        "leeds-city",
+        "burnley",
+        "oldham-athletic",
+        "bolton-wanderers",
+        "crystal-palace",
+        "glossop-north-end",
+        "chelsea",
+        "southend-united",
+        "croydon-common",
+        "royal-arsenal",
+        "bradford-park-avenue",
+        "barrow",
+        "huddersfield-town",
+        "sheffield-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1912%E2%80%9313_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "placeholder",
+          "notes": "Round 1 proper has 64 clubs; the qualifying rounds and the split of exempt League/Southern League clubs were not read in this lane, so the count 52 is carried from the 1907-08 pack (36 League clubs + 16 Southern League clubs) as a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1912%E2%80%9313_FA_Cup"
+        ],
+        "notes": "1912-13: Round 1 proper Sat 1913-01-11; replays 15, 16 and 22 January; R2 02-01 (replays 5, 6 and 10 Feb), R3 02-22 (replays 26 Feb), R4 03-08 (replays 12 and 17 March), SF 03-29 (replay 04-02), F 04-19. Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1912-13.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`, Gillingham `new-brompton`, Chesterfield `chesterfield-town`, Port Vale `burslem-port-vale`. The real entry is reference (D17)."
+    }
+  ]
+}

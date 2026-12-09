@@ -64,6 +64,69 @@ public class CompetitionEdition implements Serializable {
     // G-08: the re-election vote after this season (null when the League's rule has none for it)
     private ReElection reElection;
 
+    /** LG-1892f: the test matches after this First Division season (null when none were played, older saves) */
+    private TestMatchSeries testMatches;
+
+    /**
+     * CUP-02: the entrants that skip the qualifying rounds (by last season's run in this save, engine/cup/CupEntry);
+     * empty for an edition from the data (its list is the first round proper) and in older saves.
+     */
+    private List<Long> exemptClubsIds = new ArrayList<>();
+
+    /** CUP-02: the qualifying rounds before the first round proper (null or 0: none, every older edition) */
+    private Integer qualifyingRounds;
+
+    /** FA-QUAL65: sourced qualifying days and the late entrants of a start-season data edition (empty: none) */
+    private List<String> qualifyingDays = new ArrayList<>();
+    private List<Long> lateEntryIds = new ArrayList<>();
+    private List<String> lateEntryRounds = new ArrayList<>();
+
+    /** C2-12: the sections of a cup's groups stage (engine/cup/CupGroups); empty for a knockout-only edition. */
+    private List<CupSection> sections = new ArrayList<>();
+
+    public List<CupSection> getSections() {
+        if (sections == null) {
+            sections = new ArrayList<>();
+        }
+        return sections;
+    }
+
+    public void setSections(List<CupSection> sections) {
+        this.sections = sections;
+    }
+
+    /**
+     * RS-01: a league division in regional sections ({@link #getSections()} named, from the data edition's
+     * {@code sections}): how its champion is decided ({@code sectionOutcome.champion}, null = the sections' own
+     * winners) and the current play-off match between the section winners (null = none yet).
+     */
+    private String sectionChampionRule;
+    private Long sectionPlayOffMatchId;
+
+    public String getSectionChampionRule() {
+        return sectionChampionRule;
+    }
+
+    public void setSectionChampionRule(String sectionChampionRule) {
+        this.sectionChampionRule = sectionChampionRule;
+    }
+
+    public Long getSectionPlayOffMatchId() {
+        return sectionPlayOffMatchId;
+    }
+
+    public void setSectionPlayOffMatchId(Long sectionPlayOffMatchId) {
+        this.sectionPlayOffMatchId = sectionPlayOffMatchId;
+    }
+
+    public TestMatchSeries getTestMatches() {
+        return testMatches;
+    }
+
+    public void setTestMatches(TestMatchSeries testMatches) {
+        this.testMatches = testMatches;
+    }
+
     public ReElection getReElection() {
         return reElection;
     }
@@ -218,5 +281,85 @@ public class CompetitionEdition implements Serializable {
 
     public void setDrawPool(List<Long> drawPool) {
         this.drawPool = drawPool;
+    }
+
+    public List<Long> getExemptClubsIds() {
+        if (exemptClubsIds == null) {
+            exemptClubsIds = new ArrayList<>();
+        }
+        return exemptClubsIds;
+    }
+
+    public void setExemptClubsIds(List<Long> exemptClubsIds) {
+        this.exemptClubsIds = exemptClubsIds;
+    }
+
+    /** @return the qualifying rounds before the first round proper (0 when none) */
+    public int getQualifyingRounds() {
+        return qualifyingRounds == null ? 0 : qualifyingRounds;
+    }
+
+    public void setQualifyingRounds(Integer qualifyingRounds) {
+        this.qualifyingRounds = qualifyingRounds;
+    }
+
+    /** FA-QUAL65: the start season's sourced qualifying-round days (ISO dates, Q1 first); empty: none from the data */
+    public List<String> getQualifyingDays() {
+        if (qualifyingDays == null) {
+            qualifyingDays = new ArrayList<>();
+        }
+        return qualifyingDays;
+    }
+
+    public void setQualifyingDays(List<String> qualifyingDays) {
+        this.qualifyingDays = qualifyingDays;
+    }
+
+    /** FA-QUAL65: the clubs (runtime ids) that enter after the first qualifying round, parallel to {@link #getLateEntryRounds()} */
+    public List<Long> getLateEntryIds() {
+        if (lateEntryIds == null) {
+            lateEntryIds = new ArrayList<>();
+        }
+        return lateEntryIds;
+    }
+
+    public void setLateEntryIds(List<Long> lateEntryIds) {
+        this.lateEntryIds = lateEntryIds;
+    }
+
+    /** FA-QUAL65: the round token ({@code Q2}..) each of {@link #getLateEntryIds()} enters at */
+    public List<String> getLateEntryRounds() {
+        if (lateEntryRounds == null) {
+            lateEntryRounds = new ArrayList<>();
+        }
+        return lateEntryRounds;
+    }
+
+    public void setLateEntryRounds(List<String> lateEntryRounds) {
+        this.lateEntryRounds = lateEntryRounds;
+    }
+
+    /**
+     * ARG67-19: set when the edition was never finished (the 1970 Copa Argentina: the final's return leg was never
+     * played): the dated note of the competition's {@code abandoned} row. Null for every edition that ran its course.
+     */
+    private String abandonedNote;
+
+    /** @return true when the edition ended with no champion because it was abandoned (shown as "not completed") */
+    public boolean isAbandoned() {
+        return abandonedNote != null;
+    }
+
+    public String getAbandonedNote() {
+        return abandonedNote;
+    }
+
+    public void setAbandonedNote(String abandonedNote) {
+        this.abandonedNote = abandonedNote;
+    }
+
+    /** FA-QUAL65: true for a data edition whose qualifying rounds the data dates (they are played, not skipped) */
+    public boolean hasSourcedQualifying() {
+        return qualifyingDays != null && !qualifyingDays.isEmpty();
     }
 }

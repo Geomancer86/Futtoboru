@@ -1,0 +1,22 @@
+[
+  {
+    "record": "core people jimmy-turner-1865",
+    "field": "born",
+    "current": "1865",
+    "proposed": "1866-10-06",
+    "detail": "R-722: Wikidata Q4583239: P54 statement holds Bolton Wanderers F.C., label exactly \"Jimmy Turner\", one birth value at day precision; ages 15-45 in every season the id appears",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q4583239"
+    ]
+  },
+  {
+    "record": "core people william-smith-1868",
+    "field": "born",
+    "current": "1868",
+    "proposed": "1868-11-10",
+    "detail": "R-722: Wikidata Q8018553: P54 statement holds Nottingham Forest F.C., label exactly \"William Smith\", one birth value at day precision; ages 15-45 in every season the id appears",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q8018553"
+    ]
+  }
+]

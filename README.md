@@ -1,6 +1,8 @@
 # Futtoboru
 Futtoboru is an Open Source Alternative to the Football Manager Series
 
+What it is for, who it is for and what 1.0 contains: [docs/VISION.md](docs/VISION.md).
+
 ## Requirements
 - Java 17 or higher
 - Maven 3.6+ (or use Maven wrapper if available)
@@ -35,7 +37,7 @@ mvn clean install
 ### From Command Line:
 
 ```bash
-java -jar ./futtoboru-desktop/target/futtoboru-desktop-0.6.0-alpha-jar-with-dependencies.jar
+java -jar ./futtoboru-desktop/target/futtoboru-desktop-0.6.2-SNAPSHOT-jar-with-dependencies.jar
 ```
 
 **Note:** The JAR file is created in `futtoboru-desktop/target/` directory after building.

@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1951,1,sport-boys,18,13,2,3,63,34,28,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,2,deportivo-municipal-lima,18,11,4,3,58,33,26,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,3,mariscal-sucre-fc,18,9,2,7,45,40,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,4,alianza-lima,18,8,4,6,46,46,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,5,ciclista-lima,18,7,5,6,42,40,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,6,centro-iqueno-lima,18,7,2,9,29,32,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,7,universitario-de-deportes,18,7,2,9,37,42,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,8,sporting-tabaco-lima,18,4,6,8,33,43,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,9,atletico-chalaco,18,5,2,11,29,53,12,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951
+1951,10,club-union-callao,18,2,5,11,33,52,9,"relegated (page text); points 2 for a win, 1 for a draw fit the printed points",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1951

@@ -1,0 +1,3 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1939-10-22,bolivar-la-paz,atletico-alianza-la-paz,3,1,,SRC:https://www.rsssf.org/tablesb/bol39.html;second stage playoff for first place (22 Oct; year derived from the season)
+1939-10-29,atletico-la-paz,atletico-alianza-la-paz,3,1,,SRC:https://www.rsssf.org/tablesb/bol39.html;overall second place playoff (29 Oct; year derived from the season)

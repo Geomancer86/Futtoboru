@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1973,1,union-espanola,34,22,11,1,72,35,55,champions (printed),https://www.rsssf.org/tablesc/chile73.html
+1973,2,colo-colo,34,18,11,5,63,43,47,,https://www.rsssf.org/tablesc/chile73.html
+1973,3,huachipato-talcahuano,34,17,9,8,52,28,43,printed GF 52; the rows give 53 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,4,cd-ohiggins,34,14,15,5,50,33,43,printed GA 33; the rows give 32 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,5,deportes-concepcion,34,14,9,11,49,35,37,,https://www.rsssf.org/tablesc/chile73.html
+1973,6,magallanes,34,12,13,9,51,44,37,,https://www.rsssf.org/tablesc/chile73.html
+1973,7,green-cross-temuco,34,15,7,12,47,45,37,,https://www.rsssf.org/tablesc/chile73.html
+1973,8,deportes-la-serena,34,13,10,11,43,33,36,printed GF 43; the rows give 42 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,9,cd-antofagasta,34,12,10,12,47,46,34,printed GA 46; the rows give 47 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,10,union-la-calera,34,14,6,14,38,46,34,,https://www.rsssf.org/tablesc/chile73.html
+1973,11,rangers-talca,34,11,7,16,51,57,29,,https://www.rsssf.org/tablesc/chile73.html
+1973,12,santiago-wanderers,34,10,9,15,50,61,29,,https://www.rsssf.org/tablesc/chile73.html
+1973,13,universidad-de-chile,34,10,8,16,54,64,28,printed GF-GA 54-64; the rows give 52-63 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,14,club-de-deportes-lota-schwager,34,8,11,15,34,41,27,,https://www.rsssf.org/tablesc/chile73.html
+1973,15,palestino,34,8,10,16,37,58,26,printed GF 37; the rows give 38 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,16,deportes-naval,34,7,11,16,30,53,25,printed GF-GA 30-53; the rows give 29-51 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,17,union-san-felipe,34,10,4,20,45,72,24,printed GF-GA 45-72; the rows give 44-71 (exception),https://www.rsssf.org/tablesc/chile73.html
+1973,18,universidad-catolica,34,5,11,18,43,62,21,relegated (printed); printed GA 62; the rows give 63 (exception),https://www.rsssf.org/tablesc/chile73.html

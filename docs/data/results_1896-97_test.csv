@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1897-04-17,notts-county,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-19,burnley,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-19,sunderland,notts-county,0,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-21,newton-heath,burnley,2,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-24,burnley,notts-county,0,1,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-24,newton-heath,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-26,notts-county,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1897-04-26,sunderland,newton-heath,2,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches

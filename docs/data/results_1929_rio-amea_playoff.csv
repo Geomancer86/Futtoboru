@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1929-11-10,vasco-da-gama,america-football-club-rio,0,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1929.htm; tie-break match 1
+1929-11-14,vasco-da-gama,america-football-club-rio,1,1,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1929.htm; tie-break match 2 (the table lists 15 Nov, the match report 14 Nov)"
+1929-11-24,vasco-da-gama,america-football-club-rio,5,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1929.htm; tie-break match 3

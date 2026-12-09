@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,deportivo-cali,millonarios,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Triangular final match 1 (results matrix; no date printed)
+,deportivo-cali,atletico-nacional,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Triangular final match 2 (results matrix; no date printed)
+,millonarios,deportivo-cali,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Triangular final match 3 (results matrix; no date printed)
+,millonarios,atletico-nacional,0,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Triangular final match 4 (results matrix; no date printed)
+,atletico-nacional,deportivo-cali,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Triangular final match 5 (results matrix; no date printed)
+,atletico-nacional,millonarios,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Triangular final match 6 (results matrix; no date printed)
+,deportivo-cali,millonarios,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Desempate (subcampeonato) match 1 (no date printed)
+,millonarios,deportivo-cali,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1973; Desempate (subcampeonato) match 2 (no date printed)

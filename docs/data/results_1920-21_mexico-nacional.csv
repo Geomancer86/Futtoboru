@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1920-11-07,club-america-mexico-city,lamicale-francaise-mexico-city-1920,2,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-11-14,real-club-espana-mexico-city,reforma-athletic-club-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-11-21,club-america-mexico-city,luz-y-fuerza-mexico-city,2,0,,"SRC:https://www.rsssf.org/tablesm/mex21.html;printed ""NB: Other sources published 5-0"""
+1920-11-28,lamicale-francaise-mexico-city-1920,reforma-athletic-club-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-12-05,real-club-espana-mexico-city,lamicale-francaise-mexico-city-1920,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;tie, score not printed"
+1920-12-19,luz-y-fuerza-mexico-city,reforma-athletic-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Luz y Fuerza won"", score not printed"
+1920-12-26,lamicale-francaise-mexico-city-1920,luz-y-fuerza-mexico-city,1,3,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-01-02,lamicale-francaise-mexico-city-1920,club-america-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-01-09,reforma-athletic-club-mexico-city,luz-y-fuerza-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex21.html;played in Parque Reforma
+1921-01-23,reforma-athletic-club-mexico-city,lamicale-francaise-mexico-city-1920,2,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-01-23,real-club-espana-mexico-city,luz-y-fuerza-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex21.html;rescheduled match of round 11 (printed postponed on 16 January); score not printed
+1921-01-30,club-america-mexico-city,real-club-espana-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-02-05,reforma-athletic-club-mexico-city,real-club-espana-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-02-13,luz-y-fuerza-mexico-city,lamicale-francaise-mexico-city-1920,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""L'Amicale won"", score not printed"
+1921-02-20,club-america-mexico-city,reforma-athletic-club-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex21.html;played in Parque Reforma
+1921-02-27,luz-y-fuerza-mexico-city,real-club-espana-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-03-13,luz-y-fuerza-mexico-city,club-america-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex21.html;rescheduled round 6 (printed postponed on 12 December); replay: originally 2-3, Luz y Fuerza protested the referee's decision on America's third goal and the league ordered a replay"
+1921-03-13,lamicale-francaise-mexico-city-1920,real-club-espana-mexico-city,1,0,,"SRC:https://www.rsssf.org/tablesm/mex21.html;printed ""L'Amicale Francaise 1-0 (0-0) RC Espana""; the printed table gives Espana no defeat"
+1921-03-20,club-america-mexico-city,reforma-athletic-club-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-03-27,real-club-espana-mexico-city,club-america-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex21.html

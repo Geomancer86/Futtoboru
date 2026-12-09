@@ -1,0 +1,21 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ballymena-united-fc,ards,5,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+R1,,bangor-ni,newry-town,2,3,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+R1,,cliftonville,larne,2,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+R1,,crusaders-fc,belfast-celtic,1,4,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+R1,,derry-city,distillery,4,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+R1,,glentoran,belfast-celtic-ii,3,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup; 'Belfast Celtic II' is the printed name (its link goes to Belfast Celtic F.C.)
+R1,,linfield,coleraine,7,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+R1,,portadown,glenavon,2,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QF,,ballymena-united-fc,derry-city,1,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QF,,cliftonville,belfast-celtic,0,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QF,,glentoran,linfield,0,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QF,,portadown,newry-town,0,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QFr,,linfield,glentoran,6,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QFr,,newry-town,portadown,2,2,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+QFr2,,portadown,newry-town,3,4,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+SF,,belfast-celtic,ballymena-united-fc,1,1,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+SF,,linfield,newry-town,2,2,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+SFr,,belfast-celtic,ballymena-united-fc,3,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+SFr,,linfield,newry-town,2,0,,,https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup
+F,1937-04-10,belfast-celtic,linfield,3,0,15540,"The Oval, Belfast","https://en.wikipedia.org/wiki/1936%E2%80%9337_Irish_Cup; page: Turnbull 5, 64, 88; referee T. Thompson (Northumberland)"

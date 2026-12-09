@@ -1,0 +1,102 @@
+[
+  {
+    "id": "history-league-table-1900-01-first",
+    "kind": "other",
+    "date": "1901",
+    "clubs": [
+      "liverpool",
+      "sunderland",
+      "notts-county",
+      "nottingham-forest",
+      "bury",
+      "newcastle-united",
+      "everton",
+      "sheffield-wednesday",
+      "blackburn-rovers",
+      "bolton-wanderers",
+      "ardwick",
+      "derby-county",
+      "wolverhampton-wanderers",
+      "sheffield-united",
+      "aston-villa",
+      "stoke",
+      "preston-north-end",
+      "west-bromwich-albion"
+    ],
+    "summary": "Final 1900-01 First Division table (position, club, points): 1 liverpool 45; 2 sunderland 43; 3 notts-county 40; 4 nottingham-forest 39; 5 bury 39; 6 newcastle-united 38; 7 everton 37; 8 sheffield-wednesday 36; 9 blackburn-rovers 33; 10 bolton-wanderers 33; 11 ardwick 32; 12 derby-county 31; 13 wolverhampton-wanderers 31; 14 sheffield-united 31; 15 aston-villa 30; 16 stoke 27; 17 preston-north-end 25; 18 west-bromwich-albion 22. Champions: Liverpool. Relegated: Preston North End (17th) and West Bromwich Albion (18th); promoted: Grimsby Town and Small Heath.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; where two clubs tie on points the page's order is kept, goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-league-table-1900-01-second",
+    "kind": "other",
+    "date": "1901",
+    "clubs": [
+      "grimsby-town",
+      "small-heath",
+      "burnley",
+      "new-brighton-tower",
+      "glossop-north-end",
+      "middlesbrough",
+      "royal-arsenal",
+      "lincoln-city",
+      "burslem-port-vale",
+      "newton-heath",
+      "leicester-fosse",
+      "blackpool",
+      "gainsborough-trinity",
+      "chesterfield-town",
+      "barnsley",
+      "walsall",
+      "stockport-county",
+      "burton-swifts"
+    ],
+    "summary": "Final 1900-01 Second Division table (position, club, points): 1 grimsby-town 49; 2 small-heath 48; 3 burnley 44; 4 new-brighton-tower 42; 5 glossop-north-end 38; 6 middlesbrough 37; 7 royal-arsenal 36; 8 lincoln-city 33; 9 burslem-port-vale 33; 10 newton-heath 32; 11 leicester-fosse 32; 12 blackpool 31; 13 gainsborough-trinity 30; 14 chesterfield-town 28; 15 barnsley 27; 16 walsall 27; 17 stockport-county 25; 18 burton-swifts 20. Champions: Grimsby Town. Grimsby Town and Small Heath promoted; bottom three: Walsall (16th) failed re-election and were demoted, Stockport County (17th) and Burton Swifts (18th) re-elected (the page's layout puts a 'Re-elected' label between 17th and 18th; City Ground list: both Pass).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; where two clubs tie on points the page's order is kept, goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`."
+  },
+  {
+    "id": "history-fa-cup-final-1900-01",
+    "date": "1901-04-27",
+    "clubs": [
+      "tottenham-hotspur",
+      "sheffield-united"
+    ],
+    "summary": "1900-01 FA Cup final: Tottenham Hotspur 2-2 Sheffield United, Crystal Palace, 20 April 1901 (114,815 in the match box, 'over 110,000' in the text); replay Sat 27 April 1901 at Burnden Park, Bolton: Tottenham Hotspur 3-1 Sheffield United (20,470; referee A. Kingscott). A new intermediate round was played 5 January 1901 (replays 9 and 14 Jan) before round 1 proper (9 Feb 1901). Semi-finals 6 April (Tottenham v West Bromwich Albion on 8 April; Sheffield United v Aston Villa drew and replayed 11 April).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1901",
+    "kind": "agm",
+    "date": "1901",
+    "clubs": [
+      "walsall",
+      "stockport-county",
+      "burton-swifts",
+      "new-brighton-tower",
+      "bristol-city",
+      "doncaster-rovers",
+      "burton-united"
+    ],
+    "summary": "1901 annual meeting: the Second Division's bottom three of 1900-01 were Walsall (16th, 27 points; first election, 'Fail', replaced with Bristol City), Stockport County (17th, 25 points; first election, 'Pass') and Burton Swifts (18th, 20 points; second election, 'Pass'). Following New Brighton Tower's resignation (they finished fourth) Doncaster Rovers joined the Second Division. Burton Swifts merged with Burton Wanderers to form Burton United (City Ground list notes). Bristol City were elected from the Southern League (the third club south of Birmingham after Woolwich Arsenal and Luton Town, per the Bristol City page).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place and vote counts NOT printed on any page read; the year is the only printed date. Staged era event: league-1901-annual-meeting-bristol-city-doncaster-elected. Burton United is staged as `burton-united` (founded 1901)."
+  }
+]

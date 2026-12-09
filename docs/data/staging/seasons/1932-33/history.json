@@ -1,0 +1,210 @@
+[
+  {
+    "id": "history-league-table-1932-33-first",
+    "kind": "other",
+    "date": "1933",
+    "clubs": [
+      "royal-arsenal",
+      "aston-villa",
+      "sheffield-wednesday",
+      "west-bromwich-albion",
+      "newcastle-united",
+      "huddersfield-town",
+      "derby-county",
+      "leeds-united",
+      "portsmouth",
+      "sheffield-united",
+      "everton",
+      "sunderland",
+      "small-heath",
+      "liverpool",
+      "blackburn-rovers",
+      "ardwick",
+      "middlesbrough",
+      "chelsea",
+      "leicester-fosse",
+      "wolverhampton-wanderers",
+      "bolton-wanderers",
+      "blackpool"
+    ],
+    "summary": "Final 1932-33 First Division table (position, club, points): 1 royal-arsenal 58; 2 aston-villa 54; 3 sheffield-wednesday 51; 4 west-bromwich-albion 49; 5 newcastle-united 49; 6 huddersfield-town 47; 7 derby-county 44; 8 leeds-united 44; 9 portsmouth 43; 10 sheffield-united 43; 11 everton 41; 12 sunderland 40; 13 small-heath 39; 14 liverpool 39; 15 blackburn-rovers 38; 16 ardwick 37; 17 middlesbrough 37; 18 chelsea 35; 19 leicester-fosse 35; 20 wolverhampton-wanderers 35; 21 bolton-wanderers 33; 22 blackpool 33.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1932-33_first.csv."
+  },
+  {
+    "id": "history-league-table-1932-33-second",
+    "kind": "other",
+    "date": "1933",
+    "clubs": [
+      "stoke",
+      "tottenham-hotspur",
+      "fulham",
+      "bury",
+      "nottingham-forest",
+      "newton-heath",
+      "millwall-athletic",
+      "bradford-park-avenue",
+      "preston-north-end",
+      "swansea-town",
+      "bradford-city",
+      "southampton",
+      "grimsby-town",
+      "plymouth-argyle",
+      "notts-county",
+      "oldham-athletic",
+      "burslem-port-vale",
+      "lincoln-city",
+      "burnley",
+      "west-ham-united",
+      "chesterfield-fc",
+      "charlton-athletic"
+    ],
+    "summary": "Final 1932-33 Second Division table (position, club, points): 1 stoke 56; 2 tottenham-hotspur 55; 3 fulham 50; 4 bury 49; 5 nottingham-forest 49; 6 newton-heath 43; 7 millwall-athletic 43; 8 bradford-park-avenue 42; 9 preston-north-end 42; 10 swansea-town 42; 11 bradford-city 41; 12 southampton 41; 13 grimsby-town 41; 14 plymouth-argyle 41; 15 notts-county 40; 16 oldham-athletic 38; 17 burslem-port-vale 38; 18 lincoln-city 37; 19 burnley 36; 20 west-ham-united 35; 21 chesterfield-fc 34; 22 charlton-athletic 31.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1932-33_second.csv."
+  },
+  {
+    "id": "history-league-table-1932-33-third-north",
+    "kind": "other",
+    "date": "1933",
+    "clubs": [
+      "hull-city",
+      "wrexham",
+      "stockport-county",
+      "chester",
+      "walsall",
+      "doncaster-rovers",
+      "south-shields",
+      "barnsley",
+      "barrow",
+      "crewe-alexandra",
+      "tranmere-rovers",
+      "southport-central",
+      "accrington-stanley",
+      "hartlepools-united",
+      "halifax-town",
+      "mansfield-town",
+      "rotherham-united",
+      "rochdale",
+      "carlisle-united",
+      "york-city",
+      "new-brighton",
+      "darlington"
+    ],
+    "summary": "Final 1932-33 Third Division North table (position, club, points): 1 hull-city 59; 2 wrexham 57; 3 stockport-county 54; 4 chester 52; 5 walsall 48; 6 doncaster-rovers 48; 7 south-shields 47; 8 barnsley 46; 9 barrow 43; 10 crewe-alexandra 43; 11 tranmere-rovers 42; 12 southport-central 41; 13 accrington-stanley 40; 14 hartlepools-united 39; 15 halifax-town 38; 16 mansfield-town 35; 17 rotherham-united 34; 18 rochdale 33; 19 carlisle-united 33; 20 york-city 32; 21 new-brighton 32; 22 darlington 28.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1932-33_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1932-33-third-south",
+    "kind": "other",
+    "date": "1933",
+    "clubs": [
+      "brentford",
+      "exeter-city",
+      "norwich-city",
+      "reading",
+      "crystal-palace",
+      "coventry-city",
+      "new-brompton",
+      "northampton-town",
+      "bristol-rovers",
+      "torquay-united",
+      "watford",
+      "brighton-and-hove-albion",
+      "southend-united",
+      "luton-town",
+      "bristol-city",
+      "queens-park-rangers",
+      "aldershot",
+      "afc-bournemouth",
+      "cardiff-city",
+      "clapton-orient",
+      "newport-county",
+      "swindon-town"
+    ],
+    "summary": "Final 1932-33 Third Division South table (position, club, points): 1 brentford 62; 2 exeter-city 58; 3 norwich-city 57; 4 reading 51; 5 crystal-palace 46; 6 coventry-city 44; 7 new-brompton 44; 8 northampton-town 44; 9 bristol-rovers 44; 10 torquay-united 44; 11 watford 44; 12 brighton-and-hove-albion 42; 13 southend-united 41; 14 luton-town 39; 15 bristol-city 37; 16 queens-park-rangers 37; 17 aldershot 36; 18 afc-bournemouth 36; 19 cardiff-city 31; 20 clapton-orient 29; 21 newport-county 29; 22 swindon-town 29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1932-33_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1932-33",
+    "kind": "other",
+    "date": "1933-04-29",
+    "clubs": [
+      "everton",
+      "ardwick"
+    ],
+    "summary": "1932-33 FA Cup final: Everton 3-0 Manchester City, Wembley Stadium, London, Sat 29 April 1933, attendance 92,950 as printed; Jimmy Stein 41', Dixie Dean 52' and Jimmy Dunn 80'; referee E. Wood. Semi-finals Sat 18 March 1933: Everton 2-1 West Ham United at Molineux, Wolverhampton; Manchester City 3-2 Derby County at Leeds Road, Huddersfield. Round 1 proper had 68 clubs (34 ties).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1932-33.csv (dates as printed on the page; second replays use the replay code and are told apart by the date)."
+  },
+  {
+    "id": "history-promotion-relegation-1933",
+    "kind": "other",
+    "date": "1933",
+    "clubs": [
+      "bolton-wanderers",
+      "blackpool",
+      "stoke",
+      "tottenham-hotspur",
+      "chesterfield-fc",
+      "charlton-athletic",
+      "hull-city",
+      "brentford"
+    ],
+    "summary": "End of 1932-33 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Bolton Wanderers, Blackpool); Second Division champions Stoke City and second Tottenham Hotspur promoted, 21st Chesterfield relegated to the Third Division North and 22nd Charlton Athletic to the Third Division South; Third Division North champions Hull City and Third Division South champions Brentford promoted; the bottom two of each Third Division marked as seeking re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1933-third-north",
+    "kind": "re-election",
+    "date": "1933",
+    "clubs": [
+      "new-brighton",
+      "darlington"
+    ],
+    "summary": "1933 re-election, Third Division North, bottom two of 1932-33 (City Ground list): New Brighton (21st, second election) and Darlington (22nd, first election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1933-third-south",
+    "kind": "re-election",
+    "date": "1933",
+    "clubs": [
+      "newport-county",
+      "swindon-town"
+    ],
+    "summary": "1933 re-election, Third Division South, bottom two of 1932-33 (City Ground list): Newport County (21st, third election) and Swindon Town (22nd, first election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  }
+]

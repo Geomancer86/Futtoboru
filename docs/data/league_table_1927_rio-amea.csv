@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1927,1,clube-de-regatas-do-flamengo,18,13,2,3,47,32,28,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,2,fluminense-football-club,18,11,5,2,52,26,27,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,3,america-football-club-rio,18,11,3,4,51,27,25,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,4,vasco-da-gama,18,10,4,4,53,29,24,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,5,botafogo-football-club,18,9,6,3,67,43,24,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,6,sao-cristovao-rio,18,8,5,5,51,30,21,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,7,bangu-athletic-club,18,5,3,10,54,64,13,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,8,andarahy-rio,18,4,2,12,38,63,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,9,sport-club-brasil-rio,18,1,4,13,27,74,6,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm
+1927,10,villa-isabel-rio,18,0,2,16,28,80,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1927.htm

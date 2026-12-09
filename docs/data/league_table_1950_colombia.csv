@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1950,1,deportes-caldas-manizales,30,20,5,5,91,48,45,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,2,millonarios,30,17,9,4,68,41,43,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,3,deportivo-cali,30,18,5,7,73,48,41,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,4,independiente-medellin,30,15,4,11,60,45,34,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,5,boca-juniors-de-cali,30,12,9,9,79,60,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,6,cucuta-deportivo,30,15,3,12,61,56,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,7,atletico-bucaramanga,30,13,6,11,51,46,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,8,santa-fe,30,12,8,10,67,59,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,9,junior-barranquilla,30,12,7,11,52,57,31,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,10,america-de-cali,30,11,8,11,62,64,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,11,sporting-colombia,30,10,8,12,70,79,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,12,universidad-nacional-bogota,30,9,5,16,55,75,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,13,deportivo-pereira,30,7,9,14,62,79,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,14,huracan-medellin,30,7,6,17,57,96,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,15,atletico-municipal-medellin,30,6,4,20,55,79,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950
+1950,16,once-deportivo-de-manizales,30,4,8,18,44,75,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1950

@@ -1,0 +1,45 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1905-02-04,bury,notts-county,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,liverpool,everton,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-08,everton,liverpool,2,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,southampton,millwall-athletic,3,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,stoke,grimsby-town,2,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,nottingham-forest,sheffield-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,blackburn-rovers,sheffield-wednesday,1,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,aston-villa,leicester-fosse,5,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,bolton-wanderers,bristol-rovers,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-08,bristol-rovers,bolton-wanderers,0,3,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,middlesbrough,tottenham-hotspur,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-09,tottenham-hotspur,middlesbrough,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,sunderland,wolverhampton-wanderers,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-08,wolverhampton-wanderers,sunderland,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,derby-county,preston-north-end,0,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,lincoln-city,ardwick,1,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,small-heath,portsmouth,0,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,royal-arsenal,bristol-city,0,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-08,bristol-city,royal-arsenal,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,newcastle-united,plymouth-argyle,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-08,plymouth-argyle,newcastle-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-13,newcastle-united,plymouth-argyle,2,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1,1905-02-04,fulham,reading,0,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-08,reading,fulham,0,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R1R,1905-02-13,fulham,reading,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,bristol-city,preston-north-end,0,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2R,1905-02-23,preston-north-end,bristol-city,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,stoke,everton,0,4,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,aston-villa,bury,3,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,sheffield-wednesday,portsmouth,2,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,wolverhampton-wanderers,southampton,2,3,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,tottenham-hotspur,newcastle-united,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2R,1905-02-22,newcastle-united,tottenham-hotspur,4,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,ardwick,bolton-wanderers,1,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R2,1905-02-18,fulham,nottingham-forest,1,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R3,1905-03-04,preston-north-end,sheffield-wednesday,1,1,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R3R,1905-03-09,sheffield-wednesday,preston-north-end,3,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R3,1905-03-04,aston-villa,fulham,5,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R3,1905-03-04,bolton-wanderers,newcastle-united,0,2,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+R3,1905-03-04,everton,southampton,4,0,,,SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+SF,1905-03-25,aston-villa,everton,1,1,,"Victoria Ground, Stoke-on-Trent",SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+SFR,1905-03-29,aston-villa,everton,2,1,,"City Ground, Nottingham",SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+SF,1905-03-25,newcastle-united,sheffield-wednesday,1,0,,"Hyde Road, Manchester",SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup
+F,1905-04-15,aston-villa,newcastle-united,2,0,101117,"Crystal Palace, London",SRC:https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup

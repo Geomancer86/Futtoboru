@@ -51,6 +51,12 @@ public class Competition implements Serializable {
     private Long countryId;
     private Integer level;
     private LocalDateTime creationDate;
+
+    /**
+     * CONT-07: {@code CONTINENTAL} for a cross-border club competition (European Cup, Libertadores); null for a
+     * country's own competition and in older saves (read as domestic, no save version bump).
+     */
+    private String kind;
     
     public static final String COMPETITION_CUP = "CUP";
     public static final String COMPETITION_LEAGUE = "LEAGUE";
@@ -62,6 +68,26 @@ public class Competition implements Serializable {
      */
     private List<CompetitionEdition> editions = new ArrayList<>();
     
+    /**
+     * FIX-CUPSHARE: a deep copy for one game. A game writes to its competitions (edition dates, participants, exempt
+     * lists, qualifying rounds, draws, standings); the loaded data must stay as loaded, so each new game (and a second
+     * game in the same session) starts from its own copy. Same ids and data ids as the original.
+     */
+    public Competition copyForGame() {
+        try {
+            java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
+            try (java.io.ObjectOutputStream out = new java.io.ObjectOutputStream(bytes)) {
+                out.writeObject(this);
+            }
+            try (java.io.ObjectInputStream in = new java.io.ObjectInputStream(
+                    new java.io.ByteArrayInputStream(bytes.toByteArray()))) {
+                return (Competition) in.readObject();
+            }
+        } catch (java.io.IOException | ClassNotFoundException e) {
+            throw new IllegalStateException("cannot copy competition " + dataId, e);
+        }
+    }
+
     //
     public Long getId() {
         return id;
@@ -125,6 +151,21 @@ public class Competition implements Serializable {
 
     public void setLevel(Integer level) {
         this.level = level;
+    }
+
+    /** CONT-07: the competition's kind; {@link CompetitionKind#DOMESTIC} when unset (older saves). */
+    public CompetitionKind getKind() {
+        return CompetitionKind.of(kind);
+    }
+
+    /** CONT-07: sets the kind (domestic is stored as null). */
+    public void setKind(CompetitionKind kind) {
+        this.kind = kind == null ? null : kind.saved();
+    }
+
+    /** CONT-07: true for a continental club competition. */
+    public boolean isContinental() {
+        return getKind() == CompetitionKind.CONTINENTAL;
     }
 
     public LocalDateTime getCreationDate() {

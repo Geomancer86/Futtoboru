@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1927,1,rampla-juniors-montevideo,38,25,7,6,63,19,57,champions,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,2,curcc,38,22,10,6,63,33,54,es Wikipedia prints GF 64 GA 36 (RSSSF 63-33; 1891.uy 64-36); RSSSF kept,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,3,nacional-uruguay,38,20,9,9,58,37,49,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,4,montevideo-wanderers-uruguay,38,21,6,11,66,36,48,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,5,sud-america-montevideo,38,16,13,9,48,32,45,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,6,defensor-montevideo,38,16,11,11,58,40,43,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,7,misiones-football-club-montevideo,38,18,6,14,51,38,42,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,8,olimpia-montevideo,38,15,11,12,50,51,41,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,9,lito-montevideo,38,15,10,13,53,46,40,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,10,bella-vista-montevideo,38,15,10,13,47,38,40,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,11,uruguay-club-montevideo,38,13,13,12,39,45,39,"RSSSF prints ""Uruguay Club""; es Wikipedia prints ""Uruguay Onward"" for this row; 1891.uy: fusion of Uruguay Onward and Uruguayo (FUF)",SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,12,capurro-montevideo,38,14,9,15,54,53,37,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,13,cerro-montevideo,38,14,9,15,47,56,37,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,14,liverpool-montevideo,38,13,10,15,37,53,36,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,15,racing-club-montevideo,38,14,8,16,48,62,36,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,16,central-football-club-montevideo,38,10,14,14,43,46,34,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,17,solferino-montevideo,38,10,10,18,43,60,30,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,18,rosarino-central-montevideo,38,8,8,22,27,50,24,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,19,belgrano-montevideo,38,7,4,27,17,63,18,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927
+1927,20,universal-montevideo,38,2,6,30,24,78,10,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1927

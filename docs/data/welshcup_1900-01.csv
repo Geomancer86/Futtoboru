@@ -1,0 +1,23 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R2,,llandudno-fc,buckley-victoria,,,,,https://www.rsssf.org/tablesw/wal1901.html;printed w/o (walkover); Llandudno FC advance
+R2,,royal-welsh-warehouse-newtown,welshpool,2,1,,,https://www.rsssf.org/tablesw/wal1901.html
+R2,,knighton,llandrindod-wells-fc,2,4,,,https://www.rsssf.org/tablesw/wal1901.html
+R2,,rogerstone,barry-unionists,1,1,,,https://www.rsssf.org/tablesw/wal1901.html
+R2r,,rogerstone,barry-unionists,2,0,,,https://www.rsssf.org/tablesw/wal1901.html
+R3,,aberystwyth-town,aberdare-athletic,1,2,,,https://www.rsssf.org/tablesw/wal1901.html
+R3,,chirk,llandudno-fc,,,,,https://www.rsssf.org/tablesw/wal1901.html;printed w/o (walkover); Chirk advance
+R3,,rhyl-1900,rogerstone,5,1,,,https://www.rsssf.org/tablesw/wal1901.html
+R3,,portmadoc,druids,0,3,,,https://www.rsssf.org/tablesw/wal1901.html
+R3,,royal-welsh-warehouse-newtown,bangor,2,2,,,https://www.rsssf.org/tablesw/wal1901.html
+R3,,broughton-united,carnarvon-ironopolis,2,1,,,https://www.rsssf.org/tablesw/wal1901.html
+R3,,llandrindod-wells-fc,flint,,,,,https://www.rsssf.org/tablesw/wal1901.html;printed w/o (walkover); Llandrindod Wells advance
+R3,,oswestry-united,towyn-rovers,,,,,https://www.rsssf.org/tablesw/wal1901.html;printed w/o (walkover); Oswestry United advance
+R3r,,bangor,royal-welsh-warehouse-newtown,9,0,,,"https://www.rsssf.org/tablesw/wal1901.html;protest by Royal Welsh Warehouse (Newtown) on the width of the Bangor field upheld and a second replay ordered, but Royal Welsh Warehouse withdrew before it was played"
+QF,,druids,bangor,4,1,,,https://www.rsssf.org/tablesw/wal1901.html
+QF,,llandrindod-wells-fc,rhyl-1900,2,3,,,https://www.rsssf.org/tablesw/wal1901.html
+QF,,oswestry-united,aberdare-athletic,4,1,,,https://www.rsssf.org/tablesw/wal1901.html
+QF,,chirk,broughton-united,4,0,,,https://www.rsssf.org/tablesw/wal1901.html
+SF,,oswestry-united,rhyl-1900,1,1,"Racecourse Ground, Wrexham",,https://www.rsssf.org/tablesw/wal1901.html
+SF,,druids,chirk,2,1,Oswestry United,,https://www.rsssf.org/tablesw/wal1901.html
+SFr,,oswestry-united,rhyl-1900,1,0,"Racecourse Ground, Wrexham",,https://www.rsssf.org/tablesw/wal1901.html
+F,1901-04-08,oswestry-united,druids,1,0,7000,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1901.html

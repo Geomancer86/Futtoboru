@@ -1,0 +1,47 @@
+[
+  {
+    "person": "tom-bennett-1865",
+    "season": "1919-20",
+    "club": "liverpool",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM, symmetric/widened): printed 'Thomas Bennett' = staged 'Tom Bennett' (Thomas = Tom, symmetric, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alf-strange-burslem-port-vale-1865",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 41,
+    "leagueGoals": 17,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM, symmetric/widened): printed 'Alfred Strange' = staged 'Alf Strange' (Alfred = Alf, symmetric, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "wallace-harris-small-heath-1865",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 39,
+    "leagueGoals": 4,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM, symmetric/widened): printed 'Wally Harris' = staged 'Wallace Harris' (Wally = Wallace, widened, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+    ]
+  }
+]

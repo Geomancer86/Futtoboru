@@ -1,0 +1,409 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1921-04-03,river-plate-buenos-aires,general-mitre-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 1:1 at suspension; the played match is the later row; no goals here (Suspended at 20; played again on Jul 24)"
+1921-04-03,hispano-argentino,barracas-central,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 0:0 at suspension; the played match is the later row; no goals here (Suspended at 7; played again on May 26)"
+1921-04-03,club-atletico-independiente,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 0:1 at suspension; the played match is the later row; no goals here (Suspended at 45; continued on Jul 3)"
+1921-04-03,sportivo-buenos-aires,club-atletico-atlanta,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 0:1 at suspension; the played match is the later row; no goals here (Suspended at 45; continued on May 26);at River Plate"
+1921-04-03,club-atletico-tigre,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 3:2 at suspension; the played match is the later row; no goals here (Suspended at 58; continued on Jul 3)"
+1921-04-03,gimnasia-y-esgrima-la-plata,club-atletico-lanus,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 0:0 at suspension; the played match is the later row; no goals here (Suspended at 20; played again on Jul 17)"
+1921-04-03,san-lorenzo-de-almagro,club-atletico-san-isidro,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 1:1 at suspension; the played match is the later row; no goals here (Suspended at 25; played again on Jul 24)"
+1921-04-10,club-atletico-lanus,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,estudiantil-porteno,gimnasia-y-esgrima-la-plata,3,5,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,ferro-carril-oeste,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,racing-club-avellaneda,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,platense,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,club-atletico-atlanta,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-04-10,club-atletico-san-isidro,velez-sarsfield,0,5,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,barracas-central,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,quilmes-cricket-club,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 3:2 (RSSSF)
+1921-04-17,club-atletico-independiente,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,san-lorenzo-de-almagro,barracas-central,4,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,estudiantil-porteno,hispano-argentino,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,club-atletico-tigre,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,gimnasia-y-esgrima-la-plata,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,club-atletico-defensores-de-belgrano,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Platense
+1921-04-17,sportivo-buenos-aires,club-atletico-san-isidro,2,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,estudiantes-buenos-aires,club-atletico-lanus,1,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,velez-sarsfield,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,ferro-carril-oeste,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:0 (RSSSF)
+1921-04-24,club-atletico-atlanta,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-04-24,barracas-central,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,racing-club-avellaneda,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,ferro-carril-oeste,hispano-argentino,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,quilmes-cricket-club,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,club-atletico-lanus,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:1 (RSSSF)
+1921-04-24,estudiantil-porteno,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,river-plate-buenos-aires,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,club-atletico-san-isidro,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,platense,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,club-atletico-tigre,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,san-lorenzo-de-almagro,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,velez-sarsfield,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,banfield-athletic-club,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,hispano-argentino,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-05-01,club-atletico-defensores-de-belgrano,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Platense
+1921-05-01,general-mitre-buenos-aires,club-atletico-atlanta,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:2 (RSSSF);at River Plate
+1921-05-01,estudiantes-buenos-aires,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-01,club-atletico-independiente,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to club-atletico-independiente (wp-lp as printed), no score (RSSSF);printed note: Ferro Carril Oeste withdrew"
+1921-05-05,racing-club-avellaneda,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,estudiantil-porteno,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,club-atletico-san-isidro,gimnasia-y-esgrima-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,quilmes-cricket-club,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,estudiantes-buenos-aires,banfield-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,ferro-carril-oeste,velez-sarsfield,0,6,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Finished at 78 (RSSSF)
+1921-05-05,river-plate-buenos-aires,hispano-argentino,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,barracas-central,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,club-atletico-lanus,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-05,platense,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:3 (RSSSF)
+1921-05-08,club-atletico-independiente,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,sportivo-buenos-aires,estudiantil-porteno,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at River Plate
+1921-05-08,estudiantes-buenos-aires,racing-club-avellaneda,0,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,hispano-argentino,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-05-08,velez-sarsfield,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,banfield-athletic-club,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:1 (RSSSF)
+1921-05-08,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,san-lorenzo-de-almagro,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,club-atletico-tigre,ferro-carril-oeste,5,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,club-atletico-defensores-de-belgrano,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Excursionistas
+1921-05-15,racing-club-avellaneda,hispano-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-05-15,estudiantil-porteno,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,barracas-central,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,club-atletico-lanus,sportivo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,platense,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,club-atletico-san-isidro,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,quilmes-cricket-club,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,river-plate-buenos-aires,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,ferro-carril-oeste,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,velez-sarsfield,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at River Plate
+1921-05-22,san-lorenzo-de-almagro,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,general-mitre-buenos-aires,barracas-central,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:1 (RSSSF);at Velez Sarsfield
+1921-05-22,sportivo-buenos-aires,platense,3,5,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,club-atletico-tigre,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,club-atletico-independiente,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,estudiantes-buenos-aires,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,estudiantil-porteno,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,6,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,hispano-argentino,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Ferro Carril Oeste
+1921-05-26,club-atletico-san-isidro,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-26,sportivo-buenos-aires,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-26,hispano-argentino,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-26,banfield-athletic-club,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,hispano-argentino,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-05-29,estudiantes-buenos-aires,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,barracas-central,estudiantil-porteno,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,general-mitre-buenos-aires,club-atletico-defensores-de-belgrano,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:1 (RSSSF);at Palermo
+1921-05-29,banfield-athletic-club,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,platense,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,san-lorenzo-de-almagro,sportivo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,club-atletico-atlanta,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-05-29,river-plate-buenos-aires,ferro-carril-oeste,4,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,racing-club-avellaneda,quilmes-cricket-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,racing-club-avellaneda,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,velez-sarsfield,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,club-atletico-san-isidro,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,club-atletico-independiente,estudiantes-buenos-aires,6,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,gimnasia-y-esgrima-la-plata,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,club-atletico-defensores-de-belgrano,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,club-atletico-lanus,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,ferro-carril-oeste,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,san-lorenzo-de-almagro,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 2:0 (RSSSF)
+1921-06-05,estudiantil-porteno,club-atletico-atlanta,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,club-atletico-tigre,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,ferro-carril-oeste,sportivo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,river-plate-buenos-aires,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,estudiantes-buenos-aires,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,hispano-argentino,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-06-12,banfield-athletic-club,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,barracas-central,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,platense,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,general-mitre-buenos-aires,club-atletico-independiente,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:2 (RSSSF);at San Lorenzo de Almagro
+1921-06-12,quilmes-cricket-club,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,racing-club-avellaneda,barracas-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,san-lorenzo-de-almagro,club-atletico-tigre,4,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,gimnasia-y-esgrima-la-plata,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,estudiantil-porteno,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,ferro-carril-oeste,platense,2,5,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 85; not continued (score stood: the printed table counts it)
+1921-06-19,club-atletico-independiente,hispano-argentino,6,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,velez-sarsfield,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:0 (RSSSF)
+1921-06-19,club-atletico-defensores-de-belgrano,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,club-atletico-lanus,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-19,club-atletico-san-isidro,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,club-atletico-atlanta,racing-club-avellaneda,2,4,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Ferro Carril Oeste
+1921-06-26,san-lorenzo-de-almagro,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,sportivo-buenos-aires,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Racing Club
+1921-06-26,banfield-athletic-club,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,platense,club-atletico-san-isidro,5,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,river-plate-buenos-aires,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,hispano-argentino,club-atletico-defensores-de-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-06-26,barracas-central,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to barracas-central (wp-lp as printed), no score (RSSSF);printed note: Ferro Carril Oeste withdrew"
+1921-06-29,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,club-atletico-independiente,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,sportivo-buenos-aires,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at River Plate
+1921-06-29,club-atletico-tigre,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:2 (RSSSF)
+1921-06-29,club-atletico-san-isidro,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,ferro-carril-oeste,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,banfield-athletic-club,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,quilmes-cricket-club,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,barracas-central,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-29,platense,club-atletico-atlanta,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 2:2 at suspension; the played match is the later row; no goals here (Suspended at 74; played again on Jan 6, 1922)"
+1921-07-03,estudiantes-buenos-aires,hispano-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,club-atletico-independiente,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,river-plate-buenos-aires,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,club-atletico-san-isidro,ferro-carril-oeste,3,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,barracas-central,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,club-atletico-defensores-de-belgrano,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,club-atletico-lanus,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,club-atletico-tigre,quilmes-cricket-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,general-mitre-buenos-aires,sportivo-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:2 (RSSSF);at Velez Sarsfield
+1921-07-03,gimnasia-y-esgrima-la-plata,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,river-plate-buenos-aires,club-atletico-defensores-de-belgrano,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,sportivo-buenos-aires,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,racing-club-avellaneda,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 3:0 (RSSSF)
+1921-07-10,velez-sarsfield,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,quilmes-cricket-club,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,club-atletico-lanus,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,club-atletico-atlanta,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Ferro Carril Oeste
+1921-07-10,estudiantil-porteno,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,platense,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,club-atletico-san-isidro,hispano-argentino,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,banfield-athletic-club,club-atletico-san-isidro,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,quilmes-cricket-club,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,estudiantes-buenos-aires,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,san-lorenzo-de-almagro,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,barracas-central,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,estudiantil-porteno,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,club-atletico-defensores-de-belgrano,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,gimnasia-y-esgrima-la-plata,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,sportivo-buenos-aires,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,club-atletico-independiente,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,club-atletico-atlanta,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-07-24,general-mitre-buenos-aires,river-plate-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:2 (RSSSF)
+1921-07-24,quilmes-cricket-club,platense,4,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,banfield-athletic-club,barracas-central,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,club-atletico-tigre,hispano-argentino,5,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,san-lorenzo-de-almagro,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-24,estudiantil-porteno,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,hispano-argentino,sportivo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-07-31,velez-sarsfield,estudiantil-porteno,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,river-plate-buenos-aires,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,platense,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,club-atletico-atlanta,barracas-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-07-31,racing-club-avellaneda,club-atletico-san-isidro,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,gimnasia-y-esgrima-la-plata,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,estudiantes-buenos-aires,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 2:1 (RSSSF)
+1921-07-31,club-atletico-tigre,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,ferro-carril-oeste,club-atletico-lanus,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,banfield-athletic-club,hispano-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,club-atletico-defensores-de-belgrano,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,san-lorenzo-de-almagro,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,estudiantil-porteno,general-mitre-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:1 (RSSSF)
+1921-08-07,river-plate-buenos-aires,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,velez-sarsfield,gimnasia-y-esgrima-la-plata,3,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,quilmes-cricket-club,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,estudiantes-buenos-aires,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,racing-club-avellaneda,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,ferro-carril-oeste,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,san-lorenzo-de-almagro,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,club-atletico-atlanta,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-08-14,river-plate-buenos-aires,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,club-atletico-independiente,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,club-atletico-lanus,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,sportivo-buenos-aires,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-15,banfield-athletic-club,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,racing-club-avellaneda,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,san-lorenzo-de-almagro,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,ferro-carril-oeste,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,platense,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,club-atletico-atlanta,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-08-21,quilmes-cricket-club,club-atletico-tigre,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,estudiantil-porteno,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-21,hispano-argentino,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Velez Sarsfield
+1921-08-21,sportivo-buenos-aires,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at River Plate
+1921-08-21,banfield-athletic-club,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,racing-club-avellaneda,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,platense,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,estudiantes-buenos-aires,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,hispano-argentino,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-08-28,river-plate-buenos-aires,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,barracas-central,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,club-atletico-tigre,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,quilmes-cricket-club,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-28,club-atletico-atlanta,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-08-30,club-atletico-independiente,club-atletico-tigre,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,club-atletico-san-isidro,racing-club-avellaneda,0,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,quilmes-cricket-club,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,sportivo-buenos-aires,hispano-argentino,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,general-mitre-buenos-aires,estudiantes-buenos-aires,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:2 (RSSSF)
+1921-08-30,banfield-athletic-club,platense,0,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,barracas-central,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,club-atletico-defensores-de-belgrano,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,club-atletico-lanus,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-30,estudiantil-porteno,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,san-lorenzo-de-almagro,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 85; not continued (score stood: the printed table counts it)
+1921-09-04,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,quilmes-cricket-club,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,velez-sarsfield,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,club-atletico-independiente,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,banfield-athletic-club,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,club-atletico-defensores-de-belgrano,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,sportivo-buenos-aires,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,club-atletico-tigre,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,estudiantes-buenos-aires,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,river-plate-buenos-aires,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,racing-club-avellaneda,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,club-atletico-atlanta,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-09-11,club-atletico-san-isidro,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,club-atletico-lanus,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,hispano-argentino,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-09-11,platense,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,banfield-athletic-club,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-11,barracas-central,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,gimnasia-y-esgrima-la-plata,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,platense,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,san-lorenzo-de-almagro,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,hispano-argentino,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-09-18,velez-sarsfield,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,club-atletico-independiente,estudiantil-porteno,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,barracas-central,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,club-atletico-tigre,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,sportivo-buenos-aires,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-18,banfield-athletic-club,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,club-atletico-lanus,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,estudiantil-porteno,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,club-atletico-atlanta,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Velez Sarsfield
+1921-09-25,sportivo-buenos-aires,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,club-atletico-san-isidro,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,platense,hispano-argentino,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,ferro-carril-oeste,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-25,quilmes-cricket-club,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,platense,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,racing-club-avellaneda,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,club-atletico-atlanta,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,estudiantil-porteno,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,club-atletico-san-isidro,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,quilmes-cricket-club,velez-sarsfield,1,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,club-atletico-tigre,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,club-atletico-lanus,hispano-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,ferro-carril-oeste,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-02,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 0:1 at suspension; the played match is the later row; no goals here (Suspended at 28; played again on Jan 6, 1922)"
+1921-10-16,gimnasia-y-esgrima-la-plata,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,racing-club-avellaneda,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,club-atletico-san-isidro,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,club-atletico-defensores-de-belgrano,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,san-lorenzo-de-almagro,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,velez-sarsfield,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,estudiantil-porteno,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,sportivo-buenos-aires,ferro-carril-oeste,4,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,club-atletico-lanus,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-16,quilmes-cricket-club,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,hispano-argentino,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-10-23,club-atletico-tigre,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,club-atletico-atlanta,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Velez Sarsfield
+1921-10-23,platense,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,club-atletico-independiente,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,estudiantes-buenos-aires,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,banfield-athletic-club,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,barracas-central,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-23,river-plate-buenos-aires,estudiantil-porteno,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,banfield-athletic-club,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,club-atletico-san-isidro,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,estudiantes-buenos-aires,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 88; not continued (score stood: the printed table counts it)
+1921-10-30,velez-sarsfield,hispano-argentino,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,gimnasia-y-esgrima-la-plata,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,estudiantil-porteno,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,club-atletico-defensores-de-belgrano,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,club-atletico-independiente,sportivo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-10-30,ferro-carril-oeste,river-plate-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,club-atletico-defensores-de-belgrano,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,club-atletico-independiente,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,river-plate-buenos-aires,estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,hispano-argentino,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html;at San Lorenzo de Almagro
+1921-11-01,velez-sarsfield,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,club-atletico-atlanta,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-11-01,sportivo-buenos-aires,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,barracas-central,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-01,ferro-carril-oeste,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,racing-club-avellaneda,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,sportivo-buenos-aires,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at San Lorenzo de Almagro
+1921-11-06,club-atletico-lanus,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,estudiantes-buenos-aires,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,velez-sarsfield,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,club-atletico-tigre,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,estudiantil-porteno,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,barracas-central,hispano-argentino,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,racing-club-avellaneda,club-atletico-lanus,5,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 75; not continued (score stood: the printed table counts it)
+1921-11-11,club-atletico-san-isidro,platense,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,velez-sarsfield,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,club-atletico-independiente,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,san-lorenzo-de-almagro,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,river-plate-buenos-aires,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,ferro-carril-oeste,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,club-atletico-defensores-de-belgrano,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-11,estudiantes-buenos-aires,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-13,hispano-argentino,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Ferro Carril Oeste
+1921-11-13,club-atletico-lanus,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 70; not continued (score stood: the printed table counts it)
+1921-11-13,platense,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-13,club-atletico-tigre,sportivo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-13,club-atletico-defensores-de-belgrano,estudiantil-porteno,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to club-atletico-defensores-de-belgrano (wp-lp as printed), no score (RSSSF);printed note: Estudiantil Porteno withdrew"
+1921-11-13,san-lorenzo-de-almagro,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to san-lorenzo-de-almagro (wp-lp as printed), no score (RSSSF);printed note: Ferro Carril Oeste withdrew"
+1921-11-20,barracas-central,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-20,sportivo-buenos-aires,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-20,san-lorenzo-de-almagro,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 85; not continued (score stood: the printed table counts it)
+1921-11-20,club-atletico-independiente,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-20,estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 84; not continued (score stood: the printed table counts it)
+1921-11-20,club-atletico-atlanta,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-11-20,club-atletico-tigre,estudiantil-porteno,4,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 75; not continued (score stood: the printed table counts it)
+1921-11-20,club-atletico-lanus,club-atletico-san-isidro,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-20,hispano-argentino,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-11-27,club-atletico-defensores-de-belgrano,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-27,racing-club-avellaneda,river-plate-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-27,club-atletico-lanus,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-27,hispano-argentino,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-11-27,club-atletico-atlanta,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-11-27,estudiantes-buenos-aires,estudiantil-porteno,5,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-27,platense,quilmes-cricket-club,8,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-27,ferro-carril-oeste,barracas-central,0,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,sportivo-buenos-aires,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,velez-sarsfield,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,hispano-argentino,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-12-04,platense,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,estudiantes-buenos-aires,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,ferro-carril-oeste,estudiantil-porteno,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-08,quilmes-cricket-club,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html;at River Plate
+1921-12-08,club-atletico-defensores-de-belgrano,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-08,hispano-argentino,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantil Porteno
+1921-12-08,club-atletico-atlanta,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Banco Nacion
+1921-12-08,club-atletico-lanus,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-08,club-atletico-san-isidro,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-08,banfield-athletic-club,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-08,gimnasia-y-esgrima-la-plata,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-08,club-atletico-tigre,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-11,club-atletico-san-isidro,club-atletico-atlanta,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Finished at 86 (RSSSF)
+1921-12-11,velez-sarsfield,estudiantes-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-11,club-atletico-independiente,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-11,gimnasia-y-esgrima-la-plata,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-11,club-atletico-tigre,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-11,club-atletico-lanus,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 67; not continued (score stood: the printed table counts it)
+1921-12-11,club-atletico-independiente,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to club-atletico-independiente (wp-lp as printed), no score (RSSSF);printed note: Quilmes withdrew"
+1921-12-11,barracas-central,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to barracas-central (wp-lp as printed), no score (RSSSF);printed note: Banfield withdrew"
+1921-12-18,racing-club-avellaneda,club-atletico-tigre,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-18,club-atletico-defensores-de-belgrano,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-18,velez-sarsfield,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-18,banfield-athletic-club,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-18,quilmes-cricket-club,club-atletico-san-isidro,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Estudiantes de Bernal
+1921-12-18,estudiantil-porteno,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-18,gimnasia-y-esgrima-la-plata,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 85; not continued (score stood: the printed table counts it)
+1921-12-25,velez-sarsfield,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-25,club-atletico-tigre,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-25,river-plate-buenos-aires,barracas-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-25,gimnasia-y-esgrima-la-plata,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1922-01-06,platense,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1922-01-06,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1922-01-08,river-plate-buenos-aires,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1922-01-08,gimnasia-y-esgrima-la-plata,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html

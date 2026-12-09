@@ -4,7 +4,7 @@
     
     <groupId>com.rndmodgames</groupId>
     <artifactId>futtoboru</artifactId>
-    <version>0.6.0-alpha</version>
+    <version>0.6.2-SNAPSHOT</version>
     <packaging>pom</packaging>
 
     <modules>
@@ -34,7 +34,7 @@
             <!-- ./mvnw -B verify -Pfull: fast + slow (before merging into develop; CI on develop/main and PRs) -->
             <id>full</id>
             <properties>
-                <test.excludedGroups>smoke,soak</test.excludedGroups>
+                <test.excludedGroups>smoke,soak,drift,sweep</test.excludedGroups>
             </properties>
         </profile>
         <profile>
@@ -42,7 +42,7 @@
             <id>slow</id>
             <properties>
                 <groups>slow,season</groups>
-                <test.excludedGroups>smoke,soak</test.excludedGroups>
+                <test.excludedGroups>smoke,soak,drift,sweep</test.excludedGroups>
             </properties>
         </profile>
         <profile>
@@ -50,7 +50,7 @@
             <id>soak</id>
             <properties>
                 <groups>soak</groups>
-                <test.excludedGroups>smoke</test.excludedGroups>
+                <test.excludedGroups>smoke,drift,sweep</test.excludedGroups>
             </properties>
         </profile>
         <profile>
@@ -98,8 +98,8 @@
    		<!-- Maven Surefire Plugin -->
    		<maven.surefire.plugin.version>3.1.2</maven.surefire.plugin.version>
 
-   		<!-- T-01 test tiers (D27): JUnit tags left out of the default (fast) run; -Pfull keeps only smoke out -->
-   		<test.excludedGroups>slow,season,smoke,soak</test.excludedGroups>
+   		<!-- T-01 test tiers (D27): JUnit tags left out of the default (fast) run; -Pfull keeps smoke/soak out; drift (DIV-00) only by -Dtest=DriftProbe -->
+   		<test.excludedGroups>slow,season,smoke,soak,drift,sweep</test.excludedGroups>
    		
    		<!-- Java Source Version -->
    		<java.source.version>17</java.source.version>
@@ -145,5 +145,13 @@
             <scope>test</scope>
         </dependency>
         
+        <!-- T-06: TestIsolationTests runs two fixture classes in a fixed order through the launcher -->
+        <dependency>
+            <groupId>org.junit.platform</groupId>
+            <artifactId>junit-platform-launcher</artifactId>
+            <version>1.4.0</version>
+            <scope>test</scope>
+        </dependency>
+        
     </dependencies>
-</project>
+</project>

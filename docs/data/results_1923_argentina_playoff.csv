@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1924-03-16,boca-juniors,club-atletico-huracan,3,0,,"SRC:https://www.rsssf.org/tablesa/arg23.html;championship play-off 1 (Boca Juniors and Huracan level on 51 points), at Sportivo Barracas (RSSSF)"
+1924-03-30,club-atletico-huracan,boca-juniors,2,0,,"SRC:https://www.rsssf.org/tablesa/arg23.html;championship play-off 2, at Sportivo Barracas (RSSSF)"
+1924-04-06,club-atletico-huracan,boca-juniors,0,0,,"SRC:https://www.rsssf.org/tablesa/arg23.html;championship play-off 3, at GEBA, 0-0 after extra time (RSSSF)"
+1924-04-27,boca-juniors,club-atletico-huracan,2,0,,"SRC:https://www.rsssf.org/tablesa/arg23.html;championship play-off 4, at Sportivo Barracas, won in extra time (regular time 0-0), Garassino 2 (RSSSF)"

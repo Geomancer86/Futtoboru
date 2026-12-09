@@ -1,0 +1,26 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1915,1,racing-club-avellaneda,24,22,2,0,96,7,46,champions; won the championship playoff v San Isidro (level on 46 points),SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,2,club-atletico-san-isidro,24,22,2,0,73,13,46,lost the championship playoff,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,3,river-plate-buenos-aires,24,16,6,2,58,17,38,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,4,porteno-athletic-club,24,17,2,5,58,28,36,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,5,platense,24,14,4,6,43,26,32,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,6,estudiantes-la-plata,24,13,6,5,45,29,32,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,7,club-atletico-huracan,24,11,6,7,40,26,28,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,8,club-atletico-independiente,24,11,5,8,42,23,27,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,9,estudiantes-buenos-aires,24,12,3,9,38,33,27,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,10,ferro-carril-oeste,24,8,8,8,38,32,24,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,11,argentino-de-quilmes,24,11,2,11,32,43,24,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,12,gimnasia-y-esgrima-buenos-aires,24,9,5,10,39,43,23,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,13,san-lorenzo-de-almagro,24,10,3,11,38,46,23,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,14,boca-juniors,24,8,6,10,32,38,22,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,15,banfield-athletic-club,24,9,3,12,36,46,21,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,16,quilmes-cricket-club,24,7,7,10,19,26,21,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,17,hispano-argentino,24,8,4,12,39,50,20,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,18,club-atletico-tigre,24,8,4,12,21,40,20,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,19,estudiantil-porteno,24,9,1,14,34,54,19,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,20,belgrano-athletic-club,24,8,2,14,32,47,18,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,21,club-atletico-atlanta,24,7,1,16,18,53,15,,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,22,kimberley-athletic-club,24,5,4,15,23,45,14,relegated,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,23,club-atletico-defensores-de-belgrano,24,4,4,16,26,57,12,relegated,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,24,comercio-football-club-buenos-aires,24,2,3,19,20,73,7,relegated,SRC:https://www.rsssf.org/tablesa/arg15.html
+1915,25,floresta-buenos-aires,24,1,3,20,15,60,5,relegated,SRC:https://www.rsssf.org/tablesa/arg15.html

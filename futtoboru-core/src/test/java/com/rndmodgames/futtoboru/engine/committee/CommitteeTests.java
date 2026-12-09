@@ -40,7 +40,7 @@ import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /**
  * G-05: every club's committee sets the season's expectations, its confidence in the secretary moves, it warns and
- * then dismisses him (the player becomes a job seeker; an AI club appoints a replacement from the job market), the
+ * then dismisses him (the player becomes a job seeker; an AI club appoints a new secretary), the
  * same seed gives the same committees, and it is saved with the club. A new 1888-89 game, seed 1888, the manager at
  * Preston; days pass for the committees and the job market only (no matches).
  */
@@ -132,12 +132,13 @@ class CommitteeTests extends BaseTest {
         assertTrue(game.getAllClubs().stream().anyMatch(cl -> CommitteeManager.leagueOf(game, cl) == null
                 && cl.getCommittee().getTargetPosition() == null), "a club outside the League has no League target");
 
+        // FS-01b: the first expectations come in the committee's expectations letter (the welcome was day one)
         List<Message> letters = letters(CommitteeManager.MSG_EXPECTATIONS);
         assertEquals(1, letters.size(), "only the player's club gets the expectations");
         assertEquals(MessageCategory.JOB, letters.get(0).getCategory());
         assertTrue(letters.get(0).getPlainTextMessage().contains(preston.getName()));
         passDays(10);
-        assertEquals(1, letters(CommitteeManager.MSG_EXPECTATIONS).size(), "once a season");
+        assertEquals(1, letters(CommitteeManager.MSG_EXPECTATIONS).size(), "once");
         assertTrue(letters.get(0).getPlainTextMessage().contains("1888-89"));
     }
 
@@ -161,7 +162,9 @@ class CommitteeTests extends BaseTest {
         preston.getPlayedMatches().clear();
         BigDecimal kept = preston.getClubBalance();
         preston.setClubBalance(BigDecimal.valueOf(-50));
-        assertTrue(CommitteeManager.weeklyDelta(preston, CommitteeManager.leagueOf(game, preston), c, from, from.plusDays(7), new java.util.HashMap<>()) < 0,
+        // FIX-AGM: a week of the League season (a close-season overdraft below the bank's limit is expected)
+        LocalDateTime inSeason = LocalDateTime.of(1888, 11, 3, 12, 0);
+        assertTrue(CommitteeManager.weeklyDelta(preston, CommitteeManager.leagueOf(game, preston), c, inSeason, inSeason.plusDays(7), new java.util.HashMap<>()) < 0,
                 "a balance in debt costs confidence");
         preston.setClubBalance(kept);
 
@@ -199,9 +202,12 @@ class CommitteeTests extends BaseTest {
         assertEquals(1, dismissal.size());
         assertEquals(MessageCategory.JOB, dismissal.get(0).getCategory(), "a job seeker's inbox shows it");
 
-        // the J-01 job market advertises the post; the committee does not take him back
+        // the J-01 job market advertises the club's secretary post (D36-9b: the board lists no other); the committee
+        // does not take him back
+        passDays(1);
+        Profession secretaryPost = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
         JobOpening opening = jobs.getAvailableJobs(preston).stream()
-                .filter(j -> j.getProfessionId().equals(manager.getId())).findFirst().orElse(null);
+                .filter(j -> j.getProfessionId().equals(secretaryPost.getId())).findFirst().orElse(null);
         assertNotNull(opening, "Preston's secretary post is on the Job Board");
         JobApplication application = jobs.applyForJob(owner, opening);
         assertNotNull(application);
@@ -213,9 +219,11 @@ class CommitteeTests extends BaseTest {
 
     @Test
     void anAiCommitteeDismissesItsSecretaryAndTheClubAppointsAnother() {
-        passDays(43); // every advert of the first day filled (J-01: deadlines 21-42 days)
+        // BUG-11 (re-pinned): the committee judges the club's secretary (R-09), not the job market's manager
+        Profession secretaryPost = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
+        passDays(1);
         Club bolton = club("bolton-wanderers");
-        Long first = bolton.getStaffId(manager.getId());
+        Long first = bolton.getStaffId(secretaryPost.getId());
         assertNotNull(first);
         ClubCommittee c = bolton.getCommittee();
         assertEquals(first, c.getSecretaryId());
@@ -225,17 +233,17 @@ class CommitteeTests extends BaseTest {
         c.setLastReview(game.getGameDate().minusDays(7));
 
         passDays(1);
-        assertNull(bolton.getStaffId(manager.getId()), "dismissed");
+        assertNull(bolton.getStaffId(secretaryPost.getId()), "dismissed");
         Person gone = CommitteeManager.person(game, first);
         assertNull(gone.getCurrentClubId(), "out of work, a candidate for other clubs");
         assertTrue(c.getDismissedIds().contains(first));
         assertTrue(letters(CommitteeManager.MSG_DISMISSAL).isEmpty(), "no letter to the player about an AI club");
-        assertTrue(jobs.getAvailableJobs(bolton).stream().anyMatch(j -> j.getProfessionId().equals(manager.getId())
-                && j.getStatus() == JobStatus.OPEN), "the post is advertised");
 
-        passDays(43);
-        Long next = bolton.getStaffId(manager.getId());
-        assertNotNull(next, "the club appointed a new secretary from the job market");
+        // D36-9b: the club advertises the post and appoints a new secretary at the deadline (21-42 days); the
+        // committee judges him from the next day
+        passDays(45);
+        Long next = bolton.getStaffId(secretaryPost.getId());
+        assertNotNull(next, "the club appointed a new secretary");
         assertNotEquals(first, next, "not the man it dismissed");
         assertEquals(next, c.getSecretaryId(), "the committee judges the new man");
         assertEquals(0, c.getWarnings(), "and starts afresh");

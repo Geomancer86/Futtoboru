@@ -1,0 +1,20 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1930-12-28,cork-bohemians,drumcondra,3,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R1,1931-01-10,shamrock-rovers,shelbourne,2,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R1,1931-01-11,fordsons,bohemians,0,0,,,"https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; printed 'Cork' (the club named Fordsons until 1930, Cork F.C. from 1930: Cork F.C. Wikipedia page)"
+R1r,1931-01-15,bohemians,fordsons,1,0,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; printed 'Cork'
+R1,1931-01-11,dolphin-fc-dublin,brideville,3,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R1,1931-01-11,dundalk-gnr,jacobs,4,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; printed 'Dundalk'
+R1,1931-01-11,st-jamess-gate,bray-unknowns,2,2,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R1r,1931-01-15,bray-unknowns,st-jamess-gate,4,3,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R1,1931-01-11,st-vincents-fai,edenville,1,3,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R1,1931-01-11,waterford-fc,rossville,5,3,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R2,1931-02-07,bohemians,edenville,5,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R2,1931-02-08,dundalk-gnr,cork-bohemians,3,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; printed 'Dundalk'
+R2,1931-02-08,shamrock-rovers,bray-unknowns,5,1,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+R2,1931-02-08,waterford-fc,dolphin-fc-dublin,2,3,,,https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup
+SF,1931-03-08,dundalk-gnr,dolphin-fc-dublin,1,1,,"Iveagh Grounds, Crumlin, Dublin",https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; page: Slowey (pen) for Dundalk; Carroll for Dolphin; printed 'Dundalk'
+SFr,1931-03-11,dundalk-gnr,dolphin-fc-dublin,3,1,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; page: Donnelly, McCourt, Hirst for Dundalk; Somers for Dolphin; printed 'Dundalk'"
+SF,1931-03-28,shamrock-rovers,bohemians,3,0,,"Shelbourne Park, Dublin",https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; page: Moore (3)
+F,1931-04-18,shamrock-rovers,dundalk-gnr,1,1,20000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; page: Moore 84 for Shamrock Rovers; McCourt 30 for Dundalk; referee not printed
+Fr,1931-05-09,shamrock-rovers,dundalk-gnr,1,0,10000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1930%E2%80%9331_FAI_Cup; page: Moore; referee H.N. Mee (Nottingham)

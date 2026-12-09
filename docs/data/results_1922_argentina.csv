@@ -1,0 +1,138 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1922-04-23,club-atletico-huracan,argentinos-juniors,5,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,club-san-fernando,sportivo-del-norte,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,boca-juniors,sportivo-dock-sud,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,sportivo-barracas,club-atletico-del-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,nueva-chicago,club-atletico-alvear,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,estudiantes-la-plata,sportivo-palermo-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,porteno-athletic-club,club-progresista,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-23,platense-ii-buenos-aires,boca-alumni,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-04-30,argentinos-juniors,club-atletico-del-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,sportivo-barracas,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,sportivo-palermo-buenos-aires,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,club-el-porvenir,platense-ii-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Boca Juniors
+1922-04-30,club-atletico-alvear,club-progresista,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,nueva-chicago,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-04-30,boca-alumni,sportivo-del-norte,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Sportivo del Norte
+1922-04-30,porteno-athletic-club,club-san-fernando,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,sportivo-palermo-buenos-aires,club-san-fernando,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at San Fernando
+1922-05-07,boca-juniors,club-atletico-del-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,club-el-porvenir,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,sportivo-barracas,club-atletico-alvear,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Alvear
+1922-05-07,club-atletico-huracan,sportivo-dock-sud,5,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,estudiantes-la-plata,sportivo-del-norte,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-07,platense-ii-buenos-aires,club-progresista,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-05-14,club-el-porvenir,club-san-fernando,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,club-atletico-alvear,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,club-atletico-del-plata,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,porteno-athletic-club,sportivo-dock-sud,3,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,sportivo-palermo-buenos-aires,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,argentinos-juniors,boca-alumni,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-14,sportivo-del-norte,club-progresista,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at CA San Martin
+1922-05-14,nueva-chicago,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to nueva-chicago (wp-lp as printed), no score (RSSSF);printed note: Sportivo Barracas withdrew"
+1922-05-21,club-atletico-alvear,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,platense-ii-buenos-aires,nueva-chicago,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-05-21,boca-juniors,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,sportivo-del-norte,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Huracan
+1922-05-21,estudiantes-la-plata,sportivo-dock-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,club-progresista,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-21,club-san-fernando,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,sportivo-dock-sud,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,club-atletico-del-plata,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,sportivo-palermo-buenos-aires,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,platense-ii-buenos-aires,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-05-28,nueva-chicago,boca-alumni,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,club-progresista,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-05-28,argentinos-juniors,porteno-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,sportivo-barracas,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,club-atletico-huracan,club-progresista,3,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,club-san-fernando,boca-alumni,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,porteno-athletic-club,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,boca-juniors,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,platense-ii-buenos-aires,club-atletico-alvear,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Sportivo Palermo
+1922-06-04,club-el-porvenir,sportivo-dock-sud,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-04,estudiantes-la-plata,club-atletico-del-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,sportivo-palermo-buenos-aires,nueva-chicago,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,club-atletico-del-plata,boca-alumni,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,sportivo-dock-sud,platense-ii-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,sportivo-del-norte,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,club-san-fernando,club-atletico-huracan,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,argentinos-juniors,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,club-atletico-alvear,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-11,club-progresista,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,sportivo-del-norte,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Boca Juniors
+1922-06-18,sportivo-dock-sud,boca-alumni,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,club-atletico-alvear,club-san-fernando,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,club-el-porvenir,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,club-atletico-del-plata,platense-ii-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,nueva-chicago,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,sportivo-palermo-buenos-aires,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-18,estudiantes-la-plata,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,club-atletico-del-plata,sportivo-dock-sud,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,club-san-fernando,club-progresista,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,argentinos-juniors,club-atletico-alvear,0,4,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,club-atletico-huracan,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,sportivo-barracas,boca-alumni,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,platense-ii-buenos-aires,sportivo-palermo-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-06-25,nueva-chicago,sportivo-del-norte,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-06-25,porteno-athletic-club,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,platense-ii-buenos-aires,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-09-17,boca-alumni,club-progresista,3,4,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Del Plata
+1922-09-17,argentinos-juniors,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-17,porteno-athletic-club,club-atletico-del-plata,1,5,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Boca Juniors
+1922-09-24,boca-juniors,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,nueva-chicago,club-atletico-del-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,sportivo-palermo-buenos-aires,sportivo-barracas,4,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,sportivo-del-norte,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Argentinos Juniors
+1922-09-24,club-progresista,sportivo-dock-sud,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,porteno-athletic-club,platense-ii-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-09-24,boca-alumni,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Del Plata
+1922-10-01,estudiantes-la-plata,porteno-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-08,club-el-porvenir,estudiantes-la-plata,5,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-08,club-atletico-del-plata,club-progresista,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended, then continued or played again (RSSSF): printed 1:0 at suspension; the played match is the later row; no goals here (Suspended at 79; continued on Jan 14, 1923)"
+1922-10-08,argentinos-juniors,platense-ii-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-08,boca-alumni,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-08,sportivo-dock-sud,nueva-chicago,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-08,porteno-athletic-club,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Boca Juniors
+1922-10-08,sportivo-palermo-buenos-aires,sportivo-del-norte,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,club-atletico-huracan,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,boca-juniors,platense-ii-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,club-atletico-alvear,sportivo-del-norte,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,boca-alumni,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,club-atletico-del-plata,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,club-progresista,nueva-chicago,5,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,club-san-fernando,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-15,sportivo-dock-sud,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,sportivo-del-norte,club-atletico-del-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Argentinos Juniors
+1922-10-29,club-atletico-huracan,platense-ii-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,nueva-chicago,club-san-fernando,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,club-progresista,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,sportivo-dock-sud,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,sportivo-barracas,porteno-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-10-29,estudiantes-la-plata,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Boca Juniors
+1922-10-29,boca-alumni,club-atletico-alvear,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,club-atletico-alvear,porteno-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,club-progresista,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Argentinos Juniors
+1922-11-01,club-san-fernando,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-01,platense-ii-buenos-aires,sportivo-del-norte,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Urquiza
+1922-11-05,club-atletico-alvear,club-atletico-del-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,sportivo-barracas,club-el-porvenir,4,0,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Del Plata
+1922-11-05,club-progresista,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-05,boca-alumni,porteno-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Boca Juniors
+1922-11-05,argentinos-juniors,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,club-atletico-huracan,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,club-atletico-del-plata,sportivo-palermo-buenos-aires,4,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,sportivo-dock-sud,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,boca-juniors,boca-alumni,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,club-el-porvenir,club-atletico-alvear,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-19,sportivo-del-norte,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to sportivo-del-norte (wp-lp as printed), no score (RSSSF)"
+1922-11-26,sportivo-dock-sud,club-atletico-alvear,0,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-26,club-el-porvenir,sportivo-del-norte,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-11-26,estudiantes-la-plata,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,boca-juniors,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-03,sportivo-del-norte,sportivo-dock-sud,0,2,,SRC:https://www.rsssf.org/tablesa/arg22.html;at Argentinos Juniors
+1922-12-03,club-san-fernando,platense-ii-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,boca-alumni,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1922-12-08,club-atletico-huracan,club-atletico-alvear,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;suspended; printed 1:1; awarded to club-atletico-huracan (printed: Suspended at 74; Huracan won points), no score (RSSSF)"
+1922-12-10,sportivo-barracas,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg22.html
+1923-01-14,club-atletico-del-plata,club-progresista,,,,"SRC:https://www.rsssf.org/tablesa/arg22.html;awarded to club-atletico-del-plata (wp-lp as printed), no score (RSSSF);printed note: Progresista withdrew"

@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1936,1,olimpia-asuncion,12,10,1,1,,,21,"champions (declared 28 Feb 1937 as leaders); table at abandonment, RSSSF prints no column headers: read as P W D L Pts (every number printed for Olimpia only)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,2,atlantida-sport-club-asuncion,12,,,,,,15,"two numbers printed, read as P Pts; tied 2nd (no position printed)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,2,nacional-asuncion,11,,,,,,15,"two numbers printed, read as P Pts; tied 2nd (no position printed)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,4,libertad-asuncion,,,,,,,13,"one number printed, read as Pts (descending order)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,4,sportivo-luqueno,,,,,,,13,"one number printed, read as Pts (descending order); tied 4th (no position printed)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,6,sol-de-america-asuncion,,,,,,,11,"one number printed, read as Pts",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,7,cerro-porteno,,,,,,,10,"one number printed, read as Pts",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,7,river-plate-asuncion,,,,,,,10,"one number printed, read as Pts; tied 7th (no position printed)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,9,presidente-hayes-asuncion,,,,,,,8,"one number printed, read as Pts",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,9,atletico-corrales-asuncion,,,,,,,8,"one number printed, read as Pts; tied 9th (no position printed)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1936,11,guarani-asuncion,,,,,,,6,"one number printed, read as Pts",SRC:https://www.rsssf.org/tablesp/parahist.html

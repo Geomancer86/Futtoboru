@@ -1,0 +1,126 @@
+[
+  {
+    "club": "coventry-city",
+    "players": [
+      "steve-ogrizovic-1957",
+      "david-phillips-1963",
+      "greg-downs-1958",
+      "lloyd-mcgrath-1965",
+      "brian-kilcline-1962",
+      "trevor-peake-1865",
+      "dave-bennett-1959",
+      "micky-gynn-1961",
+      "cyrille-regis-1958",
+      "keith-houchen-1960",
+      "nick-pickering-1963",
+      "graham-rodger-1967",
+      "steve-sedgley-1968"
+    ],
+    "ground": "highfield-road-coventry",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_FA_Cup_final."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "ray-clemence-1948",
+      "chris-hughton-1958",
+      "mitchell-thomas-1964",
+      "steve-hodge-1962",
+      "richard-gough-1962",
+      "gary-mabbutt-1961",
+      "clive-allen-1961",
+      "paul-allen-1962",
+      "chris-waddle-1960",
+      "glenn-hoddle-1957",
+      "osvaldo-ardiles-1952",
+      "gary-stevens-1962",
+      "nico-claesen-1962"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_FA_Cup_final."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "john-lukic-1960",
+      "viv-anderson-1956",
+      "kenny-sansom-1958",
+      "steve-williams-1958",
+      "david-oleary-1958",
+      "tony-adams-1966",
+      "david-rocastle-1967",
+      "paul-davis-1961",
+      "niall-quinn-1966",
+      "charlie-nicholas-1961",
+      "martin-hayes-1966",
+      "perry-groves-1965",
+      "michael-thomas-1967"
+    ],
+    "ground": "highbury",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_Football_League_Cup_final."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "bruce-grobbelaar-1957",
+      "gary-gillespie-1960",
+      "barry-venison-1964",
+      "nigel-spackman-1960",
+      "ronnie-whelan-1961",
+      "alan-hansen-1955",
+      "paul-walsh-1962",
+      "craig-johnston-1960",
+      "ian-rush-1961",
+      "jan-molby-1963",
+      "steve-mcmahon-1961",
+      "kenny-dalglish-1951",
+      "john-wark-1957"
+    ],
+    "ground": "anfield",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1986-87 as printed on https://en.wikipedia.org/wiki/1987_Football_League_Cup_final."
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "jean-marie-pfaff-1953",
+      "norbert-nachtweih-1957",
+      "helmut-winklhofer-1961",
+      "norbert-eder-1955",
+      "hans-pflugler-1960",
+      "hansi-flick-1965",
+      "lothar-matthaus-1961",
+      "andreas-brehme-1960",
+      "michael-rummenigge-1964",
+      "dieter-hoeness-1953",
+      "ludwig-kogl-1966",
+      "raimond-aumann-1963",
+      "uli-bayerschmidt-1967",
+      "alexander-kutschera-1968",
+      "holger-willmer-1958",
+      "lars-lunde-1964"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1986-87 European Cup final as printed on https://en.wikipedia.org/wiki/1987_European_Cup_final (managers are not staged as men)."
+  },
+  {
+    "club": "futebol-clube-do-porto",
+    "players": [
+      "jozef-mlynarczyk-1953",
+      "joao-pinto-futebol-clube-do-porto-1865",
+      "eduardo-luis-1955",
+      "celso-1956",
+      "augusto-inacio-1955",
+      "jaime-magalhaes-1962",
+      "quim-1959",
+      "antonio-sousa-1957",
+      "antonio-andre-1957",
+      "paulo-futre-1966",
+      "rabah-madjer-1958",
+      "ze-beto-1960",
+      "festas-futebol-clube-do-porto-1865",
+      "antonio-frasco-1955",
+      "walter-casagrande-1963",
+      "juary-1959"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1986-87 European Cup final as printed on https://en.wikipedia.org/wiki/1987_European_Cup_final (managers are not staged as men)."
+  }
+]

@@ -1,0 +1,67 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,bangor,llandudno-fc,,,,,https://www.rsssf.org/tablesw/wal1932.html;printed w/o (walkover)
+R1,,holyhead,llanfairfechan,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,penmaenmawr,bethesda-victoria,,,,,https://www.rsssf.org/tablesw/wal1932.html;printed o/w (walkover)
+R1,,vron-united,cross-street-gwersyllt,3,9,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,holywell-arcadians,mold-amateurs,6,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,caersws,machynlleth,2,6,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,aberdovey,dolgellau,0,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,aberystwyth-university-college,aberystwyth-town,0,6,,,"https://www.rsssf.org/tablesw/wal1932.html;printed 'Aberystswyth Town', read as aberystwyth-town by progression"
+R1,,llanidloes,rhayader,11,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,builth-wells,llandrindod-north-end,1,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,newtown,welshpool,3,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,rhosrobin,gwersyllt,4,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,cyfelia,druids,,,,,https://www.rsssf.org/tablesw/wal1932.html;printed o/w (walkover)
+R1,,oakenholt,mold-alexandra,1,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,bettisfield,flint-amateurs,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R1,,catholic-ob-connahs-quay,sandycroft,4,7,,,https://www.rsssf.org/tablesw/wal1932.html
+R1r,,holyhead,llanfairfechan,3,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R1r,,bettisfield,flint-amateurs,3,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,bangor,holyhead,6,3,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,holywell-arcadians,bethesda-victoria,6,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,llanerch-celts,mold-alexandra,4,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,rhosrobin,druids,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,sandycroft,cross-street-gwersyllt,2,5,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,machynlleth,dolgellau,6,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,llandrindod-north-end,newtown,0,3,,,https://www.rsssf.org/tablesw/wal1932.html
+R2,,llanidloes,aberystwyth-town,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R2r,,rhosrobin,druids,0,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R2r,,llanidloes,aberystwyth-town,3,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R2r2,,rhosrobin,druids,1,4,,,https://www.rsssf.org/tablesw/wal1932.html
+R3,,bettisfield,druids,2,5,,,https://www.rsssf.org/tablesw/wal1932.html
+R3,,cross-street-gwersyllt,llanerch-celts,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R3,,bangor,holywell-arcadians,,,,,https://www.rsssf.org/tablesw/wal1932.html;printed abd (abandoned);page: abandoned at 2-0 due to rain
+R3,,newtown,machynlleth,3,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R3r,,cross-street-gwersyllt,llanerch-celts,2,4,,,https://www.rsssf.org/tablesw/wal1932.html
+R3r,,bangor,holywell-arcadians,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R3r2,,bangor,holywell-arcadians,0,3,,,https://www.rsssf.org/tablesw/wal1932.html
+R4,,druids,colwyn-bay-fc,0,3,,,https://www.rsssf.org/tablesw/wal1932.html;page: played at Colwyn Bay
+R4,,llanerch-celts,rhyl-1900,2,11,,,https://www.rsssf.org/tablesw/wal1932.html;page: played at Rhyl
+R4,,oswestry-town,newtown,5,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R4,,llanidloes,whitchurch-1892,3,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R4,,troedyrhiw,lovells-athletic,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R4,,ebbw-vale,barry-town,4,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R4,,llanelli,penrhiwceiber,5,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R4,,merthyr-town,aberaman,2,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R4r,,troedyrhiw,lovells-athletic,0,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,rhyl-1900,llanidloes,5,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,shrewsbury-town,colwyn-bay-fc,5,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,wrexham,holywell-arcadians,3,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,chester,oswestry-town,1,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,merthyr-town,swansea-town,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,lovells-athletic,ebbw-vale,2,1,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,cardiff-corinthians,newport-county,0,2,,,https://www.rsssf.org/tablesw/wal1932.html
+R5,,cardiff-city,llanelli,5,3,,,https://www.rsssf.org/tablesw/wal1932.html
+R5r,,chester,oswestry-town,4,0,,,https://www.rsssf.org/tablesw/wal1932.html
+R5r,,merthyr-town,swansea-town,1,3,,,https://www.rsssf.org/tablesw/wal1932.html
+QF,,chester,cardiff-city,2,1,,,https://www.rsssf.org/tablesw/wal1932.html
+QF,,wrexham,shrewsbury-town,4,2,,,https://www.rsssf.org/tablesw/wal1932.html
+QF,,lovells-athletic,rhyl-1900,2,2,,,https://www.rsssf.org/tablesw/wal1932.html
+QF,,newport-county,swansea-town,0,0,,,https://www.rsssf.org/tablesw/wal1932.html
+QFr,,lovells-athletic,rhyl-1900,0,3,,,https://www.rsssf.org/tablesw/wal1932.html
+QFr,,newport-county,swansea-town,0,2,,,https://www.rsssf.org/tablesw/wal1932.html
+SF,,wrexham,rhyl-1900,3,3,,,https://www.rsssf.org/tablesw/wal1932.html;page: played at Chester
+SF,,chester,swansea-town,0,2,,,https://www.rsssf.org/tablesw/wal1932.html;page: played at Chester
+SFr,,wrexham,rhyl-1900,3,1,,,https://www.rsssf.org/tablesw/wal1932.html;page: played at Chester
+F,1932-05-05,wrexham,swansea-town,1,1,8300,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1932.html
+Fr,1932-05-06,wrexham,swansea-town,0,2,5000,"Vetch Field, Swansea",https://www.rsssf.org/tablesw/wal1932.html

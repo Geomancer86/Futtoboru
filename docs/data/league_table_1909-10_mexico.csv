@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1909-10,1,reforma-athletic-club-mexico-city,6,5,1,0,19,3,11,champions,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-10,2,popo-fc-mexico-city,6,3,1,2,11,15,7,"printed ""Popo FC""",SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-10,3,british-club-mexico-city,6,1,2,3,8,10,4,printed position 3,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-10,4,cf-pachuca,6,0,2,4,8,18,2,"printed position ""3."" (second line numbered 3)",SRC:https://www.rsssf.org/tablesm/mex1910.html

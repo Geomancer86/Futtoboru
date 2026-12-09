@@ -1,0 +1,23 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,bangor-ni,belfast-celtic,4,4,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,coleraine,linfield-swifts,2,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,derry-city,ballymena,1,4,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,distillery,linfield,0,0,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,dunmurry-recreation,glentoran,1,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,glenavon,cliftonville,2,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,newry-town,ards,5,0,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1,,portadown,larne,1,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1r,,belfast-celtic,bangor-ni,5,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1r,,cliftonville,glenavon,1,1,,,"https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup; printed 'Ciftonville' (a typo), read as Cliftonville"
+R1r,,glentoran,dunmurry-recreation,1,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1r,,linfield,distillery,3,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1r2,,dunmurry-recreation,glentoran,1,4,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+R1r2,,glenavon,cliftonville,5,3,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+QF,,belfast-celtic,ballymena,2,3,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+QF,,coleraine,linfield,0,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+QF,,glenavon,newry-town,1,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+QF,,larne,glentoran,2,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+QFr,,glentoran,larne,4,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+SF,,ballymena,newry-town,3,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+SF,,linfield,glentoran,2,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup
+F,1930-03-29,linfield,ballymena,4,3,,"Celtic Park, Belfast","https://en.wikipedia.org/wiki/1929%E2%80%9330_Irish_Cup; page: Bambrick 30, 39, 62, 83 for Linfield; Reid 44, Shiels 55, 74 for Ballymena; referee A. Josephs; crowd not printed"

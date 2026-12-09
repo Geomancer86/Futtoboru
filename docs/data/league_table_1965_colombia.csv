@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965,1,deportivo-cali,48,27,8,13,93,66,62,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,2,atletico-nacional,48,22,16,10,71,58,60,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,3,millonarios,48,18,21,9,91,65,57,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,4,deportivo-pereira,48,22,12,14,92,56,56,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,5,santa-fe,48,22,12,14,99,74,56,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,6,america-de-cali,48,14,22,12,77,67,50,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,7,once-caldas,48,15,17,16,75,77,47,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,8,independiente-medellin,48,16,14,18,90,91,46,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,9,atletico-bucaramanga,48,17,11,20,66,80,45,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,10,union-magdalena,48,14,16,18,68,77,44,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,11,deportes-tolima,48,14,11,23,53,89,39,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,12,deportes-quindio,48,11,10,27,64,90,32,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965
+1965,13,cucuta-deportivo,48,10,10,28,53,102,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1965

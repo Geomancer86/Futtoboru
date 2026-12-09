@@ -1,0 +1,31 @@
+{
+  "_comment": "FIX-DIV3: the RULE of the moves between the Football League's Second Division and its Third Division sections (from 1920-21). Each section's champion goes up; as many of the Second's bottom clubs go down, each into a section that lost a club to promotion (so the sections keep their size), the more northern club into the more northern section (geography is the tie-break only). The game data stores no place coordinates, so the latitude of each club's town is listed here: town-centre degrees north, rounded, common geographic knowledge, not a sourced ground position (placeholder, D30). A club not listed has no latitude and takes the section left over. Checked against the real moves of 1920-21..1937-38 in ThirdDivisionTests (test-only reference, D17).",
+  "id": "football-league-third-moves",
+  "confidence": "placeholder",
+  "latitudes": {
+    "aberdare-athletic": 51.71, "accrington-stanley": 53.75, "afc-bournemouth": 50.72, "aldershot": 51.25,
+    "ardwick": 53.48, "ashington": 55.18, "aston-villa": 52.51, "barnsley": 53.55, "barrow": 54.11,
+    "blackburn-rovers": 53.75, "blackpool": 53.82, "bolton-wanderers": 53.58, "bradford-city": 53.80,
+    "bradford-park-avenue": 53.80, "brentford": 51.49, "brighton-and-hove-albion": 50.83, "bristol-city": 51.45,
+    "bristol-rovers": 51.45, "burnley": 53.79, "burslem-port-vale": 53.05, "bury": 53.59, "cardiff-city": 51.48,
+    "carlisle-united": 54.89, "charlton-athletic": 51.49, "chelsea": 51.48, "chester": 53.19,
+    "chesterfield-fc": 53.24, "clapton-orient": 51.56, "coventry-city": 52.41, "crewe-alexandra": 53.10,
+    "crystal-palace": 51.40, "darlington": 54.52, "derby-county": 52.92, "doncaster-rovers": 53.52,
+    "durham-city": 54.78, "everton": 53.44, "exeter-city": 50.72, "fulham": 51.47, "gillingham": 51.39,
+    "grimsby-town": 53.57, "halifax-town": 53.72, "hartlepools-united": 54.69, "hull-city": 53.74,
+    "ipswich-town": 52.06, "leeds-united": 53.80, "leicester-fosse": 52.63, "leicester-city": 52.63,
+    "lincoln-city": 53.23, "luton-town": 51.88, "mansfield-town": 53.14, "merthyr-town": 51.75,
+    "middlesbrough": 54.57, "millwall-athletic": 51.49, "nelson": 53.83, "new-brighton": 53.43,
+    "new-brompton": 51.39, "newcastle-united": 54.98, "newport-county": 51.59, "newton-heath": 53.46,
+    "northampton-town": 52.24, "norwich-city": 52.63, "nottingham-forest": 52.94, "notts-county": 52.94,
+    "oldham-athletic": 53.54, "plymouth-argyle": 50.38, "portsmouth": 50.80, "port-vale": 53.05,
+    "preston-north-end": 53.76, "queens-park-rangers": 51.51, "reading": 51.45, "rochdale": 53.62,
+    "rotherham-county": 53.43, "rotherham-united": 53.43, "sheffield-united": 53.37, "sheffield-wednesday": 53.41,
+    "small-heath": 52.48, "south-shields": 54.99, "southampton": 50.91, "southend-united": 51.55,
+    "southport-central": 53.65, "southport": 53.65, "stalybridge-celtic": 53.48, "stockport-county": 53.41,
+    "stoke": 53.00, "swansea-town": 51.62, "swindon-town": 51.56, "thames-afc": 51.53, "torquay-united": 50.46,
+    "tottenham-hotspur": 51.60, "tranmere-rovers": 53.39, "walsall": 52.59, "watford": 51.66,
+    "west-bromwich-albion": 52.51, "west-ham-united": 51.53, "wigan-borough": 53.55,
+    "wolverhampton-wanderers": 52.59, "wrexham": 53.05, "york-city": 53.96
+  }
+}

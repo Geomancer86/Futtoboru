@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1969,1,santos-futebol-clube,26,17,3,6,60,30,37,printed Group A position 1 (classified); champions of the Turno Final,SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,2,palestra-italia-sao-paulo,26,17,2,7,46,19,36,"printed Group A position 1 (classified, shared with Santos in the print)",SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,3,sport-club-corinthians-paulista,26,16,4,6,51,24,36,printed Group B position 1 (classified),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,4,sao-paulo-futebol-clube,26,16,2,8,44,29,34,printed Group B position 2 (classified),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,5,portuguesa-sao-paulo,26,12,5,9,41,37,29,printed Group A position 3,SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,6,associacao-ferroviaria-de-esportes,26,10,6,10,29,35,26,printed Group A position 4,SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,7,america-fc-sao-jose-do-rio-preto,26,8,7,11,29,45,23,printed Group B position 3 (shared with Guarani),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,8,guarani-campinas,26,9,5,12,35,40,23,printed Group B position 3 (shared with America),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,9,portuguesa-santista-santos,26,8,7,11,36,41,23,printed Group A position 5,SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,10,xv-de-novembro-piracicaba,26,5,11,10,30,41,21,printed Group A position 6,SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,11,juventus-sao-paulo,26,7,6,13,28,37,20,printed Group A position 7,SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,12,botafogo-futebol-clube-ribeirao-preto,26,6,7,13,25,41,19,printed Group B position 5 (shared with Sao Bento),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,13,esporte-clube-sao-bento,26,6,7,13,26,45,19,printed Group B position 5 (shared with Botafogo),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm
+1969,14,paulista-futebol-clube-1969,26,7,4,15,25,40,18,printed Group B position 7; no club relegated (printed),SRC:http://www.rsssfbrasil.com/tablessz/sp1969.htm

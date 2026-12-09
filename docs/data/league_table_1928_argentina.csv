@@ -1,0 +1,37 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1928,1,club-atletico-huracan,35,28,2,5,73,29,58,champions,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,2,boca-juniors,35,28,1,6,100,17,57,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,3,estudiantes-la-plata,35,25,3,7,89,39,53,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,4,club-atletico-independiente,35,22,8,5,71,27,52,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,5,racing-club-avellaneda,35,23,3,9,77,38,49,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,6,san-lorenzo-de-almagro,35,21,5,9,64,39,47,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,7,river-plate-buenos-aires,35,20,6,9,68,42,46,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,8,quilmes-cricket-club,35,18,7,10,72,45,43,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,9,club-atletico-tigre,35,18,7,10,56,49,43,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,10,ferro-carril-oeste,35,19,3,13,78,51,41,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,11,banfield-athletic-club,35,15,10,10,63,49,40,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,12,chacarita-juniors,35,16,7,12,63,46,39,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,13,club-atletico-lanus,35,15,7,13,64,46,37,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,14,argentinos-juniors,35,13,10,12,45,40,36,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,15,estudiantil-porteno,35,11,12,12,56,52,34,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,16,club-almagro,35,12,10,13,44,53,34,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,17,club-san-fernando,35,12,9,14,55,56,33,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,18,talleres-remedios-de-escalada,35,13,7,15,40,44,33,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,19,sportivo-palermo-buenos-aires,35,11,11,13,45,52,33,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,20,sportivo-barracas,35,12,8,15,42,47,32,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,21,gimnasia-y-esgrima-la-plata,35,12,8,15,38,44,32,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,22,excursionistas-buenos-aires,35,11,10,14,35,46,32,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,23,club-el-porvenir,35,11,9,15,55,66,31,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,24,sportivo-buenos-aires,35,11,9,15,38,51,31,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,25,platense,35,10,9,16,40,50,29,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,26,argentino-de-banfield,35,9,10,16,46,59,28,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,27,club-atletico-atlanta,35,11,5,19,36,60,27,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,28,estudiantes-buenos-aires,35,11,5,19,37,62,27,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,29,barracas-central,35,9,9,17,42,74,27,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,30,argentino-de-quilmes,35,10,6,19,58,68,26,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,31,club-atletico-san-isidro,35,9,8,18,49,68,26,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,32,velez-sarsfield,35,9,8,18,39,75,26,,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,33,argentino-del-sud,35,9,7,19,34,59,25,not relegated,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,34,club-atletico-liberal-argentino,35,7,7,21,29,71,21,relegated,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,35,club-atletico-defensores-de-belgrano,35,4,11,20,29,79,19,not relegated,SRC:https://www.rsssf.org/tablesa/arg28.html
+1928,36,porteno-athletic-club,35,3,5,27,31,108,11,relegated,SRC:https://www.rsssf.org/tablesa/arg28.html

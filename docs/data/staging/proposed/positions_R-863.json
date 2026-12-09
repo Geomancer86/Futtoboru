@@ -1,0 +1,205 @@
+{
+  "_comment": "R-863: positions from each man's own Wikipedia article (infobox Position or lead sentence), only where the article's career range covers his staged 1891-92 club (Scottish, Irish and Welsh clubs). Mapping: goalkeeper GK, full-back FB, half-back/centre half/wing half HB, forward/winger/inside/centre FW. Two rows (Lindsay, Bastock) rest on the stub notice 'a forward' only; spot-check before promotion. David Ellis written once under Mossend Swifts (same staged id also in the Hearts squad). Same row shape as positions_R-861.json plus clubYears.",
+  "rows": [
+    {
+      "person": "peter-turnbull-1865",
+      "nameAsPrinted": "Peter Turnbull",
+      "club": "rangers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre forward",
+      "source": "https://en.wikipedia.org/wiki/Peter_Turnbull_(footballer)",
+      "clubYears": "infobox Rangers 1891-1893; 1891-92 season row"
+    },
+    {
+      "person": "sandy-tait-1865",
+      "nameAsPrinted": "Sandy Tait",
+      "club": "rangers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/Sandy_Tait",
+      "clubYears": "Rangers loan 1891-92 stated in body"
+    },
+    {
+      "person": "david-ellis-1865",
+      "nameAsPrinted": "Dave Ellis",
+      "club": "mossend-swifts",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre-forward",
+      "source": "https://en.wikipedia.org/wiki/Dave_Ellis_(footballer)",
+      "clubYears": "Mossend Swifts to 1892, Hearts from second half of 1891-92; same staged id in both squads"
+    },
+    {
+      "person": "sandy-mcmahon-1870",
+      "nameAsPrinted": "Sandy McMahon",
+      "club": "celtic",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward (centre forward or inside left)",
+      "source": "https://en.wikipedia.org/wiki/Sandy_McMahon",
+      "clubYears": "Celtic 1890-1903"
+    },
+    {
+      "person": "alex-brady-1865",
+      "nameAsPrinted": "Alec Brady",
+      "club": "celtic",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Alec_Brady",
+      "clubYears": "Celtic 1891-1892"
+    },
+    {
+      "person": "willie-maley-1868",
+      "nameAsPrinted": "Willie Maley",
+      "club": "celtic",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half-back",
+      "source": "https://en.wikipedia.org/wiki/Willie_Maley",
+      "clubYears": "Celtic 1888-1897"
+    },
+    {
+      "person": "james-kelly-1865",
+      "nameAsPrinted": "James Kelly",
+      "club": "celtic",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre-half",
+      "source": "https://en.wikipedia.org/wiki/James_Kelly_(footballer,_born_1865)",
+      "clubYears": "Celtic 1888-1897"
+    },
+    {
+      "person": "neil-mccallum-1868",
+      "nameAsPrinted": "Neil McCallum",
+      "club": "celtic",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside right",
+      "source": "https://en.wikipedia.org/wiki/Neil_McCallum_(footballer,_born_1868)",
+      "clubYears": "Celtic 1891-1892"
+    },
+    {
+      "person": "john-mcnicol-1865",
+      "nameAsPrinted": "John McNicol",
+      "club": "vale-of-leven",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Wing half",
+      "source": "https://en.wikipedia.org/wiki/John_McNicol",
+      "clubYears": "Vale of Leven 1889-1892"
+    },
+    {
+      "person": "walter-bruce-1865",
+      "nameAsPrinted": "Walter Bruce",
+      "club": "vale-of-leven",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Walter_Bruce_(Scottish_footballer)",
+      "clubYears": "Vale of Leven 1891-1895 (a cited source says c.1893 start)"
+    },
+    {
+      "person": "gilbert-rankin-1870",
+      "nameAsPrinted": "Gilbert Rankin",
+      "club": "vale-of-leven",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Gilbert_Rankin",
+      "clubYears": "Vale of Leven 1887-1892"
+    },
+    {
+      "person": "john-murray-1865-2",
+      "nameAsPrinted": "John Murray",
+      "club": "renton",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/John_Murray_(footballer,_born_1874)",
+      "clubYears": "Renton 1891-1897"
+    },
+    {
+      "person": "joseph-lindsay-1865",
+      "nameAsPrinted": "Joseph Lindsay",
+      "club": "renton",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "forward (stub notice and category only, no infobox position)",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Lindsay",
+      "clubYears": "Renton 1891-1893"
+    },
+    {
+      "person": "thomas-mcinnes-1865",
+      "nameAsPrinted": "Tom McInnes",
+      "club": "clyde",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1873)",
+      "clubYears": "Clyde 1891-1892"
+    },
+    {
+      "person": "olphie-stanfield-1869",
+      "nameAsPrinted": "Olphert Stanfield",
+      "club": "distillery",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Olphert_Stanfield",
+      "clubYears": "Distillery 1886-1898"
+    },
+    {
+      "person": "george-forbes-1868",
+      "nameAsPrinted": "George Forbes",
+      "club": "distillery",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/George_Forbes_(footballer,_born_1868)",
+      "clubYears": "Distillery 1889-1892"
+    },
+    {
+      "person": "archie-bastock-1869",
+      "nameAsPrinted": "Archie Bastock",
+      "club": "shrewsbury-town",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "forward (stub notice and category only, no infobox position)",
+      "source": "https://en.wikipedia.org/wiki/Archie_Bastock",
+      "clubYears": "Shrewsbury Town 1891-1892"
+    },
+    {
+      "person": "james-campbell-1869",
+      "nameAsPrinted": "James Campbell",
+      "club": "kilmarnock",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre forward",
+      "source": "https://en.wikipedia.org/wiki/James_Campbell_(footballer,_born_1869)",
+      "clubYears": "Kilmarnock 1888-1901"
+    },
+    {
+      "person": "harry-marshall-1865",
+      "nameAsPrinted": "Harry Marshall",
+      "club": "st-bernards",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Harry_Marshall_(Scottish_footballer)",
+      "clubYears": "St Bernard's 1891-1892"
+    },
+    {
+      "person": "patrick-mcmanus-1865",
+      "nameAsPrinted": "Patrick McManus",
+      "club": "cowlairs",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Wing half",
+      "source": "https://en.wikipedia.org/wiki/Patrick_McManus_(footballer)",
+      "clubYears": "Cowlairs 1891-1892"
+    }
+  ]
+}

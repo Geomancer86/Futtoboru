@@ -1,0 +1,98 @@
+season,tournament,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1917-18,lancashire-principal,1,stoke,30,22,4,4,109,27,48,champions,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,2,liverpool,30,21,6,3,101,26,48,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,3,everton,30,19,6,5,92,36,44,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,4,ardwick,30,15,8,7,57,28,38,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,5,stockport-county,30,17,3,10,59,32,37,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,6,rochdale,30,14,9,7,78,51,37,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,7,bolton-wanderers,30,13,4,13,68,70,30,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,8,newton-heath,30,11,8,11,45,49,30,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,9,oldham-athletic,30,11,6,13,50,59,28,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,10,preston-north-end,30,12,3,15,38,53,27,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,11,burslem-port-vale,30,9,8,13,47,58,26,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,12,blackpool,30,10,5,15,46,70,25,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,13,southport-central,30,8,6,16,33,69,22,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,14,bury,30,8,5,17,46,64,21,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,15,burnley,30,5,4,21,32,104,14,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-principal,16,blackburn-rovers,30,2,1,27,22,127,5,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,1,leeds-city,28,23,1,4,75,23,47,champions,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,2,sheffield-united,28,20,1,7,66,27,41,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,3,small-heath,28,14,6,8,59,38,34,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,4,hull-city,28,15,4,9,67,50,34,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,5,nottingham-forest,28,13,4,11,41,28,30,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,6,bradford-park-avenue,28,13,4,11,40,29,30,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,7,leicester-fosse,28,13,3,12,52,43,29,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,8,huddersfield-town,28,12,2,14,49,46,26,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,9,rotherham-county,28,8,9,11,42,52,25,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,10,notts-county,28,7,9,12,43,54,23,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,11,sheffield-wednesday,28,9,5,14,45,59,23,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,12,grimsby-town,28,5,11,12,24,62,21,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,13,bradford-city,28,8,4,16,34,55,20,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,14,lincoln-city,28,7,5,16,25,62,19,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-principal,15,barnsley,28,8,2,18,40,74,18,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,1,chelsea,36,21,8,7,82,39,50,champions,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,2,west-ham-united,36,20,9,7,103,51,49,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,3,fulham,36,20,7,9,75,60,47,"GF:GA printed ""75;60"" (semicolon), read 75:60",SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,4,tottenham-hotspur,36,22,2,12,86,56,46,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,5,royal-arsenal,36,16,5,15,76,57,37,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,6,brentford,36,16,3,17,81,94,35,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,7,crystal-palace,36,13,4,19,54,83,30,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,8,queens-park-rangers,36,14,2,20,20,48,30,"club printed ""Queens Rark Rangers""; GF printed 20; goals do not balance (table GF 663, GA 666), kept as printed",SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,9,millwall-athletic,36,12,4,20,52,74,28,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,london-principal,10,clapton-orient,36,2,4,30,34,104,8,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-a,1,liverpool,6,5,0,1,24,7,10,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-a,2,everton,6,5,0,1,19,7,10,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-a,3,stockport-county,6,2,0,4,6,13,4,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-a,4,southport-central,6,0,0,6,1,23,0,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-b,1,ardwick,6,4,1,1,11,4,9,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-b,2,newton-heath,6,3,1,2,6,7,7,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-b,3,stoke,6,2,2,2,10,5,6,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-b,4,burslem-port-vale,6,1,0,5,4,15,2,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-c,1,preston-north-end,6,4,1,1,10,8,9,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-c,2,blackpool,6,4,0,2,18,9,8,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-c,3,burnley,6,2,1,3,10,11,5,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-c,4,blackburn-rovers,6,1,0,5,3,13,2,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-d,1,bolton-wanderers,6,3,1,2,11,9,7,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-d,2,oldham-athletic,6,3,1,2,9,9,7,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-d,3,rochdale,6,3,0,3,13,8,6,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,lancashire-subsidiary-d,4,bury,6,1,2,3,8,15,4,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-a,1,grimsby-town,6,4,1,1,13,3,9,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-a,2,hull-city,6,3,2,1,12,9,8,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-a,3,lincoln-city,6,3,1,2,11,8,7,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-a,4,gainsborough-trinity,6,0,0,6,3,19,0,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-b,1,notts-county,6,4,0,2,19,9,8,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-b,2,small-heath,6,2,2,2,6,9,6,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-b,3,leicester-fosse,6,2,1,3,6,10,5,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-b,4,nottingham-forest,6,2,1,3,4,7,5,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-c,1,sheffield-wednesday,6,3,2,1,15,8,8,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-c,2,barnsley,6,3,1,2,14,12,7,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-c,3,sheffield-united,6,2,1,3,9,12,5,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-c,4,rotherham-county,6,1,2,3,4,10,4,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-d,1,leeds-city,6,3,2,1,8,6,8,group winners,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-d,2,huddersfield-town,6,3,1,2,13,11,7,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-d,3,bradford-city,6,1,4,1,8,8,6,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,midland-subsidiary-d,4,bradford-park-avenue,6,1,1,4,8,12,3,,SRC:https://www.rsssf.org/tablese/eng18.html
+1917-18,scottish-league,1,rangers,34,25,6,3,66,24,56,champions; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,2,celtic,34,24,7,3,66,26,55,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,3,kilmarnock,34,19,5,10,69,41,43,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,4,greenock-morton,34,17,9,8,53,42,43,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,5,motherwell,34,16,9,9,70,51,41,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,6,partick-thistle,34,14,12,8,51,37,40,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,7,dumbarton,34,13,8,13,48,49,34,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,8,queens-park,34,14,6,14,64,63,34,page position override 7 (level with Dumbarton); played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,9,clydebank,34,14,5,15,55,56,33,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,10,heart-of-midlothian,34,14,4,16,41,58,32,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,11,st-mirren,34,11,7,16,42,50,29,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,12,hamilton-academical,34,11,6,17,52,63,28,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,13,third-lanark,34,10,7,17,56,62,27,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,14,falkirk,34,9,9,16,38,58,27,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,15,airdrieonians,34,10,6,18,46,58,26,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,16,hibernian,34,8,9,17,42,57,25,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,17,clyde,34,9,2,23,37,72,20,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,scottish-league,18,ayr-united,34,5,9,20,32,61,19,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Scottish_Football_League
+1917-18,belfast-district,1,linfield,10,8,2,0,30,5,18,"champions; table figures as printed (raw wikitext win_/gf_ lines); positions not printed, BU above CL (level on 6) on goal difference; printed W-D-L GF-GA; the page grid gives 7-2-1 25-6 (cell GV 2-0 LI and others disagree, kept as printed)",SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League
+1917-18,belfast-district,2,glentoran,10,7,2,1,18,5,16,"table figures as printed (raw wikitext win_/gf_ lines); positions not printed, BU above CL (level on 6) on goal difference",SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League
+1917-18,belfast-district,3,distillery,10,4,2,4,14,14,10,"table figures as printed (raw wikitext win_/gf_ lines); positions not printed, BU above CL (level on 6) on goal difference",SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League
+1917-18,belfast-district,4,belfast-united,10,2,2,6,11,17,6,"table figures as printed (raw wikitext win_/gf_ lines); positions not printed, BU above CL (level on 6) on goal difference",SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League
+1917-18,belfast-district,5,cliftonville,10,1,4,5,9,16,6,"table figures as printed (raw wikitext win_/gf_ lines); positions not printed, BU above CL (level on 6) on goal difference",SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League
+1917-18,belfast-district,6,glenavon,10,2,0,8,5,30,4,"table figures as printed (raw wikitext win_/gf_ lines); positions not printed, BU above CL (level on 6) on goal difference; printed W-D-L GF-GA; the page grid gives 3-0-7 6-25 (cell GV 2-0 LI and others disagree, kept as printed)",SRC:https://en.wikipedia.org/wiki/1917%E2%80%9318_Belfast_%26_District_League

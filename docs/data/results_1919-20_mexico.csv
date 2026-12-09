@@ -1,0 +1,23 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1919-10-26,club-mexico-city-1910,espana-de-veracruz-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex20.html;annulled; printed score 1-3; played in Parque Espana; round 1 printed ""annulled"""
+1919-11-02,tigres-fc-mexico-city,asturias-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex20.html;annulled with all Tigres matches (Tigres ejected); printed score 0-0
+1919-11-09,germania-fv-mexico-city,club-america-mexico-city,3,2,,"SRC:https://www.rsssf.org/tablesm/mex20.html;printed ""Centro Union""; played at Campo Germania"
+1919-11-16,cf-pachuca,tigres-fc-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex20.html;annulled with all Tigres matches (Tigres ejected); printed score 6-0; played at Campo del Velodromo
+1919-11-23,germania-fv-mexico-city,tigres-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex20.html;annulled; printed score 2-0 (printed ""annulled"")"
+1919-11-30,club-mexico-city-1910,club-america-mexico-city,1,0,,"SRC:https://www.rsssf.org/tablesm/mex20.html;printed ""Centro Union"""
+1919-12-14,asturias-mexico-city,deportivo-espanol-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1919-12-21,club-america-mexico-city,tigres-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex20.html;award: printed ""awd""; ""Tigres dns; awarded match to Centro Union 1-0; afterwards annulled"""
+1919-12-21,cf-pachuca,germania-fv-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex20.html;played at Campo del Velodromo
+1919-12-28,germania-fv-mexico-city,club-mexico-city-1910,0,0,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-01-04,deportivo-espanol-mexico-city,tigres-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex20.html;award: printed ""awd""; ""Tigres dns; awarded match to Deportivo Espanol 1-0; afterwards annulled"""
+1920-01-11,asturias-mexico-city,cf-pachuca,0,2,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-01-18,club-mexico-city-1910,tigres-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex20.html;award: printed ""awd""; ""Tigres dns, awarded match to Club Mexico 1-0; afterwards annulled"""
+1920-02-01,club-mexico-city-1910,asturias-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-02-08,club-america-mexico-city,deportivo-espanol-mexico-city,4,0,,"SRC:https://www.rsssf.org/tablesm/mex20.html;printed ""Centro Union"""
+1920-02-22,club-america-mexico-city,asturias-mexico-city,1,2,,"SRC:https://www.rsssf.org/tablesm/mex20.html;pending match of round 9 (Centro Union v Asturias, postponed twice)"
+1920-02-22,germania-fv-mexico-city,deportivo-espanol-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-02-29,germania-fv-mexico-city,asturias-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-03-14,deportivo-espanol-mexico-city,club-mexico-city-1910,1,1,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-03-21,club-america-mexico-city,cf-pachuca,1,1,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-03-28,deportivo-espanol-mexico-city,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex20.html
+1920-04-04,cf-pachuca,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex20.html;pending match of round 14; played at Campo del Velodromo

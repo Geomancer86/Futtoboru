@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,14th-hussars,richmond-rovers,,,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup;walkover advanced: Richmond Rovers (bold in source)
+R1,,bohemians,freebooters,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+R1,,cliftonville,royal-scots-belfast,,,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup;walkover advanced: Cliftonville (bold in source)
+R1,,distillery,linfield,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+R1,,dublin-university,kosb-belfast,,,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup;walkover advanced: King's Own Scottish Borderers (bold in source)
+R1,,glentoran,belfast-celtic,0,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+R1,,north-end,st-columbs-hall-celtic,1,4,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+R1,,st-columbs-court,derry-hibernians,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+QF,,belfast-celtic,st-columbs-court,3,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+QF,,cliftonville,st-columbs-hall-celtic,5,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+QF,,distillery,bohemians,1,5,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+QF,,kosb-belfast,richmond-rovers,1,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+QFr,,kosb-belfast,richmond-rovers,5,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+SF,,bohemians,belfast-celtic,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup
+SF,,cliftonville,kosb-belfast,,,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup;walkover advanced: Cliftonville (bold in source)
+F,1900-03-24,cliftonville,bohemians,2,1,5500,"Grosvenor Park, Belfast",https://en.wikipedia.org/wiki/1899%E2%80%931900_Irish_Cup

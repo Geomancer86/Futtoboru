@@ -83,6 +83,11 @@ public class PlayerAttributeGenerator {
         // a sourced squad value replaces it at load (DatabaseLoader)
         player.setDribbling(deriveDribbling(player.getDexterity(), player.getAcceleration(), player.getTrickShots(),
                 player.getSpeed()));
+        // FUT-03 Football sense: derived the same way, no dice
+        player.setFootballIq(deriveFootballIq(player.getPerception(), player.getPositioning(), player.getTeamwork(),
+                player.getConcentration()));
+        // RG-3a: his hidden ceiling, from the "ceiling" fork of his dice (the dice themselves are not drawn again)
+        com.rndmodgames.futtoboru.engine.season.Ceiling.assignGenerated(player, age, currentDate.getYear(), rng);
 
         Log.debug(Log.DATA_GENERATION, "PlayerAttributeGenerator", "Generated attributes for: " + person.getName() + 
                      " (Age: " + age + ", Age Adj: " + ageAdjustment + ")");
@@ -98,6 +103,20 @@ public class PlayerAttributeGenerator {
      */
     public static float deriveDribbling(Float dexterity, Float acceleration, Float trickShots, Float speed) {
         int sum = 35 * whole(dexterity) + 25 * whole(trickShots) + 25 * whole(acceleration) + 15 * whole(speed);
+        int value = (sum + 50) / 100;
+        return Math.min(23, Math.max(3, value));
+    }
+
+    /**
+     * FUT-03 Football sense (MATCH_AI_HYBRID.md section 10) where no source gives it: reading the game (perception
+     * 35 %), being in the right place (positioning 25 %), playing for the side (teamwork 20 %) and keeping the head
+     * (concentration 20 %), rounded half up, clamped to the 3-23 scale. Whole-number arithmetic; a missing attribute
+     * counts as 10.
+     *
+     * @return the football sense value, a whole number 3-23
+     */
+    public static float deriveFootballIq(Float perception, Float positioning, Float teamwork, Float concentration) {
+        int sum = 35 * whole(perception) + 25 * whole(positioning) + 20 * whole(teamwork) + 20 * whole(concentration);
         int value = (sum + 50) / 100;
         return Math.min(23, Math.max(3, value));
     }
@@ -452,19 +471,35 @@ public class PlayerAttributeGenerator {
      * TODO: Replace with proper training system in Phase 3
      */
     public void applyDailyAttributeChanges(Player player, java.time.LocalDateTime currentDate, RandomSource rng) {
-        if (player == null || player.getPerson() == null) return;
-        
+        applyDailyAttributeChanges(player, currentDate, rng, null);
+    }
+
+    /**
+     * G-09: the daily drift shifted by the day's training. With chance {@code drift.share()} the physical (technical)
+     * change is a trained one: an attribute of the session, +1 with chance {@code up}, -1 with {@code down}; otherwise
+     * the random change as before. Without a drift (null) the draws are exactly the old ones.
+     *
+     * @return the net trained change (the training week's report counts it)
+     */
+    public int applyDailyAttributeChanges(Player player, java.time.LocalDateTime currentDate, RandomSource rng,
+            com.rndmodgames.futtoboru.engine.training.TrainingDrift drift) {
+        if (player == null || player.getPerson() == null) return 0;
+        int trained = 0;
+
         // Calculate age
         int age = (int) java.time.temporal.ChronoUnit.YEARS.between(player.getPerson().getBirthDate(), currentDate);
-        
-        // Simple random changes for testing (+2 strength, -1 agility example)
-        // This will be replaced by proper training system later
-        
+
         // Randomly change one physical attribute (v2.0 - 3d6 system)
-        // Small changes (±1) for daily variations
-        int physicalAttr = rng.nextInt(7);
-        int change = rng.nextInt(3) - 1; // -1, 0, or +1
-        
+        // Small changes (±1) for daily variations; G-09: or a trained one
+        int physicalAttr = -1;
+        int change = 0;
+        if (drift != null && !drift.physical().isEmpty() && rng.nextDouble() < drift.share()) {
+            trained += trainedChange(player, drift.physical(), drift, rng);
+        } else {
+            physicalAttr = rng.nextInt(7);
+            change = rng.nextInt(3) - 1; // -1, 0, or +1
+        }
+
         switch (physicalAttr) {
             case 0: player.setAcceleration(clampAttribute3d6((int)(player.getAcceleration() + change))); break;
             case 1: player.setSpeed(clampAttribute3d6((int)(player.getSpeed() + change))); break;
@@ -476,8 +511,14 @@ public class PlayerAttributeGenerator {
         }
         
         // Randomly change one technical attribute (v2.0 - 3d6 system)
-        int technicalAttr = rng.nextInt(13); // E-01b: 12 = dribbling
-        change = rng.nextInt(3) - 1; // -1, 0, or +1
+        int technicalAttr = -1;
+        if (drift != null && !drift.technical().isEmpty() && rng.nextDouble() < drift.share()) {
+            trained += trainedChange(player, drift.technical(), drift, rng);
+            change = 0;
+        } else {
+            technicalAttr = rng.nextInt(13); // E-01b: 12 = dribbling
+            change = rng.nextInt(3) - 1; // -1, 0, or +1
+        }
         
         switch (technicalAttr) {
             case 0: player.setPassing(clampAttribute3d6((int)(player.getPassing() + change))); break;
@@ -507,6 +548,22 @@ public class PlayerAttributeGenerator {
             int experience = rng.nextFloat() < stepChance / 3f ? 1 : 0;
             applyAgeDecline(player, steps, mental, experience);
         }
+        return trained;
+    }
+
+    /** G-09: one trained step on one of the session's attributes; @return the change made (after the 3-23 clamp) */
+    private int trainedChange(Player player, java.util.List<String> attributes,
+            com.rndmodgames.futtoboru.engine.training.TrainingDrift drift, RandomSource rng) {
+        String attr = attributes.get(rng.nextInt(attributes.size()));
+        double u = rng.nextDouble();
+        int step = u < drift.up() ? 1 : u < drift.up() + drift.down() ? -1 : 0;
+        Float now = com.rndmodgames.futtoboru.engine.training.TrainingDrift.get(player, attr);
+        if (step == 0 || now == null) {
+            return 0;
+        }
+        float next = clampAttribute3d6((int) (now + step));
+        com.rndmodgames.futtoboru.engine.training.TrainingDrift.set(player, attr, next);
+        return Math.round(next - now);
     }
 
     /** The daily age decline spreads a year's decline over this many days. */

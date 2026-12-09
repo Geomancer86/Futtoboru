@@ -1,0 +1,35 @@
+{
+  "club": {
+    "buenos-aires-english-high-school": {
+      "hook": "Watson Hutton's school team, forerunner of Alumni.",
+      "history": [
+        "Alexander Watson Hutton opened the Buenos Aires English High School in 1884 and made football part of its lessons. Its pupils entered the 1893 league he founded, but the side retired after eight matches. It sat out 1894, came last in 1895, and in 1898 became the English High School Athletic Club, later Alumni."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alumni_Athletic_Club",
+        "https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"
+      ]
+    },
+    "flores-athletic": {
+      "hook": "A Caballito club on the old polo lot, runner-up in the first official league.",
+      "history": [
+        "Flores Athletic is first mentioned in The Standard on 15 January 1893. It played at the Flores Old Ground in Caballito, on the lot of Argentina's first polo match. It debuted on 22 April 1893, losing 4-2 to Quilmes Rovers, and finished second that year. James Gifford was top scorer in 1894. The club dissolved about 1907."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "lomas-athletic": {
+      "hook": "The English school club of Lomas de Zamora that won the first three Argentine championships of the AFA era.",
+      "history": [
+        "Lomas Athletic began on 15 March 1891 as the Lomas Academy Athletic Club, formed by pupils and old boys of a school in the railway suburb of Lomas de Zamora, with Thomas Dodds as first president. It was renamed Lomas Athletic Club within a couple of years.",
+        "When Alexander Watson Hutton founded the new Argentine Association Football League in February 1893, Lomas joined and won its first championship with 15 points from 8 games; W. Leslie was top scorer. They won again in 1894 and 1895, the first side to retain the title. The football section closed in 1909."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    }
+  }
+}

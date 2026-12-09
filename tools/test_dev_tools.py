@@ -53,6 +53,7 @@ def test_slow_tags_from_the_source():
 
 
 def test_the_lock_is_exclusive_and_stale_locks_are_taken_over(tmp_path, monkeypatch):
+    monkeypatch.setattr(suite_lock, "SLOTS", 1)  # these tests check the exclusive default
     monkeypatch.setattr(suite_lock, "LOCK_DIR", str(tmp_path))
     owner = suite_lock.acquire("suite", "first", wait_min=0, expire_min=20)
     assert owner is not None
@@ -82,6 +83,7 @@ def test_the_command_knows_it_holds_the_lock(tmp_path, monkeypatch):
 
 
 def test_a_nested_run_of_the_same_lock_runs_directly(tmp_path, monkeypatch):
+    monkeypatch.setattr(suite_lock, "SLOTS", 1)  # these tests check the exclusive default
     # `suite_lock.py run -- python tools/test_level.py --run` deadlocked: test_level waited for the lock its parent held
     monkeypatch.setattr(suite_lock, "LOCK_DIR", str(tmp_path))
     assert suite_lock.acquire("suite", "the outer run", wait_min=0, expire_min=20) is not None
@@ -119,3 +121,33 @@ def test_an_extensionless_script_runs_its_windows_twin(tmp_path):
     lone = tmp_path / "tool"
     lone.write_text("x")
     assert suite_lock.windows_twin(str(lone), is_windows=True) == str(lone)
+
+
+def test_slots_allow_that_many_holders(tmp_path, monkeypatch):
+    # INF-02: FUTTOBORU_SUITE_SLOTS = 2 lets two runs hold the lock at once, the third waits
+    monkeypatch.setattr(suite_lock, "LOCK_DIR", str(tmp_path))
+    monkeypatch.setattr(suite_lock, "SLOTS", 2)
+    a = suite_lock.acquire("suite", "a", wait_min=0, expire_min=20)
+    b = suite_lock.acquire("suite", "b", wait_min=0, expire_min=20)
+    assert a is not None and b is not None and a["path"] != b["path"]
+    assert suite_lock.acquire("suite", "c", wait_min=0, expire_min=20) is None
+
+
+def test_verdict_line_streak_and_failures():
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "dev"))
+    import verdict
+    builds = [
+        {"number": 9, "displayName": "#9 develop @ aaa1111 fast", "result": "SUCCESS"},
+        {"number": 8, "displayName": "#8 develop @ bbb2222 daily", "result": "FAILURE", "timestamp": 0},
+        {"number": 7, "displayName": "#7 develop @ ccc3333 daily", "result": "SUCCESS", "timestamp": 0},
+        {"number": 6, "displayName": "#6 ws/X @ ddd4444 daily", "result": "SUCCESS"},
+    ]
+    dailies = [b for b in builds if verdict.is_daily(b, "develop")]
+    assert [b["number"] for b in dailies] == [8, 7]
+    assert verdict.streak(dailies) == 0 and verdict.streak(dailies[1:]) == 1
+    report = {"suites": [{"cases": [
+        {"className": "a.b.SoakTests", "name": "seed 2 (instant)", "status": "FAILED"},
+        {"className": "a.b.Other", "name": "ok", "status": "PASSED"}]}]}
+    out = verdict.line(dailies[0], dailies, verdict.failing_names(report))
+    assert " bbb2222 RED " in out and "SoakTests.seed 2 (instant)" in out and "0 green in a row (E-06 needs 7)" in out
+    assert " ccc3333 GREEN (#7), 1 green in a row" in verdict.line(dailies[1], dailies[1:], [])

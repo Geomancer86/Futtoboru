@@ -1,0 +1,45 @@
+{
+  "id": "1976-77",
+  "name": "1976-77 Season",
+  "description": "Staged pack for the 1976-77 season: the Mexico Primera Division (reference; start state stays 1888-89).",
+  "start": "1976-09-08T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex77.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1976-77",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1976-77 Primera Division",
+      "participants": [
+        "pumas-unam",
+        "club-america-mexico-city",
+        "leones-negros-udeg",
+        "cruz-azul",
+        "necaxa-mexico-city",
+        "atletico-potosino-mexico",
+        "cd-guadalajara",
+        "club-leon",
+        "san-luis-de-potosi",
+        "puebla-fc",
+        "cd-oro-guadalajara",
+        "deportivo-toluca",
+        "tecos-uag",
+        "cd-veracruz",
+        "monterrey-mexico-1956",
+        "union-de-curtidores",
+        "atlas-guadalajara",
+        "cd-laguna-torreon",
+        "tigres-uanl",
+        "club-atletico-zacatepec"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex77.html"
+      ],
+      "notes": "R-920: Primera Division 1976-77: 20 clubs in four groups of five (the printed final tables), 38 rounds (380 matches), 2-1-0 points. Staged table = the four printed group tables as one table, ordered by points, goal difference, goals for (the order is ours; no overall table is printed). Match dates blank (month and day printed, year not); the page was read through the fetch tool's summary. Round 4 U. de Curtidores v U. de G. is printed '2.3' and staged 2-3. Championship play-offs (two groups of four, 6 rounds, final U. de G. 0-0, U.N.A.M. 1-0: Pumas U.N.A.M. champions) and the Zacatepec v U.A.N.L. relegation play-off (2-2, 1-2 on aggregate: Zacatepec relegated, Atlante promoted) are in the playoff file. San Luis (printed San Luis Potosi) = san-luis-de-potosi (already used for 1971-74); Atletico Potosino is a separate club. All 20 computed rows equal the printed rows."
+    }
+  ]
+}

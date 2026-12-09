@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1893-04-22,small-heath,newton-heath,1,1,4000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1893-04-27,newton-heath,small-heath,5,2,6000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1893-04-22,darwen,notts-county,3,2,5000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1893-04-22,sheffield-united,accrington,1,0,6000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches

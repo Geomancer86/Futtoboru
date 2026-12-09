@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1905,1,club-atletico-union-santiago,5,5,0,0,17,1,10,champions,SRC:https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905;El Diario Ilustrado 15 Sep 1905 via es Wikipedia
+1905,2,thunder-santiago,5,4,0,1,11,3,8,,SRC:https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905;El Diario Ilustrado 15 Sep 1905 via es Wikipedia
+1905,3,magallanes,5,3,0,2,11,6,6,,SRC:https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905;El Diario Ilustrado 15 Sep 1905 via es Wikipedia
+1905,4,coquimbo-santiago,5,2,0,3,5,11,4,,SRC:https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905;El Diario Ilustrado 15 Sep 1905 via es Wikipedia
+1905,5,deutscher-turnverein-santiago,5,0,1,4,1,11,1,,SRC:https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905;El Diario Ilustrado 15 Sep 1905 via es Wikipedia
+1905,6,tucapel-santiago,5,0,1,4,1,16,1,,SRC:https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905;El Diario Ilustrado 15 Sep 1905 via es Wikipedia

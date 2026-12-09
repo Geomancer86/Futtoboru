@@ -1,0 +1,38 @@
+{
+  "description": "VIEW-LAMPS-ERA: the street lamps of the town in the viewer's skyline, by date. One row per era, no overlap, no gap. View only (D17). Colours and brightness are look choices; the changeover years are placeholders (D30) until sourced.",
+  "rows": [
+    {
+      "id": "gas",
+      "kind": "gas",
+      "from": 1888,
+      "to": 1924,
+      "rgb": "FFD070",
+      "brightness": 0.7,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "gas mantle lamps: soft warm yellow and dim; changeover year placeholder"
+    },
+    {
+      "id": "electric",
+      "kind": "electric",
+      "from": 1925,
+      "to": 1957,
+      "rgb": "FFF4E0",
+      "brightness": 1.0,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "electric street lamps: a whiter light; years placeholder"
+    },
+    {
+      "id": "sodium",
+      "kind": "sodium",
+      "from": 1958,
+      "to": null,
+      "rgb": "FF9A2E",
+      "brightness": 0.9,
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "low-pressure sodium: the orange of the 1960s; years placeholder"
+    }
+  ]
+}

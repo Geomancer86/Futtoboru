@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965,1,guarani-asuncion,16,10,3,3,26,12,23,Championship Playoff (printed); lost it,SRC:https://www.rsssf.org/tablesp/para65.html
+1965,2,olimpia-asuncion,16,8,7,1,28,16,23,Championship Playoff (printed); champions after the playoff,SRC:https://www.rsssf.org/tablesp/para65.html
+1965,3,cerro-porteno,16,5,6,5,18,16,16,,SRC:https://www.rsssf.org/tablesp/para65.html
+1965,4,river-plate-asuncion,16,6,4,6,18,27,16,,SRC:https://www.rsssf.org/tablesp/para65.html
+1965,5,club-rubio-nu,16,4,6,6,23,23,14,"the printed table counts the award of the abandoned match against Nacional (win and 2 points, goals 1-2 kept); the row is staged without goals",SRC:https://www.rsssf.org/tablesp/para65.html
+1965,6,libertad-asuncion,16,3,8,5,23,24,14,,SRC:https://www.rsssf.org/tablesp/para65.html
+1965,7,presidente-hayes-asuncion,16,3,8,5,17,23,14,Relegated (printed) after the relegation playoff against San Lorenzo (tied on promedio),SRC:https://www.rsssf.org/tablesp/para65.html
+1965,8,nacional-asuncion,16,3,6,7,21,19,12,the printed table counts the abandoned match against Rubio Nu as a loss with its goals 1-2; the row is staged without goals,SRC:https://www.rsssf.org/tablesp/para65.html
+1965,9,san-lorenzo-paraguay,16,4,4,8,19,33,12,"relegation playoff against Presidente Hayes (tied on promedio, printed); stayed up",SRC:https://www.rsssf.org/tablesp/para65.html

@@ -1,0 +1,74 @@
+package com.rndmodgames.futtoboru.tables.authority;
+
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
+
+import org.junit.jupiter.api.Test;
+
+import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.kotcrab.vis.ui.widget.VisTable;
+import com.rndmodgames.futtoboru.data.Authority;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
+import com.rndmodgames.futtoboru.tables.ScreenHarness;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+import com.rndmodgames.futtoboru.ui.UiScroll;
+
+/**
+ * FIX-AUTHWIDTH, headless at 1280x720 and 2560x1440: the Authorities screen (bodies tree on the date, then the bodies
+ * and the competitions each runs) fits the content width when one body runs many competitions with long names, in
+ * a 1888 and a 1965 year. The competitions used to sit in one row (1381 wide).
+ */
+class AuthoritiesScreenLayoutTest extends ScreenHarness {
+
+    private static VisTable screen(LocalDate date) {
+        Authority league = new Authority();
+        league.setId(1L);
+        league.setName("The Football League");
+        List<Competition> competitions = new ArrayList<>();
+        String[] names = { "Football League First Division", "Football League Second Division",
+                "Football League Third Division North", "Football League Third Division South",
+                "Football League Fourth Division", "Football League Cup", "Football League Super Cup",
+                "Football League Group Cup", "Football League Centenary Trophy" };
+        long id = 1;
+        for (String n : names) {
+            Competition c = new Competition();
+            c.setId(id++);
+            c.setName(n);
+            c.setAuthorityId(1L);
+            competitions.add(c);
+        }
+        VisTable content = new VisTable(false);
+        content.top().left();
+        content.defaults().left();
+        content.add(new BodiesTreeTable(LivingHistoryData.loadDefault(), date, body -> List.of(),
+                (club, text) -> new EntityLink(text, () -> { }))).left().row();
+        content.add(AuthoritiesScreenTable.page(List.of(league), competitions, null, null,
+                (competition, text) -> new EntityLink(text, () -> { }))).grow().left();
+        VisTable screen = new VisTable();
+        screen.top().left();
+        screen.add(UiScroll.vertical(content)).grow();
+        return screen;
+    }
+
+    @Test
+    void aBodyWithManyCompetitionsFitsInEveryYear() {
+        for (LocalDate date : new LocalDate[] { LocalDate.of(1888, 10, 18), LocalDate.of(1965, 10, 18) }) {
+            for (float[] size : SIZES) {
+                Stage stage = stage();
+                try {
+                    VisTable screen = screen(date);
+                    place(stage, size, screen);
+                    String w = where("authorities " + date, size);
+                    assertTrue(text(stage.getRoot()).contains("Football League Third Division South"), w);
+                    assertFits(stage, screen, w);
+                } finally {
+                    stage.dispose();
+                }
+            }
+        }
+    }
+}

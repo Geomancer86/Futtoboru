@@ -1,0 +1,273 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1938-04-03,club-almagro,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Boca Juniors
+1938-04-03,club-atletico-atlanta,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-03,ferro-carril-oeste,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-03,gimnasia-y-esgrima-la-plata,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-03,club-atletico-independiente,club-atletico-tigre,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-03,river-plate-buenos-aires,chacarita-juniors,5,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Platense
+1938-04-03,san-lorenzo-de-almagro,club-atletico-lanus,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-03,talleres-remedios-de-escalada,club-atletico-huracan,2,7,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,boca-juniors,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,chacarita-juniors,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,estudiantes-la-plata,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Gimnasia y Esgrima La Plata
+1938-04-10,club-atletico-huracan,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,club-atletico-lanus,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,platense,ferro-carril-oeste,4,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,club-atletico-tigre,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-10,velez-sarsfield,talleres-remedios-de-escalada,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-24,club-almagro,club-atletico-tigre,3,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Platense
+1938-04-24,club-atletico-atlanta,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-24,ferro-carril-oeste,estudiantes-la-plata,5,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-24,gimnasia-y-esgrima-la-plata,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-24,racing-club-avellaneda,velez-sarsfield,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-24,river-plate-buenos-aires,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Huracan
+1938-04-24,san-lorenzo-de-almagro,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-04-24,talleres-remedios-de-escalada,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-08,boca-juniors,talleres-remedios-de-escalada,7,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-05-08,chacarita-juniors,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-08,club-atletico-independiente,club-almagro,9,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-08,club-atletico-lanus,ferro-carril-oeste,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-08,platense,gimnasia-y-esgrima-la-plata,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-08,club-atletico-tigre,club-atletico-atlanta,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-08,velez-sarsfield,club-atletico-huracan,7,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-11,estudiantes-la-plata,river-plate-buenos-aires,1,8,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-15,club-almagro,san-lorenzo-de-almagro,3,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-05-15,club-atletico-atlanta,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-15,ferro-carril-oeste,club-atletico-tigre,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-15,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-15,club-atletico-huracan,chacarita-juniors,5,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-15,racing-club-avellaneda,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-15,river-plate-buenos-aires,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Platense
+1938-05-15,talleres-remedios-de-escalada,platense,0,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-22,boca-juniors,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-05-22,chacarita-juniors,velez-sarsfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Atlanta
+1938-05-22,estudiantes-la-plata,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-22,club-atletico-independiente,ferro-carril-oeste,6,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-22,club-atletico-lanus,gimnasia-y-esgrima-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Talleres (Remedios de Escalada)
+1938-05-22,platense,racing-club-avellaneda,5,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-22,san-lorenzo-de-almagro,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-22,club-atletico-tigre,river-plate-buenos-aires,1,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,club-atletico-atlanta,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,ferro-carril-oeste,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,gimnasia-y-esgrima-la-plata,club-atletico-tigre,1,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,club-atletico-huracan,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,racing-club-avellaneda,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,river-plate-buenos-aires,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;first official match at the Monumental (printed)
+1938-05-29,talleres-remedios-de-escalada,club-atletico-lanus,2,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-05-29,velez-sarsfield,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,club-almagro,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,boca-juniors,chacarita-juniors,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-06-05,estudiantes-la-plata,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,club-atletico-independiente,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,club-atletico-lanus,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,platense,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,san-lorenzo-de-almagro,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-05,club-atletico-tigre,talleres-remedios-de-escalada,4,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,chacarita-juniors,platense,6,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,ferro-carril-oeste,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Estudiantes de La Plata
+1938-06-12,club-atletico-huracan,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,racing-club-avellaneda,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,river-plate-buenos-aires,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,talleres-remedios-de-escalada,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-12,velez-sarsfield,estudiantes-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,club-almagro,gimnasia-y-esgrima-la-plata,4,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-06-19,club-atletico-atlanta,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,estudiantes-la-plata,chacarita-juniors,7,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,club-atletico-independiente,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,club-atletico-lanus,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,platense,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,san-lorenzo-de-almagro,talleres-remedios-de-escalada,5,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-19,club-atletico-tigre,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-26,boca-juniors,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-06-26,chacarita-juniors,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-26,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-26,club-atletico-huracan,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at San Lorenzo de Almagro
+1938-06-26,racing-club-avellaneda,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-26,river-plate-buenos-aires,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-06-26,talleres-remedios-de-escalada,club-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Lanus
+1938-06-26,velez-sarsfield,club-atletico-tigre,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,club-almagro,racing-club-avellaneda,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-07-03,club-atletico-atlanta,talleres-remedios-de-escalada,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,estudiantes-la-plata,platense,4,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,club-atletico-independiente,velez-sarsfield,7,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,club-atletico-lanus,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,san-lorenzo-de-almagro,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-03,club-atletico-tigre,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-17,boca-juniors,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-07-17,chacarita-juniors,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-17,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-17,club-atletico-huracan,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html;at San Lorenzo de Almagro
+1938-07-17,platense,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-17,racing-club-avellaneda,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-17,talleres-remedios-de-escalada,ferro-carril-oeste,0,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at River Plate
+1938-07-17,velez-sarsfield,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,club-almagro,velez-sarsfield,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Platense
+1938-07-31,club-atletico-atlanta,club-atletico-huracan,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,ferro-carril-oeste,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,club-atletico-independiente,boca-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,club-atletico-lanus,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,river-plate-buenos-aires,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,san-lorenzo-de-almagro,chacarita-juniors,3,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-07-31,club-atletico-tigre,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,boca-juniors,san-lorenzo-de-almagro,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-08-07,chacarita-juniors,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,estudiantes-la-plata,club-atletico-tigre,6,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,club-atletico-huracan,ferro-carril-oeste,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,platense,club-atletico-independiente,2,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,racing-club-avellaneda,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,talleres-remedios-de-escalada,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-07,velez-sarsfield,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,club-almagro,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-08-14,club-atletico-atlanta,chacarita-juniors,5,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,ferro-carril-oeste,velez-sarsfield,5,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,club-atletico-independiente,estudiantes-la-plata,5,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,river-plate-buenos-aires,club-atletico-huracan,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,san-lorenzo-de-almagro,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-14,club-atletico-tigre,club-atletico-lanus,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-21,boca-juniors,club-atletico-atlanta,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-08-21,chacarita-juniors,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-21,estudiantes-la-plata,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-21,club-atletico-huracan,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-21,club-atletico-lanus,club-atletico-independiente,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;Independiente won the championship in this round (printed)
+1938-08-21,racing-club-avellaneda,talleres-remedios-de-escalada,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-21,velez-sarsfield,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-21,platense,club-almagro,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,boca-juniors,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-08-28,chacarita-juniors,river-plate-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,estudiantes-la-plata,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,club-atletico-huracan,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,club-atletico-lanus,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,platense,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,club-atletico-tigre,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-08-28,velez-sarsfield,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,club-almagro,club-atletico-lanus,5,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-09-04,club-atletico-atlanta,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,ferro-carril-oeste,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,gimnasia-y-esgrima-la-plata,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,racing-club-avellaneda,club-atletico-huracan,4,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,river-plate-buenos-aires,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,san-lorenzo-de-almagro,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-04,talleres-remedios-de-escalada,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,boca-juniors,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-09-11,chacarita-juniors,talleres-remedios-de-escalada,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,estudiantes-la-plata,ferro-carril-oeste,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,club-atletico-independiente,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,club-atletico-lanus,club-atletico-atlanta,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,platense,river-plate-buenos-aires,2,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,club-atletico-tigre,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-11,velez-sarsfield,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,club-almagro,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-09-18,club-atletico-atlanta,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,ferro-carril-oeste,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,gimnasia-y-esgrima-la-plata,platense,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,club-atletico-huracan,velez-sarsfield,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,racing-club-avellaneda,chacarita-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,river-plate-buenos-aires,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-18,talleres-remedios-de-escalada,boca-juniors,3,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,boca-juniors,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-09-25,chacarita-juniors,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,club-atletico-independiente,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,club-atletico-lanus,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,platense,talleres-remedios-de-escalada,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,san-lorenzo-de-almagro,club-almagro,5,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-09-25,club-atletico-tigre,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,club-atletico-atlanta,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,ferro-carril-oeste,club-atletico-independiente,1,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,gimnasia-y-esgrima-la-plata,club-atletico-lanus,7,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,club-atletico-huracan,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,racing-club-avellaneda,platense,8,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Independiente
+1938-10-02,river-plate-buenos-aires,club-atletico-tigre,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,talleres-remedios-de-escalada,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-02,velez-sarsfield,chacarita-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-09,club-almagro,club-atletico-atlanta,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-10-09,boca-juniors,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Huracan
+1938-10-09,estudiantes-la-plata,racing-club-avellaneda,2,8,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-09,club-atletico-independiente,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-09,club-atletico-lanus,talleres-remedios-de-escalada,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-09,platense,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-09,san-lorenzo-de-almagro,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-09,club-atletico-tigre,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,chacarita-juniors,boca-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,ferro-carril-oeste,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,gimnasia-y-esgrima-la-plata,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,club-atletico-huracan,estudiantes-la-plata,3,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,racing-club-avellaneda,club-atletico-lanus,8,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,river-plate-buenos-aires,san-lorenzo-de-almagro,5,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,talleres-remedios-de-escalada,club-atletico-tigre,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-16,velez-sarsfield,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,club-almagro,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-10-23,club-atletico-atlanta,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,estudiantes-la-plata,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,club-atletico-independiente,talleres-remedios-de-escalada,5,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,club-atletico-lanus,club-atletico-huracan,6,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,platense,chacarita-juniors,7,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-23,club-atletico-tigre,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,boca-juniors,platense,6,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at San Lorenzo de Almagro
+1938-10-30,chacarita-juniors,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,gimnasia-y-esgrima-la-plata,club-almagro,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,club-atletico-huracan,club-atletico-tigre,9,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,racing-club-avellaneda,club-atletico-independiente,2,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,river-plate-buenos-aires,club-atletico-atlanta,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,talleres-remedios-de-escalada,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-10-30,velez-sarsfield,club-atletico-lanus,4,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-06,club-almagro,talleres-remedios-de-escalada,4,0,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-11-06,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,4,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-06,estudiantes-la-plata,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-06,ferro-carril-oeste,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-06,club-atletico-independiente,club-atletico-huracan,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-06,club-atletico-lanus,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-06,san-lorenzo-de-almagro,racing-club-avellaneda,5,3,,SRC:https://www.rsssf.org/tablesa/arg38.html;at River Plate
+1938-11-06,club-atletico-tigre,velez-sarsfield,5,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,boca-juniors,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-11-13,chacarita-juniors,club-atletico-tigre,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,6,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,club-atletico-huracan,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,platense,estudiantes-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,racing-club-avellaneda,club-almagro,6,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,talleres-remedios-de-escalada,club-atletico-atlanta,5,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-13,velez-sarsfield,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,club-almagro,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-11-20,club-atletico-atlanta,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,ferro-carril-oeste,talleres-remedios-de-escalada,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,club-atletico-independiente,chacarita-juniors,9,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,club-atletico-lanus,platense,7,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,san-lorenzo-de-almagro,velez-sarsfield,4,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-20,club-atletico-tigre,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,boca-juniors,club-atletico-independiente,0,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at San Lorenzo de Almagro
+1938-11-27,chacarita-juniors,san-lorenzo-de-almagro,3,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,estudiantes-la-plata,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,club-atletico-huracan,club-atletico-atlanta,5,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,platense,club-atletico-tigre,6,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,racing-club-avellaneda,ferro-carril-oeste,7,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,talleres-remedios-de-escalada,river-plate-buenos-aires,2,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-11-27,velez-sarsfield,club-almagro,6,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-03,san-lorenzo-de-almagro,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-04,club-almagro,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Velez Sarsfield
+1938-12-04,club-atletico-atlanta,velez-sarsfield,4,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-04,ferro-carril-oeste,club-atletico-huracan,3,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-04,gimnasia-y-esgrima-la-plata,talleres-remedios-de-escalada,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-04,club-atletico-independiente,platense,5,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-04,river-plate-buenos-aires,racing-club-avellaneda,5,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-04,club-atletico-tigre,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-10,boca-juniors,club-almagro,3,4,,SRC:https://www.rsssf.org/tablesa/arg38.html;at San Lorenzo de Almagro
+1938-12-10,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Independiente
+1938-12-11,chacarita-juniors,club-atletico-atlanta,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html;at Ferro Carril Oeste
+1938-12-11,estudiantes-la-plata,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-11,club-atletico-huracan,river-plate-buenos-aires,2,5,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-11,club-atletico-lanus,club-atletico-tigre,6,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-11,platense,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-11,velez-sarsfield,ferro-carril-oeste,4,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,club-almagro,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg38.html;at San Lorenzo de Almagro
+1938-12-18,club-atletico-atlanta,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,ferro-carril-oeste,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,gimnasia-y-esgrima-la-plata,club-atletico-huracan,7,3,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,club-atletico-independiente,club-atletico-lanus,8,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,river-plate-buenos-aires,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,san-lorenzo-de-almagro,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg38.html
+1938-12-18,talleres-remedios-de-escalada,racing-club-avellaneda,2,5,,SRC:https://www.rsssf.org/tablesa/arg38.html

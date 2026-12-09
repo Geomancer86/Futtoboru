@@ -1,0 +1,275 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1932-03-20,barracas-central,club-atletico-temperley,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-20,nueva-chicago,excursionistas-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 57; not continued
+1932-03-20,club-atletico-colegiales-argentina,estudiantes-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-20,sportivo-buenos-aires,all-boys,0,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-20,club-atletico-liberal-argentino,club-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-20,banfield-athletic-club,sportivo-barracas,0,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-20,sportivo-palermo-buenos-aires,argentino-de-quilmes,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-21,club-atletico-defensores-de-belgrano,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,club-el-porvenir,nueva-chicago,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,club-atletico-temperley,club-atletico-colegiales-argentina,3,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,excursionistas-buenos-aires,sportivo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,estudiantes-buenos-aires,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,all-boys,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,club-almagro,banfield-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,estudiantil-porteno,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-03-27,sportivo-barracas,argentino-de-quilmes,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-03,sportivo-barracas,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-10,sportivo-buenos-aires,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-10,club-atletico-liberal-argentino,club-atletico-temperley,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-10,club-atletico-defensores-de-belgrano,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-10,banfield-athletic-club,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-10,sportivo-palermo-buenos-aires,all-boys,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-10,argentino-de-quilmes,club-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,club-atletico-liberal-argentino,club-atletico-colegiales-argentina,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,club-atletico-defensores-de-belgrano,nueva-chicago,5,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,banfield-athletic-club,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,sportivo-palermo-buenos-aires,club-el-porvenir,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,argentino-de-quilmes,club-atletico-temperley,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,sportivo-barracas,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,estudiantil-porteno,estudiantes-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-04-24,club-almagro,all-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,club-atletico-colegiales-argentina,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,sportivo-buenos-aires,club-atletico-defensores-de-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,nueva-chicago,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,barracas-central,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,club-atletico-temperley,estudiantil-porteno,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,excursionistas-buenos-aires,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-01,estudiantes-buenos-aires,all-boys,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,all-boys,sportivo-barracas,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,club-almagro,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,estudiantes-buenos-aires,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,nueva-chicago,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,barracas-central,club-atletico-liberal-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,club-el-porvenir,club-atletico-defensores-de-belgrano,2,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-05,club-atletico-temperley,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,banfield-athletic-club,club-atletico-liberal-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,sportivo-palermo-buenos-aires,sportivo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,argentino-de-quilmes,club-atletico-colegiales-argentina,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,sportivo-barracas,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,estudiantil-porteno,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,club-almagro,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,all-boys,club-atletico-temperley,5,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-08,estudiantes-buenos-aires,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,club-atletico-defensores-de-belgrano,sportivo-palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,club-atletico-liberal-argentino,argentino-de-quilmes,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,sportivo-buenos-aires,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,club-atletico-colegiales-argentina,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,nueva-chicago,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,barracas-central,all-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,club-el-porvenir,estudiantes-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-22,club-atletico-temperley,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-05-29,barracas-central,club-atletico-colegiales-argentina,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;abandoned, no goals counted (abandoned at 1:2 in 60) (RSSSF)"
+1932-08-30,barracas-central,club-atletico-colegiales-argentina,1,2,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;continuation, resumed after the abandonment 1:2 in 60 (printed score of the resumed match) (RSSSF)"
+1932-06-05,argentino-de-quilmes,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-05,sportivo-barracas,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-05,estudiantil-porteno,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-05,club-almagro,sportivo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-05,all-boys,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-05,excursionistas-buenos-aires,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-05,estudiantes-buenos-aires,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 35; not continued
+1932-06-05,club-atletico-temperley,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,barracas-central,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,club-atletico-liberal-argentino,all-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,sportivo-palermo-buenos-aires,sportivo-barracas,1,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,sportivo-buenos-aires,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,club-atletico-colegiales-argentina,excursionistas-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,club-atletico-defensores-de-belgrano,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,banfield-athletic-club,estudiantil-porteno,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-12,nueva-chicago,club-atletico-temperley,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-19,club-atletico-temperley,sportivo-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-19,estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 82; not continued
+1932-06-19,estudiantil-porteno,argentino-de-quilmes,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,sportivo-barracas,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,argentino-de-quilmes,all-boys,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,sportivo-palermo-buenos-aires,estudiantes-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,banfield-athletic-club,excursionistas-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,club-atletico-defensores-de-belgrano,club-atletico-temperley,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,sportivo-buenos-aires,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,club-atletico-colegiales-argentina,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-26,club-atletico-liberal-argentino,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-29,sportivo-palermo-buenos-aires,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-29,all-boys,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-29,barracas-central,nueva-chicago,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-29,excursionistas-buenos-aires,club-atletico-liberal-argentino,4,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-06-29,sportivo-barracas,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,estudiantes-buenos-aires,sportivo-barracas,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,all-boys,estudiantil-porteno,5,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,excursionistas-buenos-aires,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,club-atletico-temperley,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,club-el-porvenir,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,barracas-central,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,nueva-chicago,club-atletico-liberal-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-24,club-atletico-colegiales-argentina,sportivo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,club-almagro,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,sportivo-palermo-buenos-aires,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,estudiantil-porteno,excursionistas-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,club-atletico-defensores-de-belgrano,club-atletico-colegiales-argentina,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,argentino-de-quilmes,club-el-porvenir,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,banfield-athletic-club,nueva-chicago,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-07-31,club-atletico-liberal-argentino,sportivo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,club-atletico-temperley,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,club-el-porvenir,estudiantil-porteno,5,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,barracas-central,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,nueva-chicago,argentino-de-quilmes,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,club-atletico-colegiales-argentina,sportivo-palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,sportivo-buenos-aires,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-14,club-atletico-liberal-argentino,club-atletico-defensores-de-belgrano,4,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-15,excursionistas-buenos-aires,all-boys,2,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,estudiantes-buenos-aires,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,all-boys,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,club-almagro,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,estudiantil-porteno,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,sportivo-barracas,club-atletico-colegiales-argentina,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,argentino-de-quilmes,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,sportivo-palermo-buenos-aires,club-atletico-liberal-argentino,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-21,banfield-athletic-club,club-atletico-defensores-de-belgrano,4,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-28,club-el-porvenir,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-28,nueva-chicago,all-boys,4,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-28,club-atletico-colegiales-argentina,club-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-28,club-atletico-defensores-de-belgrano,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-08-30,club-atletico-liberal-argentino,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-04,sportivo-buenos-aires,estudiantil-porteno,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 51; Estudiantil Porteño left the field
+1932-09-04,club-atletico-colegiales-argentina,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-04,barracas-central,estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-04,banfield-athletic-club,sportivo-palermo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-04,sportivo-barracas,club-atletico-temperley,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,club-atletico-temperley,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,excursionistas-buenos-aires,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,estudiantes-buenos-aires,club-atletico-colegiales-argentina,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,all-boys,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,club-almagro,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,sportivo-barracas,banfield-athletic-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,argentino-de-quilmes,sportivo-palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-11,estudiantil-porteno,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,nueva-chicago,club-el-porvenir,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,club-atletico-colegiales-argentina,club-atletico-temperley,3,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,sportivo-buenos-aires,excursionistas-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,club-atletico-liberal-argentino,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,club-atletico-defensores-de-belgrano,all-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,banfield-athletic-club,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,sportivo-palermo-buenos-aires,estudiantil-porteno,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-18,argentino-de-quilmes,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,club-el-porvenir,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,club-atletico-temperley,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,excursionistas-buenos-aires,club-atletico-defensores-de-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,estudiantes-buenos-aires,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,all-boys,sportivo-palermo-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,club-almagro,argentino-de-quilmes,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,estudiantil-porteno,sportivo-barracas,2,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-09-25,club-atletico-colegiales-argentina,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-02,sportivo-barracas,all-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-02,estudiantil-porteno,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-02,argentino-de-quilmes,estudiantes-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-02,club-atletico-liberal-argentino,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-02,club-atletico-defensores-de-belgrano,club-el-porvenir,3,5,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-02,banfield-athletic-club,club-atletico-temperley,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 77; not continued
+1932-10-09,club-atletico-colegiales-argentina,club-atletico-liberal-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;abandoned, no goals counted (abandoned at 1:1 in 38) (RSSSF)"
+1932-10-09,nueva-chicago,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-09,barracas-central,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-09,club-el-porvenir,sportivo-palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-09,club-atletico-temperley,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-09,excursionistas-buenos-aires,sportivo-barracas,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-09,estudiantes-buenos-aires,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-09,all-boys,club-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 40; not continued
+1932-10-12,excursionistas-buenos-aires,sportivo-palermo-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,banfield-athletic-club,club-atletico-colegiales-argentina,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,club-atletico-defensores-de-belgrano,sportivo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,sportivo-palermo-buenos-aires,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,argentino-de-quilmes,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,estudiantil-porteno,club-atletico-temperley,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 60; not continued
+1932-10-16,club-almagro,excursionistas-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,all-boys,estudiantes-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-16,sportivo-barracas,club-el-porvenir,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-23,club-atletico-liberal-argentino,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;decided on points: awarded to club-atletico-liberal-argentino (as printed), no score (RSSSF);printed note: Suspended at 42 due to rain; Liberal Argentino won points; printed 1:1"
+1932-10-23,club-atletico-colegiales-argentina,argentino-de-quilmes,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-23,nueva-chicago,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-23,barracas-central,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-23,club-el-porvenir,club-almagro,5,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-23,club-atletico-temperley,all-boys,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-23,excursionistas-buenos-aires,estudiantes-buenos-aires,4,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-29,sportivo-palermo-buenos-aires,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-29,sportivo-barracas,sportivo-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 70; not continued
+1932-10-29,club-almagro,nueva-chicago,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-29,all-boys,barracas-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-29,estudiantes-buenos-aires,club-el-porvenir,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-29,excursionistas-buenos-aires,club-atletico-temperley,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-30,argentino-de-quilmes,club-atletico-liberal-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-10-30,estudiantil-porteno,club-atletico-colegiales-argentina,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,banfield-athletic-club,argentino-de-quilmes,0,4,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,club-atletico-defensores-de-belgrano,sportivo-barracas,4,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,club-atletico-liberal-argentino,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,sportivo-buenos-aires,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,club-atletico-colegiales-argentina,all-boys,3,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,barracas-central,excursionistas-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 45; Excursionistas left the field
+1932-11-01,nueva-chicago,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-01,club-el-porvenir,club-atletico-temperley,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-05,all-boys,club-atletico-liberal-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-05,sportivo-barracas,sportivo-palermo-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-05,estudiantes-buenos-aires,sportivo-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-05,excursionistas-buenos-aires,club-atletico-colegiales-argentina,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-05,club-almagro,club-atletico-defensores-de-belgrano,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-06,club-el-porvenir,barracas-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-06,estudiantil-porteno,banfield-athletic-club,3,5,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-06,club-atletico-temperley,nueva-chicago,3,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-11,sportivo-buenos-aires,club-atletico-temperley,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-11,argentino-de-quilmes,estudiantil-porteno,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-12,sportivo-palermo-buenos-aires,club-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;decided on points: awarded to club-almagro (as printed), no score (RSSSF);printed note: Suspended at 45; not continued; Later Almagro won points; printed 2:0"
+1932-11-12,nueva-chicago,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-12,club-atletico-liberal-argentino,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-12,club-atletico-colegiales-argentina,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-12,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,5,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-19,club-almagro,sportivo-barracas,0,5,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-19,estudiantes-buenos-aires,sportivo-palermo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-19,excursionistas-buenos-aires,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-19,club-atletico-temperley,club-atletico-defensores-de-belgrano,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;decided on points: awarded to club-atletico-defensores-de-belgrano (as printed), no score (RSSSF);printed note: Later Defensores de Belgrano won points; printed 2:1"
+1932-11-19,sportivo-buenos-aires,barracas-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-19,nueva-chicago,club-atletico-colegiales-argentina,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-20,all-boys,argentino-de-quilmes,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-20,club-el-porvenir,club-atletico-liberal-argentino,3,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-26,sportivo-barracas,estudiantes-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-26,club-atletico-defensores-de-belgrano,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-26,club-atletico-liberal-argentino,nueva-chicago,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-26,sportivo-buenos-aires,club-atletico-colegiales-argentina,3,5,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-27,estudiantil-porteno,all-boys,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-27,argentino-de-quilmes,excursionistas-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-11-27,banfield-athletic-club,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-03,estudiantes-buenos-aires,club-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-03,club-atletico-colegiales-argentina,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-03,sportivo-buenos-aires,club-atletico-liberal-argentino,2,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-04,club-el-porvenir,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html;Suspended at 45; Argentino de Quilmes left the field
+1932-12-04,nueva-chicago,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-08,sportivo-buenos-aires,nueva-chicago,5,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-08,banfield-athletic-club,all-boys,4,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-08,club-atletico-colegiales-argentina,club-atletico-liberal-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html;replay of the match abandoned on 9 Oct 1932
+1932-12-10,club-almagro,club-atletico-temperley,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-10,sportivo-barracas,barracas-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-10,club-atletico-defensores-de-belgrano,club-atletico-liberal-argentino,1,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-10,all-boys,excursionistas-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-11,estudiantil-porteno,club-el-porvenir,3,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-11,argentino-de-quilmes,nueva-chicago,3,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-11,banfield-athletic-club,sportivo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to banfield-athletic-club (wp-lp as printed), no score; Sportivo Buenos Aires withdrew (RSSSF)"
+1932-12-18,club-atletico-temperley,sportivo-barracas,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-temperley (wp-lp as printed), no score; Sportivo Barracas withdrew (RSSSF)"
+1932-12-25,excursionistas-buenos-aires,estudiantil-porteno,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-31,barracas-central,club-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to barracas-central (wp-lp as printed), no score; Almagro withdrew (RSSSF)"
+1932-12-31,nueva-chicago,estudiantil-porteno,1,2,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-31,club-atletico-colegiales-argentina,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1932-12-31,sportivo-buenos-aires,argentino-de-quilmes,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to sportivo-buenos-aires (wp-lp as printed), no score; Argentino de Quilmes withdrew (RSSSF)"
+1932-12-31,club-atletico-defensores-de-belgrano,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-defensores-de-belgrano (wp-lp as printed), no score; Banfield withdrew (RSSSF)"
+1933-01-07,all-boys,nueva-chicago,2,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1933-01-07,club-almagro,club-atletico-colegiales-argentina,1,3,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1933-01-07,estudiantes-buenos-aires,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg32a.html
+1933-01-07,club-atletico-liberal-argentino,sportivo-palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-liberal-argentino (wp-lp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-07,excursionistas-buenos-aires,club-el-porvenir,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to excursionistas-buenos-aires (wp-lp as printed), no score; El Porvenir withdrew (RSSSF)"
+1933-01-08,argentino-de-quilmes,club-atletico-defensores-de-belgrano,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-defensores-de-belgrano (lp-wp as printed), no score; Argentino de Quilmes withdrew (RSSSF)"
+1933-01-08,sportivo-palermo-buenos-aires,excursionistas-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to excursionistas-buenos-aires (lp-wp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-08,sportivo-buenos-aires,sportivo-palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to sportivo-buenos-aires (wp-lp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-08,sportivo-palermo-buenos-aires,club-atletico-temperley,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-temperley (lp-wp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-08,barracas-central,sportivo-palermo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to barracas-central (wp-lp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-08,sportivo-palermo-buenos-aires,club-atletico-colegiales-argentina,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-colegiales-argentina (lp-wp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-08,sportivo-palermo-buenos-aires,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to banfield-athletic-club (lp-wp as printed), no score; Sportivo Palermo forfeited (RSSSF)"
+1933-01-08,estudiantil-porteno,sportivo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to sportivo-buenos-aires (lp-wp as printed), no score; Estudiantil Porteño withdrew (RSSSF)"
+1933-01-08,club-atletico-temperley,estudiantes-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-temperley (wp-lp as printed), no score; Estudiantes BA withdrew (RSSSF)"
+1933-01-08,club-el-porvenir,all-boys,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-el-porvenir (wp-lp as printed), no score; All Boys withdrew (RSSSF)"
+1933-01-08,sportivo-barracas,club-atletico-liberal-argentino,,,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;awarded to club-atletico-liberal-argentino (lp-wp as printed), no score; Sportivo Barracas withdrew (RSSSF)"

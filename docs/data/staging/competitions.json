@@ -1,0 +1,1962 @@
+[
+  {
+    "id": "lancashire-combination",
+    "name": "Lancashire Combination",
+    "longName": "The Lancashire Combination",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Combination",
+      "https://rsssf.org/tablese/englancacombhist.html",
+      "https://fchd.info/lghist/lancom.htm"
+    ],
+    "notes": "RES-03a. Founded 1891-92 in north-west England; first-team and reserve sides mixed. One round home and away (RSSSF: 14 matches a club 1891-92, 20 in 1892-93). Reserve sides of League clubs from the first season: Blackburn Rovers, Bolton Wanderers, Preston North End (1891-92), plus Darwen, Newton Heath, Ardwick in 1892-93. Blackburn Rovers II champions both seasons."
+  },
+  {
+    "id": "the-combination",
+    "name": "The Combination",
+    "longName": "The Combination (north-west England and north Wales)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Combination",
+      "https://rsssf.org/tablese/engcombinationhist.html"
+    ],
+    "notes": "RES-03a. Not the 1888-89 Combination of excluded clubs (wound up 5 Apr 1889, no champion). Second incarnation founded 1890 by 12 clubs. From 1891-92 it holds the second elevens of Everton (champions 1891-92 and 1892-93) and Stoke (Stoke Swifts)."
+  },
+  {
+    "id": "north-east-lancashire-league",
+    "name": "North-east Lancashire League",
+    "longName": "The North-east Lancashire League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North-east_Lancashire_League"
+    ],
+    "notes": "RES-03a. Founded 2 May 1889 at the Bridge Inn, Accrington with 12 clubs; no League reserve sides in 1889-90. Reserve sides of League clubs allowed from 1890-91 (Accrington, Blackburn Rovers, Burnley Swifts, Darwen); reserve sides won 1890-91 to 1893-94. Wikipedia membership by season is reconstructed from a change table (unverified); full tables are on fchd.info (not read)."
+  },
+  {
+    "id": "birmingham-district-league",
+    "name": "Birmingham & District League",
+    "longName": "The Birmingham & District League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://fchd.info/lghist/wmid.htm",
+      "https://en.wikipedia.org/wiki/West_Midlands_(Regional)_League"
+    ],
+    "notes": "RES-03a. Formed 1889 with 12 clubs; the first three seasons were not completed. 1892-93 champions Wolverhampton Wanderers reserves (fchd.info only). Which other League clubs entered a second eleven is not found (placeholder)."
+  },
+  {
+    "id": "football-league-lancashire-section",
+    "name": "Football League Lancashire Section",
+    "longName": "The Football League, Lancashire Section (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. Wartime regional competition 1915-16 (and later wartime seasons): a Principal Tournament of 14 clubs (26 games) and a Subsidiary Tournament of two six-club divisions (10 games each, Northern and Southern). Appearances do not count in players' official records (Wikipedia)."
+  },
+  {
+    "id": "football-league-midland-section",
+    "name": "Football League Midland Section",
+    "longName": "The Football League, Midland Section (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. Wartime regional competition 1915-16: a Principal Tournament of 14 clubs (26 games) and a Subsidiary Tournament of three six-club divisions (Northern, Southern, Midland; 10 games each)."
+  },
+  {
+    "id": "london-combination",
+    "name": "London Combination",
+    "longName": "The London Combination (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/London_Combination",
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. Inaugurated in 1915 with twelve founder members (Arsenal, Brentford, Chelsea, Clapton Orient, Croydon Common, Crystal Palace, Fulham, Millwall, Queens Park Rangers, Tottenham Hotspur, Watford, West Ham United); first-team matches until 1919, then reserve teams (Wikipedia). 1915-16: a 12-club Principal Tournament and a 14-club Supplementary Tournament (RSSSF)."
+  },
+  {
+    "id": "south-western-combination",
+    "name": "South-Western Combination",
+    "longName": "The South-Western Combination (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html",
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_in_English_football"
+    ],
+    "notes": "R-563. 1915-16: seven clubs, one tournament, no subsidiary (Portsmouth first, RSSSF; Swindon and Newport printed with 11 games)."
+  },
+  {
+    "id": "belfast-district-league",
+    "name": "Belfast and District League",
+    "longName": "The Belfast and District League (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Belfast_%26_District_League",
+      "https://en.wikipedia.org/wiki/Belfast_and_District_League"
+    ],
+    "notes": "R-563. Unofficial wartime league that replaced the suspended Irish League after 1914-15; 1915-16 six clubs, 18 September to 27 November 1915, 30 matches, all in Belfast (Wikipedia). Belfast Celtic did not play that season."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-north",
+    "name": "Football League Lancashire Section, Subsidiary Tournament, Northern Division",
+    "longName": "Football League Lancashire Section, Subsidiary Tournament, Northern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Lancashire Section, Subsidiary Tournament, Northern Division."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-south",
+    "name": "Football League Lancashire Section, Subsidiary Tournament, Southern Division",
+    "longName": "Football League Lancashire Section, Subsidiary Tournament, Southern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Lancashire Section, Subsidiary Tournament, Southern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-north",
+    "name": "Football League Midland Section, Subsidiary Tournament, Northern Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Northern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Northern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-south",
+    "name": "Football League Midland Section, Subsidiary Tournament, Southern Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Southern Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Southern Division."
+  },
+  {
+    "id": "football-league-midland-subsidiary-midland",
+    "name": "Football League Midland Section, Subsidiary Tournament, Midland Division",
+    "longName": "Football League Midland Section, Subsidiary Tournament, Midland Division (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): Football League Midland Section, Subsidiary Tournament, Midland Division."
+  },
+  {
+    "id": "london-combination-supplementary",
+    "name": "London Combination, Supplementary (subsidiary) Tournament",
+    "longName": "London Combination, Supplementary (subsidiary) Tournament (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "R-563. A tournament of its own in 1915-16 (one competition per tournament so a season has one edition of each): London Combination, Supplementary (subsidiary) Tournament."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-a",
+    "name": "Football League Lancashire Section Subsidiary Group A",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group A (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-b",
+    "name": "Football League Lancashire Section Subsidiary Group B",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group B (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-c",
+    "name": "Football League Lancashire Section Subsidiary Group C",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group C (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-lancashire-subsidiary-group-d",
+    "name": "Football League Lancashire Section Subsidiary Group D",
+    "longName": "The Football League, Lancashire Section, Subsidiary Tournament, Group D (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Lancashire Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-a",
+    "name": "Football League Midland Section Subsidiary Group A",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group A (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-b",
+    "name": "Football League Midland Section Subsidiary Group B",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group B (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-c",
+    "name": "Football League Midland Section Subsidiary Group C",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group C (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "football-league-midland-subsidiary-group-d",
+    "name": "Football League Midland Section Subsidiary Group D",
+    "longName": "The Football League, Midland Section, Subsidiary Tournament, Group D (wartime)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html",
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_in_English_football"
+    ],
+    "notes": "R-566. From 1916-17 the Midland Section Subsidiary Tournament was played as four groups of four clubs (A to D), six games each; the 1915-16 Northern/Southern divisions of six were replaced. Group membership changes each season (editions list it)."
+  },
+  {
+    "id": "midland-victory-league",
+    "name": "Midland Victory League",
+    "longName": "The Midland Victory League (1918-19)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566. 1918-19 only: four clubs, six games each (West Bromwich Albion, Derby County and Wolverhampton Wanderers level on 7 points, Aston Villa 3; RSSSF England 1918/19). No dates or origin text read."
+  },
+  {
+    "id": "northern-victory-league",
+    "name": "Northern Victory League",
+    "longName": "The Northern Victory League (1918-19)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng19.html"
+    ],
+    "notes": "R-566. 1918-19 only: eight clubs, 14 games each, Middlesbrough first with 21 points (RSSSF England 1918/19). No dates or origin text read."
+  },
+  {
+    "id": "league-of-ireland",
+    "name": "League of Ireland",
+    "longName": "The League of Ireland (the Free State League)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_League_of_Ireland",
+      "https://en.wikipedia.org/wiki/League_of_Ireland"
+    ],
+    "notes": "R-569. Founded in June 1921 by the Leinster FA after it left the IFA; first season 17 September to 17 December 1921, eight Dublin clubs, 14 games each (2 points a win; table ranked by points, goal difference, goals scored). 1922-23 twelve clubs, 1923-24 and 1924-25 ten. Ireland = the Irish Free State (26 counties)."
+  },
+  {
+    "id": "fai-cup",
+    "name": "FAI Cup",
+    "longName": "The FAI Cup (the Free State Cup, 1923-36)",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FAI_Cup",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+    ],
+    "notes": "R-569. First held 14 January to 8 April 1922 (final 17 March 1922 at Dalymount Park, replay 8 April), 11 entrants; the page says the cup was known as the Free State Cup from 1923 to 1936. Early editions had a Belfast Falls and District League club until the FAI joined FIFA in 1923.",
+    "ties": [
+      {
+        "from": "1921-22",
+        "tie": [
+          "REPLAY:SAME",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup"
+        ],
+        "confidence": "placeholder",
+        "notes": "C2-11: a drawn tie replayed (the 1922 final was replayed at Dalymount Park, the same ground); later replays placeholder."
+      }
+    ]
+  },
+  {
+    "id": "argentine-first-league",
+    "name": "Argentine Association Football League",
+    "longName": "The championship of the first Argentine Association Football League (1891)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league-1891",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1891.html",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-7 (D71 Q1). The 1891 championship, the first Argentine league season, run by Alexander Lamont's Argentine Association Football League, which lapsed after it (no 1892 season). A competition of its own, not the 1893 league's (argentine-primera-division, a different body of the same name founded 21 February 1893); the AFA counts 1891 as the first Primera Division season. ARG-PLAY-8: founded 7 March 1891 at Buenos Aires (R-16, staged 1891 history: president F. L. Wooley, Alec Lamont on its board) by the five members of its only season: a career that starts before then (Argentina 1890) sees it founded on its day (LeagueFoundingDay); an 1891 start opens it by its edition; its body is dissolved in 1892, so no later start founds it.",
+    "founded": "1891-03-07T00:00:00",
+    "founders": [
+      "st-andrews-athletic-ar",
+      "old-caledonians",
+      "buenos-aires-and-rosario-railway",
+      "buenos-aires-football-club",
+      "belgrano-football-club"
+    ]
+  },
+  {
+    "id": "argentine-primera-division",
+    "name": "Argentine Primera Division",
+    "longName": "The Argentine Association Football League championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'. ARG-PLAY-7: founded 21 February 1893 (es Wikipedia infobox) by its five founders, the members of its 1893 season: a career that started in Argentina before then (1891) sees the league founded on its day (LeagueFoundingDay); an 1893 start opens it by its edition.",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "founded": "1893-02-21T00:00:00",
+    "founders": [
+      "lomas-athletic",
+      "flores-athletic",
+      "quilmes-club",
+      "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"
+    ]
+  },
+  {
+    "id": "uruguayan-primera-division",
+    "name": "Uruguayan Primera Division",
+    "longName": "The Uruguayan Association Football League championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1900",
+      "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-814. First Uruguayan championship (1900), four clubs, run by the Uruguayan Association Football League (AUF). Name 'Uruguayan Primera Division' is the Wikipedia series title; RSSSF heading is the Uruguayan Association Football League."
+  },
+  {
+    "id": "campeonato-paulista",
+    "name": "Campeonato Paulista",
+    "longName": "The Sao Paulo state football championship (Liga Paulista de Foot-Ball)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902"
+    ],
+    "notes": "R-814. First Campeonato Paulista (1902), five clubs, run by the Liga Paulista de Foot-Ball; recognised as official by the FPF in later years (pt Wikipedia)."
+  },
+  {
+    "id": "campeonato-carioca",
+    "name": "Campeonato Carioca",
+    "longName": "The Rio de Janeiro football championship (Liga Metropolitana de Football)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1906.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://en.wikipedia.org/wiki/1906_Campeonato_Carioca"
+    ],
+    "notes": "R-814. First Campeonato Carioca (1906), six first-division clubs, run by the Liga Metropolitana de Football (LMF); a second level existed (Riachuelo its champion)."
+  },
+  {
+    "id": "irish-league",
+    "name": "Irish League",
+    "longName": "The Irish Football League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Irish_League"
+    ],
+    "notes": "R-813: first season 1890-91, eight clubs (Linfield, Ulster, Distillery, Cliftonville, Glentoran, Oldpark, Clarence, Milford), 14 games each, two points a win (Wikipedia). PACK-90: founded 14 March 1890 at the Belfast Estate Office of Lord Dufferin (era event press-1890-irish-league-founded); the eight founders enter the world that day and play their own seasons on Ireland's calendar (season 1890-91 countryCalendars), AI only, as the Scottish League does (SCO-1890, D58): the player never sits in it. No `authority`: the League was run by its clubs' own committee, not the IFA (no authority record yet). Milford's resignation (20 Jan 1891) and Clarence's withdrawal are not modelled; the real table is reference in the 1890-91 history.json.",
+    "country": "ireland",
+    "level": 1,
+    "founded": "1890-03-14T00:00:00",
+    "founders": [
+      "clarence",
+      "cliftonville",
+      "distillery",
+      "glentoran",
+      "linfield",
+      "milford",
+      "oldpark",
+      "ulster"
+    ]
+  },
+  {
+    "id": "paraguayan-primera-division",
+    "name": "Paraguayan Primera Division",
+    "longName": "Liga Paraguaya de Fútbol championship (Copa El Diario)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesp/parahist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1906"
+    ],
+    "notes": "R-815. First Paraguayan league season (1906): six clubs, double round robin of ten rounds, first match 8 July 1906 (RSSSF; es Wikipedia 'July to ¿September?'). RSSSF: Liga Paraguaya de Fútbol founded 18 June 1906, the cup was the Copa El Diario. Name 'Paraguayan Primera Division' follows the Argentine record's series-title style, not a printed title."
+  },
+  {
+    "id": "peruvian-primera-division",
+    "name": "Peruvian Primera Division",
+    "longName": "Liga Peruana de Football, Primera División",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru1912.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1912"
+    ],
+    "notes": "R-815. First organised Peruvian league season (1912, 'first season with organised league, covering Lima, Callao, and suburbs such as Miraflores and Barranco', RSSSF): eight clubs of Lima, a Segunda División alongside. Name 'Peruvian Primera Division' is a series label, not a printed title."
+  },
+  {
+    "id": "la-paz-football-association-championship",
+    "name": "La Paz Football Association Championship",
+    "longName": "Championship of the La Paz Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesb/bol14.html",
+      "https://www.rsssf.org/tablesb/boldeptchamp.html",
+      "https://es.wikipedia.org/wiki/Competiciones_oficiales_del_f%C3%BAtbol_pace%C3%B1o"
+    ],
+    "notes": "R-815. First championship of the La Paz Football Association (founded 22 February 1914 as 'La Paz Football Association', es Wikipedia): eight clubs, seven matches each; champion The Strongest, runner-up Colegio Militar (RSSSF). Also played in 1914: the Torneo Copa Pinto (final Law Player's 5-2 The Strongest) and a Segunda División Copa Bautista Saavedra (not staged). The only Bolivian league of the time (departmental)."
+  },
+  {
+    "id": "liga-mexicana-de-football-amateur-association",
+    "name": "Liga Mexicana de Football Amateur Association",
+    "longName": "Mexico Association Foot-ball League",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex1903.html"
+    ],
+    "notes": "R-815. First Mexican league (RSSSF: formed 19 July 1902, five teams, single round robin). The 1902-03 season opened 19 October 1902. RSSSF title 'Mexico Association Foot-ball League'; the Liga Mexicana de Football Amateur Association is the es Wikipedia name staged on the club records."
+  },
+  {
+    "id": "chilean-challenge-cup",
+    "name": "Challenge Cup (Chile)",
+    "longName": "Challenge Cup of the Football Association of Chile",
+    "type": "CUP",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1896",
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1897",
+      "https://asifuch.cl/challenge-cup-1896-el-primer-campeonato-de-futbol-de-la-historia-en-chile/"
+    ],
+    "notes": "R-816. First Chilean competition: the Football Association of Chile (founded 19 June 1895, Valparaíso) held no 1895 tournament; the Challenge Cup 1896 was knockout, 14 May to 15 August 1896, Valparaíso champion. 1897 was knockout too (Valparaíso champion). Name \"Challenge Cup (Chile)\" is a series label, not a printed title."
+  },
+  {
+    "id": "football-association-of-chile-championship",
+    "name": "Football Association of Chile Championship",
+    "longName": "Challenge Cup 1898 (first league format), Football Association of Chile",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Challenge_Cup_1898",
+      "https://es.wikipedia.org/wiki/Football_Association_of_Chile"
+    ],
+    "notes": "R-816. First Chilean competition played as a league: es Wikipedia calls the 1898 Challenge Cup a round-robin (\"todos contra todos\"), its first in that format; later editions (1900 Copa McClelland) kept it. Name is a series label."
+  },
+  {
+    "id": "venezuelan-primera-division",
+    "name": "Venezuelan Primera Division",
+    "longName": "Campeonato de Primera División de Venezuela (amateur era)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1921_(Venezuela)"
+    ],
+    "notes": "R-816. First tournament of the amateur era, 1921, Caracas, organised by the Federación Venezolana de Fútbol (es Wikipedia); the page says little information was found. Name is a series label."
+  },
+  {
+    "id": "colombian-primera-division",
+    "name": "Colombian Primera Division",
+    "longName": "Campeonato Profesional Colombiano (Dimayor)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_colombiano_1948"
+    ],
+    "notes": "R-816. First national league, 1948: Dimayor set up on 27 June 1948 in Barranquilla (Adefútbol meeting); ten clubs, home and away, 90 matches, 15 August to 19 December 1948. Points 2 for a win, 1 for a draw (implied by the printed table). Name is a series label."
+  },
+  {
+    "id": "guayaquil-amateur-championship",
+    "name": "Guayaquil Amateur Championship",
+    "longName": "Campeonato Amateur de Guayaquil (Federación Deportiva del Guayas)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil"
+    ],
+    "notes": "R-816. First championship in Ecuador printed by es Wikipedia: began 1922, organised by the Federación Deportiva del Guayas; replaced by the professional Campeonato de Guayaquil (Asoguayas) in 1951. The 1922 season page there is a red link. Format unknown, so type LEAGUE is a placeholder. Name is a series label."
+  },
+  {
+    "id": "argentine-faf-primera-division",
+    "name": "Argentine FAF Primera Division",
+    "longName": "The Federacion Argentina de Football championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg12.html",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1912_de_la_FAF_(Argentina)"
+    ],
+    "notes": "R-821. The top league of the dissident Federacion Argentina de Football, which ran beside the AFA Primera Division in 1912 (first season) and in the years after; RSSSF heads it 'FAF'. Name follows the es Wikipedia article title (Campeonato de Primera Division de la FAF)."
+  },
+  {
+    "id": "campeonato-paulista-apea",
+    "name": "Campeonato Paulista (APEA)",
+    "longName": "The Sao Paulo championship of the Associacao Paulista de Esportes Atleticos (rival league to the Liga Paulista, 1913-1917)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1913_(APEA)",
+      "http://www.rsssfbrasil.com/tablessz/sp1913.htm"
+    ],
+    "notes": "R-825. From 1913 two Sao Paulo championships ran side by side: the LPF (competition campeonato-paulista) and the APEA, founded by Paulistano, Mackenzie and AA das Palmeiras. The FPF (founded 1941) recognised both as official editions (pt Wikipedia footnote)."
+  },
+  {
+    "id": "campeonato-carioca-afrj",
+    "name": "Campeonato Carioca (AFRJ)",
+    "longName": "The 1912 championship of the Associacao de Football do Rio de Janeiro, a breakaway league of the Campeonato Carioca",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1912.htm"
+    ],
+    "notes": "R-824. Rival league to the LMSA in 1912 (Botafogo champions); the clubs rejoined the merged Metropolitana in 1913."
+  },
+  {
+    "id": "santiago-football-association-league",
+    "name": "Asociación de Football de Santiago League",
+    "longName": "Primera División of the Asociación de Football de Santiago (Copa Subercaseaux 1903-05, Copa Unión from 1906 per es Wikipedia)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_de_Football_de_Santiago",
+      "https://es.wikipedia.org/wiki/Medallas_Uni%C3%B3n_de_la_Asociaci%C3%B3n_de_Football_de_Santiago_1905"
+    ],
+    "notes": "R-827. Santiago's top amateur league, from 1903 (knockout in 1903, round-robin from 1904). Name is a series label, not a printed title. The es Wikipedia season pages print standings (points only, mostly) and no match lists."
+  },
+  {
+    "id": "argentine-aam-primera-division",
+    "name": "Argentine AAm Primera Division",
+    "longName": "The Asociacion Amateurs de Football championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg19.html",
+      "https://www.rsssf.org/tablesa/arg20.html"
+    ],
+    "notes": "R-828. The top league of the dissident Asociacion Amateurs de Football (later Asociacion Amateur de Football), which ran beside the AFA Primera Division from 1919 to 1926; RSSSF heads the 1919 league 'Asociacion Amateurs de Football' (second level page by O. Gorgazzi) and the 1920 one 'Asociacion Amateur'. Name follows the dissident association."
+  },
+  {
+    "id": "uruguayan-fuf-primera-division",
+    "name": "Uruguayan FUF Primera Division",
+    "longName": "Federacion Uruguaya de Football championship (dissident league)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesu/uruhist.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1923"
+    ],
+    "notes": "R-837. Dissident league of the Federacion Uruguaya de Football (FUF), founded by Penarol and Central after their disaffiliation from the AUF (es Wikipedia 1923); not officially recognised by the AUF. 1923: 32 clubs, 31 matches each (Atletico Wanderers champions, Penarol 2nd); 1924: 17 clubs, 32 matches each (Penarol champions; the last match, the replay of an annulled Penarol one, was played on 7 Jun 1925). RSSSF lists no 1925 championship and the FUF was dissolved for the unified 1926 season (RSSSF)."
+  },
+  {
+    "id": "campeonato-carioca-amea",
+    "name": "Campeonato Carioca (AMEA)",
+    "longName": "The championship of the Associacao Metropolitana de Esportes Athleticos, rival of the LMDT league of the Campeonato Carioca (1924-1925)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1924.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1925.htm",
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1925"
+    ],
+    "notes": "R-836. From 1924 two Rio championships ran side by side: the LMDT (competition campeonato-carioca) and the AMEA (Fluminense champions 1924, Flamengo 1925). pt Wikipedia names the AMEA as organiser of the 1925 championship; the 1925 LMDT tournament (unofficial per RSSSF Brasil) has no printed table and is not staged."
+  },
+  {
+    "id": "campeonato-paulista-laf",
+    "name": "Campeonato Paulista (LAF)",
+    "longName": "The Sao Paulo championship of the Liga de Amadores de Futebol, rival of the APEA championship (1926-1929)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1926.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1927.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1928.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1929.htm"
+    ],
+    "notes": "R-839. From 1926 to 1929 two Sao Paulo championships ran side by side: the APEA (competition campeonato-paulista-apea) and the LAF (Paulistano champions 1926, 1927, 1929; SC Internacional 1928 after a playoff). The 1929 LAF was interrupted before the end and the two leagues merged (page note); 1930 prints one league."
+  },
+  {
+    "id": "liga-central-de-football-de-santiago",
+    "name": "Liga Central de Football de Santiago",
+    "longName": "Primera Division of the Liga Central de Football de Santiago (Serie de Honor 1927, series A-F 1928, one table 1929)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1928",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_la_Liga_Central_de_Football_de_Santiago_1929"
+    ],
+    "notes": "R-843. A separately named league: es Wikipedia puts 1927-1929 under the Liga Central de Football de Santiago, the Asociacion de Football de Santiago again in 1930 (santiago-football-association-league). Name is a series label."
+  },
+  {
+    "id": "liga-nacional-de-football-association-mexico",
+    "name": "Liga Nacional de Football Association (Mexico)",
+    "longName": "Liga Nacional de Aficionados al Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex21.html",
+      "https://www.rsssf.org/tablesm/mex22.html"
+    ],
+    "notes": "R-846. Unofficial league formed by Club Espana beside the official Liga Mexicana for 1920-21 and 1921-22 (RSSSF), Mexico City clubs, mostly at Parque Espana; both seasons were annulled when the leagues merged on 28 August 1922. The name is the RSSSF heading (1921-22: 'Liga Nacional de Aficionados al Football Association')."
+  },
+  {
+    "id": "campeonato-de-primera-fuerza-mexico",
+    "name": "Campeonato de Primera Fuerza (Mexico)",
+    "longName": "Campeonato de Primera Fuerza de la Federacion Mexicana de Football Association",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesm/mex23.html",
+      "https://www.rsssf.org/tablesm/mex30.html"
+    ],
+    "notes": "R-846. Created on 28 August 1922 by the merger of the Liga Mexicana and the Liga Nacional (RSSSF mex22); from 1923-24 the Federacion Central de Futbol (RSSSF mex23). Mexico City clubs, 1922-23 to 1929-30; the amateur era before the 1943 professional league."
+  },
+  {
+    "id": "campeonato-carioca-lcf",
+    "name": "Campeonato Carioca (LCF)",
+    "longName": "The professional championship of the Liga Carioca de Football (1933-1935), rival of the amateur AMEA championship and, from 1935, of the FMD",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1933.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1934.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849. From 1933 Rio ran two championships side by side: the professional LCF (Bangu champions 1933, Vasco 1934, America 1935) and the amateur AMEA (Botafogo 1933-34). RSSSF Brasil prints both without labelling either official; the LCF is staged as its own competition."
+  },
+  {
+    "id": "campeonato-carioca-fmd",
+    "name": "Campeonato Carioca (FMD)",
+    "longName": "The championship of the Federacao Metropolitana de Desportos, 1935-1936 (rival of the LCF in 1935)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1935.htm"
+    ],
+    "notes": "R-849. RSSSF Brasil prints the 1935 FMD championship (Botafogo champions, matches until 26 Jan 1936) next to the LCF one; the FMD ran the 1935-36 season. Staged as its own competition, rows kept in the 1935 file."
+  },
+  {
+    "id": "campeonato-paulista-lpf-pro",
+    "name": "Campeonato Paulista (LPF, professional)",
+    "longName": "The professional Sao Paulo championship of the Liga Paulista de Futebol (from 1933)",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablessz/sp1933.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1934.htm",
+      "http://www.rsssfbrasil.com/tablessz/sp1935.htm"
+    ],
+    "notes": "R-849. RSSSF Brasil prints one Paulista table for 1933 and 1934 without naming the organiser (staged here as the professional LPF, assumed) and for 1935 names the LPF (professional) and the APEA (amateur) separately; Palestra Italia champions 1933-34, Santos 1935."
+  },
+  {
+    "id": "argentine-aaaf-primera-division-amateur",
+    "name": "Argentine AAAF Primera Division (amateur)",
+    "longName": "The Asociacion Amateurs Argentina de Football championship, later Asociacion Argentina de Football (Amateurs y Profesionales), the amateur league beside the professional Liga Argentina",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg31a.html"
+    ],
+    "notes": "R-850. The amateur league of 1931 (RSSSF arg31a.html): the Copa Campeonato of the Asociacion Amateurs Argentina de Football (34 clubs) opened on 10 May 1931 and was abandoned (RSSSF heads it 'Abandoned Championship'; its 17 first-round matches are printed annulled); the Copa Campeonato of the Asociacion Argentina de Football (Amateurs y Profesionales) then ran with 16 clubs from 28 June. Name follows the amateur association; the professional league is argentine-primera-division."
+  },
+  {
+    "id": "chilean-primera-division",
+    "name": "Chilean Primera Division",
+    "longName": "Primera Division of the Liga Profesional de Football de Santiago (1933-35; Campeonato Oficial / Campeonato Nacional)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1933",
+      "https://es.wikipedia.org/wiki/Primera_Divisi%C3%B3n_de_Chile_1934",
+      "https://www.rsssf.org/tablesc/chile34.html",
+      "https://www.rsssf.org/tablesc/chile35.html"
+    ],
+    "notes": "R-851. The professional league founded in 1933 when eight clubs left the Asociacion de Football de Santiago; the Federacion de Football de Chile recognised the Liga Profesional de Football de Santiago on 29 July 1933. Single round robin each year (8 clubs 1933, 12 in 1934, 6 in 1935). Name is a series label (es Wikipedia 'Primera Division de Chile'); the amateur AFS Division de Honor of the same years is not staged."
+  },
+  {
+    "id": "campeonato-carioca-lfrj",
+    "name": "Campeonato Carioca (LFRJ)",
+    "longName": "The Rio de Janeiro championship of the Liga de Futebol do Rio de Janeiro (1937-1940), the league formed when the LCF and the FMD made peace",
+    "type": "LEAGUE",
+    "sources": [
+      "http://www.rsssfbrasil.com/tablesr/rj1937.htm",
+      "http://www.rsssfbrasil.com/tablesr/rj1938.htm"
+    ],
+    "notes": "R-855. RSSSF Brasil names the LFRJ for 1937 (and prints the unfinished FMD championship next to it: the FMD stopped because of the peace between the LCF and the FMD). 1938-1940 pages name no organiser; staged as the same league (assumed). Fluminense champions 1937, 1938 and 1940, Flamengo 1939."
+  },
+  {
+    "id": "argentine-copa-de-honor",
+    "name": "Argentine Copa de Honor Municipalidad de Buenos Aires",
+    "longName": "The Copa de Honor Municipalidad de la Ciudad de Buenos Aires, the first of the three cups of the 1936 Argentine season (Copa de Honor, Copa Campeonato, Copa de Oro)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg-hon36.html",
+      "https://www.rsssf.org/tablesa/arg36.html"
+    ],
+    "notes": "R-856. 1936 only: 18 clubs, one round robin of 17 rounds (5 Apr to 26 Jul 1936), San Lorenzo de Almagro winners. RSSSF arg36 states the season was divided in three cups; the Copa Campeonato was the traditional championship trophy (argentine-primera-division); RSSSF arghist prints the Copa de Honor as a league table too. The Copa de Oro (River Plate 4-2 San Lorenzo, per arghist) is not staged: no match row is printed."
+  },
+  {
+    "id": "european-cup",
+    "name": "European Cup",
+    "longName": "The European Champion Clubs' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/European_Cup_and_UEFA_Champions_League_records_and_statistics",
+      "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+    ],
+    "notes": "C2-11 (D73): staged for the qualification graph (C2-13) and the 1965 data with its tie rules only; no entry or editions yet. First held 1955-56.",
+    "ties": [
+      {
+        "from": "1955-56",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "PLAYOFF_NEUTRAL",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "Two legs on aggregate; level: a play-off on a neutral ground; a drawn play-off to the toss of a coin (Liverpool v 1. FC Koln, quarter-final 1964-65)."
+      },
+      {
+        "from": "1967-68",
+        "legs": 2,
+        "awayGoalsFrom": "1967-68",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "PLAYOFF_NEUTRAL",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Away_goals_rule"
+        ],
+        "confidence": "medium",
+        "notes": "Away goals count in the European Cup from 1967-68 (the Cup Winners' Cup had them from 1965-66; verify the year)."
+      },
+      {
+        "from": "1970-71",
+        "legs": 2,
+        "awayGoalsFrom": "1967-68",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Away_goals_rule",
+          "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+        ],
+        "confidence": "medium",
+        "notes": "Play-offs and coins give way to extra time in the second leg and penalties from 1970-71 (seeded lot until shoot-outs are played)."
+      },
+      {
+        "from": "1955-56",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1974_European_Cup_final"
+        ],
+        "confidence": "medium",
+        "notes": "One final on a neutral ground; a draw after extra time replayed (1974, the only replayed final)."
+      },
+      {
+        "from": "1974-75",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1984_European_Cup_final"
+        ],
+        "confidence": "medium",
+        "notes": "Final level after extra time: penalties (first in 1984)."
+      }
+    ]
+  },
+  {
+    "id": "european-cup-winners-cup",
+    "name": "Cup Winners' Cup",
+    "longName": "The European Cup Winners' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/Away_goals_rule"
+    ],
+    "notes": "C2-11 (D73): staged for the qualification graph (C2-13) and the 1965 data with its tie rules only. First held 1960-61; the first competition to use away goals (1965-66, COMPETITIONS_V2 gap page).",
+    "ties": [
+      {
+        "from": "1960-61",
+        "legs": 2,
+        "awayGoalsFrom": "1965-66",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "PLAYOFF_NEUTRAL",
+          "COIN_TOSS"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Away_goals_rule"
+        ],
+        "confidence": "medium",
+        "notes": "Two legs on aggregate; away goals decide a level tie from 1965-66 only (before: straight to the play-off); a drawn play-off to the coin."
+      },
+      {
+        "from": "1970-71",
+        "legs": 2,
+        "awayGoalsFrom": "1965-66",
+        "tie": [
+          "AGGREGATE",
+          "AWAY_GOALS",
+          "EXTRA_TIME",
+          "PENALTIES"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+        ],
+        "confidence": "medium",
+        "notes": "Extra time in the second leg and penalties replace the play-off from 1970-71."
+      },
+      {
+        "from": "1960-61",
+        "rounds": "F",
+        "tie": [
+          "EXTRA_TIME",
+          "REPLAY:NEUTRAL"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup"
+        ],
+        "confidence": "medium",
+        "notes": "One final from 1961-62 (1961 was two-legged: verify); a draw after extra time replayed."
+      }
+    ]
+  },
+  {
+    "id": "guayaquil-professional-championship",
+    "name": "Guayaquil Professional Championship",
+    "longName": "Campeonato de Futbol del Guayas (Division de Honor, Campeonato de Guayaquil)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Guayaquil"
+    ],
+    "notes": "R-881. From 1951 the professional top level of Guayaquil football (es Wikipedia infobox: pyramid level 1, relegation to the Serie B), replacing the amateur championship (guayaquil-amateur-championship, last season 1950). Per-season pages are titled \"Campeonato de Futbol del Guayas <year>\". Name is a series label."
+  },
+  {
+    "id": "ecuadorian-national-championship",
+    "name": "Ecuadorian National Championship",
+    "longName": "Campeonato Ecuatoriano de Futbol (Campeonato de Futbol de Primera Division de Ecuador)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957"
+    ],
+    "notes": "R-891. First national Ecuadorian championship (es Wikipedia: \"I Campeonato de Futbol de Primera Division de Ecuador 1957\", linked to Serie A): a small round-robin of the best clubs of the Guayas (Copa de Guayaquil) and Pichincha (AFNA) regional championships, run by the Federacion Deportiva Nacional del Ecuador. Played 1957 and 1960; the 1958 and 1959 editions were cancelled (infobox \"Desierto\"). Name is a series label."
+  },
+  {
+    "id": "bolivian-national-championship",
+    "name": "Bolivian National Championship",
+    "longName": "Campeonato Nacional de Futbol (Copa Simon Bolivar, 1960-1976)",
+    "type": "LEAGUE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Boliviano_de_F%C3%BAtbol",
+      "https://es.wikipedia.org/wiki/Copa_Sim%C3%B3n_Bol%C3%ADvar_(Bolivia)"
+    ],
+    "notes": "R-914. National championship of the departmental-association champions, played 1960-1976 (es Wikipedia \"Copa Simon Bolivar\": associations of the departmental capitals; mid-October to near year end; known as Copa Simon Bolivar in the 1970s; stopped when the Liga de Futbol Profesional Boliviano began in 1977). Staged 1966-1975 as champion and runner-up only (the page prints no tables or results)."
+  },
+  {
+    "id": "southern-league",
+    "name": "Southern League Division One",
+    "longName": "The Southern Football League, Division One",
+    "type": "LEAGUE",
+    "country": "england",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: founded 1894 on Millwall Athletic's initiative (era event press-1894-southern-league-founded; day and month not found, year only). First season 1894-95: Division One of nine clubs, two divisions of 16 clubs in all; run by its own clubs, AI only (not the Football League, not the FA). `founded` is not set: only the year is printed (D30, never invent a day). Level 2 is a placeholder (no source ranks it under the Football League). Millwall Athletic declined an invitation to the Football League (page prints travel as the reason). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "chatham-town",
+      "clapton",
+      "ilford",
+      "luton-town",
+      "millwall-athletic",
+      "reading",
+      "royal-ordnance-factories",
+      "southampton",
+      "swindon-town"
+    ]
+  },
+  {
+    "id": "southern-league-second",
+    "name": "Southern League Division Two",
+    "longName": "The Southern Football League, Division Two",
+    "type": "LEAGUE",
+    "country": "england",
+    "level": 3,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Southern_Football_League"
+    ],
+    "notes": "RES-PACK-A: the second division of the Southern League from 1894-95 (seven clubs in 1894-95). Level 3 is a placeholder. Test matches between the bottom three of Division One and the top three of Division Two ended each season (page prints results, no dates). PACK-94: `founded` 1 June 1894 is a placeholder day (D30; only the year 1894 is printed, same day as the era event press-1894-southern-league-founded): the clubs of the 1894-95 edition enter the world that day and play the season on England's calendar, AI only (the player never sits in it).",
+    "founded": "1894-06-01T00:00:00",
+    "founders": [
+      "bromley",
+      "chesham-town",
+      "maidenhead",
+      "new-brompton",
+      "old-st-stephens",
+      "sheppey-united",
+      "uxbridge"
+    ]
+  },
+  {
+    "id": "football-league-test-matches",
+    "name": "Football League test matches",
+    "longName": "The Football League test matches (promotion and relegation play-offs 1893-1898)",
+    "type": "CUP",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_test_matches"
+    ],
+    "notes": "RES-PACK-A: end-of-season matches 1893-1898 between the bottom First Division clubs and the top Second Division clubs: single pairs 1893-95, a four-club mini-league 1896 (8 matches), a four-club mini-league 1897 and 1898 (8 matches each). Withdrawn at the April/May 1898 annual meeting in favour of automatic promotion and relegation (history-agm-1898-end-of-test-matches). The page does not label home and away: CSV columns home_id/away_id follow the printed order. | C2-18a: played by the pyramid's test-match link (england-fl 1892-93..1897-98, TestMatches), never opened by the cup engine (`pyramidStage`): before this an 1888 career got an empty 'test matches 1888' edition and a second FA Cup of 51 clubs in 1889-90."
+  },
+  {
+    "id": "argentine-primera-b",
+    "name": "Argentine Primera B",
+    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ],
+    "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "serie-a",
+    "name": "Serie A",
+    "longName": "Serie A (Italian top flight)",
+    "type": "LEAGUE",
+    "country": "italy",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A",
+      "https://www.rsssf.org/tablesi/ital66.html"
+    ],
+    "notes": "RP-19a: Italy's top flight, level 1; 1965-66 has 18 clubs, 34 games each, 2 points a win, three relegated (Sampdoria, Catania, Varese)."
+  },
+  {
+    "id": "serie-b",
+    "name": "Serie B",
+    "longName": "Serie B (Italian second tier)",
+    "type": "LEAGUE",
+    "country": "italy",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_B"
+    ],
+    "notes": "RP-19a: Italy's second tier, level 2; 1965-66 has 20 clubs, 38 games each, 2 points a win; Venezia, Lecco and Mantova promoted, Pro Patria, Monza and Trani relegated to Serie C (as printed)."
+  },
+  {
+    "id": "la-liga",
+    "name": "La Liga",
+    "longName": "Primera División (Spanish top flight)",
+    "type": "LEAGUE",
+    "country": "spain",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_La_Liga"
+    ],
+    "notes": "RP-19a: Spain's top flight, level 1; 1965-66 has 16 clubs, 30 games each, 2 points a win; Mallorca and Real Betis relegated, Málaga and Sabadell in a relegation play-off (as printed)."
+  },
+  {
+    "id": "segunda-division",
+    "name": "Segunda División",
+    "longName": "Segunda División (Spanish second tier)",
+    "type": "LEAGUE",
+    "country": "spain",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n"
+    ],
+    "notes": "RP-19a: Spain's second tier, level 2; 1965-66 has two groups of 16 (the page names them North and South), 30 games each, 2 points a win; group winners Deportivo La Coruña and Hércules promoted, plus the play-off winner Granada (as printed)."
+  },
+  {
+    "id": "french-league",
+    "name": "French Division 1",
+    "longName": "Championnat de France de football, Division 1",
+    "type": "LEAGUE",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1"
+    ],
+    "notes": "RP-19b: the French first tier in 1965-66: 20 clubs, 38 games each (home and away), 2 points a win, ranked on points then goal difference then goals scored; the 17th and 18th (Nimes, Lille) went to relegation play-offs against the Division 2 clubs Bastia and Limoges, the bottom two (Cannes, Red Star) were relegated."
+  },
+  {
+    "id": "french-league-second",
+    "name": "French Division 2",
+    "longName": "Championnat de France de football, Division 2",
+    "type": "LEAGUE",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_2",
+      "https://fr.wikipedia.org/wiki/Championnat_de_France_de_football_D2_1965-1966"
+    ],
+    "notes": "RP-19b: the French second tier in 1965-66: one table of 19 clubs, 36 games each, 2 points a win; Reims and Marseille promoted (en Wikipedia marks Reims only, fr Wikipedia text names both); Forbach and Marignane returned to amateur status, RC Paris merged with UA Sedan-Torcy (fr Wikipedia text)."
+  },
+  {
+    "id": "eredivisie",
+    "name": "Eredivisie",
+    "longName": "Eredivisie (Dutch top flight)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eredivisie"
+    ],
+    "notes": "RP-19c: Netherlands' top flight, level 1; 1965-66 has 16 clubs, 30 games each, 2 points a win; Heracles last and relegated (as printed)."
+  },
+  {
+    "id": "eerste-divisie",
+    "name": "Eerste Divisie",
+    "longName": "Eerste Divisie (Dutch second tier)",
+    "type": "LEAGUE",
+    "country": "netherlands",
+    "level": 2,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Eerste_Divisie"
+    ],
+    "notes": "RP-19c: Netherlands' second tier, level 2; 1965-66 has 15 clubs, 28 games each, 2 points a win; Sittardia promoted, VVV-Venlo relegated to the Tweede Divisie (as printed)."
+  },
+  {
+    "id": "primeira-divisao",
+    "name": "Primeira Divisão",
+    "longName": "Primeira Divisão (Portuguese top flight)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Primeira_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's top flight, level 1; 1965-66 has 14 clubs, 26 games each, 2 points a win; Sporting champions; Lusitano de Évora and Barreirense relegated (as printed)."
+  },
+  {
+    "id": "segunda-divisao-portugal",
+    "name": "Segunda Divisão",
+    "longName": "II Divisão (Portuguese second tier)",
+    "type": "LEAGUE",
+    "country": "portugal",
+    "level": 2,
+    "sources": [
+      "https://www.national-football-teams.com/leagues/148/1965/Portugal.html",
+      "https://pt.wikipedia.org/wiki/Campeonato_Portugu%C3%AAs_de_Futebol_-_II_Divis%C3%A3o"
+    ],
+    "notes": "RP-19c: Portugal's second tier, level 2; 1965-66 first phase in two zones (Norte, Sul) of 14 clubs, then a final phase; Sanjoanense champions beat Atlético CP 0-0 and 2-1 in the final (as printed). Participants only: no tables read."
+  },
+  {
+    "id": "uruguayan-segunda-division",
+    "name": "Uruguayan Segunda Division",
+    "longName": "Segunda Division (Primera B), second tier of the Uruguayan football league",
+    "type": "LEAGUE",
+    "country": "uruguay",
+    "level": 2,
+    "sources": [
+      "https://www.rsssf.org/tablesu/uru65.html",
+      "https://www.rsssf.org/tablesu/uru2-66.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Uruguay"
+    ],
+    "notes": "POOL-LATAM: second tier of Uruguayan football 1965-66, ten clubs, double round robin of 18 matches. RSSSF headings: 'Second Level (Primera B)'; es Wikipedia calls it Segunda Division (no es season articles exist for 1965/1966). Files league_table_<YYYY>_uruguay-b.csv (pack_ready.py LATAM_LEAGUES line: \"uruguayan-segunda-division\": \"_uruguay-b\"). Bottom club relegated on promedio (average of two years)."
+  },
+  {
+    "id": "chilean-segunda-division",
+    "name": "Chilean Segunda Division",
+    "longName": "Segunda Division (Ascenso), second tier of the professional Chilean league",
+    "type": "LEAGUE",
+    "country": "chile",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1965",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_de_Chile_1966"
+    ],
+    "notes": "POOL-LATAM: second tier of Chilean football 1965-66 (13 clubs in 1965, 16 in 1966, 2 points a win), es Wikipedia citing RSSSF. Files league_table_<YYYY>_chile-b.csv (pack_ready.py LATAM_LEAGUES line: \"chilean-segunda-division\": \"_chile-b\"). The top flight in these years is chilean-primera-division."
+  },
+  {
+    "id": "peruvian-segunda-division",
+    "name": "Peruvian Segunda Division",
+    "longName": "Segunda Division (Segunda Profesional), second tier of Peruvian football",
+    "type": "LEAGUE",
+    "country": "peru",
+    "level": 2,
+    "sources": [
+      "https://www.rsssf.org/tablesp/peru2hist.html",
+      "https://es.wikipedia.org/wiki/Segunda_Divisi%C3%B3n_Peruana_1966"
+    ],
+    "notes": "POOL-LATAM: second tier 1965-66, ten clubs, 18 matches each, 2 points a win (the printed points reproduce 2-1-0). RSSSF prints played, won, drawn, lost and points only: goals are not printed, the csv leaves gf/ga empty. Winner promoted to the Campeonato Descentralizado, last relegated to its league (Callao 1965, Lima 1966). Files league_table_<YYYY>_peru-b.csv (pack_ready.py LATAM_LEAGUES line: \"peruvian-segunda-division\": \"_peru-b\"; note POINTS in pack_ready.py gives the Peruvian Primera 3-2-1, this league is 2-1-0)."
+  },
+  {
+    "id": "argentine-primera-c",
+    "name": "Argentine Primera C",
+    "longName": "Primera C, the third division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 3,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: third tier of Argentine football in 1965-66 (Primera B is argentine-primera-b). Files league_table_<YYYY>_argentina-c.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-primera-d",
+    "name": "Argentine Primera D (Primera Aficionados)",
+    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 4,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: fourth tier in 1965-66 (a fifth tier only from 1986, per es Wikipedia 'Primera D (Argentina)'); amateur. Files league_table_<YYYY>_argentina-d.csv hold only the final-stage Torneo Octogonal table (no first-stage table is printed for 1965; the 1966 Zona Sur / Zona Norte tables are in RESEARCH_RP_11.md; pack_ready.py LATAM_LEAGUES has no mapping yet). C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "coppa-italia",
+    "name": "Coppa Italia",
+    "longName": "Coppa Italia",
+    "type": "CUP",
+    "country": "italy",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coppa_Italia",
+      "https://it.wikipedia.org/wiki/Coppa_Italia"
+    ],
+    "notes": "RP-22a: Italian knockout cup; in 1965-66 single matches (extra time, then drawing of lots in the early rounds), Serie A clubs from the first round except Milan, Torino, Internazionale and Juventus who enter at the quarter-finals."
+  },
+  {
+    "id": "copa-del-generalisimo",
+    "name": "Copa del Generalisimo",
+    "longName": "Copa del Generalisimo (Spanish cup)",
+    "type": "CUP",
+    "country": "spain",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_Copa_del_Generalísimo",
+      "https://en.wikipedia.org/wiki/Copa_del_Rey"
+    ],
+    "notes": "RP-22a: Spanish knockout cup, named Copa del Generalisimo 1940-76 (Copa del Rey since). In 1966: first round of Segunda Division clubs, Primera Division clubs from the round of 32; two legs per tie, a tiebreaker match when level, single-match final."
+  },
+  {
+    "id": "coupe-de-france",
+    "name": "Coupe de France",
+    "longName": "Coupe de France",
+    "type": "CUP",
+    "country": "france",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France",
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966",
+      "https://en.wikipedia.org/wiki/Coupe_de_France"
+    ],
+    "notes": "RP-22a: French knockout cup; in 1965-66 single matches with replays (and second replays), Division 1 clubs from the round of 64 (trente-deuxiemes de finale), single-match semi-finals and final."
+  },
+  {
+    "id": "cup-winners-cup",
+    "name": "Cup Winners' Cup",
+    "longName": "European Cup Winners' Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Cup_Winners%27_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_European_Cup_Winners%27_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: two-legged ties from the first round, away goals used (Honvéd over Dukla Prague 4-4, second round), final a single match at Hampden Park, Glasgow, after extra time. West Ham United (holders) had no first-round tie: Wikipedia prints a walkover v Czarni Żagań (Poland), RSSSF a bye. No play-off or coin toss printed this season."
+  },
+  {
+    "id": "fairs-cup",
+    "name": "Fairs Cup",
+    "longName": "Inter-Cities Fairs Cup",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Inter-Cities_Fairs_Cup",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Inter-Cities_Fairs_Cup",
+      "https://www.rsssf.org/ec/ec196566.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965-66 edition: 64 clubs (16 played a first round, 16 had byes), two-legged ties; a level aggregate went to a single play-off (a replay in the semi-finals) and, if still level after extra time, a coin toss (Milan v Strasbourg, Barcelona v Hannover, Chelsea v Milan); final over two legs in September 1966. Entry by city, one club per city, not by league place."
+  },
+  {
+    "id": "copa-libertadores",
+    "name": "Copa Libertadores",
+    "longName": "Copa Libertadores de América",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Libertadores",
+      "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+      "https://www.rsssf.org/sacups/copa65.html"
+    ],
+    "notes": "RP-26a: continental, no country (docs/design/CONTINENTAL_CUPS.md). 1965 edition: nine clubs in three first-round groups of three (home and away), holders Independiente had a bye to the semi-finals, which were two groups of two clubs (two legs, and a play-off when the clubs were level); final over two legs and a neutral-ground play-off. Colombia sent no club."
+  },
+  {
+    "id": "bundesliga",
+    "name": "Bundesliga",
+    "longName": "Fußball-Bundesliga (West German top flight)",
+    "type": "LEAGUE",
+    "country": "germany",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Bundesliga",
+      "https://www.rsssf.org/tablesd/duit66.html"
+    ],
+    "notes": "RP-19d: West Germany's top flight, level 1; 1965-66 has 18 clubs (enlarged from 16), 34 games each, 2 points a win; Borussia Neunkirchen and Tasmania Berlin relegated (as printed)."
+  },
+  {
+    "id": "world-cup-1966",
+    "name": "1966 FIFA World Cup",
+    "longName": "1966 FIFA World Cup finals, England, 11-30 July 1966",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage"
+    ],
+    "notes": "RP-29a (NATIONAL_SIDES 4.1): 16 finalists, four groups of four (Group 1 England, Uruguay, Mexico, France; Group 2 West Germany, Argentina, Spain, Switzerland; Group 3 Portugal, Hungary, Brazil, Bulgaria; Group 4 Soviet Union, North Korea, Italy, Chile), then quarter-finals, semi-finals, third place, final; 32 matches, results in internationals_1965-66.json. National-side competition: no club participants (participants stay empty until NAT-01 gives sides an id)."
+  },
+  {
+    "id": "british-home-championship-1965-66",
+    "name": "British Home Championship 1965-66",
+    "longName": "British Home Championship, October 1965 to April 1966",
+    "type": "LEAGUE",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_British_Home_Championship"
+    ],
+    "notes": "RP-29a: round robin of England, Scotland, Wales, Northern Ireland (Wikipedia prints 'Ireland'); six matches, results in internationals_1965-66.json. The final table is printed on the page without a source ('citation needed'): England 5 points, Northern Ireland 4, Scotland 2, Wales 1 (2 points a win), computed from the six printed results, not from a source table."
+  },
+  {
+    "id": "world-cup-1966-qualifying",
+    "name": "1966 FIFA World Cup qualification",
+    "longName": "1966 FIFA World Cup qualification (matches of 1 Aug 1965 to 31 Jul 1966 only)",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_(UEFA)"
+    ],
+    "notes": "RP-29a: only the qualifiers of Argentina, Scotland, Italy, Spain, France, West Germany, Netherlands and Portugal that fall in the window; the group stage ran from 1964, so earlier matches are not here."
+  },
+  {
+    "id": "international-friendly",
+    "name": "International friendlies",
+    "longName": "Full international friendlies",
+    "type": "CUP",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "RP-29a: a bucket for friendly internationals so records can name a competition; not a real competition."
+  },
+  {
+    "id": "liga-rosarina-de-futbol",
+    "name": "Liga Rosarina de Fútbol",
+    "longName": "Liga Rosarina de Fútbol (Rosario)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Rosarina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Rosario; founded 1905 as printed; AFA affiliation not printed. The page prints no champions after 1930 and no affiliation status for the Liga itself (only that the Federación Rosarina de Football joined the Federación Argentina de Football in 1913)."
+  },
+  {
+    "id": "liga-cordobesa-de-futbol",
+    "name": "Liga Cordobesa de Fútbol",
+    "longName": "Liga Cordobesa de Fútbol (Córdoba)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Córdoba; founded 1913 as printed; affiliation as printed: organised by the AFA; its championship sits below the fourth category for clubs \"indirectamente afiliados a la AFA\". City not printed as a founding city (clubs of the city of Córdoba and nearby places). The champions table has no column headers in the text read; the Palmarés section lists Racing 1965 and Instituto 1966."
+  },
+  {
+    "id": "federacion-tucumana-de-futbol",
+    "name": "Federación Tucumana de Fútbol (Liga Tucumana de Fútbol from 1977)",
+    "longName": "Federación Tucumana de Fútbol (Liga Tucumana de Fútbol from 1977) (San Miguel de Tucumán)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city San Miguel de Tucumán; founded 1977 as printed; affiliation as printed: infobox Afiliación: Asociación del Fútbol Argentino. The page's founding date (5 Feb 1977) is the Liga's; the 1919-1976 champions are printed as 'Campeones Federación Tucumana'. 1966 disagrees on the same page: yearly list 'San Martín de Tucumán', palmarés table 'Desierto' (no tournament, lack of dates); left blank."
+  },
+  {
+    "id": "liga-mendocina-de-futbol",
+    "name": "Liga Mendocina de Fútbol",
+    "longName": "Liga Mendocina de Fútbol (Mendoza)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Mendoza; founded 1921 as printed; AFA affiliation not printed. City not printed as headquarters (localities near the city of Mendoza). AFA status not printed. Champions are the División A table."
+  },
+  {
+    "id": "liga-santafesina-de-futbol",
+    "name": "Liga Santafesina de Fútbol",
+    "longName": "Liga Santafesina de Fútbol (Santa Fe)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Santa Fe; founded 1931 as printed; affiliation as printed: printed: one of few interior leagues with clubs directly affiliated to the AFA (Unión 1940, Colón 1948). Both years print 'Unión (Reserva)' under Oficial (1965 number XXXV, 19th; 1966 XXXVI, 20th). That it is Unión's reserve side is not stated by the page; kept as printed, no club id."
+  },
+  {
+    "id": "liga-paranaense-de-futbol",
+    "name": "Liga Paranaense de Fútbol",
+    "longName": "Liga Paranaense de Fútbol (Paraná)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Paranaense_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Paraná; founded 1942 as printed; AFA affiliation not printed. AFA status not printed (the page says only Patronato had representation in AFA tournaments)."
+  },
+  {
+    "id": "liga-marplatense-de-futbol",
+    "name": "Liga Marplatense de Fútbol",
+    "longName": "Liga Marplatense de Fútbol (Mar del Plata)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Mar del Plata; founded 1913 as printed; AFA affiliation not printed. AFA not mentioned on the page."
+  },
+  {
+    "id": "liga-del-sur-bahia-blanca",
+    "name": "Liga del Sur (Bahía Blanca)",
+    "longName": "Liga del Sur (Bahía Blanca) (Bahía Blanca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "notes": "RP-12: regional (interior) league, city Bahía Blanca; founded 1908 as printed; AFA affiliation not printed. AFA status not printed (AFA mentioned only in a 1941 decision about regional play). Bahía Blanca is the 'Liga Bahiense' of the brief; the page title is Liga del Sur."
+  },
+  {
+    "id": "liga-saltena-de-futbol",
+    "name": "Liga Salteña de Fútbol",
+    "longName": "Liga Salteña de Fútbol (Salta)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Salta; founded 1921 as printed; affiliation as printed: infobox confederation AFA; lead: fifth category level for clubs \"indirectamente afiliados a la AFA\". Page prints 'Central Norte (15)' for 1965 and '(16)' for 1966."
+  },
+  {
+    "id": "liga-santiaguena-de-futbol",
+    "name": "Liga Santiagueña de Fútbol",
+    "longName": "Liga Santiagueña de Fútbol (Santiago del Estero)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santiague%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "RP-12: regional (interior) league, city Santiago del Estero; founding year not given; affiliation as printed: history: in 1917 the league 'se afilió a la Asociación Argentina de Football'. Founding year disagrees on the page: infobox 1931, history 'organized in 1915'; left blank. Two 1966 Torneo Anual champions printed."
+  },
+  {
+    "id": "belgian-first-division",
+    "name": "Belgian First Division",
+    "longName": "Belgian First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "belgium",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Belgian_First_Division"
+    ],
+    "notes": "RP-24a: 1965-66 Belgian First Division: 16 clubs, final table only (league_table_1965-66_belgium.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "austrian-nationalliga",
+    "name": "Austrian Nationalliga",
+    "longName": "Austrian Nationalliga (top flight)",
+    "type": "LEAGUE",
+    "country": "austria",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Austrian_football_championship"
+    ],
+    "notes": "RP-24a: 1965-66 Austrian Nationalliga: 14 clubs, final table only (league_table_1965-66_austria.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "swiss-nationalliga-a",
+    "name": "Nationalliga A",
+    "longName": "Swiss Nationalliga A (top flight)",
+    "type": "LEAGUE",
+    "country": "switzerland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Nationalliga_A"
+    ],
+    "notes": "RP-24a: 1965-66 Nationalliga A: 14 clubs, final table only (league_table_1965-66_switzerland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "swedish-allsvenskan",
+    "name": "Allsvenskan",
+    "longName": "Allsvenskan (Swedish top flight)",
+    "type": "LEAGUE",
+    "country": "sweden",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Allsvenskan"
+    ],
+    "notes": "RP-24a: 1965 Allsvenskan: 12 clubs, final table only (league_table_1965_sweden.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "norwegian-first-division",
+    "name": "Norwegian First Division",
+    "longName": "Norwegian First Division (Norway top flight)",
+    "type": "LEAGUE",
+    "country": "norway",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Norwegian_First_Division"
+    ],
+    "notes": "RP-24a: 1965 Norwegian First Division: 10 clubs, final table only (league_table_1965_norway.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "danish-first-division",
+    "name": "Danish 1st Division",
+    "longName": "Danish 1st Division (top flight)",
+    "type": "LEAGUE",
+    "country": "denmark",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Danish_1st_Division"
+    ],
+    "notes": "RP-24a: 1965 Danish 1st Division: 12 clubs, final table only (league_table_1965_denmark.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "finnish-mestaruussarja",
+    "name": "Mestaruussarja",
+    "longName": "Mestaruussarja (Finnish top flight)",
+    "type": "LEAGUE",
+    "country": "finland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Mestaruussarja"
+    ],
+    "notes": "RP-24a: 1965 Mestaruussarja: 12 clubs, final table only (league_table_1965_finland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "soviet-class-a",
+    "name": "Soviet Class A",
+    "longName": "Soviet Class A (Top League)",
+    "type": "LEAGUE",
+    "country": "soviet-union",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Soviet_Top_League"
+    ],
+    "notes": "RP-24a: 1965 Soviet Class A: 17 clubs, final table only (league_table_1965_soviet-union.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "polish-i-liga",
+    "name": "Polish I Liga",
+    "longName": "Polish I Liga (Ekstraklasa, top flight)",
+    "type": "LEAGUE",
+    "country": "poland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa"
+    ],
+    "notes": "RP-24a: 1965-66 Polish I Liga: 14 clubs, final table only (league_table_1965-66_poland.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "czechoslovak-first-league",
+    "name": "Czechoslovak First League",
+    "longName": "Czechoslovak First League (top flight)",
+    "type": "LEAGUE",
+    "country": "czechoslovakia",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Czechoslovak_First_League"
+    ],
+    "notes": "RP-24a: 1965-66 Czechoslovak First League: 14 clubs, final table only (league_table_1965-66_czechoslovakia.csv), no results; 2 points a win. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "hungarian-nb-i",
+    "name": "Hungarian NB I",
+    "longName": "Hungarian Nemzeti Bajnokság I (top flight)",
+    "type": "LEAGUE",
+    "country": "hungary",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "RP-24b: 1965 Hungarian NB I: 14 clubs, final table only (league_table_1965_hungary.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "romanian-divizia-a",
+    "name": "Romanian Divizia A",
+    "longName": "Romanian Divizia A (top flight)",
+    "type": "LEAGUE",
+    "country": "romania",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Divizia_A"
+    ],
+    "notes": "RP-24b: 1965-66 Romanian Divizia A: 14 clubs, final table only (league_table_1965-66_romania.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "bulgarian-a-group",
+    "name": "Bulgarian A Group",
+    "longName": "Bulgarian A Group (top flight)",
+    "type": "LEAGUE",
+    "country": "bulgaria",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_A_Group"
+    ],
+    "notes": "RP-24b: 1965-66 Bulgarian A Group: 16 clubs, final table only (league_table_1965-66_bulgaria.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "east-german-oberliga",
+    "name": "DDR-Oberliga",
+    "longName": "East German DDR-Oberliga (top flight)",
+    "type": "LEAGUE",
+    "country": "east-germany",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_DDR-Oberliga"
+    ],
+    "notes": "RP-24b: 1965-66 DDR-Oberliga: 14 clubs, final table only (league_table_1965-66_east-germany.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "yugoslav-prva-liga",
+    "name": "Yugoslav First League",
+    "longName": "Yugoslav First League (top flight)",
+    "type": "LEAGUE",
+    "country": "yugoslavia",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League"
+    ],
+    "notes": "RP-24b: 1965-66 Yugoslav First League: 16 clubs, final table only (league_table_1965-66_yugoslavia.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "greek-alpha-ethniki",
+    "name": "Greek Alpha Ethniki",
+    "longName": "Greek Alpha Ethniki (top flight)",
+    "type": "LEAGUE",
+    "country": "greece",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki"
+    ],
+    "notes": "RP-24b: 1965-66 Greek Alpha Ethniki: 16 clubs, final table only (league_table_1965-66_greece.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "turkish-first-league",
+    "name": "Turkish First League",
+    "longName": "Turkish 1. Lig (top flight)",
+    "type": "LEAGUE",
+    "country": "turkey",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_1.Lig"
+    ],
+    "notes": "RP-24b: 1965-66 Turkish First League: 16 clubs, final table only (league_table_1965-66_turkey.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "albanian-kategoria-e-pare",
+    "name": "Albanian Kategoria e Parë",
+    "longName": "Albanian Kategoria e Parë (top flight)",
+    "type": "LEAGUE",
+    "country": "albania",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Albanian_National_Championship"
+    ],
+    "notes": "RP-24b: 1965-66 Albanian Kategoria e Parë: 12 clubs, final table only (league_table_1965-66_albania.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "cypriot-first-division",
+    "name": "Cypriot First Division",
+    "longName": "Cypriot First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "cyprus",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Cypriot_First_Division"
+    ],
+    "notes": "RP-24b: 1965-66 Cypriot First Division: 11 clubs, final table only (league_table_1965-66_cyprus.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "maltese-premier-league",
+    "name": "Maltese Premier League",
+    "longName": "Maltese Premier League (top flight)",
+    "type": "LEAGUE",
+    "country": "malta",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Maltese_Premier_League"
+    ],
+    "notes": "RP-24b: 1965-66 Maltese Premier League: 6 clubs, final table only (league_table_1965-66_malta.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "luxembourg-nationaldivision",
+    "name": "Luxembourg National Division",
+    "longName": "Luxembourg National Division (top flight)",
+    "type": "LEAGUE",
+    "country": "luxembourg",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Luxembourg_National_Division"
+    ],
+    "notes": "RP-24b: 1965-66 Luxembourg National Division: 12 clubs, final table only (league_table_1965-66_luxembourg.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "icelandic-first-division",
+    "name": "Icelandic First Division",
+    "longName": "Icelandic First Division (top flight)",
+    "type": "LEAGUE",
+    "country": "iceland",
+    "level": 1,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_%C3%9Arvalsdeild"
+    ],
+    "notes": "RP-24b: 1965 Icelandic First Division: 6 clubs, final table only (league_table_1965_iceland.csv), no results. T3 L1 data (club list + table)."
+  },
+  {
+    "id": "argentine-metropolitano",
+    "name": "Metropolitano",
+    "longName": "Campeonato Metropolitano of the Primera Division (Asociacion del Futbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-03-03T00:00:00",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg67.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1972_(Argentina)"
+    ],
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7: two competition ids a year from 1967): the first of the Primera's two tournaments each year. 1967: 22 clubs in two zones of 11, home and away inside the zone plus one interzonal match a round; the top two of each zone to semi-finals (first of one zone v second of the other) and a one-match final on a neutral ground (Estudiantes 3-0 Racing, El Gasometro, 6 August 1967); 3 March to 6 August. Relegation by the Reclasificatorio (afa-1967-reclasificatorio). The AI-only league (ForeignLeagues.editions) plays it as one table of the year's clubs, twice a week (zones and final placeholder, D30); the playable Argentine career (ER66-06b, ArgentineSplitYear) plays the zones (seeded snake from the year before's table: placeholder), the semi-finals and the neutral final (El Gasometro), dates of 1967 reused later (placeholder). ER66-06c: the interzonal match is played (RSSSF arg67 'Intergroup': one a round, each club home and away against one club of the other zone, counted in each club's zone table: 22 matches a club); its pairs follow the schedule (the two clubs resting), the real derby pairs are not modelled (placeholder). Openings per year as printed (1 March 1968, 21 February 1969, 20 March 1970, 5 March 1971, 25 February 1972). Relegation from 1967: the printed counts per year in the argentina-afa pyramid links (Reclasificatorio not played). 1970-72 were one table (es Wikipedia): the game keeps the zones (placeholder).",
+    "table": [
+      {
+        "from": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win, 1 a draw (era); the zone tables' tie-break is not printed (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "kind": "groups",
+        "rounds": "G",
+        "groups": 2,
+        "groupSize": 11,
+        "legs": 2,
+        "qualify": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "draw": "fixed",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Two zones of 11, home and away, plus one interzonal match each round; the top two of each zone go on."
+      },
+      {
+        "from": "1967",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 1,
+        "draw": "fixed",
+        "venue": "neutral",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Semi-finals first v second of the other zone; one-match final on a neutral ground (El Gasometro, 6 August 1967). Tie rule not printed."
+      }
+    ]
+  },
+  {
+    "id": "argentine-nacional",
+    "name": "Nacional",
+    "longName": "Campeonato Nacional of the Primera Division (Asociacion del Futbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-09-08T00:00:00",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): the second Primera tournament of the year from 1967. 1967: 16 clubs, 12 directly affiliated clubs qualified through the 1967 Metropolitano and 4 from the interior through the Torneo Regional (the first interior clubs the AFA let in); one round, all against all; 8 September to 17 December 1967; champions Independiente (26 points, Estudiantes 24). The AI-only league plays it with the Metropolitano's top 16; the playable career (ER66-06b) with the first six of each zone plus the next four (the interior clubs are not in the game yet: placeholder, D30). ER66-06c: the playable career's Nacional takes the interior clubs each year's page prints (ArgentineSplitYear.INTERIOR: 1967 Central Cordoba (SdE), Chaco For Ever, San Lorenzo (MdP), San Martin (Mendoza); 1968 Belgrano, Huracan (Ingeniero White), Independiente Rivadavia, San Martin (Tucuman); 1969 13 + 5; 1970-72 the four plazas fijas), in the season-1965 world with generated squads and grounds. Openings per year as printed (6 Sep 1968, 5 Sep 1969, 4 Sep 1970, 8 Oct 1971, 13 Oct 1972). The 1970-72 zones, knock-out and larger fields are not modelled (placeholder).",
+    "table": [
+      {
+        "from": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win (Independiente 26, Estudiantes 24 in 15 matches); the tie-break is not printed (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "kind": "table",
+        "legs": 1,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "One round robin of 16: 12 from the Metropolitano, 4 from the Torneo Regional."
+      }
+    ]
+  },
+  {
+    "id": "copa-argentina",
+    "name": "Copa Argentina",
+    "longName": "Copa Argentina (Asociacion del Futbol Argentino)",
+    "type": "CUP",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "openFrom": 1969,
+    "suspendedFrom": 1971,
+    "suspendedUntil": 2010,
+    "suspendedSources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina (no edition after 1970 until the 2011-12 one: the 1970 final was never finished and no new edition is printed for 1971 or 1972)",
+      "https://www.goal.com/es-ar/noticias/todos-los-campeones-de-copas-nacionales-de-la-historia-del/1tva5l3pk4kpn1vkc40ebconvc"
+    ],
+    "abandoned": [
+      {
+        "season": 1970,
+        "after": "final-first-leg",
+        "note": "San Lorenzo 2-2 Velez Sarsfield in the first leg; the return leg was never played (no date agreed, postponed several times), so the edition has no champion.",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1970",
+          "https://es.wikipedia.org/wiki/Copa_Argentina"
+        ],
+        "confidence": "unverified"
+      }
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19 (D85): the AFA's national cup of 1969 and 1970 only. None was played in 1965-68 (openFrom 1969; es Copa_Argentina, es Copa_Argentina_1969 and the goal.com list print none) nor in 1971-72 (suspendedFrom 1971; the 1970 final's return leg, scheduled for March 1971, was never played). 1969: 32 clubs, two-legged knock-out, Primera Division clubs except the three in the Copa Libertadores (qualification.json excludeIfIn), Almagro (Primera B 1968 champion) and twelve invited interior clubs; Boca Juniors beat Atlanta 3-2 on aggregate at El Gasometro (23 and 27 July). 1970: 32 clubs, Primera clubs less the Libertadores three, Ferro Carril Oeste (Primera B) and thirteen invited provincial clubs; the final San Lorenzo v Velez Sarsfield stopped after the first leg (2-2): abandoned, no champion (`abandoned`). The draw is played in the game, never the real bracket (D17). Round dates and the 1970 timetable (the real 1970 edition ran into March 1971) are placeholders (D30).",
+    "ties": [
+      {
+        "from": "1969",
+        "legs": 2,
+        "tie": [
+          "AGGREGATE",
+          "REPLAY:NEUTRAL*"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+        ],
+        "confidence": "placeholder",
+        "notes": "Every round two legs on aggregate (es Copa_Argentina_1969: 'partido y revancha'); the rule for a level aggregate is not printed: a replay on a neutral ground (placeholder, D30)."
+      }
+    ],
+    "structure": [
+      {
+        "from": "1969",
+        "stages": [
+          {
+            "rounds": "1-F",
+            "draw": "open",
+            "notes": "draw rule not printed: open draw placeholder"
+          }
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+          "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+        ],
+        "confidence": "placeholder",
+        "notes": "Who plays is the qualification record (closed); 32 clubs, five rounds (dieciseisavos, octavos, cuartos, semifinales, final)."
+      }
+    ]
+  },
+  {
+    "id": "liga-cordobesa-primera",
+    "name": "Liga Cordobesa",
+    "longName": "First division of the Liga Cordobesa de Fútbol (Córdoba)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-cordobesa-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Córdoba, a regional league of its own pyramid argentina-liga-cordobesa. Champions 1965: Club Atlético Racing (3 reads); 1966: Instituto Atlético Central Córdoba (3 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "federacion-tucumana-primera",
+    "name": "Federación Tucumana",
+    "longName": "First division of the Federación Tucumana de Fútbol (Tucumán)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "federacion-tucumana-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Tucumán, a regional league of its own pyramid argentina-federacion-tucumana. Champions 1965: Sportivo Guzmán (3 reads); 1966: San Martín de Tucumán in the champions list, 'Desierto' (no title played) in the palmarés: the page differs, both kept. Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-mendocina-primera",
+    "name": "Liga Mendocina",
+    "longName": "First division of the Liga Mendocina de Fútbol (Mendoza)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-mendocina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Mendocina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Mendoza, a regional league of its own pyramid argentina-liga-mendocina. Champions 1965: Independiente Rivadavia (3 reads); 1966: San Martín (3 reads). No edition (ARG67-07): every club sourced as a member (Independiente Rivadavia, San Martin, Gimnasia y Esgrima, Godoy Cruz) has a squad in the world (ARG67-19 gave Godoy Cruz one), so a list of them would play as a full four-club league; the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "liga-del-sur-primera",
+    "name": "Liga del Sur",
+    "longName": "First division of the Liga del Sur (Bahía Blanca)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-del-sur",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Bahía Blanca, a regional league of its own pyramid argentina-liga-del-sur. Champions 1965: Olimpo (2 reads); 1966: Olimpo (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-santafesina-primera",
+    "name": "Liga Santafesina",
+    "longName": "First division of the Liga Santafesina de Fútbol (Santa Fe)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-santafesina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Santafesina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Santa Fe, a regional league of its own pyramid argentina-liga-santafesina. Champions 1965: Unión (Reserva), title no. 19: the reserve side of the AFA club Unión (2 reads); 1966: Unión (Reserva), title no. 20 (2 reads). No edition: no non-AFA club of the league is sourced; its sourced champions stand here, and the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "asociacion-rosarina-primera",
+    "name": "Asociación Rosarina",
+    "longName": "First division of the Asociación Rosarina de Fútbol (Rosario)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "asociacion-rosarina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Rosarina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Rosario, a regional league of its own pyramid argentina-asociacion-rosarina. Champions 1965: Newell's Old Boys, title no. 10 (an AFA club playing the ARF with amateur sides); 1966: Newell's Old Boys, title no. 11. No edition: the sourced champions are AFA clubs (Newell's, Central) and Central Córdoba (an AFA Primera B club); its sourced champions stand here, and the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "liga-marplatense-primera",
+    "name": "Liga Marplatense",
+    "longName": "First division of the Liga Marplatense de Fútbol (Mar del Plata)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-marplatense-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Marplatense_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Mar del Plata, a regional league of its own pyramid argentina-liga-marplatense. Champions 1965: San Lorenzo (2 reads); 1966: San Lorenzo (2 reads). No edition: the only sourced clubs (San Lorenzo, Kimberley) already have squads: a list of two would play as a full league; its sourced champions stand here, and the league is a names-only shell until a club list is sourced."
+  },
+  {
+    "id": "liga-saltena-primera",
+    "name": "Liga Salteña",
+    "longName": "First division of the Liga Salteña de Fútbol (Salta)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-saltena-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Salta, a regional league of its own pyramid argentina-liga-saltena. Champions 1965: Central Norte, title no. 15 (2 reads); 1966: Central Norte, title no. 16 (2 reads). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  },
+  {
+    "id": "liga-sanjuanina-primera",
+    "name": "Liga Sanjuanina",
+    "longName": "First division of the Liga Sanjuanina de Fútbol (San Juan)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 1,
+    "authority": "liga-sanjuanina-de-futbol",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+    ],
+    "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of San Juan, a regional league of its own pyramid argentina-liga-sanjuanina. Champions 1965: Peñarol (2 reads); 1966: Desamparados (2 reads; the page also prints Independiente). Names only (ARG67-04): no source prints a first-division club list of 1965 or 1966 for this league (RP-ARG65REG2: none found on any es Wikipedia league page or RSSSF), so the clubs below are those sourced as members of the league in 1963-72, never a full list."
+  }
+]

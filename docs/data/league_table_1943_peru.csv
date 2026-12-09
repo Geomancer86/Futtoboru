@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1943,1,deportivo-municipal-lima,14,9,4,1,39,15,22,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,2,alianza-lima,14,7,3,4,30,19,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,3,sport-boys,14,7,3,4,28,21,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,4,sporting-tabaco-lima,14,7,2,5,26,24,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,5,atletico-chalaco,14,4,4,6,23,24,12,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,6,universitario-de-deportes,14,5,2,7,27,32,12,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,7,sucre-fbc-lima,14,2,7,5,22,25,11,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943
+1943,8,centro-iqueno-lima,14,2,1,11,14,49,5,"promotion playoff (Centro Iqueno won both legs v Telmo Carbajo, 1944)",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1943

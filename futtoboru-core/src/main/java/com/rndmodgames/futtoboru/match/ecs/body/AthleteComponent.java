@@ -12,19 +12,19 @@ import com.rndmodgames.futtoboru.match.ecs.StateHash;
  */
 public final class AthleteComponent implements Component, HashedComponent {
 
-    public final Position position;
+    public Position position;
     /** Fresh top speed on firm turf in reference boots, m/s. */
-    public final double topSpeed;
+    public double topSpeed;
     /** Acceleration from standstill, m/s^2; braking is {@link #decel}. */
-    public final double accel, decel;
+    public double accel, decel;
     /** Turn rate standing and at top speed, rad/s; in between it falls with (v/top)^2. */
-    public final double turnStanding, turnAtTop;
+    public double turnStanding, turnAtTop;
     /** 0..1 from the ratings: charges given (strength) and taken (balance = strength + dexterity). */
-    public final double strength01, balance01;
+    public double strength01, balance01;
     /** Short-term capacity (stamina rating) and recovery (endurance rating), ~0.7..1.3. */
-    public final double capacity, recovery;
-    /** Injury multiplier from age and condition, 1 = average. */
-    public final double fragility;
+    public double capacity, recovery;
+    /** Injury multiplier from age, condition and fatigue (ENG-SIDE knock factor), 1 = average. */
+    public double fragility;
 
     /** Short-term stamina 0..1: sprints use it, walking refills it. */
     public double stamina = 1;
@@ -32,6 +32,11 @@ public final class AthleteComponent implements Component, HashedComponent {
     public double reserve = 1;
     /** In goal: may handle ({@link #isKeeper()}). */
     private boolean keeper;
+    /**
+     * TAC-03: factor on the match reserve's drain from his side's tactic (effort, hustling, closing down); 1 for the
+     * default tactic. Set by the AI from the tactic in force, which is hashed on the side's tactics.
+     */
+    public double drainScale = 1;
 
     private AthleteComponent(Position position, double topSpeed, double accel, double decel, double turnStanding,
             double turnAtTop, double strength01, double balance01, double capacity, double recovery,
@@ -59,10 +64,43 @@ public final class AthleteComponent implements Component, HashedComponent {
         double accel = lerp(p.accelMin, p.accelMax, acc);
         double fragility = (1 + Math.max(0, in.age() - p.fragilityAgeFrom) * p.fragilityPerYear)
                 * (1 + (p.fragilityAtZeroCondition - 1) * (1 - in.condition()));
-        return new AthleteComponent(in.position(), lerp(p.topSpeedMin, p.topSpeedMax, speed), accel,
+        if (in.knock() != 1.0) {
+            fragility *= in.knock(); // ENG-SIDE: TR-3a, a tired man is hurt a little more often (1: as before)
+        }
+        AthleteComponent a = new AthleteComponent(in.position(), lerp(p.topSpeedMin, p.topSpeedMax, speed), accel,
                 accel * p.decelOverAccel, lerp(p.turnStandingMin, p.turnStandingMax, agility),
                 lerp(p.turnAtTopMin, p.turnAtTopMax, agility), strength, 0.5 * strength + 0.5 * agility,
                 0.7 + 0.6 * unit(in.stamina(), p), 0.7 + 0.6 * unit(in.endurance(), p), fragility);
+        a.reserve = startReserve(in.condition(), p);
+        return a;
+    }
+
+    /**
+     * SUB-05b (D73): this slot's man is replaced by a substitute ({@code fresh}, mapped from his inputs): every limit,
+     * his stamina and reserve and whether he keeps goal are taken in place, so every system's cached reference to this
+     * component sees the new man. The tactic's drain factor stays (it belongs to the side).
+     */
+    public void takeOver(AthleteComponent fresh) {
+        position = fresh.position;
+        topSpeed = fresh.topSpeed;
+        accel = fresh.accel;
+        decel = fresh.decel;
+        turnStanding = fresh.turnStanding;
+        turnAtTop = fresh.turnAtTop;
+        strength01 = fresh.strength01;
+        balance01 = fresh.balance01;
+        capacity = fresh.capacity;
+        recovery = fresh.recovery;
+        fragility = fresh.fragility;
+        stamina = fresh.stamina;
+        reserve = fresh.reserve;
+        keeper = fresh.keeper;
+    }
+
+    /** B-14: the match reserve at kick-off from his condition (full at or above the fit level). */
+    public static double startReserve(double condition, BodyParams p) {
+        double shortfall = Math.max(0, p.conditionFitLevel - condition) / p.conditionFitLevel;
+        return 1 - p.conditionReserveLoss * shortfall;
     }
 
     /**
@@ -72,6 +110,16 @@ public final class AthleteComponent implements Component, HashedComponent {
      */
     public boolean isKeeper() {
         return keeper;
+    }
+
+    /**
+     * B-01: agility 0..1 (the {@code dexterity} rating) read back from the standing turn rate it set, so no new state:
+     * the keeper's dive launch speed.
+     */
+    public double agility01(BodyParams p) {
+        double span = p.turnStandingMax - p.turnStandingMin;
+        double u = span > 0 ? (turnStanding - p.turnStandingMin) / span : 0.5;
+        return u < 0 ? 0 : (u > 1 ? 1 : u);
     }
 
     /** Puts this player in goal (or takes him out of it). */

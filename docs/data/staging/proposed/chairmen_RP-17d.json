@@ -1,0 +1,61 @@
+{
+  "_comment": "RP-17d: chairmen covering 1965-66 printed on fetched Wikipedia biographies.",
+  "rows": [
+    {
+      "club": "chelsea",
+      "season": "1965",
+      "role": "chairman",
+      "person": "joe-mears-1905",
+      "name": "Joe Mears",
+      "from": "1940",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Joe_Mears"
+      ],
+      "confidence": "single-source",
+      "note": "Quote: He became Chelsea chairman in 1940 following the death of Colonel Crisp. (chairmen list: J. Mears (1940-1966))"
+    },
+    {
+      "club": "royal-arsenal",
+      "season": "1965",
+      "role": "chairman",
+      "person": "denis-hill-wood-1906",
+      "name": "Denis Hill-Wood",
+      "from": "1962",
+      "to": "1982",
+      "source": [
+        "https://en.wikipedia.org/wiki/Denis_Hill-Wood"
+      ],
+      "confidence": "single-source",
+      "note": "Quote: was the chairman of Arsenal Football Club from 1962 until 1982."
+    },
+    {
+      "club": "newton-heath",
+      "season": "1965",
+      "role": "chairman",
+      "person": "louis-edwards-1914",
+      "name": "Louis Edwards",
+      "from": "1965-06",
+      "to": "1980-02",
+      "source": [
+        "https://en.wikipedia.org/wiki/Louis_Edwards_(businessman)"
+      ],
+      "confidence": "single-source",
+      "note": "Quote: who was most notable for being chairman of Manchester United from June 1965 until his death in February 1980"
+    },
+    {
+      "club": "celtic",
+      "season": "1965",
+      "role": "chairman",
+      "person": "robert-kelly-1902",
+      "name": "Robert Kelly",
+      "from": "1947",
+      "to": "1971",
+      "source": [
+        "https://en.wikipedia.org/wiki/Robert_Kelly_(football_chairman)"
+      ],
+      "confidence": "single-source",
+      "note": "Quote: He later became chairman in 1947, a position he held until 1971."
+    }
+  ]
+}

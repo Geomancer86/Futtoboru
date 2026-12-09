@@ -1,0 +1,29 @@
+{
+  "club": {
+    "portsmouth": {
+      "hook": "A company formed in 1898 that built Fratton Park and was second in the Southern League in its first season.",
+      "history": [
+        "Portsmouth were formed on 5 April 1898 at 12 High Street, Old Portsmouth, as a football and athletic company under chairman John Brickwood. The company bought a market garden in Milton from the Goldsmith family; Fratton Park opened to the public on 15 August 1899.",
+        "Pompey won their first match, a friendly against Southampton on 6 September 1899, 2-0, and won their first Southern League game, against Reading, 2-0 three days later. They had been admitted straight into Division One.",
+        "In 1899-1900 they won 20 of 28 and finished second to Tottenham; in 1900-01 they finished third and won the Western League."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portsmouth_F.C.",
+        "https://en.wikipedia.org/wiki/Fratton_Park",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "queens-park-rangers": {
+      "hook": "A West London club that wandered between pitches before entering the Southern League in 1899.",
+      "history": [
+        "Queens Park Rangers trace their foundation to Christchurch Rangers in 1882 and a merger with St Jude's around 1886; the page is not consistent on which date counts. The name came from the Queen's Park area of north-west London.",
+        "The club turned professional in 1889 and played at Welford Fields, then at a series of sites including Barn Elms before settling at the Kensal Rise Athletic Ground in 1899.",
+        "They joined the Southern League that year, finished eighth of fifteen in 1899-1900, and in the same season won 1-0 at Wolverhampton Wanderers in the FA Cup."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Queens_Park_Rangers_F.C.",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    }
+  }
+}

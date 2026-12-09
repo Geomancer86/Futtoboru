@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1922-23,1,asturias-mexico-city,14,11,2,1,28,10,24,champions,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,2,germania-fv-mexico-city,14,11,1,2,29,12,23,,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,3,club-america-mexico-city,14,9,1,4,22,11,19,,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,4,real-club-espana-mexico-city,14,7,3,4,20,12,17,,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,5,luz-y-fuerza-mexico-city,14,3,3,8,11,23,9,,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,6,club-mexico-city-1910,14,1,6,7,10,18,8,,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,7,tranvias-mexico-city,14,3,1,10,9,22,7,,SRC:https://www.rsssf.org/tablesm/mex23.html
+1922-23,8,guerra-y-marina-mexico-city,14,2,1,11,6,27,5,,SRC:https://www.rsssf.org/tablesm/mex23.html

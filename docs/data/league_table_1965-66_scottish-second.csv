@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,ayr-united,36,22,9,5,78,37,53,champions; promoted,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,2,airdrieonians,36,22,6,8,107,56,50,promoted,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,3,queen-of-the-south,36,18,11,7,83,53,47,RSSSF prints gf 83 ga 53 (equals the 36 staged rows); Wikipedia prints gf 73 ga 46 (see table_exceptions_RP-06.json),SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,4,east-fife,36,20,4,12,72,55,44,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,5,raith-rovers,36,16,11,9,71,43,43,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,6,arbroath,36,15,13,8,72,52,43,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,7,albion-rovers,36,18,7,11,58,54,43,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,8,alloa-athletic,36,14,10,12,65,65,38,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,9,montrose,36,15,7,14,67,63,37,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,10,cowdenbeath,36,15,7,14,69,68,37,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,11,berwick-rangers,36,12,11,13,69,58,35,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,12,dumbarton,36,14,7,15,63,61,35,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,13,queens-park,36,13,7,16,62,65,33,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,14,third-lanark,36,12,8,16,55,65,32,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,15,stranraer-fc,36,9,10,17,64,83,28,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,16,brechin-city,36,10,7,19,52,92,27,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,17,east-stirlingshire,36,9,5,22,59,91,23,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,18,stenhousemuir,36,6,7,23,47,93,19,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two
+1965-66,19,forfar-athletic,36,7,3,26,61,120,17,,SRC:https://www.rsssf.org/tabless/scot66.html;https://en.wikipedia.org/wiki/1965%E2%80%9366_Scottish_Division_Two

@@ -1,0 +1,194 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1918-04-07,club-atletico-san-isidro,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,estudiantes-buenos-aires,estudiantil-porteno,2,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,boca-juniors,hispano-argentino,5,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,estudiantes-la-plata,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,sportivo-barracas,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,club-atletico-atlanta,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html;at Ferro Carril Oeste
+1918-04-07,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,river-plate-buenos-aires,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,argentino-de-quilmes,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-07,club-atletico-tigre,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,ferro-carril-oeste,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,san-lorenzo-de-almagro,club-atletico-atlanta,2,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,club-atletico-san-isidro,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html;at Gimnasia y Esgrima BA
+1918-04-14,boca-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,club-atletico-huracan,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,platense,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,porteno-athletic-club,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,sportivo-barracas,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-14,club-atletico-defensores-de-belgrano,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-21,estudiantil-porteno,boca-juniors,,,,SRC:https://www.rsssf.org/tablesa/arg18.html;suspended at 80 with the score 0-0; played again on Oct 12 (RSSSF)
+1918-04-21,porteno-athletic-club,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-21,river-plate-buenos-aires,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-21,sportivo-barracas,estudiantes-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-21,ferro-carril-oeste,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-21,platense,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,club-atletico-san-isidro,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,porteno-athletic-club,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,river-plate-buenos-aires,estudiantil-porteno,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,racing-club-avellaneda,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,club-atletico-tigre,san-lorenzo-de-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,club-atletico-atlanta,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html;at San Lorenzo de Almagro
+1918-04-28,club-atletico-huracan,platense,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,club-atletico-independiente,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,estudiantes-la-plata,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-04-28,gimnasia-y-esgrima-la-plata,club-atletico-defensores-de-belgrano,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-05,club-atletico-independiente,club-atletico-atlanta,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-05,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,estudiantes-buenos-aires,boca-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,club-atletico-independiente,club-atletico-san-isidro,2,4,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,racing-club-avellaneda,club-atletico-atlanta,4,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,club-atletico-defensores-de-belgrano,porteno-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,sportivo-barracas,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,estudiantil-porteno,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,river-plate-buenos-aires,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,club-atletico-huracan,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-09,platense,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,san-lorenzo-de-almagro,club-atletico-san-isidro,0,4,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,estudiantes-buenos-aires,club-atletico-defensores-de-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,boca-juniors,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,sportivo-barracas,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,estudiantil-porteno,hispano-argentino,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,club-atletico-atlanta,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg18.html;at Huracan
+1918-05-12,river-plate-buenos-aires,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,platense,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,argentino-de-quilmes,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-12,gimnasia-y-esgrima-la-plata,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-19,ferro-carril-oeste,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg18.html;at River Plate
+1918-05-19,racing-club-avellaneda,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-19,estudiantes-la-plata,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-19,argentino-de-quilmes,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-19,platense,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-19,hispano-argentino,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,club-atletico-san-isidro,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,argentino-de-quilmes,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,platense,porteno-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,estudiantes-la-plata,hispano-argentino,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,estudiantes-buenos-aires,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,san-lorenzo-de-almagro,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,estudiantil-porteno,sportivo-barracas,,,,SRC:https://www.rsssf.org/tablesa/arg18.html;suspended at 83 with the score Estudiantil Porteno 0-1 Sportivo Barracas; continued on Nov 3 (RSSSF)
+1918-05-30,boca-juniors,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-05-30,club-atletico-atlanta,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html;at River Plate
+1918-05-30,ferro-carril-oeste,club-atletico-huracan,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,club-atletico-tigre,estudiantil-porteno,2,5,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,estudiantes-buenos-aires,hispano-argentino,4,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,boca-juniors,porteno-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,club-atletico-independiente,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,gimnasia-y-esgrima-la-plata,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,river-plate-buenos-aires,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,club-atletico-atlanta,argentino-de-quilmes,2,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,sportivo-barracas,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,club-atletico-defensores-de-belgrano,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-16,club-atletico-san-isidro,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-23,ferro-carril-oeste,club-atletico-independiente,1,7,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-23,club-atletico-atlanta,club-atletico-san-isidro,0,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-23,estudiantil-porteno,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-23,sportivo-barracas,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,gimnasia-y-esgrima-la-plata,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,san-lorenzo-de-almagro,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,club-atletico-defensores-de-belgrano,river-plate-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,porteno-athletic-club,racing-club-avellaneda,1,6,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,estudiantes-la-plata,club-atletico-san-isidro,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,club-atletico-huracan,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-06-30,club-atletico-independiente,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-14,estudiantil-porteno,porteno-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-14,san-lorenzo-de-almagro,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,gimnasia-y-esgrima-la-plata,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,platense,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,estudiantes-buenos-aires,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,club-atletico-defensores-de-belgrano,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,club-atletico-tigre,argentino-de-quilmes,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,racing-club-avellaneda,estudiantil-porteno,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,porteno-athletic-club,club-atletico-san-isidro,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,estudiantes-la-plata,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,hispano-argentino,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-21,boca-juniors,club-atletico-independiente,1,3,,"SRC:https://www.rsssf.org/tablesa/arg18.html;suspended at 85 minutes, not continued (RSSSF); score stood (counted in the printed table)"
+1918-07-28,ferro-carril-oeste,estudiantes-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-28,club-atletico-san-isidro,hispano-argentino,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-28,porteno-athletic-club,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-28,estudiantes-la-plata,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-07-28,argentino-de-quilmes,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,hispano-argentino,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,platense,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,argentino-de-quilmes,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,estudiantil-porteno,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,porteno-athletic-club,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,club-atletico-independiente,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,racing-club-avellaneda,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,club-atletico-tigre,club-atletico-san-isidro,0,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-04,sportivo-barracas,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg18.html;at River Plate
+1918-08-04,boca-juniors,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html;at Ferro Carril Oeste
+1918-08-11,argentino-de-quilmes,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-11,hispano-argentino,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-11,ferro-carril-oeste,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-11,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-18,club-atletico-atlanta,hispano-argentino,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-18,club-atletico-san-isidro,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-18,argentino-de-quilmes,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-30,san-lorenzo-de-almagro,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-30,ferro-carril-oeste,estudiantil-porteno,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-30,club-atletico-huracan,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-30,hispano-argentino,club-atletico-independiente,5,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-08-30,club-atletico-tigre,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,estudiantil-porteno,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,san-lorenzo-de-almagro,porteno-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,river-plate-buenos-aires,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,racing-club-avellaneda,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,club-atletico-san-isidro,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,club-atletico-atlanta,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-01,club-atletico-independiente,club-atletico-tigre,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,club-atletico-tigre,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,estudiantil-porteno,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,porteno-athletic-club,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,estudiantes-la-plata,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,hispano-argentino,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,racing-club-avellaneda,boca-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,club-atletico-san-isidro,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,estudiantes-buenos-aires,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,club-atletico-defensores-de-belgrano,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-08,club-atletico-atlanta,platense,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-15,boca-juniors,argentino-de-quilmes,3,0,,"SRC:https://www.rsssf.org/tablesa/arg18.html;suspended at 73 minutes, not continued (RSSSF); score stood (counted in the printed table)"
+1918-09-15,hispano-argentino,club-atletico-defensores-de-belgrano,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-15,club-atletico-san-isidro,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-15,club-atletico-independiente,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-15,club-atletico-tigre,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-15,san-lorenzo-de-almagro,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,river-plate-buenos-aires,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html;at Racing Club
+1918-09-18,gimnasia-y-esgrima-la-plata,estudiantes-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,estudiantil-porteno,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,san-lorenzo-de-almagro,estudiantes-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg18.html;finished at 78 minutes (RSSSF)
+1918-09-18,porteno-athletic-club,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,hispano-argentino,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,club-atletico-huracan,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,argentino-de-quilmes,sportivo-barracas,,,,SRC:https://www.rsssf.org/tablesa/arg18.html;suspended at 70 with the score Argentino de Quilmes 0-1 Sportivo Barracas; continued on Nov 1 (RSSSF)
+1918-09-18,platense,racing-club-avellaneda,1,4,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-18,club-atletico-defensores-de-belgrano,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-22,river-plate-buenos-aires,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-22,club-atletico-huracan,sportivo-barracas,6,0,,SRC:https://www.rsssf.org/tablesa/arg18.html;finished at 65 minutes (RSSSF)
+1918-09-22,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-22,estudiantes-buenos-aires,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-09-29,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-06,estudiantes-la-plata,club-atletico-defensores-de-belgrano,1,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-06,gimnasia-y-esgrima-la-plata,porteno-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-06,club-atletico-independiente,estudiantil-porteno,2,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-12,estudiantil-porteno,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html;played again after the match of 21 April suspended at 80 minutes at 0-0 (RSSSF)
+1918-10-12,club-atletico-huracan,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-12,estudiantes-buenos-aires,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-12,club-atletico-defensores-de-belgrano,club-atletico-san-isidro,2,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-13,racing-club-avellaneda,estudiantes-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-13,sportivo-barracas,club-atletico-defensores-de-belgrano,3,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-13,boca-juniors,gimnasia-y-esgrima-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-13,club-atletico-tigre,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-10-13,club-atletico-huracan,estudiantil-porteno,0,3,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-01,argentino-de-quilmes,sportivo-barracas,0,3,,SRC:https://www.rsssf.org/tablesa/arg18.html;continuation of the match of 18 September suspended at 70 minutes at 0-1 (RSSSF)
+1918-11-03,ferro-carril-oeste,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-03,estudiantil-porteno,sportivo-barracas,0,1,,SRC:https://www.rsssf.org/tablesa/arg18.html;continuation of the match of 30 May suspended at 83 minutes at 0-1 (RSSSF)
+1918-11-10,hispano-argentino,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-10,boca-juniors,club-atletico-atlanta,6,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-10,club-atletico-defensores-de-belgrano,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-10,argentino-de-quilmes,porteno-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-11,river-plate-buenos-aires,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-17,club-atletico-huracan,river-plate-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918-11-17,club-atletico-defensores-de-belgrano,argentino-de-quilmes,,,,"SRC:https://www.rsssf.org/tablesa/arg18.html;awarded to club-atletico-defensores-de-belgrano (wp-lp as printed), no score (RSSSF); Argentino de Quilmes withdrew"

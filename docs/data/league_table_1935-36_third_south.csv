@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1935-36,1,coventry-city,42,24,9,9,102,45,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,2,luton-town,42,22,12,8,81,45,56,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,3,reading,42,26,2,14,87,62,54,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,4,queens-park-rangers,42,22,9,11,84,53,53,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,5,watford,42,20,9,13,80,54,49,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,6,crystal-palace,42,22,5,15,96,74,49,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,7,brighton-and-hove-albion,42,18,8,16,70,63,44,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,8,afc-bournemouth,42,16,11,15,60,56,43,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,9,notts-county,42,15,12,15,60,57,42,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,10,torquay-united,42,16,9,17,62,62,41,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,11,aldershot,42,14,12,16,53,61,40,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,12,millwall-athletic,42,14,12,16,58,71,40,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,13,bristol-city,42,15,10,17,48,59,40,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,14,clapton-orient,42,16,6,20,55,61,38,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,15,northampton-town,42,15,8,19,62,90,38,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,16,new-brompton,42,14,9,19,66,77,37,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,17,bristol-rovers,42,14,9,19,69,95,37,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,18,southend-united,42,13,10,19,61,62,36,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,19,swindon-town,42,14,8,20,64,73,36,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,20,cardiff-city,42,13,10,19,60,73,36,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,21,newport-county,42,11,9,22,60,111,31,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,22,exeter-city,42,8,11,23,59,93,27,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League

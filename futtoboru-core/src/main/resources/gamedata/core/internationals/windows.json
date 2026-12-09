@@ -1,0 +1,865 @@
+[
+  {
+    "id": "win-afa-1965-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1965-06-01",
+    "until": "1965-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-afa-1966-europe-tour",
+    "body": "argentine-association-football-league",
+    "from": "1966-06-12",
+    "until": "1966-06-30",
+    "kind": "tour",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Argentina_en_la_Copa_Mundial_de_F%C3%BAtbol_de_1966",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): the 1966 pre-World Cup Europe tour ('desastrosa', 0-3 v Italy; AFA interventor Valentin Suarez travelled). Printed dates: Copenhagen 17 Jun (RSSSF unofficial list, one read), Turin 22 Jun v Italy (official, two reads), Vienna 25 Jun (one read), Krems 29 Jun (one read): the tour spans at least 17-29 Jun 1966 (sourced). The start before 17 Jun is not printed: 12 Jun (the day after the 11 Jun friendly v Poland in Buenos Aires) is a placeholder (D30); the old 1 May-21 Jun span was wrong at the end. The World Cup opened 13 Jul. maxMatches 4 = the four printed games."
+  },
+  {
+    "id": "win-afa-1967-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1967-06-01",
+    "until": "1967-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-afa-1968-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1968-06-01",
+    "until": "1968-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-afa-1969-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1969-06-01",
+    "until": "1969-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-afa-1970-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1970-06-01",
+    "until": "1970-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-afa-1971-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1971-06-01",
+    "until": "1971-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-afa-1972-friendly",
+    "body": "argentine-association-football-league",
+    "from": "1972-06-01",
+    "until": "1972-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+  },
+  {
+    "id": "win-faw-1965-friendly",
+    "body": "fa-wales",
+    "from": "1965-05-15",
+    "until": "1965-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-faw-1966-friendly",
+    "body": "fa-wales",
+    "from": "1966-05-15",
+    "until": "1966-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-faw-1967-friendly",
+    "body": "fa-wales",
+    "from": "1967-05-15",
+    "until": "1967-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-faw-1968-friendly",
+    "body": "fa-wales",
+    "from": "1968-05-15",
+    "until": "1968-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-faw-1969-home-championship",
+    "body": "fa-wales",
+    "from": "1969-05-03",
+    "until": "1969-05-11",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 3-10 May 1969 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1969 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-faw-1970-home-championship",
+    "body": "fa-wales",
+    "from": "1970-04-18",
+    "until": "1970-04-26",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 18-25 Apr 1970 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1970 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-faw-1971-friendly",
+    "body": "fa-wales",
+    "from": "1971-05-15",
+    "until": "1971-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-faw-1972-friendly",
+    "body": "fa-wales",
+    "from": "1972-05-15",
+    "until": "1972-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-fa-1965-tour",
+    "body": "football-association",
+    "from": "1965-05-05",
+    "until": "1965-05-17",
+    "kind": "tour",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-025), the fixtures named, the window drawn around them. May 1965 continental tour: Hungary 5 May (home), Yugoslavia 9 May, West Germany 12 May, Sweden 16 May."
+  },
+  {
+    "id": "win-fa-1966-yugoslavia",
+    "body": "football-association",
+    "from": "1966-05-04",
+    "until": "1966-05-05",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-024), the fixtures named, the window drawn around them. Yugoslavia at Wembley, 4 May 1966."
+  },
+  {
+    "id": "win-fa-1966-tour",
+    "body": "football-association",
+    "from": "1966-06-26",
+    "until": "1966-07-06",
+    "kind": "tour",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-024), the fixtures named, the window drawn around them. Pre-World Cup tour: Finland 26 Jun, Norway 29 Jun, Denmark 3 Jul, Poland 5 Jul 1966."
+  },
+  {
+    "id": "win-fa-1967-may",
+    "body": "football-association",
+    "from": "1967-05-24",
+    "until": "1967-05-28",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-027), the fixtures named, the window drawn around them. Spain 24 May, Austria 27 May 1967."
+  },
+  {
+    "id": "win-fa-1968-may",
+    "body": "football-association",
+    "from": "1968-05-22",
+    "until": "1968-06-02",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-027), the fixtures named, the window drawn around them. Sweden 22 May, West Germany 1 Jun 1968."
+  },
+  {
+    "id": "win-fa-1968-nov",
+    "body": "football-association",
+    "from": "1968-11-06",
+    "until": "1968-11-07",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-027), the fixtures named, the window drawn around them. Romania 6 Nov 1968."
+  },
+  {
+    "id": "win-fa-1968-dec",
+    "body": "football-association",
+    "from": "1968-12-11",
+    "until": "1968-12-12",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-027), the fixtures named, the window drawn around them. Bulgaria 11 Dec 1968."
+  },
+  {
+    "id": "win-fa-1969-home-championship",
+    "body": "football-association",
+    "from": "1969-05-03",
+    "until": "1969-05-11",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 3-10 May 1969 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1969 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-fa-1969-tour",
+    "body": "football-association",
+    "from": "1969-06-01",
+    "until": "1969-06-13",
+    "kind": "tour",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-026), the fixtures named, the window drawn around them. Mexico 1 Jun, Uruguay 8 Jun, Brazil 12 Jun 1969."
+  },
+  {
+    "id": "win-fa-1970-home-championship",
+    "body": "football-association",
+    "from": "1970-04-18",
+    "until": "1970-04-26",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 18-25 Apr 1970 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1970 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-fa-1970-tour",
+    "body": "football-association",
+    "from": "1970-05-18",
+    "until": "1970-05-26",
+    "kind": "tour",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-eng-026), the fixtures named, the window drawn around them. Colombia 21 May and an Ecuador match (date not read), 1970."
+  },
+  {
+    "id": "win-fa-1971-friendly",
+    "body": "football-association",
+    "from": "1971-05-15",
+    "until": "1971-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-fa-1972-friendly",
+    "body": "football-association",
+    "from": "1972-05-15",
+    "until": "1972-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-ifa-1965-friendly",
+    "body": "irish-fa",
+    "from": "1965-05-15",
+    "until": "1965-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-ifa-1966-friendly",
+    "body": "irish-fa",
+    "from": "1966-05-15",
+    "until": "1966-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-ifa-1967-friendly",
+    "body": "irish-fa",
+    "from": "1967-05-15",
+    "until": "1967-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-ifa-1968-friendly",
+    "body": "irish-fa",
+    "from": "1968-05-15",
+    "until": "1968-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-ifa-1969-home-championship",
+    "body": "irish-fa",
+    "from": "1969-05-03",
+    "until": "1969-05-11",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 3-10 May 1969 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1969 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-ifa-1970-home-championship",
+    "body": "irish-fa",
+    "from": "1970-04-18",
+    "until": "1970-04-26",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 18-25 Apr 1970 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1970 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-ifa-1971-friendly",
+    "body": "irish-fa",
+    "from": "1971-05-15",
+    "until": "1971-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-ifa-1972-friendly",
+    "body": "irish-fa",
+    "from": "1972-05-15",
+    "until": "1972-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-sfa-1965-friendly",
+    "body": "scottish-fa",
+    "from": "1965-05-15",
+    "until": "1965-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-sfa-1966-may",
+    "body": "scottish-fa",
+    "from": "1966-05-11",
+    "until": "1966-05-12",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-029), the fixtures named, the window drawn around them. Netherlands at home, 11 May 1966."
+  },
+  {
+    "id": "win-sfa-1966-jun",
+    "body": "scottish-fa",
+    "from": "1966-06-18",
+    "until": "1966-06-26",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-029), the fixtures named, the window drawn around them. Portugal 18 Jun and Brazil 25 Jun 1966 (Hampden)."
+  },
+  {
+    "id": "win-sfa-1967-ussr",
+    "body": "scottish-fa",
+    "from": "1967-05-10",
+    "until": "1967-05-11",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-029), the fixtures named, the window drawn around them. USSR 10 May 1967."
+  },
+  {
+    "id": "win-sfa-1967-tour",
+    "body": "scottish-fa",
+    "from": "1967-05-16",
+    "until": "1967-06-14",
+    "kind": "tour",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-028), the fixtures named, the window drawn around them. Tour: Israel 16 May, Australia 28 and 31 May and 3 Jun, Canada Olympic team 13 Jun (Winnipeg) 1967."
+  },
+  {
+    "id": "win-sfa-1968-may",
+    "body": "scottish-fa",
+    "from": "1968-05-30",
+    "until": "1968-05-31",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-029), the fixtures named, the window drawn around them. Netherlands away, 30 May 1968."
+  },
+  {
+    "id": "win-sfa-1968-oct",
+    "body": "scottish-fa",
+    "from": "1968-10-16",
+    "until": "1968-10-17",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-029), the fixtures named, the window drawn around them. Denmark away, 16 Oct 1968."
+  },
+  {
+    "id": "win-sfa-1969-home-championship",
+    "body": "scottish-fa",
+    "from": "1969-05-03",
+    "until": "1969-05-11",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 3-10 May 1969 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1969 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-sfa-1969-sep",
+    "body": "scottish-fa",
+    "from": "1969-09-21",
+    "until": "1969-09-22",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): single read of the results page (research RES-NAT-ENGSCO nat-sco-029), the fixtures named, the window drawn around them. Republic of Ireland, 21 Sep 1969."
+  },
+  {
+    "id": "win-sfa-1970-home-championship",
+    "body": "scottish-fa",
+    "from": "1970-04-18",
+    "until": "1970-04-26",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 0,
+    "releaseDays": 0,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN (D88): Home Championship window 18-25 Apr 1970 (research RES-NAT-ENGSCO nat-sco-030, single read of the Scotland results page; the four British bodies share it). Kind friendly: the Home Championship matches of 1970 are not in the data yet, and a sourced fixture on a day stops an arranged friendly (AiWindows)."
+  },
+  {
+    "id": "win-sfa-1971-friendly",
+    "body": "scottish-fa",
+    "from": "1971-05-15",
+    "until": "1971-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-sfa-1972-friendly",
+    "body": "scottish-fa",
+    "from": "1972-05-15",
+    "until": "1972-07-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  }
+]

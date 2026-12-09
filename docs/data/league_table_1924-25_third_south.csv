@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1924-25,1,swansea-town,42,23,11,8,68,35,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,2,plymouth-argyle,42,23,10,9,77,38,56,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,3,bristol-city,42,22,9,11,60,41,53,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,4,swindon-town,42,20,11,11,66,38,51,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,5,millwall-athletic,42,18,13,11,58,38,49,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,6,newport-county,42,20,9,13,62,42,49,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,7,exeter-city,42,19,9,14,59,48,47,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,8,brighton-and-hove-albion,42,19,8,15,59,45,46,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,9,northampton-town,42,20,6,16,51,44,46,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,10,southend-united,42,19,5,18,51,61,43,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,11,watford,42,17,9,16,38,47,43,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,12,norwich-city,42,14,13,15,53,51,41,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,13,new-brompton,42,13,14,15,35,44,40,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,14,reading,42,14,10,18,37,38,38,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,15,charlton-athletic,42,13,12,17,46,48,38,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,16,luton-town,42,10,17,15,49,57,37,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,17,bristol-rovers,42,12,13,17,42,49,37,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,18,aberdare-athletic,42,14,9,19,54,67,37,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,19,queens-park-rangers,42,14,8,20,42,63,36,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,20,afc-bournemouth,42,13,8,21,40,58,34,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,21,brentford,42,9,7,26,38,91,25,re-election,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,22,merthyr-town,42,8,5,29,35,77,21,re-election,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League

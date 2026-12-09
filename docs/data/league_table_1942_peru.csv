@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1942,1,sport-boys,9,6,2,1,22,10,23,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,2,deportivo-municipal-lima,9,6,1,2,21,10,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,3,universitario-de-deportes,9,5,2,2,17,14,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,4,sucre-fbc-lima,9,5,2,2,13,10,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,5,alianza-lima,9,3,3,3,18,18,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,6,atletico-chalaco,9,4,0,5,13,12,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,7,sporting-tabaco-lima,9,4,0,5,17,19,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,8,centro-iqueno-lima,9,3,1,5,12,15,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,9,telmo-carbajo-lima,9,2,2,5,14,18,15,relegated to Segunda Division 1943 (es Wikipedia),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942
+1942,10,santiago-barranco-lima,9,0,1,8,10,31,10,relegated to Segunda Division 1943 (es Wikipedia),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1942

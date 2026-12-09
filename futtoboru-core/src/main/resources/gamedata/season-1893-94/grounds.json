@@ -1,0 +1,108 @@
+[
+  {
+    "id": "accrington-ground",
+    "name": "Accrington ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "notes": "START-89: generated ground for accrington 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "dundee-ground",
+    "name": "Dundee ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee_F.C."
+    ],
+    "notes": "START-89: generated ground for dundee 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "gainsborough-trinity-ground",
+    "name": "Gainsborough Trinity ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C."
+    ],
+    "notes": "START-89: generated ground for gainsborough-trinity 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "heanor-town-ground",
+    "name": "Heanor Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+    ],
+    "notes": "START-89: generated ground for heanor-town 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "luton-town-ground",
+    "name": "Luton Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton_Town_F.C."
+    ],
+    "notes": "START-89: generated ground for luton-town 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "reading-ground",
+    "name": "Reading ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading_F.C."
+    ],
+    "notes": "START-89: generated ground for reading 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "st-james-park-newcastle",
+    "name": "St James' Park",
+    "description": "Newcastle's ground off the Great North Road: West End's from 1885, East End's from 1892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_West_End_F.C.",
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C.",
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "notes": "Capacity not given. R-54: West End took over the ground in 1886 (Newcastle Rangers first played there in 1880); East End's first game there 3 September 1892. The Town Moor land belonged to the Freemen of the city and the council was the landlord; rent, 1893 capacity not given (first official capacity 30,000 standing came with the 1899 rebuild; a first small stand at the Gallowgate End after the first League games, year not given). Coordinates 54.9756, -1.6217. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 42500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1930",
+      "attendance": 68386,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/St_James%27_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Newcastle United v Chelsea. Quote: \"The club record attendance is 68,386 set in 1930 against Chelsea, when standing was allowed on the terraces.\"."
+    }
+  },
+  {
+    "id": "stockport-county-ground",
+    "name": "Stockport County ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport_County_F.C."
+    ],
+    "notes": "START-89: generated ground for stockport-county 1893-94 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "west-bromwich-road-walsall",
+    "name": "West Bromwich Road (Walsall)",
+    "opened": 1893,
+    "capacity": 4500,
+    "description": "Walsall's ground from 1893 to 1896, opened after local residents complained about matches at the Chuckery; capacity just over 4,500. The club then moved to Fellows Park (the page gives 1895 and 1896 for the move).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "R-703: read through the fetch tool (a small model summarised the page): unverified. Month of opening, ownership and rent not printed. Chuckery (chuckery-ground, core) was used until 1893; fellows-park-walsall is staged."
+  }
+]

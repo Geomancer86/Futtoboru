@@ -1,0 +1,195 @@
+[
+  {
+    "club": "aston-villa",
+    "players": [
+      "nigel-sims-1931",
+      "stan-lynn-1928",
+      "peter-aldis-1927",
+      "stan-crowther-1935",
+      "jimmy-dugdale-1932",
+      "pat-saward-1928",
+      "les-smith-1927",
+      "jackie-sewell-1927",
+      "bill-myerscough-1930",
+      "johnny-dixon-1923",
+      "peter-mcparland-1934"
+    ],
+    "ground": "villa-park",
+    "notes": "R-162: the XI of the 1957 FA Cup final only (the page's XI; Eric Houghton; Johnny Dixon captain). Winners Aston Villa 2-1 Manchester United. The headings of the page's XIs are swapped or missing where noted in the event `fa-1957-cup-final-aston-villa-manchester-united`; assigned by scorers and managers."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "ray-wood-1931",
+      "bill-foulkes-1932",
+      "roger-byrne-1929",
+      "eddie-colman-1936",
+      "jackie-blanchflower-1933",
+      "duncan-edwards-1936",
+      "johnny-berry-1926",
+      "billy-whelan-1935",
+      "tommy-taylor-1932",
+      "bobby-charlton-1937",
+      "david-pegg-1935"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-162: the XI of the 1957 FA Cup final only (the page's XI; Matt Busby; Roger Byrne captain). Winners Aston Villa 2-1 Manchester United. The headings of the page's XIs are swapped or missing where noted in the event `fa-1957-cup-final-aston-villa-manchester-united`; assigned by scorers and managers."
+  },
+  {
+    "club": "falkirk",
+    "players": [
+      "bert-slater-1936",
+      "alex-parker-1935",
+      "ian-rae-1933",
+      "alex-wright-1925",
+      "andy-irvine-1865",
+      "john-prentice-1926",
+      "tommy-murray-1865-2",
+      "derek-grierson-1931",
+      "george-merchant-1926",
+      "doug-moran-1934",
+      "eddie-ohara-1935"
+    ],
+    "notes": "R-163: the XI printed for the 1957 Scottish Cup final and its replay; winners after the replay; manager Reg Smith; John Prentice captain. A final-only list, not a squad."
+  },
+  {
+    "club": "kilmarnock",
+    "players": [
+      "jimmy-brown-1925",
+      "ralph-collins-1865",
+      "jim-stewart-1865",
+      "rab-stewart-1932",
+      "willie-toner-1929",
+      "alistair-mackay-1865",
+      "gerry-mays-1921",
+      "willie-harvey-1929",
+      "david-curlett-1865",
+      "bertie-black-1934",
+      "david-burns-1934"
+    ],
+    "notes": "R-163: the XI printed for the 1957 Scottish Cup final and its replay; runners-up; manager Malky McDonald; Ralph Collins captain. A final-only list, not a squad."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "juan-alonso-1927",
+      "manuel-torres-real-madrid-1865",
+      "rafael-lesmes-1926",
+      "miguel-munoz-1922",
+      "marquitos-1933",
+      "jose-maria-zarraga-1930",
+      "raymond-kopa-1931",
+      "enrique-mateos-1934",
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928",
+      "paco-gento-1933"
+    ],
+    "notes": "R-165: the XI of the 1957 European Cup final only (winners 2-0; not the whole squad); manager José Villalonga; Miguel Muñoz captain. Source: https://en.wikipedia.org/wiki/1957_European_Cup_final R-165: Alfredo Di Stéfano, 31 goals, top scorer 1956-57. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_La_Liga"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "giuliano-sarti-1933",
+      "ardico-magnini-1928",
+      "sergio-cervato-1929",
+      "aldo-scaramucci-1933",
+      "alberto-orzan-1931",
+      "armando-segato-1930",
+      "julinho-botelho-1929",
+      "guido-gratton-1932",
+      "giuseppe-virgili-1935",
+      "miguel-montuori-1932",
+      "claudio-bizzarri-1933"
+    ],
+    "notes": "R-165: the XI of the 1957 European Cup final only (runners-up; not the whole squad); manager Fulvio Bernardini; Sergio Cervato captain. Source: https://en.wikipedia.org/wiki/1957_European_Cup_final"
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "dino-da-costa-1931"
+    ],
+    "notes": "R-165: Dino da Costa, 22 goals, Serie A top scorer 1956-57. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+  },
+  {
+    "club": "ssc-napoli",
+    "players": [
+      "luis-vinicio-1932"
+    ],
+    "notes": "R-165: Luís Vinício, 17 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gastone-bean-1936"
+    ],
+    "notes": "R-165: Gastone Bean, 16 goals in the scudetto season. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1956%E2%80%9357_Serie_A"
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "horst-schnoor-1934",
+      "rolf-borner-1923",
+      "josef-posipal-1927",
+      "jurgen-werner-1935",
+      "jochenfritz-meinke-1930",
+      "karl-heinz-liese-1865",
+      "walter-schemel-1923",
+      "uwe-reuter-1934",
+      "uwe-seeler-1936",
+      "gerhard-krug-1936",
+      "franz-klepacz-1926"
+    ],
+    "notes": "R-166: the XI of the German final 1957 only (marked: not the whole squad). Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "heinz-kwiatkowski-1926",
+      "wilhelm-burgsmuller-1932",
+      "herbert-sandmann-1928",
+      "elwin-schlebrowski-1925",
+      "max-michallek-1922",
+      "helmut-bracht-1929",
+      "wolfgang-peters-1929",
+      "alfred-preissler-1921",
+      "alfred-kelbassa-1925",
+      "alfred-niepieklo-1927",
+      "helmut-kapitulski-1934"
+    ],
+    "notes": "R-166: the XI of the German final 1957 only (marked: not the whole squad). Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1956/57 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "toulouse-fc-1937",
+    "players": [
+      "guy-roussel-1865",
+      "richard-boucher-1932",
+      "rene-pleimelding-1925",
+      "guy-nungesser-1931",
+      "robert-bocchi-1935",
+      "pierre-cahuzac-1927",
+      "said-brahimi-1931",
+      "rene-dereuddre-1930",
+      "eduardo-di-loreto-1929",
+      "aulis-rytkonen-1929",
+      "abdelhamid-bouchouk-1925"
+    ],
+    "notes": "R-166: the XI of the Coupe de France final 1957 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "angers-sco",
+    "players": [
+      "eugene-fragassi-1924",
+      "wladislaw-kowalski-1927",
+      "jules-sbroglia-1929",
+      "antoine-pasquini-1865",
+      "casimir-hnatow-1865",
+      "claude-bourrigault-1932",
+      "alphonse-le-gall-1931",
+      "kurt-schindlauer-1865",
+      "jean-tison-1933",
+      "henri-biancheri-1932",
+      "marcel-loncle-1936"
+    ],
+    "notes": "R-166: the XI of the Coupe de France final 1957 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1956-1957 ; see the final event for scorers, referee and coaches."
+  }
+]

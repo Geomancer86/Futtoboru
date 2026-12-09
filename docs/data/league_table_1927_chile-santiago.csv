@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1927,1,brigada-central-santiago,4,4,0,0,13,8,8,champions,SRC:https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927
+1927,2,audax-italiano,3,2,0,1,9,2,4,the Audax v Union Deportiva Espanola match was never played,SRC:https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927
+1927,3,union-espanola,3,1,1,1,6,6,3,,SRC:https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927
+1927,4,magallanes,4,1,0,3,5,9,2,,SRC:https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927
+1927,5,santiago-fc-santiago,4,0,1,3,6,14,1,,SRC:https://es.wikipedia.org/wiki/Serie_de_Honor_de_la_Liga_Central_de_Football_de_Santiago_1927

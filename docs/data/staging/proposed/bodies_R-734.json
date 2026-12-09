@@ -1,0 +1,286 @@
+[
+  {
+    "id": "ifab",
+    "field": "seats",
+    "value": {
+      "from": "1892",
+      "value": "Two representatives from each of the four National Associations (England, Scotland, Wales, Ireland)."
+    },
+    "printed": "'composed of two representatives from each of the four National Associations' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80, Constitution of the IFAB, Rule 1)",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Year 1892 is the printing year of the volume; its Laws are 'As Revised by the International Board in June, 1891'. Whether the constitution is older than 1892 is not printed."
+  },
+  {
+    "id": "ifab",
+    "field": "seats",
+    "value": {
+      "from": "1906",
+      "value": "Two representatives from each of the four associations (FA, Scottish, Welsh, Irish), who constitute the Board."
+    },
+    "printed": "'shall each be entitled to send two representatives, who shall constitute the Board' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86, Board Rule 1)",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. No FIFA seat is printed in this 1906 edition."
+  },
+  {
+    "id": "ifab",
+    "field": "majorityRule",
+    "value": {
+      "from": "1892",
+      "value": "Resolutions need three-fourths of those present; alterations to the Laws of the Game need a unanimous vote."
+    },
+    "printed": "'Resolutions shall not be adopted unless agreed to by three-fourths of those present' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80, Rule 6); a unanimous vote for Law changes is relayed by the reader for the same rule",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Check the exact words of the unanimity clause on the page image before promotion."
+  },
+  {
+    "id": "ifab",
+    "field": "majorityRule",
+    "value": {
+      "from": "1906",
+      "value": "No alteration of the Laws except at the annual June meeting and then only on the unanimous vote of the members present; other resolutions need three-fourths of those present."
+    },
+    "printed": "'No alterations shall be made in the Laws of the Game except at the Annual Meeting in June,' 'and then only on the unanimous vote of the members present.' 'Other resolutions shall not be adopted unless agreed to by three-fourths of those present.' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86, Board Rule 7)",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "ifab",
+    "field": "meetings",
+    "value": {
+      "from": "1892",
+      "value": "Annual meeting in June, hosted by each National Association in turn by order of seniority; the host's representative presides, the other acts as Secretary. Written suggestions to the host's Secretary by 1 February, printed and circulated by 1 March."
+    },
+    "printed": "Constitution of the IFAB, Rules 2-4 and 8 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80): meets yearly in June; no weekday printed",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Weekday not printed in 1892; do not apply the 1906 'second Saturday' backwards."
+  },
+  {
+    "id": "ifab",
+    "field": "meetings",
+    "value": {
+      "from": "1906",
+      "value": "Annual meeting on the second Saturday in June, hosted by each association in order of seniority. Suggestions to be sent by 1 April and printed and distributed by 20 April. Special meeting within 28 days on a written requisition signed by two associations."
+    },
+    "printed": "'The Board shall meet annually on the second Saturday in June' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86, Board Rule 4); Rules 3 and 8 relayed",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. R-730 staged 'third Monday in June' fixed by the 1893 minutes (Wikipedia); the 1906 print says second Saturday. The day changed between 1893 and 1906 or one source is wrong; not resolved."
+  },
+  {
+    "id": "ifab",
+    "field": "quorum",
+    "value": {
+      "from": "1892",
+      "value": "Business cannot proceed unless a majority of the associations are represented."
+    },
+    "printed": "Constitution of the IFAB, Rule 5 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80)",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "ifab",
+    "field": "quorum",
+    "value": {
+      "from": "1906",
+      "value": "Business cannot proceed unless three associations are represented."
+    },
+    "printed": "Board Rule 6 (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 86)",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "ifab",
+    "field": "powers",
+    "value": {
+      "power": "laws",
+      "from": "1892",
+      "to": null,
+      "text": "Board decisions bind all associations at once; a change to the Laws made by any one association is not valid until the Board accepts it. The Board discusses and decides proposed Law changes and other matters affecting international Association football."
+    },
+    "printed": "Constitution of the IFAB, Rules 7 and 9 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, p. 80)",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "football-association",
+    "field": "seats",
+    "value": {
+      "from": "1892",
+      "value": "Council of seven Officers (President, four Vice-Presidents, Treasurer, Secretary), ten Division representatives (the area is split into ten Divisions, one member each, elected by the member clubs of that Division) and Association representatives (one for each affiliated association with fifty or more clubs). Past Presidents ex officio. Division and Association representatives retire on 14 September each year. Five members form a quorum."
+    },
+    "printed": "'The Association shall be governed by a Council, consisting of seven Officers' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, Appendix, Rules of the FA, Rule 5, p. 65); Rules 7-9 and 15, pp. 66-67; 'Each affiliated Association having fifty or more Clubs under its jurisdiction shall be entitled' (Rule 8)",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. No count of Association representatives or of clubs is printed."
+  },
+  {
+    "id": "football-association",
+    "field": "seats",
+    "value": {
+      "from": "1906",
+      "value": "Council of the officers (a President, six Vice-Presidents and a Treasurer), ten Division representatives and Association representatives; past Presidents ex officio. Division and Association representatives retire on 30 June each year. An affiliated association with at least three years' membership and fifty or more clubs may send a Council representative. Five members form a quorum."
+    },
+    "printed": "'The Association shall be governed by a Council, consisting of the officers' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), Appendix, Rules of the Football Association Ltd, Rule 11, pp. 67-68); 'The representatives of Divisions and Associations shall retire on the 30th day of June in each year'; Rule 12 'fifty or more Clubs' (p. 68); Rule 21 quorum (p. 70)",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "football-association",
+    "field": "majorityRule",
+    "value": {
+      "from": "1892",
+      "value": "Rule changes need at least two-thirds of those present at the Annual General Meeting or a Special General Meeting; proposals to the Secretary by 31 March with a proposer and seconder. Laws amended in May take effect the next season (1 September to 30 April)."
+    },
+    "printed": "'supported by at least two-thirds of those present at the Annual General Meeting' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, Rules of the FA, Rule 16, p. 67); Rule 17 relayed",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "football-association",
+    "field": "majorityRule",
+    "value": {
+      "from": "1906",
+      "value": "Council decisions stand until rescinded or varied by a majority present and voting at a General Meeting. The majority for altering the Rules is in Article 22 of the Articles of Association, which the 1906 appendix does not print."
+    },
+    "printed": "'until they are rescinded or varied by the vote of a majority present and voting at a General Meeting' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), Rule 21, p. 70); Rule 10 footnote refers to Article 22 (p. 67)",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Article 22 is not printed there: the rule-change majority stays null for 1906."
+  },
+  {
+    "id": "football-association",
+    "field": "meetings",
+    "value": {
+      "from": "1892",
+      "value": "Annual General Meeting in the month of May; each member sends one representative. Special General Meeting called by the Council, or by the Secretary on a requisition from at least twenty member bodies, with fourteen days' notice."
+    },
+    "printed": "'The Annual General Meeting shall be held in the month of May in each year.' (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, Rules of the FA, Rule 6, p. 66); Rule 18 relayed, p. 67",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "football-association",
+    "field": "meetings",
+    "value": {
+      "from": "1906",
+      "value": "Annual General Meeting between the 20th and 31st of May, seven clear days' notice with agenda and printed accounts; an Extraordinary General Meeting on a requisition signed by at least twenty affiliated bodies."
+    },
+    "printed": "'The Annual General meeting shall be held between the 20th and the 31st of May in each year.' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), Rule 7, p. 67); Rule 10 relayed",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "football-association",
+    "field": "powers",
+    "value": {
+      "power": "registration",
+      "from": "1892",
+      "to": null,
+      "text": "Players are amateur or professional. All professionals shall be registered on forms supplied by the Secretary and returned within five days; a professional may play for only one club in a season without Council permission; the Council may cancel a registration. Professionals cannot sit on the Council or any committee."
+    },
+    "printed": "'Players are either amateur or professional.' (Rule 21, p. 68); 'All professionals shall be registered on forms to be supplied by the Secretary of this Association.' (Rule 24, p. 69); Rules 22, 23, 25 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892)",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. The reader found no transfer, written-agreement or benefit-match rule in the 1892 text."
+  },
+  {
+    "id": "football-association",
+    "field": "powers",
+    "value": {
+      "power": "transfers",
+      "from": "1906",
+      "to": null,
+      "text": "Players may be transferred from one club to another; a transferred professional must be re-registered by the club he joins; agreements between clubs and professionals must be in writing. Registration binds for one season only."
+    },
+    "printed": "'Players may be transferred from one Club to another' (Rule 31, p. 73); 'A professional transferred must be re-registered by the Club to which he is transferred.' (Rule 33, p. 74); 'All agreements between Clubs and professional players must be in writing' (Rule 34, p. 74) (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix))",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Applies from the printed year 1906 only."
+  },
+  {
+    "id": "football-association",
+    "field": "powers",
+    "value": {
+      "power": "wages",
+      "from": "1906",
+      "to": null,
+      "text": "Rules 30-33 limit the signing bonus (1 pound), the weekly wage (4 pounds) and the annual wage (208 pounds); benefits and transfers need Council approval."
+    },
+    "printed": "Rules 30-33 (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), pp. 72-75), relayed as a summary only, no verbatim wording obtained",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Low confidence on the figures until the page is read in the image. It shows a 4 pound weekly limit existed in this 1906 edition; it does not date the cap to 1900 (compare staged fa-1900-maximum-wage-statute). PM 2026-12-04: the 1906 wage figures come from a fetch-tool summary, not the page text; check the page image before any use.",
+    "confidence": "placeholder"
+  },
+  {
+    "id": "football-association",
+    "field": "powers",
+    "value": {
+      "power": "discipline",
+      "from": "1892",
+      "to": null,
+      "text": "Members answer for their players, officials and spectators; the Council may remove, suspend or otherwise discipline offenders and order costs; appeal to a Special General Meeting with a deposit forfeited if it fails."
+    },
+    "printed": "Rules 26-27 (Handbook of Athletic Sports, vol. IV (ed. Ernest Bell; C. W. Alcock 'Football, the Association Game'), George Bell & Sons, London, 1892, pp. 69-70)",
+    "sources": [
+      "https://archive.org/details/handbookofathleticsports_vol_2"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate."
+  },
+  {
+    "id": "football-association",
+    "field": "affiliatedCountyAssociations",
+    "value": {
+      "from": "1887",
+      "value": "nearly thirty district or county associations affiliated (no list)"
+    },
+    "printed": "'Affiliated to the old National Football Association are nearly thirty district or county associations' (M. Shearman, Athletics and Football (Badminton Library), Longmans, dedication March 1887, preface October 1887, p. 361)",
+    "sources": [
+      "https://archive.org/details/athleticsfootbal00sheaiala"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. Printed as a count in the 1887-88 Badminton volume; it is not a seat count."
+  },
+  {
+    "id": "football-league",
+    "field": "notes",
+    "value": {
+      "from": "1906",
+      "value": "Alcock credits the formation of the Football League to Mr. W. McGregor."
+    },
+    "printed": "'the formation of the Football League, the creation of a life long worker in Association football' (C. W. Alcock, Football: The Association Game, new edition revised, George Bell & Sons, London, 1906 (Appendix), p. 29A, context 1889)",
+    "sources": [
+      "https://archive.org/details/footballassocia00alcogoog"
+    ],
+    "notes": "Read through the fetch tool (page text read in chunks and answered by a summariser); wording in quotes is as relayed, OCR page numbers approximate. No constitution of the League is printed in this volume."
+  }
+]

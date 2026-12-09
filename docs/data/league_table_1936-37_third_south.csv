@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1936-37,1,luton-town,42,27,4,11,103,53,58,champions; promoted,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,2,notts-county,42,23,10,9,74,52,56,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,3,brighton-and-hove-albion,42,24,5,13,74,43,53,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,4,watford,42,19,11,12,85,60,49,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,5,reading,42,19,11,12,76,60,49,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,6,afc-bournemouth,42,20,9,13,65,59,49,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,7,northampton-town,42,20,6,16,85,68,46,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,8,millwall-athletic,42,18,10,14,64,54,46,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,9,queens-park-rangers,42,18,9,15,73,52,45,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,10,southend-united,42,17,11,14,78,67,45,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,11,new-brompton,42,18,8,16,52,66,44,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,12,clapton-orient,42,14,15,13,52,52,43,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,13,swindon-town,42,14,11,17,75,73,39,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,14,crystal-palace,42,13,12,17,62,61,38,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,15,bristol-rovers,42,16,4,22,71,80,36,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,16,bristol-city,42,15,6,21,58,70,36,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,17,walsall,42,13,10,19,63,85,36,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,18,cardiff-city,42,14,7,21,54,87,35,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,19,newport-county,42,12,10,20,67,98,34,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,20,torquay-united,42,11,10,21,57,80,32,,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,21,exeter-city,42,10,12,20,59,88,32,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League
+1936-37,22,aldershot,42,7,9,26,50,89,23,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League

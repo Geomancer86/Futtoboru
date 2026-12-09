@@ -1,0 +1,43 @@
+{
+  "id": "1971-72",
+  "name": "1971-72 Season",
+  "description": "Staged pack for the 1971-72 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1971-10-28T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex72.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1971-72",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1971-72 Liga Mayor",
+      "participants": [
+        "cruz-azul",
+        "club-america-mexico-city",
+        "monterrey-mexico-1956",
+        "cd-oro-guadalajara",
+        "cd-guadalajara",
+        "club-leon",
+        "puebla-fc",
+        "atlante-mexico-city",
+        "club-atletico-zacatepec",
+        "cd-laguna-torreon",
+        "cf-pachuca",
+        "san-luis-de-potosi",
+        "pumas-unam",
+        "deportivo-toluca",
+        "cd-veracruz",
+        "cd-torreon-mexico",
+        "necaxa-mexico-city",
+        "deportivo-irapuato"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex72.html"
+      ],
+      "notes": "R-908: Primera Division 1971-72: 18 clubs in Group A and Group 1 (nine each), 34 rounds, 306 matches staged (printed [Oct 28] to [Jun 18], year not printed so dates blank; the round 22 Cruz Azul v Irapuato match printed postponed and staged once as the rescheduled match, [May 3]). Cruz Azul champions (4-1 over America); Torreon beat Irapuato in the relegation final, Irapuato relegated, Atlas promoted. Atletico Espanol = necaxa-mexico-city (renamed from Necaxa, per the 1970-71 page). All 18 computed rows equal the printed rows."
+    }
+  ]
+}

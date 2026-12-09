@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1937-38,1,aston-villa,42,25,7,10,73,35,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,2,newton-heath,42,22,9,11,82,50,53,promoted,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,3,sheffield-united,42,22,9,11,73,56,53,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,4,coventry-city,42,20,12,10,66,45,52,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,5,tottenham-hotspur,42,19,6,17,76,54,44,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,6,burnley,42,17,10,15,54,54,44,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,7,bradford-park-avenue,42,17,9,16,69,56,43,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,8,fulham,42,16,11,15,61,57,43,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,9,west-ham-united,42,14,14,14,53,52,42,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,10,bury,42,18,5,19,63,60,41,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,11,chesterfield-fc,42,16,9,17,63,63,41,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,12,luton-town,42,15,10,17,89,86,40,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,13,plymouth-argyle,42,14,12,16,57,65,40,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,14,norwich-city,42,14,11,17,56,75,39,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,15,southampton,42,15,9,18,55,77,39,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,16,blackburn-rovers,42,14,10,18,71,80,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,17,sheffield-wednesday,42,14,10,18,49,56,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,18,swansea-town,42,13,12,17,45,73,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,19,newcastle-united,42,14,8,20,51,58,36,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,20,nottingham-forest,42,14,8,20,47,60,36,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,21,barnsley,42,11,14,17,50,64,36,relegated,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,22,stockport-county,42,11,9,22,43,70,31,relegated,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League

@@ -1,0 +1,57 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1922-10-22,club-america-mexico-city,real-club-espana-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-10-29,club-mexico-city-1910,asturias-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-10-29,guerra-y-marina-mexico-city,luz-y-fuerza-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-11-05,tranvias-mexico-city,germania-fv-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-11-05,club-america-mexico-city,club-mexico-city-1910,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-11-12,germania-fv-mexico-city,guerra-y-marina-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-11-12,real-club-espana-mexico-city,asturias-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-11-19,tranvias-mexico-city,luz-y-fuerza-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-11-19,asturias-mexico-city,club-america-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias; two own goals printed
+1922-11-26,real-club-espana-mexico-city,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-11-26,guerra-y-marina-mexico-city,tranvias-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-12-03,germania-fv-mexico-city,luz-y-fuerza-mexico-city,7,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-12-03,tranvias-mexico-city,club-america-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-12-10,asturias-mexico-city,guerra-y-marina-mexico-city,4,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-12-10,real-club-espana-mexico-city,germania-fv-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-12-17,luz-y-fuerza-mexico-city,club-mexico-city-1910,2,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-12-17,club-america-mexico-city,guerra-y-marina-mexico-city,7,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-12-24,asturias-mexico-city,tranvias-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-12-24,club-mexico-city-1910,germania-fv-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1922-12-31,real-club-espana-mexico-city,luz-y-fuerza-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1922-12-31,club-mexico-city-1910,guerra-y-marina-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-01-07,asturias-mexico-city,luz-y-fuerza-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-01-14,tranvias-mexico-city,real-club-espana-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-01-21,club-mexico-city-1910,tranvias-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-01-21,asturias-mexico-city,germania-fv-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-01-28,real-club-espana-mexico-city,guerra-y-marina-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-01-28,club-america-mexico-city,germania-fv-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;rescheduled match of round 12 (printed postponed on 7 January because of America's trip to Guatemala)
+1923-02-04,real-club-espana-mexico-city,club-america-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-02-11,asturias-mexico-city,club-mexico-city-1910,3,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-02-11,luz-y-fuerza-mexico-city,guerra-y-marina-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-02-18,germania-fv-mexico-city,tranvias-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-02-18,club-mexico-city-1910,club-america-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-02-25,guerra-y-marina-mexico-city,germania-fv-mexico-city,2,3,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-02-25,asturias-mexico-city,real-club-espana-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-03-04,luz-y-fuerza-mexico-city,tranvias-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-03-04,club-america-mexico-city,asturias-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-03-11,tranvias-mexico-city,guerra-y-marina-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-03-11,club-mexico-city-1910,real-club-espana-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-03-18,luz-y-fuerza-mexico-city,germania-fv-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-03-18,club-america-mexico-city,tranvias-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-03-25,guerra-y-marina-mexico-city,asturias-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-03-25,germania-fv-mexico-city,real-club-espana-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-04-01,club-mexico-city-1910,luz-y-fuerza-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-04-08,tranvias-mexico-city,asturias-mexico-city,1,5,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-04-08,germania-fv-mexico-city,club-mexico-city-1910,3,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-04-15,luz-y-fuerza-mexico-city,real-club-espana-mexico-city,2,3,,"SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana; printed ""Espana"""
+1923-04-15,guerra-y-marina-mexico-city,club-mexico-city-1910,1,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-04-22,luz-y-fuerza-mexico-city,asturias-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-04-22,club-america-mexico-city,germania-fv-mexico-city,1,4,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-04-29,real-club-espana-mexico-city,tranvias-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-04-29,luz-y-fuerza-mexico-city,club-america-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana
+1923-05-06,guerra-y-marina-mexico-city,club-america-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex23.html;rescheduled match of round 24 (printed postponed on 1 April because of Guerra y Marina's trip to Guadalajara); printed ""Guerra y Marina awd America"": Guerra y Marina did not start, match awarded to America 0-1"
+1923-05-06,tranvias-mexico-city,club-mexico-city-1910,0,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias
+1923-05-06,germania-fv-mexico-city,asturias-mexico-city,1,2,,"SRC:https://www.rsssf.org/tablesm/mex23.html;Campo Asturias; Germania left the field with 25 minutes remaining in protest of referee decisions, result stood"
+1923-05-13,guerra-y-marina-mexico-city,real-club-espana-mexico-city,0,3,,SRC:https://www.rsssf.org/tablesm/mex23.html;Parque Espana III
+1923-05-13,club-america-mexico-city,luz-y-fuerza-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex23.html;rescheduled match of round 13 (printed postponed on 14 January)

@@ -1,0 +1,18 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ards,glenavon,2,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,ballymena-united-fc,glentoran,1,0,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,bangor-ni,crusaders-fc,2,0,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,cliftonville,coleraine,4,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,derry-city,portadown,1,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,distillery,belfast-celtic,1,4,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,larne,linfield,0,4,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1,,newry-town,sirocco-works,2,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1r,,glenavon,ards,3,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+R1r,,sirocco-works,newry-town,1,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+QF,,ballymena-united-fc,belfast-celtic,3,1,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+QF,,bangor-ni,portadown,2,4,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+QF,,cliftonville,glenavon,3,0,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+QF,,linfield,newry-town,3,1,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+SF,,ballymena-united-fc,portadown,3,2,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+SF,,linfield,cliftonville,4,0,,,https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup
+F,1939-04-29,linfield,ballymena-united-fc,2,0,17500,"Solitude, Belfast","https://en.wikipedia.org/wiki/1938%E2%80%9339_Irish_Cup; page: Finlay 12, Marshall 54; referee H. A. Mortimer (Huddersfield)"

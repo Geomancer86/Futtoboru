@@ -1,0 +1,38 @@
+[
+  {
+    "season": "1892-93",
+    "club": "everton",
+    "item": "wage-offer",
+    "amount": "50 pounds down, 2 pounds per week, and a permanent situation (offer to A. Elliott, Morton half-back, refused)",
+    "source": ["https://bluecorrespondent.co.uk/1892-93/november1892.html"],
+    "confidence": "unverified",
+    "notes": "Dundee Evening Telegraph and Glasgow Evening Post, Tue 22 Nov 1892. One club's offer to one outside player, not a League minimum or maximum; item name is outside economy_build ITEM_MAP so it is evidence only."
+  },
+  {
+    "season": "1892-93",
+    "club": "everton",
+    "item": "bonus-limit",
+    "amount": "10 pounds (bonus limit)",
+    "source": ["https://bluecorrespondent.co.uk/1892-93/november1892.html"],
+    "confidence": "unverified",
+    "notes": "Lancashire Evening Post, Sat 5 Nov 1892, 'cabined, cribbed, confined by the 10 pound bonus' (a bonus cap, not a wage). Not a wage; evidence only."
+  },
+  {
+    "season": "1893-94",
+    "club": "blackburn-rovers",
+    "item": "wage-demand",
+    "amount": "3 pounds per week winter and summer, bonus of ten pounds (player's demand, rejected by the full committee)",
+    "source": ["https://bluecorrespondent.co.uk/1893-94/september1893.html"],
+    "confidence": "unverified",
+    "notes": "Cricket and Football Field, Sat 2 Sep 1893, 'Blackburn Notes and News' (John Southworth). A demand, not a paid wage; evidence only. Same player's letter, Blackburn Standard 9 Sep 1893, gives past pay: 2 pounds a week playing season and 10s a week close season (1890-91): another season, a note not a value."
+  },
+  {
+    "season": "1893-94",
+    "club": "league",
+    "item": "wage-proposal",
+    "amount": "maximum wage of 4 pounds a week (proposed by Derby County, Sept 1893; not enacted)",
+    "source": ["https://spartacus-educational.com/Fwages.htm"],
+    "confidence": "unverified",
+    "notes": "Spartacus Educational: 'In September, 1893, Derby County proposed that the Football League should impose a maximum wage of 4 pounds a week.' A proposal, not a rule or a paid wage; evidence only (item outside ITEM_MAP)."
+  }
+]

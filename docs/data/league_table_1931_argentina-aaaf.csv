@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1931,1,club-almagro,15,13,0,2,45,13,26,playoff for the title,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,2,estudiantil-porteno,15,12,2,1,31,17,26,champions after playoff; playoff for the title,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,3,social-y-sportivo-buenos-aires,15,11,0,4,26,16,22,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,4,club-el-porvenir,15,9,3,3,34,20,21,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,5,excursionistas-buenos-aires,15,7,3,5,36,27,17,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,6,nueva-chicago,15,7,3,5,22,24,17,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,7,argentino-de-quilmes,15,7,2,6,24,24,16,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,8,sportivo-palermo-buenos-aires,15,6,3,6,24,23,15,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,9,sportivo-barracas,15,5,4,6,35,30,14,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,10,barracas-central,15,5,4,6,22,26,14,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,11,atletico-estudiantes-buenos-aires,15,5,3,7,20,23,13,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,12,club-atletico-colegiales-argentina,15,4,5,6,20,26,13,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,13,club-atletico-defensores-de-belgrano,15,3,3,9,13,19,9,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,14,banfield-athletic-club,15,3,3,9,21,37,9,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,15,argentino-de-banfield,15,2,2,11,12,25,6,,SRC:https://www.rsssf.org/tablesa/arg31a.html
+1931,16,club-san-fernando,15,1,0,14,13,48,2,relegated,SRC:https://www.rsssf.org/tablesa/arg31a.html

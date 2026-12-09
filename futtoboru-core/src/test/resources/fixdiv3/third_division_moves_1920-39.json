@@ -1,0 +1,657 @@
+{
+  "_comment": "Research PM 2026-12-05 for FIX-DIV3 (D61 PM ask): per season 1920-21..1938-39, clubs promoted from each Third Division section and relegated from the Second, from the notes of the sourced docs/data/league_table_*.csv files (Wikipedia season pages, per row source). The section a relegated club joined is read from the next season's third_north/third_south table membership; promotions are checked against the next season's second-division table. No fetch, no inference; 1938-39 relegations have no next-season table (1939-40 abandoned).",
+  "rows": [
+    {
+      "season": "1920-21",
+      "promotedFromThird": [
+        {
+          "club": "crystal-palace",
+          "from": "third",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "stockport-county",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1921-22_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1921-22",
+      "promotedFromThird": [
+        {
+          "club": "stockport-county",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+        },
+        {
+          "club": "southampton",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "bradford-park-avenue",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1922-23_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+        },
+        {
+          "club": "bristol-city",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1922-23_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1922-23",
+      "promotedFromThird": [
+        {
+          "club": "nelson",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+        },
+        {
+          "club": "bristol-city",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "rotherham-county",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1923-24_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+        },
+        {
+          "club": "wolverhampton-wanderers",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1923-24_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1923-24",
+      "promotedFromThird": [
+        {
+          "club": "wolverhampton-wanderers",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+        },
+        {
+          "club": "portsmouth",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "nelson",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1924-25_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+        },
+        {
+          "club": "bristol-city",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1924-25_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1923%E2%80%9324_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1924-25",
+      "promotedFromThird": [
+        {
+          "club": "darlington",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+        },
+        {
+          "club": "swansea-town",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "crystal-palace",
+          "pos": 21,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1925-26_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+        },
+        {
+          "club": "coventry-city",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1925-26_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1925-26",
+      "promotedFromThird": [
+        {
+          "club": "grimsby-town",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+        },
+        {
+          "club": "reading",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "stoke",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1926-27_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+        },
+        {
+          "club": "stockport-county",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1926-27_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1926-27",
+      "promotedFromThird": [
+        {
+          "club": "stoke",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+        },
+        {
+          "club": "bristol-city",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "darlington",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1927-28_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+        },
+        {
+          "club": "bradford-city",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1927-28_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1927-28",
+      "promotedFromThird": [
+        {
+          "club": "bradford-park-avenue",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+        },
+        {
+          "club": "millwall-athletic",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "fulham",
+          "pos": 21,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1928-29_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+        },
+        {
+          "club": "south-shields",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1928-29_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1927%E2%80%9328_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1928-29",
+      "promotedFromThird": [
+        {
+          "club": "bradford-city",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+        },
+        {
+          "club": "charlton-athletic",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "burslem-port-vale",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1929-30_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+        },
+        {
+          "club": "clapton-orient",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1929-30_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1929-30",
+      "promotedFromThird": [
+        {
+          "club": "burslem-port-vale",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+        },
+        {
+          "club": "plymouth-argyle",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "hull-city",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1930-31_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+        },
+        {
+          "club": "notts-county",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1930-31_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1930-31",
+      "promotedFromThird": [
+        {
+          "club": "chesterfield-fc",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+        },
+        {
+          "club": "notts-county",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "reading",
+          "pos": 21,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1931-32_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+        },
+        {
+          "club": "cardiff-city",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1931-32_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1930%E2%80%9331_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1931-32",
+      "promotedFromThird": [
+        {
+          "club": "lincoln-city",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+        },
+        {
+          "club": "fulham",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "barnsley",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1932-33_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+        },
+        {
+          "club": "bristol-city",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1932-33_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1932-33",
+      "promotedFromThird": [
+        {
+          "club": "hull-city",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+        },
+        {
+          "club": "brentford",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "chesterfield-fc",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1933-34_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+        },
+        {
+          "club": "charlton-athletic",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1933-34_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1932%E2%80%9333_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1933-34",
+      "promotedFromThird": [
+        {
+          "club": "barnsley",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+        },
+        {
+          "club": "norwich-city",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "millwall-athletic",
+          "pos": 21,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1934-35_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+        },
+        {
+          "club": "lincoln-city",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1934-35_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1934-35",
+      "promotedFromThird": [
+        {
+          "club": "doncaster-rovers",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+        },
+        {
+          "club": "charlton-athletic",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "oldham-athletic",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1935-36_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+        },
+        {
+          "club": "notts-county",
+          "pos": 22,
+          "joined": "third-south",
+          "joinedBasis": "membership of league_table_1935-36_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1935-36",
+      "promotedFromThird": [
+        {
+          "club": "chesterfield-fc",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+        },
+        {
+          "club": "coventry-city",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "burslem-port-vale",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1936-37_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+        },
+        {
+          "club": "hull-city",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1936-37_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1936-37",
+      "promotedFromThird": [
+        {
+          "club": "stockport-county",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+        },
+        {
+          "club": "luton-town",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "bradford-city",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1937-38_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+        },
+        {
+          "club": "doncaster-rovers",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1937-38_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1936%E2%80%9337_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1937-38",
+      "promotedFromThird": [
+        {
+          "club": "tranmere-rovers",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+        },
+        {
+          "club": "millwall-athletic",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": true,
+          "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "barnsley",
+          "pos": 21,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1938-39_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+        },
+        {
+          "club": "stockport-county",
+          "pos": 22,
+          "joined": "third-north",
+          "joinedBasis": "membership of league_table_1938-39_third_*.csv",
+          "source": "https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League"
+        }
+      ]
+    },
+    {
+      "season": "1938-39",
+      "promotedFromThird": [
+        {
+          "club": "barnsley",
+          "from": "third-north",
+          "pos": 1,
+          "checkedNextSeason": null,
+          "source": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+        },
+        {
+          "club": "newport-county",
+          "from": "third-south",
+          "pos": 1,
+          "checkedNextSeason": null,
+          "source": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+        }
+      ],
+      "relegatedFromSecond": [
+        {
+          "club": "norwich-city",
+          "pos": 21,
+          "joined": null,
+          "joinedBasis": "1939-40 abandoned after three games (no table staged)",
+          "source": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+        },
+        {
+          "club": "tranmere-rovers",
+          "pos": 22,
+          "joined": null,
+          "joinedBasis": "1939-40 abandoned after three games (no table staged)",
+          "source": "https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League"
+        }
+      ]
+    }
+  ],
+  "problems": []
+}

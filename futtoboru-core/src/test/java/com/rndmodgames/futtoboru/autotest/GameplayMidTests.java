@@ -40,5 +40,10 @@ class GameplayMidTests extends BaseTest {
         p.onFailure = r -> GameplayRun.writeReport("mid", "mid: one season (FAILED)", r.report());
         GameplayRun run = GameplayRun.play(p);
         GameplayRun.writeReport("mid", "mid: one season", run.report());
+        // S-02: the bot recruits as the player does (R-07): a season of Shortlist letters ends in offers and a signing
+        org.junit.jupiter.api.Assertions.assertTrue(run.bot.actions.offersMade > 0, "the bot made no offer");
+        org.junit.jupiter.api.Assertions.assertTrue(run.bot.actions.signed > 0, "the bot signed nobody");
+        // SQD-03b: AI clubs approach each other's men in a real season, not only in a trimmed fixture
+        org.junit.jupiter.api.Assertions.assertTrue(run.aiApproaches >= 1, "no AI-to-AI approach in a season");
     }
 }

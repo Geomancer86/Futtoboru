@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1911-12,1,reforma-athletic-club-mexico-city,4,3,0,1,7,1,6,"printed ""(playoff)""; level on points with Pachuca",SRC:https://www.rsssf.org/tablesm/mex1912.html
+1911-12,2,cf-pachuca,4,3,0,1,2,6,6,"printed ""(playoff)""",SRC:https://www.rsssf.org/tablesm/mex1912.html
+1911-12,3,club-mexico-city-1910,4,0,0,4,0,2,0,,SRC:https://www.rsssf.org/tablesm/mex1912.html
+1911-12,4,british-club-mexico-city,,,,,,0,,"printed ""(withdrew)"": no matches counted; GA 0 printed, other columns printed ""-""",SRC:https://www.rsssf.org/tablesm/mex1912.html

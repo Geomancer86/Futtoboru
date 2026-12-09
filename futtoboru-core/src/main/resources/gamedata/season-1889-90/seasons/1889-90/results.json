@@ -1,0 +1,1687 @@
+[
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-07",
+    "home": "aston-villa",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-07",
+    "home": "everton",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 12000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-07",
+    "home": "stoke",
+    "away": "derby-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-07",
+    "home": "wolverhampton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-14",
+    "home": "aston-villa",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-14",
+    "home": "blackburn-rovers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 9000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-14",
+    "home": "bolton-wanderers",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-14",
+    "home": "derby-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-14",
+    "home": "everton",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 11000,
+    "source": "SFS;WP-BUR att:WP-BUR att:https://stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-14",
+    "home": "preston-north-end",
+    "away": "stoke",
+    "homeGoals": 10,
+    "awayGoals": 0,
+    "attendance": 7000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-16",
+    "home": "wolverhampton-wanderers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-21",
+    "home": "aston-villa",
+    "away": "preston-north-end",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-21",
+    "home": "blackburn-rovers",
+    "away": "derby-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-21",
+    "home": "bolton-wanderers",
+    "away": "everton",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 4500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-21",
+    "home": "burnley",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-21",
+    "home": "notts-county",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season att:https://stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-28",
+    "home": "accrington",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-28",
+    "home": "burnley",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-28",
+    "home": "derby-county",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-28",
+    "home": "everton",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-28",
+    "home": "stoke",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-28",
+    "home": "west-bromwich-albion",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 10122,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-09-30",
+    "home": "everton",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-05",
+    "home": "burnley",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 6,
+    "attendance": 8000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-05",
+    "home": "derby-county",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-05",
+    "home": "notts-county",
+    "away": "stoke",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-05",
+    "home": "preston-north-end",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-05",
+    "home": "wolverhampton-wanderers",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-12",
+    "home": "accrington",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 8,
+    "attendance": 3000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-12",
+    "home": "aston-villa",
+    "away": "derby-county",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-12",
+    "home": "bolton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 6,
+    "attendance": 10000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-12",
+    "home": "burnley",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-12",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 3800,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-19",
+    "home": "accrington",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-19",
+    "home": "blackburn-rovers",
+    "away": "aston-villa",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-19",
+    "home": "derby-county",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-19",
+    "home": "notts-county",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-19",
+    "home": "stoke",
+    "away": "bolton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-19",
+    "home": "west-bromwich-albion",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "attendance": 1550,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-26",
+    "home": "aston-villa",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-26",
+    "home": "blackburn-rovers",
+    "away": "burnley",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-26",
+    "home": "bolton-wanderers",
+    "away": "notts-county",
+    "homeGoals": 0,
+    "awayGoals": 4,
+    "attendance": 3500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-26",
+    "home": "derby-county",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 3000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-26",
+    "home": "everton",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-10-26",
+    "home": "preston-north-end",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-02",
+    "home": "aston-villa",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-02",
+    "home": "blackburn-rovers",
+    "away": "preston-north-end",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 15000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-02",
+    "home": "everton",
+    "away": "stoke",
+    "homeGoals": 8,
+    "awayGoals": 0,
+    "attendance": 7500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-02",
+    "home": "notts-county",
+    "away": "burnley",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 1000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-04",
+    "home": "west-bromwich-albion",
+    "away": "bolton-wanderers",
+    "homeGoals": 6,
+    "awayGoals": 3,
+    "attendance": 4813,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-09",
+    "home": "bolton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 7500,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-09",
+    "home": "burnley",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 4000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-09",
+    "home": "notts-county",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 5500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-09",
+    "home": "preston-north-end",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-09",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 1500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-09",
+    "home": "west-bromwich-albion",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 5100,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-11",
+    "home": "stoke",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 5500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-16",
+    "home": "accrington",
+    "away": "derby-county",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-16",
+    "home": "blackburn-rovers",
+    "away": "notts-county",
+    "homeGoals": 9,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-16",
+    "home": "bolton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-16",
+    "home": "everton",
+    "away": "preston-north-end",
+    "homeGoals": 1,
+    "awayGoals": 5,
+    "attendance": 18000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-16",
+    "home": "stoke",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 3900,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-23",
+    "home": "aston-villa",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 6000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-23",
+    "home": "blackburn-rovers",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-23",
+    "home": "derby-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "attendance": 4000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-23",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-23",
+    "home": "west-bromwich-albion",
+    "away": "burnley",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 7100,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-30",
+    "home": "accrington",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-30",
+    "home": "blackburn-rovers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 6600,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-30",
+    "home": "bolton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-11-30",
+    "home": "preston-north-end",
+    "away": "burnley",
+    "homeGoals": 6,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-07",
+    "home": "aston-villa",
+    "away": "stoke",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-07",
+    "home": "bolton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 3500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-07",
+    "home": "everton",
+    "away": "notts-county",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 5000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-07",
+    "home": "preston-north-end",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 12000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-07",
+    "home": "wolverhampton-wanderers",
+    "away": "burnley",
+    "homeGoals": 9,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-14",
+    "home": "notts-county",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-21",
+    "home": "blackburn-rovers",
+    "away": "bolton-wanderers",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-21",
+    "home": "notts-county",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-21",
+    "home": "preston-north-end",
+    "away": "everton",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-21",
+    "home": "west-bromwich-albion",
+    "away": "accrington",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-21",
+    "home": "wolverhampton-wanderers",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-23",
+    "home": "stoke",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-25",
+    "home": "preston-north-end",
+    "away": "aston-villa",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 9000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-26",
+    "home": "aston-villa",
+    "away": "accrington",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 2000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-26",
+    "home": "derby-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 4500,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-26",
+    "home": "west-bromwich-albion",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 10065,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-26",
+    "home": "wolverhampton-wanderers",
+    "away": "blackburn-rovers",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 19000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-28",
+    "home": "accrington",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-28",
+    "home": "blackburn-rovers",
+    "away": "everton",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "attendance": 12000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-28",
+    "home": "derby-county",
+    "away": "aston-villa",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 8000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1889-12-28",
+    "home": "wolverhampton-wanderers",
+    "away": "west-bromwich-albion",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 8500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-01",
+    "home": "accrington",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 6,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-04",
+    "home": "accrington",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-04",
+    "home": "blackburn-rovers",
+    "away": "stoke",
+    "homeGoals": 8,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-04",
+    "home": "derby-county",
+    "away": "burnley",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-04",
+    "home": "everton",
+    "away": "aston-villa",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "attendance": 10000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-04",
+    "home": "west-bromwich-albion",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 4700,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-04",
+    "home": "wolverhampton-wanderers",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 10000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-11",
+    "home": "burnley",
+    "away": "stoke",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-11",
+    "home": "notts-county",
+    "away": "bolton-wanderers",
+    "homeGoals": 3,
+    "awayGoals": 5,
+    "attendance": 2000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-11",
+    "home": "preston-north-end",
+    "away": "derby-county",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-11",
+    "home": "west-bromwich-albion",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "attendance": 5100,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-25",
+    "home": "aston-villa",
+    "away": "bolton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-01-25",
+    "home": "wolverhampton-wanderers",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-08",
+    "home": "accrington",
+    "away": "west-bromwich-albion",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "attendance": 2100,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-08",
+    "home": "bolton-wanderers",
+    "away": "stoke",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-08",
+    "home": "burnley",
+    "away": "everton",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 6000,
+    "source": "SFS;WP-BUR att:WP-BUR att:https://stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-08",
+    "home": "derby-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-15",
+    "home": "derby-county",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "attendance": 2000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-18",
+    "home": "notts-county",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-22",
+    "home": "accrington",
+    "away": "everton",
+    "homeGoals": 5,
+    "awayGoals": 3,
+    "attendance": 6000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-22",
+    "home": "burnley",
+    "away": "blackburn-rovers",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "attendance": 7000,
+    "source": "WP-BUR;Wiki-matrix att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-02-24",
+    "home": "bolton-wanderers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-01",
+    "home": "burnley",
+    "away": "bolton-wanderers",
+    "homeGoals": 7,
+    "awayGoals": 0,
+    "source": "SFS"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-01",
+    "home": "preston-north-end",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 3,
+    "attendance": 7000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-01",
+    "home": "stoke",
+    "away": "accrington",
+    "homeGoals": 7,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-08",
+    "home": "burnley",
+    "away": "derby-county",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "attendance": 2000,
+    "source": "SFS;WP-BUR att:WP-BUR"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-08",
+    "home": "everton",
+    "away": "west-bromwich-albion",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 8400,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-10",
+    "home": "stoke",
+    "away": "burnley",
+    "homeGoals": 3,
+    "awayGoals": 4,
+    "attendance": 2000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-13",
+    "home": "notts-county",
+    "away": "accrington",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-15",
+    "home": "accrington",
+    "away": "preston-north-end",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-15",
+    "home": "burnley",
+    "away": "notts-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-15",
+    "home": "everton",
+    "away": "derby-county",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 12000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-15",
+    "home": "west-bromwich-albion",
+    "away": "stoke",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 1600,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-15",
+    "home": "wolverhampton-wanderers",
+    "away": "bolton-wanderers",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-17",
+    "home": "bolton-wanderers",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SFS"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-17",
+    "home": "stoke",
+    "away": "aston-villa",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 3150,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-22",
+    "home": "west-bromwich-albion",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "attendance": 4000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-24",
+    "home": "stoke",
+    "away": "notts-county",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "attendance": 2500,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-27",
+    "home": "notts-county",
+    "away": "preston-north-end",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "attendance": 3000,
+    "source": "SFS att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season"
+  },
+  {
+    "edition": "football-league-1889-90",
+    "date": "1890-03-31",
+    "home": "aston-villa",
+    "away": "blackburn-rovers",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 6000,
+    "source": "SFS att:https://www.stevesfootballstats.uk/football_league_1889-90.html"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "preston-north-end",
+    "away": "newton-heath",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "stoke",
+    "away": "old-westminsters",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "blackburn-rovers",
+    "away": "sunderland",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "sheffield-wednesday",
+    "away": "swifts",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "bootle",
+    "away": "sunderland-albion",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "WP-FAC Sunderland Albion disqualified (ineligible players Sawers and McKechnie): Bootle go through"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "bolton-wanderers",
+    "away": "distillery",
+    "homeGoals": 10,
+    "awayGoals": 2,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "accrington",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "attendance": 3400,
+    "source": "WP-FAC match void; replayed att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "south-shore",
+    "away": "aston-villa",
+    "homeGoals": 2,
+    "awayGoals": 4,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "wolverhampton-wanderers",
+    "away": "old-carthusians",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "derby-midland",
+    "away": "nottingham-forest",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "lincoln-city",
+    "away": "chester",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "everton",
+    "away": "derby-county",
+    "homeGoals": 11,
+    "awayGoals": 2,
+    "attendance": 10000,
+    "source": "WP-FAC att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "newcastle-west-end",
+    "away": "grimsby-town",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "birmingham-st-georges",
+    "away": "notts-county",
+    "homeGoals": 4,
+    "awayGoals": 4,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "small-heath",
+    "away": "clapton",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1",
+    "date": "1890-01-18",
+    "home": "sheffield-united",
+    "away": "burnley",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "attendance": 2000,
+    "source": "WP-FAC att:https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1r",
+    "date": "1890-01-25",
+    "home": "accrington",
+    "away": "west-bromwich-albion",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "attendance": 5300,
+    "source": "WP-FAC att:https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R1r",
+    "date": "1890-01-25",
+    "home": "notts-county",
+    "away": "birmingham-st-georges",
+    "homeGoals": 6,
+    "awayGoals": 2,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "preston-north-end",
+    "away": "lincoln-city",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "stoke",
+    "away": "everton",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "attendance": 5000,
+    "source": "WP-FAC att:press-1890-gate-stoke-everton-0201"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "notts-county",
+    "away": "aston-villa",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "blackburn-rovers",
+    "away": "grimsby-town",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "sheffield-wednesday",
+    "away": "accrington",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "bootle",
+    "away": "derby-midland",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "bolton-wanderers",
+    "away": "sheffield-united",
+    "homeGoals": 13,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R2",
+    "date": "1890-02-01",
+    "home": "wolverhampton-wanderers",
+    "away": "small-heath",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3",
+    "date": "1890-02-15",
+    "home": "preston-north-end",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3",
+    "date": "1890-02-15",
+    "home": "sheffield-wednesday",
+    "away": "notts-county",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "WP-FAC match void; replayed"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3",
+    "date": "1890-02-15",
+    "home": "bootle",
+    "away": "blackburn-rovers",
+    "homeGoals": 0,
+    "awayGoals": 7,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3",
+    "date": "1890-02-15",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "WP-FAC match void; replayed"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3r",
+    "date": "1890-02-22",
+    "home": "sheffield-wednesday",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "WP-FAC match void; replayed again"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3r",
+    "date": "1890-02-22",
+    "home": "wolverhampton-wanderers",
+    "away": "stoke",
+    "homeGoals": 8,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "R3r2",
+    "date": "1890-03-03",
+    "home": "sheffield-wednesday",
+    "away": "notts-county",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "SF",
+    "date": "1890-03-08",
+    "home": "blackburn-rovers",
+    "away": "wolverhampton-wanderers",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "SF",
+    "date": "1890-03-08",
+    "home": "sheffield-wednesday",
+    "away": "bolton-wanderers",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "WP-FAC"
+  },
+  {
+    "edition": "fa-cup-1889-90",
+    "round": "F",
+    "date": "1890-03-29",
+    "home": "blackburn-rovers",
+    "away": "sheffield-wednesday",
+    "homeGoals": 6,
+    "awayGoals": 1,
+    "attendance": 20000,
+    "venue": "Kennington Oval",
+    "source": "WP-FAC att:https://en.wikipedia.org/wiki/List_of_FA_Cup_finals"
+  }
+]

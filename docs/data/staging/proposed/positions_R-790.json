@@ -1,0 +1,41 @@
+{
+  "_comment": "R-790: 1898-99 positions not yet staged. Medium = season-specific: 1898-99 season pages (Port Vale, Small Heath, Liverpool, Stoke, Manchester City as staged ardwick, Newcastle) print a position per squad man; the 1899 FA Cup final page prints the Sheffield United and Derby County line-up positions (RB/LB/RH/CH/LH/RW/IR/CF/IL/LW). Mapping: FB/RB/LB full-back, HB/RH/CH/LH half-back, forwards/wingers/inside men forward, GK goalkeeper. DF/MF-only labels not written. Men already positioned in other files skipped.",
+  "rows": [
+    {
+      "person": "fred-geary-1868",
+      "nameAsPrinted": "Fred Geary",
+      "club": "liverpool",
+      "season": "1898-99",
+      "position": "forward",
+      "printedAs": "FW",
+      "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Season page squad table prints the position; one man of that name in the squad"
+    },
+    {
+      "person": "matthew-mcqueen-1865",
+      "nameAsPrinted": "Matt McQueen",
+      "club": "liverpool",
+      "season": "1898-99",
+      "position": "goalkeeper",
+      "printedAs": "GK",
+      "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_Liverpool_F.C._season",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Season page squad table prints the position; one man of that name in the squad"
+    },
+    {
+      "person": "alf-wood-1865-2",
+      "nameAsPrinted": "Alf Wood",
+      "club": "stoke",
+      "season": "1898-99",
+      "position": "half-back",
+      "printedAs": "HB",
+      "source": "https://en.wikipedia.org/wiki/1898%E2%80%9399_Stoke_F.C._season",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Season page squad table prints the position; one man of that name in the squad"
+    }
+  ]
+}

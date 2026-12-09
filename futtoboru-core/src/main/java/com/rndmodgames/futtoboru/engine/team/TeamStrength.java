@@ -41,6 +41,8 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
             return 1.05;
         case ONE_TWO_SEVEN:
             return 1.09;
+        case ONE_THREE_SIX: // TAC-03: six forwards, one back (placeholder)
+            return 1.05;
         default:
             return 1.0;
         }
@@ -52,6 +54,8 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
             return 0.94;
         case ONE_TWO_SEVEN:
             return 0.87;
+        case ONE_THREE_SIX: // TAC-03: one back caught square (placeholder)
+            return 0.90;
         default:
             return 1.0;
         }
@@ -61,6 +65,7 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
     static double positionScoringWeight(Position slot) {
         switch (slot) {
         case CENTRE_FORWARD:
+        case STRIKER: // TAC65-01: the modern spearhead scores like the old centre (placeholder)
             return 10;
         case INSIDE_RIGHT:
         case INSIDE_LEFT:
@@ -69,8 +74,11 @@ public record TeamStrength(double attack, double defence, int men, int outOfPosi
         case LEFT_WING:
             return 6;
         case HALF_BACK:
+        case WING_HALF:
             return 1.5;
         case FULL_BACK:
+        case CENTRE_HALF:
+        case SWEEPER:
             return 0.4;
         default:
             return 0.05;

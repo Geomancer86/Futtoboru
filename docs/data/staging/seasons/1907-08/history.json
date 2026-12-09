@@ -1,0 +1,104 @@
+[
+  {
+    "id": "history-league-table-1907-08-first",
+    "kind": "other",
+    "date": "1908",
+    "clubs": [
+      "newton-heath",
+      "aston-villa",
+      "ardwick",
+      "newcastle-united",
+      "sheffield-wednesday",
+      "middlesbrough",
+      "bury",
+      "liverpool",
+      "nottingham-forest",
+      "bristol-city",
+      "everton",
+      "preston-north-end",
+      "chelsea",
+      "blackburn-rovers",
+      "royal-arsenal",
+      "sunderland",
+      "sheffield-united",
+      "notts-county",
+      "bolton-wanderers",
+      "small-heath"
+    ],
+    "summary": "Final 1907-08 First Division table (position, club, points): 1 newton-heath 52; 2 aston-villa 43; 3 ardwick 43; 4 newcastle-united 42; 5 sheffield-wednesday 42; 6 middlesbrough 41; 7 bury 39; 8 liverpool 38; 9 nottingham-forest 37; 10 bristol-city 36; 11 everton 36; 12 preston-north-end 36; 13 chelsea 36; 14 blackburn-rovers 36; 15 royal-arsenal 36; 16 sunderland 35; 17 sheffield-united 35; 18 notts-county 34; 19 bolton-wanderers 33; 20 small-heath 30. Champions: Manchester United (52; their first title). Relegated: Bolton Wanderers (19th, 33) and Birmingham (20th, 30). The page notes the only occasion in League history two teams finished with identical records (Woolwich Arsenal and Blackburn Rovers, tied 14th); Birmingham is `small-heath`, Manchester City `ardwick`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1907-08_first.csv. Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`, Birmingham `small-heath`."
+  },
+  {
+    "id": "history-league-table-1907-08-second",
+    "kind": "other",
+    "date": "1908",
+    "clubs": [
+      "bradford-city",
+      "leicester-fosse",
+      "oldham-athletic",
+      "fulham",
+      "west-bromwich-albion",
+      "derby-county",
+      "burnley",
+      "hull-city",
+      "wolverhampton-wanderers",
+      "stoke",
+      "gainsborough-trinity",
+      "leeds-city",
+      "stockport-county",
+      "clapton-orient",
+      "blackpool",
+      "barnsley",
+      "glossop-north-end",
+      "grimsby-town",
+      "chesterfield-town",
+      "lincoln-city"
+    ],
+    "summary": "Final 1907-08 Second Division table (position, club, points): 1 bradford-city 54; 2 leicester-fosse 52; 3 oldham-athletic 50; 4 fulham 49; 5 west-bromwich-albion 47; 6 derby-county 46; 7 burnley 46; 8 hull-city 46; 9 wolverhampton-wanderers 37; 10 stoke 37; 11 gainsborough-trinity 35; 12 leeds-city 32; 13 stockport-county 32; 14 clapton-orient 32; 15 blackpool 31; 16 barnsley 30; 17 glossop-north-end 30; 18 grimsby-town 30; 19 chesterfield-town 23; 20 lincoln-city 21. Champions: Bradford City (54; their first Second Division title), promoted with Leicester Fosse (52). Oldham Athletic (3rd, 50) and Fulham (4th, 49) were in their first League season. Bottom three as printed: Grimsby Town (18th, 30 points; first election, Pass), Chesterfield Town (19th, 23; fourth election, Pass) and Lincoln City (20th, 21; sixth election, Fail). Stoke (10th, 37) \"also left the league after finishing in 10th place\" (City Ground note; the Wikipedia infobox lists Stoke as resigned).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1907-08_second.csv. Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`, Birmingham `small-heath`."
+  },
+  {
+    "id": "history-fa-cup-final-1907-08",
+    "date": "1908-04-25",
+    "clubs": [
+      "wolverhampton-wanderers",
+      "newcastle-united"
+    ],
+    "summary": "1907-08 FA Cup final: Wolverhampton Wanderers 3-1 Newcastle United, Crystal Palace Park, Sat 25 April 1908 (74,967; referee T. P. Campbell; Kenneth Hunt, George Hedley and Billy Harrison for Wolves, James Howie for Newcastle). Wolves were a Second Division club; a record thirteen First Division clubs lost to lower-division opponents. Semi-finals Sat 28 March 1908 (Newcastle United 6-0 Fulham at Anfield; Wolverhampton Wanderers 2-0 Southampton at Stamford Bridge).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1908",
+    "kind": "agm",
+    "date": "1908",
+    "clubs": [
+      "grimsby-town",
+      "chesterfield-town",
+      "lincoln-city",
+      "stoke",
+      "bradford-park-avenue",
+      "tottenham-hotspur"
+    ],
+    "summary": "1908 annual meeting (year only; no day, vote count, venue or proposer printed on any page read). City Ground list of re-elections for 1907-08 (Second Division): Grimsby Town 18th (first election) Pass; Chesterfield 19th (fourth election) Pass; Lincoln City 20th (sixth election) Fail; note: \"Bradford Park Avenue and Tottenham Hotspur replace them and Lincoln City\" and \"Stoke City also left the league after finishing in 10th place\". The Wikipedia 1907-08 infobox lists Stoke as resigned.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer (marked placeholder by the year-only date)."
+  }
+]

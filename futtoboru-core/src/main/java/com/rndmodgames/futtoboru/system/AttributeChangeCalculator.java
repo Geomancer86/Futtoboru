@@ -167,6 +167,7 @@ public class AttributeChangeCalculator {
             case "Perception": return player.getPerception();
             case "Positioning": return player.getPositioning();
             case "Teamwork": return player.getTeamwork();
+            case "Football IQ": return player.getFootballIq();
             
             // Technical
             case "Dribbling": return player.getDribbling();

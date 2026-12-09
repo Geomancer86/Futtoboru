@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1947,1,river-plate-buenos-aires,30,22,4,4,90,37,48,champions,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,2,boca-juniors,30,17,8,5,70,43,42,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,3,club-atletico-independiente,30,17,7,6,66,42,41,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,4,estudiantes-la-plata,30,15,7,8,64,35,37,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,5,san-lorenzo-de-almagro,30,13,11,6,71,43,37,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,6,racing-club-avellaneda,30,15,6,9,63,45,36,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,7,chacarita-juniors,30,14,4,12,66,52,32,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,8,velez-sarsfield,30,11,7,12,51,44,29,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,9,platense,30,9,8,13,38,54,26,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,10,rosario-central,30,9,7,14,55,68,25,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,11,club-atletico-huracan,30,10,4,16,59,73,24,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,12,newells-old-boys,30,7,10,13,45,63,24,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,13,club-atletico-lanus,30,7,7,16,46,70,21,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,14,club-atletico-tigre,30,6,8,16,48,80,20,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,15,banfield-athletic-club,30,7,6,17,40,80,20,,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1947,16,club-atletico-atlanta,30,4,10,16,31,74,18,relegated,SRC:https://www.rsssf.org/tablesa/arg47.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html

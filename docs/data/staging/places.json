@@ -1,0 +1,5434 @@
+[
+  {
+    "id": "preston",
+    "name": "Preston",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Preston,_Lancashire",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Preston North End, Deepdale. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 96500,
+      "year": 1881
+    },
+    "lat": 53.759,
+    "lon": -2.699
+  },
+  {
+    "id": "blackburn",
+    "name": "Blackburn",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackburn",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Blackburn Rovers, Leamington Road; 1890 FA Cup winners. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 104000,
+      "year": 1881
+    },
+    "lat": 53.748,
+    "lon": -2.482
+  },
+  {
+    "id": "bolton",
+    "name": "Bolton",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "population": {
+      "count": 146487,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolton",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Bolton Wanderers, Pikes Lane. The 1891 figure is the one the Wikipedia article gives first in its population table; its boundary (county borough or town) is not stated, 1881 not found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "lat": 53.5783,
+    "lon": -2.43
+  },
+  {
+    "id": "accrington",
+    "name": "Accrington",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington",
+      "https://test.visionofbritain.org.uk/unit/10101098/cube/TOT_POP"
+    ],
+    "notes": "Accrington, Thorneyholme Road; the smallest town of the 1888 League. Accrington, Thorneyholme Road; the smallest town of the 1888 League. | R-06 population: Accrington Urban Sanitary District, 1891 census.",
+    "lat": 53.7534,
+    "lon": -2.3638,
+    "population": {
+      "count": 38603,
+      "year": 1891
+    }
+  },
+  {
+    "id": "burnley",
+    "name": "Burnley",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "population": {
+      "count": 87016,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley"
+    ],
+    "notes": "Burnley, Turf Moor. 1891 figure from the article text; boundary not stated, 1881 not found.",
+    "lat": 53.789,
+    "lon": -2.248
+  },
+  {
+    "id": "darwen",
+    "name": "Darwen",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen",
+      "https://test.visionofbritain.org.uk/unit/10055647/cube/TOT_POP"
+    ],
+    "notes": "Darwen, Barley Bank; a cotton town. Darwen, Barley Bank; a cotton town. | R-06 population: Darwen Urban Sanitary District, 1891 census.",
+    "lat": 53.698,
+    "lon": -2.461,
+    "population": {
+      "count": 34192,
+      "year": 1891
+    }
+  },
+  {
+    "id": "newton-heath",
+    "name": "Newton Heath",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newton_Heath"
+    ],
+    "notes": "Newton Heath LYR, North Road. A district of Manchester, incorporated into the city in 1890; historically Lancashire. No census figure found. | 1890-91 lane: District of Manchester (home of Newton Heath, Football Alliance).",
+    "lat": 53.5,
+    "lon": -2.1833
+  },
+  {
+    "id": "liverpool",
+    "name": "Liverpool",
+    "kind": "city",
+    "area": "liverpool",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Liverpool",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Everton, Anfield (Anfield is a district of Liverpool). Census figure not found in the sources read; core areas.json gives an 1881 estimate for the rate area. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 552500,
+      "year": 1881
+    },
+    "lat": 53.4072,
+    "lon": -2.9917
+  },
+  {
+    "id": "bootle",
+    "name": "Bootle",
+    "kind": "town",
+    "area": "liverpool",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Bootle, Hawthorne Road; a dock town, with heavy Irish immigration. No census figure found. Bootle, Hawthorne Road; a dock town, with heavy Irish immigration. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.4457,
+    "lon": -2.9891,
+    "population": {
+      "count": 49888,
+      "year": 1891
+    }
+  },
+  {
+    "id": "birmingham",
+    "name": "Birmingham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Aston Villa (Perry Barr), Small Heath (Muntz Street) and Birmingham St George's (Cape Hill) all lay in or beside Birmingham. No census figure found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 400800,
+      "year": 1881
+    },
+    "lat": 52.48,
+    "lon": -1.9025
+  },
+  {
+    "id": "wolverhampton",
+    "name": "Wolverhampton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wolverhampton",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Wolverhampton Wanderers, Dudley Road. No census figure found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 75800,
+      "year": 1881
+    },
+    "lat": 52.5833,
+    "lon": -2.1333
+  },
+  {
+    "id": "west-bromwich",
+    "name": "West Bromwich",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "population": {
+      "count": 56295,
+      "year": 1881
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich"
+    ],
+    "notes": "West Bromwich Albion, Stoney Lane. 1881 census figure from the Wikipedia article's historical table (1891: 59,538); boundary not stated.",
+    "lat": 52.519,
+    "lon": -1.995
+  },
+  {
+    "id": "walsall",
+    "name": "Walsall",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Walsall Town Swifts, The Chuckery. No census figure found. Walsall Town Swifts, The Chuckery. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.58,
+    "lon": -1.98,
+    "population": {
+      "count": 71789,
+      "year": 1891
+    }
+  },
+  {
+    "id": "derby",
+    "name": "Derby",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derby",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Derby County, Racecourse Ground. No census figure found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 81200,
+      "year": 1881
+    },
+    "lat": 52.9247,
+    "lon": -1.478
+  },
+  {
+    "id": "nottingham",
+    "name": "Nottingham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "population": {
+      "count": 159000,
+      "year": 1881
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Notts County (Trent Bridge) and Nottingham Forest (Gregory Ground, Lenton). The Wikipedia article's table gives about 159,000 for 1881, rounded, boundary not stated (the city was extended in 1877). | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). City status 1897; a town in 1890-91 (kind shown as the modern place).",
+    "lat": 52.96,
+    "lon": -1.15
+  },
+  {
+    "id": "long-eaton",
+    "name": "Long Eaton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton",
+      "https://test.visionofbritain.org.uk/unit/10167346/cube/TOT_POP"
+    ],
+    "notes": "Long Eaton Rangers, Recreation Ground (Derbyshire). Exceeded 10,000 people only by 1900. No 1881/1891 figure found. Long Eaton Rangers, Recreation Ground (Derbyshire). Exceeded 10,000 people only by 1900. No 1881/1891 figure found. | R-06 population: Long Eaton Urban Sanitary District, 1891 census.",
+    "lat": 52.898,
+    "lon": -1.271,
+    "population": {
+      "count": 9636,
+      "year": 1891
+    }
+  },
+  {
+    "id": "stoke-upon-trent",
+    "name": "Stoke-upon-Trent",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke-on-Trent",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Stoke, Victoria Ground. A pottery town; the 'Stoke' of core areas.json. No census figure found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). The figure is the Wikipedia list row 'Stoke' (the Potteries); the later city of Stoke-on-Trent dates from 1910.",
+    "population": {
+      "count": 152400,
+      "year": 1881
+    },
+    "lat": 53.0255,
+    "lon": -2.1761
+  },
+  {
+    "id": "sheffield",
+    "name": "Sheffield",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "The Wednesday, Olive Grove; Sheffield became a city only in 1893. No 1881/1891 figure found (the article gives 1801 and 1901). | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). City status 1893.",
+    "population": {
+      "count": 284500,
+      "year": 1881
+    },
+    "lat": 53.3808,
+    "lon": -1.4703
+  },
+  {
+    "id": "sunderland",
+    "name": "Sunderland",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland",
+      "https://en.wikipedia.org/wiki/Sunderland,_Tyne_and_Wear",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Sunderland Albion (Blue House Field, Hendon). Sunderland A.F.C. was elected to the League in 1890. No census figure found. | 1890-91 lane: Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md).",
+    "population": {
+      "count": 116500,
+      "year": 1881
+    },
+    "lat": 54.9044,
+    "lon": -1.3811
+  },
+  {
+    "id": "crewe",
+    "name": "Crewe",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe",
+      "https://test.visionofbritain.org.uk/unit/10029788/cube/TOT_POP"
+    ],
+    "notes": "Crewe Alexandra, Alexandra Recreation Ground; a railway-works town. About 40,000 by 1871 per the article (approximate, not a census figure given), so left unstated. Crewe Alexandra, Alexandra Recreation Ground; a railway-works town. About 40,000 by 1871 per the article (approximate, not a census figure given), so left unstated. | R-06 population: Crewe Urban Sanitary District, 1891 census.",
+    "lat": 53.099,
+    "lon": -2.44,
+    "population": {
+      "count": 28761,
+      "year": 1891
+    }
+  },
+  {
+    "id": "grimsby",
+    "name": "Grimsby",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Grimsby Town, Abbey Park. No 1881/1891 figure found. Grimsby Town, Abbey Park. No 1881/1891 figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.5675,
+    "lon": -0.08,
+    "population": {
+      "count": 51934,
+      "year": 1891
+    }
+  },
+  {
+    "id": "manchester",
+    "name": "Manchester",
+    "kind": "city",
+    "area": "lancashire",
+    "population": {
+      "count": 341400,
+      "year": 1881
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manchester",
+      "https://en.wikipedia.org/wiki/List_of_towns_and_cities_in_England_by_historical_population"
+    ],
+    "notes": "Population is the 1881 figure of the Wikipedia historical-population list (rounded to 100); 1891 census not reachable from a cited page (see RESEARCH.md). Manchester became a city in 1853.",
+    "lat": 53.4794,
+    "lon": -2.2453,
+    "country": "england"
+  },
+  {
+    "id": "aston",
+    "name": "Aston",
+    "kind": "district",
+    "area": "england-other",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston,_Birmingham",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Aston"
+    ],
+    "notes": "Aston Villa's district of Birmingham. Aston Villa's district of Birmingham. | R-06 population: Aston Manor urban district (the local-government unit for Aston), 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "population": {
+      "count": 68639,
+      "year": 1891
+    },
+    "country": "england",
+    "lat": 52.5,
+    "lon": -1.88
+  },
+  {
+    "id": "small-heath",
+    "name": "Small Heath",
+    "kind": "district",
+    "area": "england-other",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Small_Heath,_Birmingham",
+      "https://en.wikipedia.org/wiki/Small_Heath"
+    ],
+    "notes": "Small Heath's district of Birmingham.",
+    "lat": 52.4629,
+    "lon": -1.8542,
+    "country": "england"
+  },
+  {
+    "id": "london",
+    "name": "London",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/London"
+    ],
+    "notes": "Old Westminsters (Vincent Square), Swifts via Kennington Oval; the capital. Population: 1881 figure of the Wikipedia historical-population list, rounded.",
+    "population": {
+      "count": 3814600,
+      "year": 1881
+    },
+    "lat": 51.5072,
+    "lon": -0.1275
+  },
+  {
+    "id": "kennington",
+    "name": "Kennington",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kennington"
+    ],
+    "notes": "Kennington Oval, in south London. No census figure found.",
+    "lat": 51.48,
+    "lon": -0.12
+  },
+  {
+    "id": "brighton",
+    "name": "Brighton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brighton"
+    ],
+    "notes": "Old Brightonians (Brighton College grounds). Population: 1881 figure of the Wikipedia historical-population list, rounded.",
+    "population": {
+      "count": 107500,
+      "year": 1881
+    },
+    "lat": 50.8208,
+    "lon": -0.1375
+  },
+  {
+    "id": "slough",
+    "name": "Slough",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Slough",
+      "https://test.visionofbritain.org.uk/unit/10004238/cube/TOT_POP"
+    ],
+    "notes": "Swifts, Dolphin Ground. No census figure found. Swifts, Dolphin Ground. No census figure found. | R-06 population: Slough Urban Sanitary District, 1891 census.",
+    "lat": 51.5084,
+    "lon": -0.5881,
+    "population": {
+      "count": 5426,
+      "year": 1891
+    }
+  },
+  {
+    "id": "godalming",
+    "name": "Godalming",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Godalming",
+      "https://test.visionofbritain.org.uk/unit/10074861/cube/TOT_POP"
+    ],
+    "notes": "Old Carthusians, Charterhouse School grounds. No census figure found. Old Carthusians, Charterhouse School grounds. No census figure found. | R-06 population: Godalming Urban Sanitary District, 1891 census.",
+    "lat": 51.1855,
+    "lon": -0.6155,
+    "population": {
+      "count": 2797,
+      "year": 1891
+    }
+  },
+  {
+    "id": "chatham",
+    "name": "Chatham",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chatham,_Kent",
+      "https://test.visionofbritain.org.uk/unit/10179373/cube/TOT_POP"
+    ],
+    "notes": "Chatham Town; Great Lines and Maidstone Road ground. No census figure found. Chatham Town; Great Lines and Maidstone Road ground. No census figure found. | R-06 population: Chatham Urban Sanitary District, 1891 census.",
+    "lat": 51.37,
+    "lon": 0.52,
+    "population": {
+      "count": 31657,
+      "year": 1891
+    }
+  },
+  {
+    "id": "blackpool",
+    "name": "Blackpool",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blackpool",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Seaside resort; South Shore FC. No census figure found. Seaside resort; South Shore FC. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.8142,
+    "lon": -3.0503,
+    "population": {
+      "count": 23846,
+      "year": 1891
+    }
+  },
+  {
+    "id": "south-shore",
+    "name": "South Shore",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Shore,_Blackpool"
+    ],
+    "notes": "South Shore FC, South Shore Ground (district of Blackpool). No census figure found.",
+    "lat": 53.789,
+    "lon": -3.043
+  },
+  {
+    "id": "northwich",
+    "name": "Northwich",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich",
+      "https://test.visionofbritain.org.uk/unit/10199943/cube/TOT_POP"
+    ],
+    "notes": "Witton Albion, Archway Ground (Cheshire); not the Blackburn Witton. No census figure found. Witton Albion, Archway Ground (Cheshire); not the Blackburn Witton. No census figure found. | R-06 population: Northwich Urban Sanitary District, 1891 census.",
+    "lat": 53.259,
+    "lon": -2.518,
+    "population": {
+      "count": 14914,
+      "year": 1891
+    }
+  },
+  {
+    "id": "witton",
+    "name": "Witton",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Witton,_Blackburn",
+      "https://en.wikipedia.org/wiki/Witton,_Northwich"
+    ],
+    "notes": "Witton FC, Redlam Brow (district of Blackburn). No census figure found.",
+    "lat": 53.2618,
+    "lon": -2.4989
+  },
+  {
+    "id": "halliwell",
+    "name": "Halliwell",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halliwell,_Greater_Manchester",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Halliwell,_Bolton"
+    ],
+    "notes": "Halliwell FC, Halliwell Road (district of Bolton). No census figure found.",
+    "lat": 53.59,
+    "lon": -2.447
+  },
+  {
+    "id": "heeley",
+    "name": "Heeley",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heeley"
+    ],
+    "notes": "Heeley FC (district of Sheffield). No census figure found.",
+    "lat": 53.36,
+    "lon": -1.46
+  },
+  {
+    "id": "hendon",
+    "name": "Hendon",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hendon,_Sunderland",
+      "https://en.wikipedia.org/wiki/Hendon"
+    ],
+    "notes": "Sunderland Albion, Blue House Field (district of Sunderland). No census figure found.",
+    "lat": 51.5837,
+    "lon": -0.2252
+  },
+  {
+    "id": "lenton",
+    "name": "Lenton",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lenton,_Nottingham"
+    ],
+    "notes": "Gregory Ground, Nottingham Forest 1882-90 (district of Nottingham). No census figure found.",
+    "lat": 52.949,
+    "lon": -1.175
+  },
+  {
+    "id": "coventry",
+    "name": "Coventry",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coventry",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Birthplace of a core man. No census figure found. Birthplace of a core man. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.4081,
+    "lon": -1.5106,
+    "population": {
+      "count": 58503,
+      "year": 1891
+    }
+  },
+  {
+    "id": "smethwick",
+    "name": "Smethwick",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smethwick",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Birthplace of staged men. No census figure found. Birthplace of staged men. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.4931,
+    "lon": -1.9686,
+    "population": {
+      "count": 36106,
+      "year": 1891
+    }
+  },
+  {
+    "id": "bilston",
+    "name": "Bilston",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bilston",
+      "https://test.visionofbritain.org.uk/unit/10028905/cube/TOT_POP"
+    ],
+    "notes": "Birthplace of a staged man. No census figure found. Birthplace of a staged man. No census figure found. | R-06 population: Bilston Urban Sanitary District, 1891 census.",
+    "lat": 52.566,
+    "lon": -2.073,
+    "population": {
+      "count": 23453,
+      "year": 1891
+    }
+  },
+  {
+    "id": "staveley",
+    "name": "Staveley",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staveley,_Derbyshire",
+      "https://test.visionofbritain.org.uk/unit/10022265/cube/TOT_POP"
+    ],
+    "notes": "Birthplace of a staged man. No census figure found. Birthplace of a staged man. No census figure found. | R-06 population: Staveley parish (wider than the village), 1891 census; 1881 was 8,194.",
+    "lat": 53.2694,
+    "lon": -1.3484,
+    "population": {
+      "count": 9363,
+      "year": 1891
+    }
+  },
+  {
+    "id": "newcastle-upon-tyne",
+    "name": "Newcastle upon Tyne",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Birthplace of a staged man. No census figure found. Birthplace of a staged man. No census figure found. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 54.9739,
+    "lon": -1.6133,
+    "population": {
+      "count": 208194,
+      "year": 1891
+    }
+  },
+  {
+    "id": "oswestry",
+    "name": "Oswestry",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oswestry",
+      "https://test.visionofbritain.org.uk/unit/10364838/cube/TOT_POP"
+    ],
+    "notes": "Shropshire border town; birthplace of Welsh internationals. No census figure found. Shropshire border town; birthplace of Welsh internationals. No census figure found. | R-06 population: Oswestry parish, 1891 census; 1881 was 7,847.",
+    "lat": 52.8598,
+    "lon": -3.0538,
+    "population": {
+      "count": 8496,
+      "year": 1891
+    }
+  },
+  {
+    "id": "wrexham",
+    "name": "Wrexham",
+    "kind": "town",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wrexham",
+      "https://test.visionofbritain.org.uk/unit/12828214/cube/TOT_POP"
+    ],
+    "notes": "Wrexham FC, Racecourse Ground. No census figure found. Wrexham FC, Racecourse Ground. No census figure found. | R-06 population: Wrexham Urban Sanitary District, 1891 census.",
+    "lat": 53.0467,
+    "lon": -2.9936,
+    "population": {
+      "count": 12552,
+      "year": 1891
+    }
+  },
+  {
+    "id": "chirk",
+    "name": "Chirk",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chirk"
+    ],
+    "notes": "Birthplace of staged men. No census figure found.",
+    "lat": 52.93,
+    "lon": -3.05
+  },
+  {
+    "id": "cefn-mawr",
+    "name": "Cefn Mawr",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cefn_Mawr"
+    ],
+    "notes": "Mining and ironworks village; birthplace of staged men. No census figure found.",
+    "lat": 52.973,
+    "lon": -3.076
+  },
+  {
+    "id": "belfast",
+    "name": "Belfast",
+    "kind": "city",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Belfast",
+      "https://test.visionofbritain.org.uk/unit/12850165/cube/TOT_POP"
+    ],
+    "notes": "Linfield, The Meadow and Ulsterville Avenue. No census figure found. Linfield, The Meadow and Ulsterville Avenue. No census figure found. | R-06 population: Belfast Corporate Town, 1891 census (1881: 208,122); other sources quote 266,185 or 273,184 for 1891 on different boundaries.",
+    "lat": 54.5967,
+    "lon": -5.93,
+    "population": {
+      "count": 255950,
+      "year": 1891
+    }
+  },
+  {
+    "id": "killyleagh",
+    "name": "Killyleagh",
+    "kind": "village",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Killyleagh"
+    ],
+    "notes": "Birthplace of a staged man. No census figure found.",
+    "lat": 54.4,
+    "lon": -5.65
+  },
+  {
+    "id": "glasgow",
+    "name": "Glasgow",
+    "kind": "city",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow",
+      "https://test.visionofbritain.org.uk/unit/10359752/cube/TOT_POP"
+    ],
+    "notes": "Birthplace of core men. No census figure found. Birthplace of core men. No census figure found. | R-06 population: Glasgow Burgh, 1891 census (1881: 511,415).",
+    "lat": 55.8611,
+    "lon": -4.25,
+    "population": {
+      "count": 658198,
+      "year": 1891
+    }
+  },
+  {
+    "id": "govan",
+    "name": "Govan",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Govan",
+      "https://test.visionofbritain.org.uk/unit/10359806/cube/TOT_POP"
+    ],
+    "notes": "Burgh annexed to Glasgow in 1912; birthplace of core men. No census figure found. Burgh annexed to Glasgow in 1912; birthplace of core men. No census figure found. | R-06 population: Govan Burgh (police burgh 1864-1912), 1891 census (1881: 49,560).",
+    "lat": 55.8615,
+    "lon": -4.3083,
+    "population": {
+      "count": 61589,
+      "year": 1891
+    }
+  },
+  {
+    "id": "calton",
+    "name": "Calton",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calton,_Glasgow"
+    ],
+    "notes": "District of Glasgow; birthplace of a core man. No census figure found.",
+    "lat": 55.8534,
+    "lon": -4.2332
+  },
+  {
+    "id": "pollokshields",
+    "name": "Pollokshields",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pollokshields"
+    ],
+    "notes": "District of Glasgow; birthplace of a core man. No census figure found.",
+    "lat": 55.8423,
+    "lon": -4.285
+  },
+  {
+    "id": "edinburgh",
+    "name": "Edinburgh",
+    "kind": "city",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edinburgh",
+      "https://test.visionofbritain.org.uk/unit/10359340/cube/TOT_POP"
+    ],
+    "notes": "Birthplace of core and staged men. No census figure found. Birthplace of core and staged men. No census figure found. | R-06 population: Edinburgh Burgh, 1891 census (1881: 228,357).",
+    "lat": 55.9533,
+    "lon": -3.1892,
+    "population": {
+      "count": 261225,
+      "year": 1891
+    }
+  },
+  {
+    "id": "dundee",
+    "name": "Dundee",
+    "kind": "city",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dundee",
+      "https://test.visionofbritain.org.uk/unit/10359156/cube/TOT_POP"
+    ],
+    "notes": "Birthplace of a core man. No census figure found. Birthplace of a core man. No census figure found. | R-06 population: Dundee Burgh, 1891 census (1881: 140,239).",
+    "lat": 56.4606,
+    "lon": -2.97,
+    "population": {
+      "count": 153587,
+      "year": 1891
+    }
+  },
+  {
+    "id": "lochee",
+    "name": "Lochee",
+    "kind": "district",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lochee"
+    ],
+    "notes": "District of Dundee; birthplace of a staged man. No census figure found.",
+    "lat": 56.4733,
+    "lon": -3.0113
+  },
+  {
+    "id": "newport-on-tay",
+    "name": "Newport-on-Tay",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport-on-Tay"
+    ],
+    "notes": "Fife; birthplace of a core man. No census figure found.",
+    "lat": 56.4402,
+    "lon": -2.941
+  },
+  {
+    "id": "kilmarnock",
+    "name": "Kilmarnock",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilmarnock",
+      "https://test.visionofbritain.org.uk/unit/10360304/cube/TOT_POP"
+    ],
+    "notes": "Ayrshire; birthplace of core men. No census figure found. Ayrshire; birthplace of core men. No census figure found. | R-06 population: Kilmarnock Burgh, 1891 census (1881: 25,844).",
+    "lat": 55.6111,
+    "lon": -4.4957,
+    "population": {
+      "count": 28447,
+      "year": 1891
+    }
+  },
+  {
+    "id": "hurlford",
+    "name": "Hurlford",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford"
+    ],
+    "notes": "Ayrshire; birthplace of a staged man. No census figure found.",
+    "lat": 55.5985,
+    "lon": -4.452
+  },
+  {
+    "id": "mauchline",
+    "name": "Mauchline",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mauchline"
+    ],
+    "notes": "Ayrshire; birthplace of a staged man. No census figure found.",
+    "lat": 55.516,
+    "lon": -4.379
+  },
+  {
+    "id": "paisley",
+    "name": "Paisley",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paisley,_Renfrewshire",
+      "https://test.visionofbritain.org.uk/unit/10361436/cube/TOT_POP"
+    ],
+    "notes": "Renfrewshire; birthplace of staged men. No census figure found. Renfrewshire; birthplace of staged men. No census figure found. | R-06 population: Paisley Burgh, 1891 census (1881: 55,638).",
+    "lat": 55.8456,
+    "lon": -4.4239,
+    "population": {
+      "count": 66425,
+      "year": 1891
+    }
+  },
+  {
+    "id": "bridge-of-weir",
+    "name": "Bridge of Weir",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridge_of_Weir"
+    ],
+    "notes": "Renfrewshire; birthplace of a core man. No census figure found.",
+    "lat": 55.8565,
+    "lon": -4.5777
+  },
+  {
+    "id": "dumbarton",
+    "name": "Dumbarton",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dumbarton",
+      "https://test.visionofbritain.org.uk/unit/10359089/cube/TOT_POP"
+    ],
+    "notes": "Dunbartonshire; birthplace of staged men. No census figure found. Dunbartonshire; birthplace of staged men. No census figure found. | R-06 population: Dumbarton Burgh, 1891 census (1881: 13,786).",
+    "lat": 55.95,
+    "lon": -4.5667,
+    "population": {
+      "count": 16927,
+      "year": 1891
+    }
+  },
+  {
+    "id": "renton",
+    "name": "Renton",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton,_West_Dunbartonshire"
+    ],
+    "notes": "Dunbartonshire; Renton FC, birthplace of staged men. No census figure found.",
+    "lat": 55.971,
+    "lon": -4.584
+  },
+  {
+    "id": "jamestown",
+    "name": "Jamestown",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jamestown,_West_Dunbartonshire"
+    ],
+    "notes": "Dunbartonshire; birthplace of a core man. No census figure found.",
+    "lat": 55.997,
+    "lon": -4.572
+  },
+  {
+    "id": "falkirk",
+    "name": "Falkirk",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Falkirk",
+      "https://test.visionofbritain.org.uk/unit/10359442/cube/TOT_POP"
+    ],
+    "notes": "Stirlingshire; birthplace of a staged man. No census figure found. Stirlingshire; birthplace of a staged man. No census figure found. | R-06 population: Falkirk Burgh, 1891 census (1881: 13,170).",
+    "lat": 55.9994,
+    "lon": -3.7848,
+    "population": {
+      "count": 17312,
+      "year": 1891
+    }
+  },
+  {
+    "id": "forfar",
+    "name": "Forfar",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Forfar",
+      "https://test.visionofbritain.org.uk/unit/10359557/cube/TOT_POP"
+    ],
+    "notes": "Angus; birthplace of a staged man. No census figure found. Angus; birthplace of a staged man. No census figure found. | R-06 population: Forfar Burgh, 1891 census (1881: 12,817).",
+    "lat": 56.6442,
+    "lon": -2.8884,
+    "population": {
+      "count": 12057,
+      "year": 1891
+    }
+  },
+  {
+    "id": "letham",
+    "name": "Letham",
+    "kind": "village",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Letham,_Angus"
+    ],
+    "notes": "Angus; birthplace of a staged man. No census figure found.",
+    "lat": 56.6287,
+    "lon": -2.7709
+  },
+  {
+    "id": "coupar-angus",
+    "name": "Coupar Angus",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coupar_Angus",
+      "https://test.visionofbritain.org.uk/unit/10146367/cube/TOT_POP"
+    ],
+    "notes": "Perthshire; birthplace of a staged man. No census figure found. Perthshire; birthplace of a staged man. No census figure found. | R-06 population: Coupar Angus parish, 1891 census (1881: 2,816).",
+    "lat": 56.547,
+    "lon": -3.267,
+    "population": {
+      "count": 2760,
+      "year": 1891
+    }
+  },
+  {
+    "id": "burton-upon-trent",
+    "name": "Burton upon Trent",
+    "kind": "town",
+    "area": "england-other",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_upon_Trent",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Home of Burton Swifts. No population given (1891 census not reached); catch-all area england-other, no lat/lon. Home of Burton Swifts. No population given (1891 census not reached); catch-all area england-other, no lat/lon. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 52.8019,
+    "lon": -1.6367,
+    "population": {
+      "count": 46047,
+      "year": 1891
+    },
+    "country": "england"
+  },
+  {
+    "id": "lincoln",
+    "name": "Lincoln",
+    "kind": "city",
+    "area": "england-other",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lincoln,_England",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon. Home of Lincoln City. No population given (1891 census not reached); catch-all area england-other, no lat/lon. | R-06 population: 1911 Census General Report Table 9 (97 towns over 50,000 in 1911, as tabulated: county/municipal borough or urban district), 1891 column.",
+    "lat": 53.2283,
+    "lon": -0.5389,
+    "population": {
+      "count": 41491,
+      "year": 1891
+    },
+    "country": "england"
+  },
+  {
+    "id": "alexandria",
+    "name": "Alexandria",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alexandria,_West_Dunbartonshire"
+    ],
+    "notes": "Vale of Leven town; home of Vale of Leven FC, backed by the Orr-Ewing dye works. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.98,
+    "lon": -4.58,
+    "country": "scotland"
+  },
+  {
+    "id": "cambuslang",
+    "name": "Cambuslang",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang",
+      "https://test.visionofbritain.org.uk/unit/10016903/cube/TOT_POP"
+    ],
+    "notes": "Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon. Lanarkshire town; home of Cambuslang FC (Whitefield Park). No population (1881/1891 census not reached); no lat/lon. | R-06 population: Cambuslang parish (not a burgh), 1891 census (1881: 9,447).",
+    "lat": 55.819,
+    "lon": -4.1671,
+    "population": {
+      "count": 15364,
+      "year": 1891
+    },
+    "country": "scotland"
+  },
+  {
+    "id": "parkhead",
+    "name": "Parkhead",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Parkhead"
+    ],
+    "notes": "East Glasgow; site of the first Celtic Park (1888-92). No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.8486,
+    "lon": -4.1978,
+    "country": "scotland"
+  },
+  {
+    "id": "springburn",
+    "name": "Springburn",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Springburn"
+    ],
+    "notes": "North Glasgow railway-works district; home of Cowlairs FC. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.8831,
+    "lon": -4.2285,
+    "country": "scotland"
+  },
+  {
+    "id": "bridgeton",
+    "name": "Bridgeton",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bridgeton,_Glasgow"
+    ],
+    "notes": "East Glasgow; Clyde's Barrowfield Park was on its edge. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.85,
+    "lon": -4.2218,
+    "country": "scotland"
+  },
+  {
+    "id": "gorgie",
+    "name": "Gorgie",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gorgie"
+    ],
+    "notes": "West Edinburgh; Tynecastle Park, Hearts' ground. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 55.9333,
+    "lon": -3.2333,
+    "country": "scotland"
+  },
+  {
+    "id": "leith",
+    "name": "Leith",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith",
+      "https://test.visionofbritain.org.uk/unit/10360705/cube/TOT_POP"
+    ],
+    "notes": "Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon. Port of Edinburgh; home of Leith Athletic. No population (1881/1891 census not reached); no lat/lon. | R-06 population: Leith Burgh, 1891 census (1881: 59,485).",
+    "lat": 55.98,
+    "lon": -3.17,
+    "population": {
+      "count": 68707,
+      "year": 1891
+    },
+    "country": "scotland"
+  },
+  {
+    "id": "ballynafeigh",
+    "name": "Ballynafeigh",
+    "kind": "district",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ballynafeigh"
+    ],
+    "notes": "South Belfast district; Ulster FC. No population (1881/1891 census not reached); no lat/lon.",
+    "country": "ireland",
+    "lat": 54.5832,
+    "lon": -5.9338
+  },
+  {
+    "id": "ligoniel",
+    "name": "Ligoniel",
+    "kind": "village",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ligoniel"
+    ],
+    "notes": "Village on the outskirts of Belfast in 1881; Ligoniel FC. No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 54.6275,
+    "lon": -5.9861,
+    "country": "ireland"
+  },
+  {
+    "id": "milford-armagh",
+    "name": "Milford",
+    "kind": "village",
+    "area": "ulster",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milford,_County_Armagh"
+    ],
+    "notes": "Co. Armagh village; Milford FC, the only non-Belfast Irish League club of 1890-91 (the page fetched was the club's, so the place page is unread). No population (1881/1891 census not reached); no lat/lon.",
+    "lat": 54.334,
+    "lon": -6.684,
+    "country": "ireland"
+  },
+  {
+    "id": "buenos-aires",
+    "name": "Buenos Aires",
+    "kind": "city",
+    "country": "argentina",
+    "lat": -34.60389,
+    "lon": -58.38139,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires"
+    ],
+    "notes": "Capital; the league's home. 1895 census population not on a reachable cited page (national 1895 total 4,044,911 per https://en.wikipedia.org/wiki/Demographics_of_Argentina). Capital; the league's home. 1895 census population not on a reachable cited page (national 1895 total 4,044,911 per https://en.wikipedia.org/wiki/Demographics_of_Argentina). | R-06 population: 1895 Argentine national census as quoted in the Wikipedia historical-population table (cites INDEC); boundary not stated, apparently the city proper.",
+    "population": {
+      "count": 663854,
+      "year": 1895
+    }
+  },
+  {
+    "id": "flores-buenos-aires",
+    "name": "Flores",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires",
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Flores,_Buenos_Aires"
+    ],
+    "notes": "Town annexed to Buenos Aires city in 1888 (Law 2089); Flores Athletic and the Flores Old Ground (Caballito).",
+    "lat": -34.6333,
+    "lon": -58.4667
+  },
+  {
+    "id": "belgrano-buenos-aires",
+    "name": "Belgrano",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Belgrano,_Buenos_Aires"
+    ],
+    "notes": "Town annexed to Buenos Aires in 1888; Belgrano F.C. (1891).",
+    "lat": -34.5625,
+    "lon": -58.4583
+  },
+  {
+    "id": "barracas-buenos-aires",
+    "name": "Barracas",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+      "https://en.wikipedia.org/wiki/Barracas,_Buenos_Aires"
+    ],
+    "notes": "Southern Buenos Aires barrio; St. Andrew's and Old Caledonians played here.",
+    "lat": -34.65,
+    "lon": -58.3833
+  },
+  {
+    "id": "lomas-de-zamora",
+    "name": "Lomas de Zamora",
+    "kind": "town",
+    "country": "argentina",
+    "lat": -34.767,
+    "lon": -58.4,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lomas_de_Zamora",
+      "https://en.wikipedia.org/wiki/Lomas_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Partido_de_Lomas_de_Zamora"
+    ],
+    "notes": "Founded 1864 as Ciudad de La Paz; British settlers from c.1860 (Buenos Aires Great Southern Railway); Lomas Athletic and Lomas Academy.",
+    "population": {
+      "count": 17232,
+      "year": 1895
+    }
+  },
+  {
+    "id": "quilmes",
+    "name": "Quilmes",
+    "kind": "town",
+    "country": "argentina",
+    "lat": -34.71667,
+    "lon": -58.26667,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quilmes",
+      "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Partido_de_Quilmes"
+    ],
+    "notes": "Railway station 1872 (club page); brewery 1888; Quilmes Rovers.",
+    "population": {
+      "count": 15232,
+      "year": 1895
+    }
+  },
+  {
+    "id": "rosario",
+    "name": "Rosario",
+    "kind": "city",
+    "country": "argentina",
+    "population": {
+      "count": 91000,
+      "year": 1895
+    },
+    "lat": -32.9575,
+    "lon": -60.63944,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rosario,_Argentina",
+      "https://en.wikipedia.org/wiki/Rosario_Athletic_Club",
+      "https://www.lacapital.com.ar/la-ciudad/rosario-fue-declarada-ciudad-hace-172-anos-cuantos-habitantes-tenia-1852-y-cual-era-su-extension-n10146476.html"
+    ],
+    "notes": "Santa Fe province. Population is the 1887 figure of the Wikipedia table (no 1895 figure there; about 92,000 in 1896). Rosario Athletic."
+  },
+  {
+    "id": "lobos-buenos-aires",
+    "name": "Lobos",
+    "kind": "town",
+    "country": "argentina",
+    "lat": -35.183,
+    "lon": -59.083,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lobos,_Buenos_Aires",
+      "https://en.wikipedia.org/wiki/Lobos_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Partido_de_Lobos"
+    ],
+    "notes": "Founded 2 June 1802 as Pago de Los Lobos; Lobos Athletic (1892).",
+    "population": {
+      "count": 12562,
+      "year": 1895
+    }
+  },
+  {
+    "id": "montevideo",
+    "name": "Montevideo",
+    "kind": "city",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montevideo",
+      "https://fhce.edu.uy/wp-content/uploads/2025/12/Fasciculo4-poblacion.pdf"
+    ],
+    "notes": "Capital and port; every club of the 1900 league is from the city. Traditional founding date 24 Dec 1726. 1889 and 1908 census populations not found on any reachable page; coordinates not read; lat/lon omitted. | R-21: 1889 municipal census 215,061 (growth 3.97% a year since 1860: 57,916); 1908 national census 309,231 (1.89% a year); 1930: 655,389 (same table, https://fhce.edu.uy/wp-content/uploads/2025/12/Fasciculo4-poblacion.pdf). The 1889 figure is the staged one; the 1908 count belongs to a later date. Coordinates from en Wikipedia.",
+    "lat": -34.90556,
+    "lon": -56.18417,
+    "population": {
+      "count": 215061,
+      "year": 1889
+    }
+  },
+  {
+    "id": "penarol-montevideo",
+    "name": "Peñarol",
+    "kind": "district",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol",
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Pe%C3%B1arol",
+      "https://es.wikipedia.org/wiki/Pe%C3%B1arol_(barrio)"
+    ],
+    "notes": "Outer neighbourhood about 10 km from Montevideo, home of the Central Uruguay Railway workshops and of CURCC (Villa Peñarol); the name comes from Pinerolo, Piedmont. Population and coordinates not found.",
+    "lat": -34.82519,
+    "lon": -56.19917
+  },
+  {
+    "id": "paso-molino",
+    "name": "Paso Molino",
+    "kind": "district",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Albion_Football_Club",
+      "https://en.wikipedia.org/wiki/1900_Uruguayan_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Paso_Molino"
+    ],
+    "notes": "Barrio of Montevideo where Albion played 1899-1905 (tramway company backing). No population found.",
+    "lat": -34.85,
+    "lon": -56.21667
+  },
+  {
+    "id": "punta-carretas",
+    "name": "Punta Carretas",
+    "kind": "district",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Uruguay_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Punta_Carretas"
+    ],
+    "notes": "Barrio of Montevideo; Albion's field to 1899, then Uruguay Athletic's home. No population found.",
+    "lat": -34.9219,
+    "lon": -56.1594
+  },
+  {
+    "id": "la-union-montevideo",
+    "name": "La Unión",
+    "kind": "district",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Nacional_de_Football",
+      "https://es.wikipedia.org/wiki/Uruguay_Athletic_Club",
+      "https://es.wikipedia.org/wiki/La_Uni%C3%B3n_(Montevideo)"
+    ],
+    "notes": "Barrio of Montevideo, seat of the Uruguay Athletic Club that merged into Nacional in 1899. No population found.",
+    "lat": -34.8786,
+    "lon": -56.1358
+  },
+  {
+    "id": "sao-paulo-city",
+    "name": "São Paulo",
+    "kind": "city",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_S%C3%A3o_Paulo",
+      "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo",
+      "https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/312_censo_br-rm-uf-msp_pop-abs_1872-2022_final_1715804954.htm",
+      "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/S%C3%A3o_Paulo_(city)"
+    ],
+    "notes": "City of São Paulo. History page: 31,385 in the 1872 census, 'about 65,000' in 1890, 240,000 'in 1900' (rounded; the official 1890 and 1900 census counts were not read). Population field left empty because the figures are approximate.",
+    "lat": -23.55,
+    "lon": -46.633,
+    "population": {
+      "count": 64934,
+      "year": 1890
+    }
+  },
+  {
+    "id": "bom-retiro-sao-paulo",
+    "name": "Bom Retiro",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Athletic_Club",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Bom_Retiro_(district_of_São_Paulo)"
+    ],
+    "notes": "District of São Paulo; Chácara Dulley, SPAC's ground. No population found.",
+    "lat": -23.53333,
+    "lon": -46.65
+  },
+  {
+    "id": "consolacao-sao-paulo",
+    "name": "Consolação",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Vel%C3%B3dromo_Paulistano",
+      "https://pt.wikipedia.org/wiki/S%C3%A3o_Paulo_Athletic_Club",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Consolação_(district_of_São_Paulo)"
+    ],
+    "notes": "District of São Paulo; the Velódromo and SPAC's clubhouse (Rua da Consolação) on Veridiana Prado's land. No population found.",
+    "lat": -23.54944,
+    "lon": -46.66
+  },
+  {
+    "id": "bras-sao-paulo",
+    "name": "Brás",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Charles_Miller",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Brás"
+    ],
+    "notes": "District of São Paulo; Várzea do Carmo, scene of the first match (14 April 1895). No population found.",
+    "lat": -23.541,
+    "lon": -46.616
+  },
+  {
+    "id": "rio-de-janeiro",
+    "name": "Rio de Janeiro",
+    "kind": "city",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Oscar_Cox",
+      "https://en.wikipedia.org/wiki/Rio_de_Janeiro",
+      "https://pt.wikipedia.org/wiki/Demografia_do_Rio_de_Janeiro_(cidade)"
+    ],
+    "notes": "City of Rio de Janeiro, Brazil's capital in this period. 1890/1906 census populations not read.",
+    "lat": -22.91111,
+    "lon": -43.20556,
+    "population": {
+      "count": 522651,
+      "year": 1890
+    }
+  },
+  {
+    "id": "laranjeiras-rio",
+    "name": "Laranjeiras",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Fluminense_Football_Club",
+      "https://pt.wikipedia.org/wiki/Est%C3%A1dio_das_Laranjeiras",
+      "https://en.wikipedia.org/wiki/Laranjeiras,_Rio_de_Janeiro"
+    ],
+    "notes": "District of Rio de Janeiro; Fluminense's home. No population found.",
+    "lat": -22.93583,
+    "lon": -43.18889
+  },
+  {
+    "id": "botafogo-rio",
+    "name": "Botafogo",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://en.wikipedia.org/wiki/Botafogo,_Rio_de_Janeiro"
+    ],
+    "notes": "District of Rio de Janeiro; the Rio Cricket Club began here in 1872 and the football club took its name from the bairro. No population found.",
+    "lat": -22.95,
+    "lon": -43.18417
+  },
+  {
+    "id": "humaita-rio",
+    "name": "Humaitá",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Oscar_Cox",
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Humaitá,_Rio_de_Janeiro"
+    ],
+    "notes": "District of Rio de Janeiro; Largo dos Leões, birthplace of Oscar Cox and seat of the Electro Club. No population found.",
+    "lat": -22.95611,
+    "lon": -43.20278
+  },
+  {
+    "id": "flamengo-rio",
+    "name": "Flamengo",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Paysandu_Cricket_Club",
+      "https://en.wikipedia.org/wiki/Flamengo,_Rio_de_Janeiro"
+    ],
+    "notes": "District of Rio de Janeiro; Paysandu Cricket Club from 1880. No population found.",
+    "lat": -22.93361,
+    "lon": -43.17444
+  },
+  {
+    "id": "bangu-rio",
+    "name": "Bangu",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Bangu_Atl%C3%A9tico_Clube",
+      "https://en.wikipedia.org/wiki/Bangu,_Rio_de_Janeiro"
+    ],
+    "notes": "Western district of Rio de Janeiro, home of the Fábrica Bangu mill and Bangu Athletic Club. No population found.",
+    "lat": -22.86528,
+    "lon": -43.4875
+  },
+  {
+    "id": "tijuca-rio",
+    "name": "Tijuca",
+    "kind": "district",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/America_Football_Club_(Rio_de_Janeiro)",
+      "https://pt.wikipedia.org/wiki/Botafogo_de_Futebol_e_Regatas",
+      "https://en.wikipedia.org/wiki/Tijuca"
+    ],
+    "notes": "District of Rio de Janeiro; America's later home and the ground of Football and Athletic in 1904. No population found.",
+    "lat": -22.93111,
+    "lon": -43.24278
+  },
+  {
+    "id": "niteroi",
+    "name": "Niterói",
+    "kind": "city",
+    "country": "brazil",
+    "confidence": "unverified",
+    "sources": [
+      "https://pt.wikipedia.org/wiki/Campeonato_Carioca_de_Futebol_de_1906",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Niterói"
+    ],
+    "notes": "City across Guanabara Bay (Praia Grande), home of Rio Cricket. Population not read.",
+    "lat": -22.88333,
+    "lon": -43.10361
+  },
+  {
+    "id": "banfield",
+    "name": "Banfield",
+    "kind": "town",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Club_Atl%C3%A9tico_Banfield",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Banfield,_Argentina"
+    ],
+    "notes": "Railway village named after the Buenos Aires Great Southern Railway's first manager Edward Banfield (station opened 1873); home of Banfield Athletic Club. Population and coordinates not found.",
+    "lat": -34.75,
+    "lon": -58.38333
+  },
+  {
+    "id": "lanus",
+    "name": "Lanus",
+    "kind": "town",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lan%C3%BAs_Athletic_Club",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Lanús"
+    ],
+    "notes": "Suburb of the Buenos Aires Great Southern Railway workshops (Remedios de Escalada), home of Lanus Athletic Club. Population and coordinates not found.",
+    "lat": -34.7,
+    "lon": -58.4
+  },
+  {
+    "id": "kidderminster",
+    "name": "Kidderminster",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kidderminster"
+    ],
+    "notes": "Kidderminster Harriers, Aggborough. No census figure read.",
+    "lat": 52.3885,
+    "lon": -2.249
+  },
+  {
+    "id": "luton",
+    "name": "Luton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Luton",
+      "https://test.visionofbritain.org.uk/unit/10207563/cube/TOT_POP"
+    ],
+    "notes": "Luton Town, Dallow Lane. No census figure read.",
+    "lat": 51.8783,
+    "lon": -0.4147,
+    "population": {
+      "count": 32401,
+      "year": 1891
+    }
+  },
+  {
+    "id": "watford",
+    "name": "Watford",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Watford",
+      "https://test.visionofbritain.org.uk/unit/10038637/cube/TOT_POP"
+    ],
+    "notes": "Watford Rovers, Cassio Road. No census figure read.",
+    "lat": 51.655,
+    "lon": -0.3957,
+    "population": {
+      "count": 20269,
+      "year": 1891
+    }
+  },
+  {
+    "id": "swindon",
+    "name": "Swindon",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swindon",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Swindon Town, The Croft. No census figure read.",
+    "lat": 51.56,
+    "lon": -1.78,
+    "population": {
+      "count": 33001,
+      "year": 1891
+    }
+  },
+  {
+    "id": "ipswich",
+    "name": "Ipswich",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ipswich",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Ipswich Town, Portman Road. No census figure read.",
+    "lat": 52.0594,
+    "lon": 1.1556,
+    "population": {
+      "count": 57433,
+      "year": 1891
+    }
+  },
+  {
+    "id": "aldershot",
+    "name": "Aldershot",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aldershot"
+    ],
+    "notes": "Army garrison town; the 93rd Highland Regiment's base in 1890-91. No census figure read.",
+    "lat": 51.2483,
+    "lon": -0.7614
+  },
+  {
+    "id": "darlington",
+    "name": "Darlington",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darlington",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Darlington and Darlington St Augustine's, Feethams. No census figure read.",
+    "lat": 54.527,
+    "lon": -1.5526,
+    "population": {
+      "count": 38060,
+      "year": 1891
+    }
+  },
+  {
+    "id": "stockton-on-tees",
+    "name": "Stockton-on-Tees",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockton-on-Tees",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Stockton FC, Victoria Ground. No census figure read.",
+    "lat": 54.57,
+    "lon": -1.32,
+    "population": {
+      "count": 49708,
+      "year": 1891
+    }
+  },
+  {
+    "id": "middlesbrough",
+    "name": "Middlesbrough",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Middlesbrough and Ironopolis (Paradise Ground); South Bank nearby. No census figure read.",
+    "lat": 54.5761,
+    "lon": -1.2347,
+    "population": {
+      "count": 75532,
+      "year": 1891
+    }
+  },
+  {
+    "id": "south-bank",
+    "name": "South Bank",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/South_Bank_F.C.",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=South_Bank,_Redcar_and_Cleveland"
+    ],
+    "notes": "Teesside district near Middlesbrough; South Bank FC, Normanby Road. Coordinates and population not read.",
+    "lat": 54.58,
+    "lon": -1.17
+  },
+  {
+    "id": "bishop-auckland",
+    "name": "Bishop Auckland",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bishop_Auckland",
+      "https://test.visionofbritain.org.uk/unit/10165556/cube/TOT_POP"
+    ],
+    "notes": "Auckland Town / Bishop Auckland. No census figure read.",
+    "lat": 54.663,
+    "lon": -1.676,
+    "population": {
+      "count": 10527,
+      "year": 1891
+    }
+  },
+  {
+    "id": "rotherham",
+    "name": "Rotherham",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Rotherham"
+    ],
+    "notes": "Rotherham Town, Clifton Grove. Coordinates and census not read.",
+    "population": {
+      "count": 42061,
+      "year": 1891
+    },
+    "lat": 53.43,
+    "lon": -1.357
+  },
+  {
+    "id": "gainsborough",
+    "name": "Gainsborough",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://test.visionofbritain.org.uk/unit/10417259/cube/TOT_POP",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Gainsborough,_Lincolnshire"
+    ],
+    "notes": "Gainsborough Trinity, the Northolme. Coordinates and census not read.",
+    "population": {
+      "count": 14468,
+      "year": 1891
+    },
+    "lat": 53.4016,
+    "lon": -0.7732
+  },
+  {
+    "id": "burslem",
+    "name": "Burslem",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Vale_F.C.",
+      "https://en.wikipedia.org/wiki/Burslem",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Burslem"
+    ],
+    "notes": "Burslem Port Vale, Moorland Road. Coordinates and census not read. Port Vale, Athletic Ground (Cobridge) and earlier grounds; a Potteries town in North Staffordshire. No census figure or coordinates looked up.",
+    "lat": 53.0456,
+    "lon": -2.198
+  },
+  {
+    "id": "higher-walton",
+    "name": "Higher Walton",
+    "kind": "village",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Higher_Walton_F.C.",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Higher_Walton,_Lancashire"
+    ],
+    "notes": "Higher Walton FC, Lancashire League champions 1889-90. Coordinates and census not read.",
+    "lat": 53.743,
+    "lon": -2.644
+  },
+  {
+    "id": "bury",
+    "name": "Bury",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bury_F.C.",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Bury,_Greater_Manchester"
+    ],
+    "notes": "Bury FC, Gigg Lane. Coordinates and census not read.",
+    "population": {
+      "count": 57212,
+      "year": 1891
+    },
+    "lat": 53.593,
+    "lon": -2.298
+  },
+  {
+    "id": "doncaster",
+    "name": "Doncaster",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster",
+      "https://test.visionofbritain.org.uk/unit/10210483/cube/TOT_POP"
+    ],
+    "notes": "Doncaster Rovers, Intake Ground. No census figure read.",
+    "lat": 53.5228,
+    "lon": -1.1325,
+    "population": {
+      "count": 25933,
+      "year": 1891
+    }
+  },
+  {
+    "id": "leicester",
+    "name": "Leicester",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leicester",
+      "https://test.visionofbritain.org.uk/census/table/EW1911GEN_M9"
+    ],
+    "notes": "Leicester Fosse, Filbert Street from 1891. No census figure read.",
+    "lat": 52.6361,
+    "lon": -1.1331,
+    "population": {
+      "count": 174624,
+      "year": 1891
+    }
+  },
+  {
+    "id": "leek",
+    "name": "Leek",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leek,_Staffordshire",
+      "https://test.visionofbritain.org.uk/unit/10287870/cube/TOT_POP"
+    ],
+    "notes": "Leek FC. No census figure read.",
+    "lat": 53.107,
+    "lon": -2.021,
+    "population": {
+      "count": 14122,
+      "year": 1891
+    }
+  },
+  {
+    "id": "birtley",
+    "name": "Birtley",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889–90_Northern_Football_League",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Birtley,_Tyne_and_Wear"
+    ],
+    "notes": "Birtley, Durham: Northern League 1889-90 only. Coordinates not read.",
+    "lat": 54.9,
+    "lon": -1.577
+  },
+  {
+    "id": "reducto-montevideo",
+    "name": "Reducto",
+    "kind": "district",
+    "country": "uruguay",
+    "lat": -34.878,
+    "lon": -56.19,
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Reducto_(Montevideo)"
+    ],
+    "notes": "Barrio of Montevideo where Triunfo played (Field de Reducto). Coordinates 34 52 42 S 56 11 22 W from the Spanish article; no population found; the article says nothing about Triunfo."
+  },
+  {
+    "id": "el-prado-montevideo",
+    "name": "El Prado",
+    "kind": "district",
+    "country": "uruguay",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_F%C3%BAtbol_1902",
+      "https://es.wikipedia.org/wiki/Montevideo_Wanderers",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Prado,_Montevideo"
+    ],
+    "notes": "Barrio of Montevideo where Triunfo was founded and where the Sardeson brothers lived when they founded Wanderers (en Wikipedia). Spanish page for the barrio 404: no coordinates, no population.",
+    "lat": -34.90361,
+    "lon": -56.18833
+  },
+  {
+    "id": "bangor",
+    "name": "Bangor",
+    "kind": "town",
+    "area": "wales-west",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor,_Gwynedd",
+      "https://test.visionofbritain.org.uk/unit/12827015/cube/TOT_POP"
+    ],
+    "notes": "Caernarfonshire cathedral city; Bangor FC (Welsh Cup 1889). Population: Bangor Urban Sanitary District, 1891 census.",
+    "lat": 53.228,
+    "lon": -4.128,
+    "population": {
+      "count": 9892,
+      "year": 1891
+    }
+  },
+  {
+    "id": "rhyl",
+    "name": "Rhyl",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhyl",
+      "https://test.visionofbritain.org.uk/unit/10301350/cube/TOT_POP"
+    ],
+    "notes": "Flintshire seaside town; Rhyl FC from 1878. No census figure read.",
+    "lat": 53.321,
+    "lon": -3.48,
+    "population": {
+      "count": 6491,
+      "year": 1891
+    }
+  },
+  {
+    "id": "newtown",
+    "name": "Newtown",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newtown,_Powys"
+    ],
+    "notes": "Montgomeryshire; Newtown and White Stars, Welsh Cup winners 1879. No census figure read (the page has only 2001-2021).",
+    "lat": 52.5132,
+    "lon": -3.3141
+  },
+  {
+    "id": "ruabon",
+    "name": "Ruabon",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruabon"
+    ],
+    "notes": "Home of Druids (Wynnstay Park) and of the FAW's May 1876 constitutional meeting. No census figure read.",
+    "lat": 52.986,
+    "lon": -3.039
+  },
+  {
+    "id": "rhos",
+    "name": "Rhosllanerchrugog",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhosllanerchrugog"
+    ],
+    "notes": "Mining village near Wrexham, Rhos FC, Welsh Senior League runners-up 1890-91. No census figure read.",
+    "lat": 53.011,
+    "lon": -3.052
+  },
+  {
+    "id": "rhostyllen",
+    "name": "Rhostyllen",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rhostyllen"
+    ],
+    "notes": "Rhostyllen Victoria, Welsh Senior League third 1890-91. No census figure read.",
+    "lat": 53.033,
+    "lon": -3.017
+  },
+  {
+    "id": "johnstown",
+    "name": "Johnstown",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Johnstown,_Wrexham"
+    ],
+    "notes": "Welsh Cup ties of Rhos played here. No census figure read.",
+    "lat": 53.009,
+    "lon": -3.038
+  },
+  {
+    "id": "brymbo",
+    "name": "Brymbo",
+    "kind": "village",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brymbo"
+    ],
+    "notes": "Steelworks village; Brymbo Institute. No census figure read.",
+    "lat": 53.076,
+    "lon": -3.05
+  },
+  {
+    "id": "aberystwyth",
+    "name": "Aberystwyth",
+    "kind": "town",
+    "area": "wales-west",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberystwyth",
+      "https://test.visionofbritain.org.uk/unit/12826965/cube/TOT_POP"
+    ],
+    "notes": "Cardiganshire seaside town; Aberystwyth Town from 1884. No census figure read.",
+    "lat": 52.4144,
+    "lon": -4.0817,
+    "population": {
+      "count": 6725,
+      "year": 1891
+    }
+  },
+  {
+    "id": "shrewsbury",
+    "name": "Shrewsbury",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shrewsbury"
+    ],
+    "notes": "Shropshire county town; Shrewsbury Town, Welsh Cup winners 1891, John Hawley Edwards' birthplace. No census figure read.",
+    "lat": 52.708,
+    "lon": -2.754
+  },
+  {
+    "id": "builth-wells",
+    "name": "Builth Wells",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Builth_Wells"
+    ],
+    "notes": "Breconshire; Builth FC (E. Gwynne Howell). No census figure read.",
+    "lat": 52.149,
+    "lon": -3.405
+  },
+  {
+    "id": "ruthin",
+    "name": "Ruthin",
+    "kind": "town",
+    "area": "denbighshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ruthin"
+    ],
+    "notes": "Denbighshire market town; Ruthin FC (1880 Welsh Cup finalists; Jarrett, Lloyd). No census figure read.",
+    "lat": 53.115,
+    "lon": -3.312
+  },
+  {
+    "id": "mold",
+    "name": "Mold",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mold,_Flintshire",
+      "https://test.visionofbritain.org.uk/unit/10282676/cube/TOT_POP"
+    ],
+    "notes": "Flintshire county town; Mold FC (1891 semi-finalists). No census figure read.",
+    "lat": 53.166,
+    "lon": -3.133,
+    "population": {
+      "count": 4457,
+      "year": 1891
+    }
+  },
+  {
+    "id": "holywell",
+    "name": "Holywell",
+    "kind": "town",
+    "area": "wales-other",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holywell,_Flintshire",
+      "https://test.visionofbritain.org.uk/unit/10220014/cube/TOT_POP"
+    ],
+    "notes": "Flintshire; Holywell FC. No census figure read.",
+    "lat": 53.274,
+    "lon": -3.223,
+    "population": {
+      "count": 9471,
+      "year": 1891
+    }
+  },
+  {
+    "id": "haarlem",
+    "name": "Haarlem",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/HFC_Haarlem",
+      "https://en.wikipedia.org/wiki/Haarlem"
+    ],
+    "notes": "HFC Haarlem; 17 Nov 1889 meeting at cafe Neuf. Coordinates and population not read.",
+    "lat": 52.38139,
+    "lon": 4.63556,
+    "population": {
+      "count": 51558,
+      "year": 1890
+    }
+  },
+  {
+    "id": "rotterdam",
+    "name": "Rotterdam",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sparta_Rotterdam",
+      "https://en.wikipedia.org/wiki/Rotterdam"
+    ],
+    "notes": "Sparta (Noordereiland, Delfshavensedijk, Binnenweg, Schuttersveld). Coordinates and population not read.",
+    "lat": 51.92,
+    "lon": 4.48,
+    "population": {
+      "count": 318500,
+      "year": 1899
+    }
+  },
+  {
+    "id": "amsterdam",
+    "name": "Amsterdam",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/RAP_Amsterdam",
+      "https://en.wikipedia.org/wiki/Amsterdam"
+    ],
+    "notes": "RAP, founded 14 Nov 1887. Coordinates and population not read.",
+    "lat": 52.37278,
+    "lon": 4.89361,
+    "population": {
+      "count": 417539,
+      "year": 1890
+    }
+  },
+  {
+    "id": "the-hague",
+    "name": "The Hague",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Dutch_football_champions",
+      "https://en.wikipedia.org/wiki/The_Hague"
+    ],
+    "notes": "HVV; 8 Dec 1889 meeting founding the bond. Coordinates and population not read.",
+    "lat": 52.08,
+    "lon": 4.31,
+    "population": {
+      "count": 180000,
+      "year": 1895
+    }
+  },
+  {
+    "id": "copenhagen",
+    "name": "Copenhagen",
+    "kind": "city",
+    "country": "denmark",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kj%C3%B8benhavns_Boldklub",
+      "https://en.wikipedia.org/wiki/Copenhagen"
+    ],
+    "notes": "KB, Akademisk Boldklub; Faelledparken area, Frederiksberg. Coordinates and population not read.",
+    "lat": 55.67611,
+    "lon": 12.56833
+  },
+  {
+    "id": "antwerp",
+    "name": "Antwerp",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Antwerp_F.C.",
+      "https://en.wikipedia.org/wiki/Antwerp"
+    ],
+    "notes": "Antwerp FC. Coordinates and population not read.",
+    "lat": 51.21778,
+    "lon": 4.40028,
+    "population": {
+      "count": 179000,
+      "year": 1880
+    }
+  },
+  {
+    "id": "liege",
+    "name": "Liege",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Liège"
+    ],
+    "notes": "FC Liegeois, first Belgian champion. Coordinates and population not read.",
+    "lat": 50.63972,
+    "lon": 5.57056
+  },
+  {
+    "id": "brussels",
+    "name": "Brussels",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_Belgian_First_Division",
+      "https://en.wikipedia.org/wiki/Brussels"
+    ],
+    "notes": "Sporting, Leopold, Racing; Union Ixelles. Coordinates and population not read.",
+    "lat": 50.84667,
+    "lon": 4.3525
+  },
+  {
+    "id": "zurich",
+    "name": "Zurich",
+    "kind": "city",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich",
+      "https://en.wikipedia.org/wiki/Zürich"
+    ],
+    "notes": "Grasshoppers. Coordinates and population not read.",
+    "lat": 47.37444,
+    "lon": 8.54111,
+    "population": {
+      "count": 103862,
+      "year": 1888
+    }
+  },
+  {
+    "id": "st-gallen",
+    "name": "St. Gallen",
+    "kind": "city",
+    "country": "switzerland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FC_St._Gallen",
+      "https://en.wikipedia.org/wiki/St._Gallen"
+    ],
+    "notes": "FC St. Gallen, Restaurant Hornli on Neugasse. Coordinates and population not read.",
+    "lat": 47.42417,
+    "lon": 9.37083,
+    "population": {
+      "count": 43296,
+      "year": 1888
+    }
+  },
+  {
+    "id": "berlin",
+    "name": "Berlin",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/BFC_Germania_1888",
+      "https://en.wikipedia.org/wiki/Berlin"
+    ],
+    "notes": "Germania; Tempelhofer Feld; Bund Deutscher Fussballspieler 1890-92. Coordinates and population not read.",
+    "lat": 52.52,
+    "lon": 13.405,
+    "population": {
+      "count": 1578794,
+      "year": 1890
+    }
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Standard_Athletic_Club",
+      "https://en.wikipedia.org/wiki/Paris"
+    ],
+    "notes": "Standard AC (Horse Shoe bar, rue Copernic; Bois de Boulogne); USFSA. Coordinates and population not read.",
+    "lat": 48.8567,
+    "lon": 2.3522
+  },
+  {
+    "id": "genoa",
+    "name": "Genoa",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Genoa_C.F.C.",
+      "https://en.wikipedia.org/wiki/Genoa"
+    ],
+    "notes": "Genoa CFC: Piazza d'Armi (Campasso), Ponte Carrega. Coordinates and population not read.",
+    "lat": 44.40722,
+    "lon": 8.93389,
+    "population": {
+      "count": 289234,
+      "year": 1881
+    }
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "kind": "city",
+    "country": "austria",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/First_Vienna_FC",
+      "https://en.wikipedia.org/wiki/Vienna"
+    ],
+    "notes": "First Vienna (Dobling), Vienna Cricket and Football Club. Coordinates and population not read.",
+    "lat": 48.2083,
+    "lon": 16.3725,
+    "population": {
+      "count": 1430213,
+      "year": 1890
+    }
+  },
+  {
+    "id": "calcutta",
+    "name": "Calcutta",
+    "kind": "city",
+    "country": "india",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Calcutta_Football_Club",
+      "https://en.wikipedia.org/wiki/Kolkata"
+    ],
+    "notes": "Calcutta FC, Mohun Bagan, IFA 1893. Coordinates and population not read.",
+    "lat": 22.5675,
+    "lon": 88.37,
+    "population": {
+      "count": 741144,
+      "year": 1891
+    }
+  },
+  {
+    "id": "shimla",
+    "name": "Shimla",
+    "kind": "town",
+    "country": "india",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durand_Cup",
+      "https://en.wikipedia.org/wiki/Shimla"
+    ],
+    "notes": "Durand Cup 1888 at Annadale; Dagshai nearby. Coordinates and population not read.",
+    "lat": 31.10333,
+    "lon": 77.17222
+  },
+  {
+    "id": "east-newark",
+    "name": "East Newark",
+    "kind": "town",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/American_Football_Association_(1884%E2%80%931924)",
+      "https://en.wikipedia.org/wiki/East_Newark,_New_Jersey"
+    ],
+    "notes": "AFA founding meeting 1884 at the Clark Thread Company. Coordinates and population not read.",
+    "lat": 40.752011,
+    "lon": -74.162189,
+    "population": {
+      "count": 2500,
+      "year": 1900
+    }
+  },
+  {
+    "id": "kitchener-berlin-ontario",
+    "name": "Berlin (Kitchener)",
+    "kind": "town",
+    "country": "canada",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Soccer_in_Canada",
+      "https://en.wikipedia.org/wiki/Kitchener,_Ontario"
+    ],
+    "notes": "Western Football Association formed here in 1880 (then Berlin, Ontario). Coordinates and population not read.",
+    "lat": 43.41861,
+    "lon": -80.47278,
+    "population": {
+      "count": 7245,
+      "year": 1891
+    }
+  },
+  {
+    "id": "fallowfield",
+    "name": "Fallowfield",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_FA_Cup_final",
+      "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&titles=Fallowfield"
+    ],
+    "notes": "Southern district of Manchester; the Fallowfield Stadium hosted the 1893 FA Cup final. No census figure or coordinates looked up.",
+    "lat": 53.4425,
+    "lon": -2.2186
+  },
+  {
+    "id": "budapest",
+    "name": "Budapest",
+    "kind": "city",
+    "country": "hungary",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Budapest"
+    ],
+    "notes": "Home of BTC, Műegyetem, FTC, MTK; hosted the first championship 1901.",
+    "population": {
+      "count": 560079,
+      "year": 1890
+    },
+    "lat": 47.4925,
+    "lon": 19.05139
+  },
+  {
+    "id": "valparaiso",
+    "name": "Valparaíso",
+    "kind": "city",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valparaíso"
+    ],
+    "notes": "Chile's port where football arrived; home of Valparaíso FC, Mackay and Sutherland, Wanderers, and the 1895 association.",
+    "population": {
+      "count": 127271,
+      "year": 1895
+    },
+    "lat": -33.04611,
+    "lon": -71.61972
+  },
+  {
+    "id": "santiago-chile",
+    "name": "Santiago",
+    "kind": "city",
+    "country": "chile",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Santiago"
+    ],
+    "notes": "Capital; the Santiago clubs (e.g. Magallanes 1904) appear after the period; no 1880-1900 population on the page.",
+    "lat": -33.4375,
+    "lon": -70.65
+  },
+  {
+    "id": "kearny",
+    "name": "Kearny",
+    "kind": "town",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kearny,_New_Jersey"
+    ],
+    "notes": "Home of Kearny Rangers; across the Passaic from the Clark mill.",
+    "population": {
+      "count": 7064,
+      "year": 1890
+    },
+    "lat": 40.752332,
+    "lon": -74.123093
+  },
+  {
+    "id": "newark-nj",
+    "name": "Newark",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newark,_New_Jersey"
+    ],
+    "notes": "Home of Alma, Newark Caledonians, Tiffany Rovers; Clark thread mill.",
+    "population": {
+      "count": 181830,
+      "year": 1890
+    },
+    "lat": 40.7356,
+    "lon": -74.1722
+  },
+  {
+    "id": "paterson",
+    "name": "Paterson",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paterson,_New_Jersey"
+    ],
+    "notes": "Home of Paterson True Blues and Paterson FBC.",
+    "population": {
+      "count": 78347,
+      "year": 1890
+    },
+    "lat": 40.91667,
+    "lon": -74.17222
+  },
+  {
+    "id": "fall-river",
+    "name": "Fall River",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fall_River,_Massachusetts"
+    ],
+    "notes": "Textile city, home of the Rovers, Olympics and East Ends.",
+    "population": {
+      "count": 74398,
+      "year": 1890
+    },
+    "lat": 41.70139,
+    "lon": -71.15556
+  },
+  {
+    "id": "pawtucket",
+    "name": "Pawtucket",
+    "kind": "city",
+    "country": "united-states",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pawtucket,_Rhode_Island"
+    ],
+    "notes": "Home of the Free Wanderers.",
+    "population": {
+      "count": 27633,
+      "year": 1890
+    },
+    "lat": 41.87583,
+    "lon": -71.37694
+  },
+  {
+    "id": "pietermaritzburg",
+    "name": "Pietermaritzburg",
+    "kind": "city",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pietermaritzburg"
+    ],
+    "notes": "Capital of Natal; Pietermaritzburg County FC 1879. No 1880-1900 population on the page.",
+    "lat": -29.617,
+    "lon": 30.383
+  },
+  {
+    "id": "cape-town",
+    "name": "Cape Town",
+    "kind": "city",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cape_Town"
+    ],
+    "notes": "One of the two places of the 1862 first recorded football matches. Population is the page's 'about 67,000' for 1891.",
+    "population": {
+      "count": 67000,
+      "year": 1891
+    },
+    "lat": -33.92528,
+    "lon": 18.42389
+  },
+  {
+    "id": "port-elizabeth",
+    "name": "Port Elizabeth",
+    "kind": "city",
+    "country": "south-africa",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Elizabeth"
+    ],
+    "notes": "Site of the 24 May 1862 match, called the oldest recorded in South Africa; page gives only a 1891 ethnic table, no total.",
+    "lat": -33.95806,
+    "lon": 25.6
+  },
+  {
+    "id": "partick",
+    "name": "Partick",
+    "kind": "district",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Partick"
+    ],
+    "notes": "Police burgh 1852-1912 (independent of Glasgow until annexed in 1912); home of Partick Thistle. No 1891 census figure on the page.",
+    "lat": 55.8714,
+    "lon": -4.3086
+  },
+  {
+    "id": "chester",
+    "name": "Chester",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chester"
+    ],
+    "notes": "Cheshire county town; home of Chester FC. 1891 census not on the page read.",
+    "lat": 53.19139,
+    "lon": -2.89028
+  },
+  {
+    "id": "kilbirnie",
+    "name": "Kilbirnie",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilbirnie"
+    ],
+    "notes": "North Ayrshire; birthplace of Frank Watt, home of Kilbirnie FC. 1891 census not on the page (1851: 5,484).",
+    "lat": 55.755,
+    "lon": -4.686
+  },
+  {
+    "id": "montrose",
+    "name": "Montrose",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montrose,_Angus"
+    ],
+    "notes": "Angus (Forfarshire); home of Montrose FC. Population is the page's 1891 census figure.",
+    "lat": 56.708,
+    "lon": -2.467,
+    "population": {
+      "count": 12883,
+      "year": 1891
+    }
+  },
+  {
+    "id": "kettering",
+    "name": "Kettering",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kettering"
+    ],
+    "notes": "Northamptonshire; home of Kettering FC. The page gives 11,095 for 1887 (Bartholomew) but no 1891 census figure, so none is staged.",
+    "lat": 52.39312,
+    "lon": -0.72292
+  },
+  {
+    "id": "arbroath",
+    "name": "Arbroath",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arbroath"
+    ],
+    "notes": "Angus (Forfarshire); home of Arbroath FC. No 1891 census figure on the page, so none is staged.",
+    "lat": 56.561,
+    "lon": -2.586
+  },
+  {
+    "id": "ayr",
+    "name": "Ayr",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr"
+    ],
+    "notes": "Ayrshire; home of Ayr FC (Somerset Park). No 1891 census figure on the page, so none is staged.",
+    "lat": 55.458,
+    "lon": -4.629
+  },
+  {
+    "id": "larkhall",
+    "name": "Larkhall",
+    "kind": "town",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Larkhall"
+    ],
+    "notes": "Lanarkshire mining town; home of Royal Albert FC (Raploch Park). No 1891 census figure on the page, so none is staged.",
+    "lat": 55.737,
+    "lon": -3.972
+  },
+  {
+    "id": "moffat",
+    "name": "Moffat",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moffat,_Dumfries_and_Galloway"
+    ],
+    "notes": "Dumfriesshire; home of Moffat FC. The page gives 1,413 for 1841 only. No 1891 figure, so none is staged.",
+    "lat": 55.332,
+    "lon": -3.442
+  },
+  {
+    "id": "newmilns",
+    "name": "Newmilns",
+    "kind": "village",
+    "area": "scotland-lowlands",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newmilns"
+    ],
+    "notes": "East Ayrshire, Irvine Valley; home of Newmilns club of Hugh Wilson. No 1891 census figure on the page, so none is staged.",
+    "lat": 55.608,
+    "lon": -4.329
+  },
+  {
+    "id": "llanberis",
+    "name": "Llanberis",
+    "kind": "village",
+    "area": "wales-west",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanberis"
+    ],
+    "notes": "Caernarfonshire; home of Llanberis FC. No 1891 census figure on the page, so none is staged.",
+    "lat": 53.119,
+    "lon": -4.131
+  },
+  {
+    "id": "limavady",
+    "name": "Limavady",
+    "kind": "town",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Limavady"
+    ],
+    "notes": "County Londonderry; home of Limavady FC (Scroggy Field). No 1891 census figure on the page, so none is staged.",
+    "lat": 55.053,
+    "lon": -6.946
+  },
+  {
+    "id": "magherafelt",
+    "name": "Magherafelt",
+    "kind": "town",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Magherafelt"
+    ],
+    "notes": "County Londonderry; club of Arthur Gaussen. No 1891 census figure on the page, so none is staged.",
+    "lat": 54.75,
+    "lon": -6.61
+  },
+  {
+    "id": "derry",
+    "name": "Derry",
+    "kind": "city",
+    "area": "ulster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Derry"
+    ],
+    "notes": "Londonderry; home of St Columb's Court FC. No 1891 census figure on the page, so none is staged.",
+    "lat": 54.9975,
+    "lon": -7.32
+  },
+  {
+    "id": "dublin",
+    "name": "Dublin",
+    "kind": "city",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dublin"
+    ],
+    "notes": "Home of Dublin University FC (College Park, Trinity College). No 1891 census figure on the page, so none is staged.",
+    "lat": 53.35,
+    "lon": -6.26028
+  },
+  {
+    "id": "wellingborough",
+    "name": "Wellingborough",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellingborough"
+    ],
+    "notes": "Northamptonshire; Wellingborough Grammar School (now Wellingborough School) is on London Road. No 1891 census figure on the page, so none is staged.",
+    "lat": 52.30278,
+    "lon": -0.69444
+  },
+  {
+    "id": "lancing",
+    "name": "Lancing",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancing,_West_Sussex"
+    ],
+    "notes": "West Sussex; Lancing College (founded 1848), whose old boys formed Lancing Old Boys. No 1891 census figure on the page, so none is staged.",
+    "lat": 50.832,
+    "lon": -0.319
+  },
+  {
+    "id": "bo-ness",
+    "name": "Bo'ness",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bo%27ness"
+    ],
+    "notes": "R-40: Firth of Forth port in Linlithgowshire; home of Bo'ness FC (Newtown Park). No census figure or coordinates read."
+  },
+  {
+    "id": "bathgate",
+    "name": "Bathgate",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bathgate"
+    ],
+    "notes": "R-40: West Lothian (Linlithgowshire) shale and mining town; home of Erin Rovers (formed by Irish workers). 1891 census 5,786 from the page's demography table.",
+    "population": {
+      "count": 5786,
+      "year": 1891
+    }
+  },
+  {
+    "id": "broxburn",
+    "name": "Broxburn",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Broxburn,_West_Lothian"
+    ],
+    "notes": "R-40: West Lothian shale-mining town; home of Broxburn Shamrock (Shamrock Park, Pyothall Road). No census figure or coordinates read."
+  },
+  {
+    "id": "port-glasgow",
+    "name": "Port Glasgow",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Port_Glasgow"
+    ],
+    "notes": "R-40: Renfrewshire shipbuilding port on the Clyde; home of Port Glasgow Athletic (Clune Park). No census figure or coordinates read."
+  },
+  {
+    "id": "stirling",
+    "name": "Stirling",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stirling"
+    ],
+    "notes": "R-40: home of King's Park FC (King's Park area). No census figure or coordinates read."
+  },
+  {
+    "id": "plumstead",
+    "name": "Plumstead",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plumstead",
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "notes": "South-east London, east of Woolwich (then in Kent; civil parish abolished 1930 into the Borough of Woolwich). Arsenal's Manor Ground and Invicta Ground. No 1891 census figure on the page (the 1921 census gives 49,724).",
+    "lat": 51.49,
+    "lon": 0.09
+  },
+  {
+    "id": "loughborough",
+    "name": "Loughborough",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughborough_(town)",
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "notes": "R-55: Loughborough (staged club loughborough-town), elected to the Second Division in 1895 after Millwall Athletic declined. Population 11,000 to 25,000 in the decade after the 1888 incorporation (page text, not a census figure); no 1891 census found.",
+    "lat": 52.7725,
+    "lon": -1.20778
+  },
+  {
+    "id": "sydenham",
+    "name": "Sydenham",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sydenham,_London"
+    ],
+    "notes": "R-55: south London district beside the Crystal Palace site (staged ground crystal-palace-ground), venue of the FA Cup finals 1895-1914. No 1891 population found (page gives only the 2011 figure).",
+    "lat": 51.4254,
+    "lon": -0.0544
+  },
+  {
+    "id": "ringsend",
+    "name": "Ringsend",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ringsend"
+    ],
+    "notes": "Southside inner suburb of Dublin on the south bank of the Liffey; Shelbourne formed there in 1895. No 1891 population on the page.",
+    "lat": 53.34194,
+    "lon": -6.22639
+  },
+  {
+    "id": "sandymount",
+    "name": "Sandymount",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sandymount"
+    ],
+    "notes": "Seaside residential suburb of south Dublin; Freebooters' ground. No 1891 population on the page.",
+    "lat": 53.33056,
+    "lon": -6.215
+  },
+  {
+    "id": "glasnevin",
+    "name": "Glasnevin",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasnevin"
+    ],
+    "notes": "Northern Dublin suburb on the Tolka; Bohemians' Whitehall Farm 1895-96. No 1891 population (1,001 in the 1830s only).",
+    "lat": 53.371859,
+    "lon": -6.267357
+  },
+  {
+    "id": "phibsborough",
+    "name": "Phibsborough",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dalymount_Park"
+    ],
+    "notes": "North Dublin district of Dalymount Park (from 1901); coordinates are those of the stadium page. No population.",
+    "lat": 53.36167,
+    "lon": -6.275
+  },
+  {
+    "id": "jones-road-dublin",
+    "name": "Jones Road",
+    "kind": "district",
+    "area": "leinster",
+    "country": "ireland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Croke_Park"
+    ],
+    "notes": "Dublin sports-ground district, later Croke Park; Bohemians 1893-95. Coordinates of Croke Park.",
+    "lat": 53.3608,
+    "lon": -6.2511
+  },
+  {
+    "id": "southampton",
+    "name": "Southampton",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southampton"
+    ],
+    "notes": "R-63: Hampshire. Southampton St Mary's, The Dell. 1891 census figure not found on the page.",
+    "lat": 50.9025,
+    "lon": -1.4042
+  },
+  {
+    "id": "portsmouth",
+    "name": "Portsmouth",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Portsmouth"
+    ],
+    "notes": "R-63: Hampshire. Portsmouth F.C., Fratton Park (Milton). 1891 census figure not found on the page.",
+    "lat": 50.8058,
+    "lon": -1.0872
+  },
+  {
+    "id": "reading",
+    "name": "Reading",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Reading,_Berkshire"
+    ],
+    "notes": "R-63: Berkshire. Reading F.C., Elm Park. The page says the population grew in the 19th century from about 9,400 to 59,000 (no date for the second figure, so no 1891 count staged).",
+    "lat": 51.4542,
+    "lon": -0.9731
+  },
+  {
+    "id": "tottenham",
+    "name": "Tottenham",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham"
+    ],
+    "notes": "R-63: Middlesex until 1965. Tottenham Hotspur, Northumberland Park and White Hart Lane. 1891 census figure not found.",
+    "lat": 51.5975,
+    "lon": -0.0681
+  },
+  {
+    "id": "bristol",
+    "name": "Bristol",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bristol"
+    ],
+    "notes": "R-63: Bristol City, Bristol Rovers, Bedminster, Warmley area. The page gives 140,158 for 1841 but no 1891 figure.",
+    "lat": 51.4536,
+    "lon": -2.5975
+  },
+  {
+    "id": "isle-of-dogs",
+    "name": "Isle of Dogs",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Isle_of_Dogs"
+    ],
+    "notes": "R-63: Millwall Rovers/Athletic's home district (Glengall Road, Lord Nelson Ground); the page says 21,000 lived there by 1901 (not 1891, not staged). District named Millwall after the dock mills (uncited on the page).",
+    "lat": 51.491,
+    "lon": -0.015
+  },
+  {
+    "id": "gillingham",
+    "name": "Gillingham",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gillingham,_Kent"
+    ],
+    "notes": "R-63: Kent; New Brompton (Priestfield) is the Gillingham district. The page gives the settlement as 27,809 at the 1891 census (and also about 21,000 for the parish at about the same date; the first figure is staged).",
+    "lat": 51.385,
+    "lon": 0.55,
+    "population": {
+      "count": 27809,
+      "year": 1891
+    }
+  },
+  {
+    "id": "west-ham",
+    "name": "West Ham",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Ham",
+      "https://en.wikipedia.org/wiki/Memorial_Recreation_Ground"
+    ],
+    "notes": "R-63: Essex until 1965. Thames Ironworks and West Ham United, Memorial Grounds. Coordinates are those of the Memorial Grounds (page gives none for the district). No 1891 figure found.",
+    "lat": 51.5281,
+    "lon": 0.0103
+  },
+  {
+    "id": "airdrie",
+    "name": "Airdrie",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+    ],
+    "notes": "R-64: North Lanarkshire town; home of Airdrieonians (Broomfield Park from 1892). No census figure or coordinates read."
+  },
+  {
+    "id": "hamilton-scotland",
+    "name": "Hamilton",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hamilton_Academical_F.C."
+    ],
+    "notes": "R-64: Lanarkshire town; home of Hamilton Academical (Douglas Park from 1888). No census figure or coordinates read."
+  },
+  {
+    "id": "barnsley",
+    "name": "Barnsley",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barnsley"
+    ],
+    "notes": "R-65: Barnsley, Oakwell; West Riding of Yorkshire (now South Yorkshire). No 1881/1891 census figure on the page portion read, so no population.",
+    "lat": 53.5528,
+    "lon": -1.4806
+  },
+  {
+    "id": "glossop",
+    "name": "Glossop",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glossop"
+    ],
+    "notes": "R-65: Glossop North End, North Road; Derbyshire. 1891 census 22,416 for Glossop (23,493 with Charlesworth); 1881 19,574; 1901 21,520 (Wikipedia).",
+    "population": {
+      "count": 22416,
+      "year": 1891
+    },
+    "lat": 53.443,
+    "lon": -1.949
+  },
+  {
+    "id": "new-brighton",
+    "name": "New Brighton",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Brighton,_Merseyside"
+    ],
+    "notes": "R-65: New Brighton Tower, Tower Athletic Ground; the Wirral seaside resort in Cheshire then. No 1891 census figure on the page (2011: 14,859), so no population; area lancashire is the nearest staged area, as Liverpool-side clubs of the time.",
+    "lat": 53.432,
+    "lon": -3.049
+  },
+  {
+    "id": "chesterfield",
+    "name": "Chesterfield",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield,_Derbyshire"
+    ],
+    "notes": "R-69: Chesterfield Town, Saltergate; Derbyshire. No 1891 census figure read on the page (1841: 6,212).",
+    "lat": 53.236,
+    "lon": -1.429
+  },
+  {
+    "id": "stockport",
+    "name": "Stockport",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockport"
+    ],
+    "notes": "R-70: Stockport County, Green Lane in Heaton Norris (the part of the township north of the Mersey, in Lancashire, within the Stockport parliamentary borough since 1832); most of the town lies in Cheshire. No 1891 census figure on the page (its table starts in 1901: 92,832).",
+    "lat": 53.408,
+    "lon": -2.149
+  },
+  {
+    "id": "bradford",
+    "name": "Bradford",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford"
+    ],
+    "notes": "R-75: Bradford City, Valley Parade (Manningham). Historically in the West Riding of Yorkshire; a county borough from 1888 and a city from 1897. No 1891 census figure on the page (it gives 1841 township 34,560).",
+    "lat": 53.79444,
+    "lon": -1.75194
+  },
+  {
+    "id": "northampton",
+    "name": "Northampton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northampton"
+    ],
+    "notes": "R-76: Northampton Town, County Ground. The population table gives 87,021 for 1901, the text 90,923 (conflict; the table figure staged).",
+    "population": {
+      "count": 87021,
+      "year": 1901
+    },
+    "lat": 52.2304,
+    "lon": -0.8938
+  },
+  {
+    "id": "norwich",
+    "name": "Norwich",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Norwich"
+    ],
+    "notes": "R-76: Norwich City, Newmarket Road then The Nest. No 1901 figure on the page read.",
+    "lat": 52.6286,
+    "lon": 1.2928
+  },
+  {
+    "id": "plymouth",
+    "name": "Plymouth",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plymouth"
+    ],
+    "notes": "R-76: Plymouth Argyle, Home Park. No 1901 figure on the page read.",
+    "lat": 50.3714,
+    "lon": -4.1422
+  },
+  {
+    "id": "southend-on-sea",
+    "name": "Southend-on-Sea",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southend-on-Sea"
+    ],
+    "notes": "R-76: Southend United, Roots Hall (Prittlewell). The page gives about 29,000 in 1901 (rounded, from 2,800 in 1871).",
+    "population": {
+      "count": 29000,
+      "year": 1901
+    },
+    "lat": 51.55,
+    "lon": 0.71
+  },
+  {
+    "id": "exeter",
+    "name": "Exeter",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Exeter"
+    ],
+    "notes": "R-76: Exeter City, St James Park. No 1901 figure on the page read.",
+    "lat": 50.7256,
+    "lon": -3.5269
+  },
+  {
+    "id": "croydon",
+    "name": "Croydon",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Croydon"
+    ],
+    "notes": "R-76: Croydon Common, The Nest (Selhurst). The page has no 1901 figure.",
+    "lat": 51.3736,
+    "lon": -0.1003
+  },
+  {
+    "id": "leyton",
+    "name": "Leyton",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leyton"
+    ],
+    "notes": "R-76: Leyton FC. No 1901 figure on the page.",
+    "lat": 51.57,
+    "lon": -0.015
+  },
+  {
+    "id": "fulham",
+    "name": "Fulham",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fulham"
+    ],
+    "notes": "R-76: Fulham FC, Craven Cottage. No 1901 figure on the page.",
+    "lat": 51.4828,
+    "lon": -0.195
+  },
+  {
+    "id": "hove",
+    "name": "Hove",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hove"
+    ],
+    "notes": "R-76: Goldstone Ground, Brighton & Hove Albion from 1902. No 1901 figure on the page.",
+    "lat": 50.8352,
+    "lon": -0.1758
+  },
+  {
+    "id": "aberdeen",
+    "name": "Aberdeen",
+    "kind": "city",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdeen"
+    ],
+    "notes": "R-77: Pittodrie; Aberdeen FC (1903), formed from Aberdeen, Victoria United and Orion. No census figure or coordinates read."
+  },
+  {
+    "id": "perth",
+    "name": "Perth",
+    "kind": "city",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Perth"
+    ],
+    "notes": "R-77: St Johnstone: South Inch Recreation Grounds, Muirton Park from 1924. No census figure or coordinates read."
+  },
+  {
+    "id": "kirkcaldy",
+    "name": "Kirkcaldy",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kirkcaldy"
+    ],
+    "notes": "R-77: Raith Rovers (Stark's Park), Fife. No census figure or coordinates read."
+  },
+  {
+    "id": "motherwell",
+    "name": "Motherwell",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motherwell"
+    ],
+    "notes": "R-77: Motherwell FC, Fir Park, Lanarkshire. No census figure or coordinates read."
+  },
+  {
+    "id": "coatbridge",
+    "name": "Coatbridge",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Coatbridge"
+    ],
+    "notes": "R-77: Albion Rovers, Meadow Park, Lanarkshire. No census figure or coordinates read."
+  },
+  {
+    "id": "barrhead",
+    "name": "Barrhead",
+    "kind": "town",
+    "area": "scotland-other",
+    "country": "scotland",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrhead"
+    ],
+    "notes": "R-77: Arthurlie, Dunterlie Park, Renfrewshire. No census figure or coordinates read."
+  },
+  {
+    "id": "bilbao",
+    "name": "Bilbao",
+    "kind": "city",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bilbao"
+    ],
+    "notes": "Athletic Club, San Mamés. 1900 population from the en page table (INE).",
+    "population": {
+      "count": 92284,
+      "year": 1900
+    },
+    "lat": 43.25694,
+    "lon": -2.92361
+  },
+  {
+    "id": "barcelona",
+    "name": "Barcelona",
+    "kind": "city",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barcelona"
+    ],
+    "notes": "FC Barcelona, Espanyol, Camp de la Indústria. No 1900 census figure on the page read.",
+    "lat": 41.38278,
+    "lon": 2.17694
+  },
+  {
+    "id": "madrid",
+    "name": "Madrid",
+    "kind": "city",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Madrid"
+    ],
+    "notes": "Madrid FC, Hipódromo, O'Donnell. No 1900 census figure on the page read.",
+    "lat": 40.4169,
+    "lon": -3.7033
+  },
+  {
+    "id": "seville",
+    "name": "Seville",
+    "kind": "city",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Seville"
+    ],
+    "notes": "Sevilla FC, Hipódromo de Tablada. Coordinates and 1900 census not on the page read; omitted."
+  },
+  {
+    "id": "huelva",
+    "name": "Huelva",
+    "kind": "city",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Huelva"
+    ],
+    "notes": "Recreativo de Huelva, Rio Tinto mines (Minas de Riotinto). 1900 population from the en page.",
+    "population": {
+      "count": 21539,
+      "year": 1900
+    },
+    "lat": 37.25,
+    "lon": -6.95
+  },
+  {
+    "id": "san-sebastian",
+    "name": "San Sebastián",
+    "kind": "city",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/San_Sebasti%C3%A1n"
+    ],
+    "notes": "Real Sociedad, Club Ciclista, Ondarreta. 1900 population from the en page table (INE).",
+    "population": {
+      "count": 39641,
+      "year": 1900
+    },
+    "lat": 43.32139,
+    "lon": -1.98556
+  },
+  {
+    "id": "irun",
+    "name": "Irún",
+    "kind": "town",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ir%C3%BAn"
+    ],
+    "notes": "Racing Club and Irún Sporting Club, Costorbe. No 1900 census figure on the page read.",
+    "lat": 43.3378139,
+    "lon": -1.7888111
+  },
+  {
+    "id": "getxo",
+    "name": "Getxo",
+    "kind": "town",
+    "country": "spain",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Getxo"
+    ],
+    "notes": "Las Arenas (Arenas Club), Neguri (Jolaseta) and Algorta, on the Bilbao estuary. Coordinates and 1900 census not on the page read; omitted."
+  },
+  {
+    "id": "kingston-upon-hull",
+    "name": "Kingston upon Hull",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull,_England"
+    ],
+    "notes": "R-82: Hull City (founded 1904), the Boulevard, the Circle and Anlaby Road. City status 1897; ceremonial East Riding of Yorkshire; population 199,134 (1891) and 236,722 (1901).",
+    "lat": 53.74444,
+    "lon": -0.3325
+  },
+  {
+    "id": "turin",
+    "name": "Turin",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turin"
+    ],
+    "notes": "Juventus, Torino, FBC Torinese, Internazionale Torino, Ginnastica Torino; FIF founded here 26 March 1898; first championship 1898 at the Velodromo Umberto I. ISTAT 1901 census (1911: 415,667).",
+    "population": {
+      "count": 329691,
+      "year": 1901
+    },
+    "lat": 45.07917,
+    "lon": 7.67611
+  },
+  {
+    "id": "milan",
+    "name": "Milan",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Milan"
+    ],
+    "notes": "AC Milan, Internazionale, US Milanese, Mediolanum; Italy's first match 15 May 1910 at the Arena Civica. ISTAT 1901 census (1911: 701,401).",
+    "population": {
+      "count": 538478,
+      "year": 1901
+    },
+    "lat": 45.46694,
+    "lon": 9.19
+  },
+  {
+    "id": "vercelli",
+    "name": "Vercelli",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vercelli"
+    ],
+    "notes": "Pro Vercelli, champions 1908-1913 (1909-10 play-off played here on 24 April 1910). 1901 census (1911: 31,926).",
+    "population": {
+      "count": 30470,
+      "year": 1901
+    },
+    "lat": 45.32556,
+    "lon": 8.42306
+  },
+  {
+    "id": "casale-monferrato",
+    "name": "Casale Monferrato",
+    "kind": "town",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casale_Monferrato",
+      "https://en.wikipedia.org/wiki/Casale_F.B.C."
+    ],
+    "notes": "Casale FBC, champions 1914. Historical population not on the page (33,213 in 2021).",
+    "lat": 45.133,
+    "lon": 8.45
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rome",
+      "https://en.wikipedia.org/wiki/SS_Lazio"
+    ],
+    "notes": "Lazio (Prati district, 1900); the Roman clubs of the 1912-14 Lazio group. Historical population not read.",
+    "lat": 41.89333,
+    "lon": 12.48278
+  },
+  {
+    "id": "naples",
+    "name": "Naples",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Naples",
+      "https://en.wikipedia.org/wiki/S.S.C._Napoli"
+    ],
+    "notes": "Naples FBC and Internazionale Napoli, southern champions 1912-13 and 1913-14. Historical population not read (about 496,499 in 1884).",
+    "lat": 40.8358,
+    "lon": 14.2486
+  },
+  {
+    "id": "bologna",
+    "name": "Bologna",
+    "kind": "city",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bologna",
+      "https://en.wikipedia.org/wiki/Bologna_F.C._1909"
+    ],
+    "notes": "Bologna FC, founded 1909. ISTAT 1901 census (1911: 179,311).",
+    "population": {
+      "count": 153271,
+      "year": 1901
+    },
+    "lat": 44.49389,
+    "lon": 11.34278
+  },
+  {
+    "id": "sampierdarena",
+    "name": "Sampierdarena",
+    "kind": "district",
+    "country": "italy",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/U.C._Sampdoria"
+    ],
+    "notes": "Genoese district; Sampierdarenese (football from 1899) lost 7-0 to Genoa in 1900. Coordinates not read."
+  },
+  {
+    "id": "karlsruhe",
+    "name": "Karlsruhe",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1040",
+      "https://en.wikipedia.org/wiki/Karlsruher_FV"
+    ],
+    "notes": "Home of Karlsruher FV (1891), Phönix (1894) and the International Football Club (1889); 1910 German champion. Population not read.",
+    "lat": 49.01667,
+    "lon": 8.4
+  },
+  {
+    "id": "freiburg-im-breisgau",
+    "name": "Freiburg im Breisgau",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2833",
+      "https://en.wikipedia.org/wiki/Freiburger_FC"
+    ],
+    "notes": "Freiburger FC, 1907 German champion. Population not read.",
+    "lat": 47.995,
+    "lon": 7.85
+  },
+  {
+    "id": "leipzig",
+    "name": "Leipzig",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2079",
+      "https://en.wikipedia.org/wiki/VfB_Leipzig"
+    ],
+    "notes": "DFB founded here 28 January 1900; VfB Leipzig, champion 1903, 1906, 1913. Population not read.",
+    "lat": 51.34063,
+    "lon": 12.37473
+  },
+  {
+    "id": "kiel",
+    "name": "Kiel",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1707",
+      "https://en.wikipedia.org/wiki/Holstein_Kiel"
+    ],
+    "notes": "Holstein Kiel, 1912 German champion. Population not read.",
+    "lat": 54.32333,
+    "lon": 10.13944
+  },
+  {
+    "id": "fuerth",
+    "name": "Fürth",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3075",
+      "https://en.wikipedia.org/wiki/SpVgg_Greuther_F%C3%BCrth"
+    ],
+    "notes": "SpVgg Fürth, 1914 German champion. Population not read.",
+    "lat": 49.47833,
+    "lon": 10.99028
+  },
+  {
+    "id": "nuremberg",
+    "name": "Nuremberg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2090",
+      "https://en.wikipedia.org/wiki/1._FC_N%C3%BCrnberg"
+    ],
+    "notes": "1. FC Nürnberg (1900); 1906 final venue. Population not read.",
+    "lat": 49.45389,
+    "lon": 11.0775
+  },
+  {
+    "id": "hamburg",
+    "name": "Hamburg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1055"
+    ],
+    "notes": "Hamburg-Altona; SC Germania 1887, Hamburger SC 1888, Victoria; 1912 final venue. 1910 census population 931035 (Wikidata).",
+    "lat": 53.55,
+    "lon": 10.0,
+    "population": {
+      "count": 705738,
+      "year": 1900
+    }
+  },
+  {
+    "id": "altona",
+    "name": "Altona",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Altona,_Hamburg"
+    ],
+    "notes": "Prussian town beside Hamburg (Schleswig-Holstein province from 1867), independent borough until 1937-38; Altonaer FC 93; 1903 final venue. Population around 1900 not on the page.",
+    "lat": 53.55,
+    "lon": 9.933
+  },
+  {
+    "id": "cologne",
+    "name": "Cologne",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q365"
+    ],
+    "notes": "Weidenpescher Park finals 1905 and 1910. Population not read.",
+    "lat": 50.94222,
+    "lon": 6.95778
+  },
+  {
+    "id": "mannheim",
+    "name": "Mannheim",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2119"
+    ],
+    "notes": "1907 final venue. Population not read.",
+    "lat": 49.48778,
+    "lon": 8.46611
+  },
+  {
+    "id": "breslau",
+    "name": "Breslau",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1799"
+    ],
+    "notes": "Silesian capital (Wroclaw today); Schlesien Breslau, VfR Breslau; 1909 final venue. Population not read.",
+    "lat": 51.11,
+    "lon": 17.0325
+  },
+  {
+    "id": "dresden",
+    "name": "Dresden",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1731"
+    ],
+    "notes": "Dresden English Football Club (1874, first modern club in Germany); 1911 final and 1911 FIFA Congress. 1910 population 548308 (Wikidata).",
+    "lat": 51.04933,
+    "lon": 13.73814,
+    "population": {
+      "count": 396146,
+      "year": 1900
+    }
+  },
+  {
+    "id": "magdeburg",
+    "name": "Magdeburg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1733"
+    ],
+    "notes": "Viktoria 96 Magdeburg; 1914 final venue. Population not read.",
+    "lat": 52.13159,
+    "lon": 11.63996
+  },
+  {
+    "id": "munich",
+    "name": "Munich",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1726"
+    ],
+    "notes": "1913 final venue. Population not read.",
+    "lat": 48.1375,
+    "lon": 11.575
+  },
+  {
+    "id": "pforzheim",
+    "name": "Pforzheim",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3046",
+      "https://en.wikipedia.org/wiki/1._FC_Pforzheim"
+    ],
+    "notes": "1. FC Pforzheim, 1906 finalist. Population not read.",
+    "lat": 48.89088,
+    "lon": 8.70295
+  },
+  {
+    "id": "stuttgart",
+    "name": "Stuttgart",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1022",
+      "https://en.wikipedia.org/wiki/Stuttgarter_Kickers"
+    ],
+    "notes": "Stuttgarter Kickers, 1908 finalist. Population not read.",
+    "lat": 48.7775,
+    "lon": 9.18
+  },
+  {
+    "id": "duisburg",
+    "name": "Duisburg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2100",
+      "https://en.wikipedia.org/wiki/MSV_Duisburg"
+    ],
+    "notes": "Duisburger SV, 1913 finalist. Population not read.",
+    "lat": 51.43222,
+    "lon": 6.76111
+  },
+  {
+    "id": "kassel",
+    "name": "Kassel",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q2865"
+    ],
+    "notes": "Casseler FV; the cancelled 1904 final was set for Kassel. Population not read.",
+    "lat": 51.31578,
+    "lon": 9.49792
+  },
+  {
+    "id": "uccle",
+    "name": "Uccle",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uccle",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Brussels municipality; Stade du Vivier d'Oie (Racing Club de Bruxelles, 1902) and the Longchamps velodrome, venues of Belgium's home internationals 1904-1914. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.803611,
+    "lon": 4.333889
+  },
+  {
+    "id": "saint-gilles-be",
+    "name": "Saint-Gilles",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saint-Gilles,_Belgium",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Brussels municipality; Union Saint-Gilloise (founded 1 Nov 1897). Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.826667,
+    "lon": 4.345556
+  },
+  {
+    "id": "molenbeek-saint-jean",
+    "name": "Molenbeek-Saint-Jean",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molenbeek-Saint-Jean",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Brussels municipality; Daring Club moved here in 1920 (outside the window). Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.854722,
+    "lon": 4.338611
+  },
+  {
+    "id": "bruges",
+    "name": "Bruges",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bruges",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Home of FC Brugeois (Club Brugge) and Cercle Brugge (CS Brugeois), the two clubs of the 1911 title race. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.208889,
+    "lon": 3.224167
+  },
+  {
+    "id": "ghent",
+    "name": "Ghent",
+    "kind": "city",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ghent",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: AA La Gantoise and RC Gantois, first-division clubs of 1899-1914. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.053611,
+    "lon": 3.725278
+  },
+  {
+    "id": "verviers",
+    "name": "Verviers",
+    "kind": "town",
+    "country": "belgium",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Verviers",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: CS Verviétois, a first-division club 1901-07; Belgium v Switzerland, 2 Nov 1913. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 50.583333,
+    "lon": 5.85
+  },
+  {
+    "id": "deventer",
+    "name": "Deventer",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deventer",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Home of Be Quick, later Go Ahead (founded 2 Dec 1902). Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 52.25,
+    "lon": 6.166667
+  },
+  {
+    "id": "arnhem",
+    "name": "Arnhem",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arnhem",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Vitesse, East division champion 1902-03, 1912-13 and 1913-14. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.983333,
+    "lon": 5.916667
+  },
+  {
+    "id": "wageningen",
+    "name": "Wageningen",
+    "kind": "town",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wageningen",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Victoria Wageningen, Go Ahead Wageningen and GVC: East champions of the 1900s. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.964444,
+    "lon": 5.663056
+  },
+  {
+    "id": "nijmegen",
+    "name": "Nijmegen",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nijmegen",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Quick Nijmegen, East champion 1909-10. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.8475,
+    "lon": 5.8625
+  },
+  {
+    "id": "enschede",
+    "name": "Enschede",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Enschede",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: PW (EFC PW 1885), East champion 1898-99, 1903-06. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 52.2225,
+    "lon": 6.8925
+  },
+  {
+    "id": "dordrecht",
+    "name": "Dordrecht",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dordrecht",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: DFC; Netherlands v Belgium at the D.F.C. ground, 2 Apr 1911 and 28 Apr 1912. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 51.795833,
+    "lon": 4.678333
+  },
+  {
+    "id": "zwolle",
+    "name": "Zwolle",
+    "kind": "city",
+    "country": "netherlands",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Zwolle",
+      "https://www.wikidata.org/"
+    ],
+    "notes": "R-96: Netherlands v Belgium at the ZAC stadium, 20 Apr 1913. Coordinates from Wikidata (P625); no census figure read.",
+    "lat": 52.516667,
+    "lon": 6.1
+  },
+  {
+    "id": "le-havre",
+    "name": "Le Havre",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q42810"
+    ],
+    "notes": "R-100: Le Havre AC; first provincial USFSA champion 1899-1900; Stade de Sanvic (1901 final replay). No census figure on Wikidata for 1901/1911.",
+    "lat": 49.494167,
+    "lon": 0.108056
+  },
+  {
+    "id": "roubaix",
+    "name": "Roubaix",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q34001",
+      "https://en.wikipedia.org/wiki/Roubaix",
+      "https://rsssf.org/tablesx/xporoobeke1911.html"
+    ],
+    "notes": "R-100: RC Roubaix (five USFSA titles 1902-08). No census figure for 1901/1911 on Wikidata. Textile city in the Nord; the Racing Club de Roubaix's Stade de l'Exposition hosted the 1911 Grand Tournoi Européen (25-29 May 1911). 1901 census 124,365 (Wikipedia).",
+    "lat": 50.69,
+    "lon": 3.181667,
+    "population": {
+      "count": 124365,
+      "year": 1901
+    }
+  },
+  {
+    "id": "tourcoing",
+    "name": "Tourcoing",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q182481"
+    ],
+    "notes": "R-100: US Tourcoing (USFSA champion 1910); 1906 and 1908 national finals played there. No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.7225,
+    "lon": 3.160278
+  },
+  {
+    "id": "lille",
+    "name": "Lille",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q648"
+    ],
+    "notes": "R-100: Olympique lillois (USFSA champion 1914); 1903 and 1904 finals played in Lille. No census figure for 1901/1911 on Wikidata.",
+    "lat": 50.631944,
+    "lon": 3.0575
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q23482"
+    ],
+    "notes": "R-100: Olympique de Marseille, Stade helvétique; 1911 USFSA final at the Huveaune. Wikidata: 491,161 in 1901 and 550,619 in 1911 (the 1911 figure is the one used).",
+    "lat": 43.296667,
+    "lon": 5.376389,
+    "population": {
+      "count": 550619,
+      "year": 1911
+    }
+  },
+  {
+    "id": "rennes",
+    "name": "Rennes",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q647"
+    ],
+    "notes": "R-100: Stade Rennais (1901); Route de Lorient ground 1912. No census figure for 1901/1911 on Wikidata.",
+    "lat": 48.114167,
+    "lon": -1.680833
+  },
+  {
+    "id": "sete",
+    "name": "Sète",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q191141"
+    ],
+    "notes": "R-100: Olympique de Cette (finalist 1914); the town was spelt Cette until 1927. No census figure for 1901/1911 on Wikidata.",
+    "lat": 43.404444,
+    "lon": 3.696667
+  },
+  {
+    "id": "rouen",
+    "name": "Rouen",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q30974"
+    ],
+    "notes": "R-100: FC rouennais (1913 finalist), Stade des Bruyeres. Wikidata gives only 106,825 for 1896 (the figure used; no 1901/1911 value).",
+    "lat": 49.443056,
+    "lon": 1.1025,
+    "population": {
+      "count": 106825,
+      "year": 1896
+    }
+  },
+  {
+    "id": "bordeaux",
+    "name": "Bordeaux",
+    "kind": "city",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q1479"
+    ],
+    "notes": "R-100: First Trophée de France final 9 May 1907 (Étoile des Deux Lacs 8-3 FC Simiotin); VGA Médoc and AS Bons Gars Bordeaux. No census figure for 1901/1911 on Wikidata.",
+    "lat": 44.837778,
+    "lon": -0.579444
+  },
+  {
+    "id": "courbevoie",
+    "name": "Courbevoie",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q189715"
+    ],
+    "notes": "R-100: Bécon-les-Bruyeres (Courbevoie) hosted the USFSA finals of 1894, 1900, 1901 (first match), 1902. No census figure on Wikidata.",
+    "lat": 48.897222,
+    "lon": 2.252222
+  },
+  {
+    "id": "saint-ouen-sur-seine",
+    "name": "Saint-Ouen-sur-Seine",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208889"
+    ],
+    "notes": "R-100: Red Star's Stade de Paris/Stade Bauer (24 Oct 1909); six France internationals 1911-14. Wikidata: 35,436 in 1901 and 41,904 in 1911 (the 1911 figure is the one used).",
+    "lat": 48.906944,
+    "lon": 2.333056,
+    "population": {
+      "count": 41904,
+      "year": 1911
+    }
+  },
+  {
+    "id": "colombes",
+    "name": "Colombes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q174002"
+    ],
+    "notes": "R-100: Stade du Matin (1907); USFSA finals 1909 and 1912; France v Belgium 12 Apr 1908. No census figure on Wikidata.",
+    "lat": 48.923611,
+    "lon": 2.252222
+  },
+  {
+    "id": "maisons-alfort",
+    "name": "Maisons-Alfort",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q208314"
+    ],
+    "notes": "R-100: Charentonneau ground (CA Paris from 1905; Dewar finals 1906-1916; France v Hungary 1 Jan 1911). No census figure on Wikidata.",
+    "lat": 48.805833,
+    "lon": 2.437778
+  },
+  {
+    "id": "levallois-perret",
+    "name": "Levallois-Perret",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q166640"
+    ],
+    "notes": "R-100: Place Collange (1901 Dewar final); JA Levallois, FEC Levallois. No census figure on Wikidata.",
+    "lat": 48.893333,
+    "lon": 2.287778
+  },
+  {
+    "id": "suresnes",
+    "name": "Suresnes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193929"
+    ],
+    "notes": "R-100: Haras de Suresnes, Club français ground 1898-1910 (1900 Dewar final). No census figure on Wikidata.",
+    "lat": 48.871111,
+    "lon": 2.226944
+  },
+  {
+    "id": "vincennes",
+    "name": "Vincennes",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q193819"
+    ],
+    "notes": "R-100: Belle-Gabrielle pitch in the Bois de Vincennes (CA Paris from 1897); Hippodrome (1908 Dewar final). No census figure on Wikidata.",
+    "lat": 48.847778,
+    "lon": 2.439167
+  },
+  {
+    "id": "saint-raphael",
+    "name": "Saint-Raphaël",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q234281"
+    ],
+    "notes": "R-100: Stade raphaëlois, USFSA champion 1912. No census figure on Wikidata.",
+    "lat": 43.424722,
+    "lon": 6.767778
+  },
+  {
+    "id": "charenton-le-pont",
+    "name": "Charenton-le-Pont",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q212793"
+    ],
+    "notes": "R-100: Trophée de France finals 1910, 1911 and 1914. No census figure on Wikidata.",
+    "lat": 48.821389,
+    "lon": 2.411944
+  },
+  {
+    "id": "gentilly",
+    "name": "Gentilly",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q640102"
+    ],
+    "notes": "R-100: Stade de la FGSPF: France v Belgium 3 Apr 1910 and v England amateurs 22 May 1909; FGSPF final 1909. No census figure on Wikidata.",
+    "lat": 48.813333,
+    "lon": 2.344444
+  },
+  {
+    "id": "arcueil",
+    "name": "Arcueil",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q467132"
+    ],
+    "notes": "R-100: FGSPF final 1913 and Trophée de France final 1912. No census figure on Wikidata.",
+    "lat": 48.806667,
+    "lon": 2.335278
+  },
+  {
+    "id": "meudon",
+    "name": "Meudon",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q234735"
+    ],
+    "notes": "R-100: Red Star's second base after the Champ de Mars. No census figure on Wikidata.",
+    "lat": 48.8075,
+    "lon": 2.240278
+  },
+  {
+    "id": "joinville-le-pont",
+    "name": "Joinville-le-Pont",
+    "kind": "town",
+    "country": "france",
+    "confidence": "unverified",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q609134"
+    ],
+    "notes": "R-100: FC Paris ground, 1904 Dewar final (Standard AC 2-1 RC France). No census figure on Wikidata.",
+    "lat": 48.821389,
+    "lon": 2.472778
+  },
+  {
+    "id": "prague",
+    "name": "Prague",
+    "kind": "city",
+    "country": "czech-republic",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Prague",
+      "https://en.wikipedia.org/wiki/SK_Slavia_Prague"
+    ],
+    "notes": "Capital of Bohemia; Slavia (Vinohrady, 1892), Sparta (Vinohrady, 1893), the Bohemian Football Union (19 Oct 1901). Coordinates from the Wikipedia header; the 1890/1900 census figures were not read.",
+    "lat": 50.0875,
+    "lon": 14.42139
+  },
+  {
+    "id": "ashington",
+    "name": "Ashington",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashington_A.F.C."
+    ],
+    "notes": "R-104: Northumberland pit town; Ashington AFC, Portland Park; Third Division North 1921-29. No census or coordinates sourced."
+  },
+  {
+    "id": "durham-city",
+    "name": "Durham",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "notes": "R-104: Durham City AFC, Kepier Haughs (1920-23) and Holiday Park; Third Division North 1921-28. No census or coordinates sourced."
+  },
+  {
+    "id": "nelson-lancashire",
+    "name": "Nelson",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nelson_F.C."
+    ],
+    "notes": "R-104: Lancashire cotton town (now Borough of Pendle); Nelson FC, Seedhill; Third Division North champions 1922-23. No census or coordinates sourced."
+  },
+  {
+    "id": "wigan",
+    "name": "Wigan",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C."
+    ],
+    "notes": "R-104: Wigan Borough (1920-31), Springfield Park; the rugby league town. No census or coordinates sourced."
+  },
+  {
+    "id": "birkenhead",
+    "name": "Birkenhead",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C."
+    ],
+    "notes": "R-104: Tranmere Rovers, Prenton Park (Tranmere was a township absorbed into Birkenhead). No census or coordinates sourced."
+  },
+  {
+    "id": "rochdale",
+    "name": "Rochdale",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rochdale_A.F.C."
+    ],
+    "notes": "R-104: Rochdale AFC, Spotland (opened 1920). No census or coordinates sourced."
+  },
+  {
+    "id": "southport",
+    "name": "Southport",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southport_F.C."
+    ],
+    "notes": "R-104: Southport FC (Southport Central 1888 -> Vulcan 1918 -> Southport 1921), Haig Avenue from 1905-06. No census or coordinates sourced."
+  },
+  {
+    "id": "stalybridge",
+    "name": "Stalybridge",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C."
+    ],
+    "notes": "R-104: Stalybridge Celtic, Bower Fold; Third Division North 1921-23. No census or coordinates sourced."
+  },
+  {
+    "id": "barrow-in-furness",
+    "name": "Barrow-in-Furness",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+    ],
+    "notes": "R-104: Barrow AFC, Holker Street from 1909 (the shipbuilding town on the Furness peninsula, then Lancashire). No census or coordinates sourced."
+  },
+  {
+    "id": "halifax",
+    "name": "Halifax",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+    ],
+    "notes": "R-104: Halifax Town, The Shay from 1921. No census or coordinates sourced."
+  },
+  {
+    "id": "hartlepool",
+    "name": "Hartlepool",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hartlepool_United_F.C."
+    ],
+    "notes": "R-104: Hartlepools United, Victoria Ground; the club represented both West Hartlepool and old Hartlepool. No census or coordinates sourced."
+  },
+  {
+    "id": "swansea",
+    "name": "Swansea",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Swansea_City_A.F.C.",
+      "https://en.wikipedia.org/wiki/Swansea",
+      "https://en.wikipedia.org/wiki/Vetch_Field"
+    ],
+    "notes": "R-104: Swansea Town (1912), Vetch Field. No census or coordinates sourced. R-105: Swansea Town (Vetch Field, 1912). Coordinates from the Wikipedia header (51.617 N 3.950 W); the 1901/1911 census not in the part of the page read.",
+    "lat": 51.617,
+    "lon": -3.95
+  },
+  {
+    "id": "newport-gwent",
+    "name": "Newport",
+    "kind": "town",
+    "area": "monmouthshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport_County_A.F.C."
+    ],
+    "notes": "R-104: Newport County (1912), Somerton Park; Lysaght's Orb Works. No census or coordinates sourced."
+  },
+  {
+    "id": "charlton",
+    "name": "Charlton",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C."
+    ],
+    "notes": "R-104: Charlton Athletic (1905), The Valley from 1919; district of south-east London (staged as the club's home, no census). No coordinates sourced."
+  },
+  {
+    "id": "south-shields",
+    "name": "South Shields",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gateshead_A.F.C."
+    ],
+    "notes": "R-104: South Shields (the first club, 1899, Horsley Hill) Second Division 1919-30. No census or coordinates sourced."
+  },
+  {
+    "id": "aberdare",
+    "name": "Aberdare",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Aberdare"
+    ],
+    "notes": "R-104: Aberdare Athletic, the Athletic Ground; Third Division South 1921-27. No census or coordinates sourced. R-105: Aberdare Athletic (Athletic Ground) and the Welsh League's first champions 1904-05. Coordinates from the header. 1911 figure from the page (area not specified; the 1901 figure 43,365 is for the Aberdare Registration District).",
+    "lat": 51.713,
+    "lon": -3.445,
+    "population": {
+      "count": 53779,
+      "year": 1911
+    }
+  },
+  {
+    "id": "leeds",
+    "name": "Leeds",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C."
+    ],
+    "notes": "R-104: Leeds United from 17 Oct 1919, Elland Road. No census or coordinates sourced."
+  },
+  {
+    "id": "wembley",
+    "name": "Wembley",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+    ],
+    "notes": "R-104: Wembley Park, site of the Empire Stadium (opened 28 April 1923, the first FA Cup final there). Coordinates of the stadium from its page: 51 33 20 N, 0 16 47 W.",
+    "lat": 51.5556,
+    "lon": -0.2797
+  },
+  {
+    "id": "cardiff",
+    "name": "Cardiff",
+    "kind": "city",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cardiff",
+      "https://en.wikipedia.org/wiki/Ninian_Park",
+      "https://en.wikipedia.org/wiki/Cardiff_City_F.C."
+    ],
+    "notes": "R-105: Cardiff City (Sophia Gardens, then Ninian Park 1910). City status 1905; the largest town in Wales by 1881. Header coordinates and 1901/1911 census not found in the part of the page read. R-106: Cardiff City (Riverside A.F.C. 1899) and Ninian Park (Leckwith, Sloper Road). No census figure or coordinates read."
+  },
+  {
+    "id": "newport-wales",
+    "name": "Newport",
+    "kind": "town",
+    "area": "monmouthshire",
+    "country": "wales",
+    "confidence": "unverified",
+    "lat": 51.58861,
+    "lon": -2.99778,
+    "population": {
+      "count": 79342,
+      "year": 1901
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newport,_Wales",
+      "https://en.wikipedia.org/wiki/Somerton_Park"
+    ],
+    "notes": "R-105: Newport County (Somerton Park, 1912). Coordinates from the header; 1901 figure as printed on the page (the 1911 figure is not in the part read)."
+  },
+  {
+    "id": "merthyr-tydfil",
+    "name": "Merthyr Tydfil",
+    "kind": "town",
+    "area": "glamorgan",
+    "country": "wales",
+    "confidence": "unverified",
+    "lat": 51.743,
+    "lon": -3.378,
+    "population": {
+      "count": 80990,
+      "year": 1911
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Merthyr_Tydfil",
+      "https://en.wikipedia.org/wiki/Penydarren_Park"
+    ],
+    "notes": "R-105: Merthyr Town (Penydarren Park, 1908-34). Coordinates from the header. 1911 figure: the page gives 81,000 in the introduction, 80,990 in the industrial-decline section and 74,596 in the Welsh-language section (80,990 used; conflict)."
+  },
+  {
+    "id": "moss-side",
+    "name": "Moss Side",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Maine_Road"
+    ],
+    "notes": "R-106: district of Manchester, site of Maine Road (opened 25 August 1923). No census figure or coordinates read."
+  },
+  {
+    "id": "kiveton-park",
+    "name": "Kiveton Park",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Herbert_Chapman"
+    ],
+    "notes": "R-106: village near Rotherham in the West Riding, birthplace of Herbert Chapman (19 January 1878), who also played for Kiveton Park. No census figure or coordinates read."
+  },
+  {
+    "id": "frankfurt-am-main",
+    "name": "Frankfurt am Main",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Frankfurt"
+    ],
+    "notes": "Eintracht (Frankfurter FV), FSV Frankfurt; Waldstadion 1925; 1920 and 1925-26 final venues. Coordinates (50.11 N 8.68 E) not re-read from the page; no census figure.",
+    "lat": 50.11,
+    "lon": 8.68
+  },
+  {
+    "id": "duesseldorf",
+    "name": "Düsseldorf",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/D%C3%BCsseldorf"
+    ],
+    "notes": "1921 German final (Sport-Club 1899-Platz); Rheinstadion, Germany 4-2 Netherlands, 18 April 1926. Coordinates 51.23 N 6.77 E not re-read.",
+    "lat": 51.23,
+    "lon": 6.77
+  },
+  {
+    "id": "dortmund",
+    "name": "Dortmund",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dortmund"
+    ],
+    "notes": "Borussia Dortmund, founded there 19 December 1909. Coordinates 51.51 N 7.47 E not re-read. PM: coordinates removed (R-109 gave them from memory, not a source)."
+  },
+  {
+    "id": "gelsenkirchen",
+    "name": "Gelsenkirchen",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gelsenkirchen"
+    ],
+    "notes": "Schalke district; Westfalia Schalke 1904, FC Schalke 04 1924. Coordinates 51.52 N 7.10 E not re-read. PM: coordinates removed (R-109 gave them from memory, not a source)."
+  },
+  {
+    "id": "torquay",
+    "name": "Torquay",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Plainmoor"
+    ],
+    "notes": "R-111: Devon seaside town, Torquay United and Plainmoor. No census figure or coordinates read."
+  },
+  {
+    "id": "carlisle",
+    "name": "Carlisle",
+    "kind": "city",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brunton_Park"
+    ],
+    "notes": "R-111: Cumbrian city, Carlisle United and Brunton Park. No census figure or coordinates read."
+  },
+  {
+    "id": "mansfield",
+    "name": "Mansfield",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mansfield_Town_F.C."
+    ],
+    "notes": "R-116: Nottinghamshire town, Mansfield Town and Field Mill. No census figure or coordinates read."
+  },
+  {
+    "id": "koenigsberg",
+    "name": "Königsberg",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kaliningrad"
+    ],
+    "notes": "Now Kaliningrad, Russia (Königsberg until 1946); capital of East Prussia in 1927-33. VfB Königsberg and Prussia-Samland Königsberg won the Baltic championship. Coordinates 54.70028 N 20.45306 E (Kaliningrad page, the modern city centre). Population: the page gives only 1897 (162,000) and a general pre-war figure of about 370,000, so none is staged.",
+    "lat": 54.70028,
+    "lon": 20.45306
+  },
+  {
+    "id": "beuthen",
+    "name": "Beuthen",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bytom"
+    ],
+    "notes": "Beuthen O.S. in Upper Silesia, now Bytom, Poland; home of Beuthener SuSV 09, South-Eastern champion 1930-33 (reaching the German championship each year). Coordinates 50.34833 N 18.91556 E (Bytom page). Population 62,543 in 1925 (the page's table; its 1933 figure is 99,352, probably after boundary changes).",
+    "lat": 50.34833,
+    "lon": 18.91556,
+    "population": {
+      "count": 62543,
+      "year": 1925
+    }
+  },
+  {
+    "id": "stettin",
+    "name": "Stettin",
+    "kind": "city",
+    "country": "germany",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Szczecin"
+    ],
+    "notes": "Now Szczecin, Poland; home of Titania Stettin, Preußen Stettin and VfB Stettin of the Baltic championship. Coordinates 53.4325 N 14.54806 E (Szczecin page). Population 255,500 in 1925 (page).",
+    "lat": 53.4325,
+    "lon": 14.54806,
+    "population": {
+      "count": 255500,
+      "year": 1925
+    }
+  },
+  {
+    "id": "heanor",
+    "name": "Heanor",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Heanor",
+      "https://en.wikipedia.org/wiki/Heanor_Town_F.C."
+    ],
+    "notes": "R-706: Derbyshire (Amber Valley); home of Heanor Town, FA Cup first round 1893-94. Population not read (1891 figure not on the page).",
+    "lat": 53.014,
+    "lon": -1.354
+  },
+  {
+    "id": "grantham",
+    "name": "Grantham",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grantham",
+      "https://en.wikipedia.org/wiki/Grantham_Rovers_F.C."
+    ],
+    "notes": "R-706: Lincolnshire market town; home of Grantham Rovers (Midland League 1891-97, Harlaxton Road). Population not read.",
+    "lat": 52.918,
+    "lon": -0.638
+  },
+  {
+    "id": "fleetwood",
+    "name": "Fleetwood",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fleetwood",
+      "https://en.wikipedia.org/wiki/Fleetwood_Rangers_F.C."
+    ],
+    "notes": "R-706: Coastal town, Lancashire; Fleetwood Rangers (Lancashire League, Copse Ground). Population not read.",
+    "lat": 53.922,
+    "lon": -3.012
+  },
+  {
+    "id": "whitby",
+    "name": "Whitby",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Whitby",
+      "https://en.wikipedia.org/wiki/Whitby_Town_F.C."
+    ],
+    "notes": "R-706: North Yorkshire seaside town, port; Whitby (Streaneshalch FC, founded October 1880) joined the Northern League in 1893. 1891 population 13,414 read from a garbled census table, not staged.",
+    "lat": 54.4867,
+    "lon": -0.6156
+  },
+  {
+    "id": "north-skelton",
+    "name": "North Skelton",
+    "kind": "village",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Skelton",
+      "https://en.wikipedia.org/wiki/North_Skelton_Rovers_F.C."
+    ],
+    "notes": "R-706: Village in Redcar and Cleveland, North Yorkshire; North Skelton Rovers joined the Northern League in 1893-94 (ground 'at North Skelton', unnamed). Population not stated.",
+    "lat": 54.557,
+    "lon": -0.985
+  },
+  {
+    "id": "everton",
+    "name": "Everton",
+    "kind": "district",
+    "area": "liverpool",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton,_Liverpool"
+    ],
+    "notes": "North Liverpool suburb, historically in Lancashire; the district Everton FC is named for. Coordinates 53.4188, -2.9661 as printed. No 1881 or 1891 population on the page (R-718).",
+    "lat": 53.4188,
+    "lon": -2.9661
+  },
+  {
+    "id": "ardwick",
+    "name": "Ardwick",
+    "kind": "district",
+    "area": "lancashire",
+    "country": "england",
+    "population": {
+      "count": 35021,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ardwick"
+    ],
+    "notes": "District of Manchester, historically in Lancashire; Ardwick AFC (Hyde Road, later Manchester City). Population is the 1891 parish figure printed on the page. Coordinates 53.47222, -2.21611 as printed (R-718).",
+    "lat": 53.47222,
+    "lon": -2.21611
+  },
+  {
+    "id": "oldham",
+    "name": "Oldham",
+    "kind": "town",
+    "area": "lancashire",
+    "country": "england",
+    "population": {
+      "count": 131463,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oldham"
+    ],
+    "notes": "Historic county Lancashire; municipal borough 1849, county borough 1889. Population is the 1891 figure of the page table. Coordinates 53.54417, -2.116889 as printed. Oldham Athletic, Boundary Park (R-720).",
+    "lat": 53.54417,
+    "lon": -2.116889
+  },
+  {
+    "id": "huddersfield",
+    "name": "Huddersfield",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Huddersfield"
+    ],
+    "notes": "Incorporated in the ancient West Riding of Yorkshire in 1868. Coordinates 53.6450, -1.7798 as printed. No 1891 figure on the page. Huddersfield Town, Leeds Road (R-720).",
+    "lat": 53.645,
+    "lon": -1.7798
+  },
+  {
+    "id": "bournemouth",
+    "name": "Bournemouth",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "population": {
+      "count": 34098,
+      "year": 1891
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bournemouth"
+    ],
+    "notes": "In Hampshire until 1 April 1974 (then Dorset). Population is the 1891 figure of the page table (modern unitary area). Coordinates 50.720, -1.880 as printed. Bournemouth & Boscombe Athletic, Dean Court (R-720).",
+    "lat": 50.72,
+    "lon": -1.88
+  },
+  {
+    "id": "brentford",
+    "name": "Brentford",
+    "kind": "town",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brentford"
+    ],
+    "notes": "Historically in Middlesex (Elthorne Hundred). Coordinates 51.486, -0.310 as printed. No 1891 figure on the page. Brentford FC, Griffin Park (R-720).",
+    "lat": 51.486,
+    "lon": -0.31
+  },
+  {
+    "id": "clapton",
+    "name": "Clapton",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clapton,_London"
+    ],
+    "notes": "Historic county Middlesex. Coordinates 51.5702, -0.0583 as printed. No 1891 figure on the page. Clapton Orient, Millfields Road (R-720).",
+    "lat": 51.5702,
+    "lon": -0.0583
+  },
+  {
+    "id": "selhurst",
+    "name": "Selhurst",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Selhurst"
+    ],
+    "notes": "Historically in Surrey. Coordinates 51.3995, -0.0747 as printed. Only a 2011 ward population on the page. Crystal Palace FC, Selhurst Park from 1924 (R-720).",
+    "lat": 51.3995,
+    "lon": -0.0747
+  },
+  {
+    "id": "shepherds-bush",
+    "name": "Shepherd's Bush",
+    "kind": "district",
+    "area": "england-other",
+    "country": "england",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shepherd%27s_Bush"
+    ],
+    "notes": "Anciently in Middlesex; joined the County of London in 1889. Coordinates 51.5042, -0.2307 as printed. No 1891 figure on the page. Queens Park Rangers, Loftus Road (R-720).",
+    "lat": 51.5042,
+    "lon": -0.2307
+  },
+  {
+    "id": "retiro-buenos-aires",
+    "name": "Retiro",
+    "kind": "district",
+    "country": "argentina",
+    "confidence": "unverified",
+    "sources": [
+      "https://cihf.com.ar/wp-content/uploads/2025/06/RETIROATHLETICCLUB.pdf"
+    ],
+    "notes": "R-807: Buenos Aires barrio; the CIHF study (Mase) prints that Retiro Athletic's field was in the barrio that gave the club its name, near the Dársena Norte works. Coordinates and population not read."
+  }
+]

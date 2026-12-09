@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,cliftonville,distillery,4,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,cliftonville,glenavon,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,cliftonville,glentoran,0,2,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,cliftonville,linfield,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,distillery,cliftonville,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,distillery,glenavon,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,distillery,glentoran,0,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,distillery,linfield,0,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glenavon,cliftonville,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glenavon,distillery,4,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glenavon,glentoran,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glenavon,linfield,0,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glentoran,cliftonville,2,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glentoran,distillery,5,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glentoran,glenavon,3,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,glentoran,linfield,1,0,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,linfield,cliftonville,3,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,linfield,distillery,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League; grid cell printed 1-1 (raw wikitext match_LIN_DIS=1-1) while the page table implies 1-0: kept as printed
+,linfield,glenavon,1,1,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League
+,linfield,glentoran,2,3,,SRC:https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League

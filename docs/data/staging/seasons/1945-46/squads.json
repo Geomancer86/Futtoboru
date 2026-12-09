@@ -1,0 +1,88 @@
+[
+  {
+    "club": "derby-county",
+    "players": [
+      "vic-woodley-1910",
+      "jack-nicholas-1910",
+      "jack-howe-1915",
+      "jim-bullions-1924",
+      "leon-leuty-1920",
+      "chick-musson-1920",
+      "reg-harrison-1923",
+      "raich-carter-1913",
+      "jackie-stamps-1918",
+      "peter-doherty-1913",
+      "dally-duncan-1909"
+    ],
+    "ground": "baseball-ground-derby",
+    "notes": "R-134: the XI of the 1946 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1946_FA_Cup_final ; Cup winners 4-1 a.e.t.; manager Stuart McMillan; Jack Nicholas captain."
+  },
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "sam-bartram-1914",
+      "harold-phipps-1916",
+      "jack-shreeve-1917",
+      "bert-turner-1909",
+      "jack-oakes-1905",
+      "bert-johnson-1916",
+      "les-fell-1920",
+      "sailor-brown-1915",
+      "arthur-turner-1922",
+      "don-welsh-1911",
+      "chris-duffy-1918"
+    ],
+    "ground": "the-valley-charlton",
+    "notes": "R-134: the XI of the 1946 FA Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1946_FA_Cup_final ; runners-up; manager Jimmy Seed; Don Welsh captain."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-147: top scorer of 1945-46 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1945%E2%80%9346_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-banon-1922"
+    ],
+    "ground": "chamartin-madrid-1924",
+    "notes": "R-147: Zamora Trophy of 1945-46 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1945%E2%80%9346_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "georges-hatz-1917",
+      "joseph-jadrejak-1918",
+      "jean-marie-prevost-1918",
+      "marceau-somerlinck-1922",
+      "francois-bourbotte-1913",
+      "roger-carre-1921",
+      "jean-baratte-1923",
+      "bolek-tempowski-1921",
+      "roger-vandooren-1923",
+      "rene-bihel-1916",
+      "jean-lechantre-1922"
+    ],
+    "notes": "R-146: the XI of the 1946 Coupe de France final only (1946 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1945-1946 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "red-star-fc",
+    "players": [
+      "robert-germain-1925",
+      "fernand-planques-1914",
+      "roger-mindonnet-1924",
+      "justo-nuevo-1922",
+      "paul-bersoulle-1918",
+      "lucien-leduc-1918",
+      "ben-mohammed-kadmiri-1865",
+      "rene-lozia-1865",
+      "alfred-aston-1912",
+      "andre-simonyi-1914",
+      "albert-moulet-1914"
+    ],
+    "notes": "R-146: the XI of the 1946 Coupe de France final only (1946 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1945-1946 ; see the final event for scorers and the coach."
+  }
+]

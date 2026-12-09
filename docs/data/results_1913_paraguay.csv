@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1913-08-03,cerro-porteno,nacional-asuncion,5,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates have no year in RSSSF (taken from its 1913 section); home/away order as printed, not verified"
+1913-08-03,sol-de-america-asuncion,olimpia-asuncion,,,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates have no year in RSSSF (taken from its 1913 section); printed ""Sol de America w/o Olimpia"" (walkover, no score; RSSSF gives no key; credited side not decided (PM 2026-12-05)); home/away order as printed, not verified"
+1913-08-10,sol-de-america-asuncion,guarani-asuncion,1,4,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates have no year in RSSSF (taken from its 1913 section); home/away order as printed, not verified"
+1913-08-10,cerro-porteno,olimpia-asuncion,,,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates have no year in RSSSF (taken from its 1913 section); printed ""Cerro Porteno w/o Olimpia"" (walkover, no score; credited side not decided (no key printed; PM 2026-12-05)); home/away order as printed, not verified"
+,cerro-porteno,nacional-asuncion,5,0,,"SRC:https://www.rsssf.org/tablesp/parahist.html;date not printed; home/away order as printed, not verified"
+,cerro-porteno,olimpia-asuncion,2,2,,"SRC:https://www.rsssf.org/tablesp/parahist.html;date not printed; RSSSF notes the result is also reported as 3-1 elsewhere (disagreement kept, 2-2 as in the main listing); home/away order as printed, not verified"

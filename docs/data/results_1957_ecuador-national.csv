@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1957-11-10,deportivo-quito,barcelona-sc,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 1
+1957-11-10,emelec,aucas,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 1
+1957-11-17,aucas,emelec,3,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 2
+1957-11-17,barcelona-sc,deportivo-quito,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 2
+1957-11-24,deportivo-quito,emelec,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 3
+1957-11-24,barcelona-sc,aucas,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 3
+1957-12-01,aucas,barcelona-sc,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 4
+1957-12-01,emelec,deportivo-quito,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1957;round 4

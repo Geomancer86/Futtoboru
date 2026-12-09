@@ -1,0 +1,44 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,abercorn,douglas-wanderers,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,arbroath,kilmarnock,1,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,ayr,camelon,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1903-01-24,celtic,st-mirren,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Celtic_F.C._season
+R1,,clyde,heart-of-midlothian,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,dundee,barholm-rovers,,,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;walkover; Dundee advanced (it plays the next round); the page prints ""Walkover"" and does not say which side scratched; date not printed"
+R1,,hamilton-academical,airdrieonians,5,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1903-01-10,hibernian,greenock-morton,7,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Hibernian_F.C._season
+R1,,leith-athletic,broxburn,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,nithsdale-wanderers,orion,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,queens-park,motherwell,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1903-01-10,rangers,auchterarder-thistle,7,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Rangers_F.C._season
+R1,,st-bernards,port-glasgow-athletic,1,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,stenhousemuir,inverness-caledonian,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,st-johnstone,third-lanark,1,10,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,vale-of-leven,partick-thistle,0,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,douglas-wanderers,abercorn,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,1903-01-31,st-mirren,celtic,1,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Celtic_F.C._season
+R1r2,1903-02-07,celtic,st-mirren,1,0,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;marked ""Game Abandoned"" on the page; replayed date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Celtic_F.C._season"
+R1r3,1903-02-14,celtic,st-mirren,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Celtic_F.C._season
+R2,1903-01-24,ayr,heart-of-midlothian,2,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Heart_of_Midlothian_F.C._season
+R2,1903-02-21,celtic,port-glasgow-athletic,2,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Celtic_F.C._season
+R2,1903-01-31,dundee,nithsdale-wanderers,7,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Dundee_F.C._season
+R2,,hamilton-academical,third-lanark,2,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1903-01-24,hibernian,leith-athletic,4,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Hibernian_F.C._season
+R2,,motherwell,partick-thistle,0,2,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1903-02-24,rangers,kilmarnock,4,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Rangers_F.C._season
+R2,,stenhousemuir,douglas-wanderers,0,1,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;marked ""Game Abandoned"" on the page; replayed; tie's own date is not printed (the page prints the round's first-match date only)"
+R2r,,stenhousemuir,douglas-wanderers,6,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,third-lanark,hamilton-academical,2,0,,,"https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;marked ""Game Abandoned"" on the page; replayed; tie's own date is not printed (the page prints the round's first-match date only)"
+R2r2,,third-lanark,hamilton-academical,3,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1903-02-28,celtic,rangers,0,3,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Celtic_F.C._season
+QF,1903-02-07,dundee,hibernian,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Hibernian_F.C._season
+QF,1903-02-21,heart-of-midlothian,third-lanark,2,1,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Heart_of_Midlothian_F.C._season
+QF,,stenhousemuir,partick-thistle,3,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QFr,1903-02-14,hibernian,dundee,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Hibernian_F.C._season
+QFr2,1903-02-21,dundee,hibernian,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Hibernian_F.C._season
+SF,1903-02-28,dundee,heart-of-midlothian,0,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Heart_of_Midlothian_F.C._season
+SF,1903-03-07,stenhousemuir,rangers,1,4,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Rangers_F.C._season
+SFr,1903-03-07,heart-of-midlothian,dundee,1,0,,,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;date:https://en.wikipedia.org/wiki/1902%E2%80%9303_Heart_of_Midlothian_F.C._season
+F,1903-04-11,rangers,heart-of-midlothian,1,1,30000,Celtic Park,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;referee T. Robertson; goals Stark; Bobby Walker; date printed on the page
+Fr,1903-04-18,rangers,heart-of-midlothian,0,0,26000,Celtic Park,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;referee T. Robertson; date printed on the page
+Fr2,1903-04-25,rangers,heart-of-midlothian,2,0,35000,Celtic Park,https://en.wikipedia.org/wiki/1902%E2%80%9303_Scottish_Cup;referee T. Robertson; goals Mackie; Hamilton; page cites the Scotsman of 27 April 1903 for the date; date printed on the page

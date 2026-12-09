@@ -1,0 +1,37 @@
+{
+  "id": "1954-55",
+  "name": "1954-55 Season",
+  "description": "Staged pack for the 1954-55 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1954-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex55.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1954-55",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1954-55 Liga Mayor",
+      "participants": [
+        "club-atletico-zacatepec",
+        "cd-guadalajara",
+        "necaxa-mexico-city",
+        "club-leon",
+        "club-america-mexico-city",
+        "deportivo-toluca",
+        "tampico-mexico",
+        "cd-oro-guadalajara",
+        "puebla-fc",
+        "deportivo-irapuato",
+        "atlante-mexico-city",
+        "marte-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex55.html"
+      ],
+      "notes": "R-880: Liga Mayor 1954-55: 12 clubs, 22 rounds, 132 matches staged; table equals the rows. Zacatepec champions (printed). Atlante and Marte, the last two, played a promotion tournament with Zamora, Cuautla and Queretaro (10 matches, in the _playoff file): Atlante first on 7 points and stayed in the first level; Marte last on 3 and was relegated (printed). The page text under the second-division table says \"Promoted: Atlas, Zamora and Cuautla\", which does not fit the tournament table (Atlante is the club that stays). Second division not staged."
+    }
+  ]
+}

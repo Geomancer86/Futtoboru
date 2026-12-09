@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1957,1,river-plate-buenos-aires,30,19,8,3,75,34,46,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,2,san-lorenzo-de-almagro,30,15,8,7,66,42,38,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,3,racing-club-avellaneda,30,15,6,9,59,41,36,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,4,boca-juniors,30,13,8,9,45,34,34,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,5,velez-sarsfield,30,12,10,8,42,43,34,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,6,estudiantes-la-plata,30,12,9,9,46,50,33,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,7,club-atletico-huracan,30,14,5,11,46,39,33,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,8,newells-old-boys,30,11,9,10,38,39,31,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,9,club-atletico-independiente,30,11,9,10,35,31,31,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,10,argentinos-juniors,30,9,10,11,49,57,28,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,11,rosario-central,30,10,7,13,40,37,27,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,12,club-atletico-atlanta,30,7,10,13,37,53,24,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,13,club-atletico-tigre,30,8,7,15,37,49,23,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,14,gimnasia-y-esgrima-la-plata,30,8,7,15,37,62,23,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,15,club-atletico-lanus,30,7,8,15,44,57,22,,SRC:https://www.rsssf.org/tablesa/arg57.html
+1957,16,ferro-carril-oeste,30,6,5,19,33,61,17,relegated,SRC:https://www.rsssf.org/tablesa/arg57.html

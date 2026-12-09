@@ -1,0 +1,12 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1906-10-21,intrepido-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1906/partidos
+1906-10-07,curcc,nacional-uruguay,,,,SRC:https://1891.uy/campeonatos/1/1906/partidos;printed WO (walkover); the row does not name the winner; the page does not say whether this Nacional was the A or the B side; no goals entered
+1906-09-30,curcc,montevideo-wanderers-uruguay,,,,"SRC:https://1891.uy/campeonatos/1/1906/partidos;printed WO (walkover): Peñarol did not appear at its own field, displeased with the new fixture set by the League; the row does not name the winner; replay of the annulled 8 Jul match; no goals entered"
+1906-09-23,curcc,teutonia-montevideo,3,2,,SRC:https://1891.uy/campeonatos/1/1906/partidos
+1906-09-02,nacional-uruguay,curcc,0,3,,SRC:https://1891.uy/campeonatos/1/1906/partidos;the page's note ties this match to Nacional B (Nacional entered two teams in 1906); the row prints Nacional
+1906-08-12,teutonia-montevideo,curcc,2,3,,SRC:https://1891.uy/campeonatos/1/1906/partidos
+1906-08-05,curcc,intrepido-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1906/partidos
+1906-07-29,curcc,nacional-b-montevideo,,,,SRC:https://1891.uy/campeonatos/1/1906/partidos;printed WO (walkover): Nacional B did not appear; the row does not name the winner; no goals entered
+1906-07-08,curcc,montevideo-wanderers-uruguay,,,,"SRC:https://1891.uy/campeonatos/1/1906/partidos;void: annulled (printed Anulado: suspended by referee G. Mac Farlane, annulled by the League and reset for 30 Sep); the page shows 2-2 before annulment; no goals entered"
+1906-05-20,montevideo-wanderers-uruguay,curcc,2,1,,SRC:https://1891.uy/campeonatos/1/1906/partidos
+1906-05-06,nacional-uruguay,curcc,2,1,,SRC:https://1891.uy/campeonatos/1/1906/partidos

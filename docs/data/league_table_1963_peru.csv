@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1963,1,alianza-lima,18,11,6,1,49,15,28,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,2,sporting-cristal,18,11,3,4,34,19,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,3,universitario-de-deportes,18,9,5,4,38,20,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,4,sport-boys,18,7,6,5,30,19,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,5,centro-iqueno-lima,18,6,4,8,25,28,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,6,defensor-lima,18,7,2,9,15,37,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,7,kdt-nacional-lima,18,6,2,10,14,27,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,8,deportivo-municipal-lima,18,5,4,9,20,30,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,9,ciclista-lima,18,5,3,10,16,27,13,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963
+1963,10,mariscal-sucre-fc,18,5,1,12,21,42,11,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1963

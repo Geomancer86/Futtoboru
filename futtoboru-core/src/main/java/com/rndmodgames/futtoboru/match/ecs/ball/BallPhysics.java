@@ -22,12 +22,38 @@ public final class BallPhysics {
     private final double dragK;
     /** 0.5 * rho * A * r * liftSlope: Magnus force = magnusK * (omega x v). */
     private final double magnusK;
+    /**
+     * ECS-WIND: velocity of the air over the ground, m/s (0, 0 on a still day). Drag acts on the ball's velocity
+     * relative to the air, so a ball in flight drifts downwind; a rolling ball does not feel it.
+     */
+    private double windX;
+    private double windY;
 
     public BallPhysics(PhysicsParams params) {
         this.p = params;
         double area = Math.PI * params.ballRadiusM * params.ballRadiusM;
         this.dragK = 0.5 * params.airDensity * params.ballDragCoefficient * area;
         this.magnusK = 0.5 * params.airDensity * area * params.ballRadiusM * params.ballMagnusLiftSlope;
+    }
+
+    /**
+     * ECS-WIND: the air's velocity over the ground felt by the ball in flight, m/s along x (toward the EAST goal) and
+     * y. Set once at kick-off; (0, 0) leaves every flight bit for bit as it was without wind.
+     */
+    public void setWind(double airVx, double airVy) {
+        if (!Double.isFinite(airVx) || !Double.isFinite(airVy)) {
+            throw new IllegalArgumentException("wind " + airVx + ", " + airVy);
+        }
+        this.windX = airVx;
+        this.windY = airVy;
+    }
+
+    public double windX() {
+        return windX;
+    }
+
+    public double windY() {
+        return windY;
     }
 
     // ---- wet mass (BKP §1.3: m = m0 * (1 + U * (1 - exp(-E / tau)))) -----------------------------------------------
@@ -119,12 +145,15 @@ public final class BallPhysics {
     /** Flies for up to {@code dt}; on ground contact bounces or starts rolling and returns the time left. */
     private double flight(BallComponent b, SurfaceParams s, double dt) {
         double m = b.massKg;
-        double speed = Math.sqrt(b.vx * b.vx + b.vy * b.vy + b.vz * b.vz);
+        // ECS-WIND: drag on the velocity relative to the air (v - 0.0 == v exactly, so a still day is unchanged)
+        double rx = b.vx - windX;
+        double ry = b.vy - windY;
+        double speed = Math.sqrt(rx * rx + ry * ry + b.vz * b.vz);
         double drag = dragK * speed / m;
         double magnus = magnusK * b.spin / m;
         // omega = (0, 0, spin): omega x v = spin * (-vy, vx, 0).
-        double ax = -drag * b.vx - magnus * b.vy;
-        double ay = -drag * b.vy + magnus * b.vx;
+        double ax = -drag * rx - magnus * b.vy;
+        double ay = -drag * ry + magnus * b.vx;
         double az = -drag * b.vz - p.gravity;
 
         double t = dt;

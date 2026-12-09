@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,9-de-octubre-guayaquil,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962;cuadrangularfecha 1; no date printed
+,emelec,everest-guayaquil,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962;cuadrangularfecha 1; no date printed
+,barcelona-sc,everest-guayaquil,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962;cuadrangularfecha 2; no date printed
+,emelec,9-de-octubre-guayaquil,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962;cuadrangularfecha 2; no date printed
+,emelec,barcelona-sc,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962;cuadrangularfecha 3; no date printed
+,9-de-octubre-guayaquil,everest-guayaquil,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1962;cuadrangularfecha 3; no date printed

@@ -12,6 +12,7 @@ python tools/art/match/match_art.py           # bake everything (~40 s), writes 
 python tools/art/match/match_art.py --check   # exit 1 if a committed file differs from a fresh bake (or is stale)
 python -m pytest -q tools/art                 # determinism, committed output, index consistency, kits
 python tools/art/match/preview_html.py <out.html>   # local animated preview page (sheets embedded; not committed)
+python tools/art/match/poses_sheet.py         # contact sheet: every pose x direction -> futtoboru-private/art-prototypes (not committed)
 ```
 
 Standard library only. Determinism: our own sine/cosine polynomials (no libm), IEEE `+ - * / sqrt` only,
@@ -23,6 +24,7 @@ integer xorshift noise seeded by name, PNGs without timestamp or text chunks. `-
 | player / keeper (standing, incl. outline) | 6 x 12 px; cell 20 x 17 | 10 x 21 px; cell 38 x 31 |
 | officials (O2, bowler hat) | ~7 x 13; cell 11 x 15 | ~12 x 22; cell 17 x 24 |
 | touchline people (doll) | cell 10 x 14 | cell 16 x 25 |
+| terrace vendors (`hawkers_*`, VIEW-HAWKERS-ART) | cell ~12 x 14 | cell ~16 x 23 |
 | ball BA2 (`ground` / `high`) | 5 / 7 px | 9 / 13 px |
 | crowd CR1, props T1 | 1x only (cell 6 x 14; props packed) | scale the 1x art by 2 |
 
@@ -37,6 +39,7 @@ widest pose: lying, charging), so every frame of a layout has the same pivot.
 |---|---|
 | `kits/<season>/<club>_{1x,2x}.png` | one sheet per club kit: `player/<anim>/<dir>/<frame>` and `keeper/<anim>/<dir>/<frame>` |
 | `mud_{1x,2x}.png` | mud overlay with the kit layout: draw it over any kit frame, same rect (alpha = how dirty) |
+| `look_{hair,tache,beard,cap}_{1x,2x}.png` | SPR-01 per-man head details: grey masks trimmed to the head, same animations, directions and region names as the doll (pivot = feet, lies below the trimmed region), tinted at draw time. Kit sheets have a bare head (no cap, clean-shaven, base hair). `ManLook` (view) picks hair colour (7 incl. grey by age), clean / moustache / beard, cap (keepers 70 %, outfield 10 %, clubs with `caps` all; colour = `cap` in the kit sheet's index entry, keepers dark, else shirt colour) and a +-4 % height / +-3 % width build from a hash of the player id. Facial hair shows at 2x only (1x head is 2 px wide) |
 | `officials_{1x,2x}.png` | `umpire-a`, `umpire-b` (idle, walk, flag), `referee` (idle, walk, signal); drawn in 4 directions, diagonals are aliases |
 | `people_{1x,2x}.png` | `committee`, `committee-b`, `trainer`, `press`, `constable` (idle, walk), `telegraph-boy` (idle, run) |
 | `ball_{1x,2x}.png` | `ball/<ground|high>/<dry|damp|soaked|muddy>/<spin 0-7>` |
@@ -44,8 +47,10 @@ widest pose: lying, charging), so every frame of a layout has the same pivot.
 | `touchline_1x.png` | `prop/<name>/<frame>`; `rope` and `railings` are tiles (pivot at the left post) |
 | `index.json` | everything the viewer needs (below) |
 
-Player animations: idle 4, run 8, kick 4, header 3, charge 8, fall 4, injured 4, celebrate 4, throwin 2 (two
-hands from behind the head). Keeper: idle, run, kick, fall, catch 3, punch 3, throwin, celebrate. The ball is
+Keyframed poses (kick, header, fall, throwin, catch, punch, dive, tackle, trap, appeal, bounce, attend, pass, brace, stagger, jump, land, dive_land) live in `poses.json`; cyclic ones are formulas in `match_doll.py`.
+
+Player animations: idle 4, run 8, walk 8, dribble 8, kick 4, header 3, charge 8, tackle 4, trap 3, appeal 3, dejected 4, tired 4 (hands on the knees in a stoppage, ANIM-09), fall 4, injured 4, celebrate 4, pass 3 (short side-foot pass, D-01), brace 3 and stagger 4 (shoulder charge, ANIM-07; keeper: stagger), jump 3 and land 3 (contested high ball, ANIM-08; no baked lift, the view hops the sprite; keeper: dive_land 4, lying on his side, played backwards to get up), throwin 2 (two
+hands from behind the head). Keeper: idle, run, walk, bounce 4, kick, fall, catch 3, punch 3, throwin, celebrate, appeal 3, trap 3. The trainer (people sheet) also has attend 3, kneeling by a downed man (ANIM-02). The ball is
 **not** drawn into player frames (the viewer draws the sim's ball).
 
 ## Index format (`index.json`, `format: 1`) - agreed contract for the viewer (E-21b)

@@ -1,0 +1,33 @@
+{
+  "id": "1942-43",
+  "name": "1942-43 Season",
+  "description": "Staged pack for the 1942-43 season: the Mexico City Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1942-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex43.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1942-43",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1942-43 Liga Mayor del Distrito Federal",
+      "participants": [
+        "marte-mexico-city",
+        "atlante-mexico-city",
+        "necaxa-mexico-city",
+        "moctezuma-orizaba",
+        "seleccion-jalisco-guadalajara",
+        "real-club-espana-mexico-city",
+        "club-america-mexico-city",
+        "asturias-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex43.html"
+      ],
+      "notes": "R-868: 8 clubs, 56 rows, 11 Oct 1942-6 May 1943 (dates of a round's second matches were taken from the page through the fetch summary). Marte champions on 19. Round-22 Moctezuma v Seleccion Jalisco (21 Mar) played 2 May and round-27 Seleccion Jalisco v Asturias played 6 May. Interrupted 28 Feb-18 Mar (visit of La Libertad). Table equals the rows for every club. Necaxa withdrew and Seleccion Jalisco dissolved at the move to professionalism (13 Apr 1943). Copa Mexico (Moctezuma) not staged."
+    }
+  ]
+}

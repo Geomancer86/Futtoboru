@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1911,1,fluminense-football-club,6,6,0,0,21,1,12,"champions; printed as points lost (Pps) 0, points = 12 less points lost",SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911,2,america-football-club-rio,6,3,1,2,13,13,7,"printed points lost (Pps) 5, points = 12 less points lost",SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911,3,rio-cricket-and-athletic-association,6,1,1,4,9,19,3,"printed points lost (Pps) 9, points = 12 less points lost",SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm
+1911,4,paysandu-cricket-club,6,1,0,5,7,17,2,"printed points lost (Pps) 10, points = 12 less points lost",SRC:http://www.rsssfbrasil.com/tablesr/rj1911.htm

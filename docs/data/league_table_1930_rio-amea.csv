@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1930,1,botafogo-football-club,20,15,2,3,60,30,32,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,2,vasco-da-gama,20,14,3,3,42,16,31,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,3,america-football-club-rio,20,11,5,4,47,33,27,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,4,bangu-athletic-club,20,12,2,6,55,33,26,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,5,sao-cristovao-rio,20,12,2,6,48,33,26,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,6,fluminense-football-club,20,10,3,7,39,36,23,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,7,syrio-e-libanez-rio,20,7,2,11,37,46,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,8,clube-de-regatas-do-flamengo,20,6,0,14,37,41,12,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,9,bonsucesso-rio,20,3,4,13,31,51,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,10,andarahy-rio,20,3,3,14,27,53,9,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm
+1930,11,sport-club-brasil-rio,20,3,2,15,25,78,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1930.htm

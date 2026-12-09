@@ -1,0 +1,14 @@
+{
+  "id": "penalty_against",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-06, B-13 (MATCH_AI_HYBRID 5): facing a penalty kick (IFAB 1891+): the keeper stands on his line, out no more than the law's six yards (AiParams penaltyKeeperOutM); the rest six yards behind the ball.",
+  "when": {"restart": "PENALTY_KICK", "side": "against"},
+  "others_tree": {"seq": [
+    {"cond": "rules.penalties"},
+    {"sel": [
+      {"seq": [{"cond": "isKeeper"}, {"act": "penaltyStand"}]},
+      {"act": "holdPosition"}
+    ]}
+  ]}
+}

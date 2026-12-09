@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1963,1,cerro-porteno,20,15,2,3,47,20,32,Champions (printed),SRC:https://www.rsssf.org/tablesp/para63.html
+1963,2,olimpia-asuncion,20,10,6,4,35,18,26,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,3,river-plate-asuncion,20,7,8,5,32,25,22,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,4,libertad-asuncion,20,9,4,7,39,39,22,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,5,guarani-asuncion,20,6,9,5,29,23,21,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,6,nacional-asuncion,20,6,6,8,29,34,18,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,7,presidente-hayes-asuncion,20,7,4,9,31,42,18,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,8,sol-de-america-asuncion,20,5,7,8,29,32,17,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,9,san-lorenzo-paraguay,20,5,6,9,22,36,16,,SRC:https://www.rsssf.org/tablesp/para63.html
+1963,10,sportivo-luqueno,20,5,4,11,32,42,14,"Playoff against 11th Place (printed); won it, then lost the promotion/relegation playoff against Rubio Nu (not a season participant, not staged) and was relegated",SRC:https://www.rsssf.org/tablesp/para63.html
+1963,11,atletico-tembetary-paraguay,20,4,6,10,24,38,14,Playoff against 11th Place (printed); lost it and was relegated,SRC:https://www.rsssf.org/tablesp/para63.html

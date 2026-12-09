@@ -1,0 +1,622 @@
+[
+  {
+    "id": "argentine-primera-division",
+    "country": "argentina",
+    "resource": "foreign/argentina.csv",
+    "calendar": "CY",
+    "firstYear": 1893,
+    "detail": "scores",
+    "textKey": "foreign_argentina_name",
+    "depth": [
+      {
+        "from": "1893",
+        "depth": "digest",
+        "confidence": "placeholder",
+        "notes": "C2-16: a digest of this resource in every career that does not hold the league; C2-15/C2-18 make it full (D72 T1)"
+      }
+    ],
+    "notes": "ARG-AI: real seasons from the resource, generated after its last year (D65); W65-05 manifest",
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 1
+    },
+    "split": {
+      "from": 1967,
+      "first": {
+        "id": "argentine-metropolitano",
+        "finalGroundClub": "san-lorenzo-de-almagro",
+        "formatSources": [
+          "RSSSF arg67 (two zones of 11, interzonal round)",
+          "es.wikipedia.org Campeonato Metropolitano 1967 (Argentina): final 6 August 1967 at El Gasometro (San Lorenzo)"
+        ],
+        "opening": "03-03",
+        "openings": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "opening": "03-03",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1967 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "opening": "03-01",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1968 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "opening": "02-21",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1969 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "opening": "03-20",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1970 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "opening": "03-05",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1971 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "opening": "02-25",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
+            ]
+          }
+        ],
+        "stages": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg67 (two groups of 11, 1-2 semifinal, 3-6 Nacional)",
+              "es.wikipedia.org Campeonato Metropolitano 1967"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg68 (groups A and B of 11; 1-2 semifinal; semifinals 31 Jul-1 Aug, final 4 Aug)",
+              "en.wikipedia.org 1968 Argentine Primera Division (22 in two groups of 11)"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2
+              },
+              {
+                "kind": "semi-finals"
+              },
+              {
+                "kind": "final"
+              }
+            ],
+            "sources": [
+              "RSSSF arg69 (groups A and B of 11; 1-2 semifinal; semifinals 2-3 Jul, final 6 Jul)",
+              "en.wikipedia.org 1969 Argentine Primera Division (22 in two groups of 11)"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 21,
+                "legs": 1
+              },
+              {
+                "kind": "mini-league",
+                "clubs": 4,
+                "position": 13,
+                "qualify": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg70 (21 clubs, one group, 20 matches each, 20 Mar-27 Jul; places 13-16 to the Petit Torneo, 17-21 to the Reclasificatorio)",
+              "en.wikipedia.org 1970 Argentine Primera Division (21 teams, single round-robin; Petit Torneo of four clubs, three matches each, Estudiantes and Chacarita to the Nacional)"
+            ],
+            "notes": "the champion is the table's first (Independiente over River on 27 points each, printed as goals-for 43-42: the table's goal average and goals scored decide here, not forced); the Petit is places 13-16, 2-16 August, the best two go to the Nacional (the Nacional row's PT stage); the Reclasificatorio and the relegations are not played: the pyramid's moves read the table (placeholder, D30); FIX-KO-TIES: the knock-out tie rule is extra-time+penalties, played by the cup engine (instant result), the 1970 final went to extra time (RSSSF arg70: Boca Juniors 2-1 Rosario Central aet), the rule for the other ties is placeholder (D30); FIX-KO-TIES: the knock-out tie rule is extra-time+penalties, played by the cup engine (instant result), the 1971 semi-final Independiente 2-2 San Lorenzo went to kicks, 9-8 (en.wikipedia 1971 Argentine Primera Division), the rule for the other ties is placeholder (D30); FIX-KO-TIES: the knock-out tie rule is extra-time+penalties, played by the cup engine (instant result), the 1972 final went to extra time (RSSSF arg72: San Lorenzo 1-0 River Plate aet), the rule for the other ties is placeholder (D30)"
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 19,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg71 (19 clubs, single table, 36 matches each, 5 Mar-early Oct)",
+              "en.wikipedia.org 1971 Argentine Primera Division (double round-robin; two relegated, reduced from four planned)"
+            ],
+            "notes": "the days run on Sundays and Wednesdays to end before the Nacional (placeholder, D30)"
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 18,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg72 (18 clubs, 34 rounds, 25 Feb-1 Oct; places 13-18 to the Reclasificatorio)",
+              "en.wikipedia.org 1972 Argentine Primera Division (18 teams, 34 matches each)"
+            ],
+            "notes": "the Reclasificatorio of places 13-18 (14-30 December, relegation by the combined points) is not played: the pyramid's moves read the table (placeholder, D30); Banfield's printed points deduction is not modelled"
+          }
+        ]
+      },
+      "second": {
+        "id": "argentine-nacional",
+        "opening": "09-08",
+        "openings": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "opening": "09-08",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1967 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "opening": "09-06",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1968 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "opening": "09-05",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1969 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "opening": "09-04",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1970 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "opening": "10-08",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1971 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "opening": "10-13",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
+            ]
+          }
+        ],
+        "stages": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              }
+            ],
+            "sources": [
+              "RSSSF arg67 (16 clubs, single round-robin, 15 matches each, no playoff: Independiente 26, Estudiantes 24)"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 16
+              },
+              {
+                "kind": "playoff",
+                "position": 1,
+                "legs": 1
+              }
+            ],
+            "sources": [
+              "RSSSF arg68 (16 clubs, 15 matches each; Velez, River Plate and Racing level on 22 points played a three-team playoff 19-29 Dec, Velez champion)",
+              "en.wikipedia.org 1968 Argentine Primera Division (playoff of the three clubs level on points)"
+            ],
+            "notes": "a playoff is played only when clubs are level on points at the position; each pair meets once (3 matches for three clubs); dates 3 days apart and venues are placeholder (D30), the page prints no tie rule"
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "stages": [
+              {
+                "kind": "round-robin",
+                "clubs": 18
+              },
+              {
+                "kind": "playoff",
+                "position": 2,
+                "legs": 2
+              }
+            ],
+            "sources": [
+              "RSSSF arg69 (18 clubs, 17 rounds; second-place playoff River Plate v San Lorenzo, two legs, 17 and 21 Dec)",
+              "en.wikipedia.org 1969 Argentine Primera Division (Nacional 18 teams, 17 matches each)"
+            ],
+            "notes": "18 = 12 Metropolitano + the Petit winner + 5 regional clubs (the Petit and the Regional are not played: the qualification row fills them, placeholder); a playoff is played only when clubs are level on points for second place, two legs home and away; dates are placeholder (D30)"
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 20,
+                "legs": 2,
+                "members": [
+                  ["chacarita-juniors", "gimnasia-y-esgrima-la-plata", "river-plate-buenos-aires", "san-lorenzo-de-almagro", "gimnasia-y-esgrima-de-mendoza", "racing-club-avellaneda", "newells-old-boys", "talleres-cordoba", "club-atletico-san-martin-tucuman", "platense"],
+                  ["rosario-central", "boca-juniors", "velez-sarsfield", "club-atletico-independiente", "estudiantes-la-plata", "banfield-athletic-club", "club-atletico-atlanta", "kimberley-mar-del-plata", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"]
+                ]
+              },
+              {
+                "kind": "semi-finals",
+                "pairs": ["A1-B2", "B1-A2"],
+                "venue": "neutral",
+                "tie": "extra-time+penalties"
+              },
+              {
+                "kind": "final",
+                "pairs": ["SF1-SF2"],
+                "venue": "neutral",
+                "tie": "extra-time+penalties"
+              }
+            ],
+            "sources": [
+              "RSSSF arg70 (20 clubs, two groups of 10, top two of each group to the semi-finals 19-20 Dec, final 23 Dec: Boca Juniors 2-1 Rosario Central aet)",
+              "en.wikipedia.org 1970 Argentine Primera Division (twenty teams in two groups of 10; single-match semi-finals at neutral venues)"
+            ],
+            "notes": "the groups are the printed Zona A and B (members; a club outside the world or the field is skipped, an unlisted entrant goes to the smaller zone); the zone is a double round robin (20 matches a club with the 2 intergroup ones); the intergroup matches in rounds 4 and 14 are not modelled; the interior 'best team of the interior' playoff (Kimberley v Gimnasia y Esgrima Mendoza) is not played (placeholder, D30)"
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 28,
+                "legs": 1,
+                "members": [
+                  ["club-atletico-independiente", "newells-old-boys", "club-atletico-belgrano", "river-plate-buenos-aires", "argentinos-juniors", "ferro-carril-oeste", "banfield-athletic-club", "kimberley-mar-del-plata", "club-atletico-san-martin-mendoza", "gimnasia-y-esgrima-la-plata", "club-atletico-huracan", "juventud-antoniana-salta", "don-orione-barranqueras", "huracan-comodoro-rivadavia"],
+                  ["rosario-central", "san-lorenzo-de-almagro", "boca-juniors", "gimnasia-y-esgrima-de-mendoza", "club-atletico-atlanta", "velez-sarsfield", "estudiantes-la-plata", "racing-club-avellaneda", "chacarita-juniors", "colon-santa-fe", "club-atletico-san-martin-tucuman", "guarani-antonio-franco-posadas", "club-atletico-central-cordoba-santiago-del-estero", "club-huracan-ingeniero-white"]
+                ]
+              },
+              {
+                "kind": "semi-finals",
+                "pairs": ["A1-B2", "B1-A2"],
+                "venue": "neutral",
+                "tie": "extra-time+penalties"
+              },
+              {
+                "kind": "final",
+                "pairs": ["SF1-SF2"],
+                "venue": "neutral",
+                "tie": "extra-time+penalties"
+              }
+            ],
+            "sources": [
+              "RSSSF arg71 (28 clubs, two groups of 14, top two of each group to the semi-finals, final Rosario Central v San Lorenzo)",
+              "en.wikipedia.org 1971 Argentine Primera Division (28 teams in groups of 14; semi-final Independiente 2-2 San Lorenzo decided on penalties 9-8)"
+            ],
+            "notes": "the groups are the printed Group A and B (members); one match against each zone mate (legs 1, placeholder: the printed P14/P13 hold one intergroup match); the intergroup matches from round 11 are not modelled; a club missing from the world leaves its place to the Metropolitano's next best, so the field can be smaller than 28 (placeholder, D30)"
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "stages": [
+              {
+                "kind": "zones",
+                "zones": 2,
+                "qualify": 2,
+                "clubs": 26,
+                "legs": 1,
+                "members": [
+                  ["san-lorenzo-de-almagro", "river-plate-buenos-aires", "velez-sarsfield", "club-atletico-san-martin-mendoza", "club-atletico-atlanta", "rosario-central", "club-atletico-independiente", "san-lorenzo-mar-del-plata-1965", "club-atletico-lanus", "gimnasia-y-esgrima-la-plata", "club-atletico-san-martin-tucuman", "bartolome-mitre-posadas", "independiente-trelew"],
+                  ["boca-juniors", "colon-santa-fe", "argentinos-juniors", "club-atletico-huracan", "racing-club-avellaneda", "club-atletico-belgrano", "banfield-athletic-club", "ferro-carril-oeste", "club-sportivo-desamparados", "chacarita-juniors", "gimnasia-y-esgrima-de-mendoza", "estudiantes-la-plata", "newells-old-boys"]
+                ]
+              },
+              {
+                "kind": "semi-final",
+                "pairs": ["A2-B1"],
+                "venue": "neutral",
+                "tie": "extra-time+penalties"
+              },
+              {
+                "kind": "final",
+                "pairs": ["A1-SF1"],
+                "venue": "neutral",
+                "tie": "extra-time+penalties"
+              }
+            ],
+            "sources": [
+              "RSSSF arg72 (26 clubs, two groups of 13; Group A winner straight to the final, Group A runner-up v Group B winner in the semi-final 13 Dec, final 17 Dec: San Lorenzo 1-0 River Plate aet)",
+              "en.wikipedia.org 1972 Argentine Primera Division (26 teams, Group A top club directly to the final)"
+            ],
+            "notes": "the groups are the printed Group A and B (members); one match against each zone mate (legs 1, placeholder: the printed P14/P13 hold one intergroup match); the intergroup matches are not modelled (placeholder, D30)"
+          }
+        ]
+      },
+      "secondClubs": 16,
+      "confidence": "placeholder",
+      "notes": "ARG67-01 (D85, D80): ER66-06 split moved from ForeignLeagues.SPLITS/SPLIT_DATES; a year with no printed opening reuses the 1967 day (placeholder, D30)"
+    }
+  },
+  {
+    "id": "uruguayan-primera-division",
+    "country": "uruguay",
+    "resource": "foreign/uruguayan-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1900,
+    "detail": "scores",
+    "textKey": "foreign_uruguayan-primera-division_name",
+    "data": [
+      "uruguay"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "paraguayan-primera-division",
+    "country": "paraguay",
+    "resource": "foreign/paraguayan-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1906,
+    "detail": "scores",
+    "textKey": "foreign_paraguayan-primera-division_name",
+    "data": [
+      "paraguay"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "peruvian-primera-division",
+    "country": "peru",
+    "resource": "foreign/peruvian-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1912,
+    "detail": "scores",
+    "textKey": "foreign_peruvian-primera-division_name",
+    "data": [
+      "peru"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "chilean-primera-division",
+    "country": "chile",
+    "resource": "foreign/chilean-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1933,
+    "detail": "scores",
+    "textKey": "foreign_chilean-primera-division_name",
+    "data": [
+      "chile-pro"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "guayaquil-amateur-championship",
+    "country": "ecuador",
+    "resource": "foreign/guayaquil-amateur-championship.csv",
+    "calendar": "CY",
+    "firstYear": 1936,
+    "detail": "scores",
+    "textKey": "foreign_guayaquil-amateur-championship_name",
+    "data": [
+      "ecuador"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "liga-mexicana-de-football-amateur-association",
+    "country": "mexico",
+    "resource": "foreign/liga-mexicana-de-football-amateur-association.csv",
+    "calendar": "AM",
+    "firstYear": 1902,
+    "detail": "scores",
+    "textKey": "foreign_liga-mexicana-de-football-amateur-association_name",
+    "data": [
+      "mexico"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "la-paz-football-association-championship",
+    "country": "bolivia",
+    "resource": "foreign/la-paz-football-association-championship.csv",
+    "calendar": "CY",
+    "firstYear": 1914,
+    "detail": "scores",
+    "textKey": "foreign_la-paz-football-association-championship_name",
+    "data": [
+      "bolivia"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "venezuelan-primera-division",
+    "country": "venezuela",
+    "resource": "foreign/venezuelan-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1931,
+    "detail": "scores",
+    "textKey": "foreign_venezuelan-primera-division_name",
+    "data": [
+      "venezuela"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "colombian-primera-division",
+    "country": "colombia",
+    "resource": "foreign/colombian-primera-division.csv",
+    "calendar": "CY",
+    "firstYear": 1948,
+    "detail": "scores",
+    "textKey": "foreign_colombian-primera-division_name",
+    "data": [
+      "colombia"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "campeonato-paulista",
+    "country": "brazil",
+    "resource": "foreign/campeonato-paulista.csv",
+    "calendar": "CY",
+    "firstYear": 1902,
+    "detail": "scores",
+    "textKey": "foreign_campeonato-paulista_name",
+    "data": [
+      "sao-paulo",
+      "sao-paulo-lpf",
+      "sao-paulo-apea"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "campeonato-carioca",
+    "country": "brazil",
+    "resource": "foreign/campeonato-carioca.csv",
+    "calendar": "CY",
+    "firstYear": 1906,
+    "detail": "scores",
+    "textKey": "foreign_campeonato-carioca_name",
+    "data": [
+      "rio",
+      "rio-amea",
+      "rio-lfrj",
+      "rio-lcf",
+      "rio-fmd"
+    ],
+    "notes": "W65-07: real seasons from docs/data (build_foreign.py; `data` = the file names, the first with a usable season wins each year), generated after its last year (D65)"
+  },
+  {
+    "id": "argentine-primera-b",
+    "country": "argentina",
+    "resource": "foreign/argentine-primera-b.csv",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "detail": "scores",
+    "textKey": "foreign_argentine-primera-b_name",
+    "data": [
+      "argentina-b"
+    ],
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 2
+    },
+    "notes": "C2-18d: level 2 of argentina-afa from 1965 (RP-10 tables and the dated matches); generated seasons take their members from PyramidRollover"
+  },
+  {
+    "id": "argentine-primera-c",
+    "country": "argentina",
+    "resource": "foreign/argentine-primera-c.csv",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "detail": "scores",
+    "textKey": "foreign_argentine-primera-c_name",
+    "data": [
+      "argentina-c"
+    ],
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 3
+    },
+    "notes": "C2-18d: level 3 of argentina-afa from 1965 (RP-11 tables); generated seasons take their members from PyramidRollover"
+  },
+  {
+    "id": "argentine-primera-d",
+    "country": "argentina",
+    "resource": "foreign/argentine-primera-d.csv",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "detail": "scores",
+    "textKey": "foreign_argentine-primera-d_name",
+    "data": [
+      "argentina-d"
+    ],
+    "pyramid": {
+      "id": "argentina-afa",
+      "level": 4,
+      "titles": {
+        "1965": "general-mitre-sarandi-1965"
+      }
+    },
+    "notes": "C2-18d: level 4 of argentina-afa from 1965 (RP-11: the printed Torneo Octogonal tables); 1965 title: General Mitre by the play-off over Centro Espanol (the table's first row is Centro Espanol)"
+  }
+]

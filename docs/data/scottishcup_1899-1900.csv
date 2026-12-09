@@ -1,0 +1,37 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,abercorn,ayr-parkhouse,5,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,airdrieonians,clyde,0,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1900-01-13,celtic,boness,7,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Celtic_F.C._season
+R1,1900-01-13,dundee,douglas-wanderers,8,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Dundee_F.C._season
+R1,,forfar-athletic,motherwell,3,4,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,forres-mechanics,orion,1,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,galston,partick-thistle,1,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1900-01-13,hamilton-academical,hibernian,2,3,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Hibernian_F.C._season
+R1,1900-01-13,heart-of-midlothian,st-mirren,0,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season
+R1,,kilmarnock,east-stirlingshire,2,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,maybole,wishaw,4,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,port-glasgow-athletic,falkirk,7,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,queens-park,leith-athletic,3,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1900-01-13,rangers,greenock-morton,4,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Rangers_F.C._season
+R1,,st-bernards,arbroath,1,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,raith-rovers,5,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,orion,forres-mechanics,4,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,1900-01-20,st-mirren,heart-of-midlothian,0,3,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season
+R2,1900-01-27,dundee,clyde,3,3,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Dundee_F.C._season
+R2,1900-01-27,heart-of-midlothian,hibernian,1,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season
+R2,,kilmarnock,orion,10,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,partick-thistle,st-bernards,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1900-01-27,port-glasgow-athletic,celtic,1,5,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Celtic_F.C._season
+R2,,queens-park,abercorn,5,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1900-01-27,rangers,maybole,12,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Rangers_F.C._season
+R2,,third-lanark,motherwell,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,1900-02-17,clyde,dundee,0,3,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Dundee_F.C._season
+R2r,1900-02-03,hibernian,heart-of-midlothian,1,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season
+QF,1900-02-17,celtic,kilmarnock,4,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Celtic_F.C._season
+QF,1900-02-17,partick-thistle,rangers,1,6,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Rangers_F.C._season
+QF,1900-02-24,queens-park,dundee,1,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Dundee_F.C._season
+QF,1900-02-10,third-lanark,heart-of-midlothian,1,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season
+SF,1900-03-10,queens-park,heart-of-midlothian,2,1,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Heart_of_Midlothian_F.C._season
+SF,1900-02-24,rangers,celtic,2,2,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Celtic_F.C._season
+SFr,1900-03-10,celtic,rangers,4,0,,,https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Celtic_F.C._season
+F,1900-04-14,celtic,queens-park,4,3,18000,Ibrox Park,"https://en.wikipedia.org/wiki/1899%E2%80%931900_Scottish_Cup;referee J. Walker; page prints 14 May 1900, Celtic season page 14 April 1900, staged final event 14 May (year certainty only): 14 April used, conflict listed in RESEARCH date:https://en.wikipedia.org/wiki/1899%E2%80%9300_Celtic_F.C._season"

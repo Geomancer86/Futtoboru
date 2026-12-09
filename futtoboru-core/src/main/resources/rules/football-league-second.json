@@ -1,0 +1,17 @@
+{
+  "_comment": "LG-1892d: the RULE of the Football League's Second Division, formed in play at the 1892 annual meeting when the era gives league.secondDivisionClubs > 0 (docs/design/LEAGUE_1892.md §3-4). Outside the frozen gamedata/core pack (D42) until LG-1892a moves the competition record into core (16 Dec); a core record then wins. Who sits in it comes from the save's own ballot (D17).",
+  "id": "football-league-second",
+  "name": "Football League Second Division",
+  "level": 2,
+  "minimumClubs": { "value": 8, "confidence": "placeholder", "note": "below this the Second Division waits a year with a letter (design §3.3, D30)" },
+  "allianceMinimumClubs": { "value": 6, "confidence": "placeholder", "note": "an Alliance left with fewer clubs after the meeting lapses, absorbed by the Second Division (design §3.5, D30)" },
+  "reElectionPlaces": { "value": 4, "confidence": "placeholder", "note": "the bottom clubs seek re-election at its own meeting; the era's league.secondDivisionReElection wins when set (D30)" },
+  "reElectionFrom": { "value": 1892, "confidence": "sourced", "note": "from its first season, 1892-93" },
+  "annualMeetingAfterDays": { "value": 7, "confidence": "placeholder", "note": "days after its season ends; never before the day after the First Division's meeting (D30)" },
+  "afterCompetition": { "value": "football-league", "confidence": "placeholder", "note": "the Second Division's places were settled after the First's (D30)" },
+  "championPrize": { "value": 0, "confidence": "placeholder", "note": "no prize money found for the Second Division (D30)" },
+  "runnerUpPrize": { "value": 0, "confidence": "placeholder", "note": "no prize money found (D30)" },
+  "sources": [
+    "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+  ]
+}

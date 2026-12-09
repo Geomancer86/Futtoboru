@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1914,1,porteno-athletic-club,14,10,4,0,46,18,24,champions,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,2,estudiantes-la-plata,14,9,3,2,31,16,21,,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,3,club-atletico-independiente,14,7,5,2,27,13,19,,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,4,kimberley-athletic-club,14,5,2,7,21,39,12,,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,5,gimnasia-y-esgrima-buenos-aires,14,4,3,7,19,20,11,,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,6,hispano-argentino,14,4,3,7,25,29,11,,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,7,club-atletico-atlanta,14,4,2,8,21,33,10,,SRC:https://www.rsssf.org/tablesa/arg14.html
+1914,8,floresta-buenos-aires,14,1,2,11,11,33,4,,SRC:https://www.rsssf.org/tablesa/arg14.html

@@ -1,0 +1,60 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,llandrindod-wells-fc,rhayader,,,,,https://www.rsssf.org/tablesw/wal1931.html;printed o/w (walkover)
+R1,,llanidloes,llanfyllin,5,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R1,,aberystwyth-university-college,caersws,3,5,,,https://www.rsssf.org/tablesw/wal1931.html
+R1,,machynlleth,aberdovey,2,1,,,"https://www.rsssf.org/tablesw/wal1931.html;printed 'Aberdovy', read as aberdovey by progression"
+R1,,barmouth,dolgellau,,,,,https://www.rsssf.org/tablesw/wal1931.html;printed o/w (walkover)
+R1,,cross-street-gwersyllt,holt,4,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R1,,druids,afongoch,0,3,,,https://www.rsssf.org/tablesw/wal1931.html
+R1,,holywell-arcadians,flint-town,2,4,,,https://www.rsssf.org/tablesw/wal1931.html;page inconsistency kept: flint-town win this tie but appear in no later printed round
+R1,,ewloe-celtic,llysfaen,14,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R1,,bettisfield,prestatyn-town-fc,4,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R1,,bethesda-victoria,blaenau-ffestiniog,6,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R2,,dolgellau,machynlleth,1,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R2,,llanidloes,rhayader,6,3,,,https://www.rsssf.org/tablesw/wal1931.html
+R2,,cross-street-gwersyllt,bettisfield,5,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R2,,bethesda-victoria,penmaenmawr,,,,,https://www.rsssf.org/tablesw/wal1931.html;printed o/w (walkover);page inconsistency kept: bethesda-victoria lose this tie but play a later printed round
+R3,,cardiff-corinthians,caerau,8,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,new-tredegar,barry,,,,,https://www.rsssf.org/tablesw/wal1931.html;printed w/o (walkover);page prints w/o with New Tredegar first; Barry play round 4 and New Tredegar do not;advance=barry
+R3,,bethesda-victoria,llandudno-fc,5,3,,,https://www.rsssf.org/tablesw/wal1931.html;page note: Caernarvon (a bye) abandoned before round 3 and Bethesda Victoria replaced them
+R3,,holyhead-town,bangor,3,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,connahs-quay-shotton,oswestry-town,2,3,,,"https://www.rsssf.org/tablesw/wal1931.html;printed 'Oswwestry Town', read as oswestry-town by progression"
+R3,,ellesmere-port-town,ewloe-celtic,4,3,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,builth-wells,llanelli,1,8,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,penmaenmawr,llanfairfechan,2,10,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,flint-town-amateurs,afongoch,3,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,machynlleth,llanidloes,3,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,welshpool,newtown,3,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,aberystwyth-town,caersws,6,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,shrewsbury-town,gwersyllt-church,10,2,,,"https://www.rsssf.org/tablesw/wal1931.html;printed 'Gersyllt Church', read as gwersyllt-church by progression"
+R3,,aberaman-athletic,lovells-athletic,3,5,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,ebbw-vale,penrhiwceiber,5,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R3,,chester,cross-street-gwersyllt,9,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,llanfairfechan,chester,2,11,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,shrewsbury-town,welshpool,11,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,machynlleth,flint-town-amateurs,6,3,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,holyhead-town,oswestry-town,2,4,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,ellesmere-port-town,bethesda-victoria,6,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,cardiff-corinthians,lovells-athletic,1,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,ebbw-vale,barry,1,5,,,https://www.rsssf.org/tablesw/wal1931.html
+R4,,aberystwyth-town,llanelli,2,4,,,https://www.rsssf.org/tablesw/wal1931.html
+R4r,,cardiff-corinthians,lovells-athletic,0,4,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,new-brighton,chester,1,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,wrexham,ellesmere-port-town,5,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,rhyl-1900,colwyn-bay-fc,2,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,shrewsbury-town,newport-county,5,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,oswestry-town,machynlleth,15,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,cardiff-city,barry,7,3,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,swansea-town,llanelli,2,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R5,,lovells-athletic,merthyr-town,4,2,,,https://www.rsssf.org/tablesw/wal1931.html
+R5r,,new-brighton,chester,0,0,,,https://www.rsssf.org/tablesw/wal1931.html
+R5r,,rhyl-1900,colwyn-bay-fc,0,1,,,https://www.rsssf.org/tablesw/wal1931.html
+R5r2,,new-brighton,chester,2,4,,,https://www.rsssf.org/tablesw/wal1931.html
+QF,,oswestry-town,swansea-town,0,2,,,https://www.rsssf.org/tablesw/wal1931.html
+QF,,wrexham,colwyn-bay-fc,4,0,,,https://www.rsssf.org/tablesw/wal1931.html
+QF,,shrewsbury-town,lovells-athletic,0,0,,,https://www.rsssf.org/tablesw/wal1931.html
+QF,,chester,cardiff-city,0,1,,,https://www.rsssf.org/tablesw/wal1931.html
+QFr,,shrewsbury-town,lovells-athletic,1,0,,,https://www.rsssf.org/tablesw/wal1931.html
+SF,,shrewsbury-town,cardiff-city,1,0,,,https://www.rsssf.org/tablesw/wal1931.html;page: at Shrewsbury
+SF,,swansea-town,wrexham,2,5,,,https://www.rsssf.org/tablesw/wal1931.html;page: at Chester
+F,1931-04-27,wrexham,shrewsbury-town,7,0,8868,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1931.html

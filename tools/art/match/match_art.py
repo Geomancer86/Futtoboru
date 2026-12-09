@@ -32,12 +32,19 @@ PPM = 5                      # S1: pixels per metre at 1x
 SCALES = (1, 2)
 FORMAT = 1
 
-PLAYER_STATES = ("idle", "run", "kick", "header", "charge", "fall", "injured", "celebrate", "throwin")
-KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "throwin", "celebrate")
+PLAYER_STATES = ("idle", "run", "kick", "header", "charge", "fall", "injured", "celebrate", "throwin",
+                 "walk", "dribble", "tackle", "trap", "appeal", "dejected", "pass", "limp", "sprint", "arms", "handshake",
+                 "brace", "stagger", "jump", "land", "tired")
+KEEPER_STATES = ("idle", "run", "kick", "fall", "catch", "punch", "dive", "parry", "divedown", "throwin", "celebrate", "walk", "bounce", "appeal", "trap", "header", "injured", "punt", "dropkick", "stagger", "dive_land")
 ANIM = {  # fps, loop
     "idle": (4, True), "run": (12, True), "walk": (8, True), "kick": (10, False), "header": (8, False),
     "charge": (12, True), "fall": (6, False), "injured": (3, True), "celebrate": (6, True),
-    "throwin": (4, False), "catch": (8, False), "punch": (10, False), "flag": (2, False), "signal": (2, False),
+    "throwin": (4, False), "catch": (8, False), "punch": (10, False), "dive": (7, False), "parry": (10, False), "divedown": (4, False), "dribble": (12, True),
+    "tackle": (10, False), "trap": (8, False), "appeal": (4, False), "dejected": (3, True), "tired": (3, True), "bounce": (6, True), "attend": (3, True),
+    "pass": (10, False), "limp": (7, True), "sprint": (14, True), "arms": (3, True), "handshake": (3, True), "flag": (2, False), "signal": (2, False),
+    "punt": (10, False), "dropkick": (10, False),
+    "brace": (6, False), "stagger": (8, False),
+    "jump": (7, False), "land": (8, False), "dive_land": (8, False),
 }
 PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impressions, not sourced records
     "committee": {"role": "committee", "hat": "topper", "jacket": (30, 30, 34), "trousers": (40, 40, 44),
@@ -45,7 +52,7 @@ PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impres
     "committee-b": {"role": "committee", "hat": "bowler", "jacket": (44, 40, 38), "trousers": (52, 50, 50),
                     "hatc": (28, 26, 28), "anims": ("idle", "walk")},
     "trainer": {"role": "trainer", "hat": None, "item": "bucket", "jacket": (200, 196, 184),
-                "trousers": (70, 66, 62), "anims": ("idle", "walk")},
+                "trousers": (70, 66, 62), "anims": ("idle", "walk", "attend")},
     "press": {"role": "press", "hat": "bowler", "jacket": (70, 60, 52), "trousers": (60, 56, 52),
               "hatc": (50, 44, 40), "anims": ("idle", "walk")},
     "telegraph-boy": {"role": "boy", "hat": "cap", "body": 0.8, "jacket": (90, 70, 50), "trousers": (90, 70, 50),
@@ -53,6 +60,19 @@ PEOPLE = {  # touchline people drawn with the doll (T1); looks are period impres
     "constable": {"role": "police", "hat": "helmet", "jacket": (28, 32, 58), "trousers": (28, 32, 58),
                   "hatc": (28, 32, 58), "anims": ("idle", "walk")},
 }
+# VIEW-HAWKERS-ART: terrace vendors, one figure per ware and era (the Java names are HawkerArt.name). The ware colours are
+# HawkerLife.Ware tints (0x9A6A3A pies, 0x5A6A70 drinks, 0xD8D0B8 cards, 0xC8B890 programmes). Placeholder looks (D30).
+WARE_RGB = {"pies": (0x9A, 0x6A, 0x3A), "drinks": (0x5A, 0x6A, 0x70), "cards": (0xD8, 0xD0, 0xB8),
+            "programmes": (0xC8, 0xB8, 0x90)}
+HAWKER_ERAS = {  # the 1888 man: a long pale coat, an apron, a flat cap, a tray on a neck strap; the 1960s man: a short
+    # white jacket and a box held in front of him
+    "": {"hat": "cap", "coat": "long", "apron": True, "item": "tray", "jacket": (198, 194, 178),
+         "trousers": (84, 78, 70), "hatc": (62, 56, 50)},
+    "-short": {"hat": "cap", "coat": "short", "apron": False, "item": "box", "jacket": (236, 236, 230),
+               "trousers": (52, 54, 62), "hatc": (58, 60, 66)},
+}
+HAWKERS = {f"hawker-{w}{e}": dict(look, role="vendor", ware=w, anims=("walk",))
+           for e, look in HAWKER_ERAS.items() for w in WARE_RGB}
 CREAM, PAD, BOOT = PAL["cream"], (192, 166, 118), (58, 40, 28)
 KEEPER_CAP = (40, 40, 46)    # G2: same kit plus a dark cap
 DIR4_OF = {"S": "S", "SE": "E", "E": "E", "NE": "N", "N": "N", "NW": "N", "W": "W", "SW": "W"}
@@ -129,6 +149,8 @@ def pattern_colour(kit: dict, u: float, v: float, th: float, S: int):
         return a if math.floor(v * 5) % 2 == 1 else b
     if p == "sash":  # left shoulder to right hip
         return b if abs(u / 0.17 + (v - 0.5) * 1.7) < 0.32 else a
+    if p == "band":  # one horizontal band across the chest (Boca Juniors)
+        return b if 0.3 < v < 0.62 else a
     if p == "spots":
         nth, nv = (8, 3) if S < 8 else (14, 5)
         i, j = int(th * nth), int(v * nv)
@@ -178,17 +200,9 @@ def player_colour(key: tuple, tone: int, kit: dict, keeper: bool, S: int):
     elif m == "skin":
         c = kit["skin"]
     elif m == "head":
-        cap, base = key[1], key[2]
-        wears = keeper or kit["caps"]
-        capc = KEEPER_CAP if keeper else kit["cap"]
-        if wears and cap:
-            c = capc if cap == "cap" else mul(capc, 0.8)
-        elif base == "hair":
-            c = kit["hair"]
-        elif base == "tache":
-            c = kit["hair"] if kit["tache"] else kit["skin"]
-        else:
-            c = kit["skin"]
+        # SPR-01: kit sheets show a bare head (hair, clean-shaven, no cap); the man's own hair colour, moustache,
+        # beard and cap come from the look overlays (look_sheet), drawn over the body
+        c = kit["hair"] if key[2] == "hair" else kit["skin"]
     else:
         raise ValueError(f"unknown player material {key}")
     return ramp(c)[tone]
@@ -214,9 +228,11 @@ def people_colour(key: tuple, tone: int, look: dict):
     if m == "out":
         return OUT
     c = {"jacket": look["jacket"], "front": CREAM, "trousers": look["trousers"], "boot": BOOT, "foot": BOOT,
-         "skin": look["skin"], "hair": look["hair"], "tache": look["hair"] if look["tache"] else look["skin"],
+         "skin": look["skin"], "beard": look["skin"], "hair": look["hair"], "tache": look["hair"] if look["tache"] else look["skin"],
          "hat": look.get("hatc", (30, 30, 30)), "cap": look.get("hatc", (30, 30, 30)),
-         "peak": mul(look.get("hatc", (30, 30, 30)), 0.8), "bucket": PAL["iron"], "sponge": PAL["sponge"]}.get(m)
+         "peak": mul(look.get("hatc", (30, 30, 30)), 0.8), "bucket": PAL["iron"], "sponge": PAL["sponge"],
+         "apron": (246, 244, 236), "tray": PAL["wood_dk"], "strap": PAL["soot"], "pie": WARE_RGB["pies"],
+         "bottle": WARE_RGB["drinks"], "card": WARE_RGB["cards"], "prog": WARE_RGB["programmes"]}.get(m)
     if c is None:
         raise ValueError(f"unknown material {key}")
     return ramp(c)[tone]
@@ -366,6 +382,61 @@ def mud_sheet(lay: Layout) -> list:
     return paint(lay, colour)
 
 
+# ---------------------------------------------------------------- SPR-01: per-man look overlays
+LOOK_PARTS = ("hair", "tache", "beard", "cap")
+# grey masks tinted at draw time by the batch colour (tone 0 dark .. 2 light); peak darker than crown
+LOOK_TONE = (163, 230, 255)
+
+
+def look_part(key: tuple, part: str):
+    """Mask level (0..1 of LOOK_TONE) of a head material for one overlay part, or None when it is not in it."""
+    if key[0] != "head":
+        return None
+    cap, base = key[1], key[2]
+    if part == "hair":
+        return 1.0 if base == "hair" else None
+    if part == "tache":
+        return 1.0 if base == "tache" else None
+    if part == "beard":
+        return 1.0 if base in ("tache", "beard") else None
+    return (1.0 if cap == "cap" else 0.8) if cap else None
+
+
+def look_geo(g, part: str):
+    """The part of a doll frame as its own frame (same size and pivot), pixels (level, tone) or None."""
+    out = doll.Geo(g.w, g.h, g.ox, g.oy)
+    for i, p in enumerate(g.px):
+        if p is not None:
+            lv = look_part(p[0], part)
+            if lv is not None:
+                out.px[i] = (lv, p[1])
+    return out
+
+
+def look_layout(part: str, scale: int) -> Layout:
+    """Frames trimmed to the head part, same animations and region names as the doll; one row per pose."""
+    g = geos(scale)
+    rows = []
+    for actor, states in (("player", PLAYER_STATES), ("keeper", KEEPER_STATES)):
+        for st in states:
+            for f in range(doll.FRAMES[st]):
+                rows.append([(f"{actor}/{st}/{doll.DIRS[d]}/{f}", look_geo(g[(st, f, d)], part)) for d in range(8)])
+    lay = packed_layout(f"look_{part}_{scale}x", rows)
+    for actor, states in (("player", PLAYER_STATES), ("keeper", KEEPER_STATES)):
+        for st in states:
+            fps, loop = ANIM[st]
+            lay.animations[f"{actor}/{st}"] = {"frames": doll.FRAMES[st], "fps": fps, "loop": loop, "dirs": 8}
+    return lay
+
+
+def look_sheet(lay: Layout) -> list:
+    def colour(n, f, p, x, y):
+        level, tone = p
+        v = rnd(LOOK_TONE[max(0, tone)] * level)
+        return (v, v, v, 255)
+    return paint(lay, colour)
+
+
 def officials_layout(scale: int) -> Layout:
     rows, aliases = [], {}
     lay_anims = {}
@@ -409,6 +480,36 @@ def people_sheet(lay: Layout) -> list:
     looks = {}
     for name, lk in PEOPLE.items():
         r = Rng("people:" + name)
+        looks[name] = dict(lk, skin=r.pick(grids.SKIN), hair=r.pick(grids.HAIR), tache=r.next() % 3 != 0)
+
+    def colour(n, f, p, x, y):
+        return people_colour(p[0], p[1], looks[n.split("/")[0]])
+    return paint(lay, colour)
+
+
+_HAWKERS: dict = {}
+
+
+def hawkers_layout(scale: int) -> Layout:
+    """The vendors' own sheet (their trays are wider than the touchline people's cell)."""
+    if scale not in _HAWKERS:
+        S = PPM * scale
+        rows, anims = [], {}
+        for name, lk in HAWKERS.items():
+            fps, loop = ANIM["walk"]
+            anims[f"{name}/walk"] = {"frames": doll.FRAMES["walk"], "fps": fps, "loop": loop, "dirs": 8}
+            for f in range(doll.FRAMES["walk"]):
+                rows.append([(f"{name}/walk/{doll.DIRS[d]}/{f}", doll.render("walk", f, d, S, lk)) for d in range(8)])
+        lay = uniform_layout(f"hawkers_{scale}x", rows)
+        lay.animations = anims
+        _HAWKERS[scale] = lay
+    return _HAWKERS[scale]
+
+
+def hawkers_sheet(lay: Layout) -> list:
+    looks = {}
+    for name, lk in HAWKERS.items():
+        r = Rng("hawkers:" + name)
         looks[name] = dict(lk, skin=r.pick(grids.SKIN), hair=r.pick(grids.HAIR), tache=r.next() % 3 != 0)
 
     def colour(n, f, p, x, y):
@@ -504,12 +605,18 @@ def outputs() -> dict[str, bytes]:
                 raw = clubs[club]
                 add(lay, f"kits/{season}/{club}_{scale}x.png", kit_sheet(lay, kit_look(club, raw), scale), "kit",
                     scale, club=club, season=season, uncertain=bool(raw.get("uncertain")),
-                    pattern=raw["pattern"])
+                    pattern=raw["pattern"], colours=[c.lower() for c in raw["colours"]],
+                    **({"caps": True, "cap": (raw.get("cap") or raw["colours"][0]).lower()} if raw.get("caps") else {}))
         add(lay, f"mud_{scale}x.png", mud_sheet(lay), "overlay", scale, overlayFor="kit")
+        for part in LOOK_PARTS:
+            ll = look_layout(part, scale)
+            add(ll, f"look_{part}_{scale}x.png", look_sheet(ll), "look", scale, part=part)
         ol = officials_layout(scale)
         add(ol, f"officials_{scale}x.png", img_sheet(ol), "officials", scale)
         pl = people_layout(scale)
         add(pl, f"people_{scale}x.png", people_sheet(pl), "people", scale)
+        hl = hawkers_layout(scale)
+        add(hl, f"hawkers_{scale}x.png", hawkers_sheet(hl), "hawkers", scale)
         bl = ball_layout(scale)
         add(bl, f"ball_{scale}x.png", img_sheet(bl), "ball", scale)
     cl = crowd_layout()

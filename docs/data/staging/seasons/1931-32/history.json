@@ -1,0 +1,226 @@
+[
+  {
+    "id": "history-league-table-1931-32-first",
+    "kind": "other",
+    "date": "1932",
+    "clubs": [
+      "everton",
+      "royal-arsenal",
+      "sheffield-wednesday",
+      "huddersfield-town",
+      "aston-villa",
+      "west-bromwich-albion",
+      "sheffield-united",
+      "portsmouth",
+      "small-heath",
+      "liverpool",
+      "newcastle-united",
+      "chelsea",
+      "sunderland",
+      "ardwick",
+      "derby-county",
+      "blackburn-rovers",
+      "bolton-wanderers",
+      "middlesbrough",
+      "leicester-fosse",
+      "blackpool",
+      "grimsby-town",
+      "west-ham-united"
+    ],
+    "summary": "Final 1931-32 First Division table (position, club, points): 1 everton 56; 2 royal-arsenal 54; 3 sheffield-wednesday 50; 4 huddersfield-town 48; 5 aston-villa 46; 6 west-bromwich-albion 46; 7 sheffield-united 46; 8 portsmouth 45; 9 small-heath 44; 10 liverpool 44; 11 newcastle-united 42; 12 chelsea 40; 13 sunderland 40; 14 ardwick 38; 15 derby-county 38; 16 blackburn-rovers 38; 17 bolton-wanderers 38; 18 middlesbrough 38; 19 leicester-fosse 37; 20 blackpool 33; 21 grimsby-town 32; 22 west-ham-united 31.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1931-32_first.csv."
+  },
+  {
+    "id": "history-league-table-1931-32-second",
+    "kind": "other",
+    "date": "1932",
+    "clubs": [
+      "wolverhampton-wanderers",
+      "leeds-united",
+      "stoke",
+      "plymouth-argyle",
+      "bury",
+      "bradford-park-avenue",
+      "bradford-city",
+      "tottenham-hotspur",
+      "millwall-athletic",
+      "charlton-athletic",
+      "nottingham-forest",
+      "newton-heath",
+      "preston-north-end",
+      "southampton",
+      "swansea-town",
+      "notts-county",
+      "chesterfield-fc",
+      "oldham-athletic",
+      "burnley",
+      "burslem-port-vale",
+      "barnsley",
+      "bristol-city"
+    ],
+    "summary": "Final 1931-32 Second Division table (position, club, points): 1 wolverhampton-wanderers 56; 2 leeds-united 54; 3 stoke 52; 4 plymouth-argyle 49; 5 bury 49; 6 bradford-park-avenue 49; 7 bradford-city 45; 8 tottenham-hotspur 43; 9 millwall-athletic 43; 10 charlton-athletic 43; 11 nottingham-forest 42; 12 newton-heath 42; 13 preston-north-end 42; 14 southampton 41; 15 swansea-town 39; 16 notts-county 38; 17 chesterfield-fc 37; 18 oldham-athletic 36; 19 burnley 35; 20 burslem-port-vale 33; 21 barnsley 33; 22 bristol-city 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1931-32_second.csv."
+  },
+  {
+    "id": "history-league-table-1931-32-third-north",
+    "kind": "other",
+    "date": "1932",
+    "clubs": [
+      "lincoln-city",
+      "south-shields",
+      "chester",
+      "tranmere-rovers",
+      "barrow",
+      "crewe-alexandra",
+      "southport-central",
+      "hull-city",
+      "york-city",
+      "wrexham",
+      "darlington",
+      "stockport-county",
+      "hartlepools-united",
+      "accrington-stanley",
+      "doncaster-rovers",
+      "walsall",
+      "halifax-town",
+      "carlisle-united",
+      "rotherham-united",
+      "new-brighton",
+      "rochdale",
+      "wigan-borough"
+    ],
+    "summary": "Final 1931-32 Third Division North table (position, club, points): 1 lincoln-city 57; 2 south-shields 57; 3 chester 50; 4 tranmere-rovers 49; 5 barrow 49; 6 crewe-alexandra 48; 7 southport-central 46; 8 hull-city 45; 9 york-city 43; 10 wrexham 43; 11 darlington 38; 12 stockport-county 37; 13 hartlepools-united 37; 14 accrington-stanley 36; 15 doncaster-rovers 36; 16 walsall 35; 17 halifax-town 34; 18 carlisle-united 33; 19 rotherham-united 32; 20 new-brighton 24; 21 rochdale 11; 22 wigan-borough 0.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1931-32_third_north.csv. Wigan Borough's row is zeros as printed (resigned, record expunged)."
+  },
+  {
+    "id": "history-league-table-1931-32-third-south",
+    "kind": "other",
+    "date": "1932",
+    "clubs": [
+      "fulham",
+      "reading",
+      "southend-united",
+      "crystal-palace",
+      "brentford",
+      "luton-town",
+      "exeter-city",
+      "brighton-and-hove-albion",
+      "cardiff-city",
+      "norwich-city",
+      "watford",
+      "coventry-city",
+      "queens-park-rangers",
+      "northampton-town",
+      "afc-bournemouth",
+      "clapton-orient",
+      "swindon-town",
+      "bristol-rovers",
+      "torquay-united",
+      "mansfield-town",
+      "new-brompton",
+      "thames-afc"
+    ],
+    "summary": "Final 1931-32 Third Division South table (position, club, points): 1 fulham 57; 2 reading 55; 3 southend-united 53; 4 crystal-palace 51; 5 brentford 48; 6 luton-town 47; 7 exeter-city 47; 8 brighton-and-hove-albion 46; 9 cardiff-city 46; 10 norwich-city 46; 11 watford 46; 12 coventry-city 44; 13 queens-park-rangers 42; 14 northampton-town 39; 15 afc-bournemouth 38; 16 clapton-orient 35; 17 swindon-town 34; 18 bristol-rovers 34; 19 torquay-united 33; 20 mansfield-town 32; 21 new-brompton 28; 22 thames-afc 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1931-32_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1931-32",
+    "kind": "other",
+    "date": "1932-04-23",
+    "clubs": [
+      "newcastle-united",
+      "royal-arsenal"
+    ],
+    "summary": "1931-32 FA Cup final: Newcastle United 2-1 Arsenal, Wembley Stadium, London, Sat 23 April 1932, attendance 92,298 as printed; Allen 38' and 72' for Newcastle United, John 15' for Arsenal; referee W. P. Harper. Semi-finals: Newcastle United 2-1 Chelsea (12 March 1932, Leeds Road, Huddersfield); Arsenal 1-0 Manchester City (12 March, Villa Park, Birmingham).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1931-32.csv (144 rows). Round 1 proper: Burton Town v Wigan Borough is printed as a walkover (home win); Barrow v Doncaster Rovers needed three replays (1-1, 1-1, 1-0 for Doncaster). The page's calendar table prints the sixth round as 27 March 1932; the round page prints 27 February 1932 (used)."
+  },
+  {
+    "id": "history-promotion-relegation-1932",
+    "kind": "other",
+    "date": "1932",
+    "clubs": [
+      "grimsby-town",
+      "west-ham-united",
+      "wolverhampton-wanderers",
+      "leeds-united",
+      "barnsley",
+      "bristol-city",
+      "lincoln-city",
+      "fulham",
+      "mansfield-town"
+    ],
+    "summary": "End of 1931-32 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Grimsby Town, West Ham United); Second Division champions Wolverhampton Wanderers and second Leeds United promoted, 21st Barnsley and 22nd Bristol City relegated; Third Division North champions Lincoln City and Third Division South champions Fulham promoted; Mansfield Town (South, 20th) transferred to the Third Division North.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1932-third-north",
+    "kind": "re-election",
+    "date": "1932",
+    "clubs": [
+      "new-brighton",
+      "rochdale"
+    ],
+    "summary": "1932 re-election, Third Division North (City Ground list): New Brighton (20th, first election) and Rochdale (21st, third election) both Pass; Wigan Borough had resigned in October 1931 (see the Wigan Borough entry). The list prints these two positions (20th and 21st) and no vote counts.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only. The Wikipedia infobox lists Rochdale as 'Failed re-election' while its table legend says re-elected; the City Ground list says Pass (used)."
+  },
+  {
+    "id": "history-agm-1932-third-south",
+    "kind": "re-election",
+    "date": "1932",
+    "clubs": [
+      "new-brompton",
+      "thames-afc"
+    ],
+    "summary": "1932 re-election, Third Division South (City Ground list): Gillingham (21st, fourth election) Pass. Thames (22nd) resigned from the League and folded after the season (Wikipedia table legend; the club's staged record says the directors did not seek re-election). No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. Thames's end and the election of a replacement are staged as the event league-1932-thames-fold-aldershot-elected."
+  },
+  {
+    "id": "history-wigan-borough-resigns-1931-10-26",
+    "kind": "other",
+    "date": "1931-10-26",
+    "clubs": [
+      "wigan-borough"
+    ],
+    "summary": "Wigan Borough left the Football League during 1931-32 (the Wikipedia League table legend: resigned, record expunged); the club's page prints that it went out of business on 26 October 1931 with liabilities of 30,000 pounds, after the Great Depression left it unable to pay wages. The printed Third Division North table shows Wigan Borough on zeros and every other club on 40 games. The grid prints 12 expunged results (home: Wigan Borough 3-2 Carlisle United; Wigan Borough 2-1 Gateshead; Wigan Borough 0-1 Halifax Town; Wigan Borough 1-1 Hartlepools United; Wigan Borough 3-1 Hull City; Wigan Borough 0-3 Lincoln City; away: Chester 4-0 Wigan Borough; Crewe Alexandra 4-3 Wigan Borough; Darlington 5-0 Wigan Borough; Lincoln City 3-0 Wigan Borough; Walsall 3-0 Wigan Borough; Wrexham 5-0 Wigan Borough), which add to P12 W3 D1 L8 F12 A33; with the 420 results of the other clubs they give 1,555 goals, the infobox total. The date of the formal resignation is not printed (the page says only 'during the 1931-32 season'); 26 October 1931 is the date the page prints for the club ceasing business. Wigan Athletic was founded the following year (meeting date not printed).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League",
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C."
+    ],
+    "notes": "Reference only (D17). The expunged results are not in docs/data/results_1931-32_third_north.csv (420 rows); a read of the page's table note gave 'P12 W3 D1 L8 F12 A32, 7 points', one goal against fewer than the grid sum (A33) used here: not settled. The staged event press-1931-wigan-borough-collapse carries the 26 October date."
+  }
+]

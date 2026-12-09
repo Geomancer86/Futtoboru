@@ -1,0 +1,19 @@
+[
+ {
+  "id": "testland",
+  "name": "Testland",
+  "continent": "europe",
+  "selectableByDefault": false,
+  "southernHemisphere": true,
+  "currencySymbol": "T$",
+  "currencyCode": "TLD",
+  "currencyPerPound": 2.0,
+  "goldPerPound": 1.0,
+  "friendlyReach": "testland-reach",
+  "currencies": [
+   {
+    "currency": "tld"
+   }
+  ]
+ }
+]

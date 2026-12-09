@@ -1,0 +1,547 @@
+{
+  "schemaVersion": 1,
+  "description": "VIEW-ADVERTS: the painted advertisements of a ground in the match viewer, all for MADE-UP brands (never a real company name or logo: the repo is public). A brand shows only in its era window (years, inclusive; `to` null = open) and only inside its product's own window; none before 1900 (the `adverts` row of era/atmosphere.json). Chosen by ground and season with a pure hash. Sites: roof (a lettered board on the stand roof), fascia (a band under the eave), hoarding (a big board on terrace and stand backs and ends). View only, never read by the match. Placeholder (D30).",
+  "firstYear": 1900,
+  "products": {
+    "soap": {
+      "from": 1880,
+      "to": null
+    },
+    "cocoa": {
+      "from": 1880,
+      "to": null
+    },
+    "beef-extract": {
+      "from": 1880,
+      "to": null
+    },
+    "pale-ale": {
+      "from": 1880,
+      "to": null
+    },
+    "tonic-wine": {
+      "from": 1880,
+      "to": null
+    },
+    "bicycles": {
+      "from": 1880,
+      "to": null
+    },
+    "tobacco": {
+      "from": 1880,
+      "to": null
+    },
+    "razor-blades": {
+      "from": 1930,
+      "to": null
+    },
+    "cigarettes": {
+      "from": 1930,
+      "to": null
+    },
+    "motor-oil": {
+      "from": 1930,
+      "to": null
+    },
+    "beer": {
+      "from": 1930,
+      "to": null
+    },
+    "lager": {
+      "from": 1950,
+      "to": null
+    }
+  },
+  "brands": [
+    {
+      "id": "pelham-soap",
+      "name": "PELHAM'S SOAP",
+      "product": "soap",
+      "from": 1900,
+      "to": 1949,
+      "bg": "2F5A3A",
+      "fg": "F2E6C4",
+      "trim": "C9A24A",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "PURE AND WHOLESOME",
+        "FOR THE BATH AND LAUNDRY"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "harbour-lily-soap",
+      "name": "HARBOUR LILY SOAP",
+      "product": "soap",
+      "from": 1900,
+      "to": 1939,
+      "bg": "7A2B2B",
+      "fg": "F2E6C4",
+      "trim": "D8C690",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "A PENNY A TABLET",
+        "THE HOUSEWIFE'S FRIEND"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "nutbrook-cocoa",
+      "name": "NUTBROOK COCOA",
+      "product": "cocoa",
+      "from": 1900,
+      "to": null,
+      "bg": "5B3A22",
+      "fg": "F0DDB0",
+      "trim": "C8963C",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "NOURISHING AND DELICIOUS",
+        "THE DRINK FOR ALL"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "dovedale-cocoa",
+      "name": "DOVEDALE COCOA",
+      "product": "cocoa",
+      "from": 1900,
+      "to": 1954,
+      "bg": "2B3F6B",
+      "fg": "F2E6C4",
+      "trim": "C9A24A",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "TAKE A CUP TO BED",
+        "FOR GROWING BOYS"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "marrowvale-beef-tea",
+      "name": "MARROWVALE BEEF TEA",
+      "product": "beef-extract",
+      "from": 1900,
+      "to": 1959,
+      "bg": "8A1F1F",
+      "fg": "F4E9C8",
+      "trim": "E0B84C",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "STRENGTH IN A CUP",
+        "FOR THE INVALID AND ROBUST"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "stallard-beef-extract",
+      "name": "STALLARD'S EXTRACT",
+      "product": "beef-extract",
+      "from": 1900,
+      "to": 1934,
+      "bg": "3B3B3B",
+      "fg": "F4E9C8",
+      "trim": "B8863A",
+      "style": "painted",
+      "sites": [
+        "hoarding"
+      ],
+      "slogans": [
+        "THE BEEF OF A HUNDRED HEIFERS"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "hartwell-pale-ale",
+      "name": "HARTWELL PALE ALE",
+      "product": "pale-ale",
+      "from": 1900,
+      "to": null,
+      "bg": "1F4A2C",
+      "fg": "EBD9A0",
+      "trim": "C9A24A",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "BREWED AT THE BRIDGE BREWERY",
+        "BRIGHT AND SPARKLING"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "old-bargeman-ale",
+      "name": "OLD BARGEMAN ALE",
+      "product": "pale-ale",
+      "from": 1900,
+      "to": 1969,
+      "bg": "6A3B16",
+      "fg": "F2E6C4",
+      "trim": "D8C690",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "A PINT OF THE BEST",
+        "AS DRUNK BY THE BOATMEN"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "pennick-tonic-wine",
+      "name": "DR PENNICK'S TONIC",
+      "product": "tonic-wine",
+      "from": 1900,
+      "to": 1939,
+      "bg": "5A1F3C",
+      "fg": "F2E6C4",
+      "trim": "C9A24A",
+      "style": "painted",
+      "sites": [
+        "hoarding"
+      ],
+      "slogans": [
+        "RESTORES THE WEARY",
+        "FOR NERVES AND VIGOUR"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "sanguin-tonic-wine",
+      "name": "SANGUIN TONIC WINE",
+      "product": "tonic-wine",
+      "from": 1905,
+      "to": 1954,
+      "bg": "3A2A5A",
+      "fg": "F0DDB0",
+      "trim": "C8963C",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "PORT WINE AND IRON",
+        "THE BLOOD-MAKER"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "hawthorn-cycles",
+      "name": "HAWTHORN CYCLES",
+      "product": "bicycles",
+      "from": 1900,
+      "to": 1959,
+      "bg": "22406B",
+      "fg": "F2E6C4",
+      "trim": "D0A640",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "RIDE THE ROADSTER",
+        "LIGHT AND STRONG"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "swiftwing-bicycles",
+      "name": "SWIFTWING BICYCLES",
+      "product": "bicycles",
+      "from": 1900,
+      "to": 1939,
+      "bg": "7B4B1E",
+      "fg": "F4E9C8",
+      "trim": "C9A24A",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "FASTER THAN THE WIND",
+        "EASY TERMS ARRANGED"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "black-heron-tobacco",
+      "name": "BLACK HERON TOBACCO",
+      "product": "tobacco",
+      "from": 1900,
+      "to": null,
+      "bg": "1C1C1C",
+      "fg": "E8D08A",
+      "trim": "B8863A",
+      "style": "painted",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "A COOL SMOKE",
+        "THE PIPE'S COMPANION"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "brigg-shag",
+      "name": "BRIGG'S SHAG",
+      "product": "tobacco",
+      "from": 1900,
+      "to": 1939,
+      "bg": "4A3418",
+      "fg": "F0DDB0",
+      "trim": "C9A24A",
+      "style": "painted",
+      "sites": [
+        "hoarding"
+      ],
+      "slogans": [
+        "STRONG AND SLOW BURNING",
+        "TWOPENCE THE OUNCE"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "keenedge-blades",
+      "name": "KEENEDGE BLADES",
+      "product": "razor-blades",
+      "from": 1930,
+      "to": null,
+      "bg": "0F5FA8",
+      "fg": "FFFFFF",
+      "trim": "FFD21F",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "A KEEN SHAVE EVERY MORNING",
+        "SIX BLADES FOR A SHILLING"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "sheaf-razors",
+      "name": "SHEAF SAFETY RAZORS",
+      "product": "razor-blades",
+      "from": 1930,
+      "to": 1969,
+      "bg": "C21F2B",
+      "fg": "FFFFFF",
+      "trim": "FFE14A",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "SHAVE IN COMFORT",
+        "THE SAFE WAY"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "tern-cigarettes",
+      "name": "TERN CIGARETTES",
+      "product": "cigarettes",
+      "from": 1930,
+      "to": null,
+      "bg": "E8E0C8",
+      "fg": "B01E24",
+      "trim": "1C3F7A",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "TWENTY FOR A SHILLING",
+        "SMOOTH AND MILD"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "silver-rook",
+      "name": "SILVER ROOK CIGARETTES",
+      "product": "cigarettes",
+      "from": 1935,
+      "to": 1969,
+      "bg": "2C2C34",
+      "fg": "F4F0E0",
+      "trim": "D9D9E0",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "A CIGARETTE OF QUALITY",
+        "THE SMOKER'S CHOICE"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "gannet-motor-oil",
+      "name": "GANNET MOTOR OIL",
+      "product": "motor-oil",
+      "from": 1930,
+      "to": null,
+      "bg": "F2B705",
+      "fg": "1B1B1B",
+      "trim": "C21F2B",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "KEEPS YOUR ENGINE YOUNG",
+        "FILL UP AT THE PUMP"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "lumen-motor-spirit",
+      "name": "LUMEN MOTOR SPIRIT",
+      "product": "motor-oil",
+      "from": 1930,
+      "to": null,
+      "bg": "1E8C4A",
+      "fg": "FFFFFF",
+      "trim": "FFE14A",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "GO FURTHER ON LUMEN",
+        "THE SPIRIT OF THE ROAD"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "larkspur-stout",
+      "name": "LARKSPUR STOUT",
+      "product": "beer",
+      "from": 1930,
+      "to": null,
+      "bg": "151515",
+      "fg": "F2E6C4",
+      "trim": "E0B84C",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "GOOD FOR YOU",
+        "BLACK AND CREAMY"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "crowbridge-bitter",
+      "name": "CROWBRIDGE BITTER",
+      "product": "beer",
+      "from": 1930,
+      "to": null,
+      "bg": "B3261E",
+      "fg": "FFF3C4",
+      "trim": "FFD21F",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "hoarding"
+      ],
+      "slogans": [
+        "THE BITTER WITH BODY",
+        "BREWED IN THE TOWN"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    },
+    {
+      "id": "corvid-lager",
+      "name": "CORVID LAGER",
+      "product": "lager",
+      "from": 1955,
+      "to": null,
+      "bg": "0E6BA8",
+      "fg": "FFFFFF",
+      "trim": "FFD21F",
+      "style": "enamel",
+      "sites": [
+        "roof",
+        "fascia",
+        "hoarding"
+      ],
+      "slogans": [
+        "COLD AND CRISP",
+        "THE LIGHT REFRESHMENT"
+      ],
+      "status": "placeholder",
+      "note": "made-up brand (D30)"
+    }
+  ]
+}

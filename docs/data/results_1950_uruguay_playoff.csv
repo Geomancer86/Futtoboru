@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,bella-vista-montevideo,montevideo-wanderers-uruguay,2,1,,"SRC:https://www.rsssf.org/tablesu/uru50.html;relegation playoff, first leg; undated"
+,montevideo-wanderers-uruguay,bella-vista-montevideo,1,0,,"SRC:https://www.rsssf.org/tablesu/uru50.html;relegation playoff, second leg; undated"
+,montevideo-wanderers-uruguay,bella-vista-montevideo,2,2,,"SRC:https://www.rsssf.org/tablesu/uru50.html;relegation playoff, decider; undated; Bella Vista declined to play a fourth match, a coin toss kept Wanderers up and Bella Vista was relegated"

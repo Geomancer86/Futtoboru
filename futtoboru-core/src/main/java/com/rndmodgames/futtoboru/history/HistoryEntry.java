@@ -68,9 +68,21 @@ public final class HistoryEntry {
     public final String runnerUp;
     public final List<TableRow> table;
     public final List<Tie> ties;
+    /** FIX-HISTORY: the country's data id and name (null when unknown) and the league level (1 = top, 0 = unknown) */
+    public final String country;
+    public final String countryName;
+    public final int tier;
 
     public HistoryEntry(String season, int startYear, String competition, boolean cup, Source source, String winner,
             String runnerUp, List<TableRow> table, List<Tie> ties) {
+        this(season, startYear, competition, cup, source, winner, runnerUp, table, ties, null, null, 0);
+    }
+
+    public HistoryEntry(String season, int startYear, String competition, boolean cup, Source source, String winner,
+            String runnerUp, List<TableRow> table, List<Tie> ties, String country, String countryName, int tier) {
+        this.country = country;
+        this.countryName = countryName;
+        this.tier = tier;
         this.season = season;
         this.startYear = startYear;
         this.competition = competition;
@@ -80,6 +92,12 @@ public final class HistoryEntry {
         this.runnerUp = runnerUp;
         this.table = Collections.unmodifiableList(new ArrayList<>(table));
         this.ties = Collections.unmodifiableList(new ArrayList<>(ties));
+    }
+
+    /** @return this entry placed in a country and at a level (the entry itself is not changed) */
+    public HistoryEntry located(String country, String countryName, int tier) {
+        return new HistoryEntry(season, startYear, competition, cup, source, winner, runnerUp, table, ties, country,
+                countryName, tier);
     }
 
     @Override

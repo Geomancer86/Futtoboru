@@ -22,6 +22,7 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.ReElection;
 import com.rndmodgames.futtoboru.engine.EngineTestWorld;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.system.save.SaveCodec;
 
 /**
@@ -252,6 +253,92 @@ public class ReElectionTests extends BaseTest {
         assertEquals(vote.getApplicantIds(), back.getApplicantIds());
         assertEquals(vote.getMeeting(), back.getMeeting());
         assertFalse(back.isHeld());
+    }
+
+    /** RE-01: the canvass letter needs a reply; the choice books its cost once and answers the letter. */
+    @Test
+    void theCanvassLetterIsAChoiceThatCostsAndAnswers() {
+        build(5, 11);
+        Club own = world.club(11);
+        own.setClubBalance(new BigDecimal("100"));
+        world.authorityManager.checkCompetitionsSchedule();
+        world.game.setGameDate(LocalDateTime.of(1889, 4, 25, 12, 0));
+        world.engine.getMessageManager().deliverScheduledMessages(world.game.getGameDate());
+        Message letter = find(ReElectionManager.MSG_CANVASS);
+        LocalDateTime today = world.game.getGameDate();
+        assertTrue(Boolean.TRUE.equals(letter.getNeedsReply()));
+        assertTrue(ReplyMarks.awaiting(world.game, letter, today.toLocalDate()));
+
+        assertTrue(ReElectionCanvass.choose(world.game, own, ReElectionCanvass.TRAVEL, today));
+        assertEquals(new BigDecimal("95.00").compareTo(own.getClubBalance()), 0, own.getClubBalance().toString());
+        assertEquals(ReElectionCanvass.TRAVEL, season.getReElection().canvassOf(own.getId()));
+        assertTrue(ReplyMarks.answered(world.game, letter));
+        assertFalse(ReElectionCanvass.choose(world.game, own, ReElectionCanvass.PROMISE, today), "once");
+        assertEquals(ReElectionCanvass.TRAVEL, season.getReElection().canvassOf(own.getId()));
+    }
+
+    @Test
+    void aClubThatCannotPayCannotTravel() {
+        build(5, 11);
+        Club own = world.club(11);
+        own.setClubBalance(new BigDecimal("-500"));
+        world.authorityManager.checkCompetitionsSchedule();
+        assertFalse(ReElectionCanvass.canChoose(world.game, own, ReElectionCanvass.TRAVEL));
+        assertFalse(ReElectionCanvass.choose(world.game, own, ReElectionCanvass.TRAVEL, LAST_DAY));
+        assertTrue(ReElectionCanvass.canChoose(world.game, own, ReElectionCanvass.PROMISE), "a promise is free");
+    }
+
+    @Test
+    void everyAiCandidateCanvassesAtTheMeetingAndTheTravellerGainsVotes() {
+        int travelled = 0;
+        int idle = 0;
+        for (long seed = 1; seed <= 12; seed++) {
+            build(seed, 11);
+            world.club(11).setClubBalance(new BigDecimal("1500"));
+            world.authorityManager.checkCompetitionsSchedule();
+            ReElectionCanvass.choose(world.game, world.club(11), ReElectionCanvass.TRAVEL, LAST_DAY);
+            world.game.setGameDate(season.getReElection().getMeeting().withHour(12));
+            world.authorityManager.checkCompetitionsSchedule();
+            ReElection vote = season.getReElection();
+            for (Long id : vote.candidates()) {
+                assertNotNull(vote.canvassOf(id), "seed " + seed);
+            }
+            travelled += vote.getVotes().get(vote.candidates().indexOf(world.club(11).getId()));
+
+            build(seed, 11); // the same world, the secretary lets the letter lapse
+            world.club(11).setClubBalance(new BigDecimal("1500"));
+            world.authorityManager.checkCompetitionsSchedule();
+            world.game.setGameDate(season.getReElection().getMeeting().withHour(12));
+            world.authorityManager.checkCompetitionsSchedule();
+            vote = season.getReElection();
+            assertEquals(ReElectionCanvass.NONE, vote.canvassOf(world.club(11).getId()));
+            idle += vote.getVotes().get(vote.candidates().indexOf(world.club(11).getId()));
+        }
+        assertTrue(travelled > idle, "travelling " + travelled + " against nothing " + idle);
+    }
+
+    @Test
+    void theCanvassSurvivesASaveAndAnOldSaveWithoutItLoads() {
+        build(9, 11);
+        world.authorityManager.checkCompetitionsSchedule();
+        ReElectionCanvass.choose(world.game, world.club(11), ReElectionCanvass.PROMISE, LAST_DAY);
+        String json = SaveCodec.encode(world.game, "re01", LAST_DAY);
+        com.rndmodgames.futtoboru.system.save.LoadResult loaded = SaveCodec.decode(json);
+        assertTrue(loaded.isLoaded(), loaded.toString());
+        ReElection back = null;
+        for (com.rndmodgames.futtoboru.data.League l : loaded.getGame().getMainAuthority().getLeagues()) {
+            for (CompetitionEdition e : l.getEditions()) {
+                if (e.getReElection() != null) {
+                    back = e.getReElection();
+                }
+            }
+        }
+        assertNotNull(back);
+        assertEquals(ReElectionCanvass.PROMISE, back.canvassOf(world.club(11).getId()));
+        ReElection old = new ReElection(); // an older save has neither list: null-safe
+        old.setCanvass(7L, null);
+        assertNull(old.canvassOf(7L));
+        assertEquals(0.0, ReElectionCanvass.bonus(null));
     }
 
     private Message find(String type) {

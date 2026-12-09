@@ -1,0 +1,400 @@
+[
+  {
+    "kind": "person",
+    "id": "lucas-melano-1993",
+    "field": "country",
+    "old": "argentina",
+    "new": "paraguay",
+    "sources": [
+      "https://www.wikidata.org/wiki/Q3560220",
+      "https://en.wikipedia.org/wiki/Lucas_Melano"
+    ],
+    "notes": "R-316 nationality pass: Wikidata Q3560220 gives one citizenship (P27): Paraguay; matched by exact English label (or alias) and birth date 1993-03-01 equal to the staged one (SPARQL on query.wikidata.org read through the fetch tool, a small model copied the result rows; the club list was not part of the query, the birth date carries the identity); the staged country was the club's country (nationality not read). Flag: Wikidata alone says Paraguay for Lucas Melano; check against a page before relying on it. PM: held — Wikidata alone gives Paraguay; staged sources place him with Argentina. Needs a page check before applying."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "born",
+    "old": "1865-01-01",
+    "new": "2004-05-21",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: the article is linked from the player table of 2025 S%C3%A3o Paulo FC season on en.wikipedia; Wikidata Q111936083 prints the birth date 2004-05-21 (day precision). PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "country",
+    "old": "brazil",
+    "new": "portugal",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: Wikidata Q111936083: country for sport (P1532) Portugal; the staged country was the club's country (nationality not read). PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "person",
+    "id": "joao-moreira-sao-paulo-futebol-clube-1865",
+    "field": "confidence",
+    "old": "placeholder",
+    "new": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jo%C3%A3o_Moreira_(footballer,_born_2004)",
+      "https://www.wikidata.org/wiki/Q111936083"
+    ],
+    "notes": "R-349: birth date from the player's own Wikidata item, linked from the club's season/match page. PM: held — Wikidata country for sport is Portugal for a São Paulo squad man; the linked article may be a Portuguese namesake, so birth and country need a page check."
+  },
+  {
+    "kind": "club",
+    "id": "bangor",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Bangor City",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bangor_City_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bangor_City_F.C."
+    ],
+    "notes": "R-348: the Bangor City page prints 1876 as Bangor Football Club and the Welsh Cup win of 1888-89, the same club as staged `bangor` (page does not print the year of the rename; dissolved 5 January 2025); later name, so no second id. PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "llanelli",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Llanelli AFC",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+    ],
+    "notes": "R-348: the Llanelli Town page treats Llanelli AFC (Southern League and Welsh League from 1912) and Llanelli Town (re-formed 2013 as a phoenix; the FAW treats it as a direct continuation) as one club; later name, so no second id. PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "newry-town",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Newry City",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newry_City_A.F.C."
+    ],
+    "notes": "R-348: the Newry City AFC page prints the 1918 Newry Town renamed Newry City when Newry became a city (year not printed), dissolved September 2012; the 2013 Newry City AFC is a phoenix with no legal link, a separate id (`newry-city-afc`). PM: held — the page prints no year for these names and nameHistory needs `from`; never inferred.",
+    "applied": true
+  },
+  {
+    "kind": "club",
+    "id": "internazionale-milano",
+    "field": "nameHistory",
+    "old": null,
+    "new": [
+      {
+        "name": "Società Sportiva Ambrosiana",
+        "from": 1928,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Inter_Mailand"
+        ]
+      },
+      {
+        "name": "Associazione Sportiva Ambrosiana-Inter",
+        "from": 1932,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Inter_Mailand"
+        ]
+      },
+      {
+        "name": "Football Club Internazionale",
+        "from": 1945,
+        "sources": [
+          "https://de.wikipedia.org/wiki/Inter_Mailand"
+        ]
+      }
+    ],
+    "sources": [
+      "https://de.wikipedia.org/wiki/Inter_Mailand",
+      "https://de.wikipedia.org/wiki/Mitropapokal_1930"
+    ],
+    "notes": "R-391: the events print Ambrosiana / Ambrosiana-Inter (7 events, Mitropa Cup 1930-33). The de.wikipedia page says Inter was forced in 1928 to merge with US Milanese as Societa Sportiva Ambrosiana, was Associazione Sportiva Ambrosiana-Inter from 1932 (its heading prints 1929-1955 for the phase, so the years conflict) and became Football Club Internazionale again in 1945. The founding name Football Club Internazionale Milano (9 Mar 1908) is the staged record. No new club record. PM: held — the Inter page prints Ambrosiana from 1928 in the text and 1929-1955 in its own heading; years conflict, needs a page check before nameHistory is written."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-04-25",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1890-91/april1891.html"
+    ],
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-04-25",
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-lancashire-senior-cup-final",
+    "field": "notes",
+    "old": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen].",
+    "new": "Lancashire Senior Cup final 1890-91: Bolton Wanderers beat Darwen, 3-1 (Bolton Wanderers). Venue as printed: Anfield, Liverpool. Crowd as printed: 7,000.  Clubs: Bolton Wanderers [bolton-wanderers]; Darwen [darwen]. Match date: 1891-04-25 (Day derived from Athletic News of Monday 20 April 1891 (\"Next Saturday we shall have the final for the Lancashire Cup played at Everton\") and its report of 27 April 1891 (Wanderers won 3-1, crowd about 6,000, played in Liverpool); no printed day. Venue: Liverpool Courier 18 April 1891 says Anfield, Athletic News \"Everton's ground\" (the same ground in 1891). Crowd 6,000 (Athletic News) against 7,000 (Wikipedia).)",
+    "notes": "PM: held — date derived from Athletic News 'next Saturday' (20 Apr 1891), not printed as the match day; held like the other derived facts (R-414 score, R-415 meeting date)."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "announced",
+    "old": "1889-01-01",
+    "new": "1889-04-13",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "effective",
+    "old": "1889-01-01",
+    "new": "1889-04-13",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "notes",
+    "old": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed.",
+    "new": "Northumberland Senior Cup final 1889: Newcastle East End won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (year marker only). Clubs: Newcastle East End [newcastle-east-end]. The Wikipedia table lists the single year 1889, not a season; which season it ends is not printed. The runner-up, score, date and venue are not printed. R-461: Season 1888-89. nufc.com page prints three East End v Elswick Rangers lines: 23 March 1889 0-0; 6 April 1889 East End 1 Elswick 2 marked 'void'; 13 April 1889 East End 3 Elswick Rangers 2 ('(?)'). Venue not printed. Runner-up [elswick-rangers]. The page does not say which line is the final; the winner row (bold) is the 13 April game, the last of the three.",
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1889-r442-northumberland-senior-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+      "https://www.nufc.com/html/2013-14html/senior-cup-history.html"
+    ],
+    "applied": false,
+    "notes": "PM: held — the source lists three East End v Elswick games (23 Mar 0-0, 6 Apr void, 13 Apr 3-2) and does not say which is the final; the lane chose the last — inference."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "announced",
+    "old": "1891-01-01",
+    "new": "1891-03-14",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "effective",
+    "old": "1891-01-01",
+    "new": "1891-03-14",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "notes",
+    "old": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington].",
+    "new": "Durham Challenge Cup final 1890-91: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1891 only as a year marker for the 1890-91 season). Clubs: Darlington [darlington]. R-461: Durham Challenge Cup 1890-91: Darlington beat Bishop Auckland 8-1, 14 March 1891 (nonleaguematters forum list, post by 'G.F.H.' 12 Sep 2026; no source cited, no venue). Single uncited forum source: unverified. Runner-up [bishop-auckland].",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1891-r442-durham-challenge-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+      "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+    ],
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "announced",
+    "old": "1892-01-01",
+    "new": "1892-03-12",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "effective",
+    "old": "1892-01-01",
+    "new": "1892-03-12",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "notes",
+    "old": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland].",
+    "new": "Durham Challenge Cup final 1891-92: Bishop Auckland won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1892 only as a year marker for the 1891-92 season). Clubs: Bishop Auckland [bishop-auckland]. R-461: Durham Challenge Cup 1891-92: Bishop Auckland beat Darlington 2-1, 12 March 1892 (nonleaguematters forum list, 'G.F.H.' 12 Sep 2026; no source cited, no venue). Single uncited forum source: unverified. Runner-up [darlington].",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1892-r442-durham-challenge-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+      "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+    ],
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "announced",
+    "old": "1893-01-01",
+    "new": "1893-04-15",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "effective",
+    "old": "1893-01-01",
+    "new": "1893-04-15",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "dateCertainty",
+    "old": "year",
+    "new": "day",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "notes",
+    "old": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington].",
+    "new": "Durham Challenge Cup final 1892-93: Darlington won (runner-up not printed); score not printed. Crowd not printed. Match date not printed (the staged date is 1 January 1893 only as a year marker for the 1892-93 season). Clubs: Darlington [darlington]. R-461: Durham Challenge Cup 1892-93: Darlington beat Bishop Auckland 2-1, 15 April 1893 (nonleaguematters forum list, 'G.F.H.' 12 Sep 2026, whose row label reads '1882-93', a typo for 1892-93; no source cited, no venue). Single uncited forum source: unverified. Runner-up [bishop-auckland].",
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "event",
+    "id": "press-1893-r442-durham-challenge-cup-final",
+    "field": "sources",
+    "old": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup"
+    ],
+    "new": [
+      "https://en.wikipedia.org/wiki/Durham_Challenge_Cup",
+      "https://www.nonleaguematters.co.uk/forums/threads/durham-challenge-cup-missing-results-1883-1914.8933/"
+    ],
+    "applied": false,
+    "notes": "PM: held — date/result from one forum thread (nonleaguematters, no cited source); unverified."
+  },
+  {
+    "kind": "club",
+    "id": "moyola-park",
+    "field": "notes",
+    "old": "R-481: Moyola Park, as printed on the Irish Cup pages (1890-91 (3), 1891-92 (1), 1892-93 (3); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Moyola Park, as printed on the Irish Cup pages (1890-91 (3), 1891-92 (1), 1892-93 (3); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-486: Wikipedia article Moyola Park F.C.: Castledawson, near Magherafelt, County Londonderry; founded 1880; ground Mill Meadow; royal blue and yellow; winner of the inaugural Irish Cup 1880-81. The page does not mention the 1890-91 to 1892-93 Irish Cup ties of this record, so the link rests on the shared name and the same competition and is left open; founded not set.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moyola_Park_F.C."
+    ],
+    "notes": "R-486: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified) PM: held — link to the club page rests on the name only (the page does not mention the 1890s cup ties).",
+    "applied": false
+  },
+  {
+    "kind": "club",
+    "id": "gloddaeth-rovers",
+    "field": "notes",
+    "old": "R-481: Gloddaeth Rovers, as printed on the Welsh Cup pages (1889-90 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder.",
+    "new": "R-481: Gloddaeth Rovers, as printed on the Welsh Cup pages (1889-90 (2); ties in the CSV). Placeholder: no club page found or read; record is the name as printed, no town or founding year stated. confidence placeholder. | R-486: Wikipedia article Llandudno F.C.: football in Llandudno dates back to 1878 when the club was originally known as Gloddaeth Rovers 'for around a decade'; Gloddaeth Rovers 'were then replaced by Llandudno Swifts as the towns' main club' (the page does not say the same club was renamed; Llandudno Swifts, first mentioned 1889, dissolved 1901, is staged separately). The page does not mention the 1889-90 Welsh Cup; the 1889-90 tie of this record falls just after the 'around a decade' of the name, so the link rests on the name only and founded is not set.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Llandudno_F.C."
+    ],
+    "notes": "R-486: facts as printed on the cited Wikipedia page (page text read through the fetch tool, summarised, so unverified) PM: held — link to the club page rests on the name only (the page does not mention the 1890s cup ties).",
+    "applied": false
+  }
+]

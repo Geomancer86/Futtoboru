@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1906-07,1,nottingham-forest,38,28,4,6,74,36,60,champions; promoted,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,2,chelsea,38,26,5,7,80,34,57,promoted,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,3,leicester-fosse,38,20,8,10,62,39,48,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,4,west-bromwich-albion,38,21,5,12,83,45,47,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,5,bradford-city,38,21,5,12,70,53,47,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,6,wolverhampton-wanderers,38,17,7,14,66,53,41,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,7,burnley,38,17,6,15,62,47,40,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,8,barnsley,38,15,8,15,73,55,38,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,9,hull-city,38,15,7,16,65,57,37,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,10,leeds-city,38,13,10,15,55,63,36,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,11,grimsby-town,38,16,3,19,57,62,35,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,12,stockport-county,38,12,11,15,42,52,35,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,13,blackpool,38,11,11,16,33,51,33,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,14,gainsborough-trinity,38,14,5,19,45,72,33,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,15,glossop-north-end,38,13,6,19,53,79,32,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,16,burslem-port-vale,38,12,7,19,60,83,31,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,17,clapton-orient,38,11,8,19,45,67,30,,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,18,chesterfield-town,38,11,7,20,50,66,29,re-elected,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,19,lincoln-city,38,12,4,22,46,73,28,re-elected,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League
+1906-07,20,burton-united,38,8,7,23,34,68,23,failed re-election,SRC:https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League

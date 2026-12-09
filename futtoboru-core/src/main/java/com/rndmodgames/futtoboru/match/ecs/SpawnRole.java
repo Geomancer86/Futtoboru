@@ -12,5 +12,11 @@ public enum SpawnRole {
     OFFICIAL,
     CROWD_SECTION,
     /** One per side, home first: team-level state such as the AI's tactics (E-15). */
-    TEAM
+    TEAM,
+    /**
+     * SUB-05a: the named substitutes, home bench then away bench, inactive off the field
+     * ({@link com.rndmodgames.futtoboru.match.ecs.body.BenchComponent}). Last, so a match with no bench (every match
+     * before 1965) creates the same entities with the same indexes as before.
+     */
+    BENCH
 }

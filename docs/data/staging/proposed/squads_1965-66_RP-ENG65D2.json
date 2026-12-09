@@ -1,0 +1,248 @@
+{
+  "batch": "RP-ENG65D2",
+  "season": "1965-66",
+  "clubs": [
+    {
+      "club": "everton",
+      "count": 1,
+      "players": [
+        {
+          "printed": "Jimmy Gabriel",
+          "id": "jimmy-gabriel-everton-u",
+          "club": "everton",
+          "evidence": "own article career table Everton 1960-1967 (256 apps, (33) goals; span covers 1965-66; honours list FA Cup \"1965-66\"; article prose gives 304 games/37 goals, table and text disagree); no 1965-66 season figures printed",
+          "born": "1940-10-10",
+          "bornSource": "https://en.wikipedia.org/wiki/Jimmy_Gabriel (infobox and lead agree)",
+          "position": "DM",
+          "positionSource": "https://en.wikipedia.org/wiki/Jimmy_Gabriel (Defensive midfielder (infobox))",
+          "overlapPack": [
+            "jimmy-gabriel-u"
+          ],
+          "overlapPackOtherClub": []
+        }
+      ]
+    },
+    {
+      "club": "west-ham-united",
+      "count": 1,
+      "players": [
+        {
+          "printed": "Eddie Presland",
+          "id": "eddie-presland-west-ham-united-u",
+          "club": "west-ham-united",
+          "evidence": "own article career table West Ham United 1960-1967, 6 apps (1) goal (span covers 1965-66; no season-specific stats; debut 27 February 1965); span evidence only, not proven to have played in 1965-66",
+          "born": "1943-03-27",
+          "bornSource": "https://en.wikipedia.org/wiki/Eddie_Presland (infobox and lead agree)",
+          "position": "DF",
+          "positionSource": "https://en.wikipedia.org/wiki/Eddie_Presland (Defender (infobox))",
+          "overlapPack": [
+            "eddie-presland-u"
+          ],
+          "overlapPackOtherClub": []
+        }
+      ]
+    },
+    {
+      "club": "newton-heath",
+      "count": 1,
+      "players": [
+        {
+          "printed": "Bobby Noble",
+          "id": "bobby-noble-newton-heath-u",
+          "club": "newton-heath",
+          "evidence": "listed in the squad statistics table of en Wikipedia \"1965-66 Manchester United F.C. season\" (FB Bobby Noble, total 2 apps 0 goals, read from a summary of the table, not re-read verbatim); own article career row Manchester United 1962-1970, 31 league apps 0 goals, league debut 9 April 1966",
+          "born": "1945-12-18",
+          "bornSource": "https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945) (infobox and lead agree)",
+          "position": "FB",
+          "positionSource": "https://en.wikipedia.org/wiki/Bobby_Noble_(footballer,_born_1945) (Defender / full back (infobox, lead))",
+          "overlapPack": [
+            "bobby-noble-u"
+          ],
+          "overlapPackOtherClub": []
+        }
+      ]
+    },
+    {
+      "club": "clyde",
+      "count": 4,
+      "players": [
+        {
+          "printed": "Alex Bryce",
+          "id": "alex-bryce-clyde-u",
+          "club": "clyde",
+          "evidence": "own article career table Clyde 1964-1966, 58 apps 12 goals (span covers 1965-66; no season breakdown)",
+          "born": "1944-05-22",
+          "bornSource": "https://en.wikipedia.org/wiki/Alex_Bryce_(footballer) (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/Alex_Bryce_(footballer) (Midfielder (infobox))",
+          "overlapPack": [
+            "alex-bryce-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "David White",
+          "id": "david-white-clyde-u",
+          "club": "clyde",
+          "evidence": "own article career table Clyde 1957-1966, 223 apps 42 goals (span covers 1965-66 by year range; no season breakdown)",
+          "born": "1933-08-23",
+          "bornSource": "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer) (infobox and lead agree)",
+          "position": "WH",
+          "positionSource": "https://en.wikipedia.org/wiki/David_White_(Scottish_footballer) (Wing half (infobox))",
+          "overlapPack": [
+            "david-white-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "Harry Glasgow",
+          "id": "harry-glasgow-clyde-u",
+          "club": "clyde",
+          "evidence": "own article career table Clyde 1963-1972, 222 apps 9 goals (span covers 1965-66; no season breakdown)",
+          "born": "1939-06-20",
+          "bornSource": "https://en.wikipedia.org/wiki/Harry_Glasgow (infobox and lead agree)",
+          "position": "DF",
+          "positionSource": "https://en.wikipedia.org/wiki/Harry_Glasgow (Defender (infobox))",
+          "overlapPack": [
+            "harry-glasgow-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "Joe Gilroy",
+          "id": "joe-gilroy-clyde-u",
+          "club": "clyde",
+          "evidence": "own article career table Clyde 1964-1967, 106 apps 44 goals (span covers 1965-66)",
+          "born": null,
+          "bornSource": "https://en.wikipedia.org/wiki/Joe_Gilroy (infobox 19 October 1940 vs lead 19 October 1941: conflict, no birth set)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/Joe_Gilroy (Forward (infobox))",
+          "overlapPack": [
+            "joe-gilroy-u"
+          ],
+          "overlapPackOtherClub": [],
+          "birth_dates_seen": [
+            "1940-10-19",
+            "1941-10-19"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "partick-thistle",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Andy Roxburgh",
+          "id": "andy-roxburgh-partick-thistle-u",
+          "club": "partick-thistle",
+          "evidence": "own article career table Partick Thistle 1965-1969, 49 apps 19 goals (text: joined after 1964-65 and stayed to end of 1968-69)",
+          "born": "1943-08-05",
+          "bornSource": "https://en.wikipedia.org/wiki/Andy_Roxburgh (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/Andy_Roxburgh (Forward (infobox))",
+          "overlapPack": [
+            "andy-roxburgh-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "Tommy Gibb",
+          "id": "tommy-gibb-partick-thistle-u",
+          "club": "partick-thistle",
+          "evidence": "own article career table Partick Thistle 1963-1968, 111 apps 18 goals (span covers 1965-66; no season breakdown)",
+          "born": "1944-12-13",
+          "bornSource": "https://en.wikipedia.org/wiki/Tommy_Gibb (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/Tommy_Gibb (Midfielder (infobox))",
+          "overlapPack": [
+            "tommy-gibb-u"
+          ],
+          "overlapPackOtherClub": []
+        }
+      ]
+    },
+    {
+      "club": "greenock-morton",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Allan McGraw",
+          "id": "allan-mcgraw-greenock-morton-u",
+          "club": "greenock-morton",
+          "evidence": "own article career table Morton 1961-1966, 136 apps 117 goals (span covers 1965-66 by year range)",
+          "born": "1939-07-29",
+          "bornSource": "https://en.wikipedia.org/wiki/Allan_McGraw (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/Allan_McGraw (Forward (infobox))",
+          "overlapPack": [
+            "allan-mcgraw-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "Joe Harper",
+          "id": "joe-harper-greenock-morton-u",
+          "club": "greenock-morton",
+          "evidence": "own article season table Morton 1965-66: 12 apps 6 goals (league; division not listed)",
+          "born": "1948-01-11",
+          "bornSource": "https://en.wikipedia.org/wiki/Joe_Harper_(footballer) (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/Joe_Harper_(footballer) (Striker (infobox))",
+          "overlapPack": [
+            "joe-harper-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "Preben Arentoft",
+          "id": "preben-arentoft-greenock-morton-u",
+          "club": "greenock-morton",
+          "evidence": "own article career table Greenock Morton 1965-1969, 104 apps (12) goals (span starts 1965; exact joining date not pinned)",
+          "born": "1942-11-01",
+          "bornSource": "https://en.wikipedia.org/wiki/Preben_Arentoft (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/Preben_Arentoft (Midfielder (infobox))",
+          "overlapPack": [
+            "preben-arentoft-u"
+          ],
+          "overlapPackOtherClub": []
+        }
+      ]
+    },
+    {
+      "club": "st-mirren",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Archie Gemmill",
+          "id": "archie-gemmill-st-mirren-u",
+          "club": "st-mirren",
+          "evidence": "own article career table St Mirren 1964-1967, 65 apps 9 goals; text places him at St Mirren in early 1966 (broken ankle)",
+          "born": "1947-03-24",
+          "bornSource": "https://en.wikipedia.org/wiki/Archie_Gemmill (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/Archie_Gemmill (Midfielder (infobox))",
+          "overlapPack": [
+            "archie-gemmill-u"
+          ],
+          "overlapPackOtherClub": []
+        },
+        {
+          "printed": "Jim Clunie",
+          "id": "jim-clunie-st-mirren-u",
+          "club": "st-mirren",
+          "evidence": "own article infobox row St Mirren 1965-1966: 14 apps 1 goal (after a Bury spell in 1965)",
+          "born": "1933-09-04",
+          "bornSource": "https://en.wikipedia.org/wiki/Jim_Clunie (infobox and lead agree)",
+          "position": "CH",
+          "positionSource": "https://en.wikipedia.org/wiki/Jim_Clunie (Centre-half (infobox))",
+          "overlapPack": [
+            "jim-clunie-u"
+          ],
+          "overlapPackOtherClub": []
+        }
+      ]
+    }
+  ]
+}

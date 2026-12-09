@@ -1,0 +1,311 @@
+[
+  {
+    "id": "history-wartime-table-1915-16-lancashire-principal",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "ardwick",
+      "burnley",
+      "blackpool",
+      "everton",
+      "oldham-athletic",
+      "liverpool",
+      "stockport-county",
+      "stoke",
+      "southport-central",
+      "bury",
+      "newton-heath",
+      "bolton-wanderers",
+      "rochdale",
+      "preston-north-end"
+    ],
+    "summary": "Football League Lancashire Section, Principal Tournament 1915-16, final table as printed (position, club, played, points): 1 ardwick 26 35; 2 burnley 26 33; 3 blackpool 26 31; 4 everton 25 30; 5 oldham-athletic 25 29; 6 liverpool 26 29; 7 stockport-county 26 29; 8 stoke 26 27; 9 southport-central 26 24; 10 bury 26 23; 11 newton-heath 26 22; 12 bolton-wanderers 26 21; 13 rochdale 26 19; 14 preston-north-end 26 10. Winners ardwick.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-lancashire-subsidiary-north",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "burnley",
+      "blackpool",
+      "preston-north-end",
+      "bolton-wanderers",
+      "bury",
+      "southport-central"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Northern Division 1915-16, final table as printed (position, club, played, points): 1 burnley 10 16; 2 blackpool 10 16; 3 preston-north-end 10 10; 4 bolton-wanderers 10 9; 5 bury 10 6; 6 southport-central 10 3. Winners burnley.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-lancashire-subsidiary-south",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "ardwick",
+      "everton",
+      "liverpool",
+      "oldham-athletic",
+      "stockport-county",
+      "newton-heath"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Southern Division 1915-16, final table as printed (position, club, played, points): 1 ardwick 10 13; 2 everton 10 13; 3 liverpool 10 10; 4 oldham-athletic 10 10; 5 stockport-county 10 9; 6 newton-heath 10 5. Winners ardwick.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-midland-principal",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "nottingham-forest",
+      "sheffield-united",
+      "huddersfield-town",
+      "bradford-city",
+      "leicester-fosse",
+      "barnsley",
+      "sheffield-wednesday",
+      "notts-county",
+      "lincoln-city",
+      "leeds-city",
+      "hull-city",
+      "bradford-park-avenue",
+      "grimsby-town",
+      "derby-county"
+    ],
+    "summary": "Football League Midland Section, Principal Tournament 1915-16, final table as printed (position, club, played, points): 1 nottingham-forest 26 35; 2 sheffield-united 26 31; 3 huddersfield-town 26 29; 4 bradford-city 26 28; 5 leicester-fosse 26 28; 6 barnsley 26 28; 7 sheffield-wednesday 26 27; 8 notts-county 26 26; 9 lincoln-city 26 26; 10 leeds-city 26 25; 11 hull-city 26 23; 12 bradford-park-avenue 26 22; 13 grimsby-town 26 20; 14 derby-county 26 16. Winners nottingham-forest.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-midland-subsidiary-north",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "leeds-city",
+      "bradford-park-avenue",
+      "huddersfield-town",
+      "bradford-city",
+      "rochdale",
+      "barnsley"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Northern Division 1915-16, final table as printed (position, club, played, points): 1 leeds-city 10 15; 2 bradford-park-avenue 10 12; 3 huddersfield-town 10 11; 4 bradford-city 10 9; 5 rochdale 10 9; 6 barnsley 10 4. Winners leeds-city.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-midland-subsidiary-south",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "nottingham-forest",
+      "notts-county",
+      "leicester-fosse",
+      "stoke",
+      "derby-county",
+      "chesterfield-town"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Southern Division 1915-16, final table as printed (position, club, played, points): 1 nottingham-forest 10 14; 2 notts-county 10 13; 3 leicester-fosse 10 9; 4 stoke 10 8; 5 derby-county 10 8; 6 chesterfield-town 10 8. Winners nottingham-forest.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-midland-subsidiary-midland",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "grimsby-town",
+      "sheffield-united",
+      "rotherham-county",
+      "hull-city",
+      "sheffield-wednesday",
+      "lincoln-city"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Midland Division 1915-16, final table as printed (position, club, played, points): 1 grimsby-town 10 12; 2 sheffield-united 10 11; 3 rotherham-county 10 11; 4 hull-city 10 10; 5 sheffield-wednesday 10 9; 6 lincoln-city 10 7. Winners grimsby-town.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-london-principal",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "chelsea",
+      "millwall-athletic",
+      "royal-arsenal",
+      "west-ham-united",
+      "fulham",
+      "tottenham-hotspur",
+      "brentford",
+      "queens-park-rangers",
+      "crystal-palace",
+      "watford",
+      "clapton-orient",
+      "croydon-common"
+    ],
+    "summary": "London Combination, Principal Tournament 1915-16, final table as printed (position, club, played, points): 1 chelsea 22 37; 2 millwall-athletic 22 30; 3 royal-arsenal 22 25; 4 west-ham-united 22 24; 5 fulham 22 24; 6 tottenham-hotspur 22 24; 7 brentford 22 20; 8 queens-park-rangers 22 19; 9 crystal-palace 22 19; 10 watford 22 17; 11 clapton-orient 22 14; 12 croydon-common 22 11. Winners chelsea.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-london-supplementary",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "chelsea",
+      "west-ham-united",
+      "tottenham-hotspur",
+      "fulham",
+      "millwall-athletic",
+      "crystal-palace",
+      "watford",
+      "brentford",
+      "croydon-common",
+      "clapton-orient",
+      "royal-arsenal",
+      "luton-town",
+      "queens-park-rangers",
+      "reading"
+    ],
+    "summary": "London Combination, Supplementary (subsidiary) Tournament 1915-16, final table as printed (position, club, played, points): 1 chelsea 14 21; 2 west-ham-united 14 20; 3 tottenham-hotspur 14 19; 4 fulham 14 18; 5 millwall-athletic 14 18; 6 crystal-palace 14 18; 7 watford 14 13; 8 brentford 14 12; 9 croydon-common 14 11; 10 clapton-orient 14 10; 11 royal-arsenal 14 10; 12 luton-town 14 9; 13 queens-park-rangers 14 9; 14 reading 14 8. Winners chelsea.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-south-western",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "portsmouth",
+      "southampton",
+      "cardiff-city",
+      "bristol-rovers",
+      "bristol-city",
+      "swindon-town",
+      "newport-county"
+    ],
+    "summary": "South-Western Combination 1915-16, final table as printed (position, club, played, points): 1 portsmouth 12 18; 2 southampton 12 17; 3 cardiff-city 12 14; 4 bristol-rovers 12 13; 5 bristol-city 12 11; 6 swindon-town 11 6; 7 newport-county 11 3. Winners portsmouth.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng16.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-belfast-district",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "linfield",
+      "glentoran",
+      "distillery",
+      "belfast-united",
+      "cliftonville",
+      "glenavon"
+    ],
+    "summary": "Belfast and District League 1915-16, final table as printed (position, club, played, points): 1 linfield 10 16; 2 glentoran 10 14; 3 distillery 10 12; 4 belfast-united 10 9; 5 cliftonville 10 8; 6 glenavon 10 1. Winners linfield.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Belfast_%26_District_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1915-16-scottish-league",
+    "kind": "other",
+    "date": "1916",
+    "clubs": [
+      "celtic",
+      "rangers",
+      "greenock-morton",
+      "ayr-united",
+      "heart-of-midlothian",
+      "partick-thistle",
+      "hamilton-academical",
+      "dundee",
+      "dumbarton",
+      "kilmarnock",
+      "aberdeen",
+      "falkirk",
+      "st-mirren",
+      "motherwell",
+      "airdrieonians",
+      "third-lanark",
+      "clyde",
+      "queens-park",
+      "hibernian",
+      "raith-rovers"
+    ],
+    "summary": "Scottish League Division One 1915-16, final table as printed (position, club, played, points): 1 celtic 38 67; 2 rangers 38 56; 3 greenock-morton 37 51; 4 ayr-united 38 48; 5 heart-of-midlothian 37 46; 6 partick-thistle 38 46; 7 hamilton-academical 38 41; 8 dundee 38 40; 9 dumbarton 38 37; 10 kilmarnock 38 35; 11 aberdeen 38 34; 12 falkirk 38 33; 13 st-mirren 38 30; 14 motherwell 38 30; 15 airdrieonians 38 30; 16 third-lanark 38 29; 17 clyde 38 29; 18 queens-park 38 28; 19 hibernian 38 25; 20 raith-rovers 38 23. Winners celtic.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Scottish_Football_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1915-16.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-league-suspension-announced-1915",
+    "kind": "other",
+    "date": "1915-07-02",
+    "clubs": [],
+    "summary": "The Football League Management Committee 'formally announced on July 2, 1915' the suspension of the Football League and FA Cup for the war (Leicestershire Football Archive 1915-16 season page); the new wartime leagues began in September 1915.",
+    "confidence": "low",
+    "sources": [
+      "https://leicestershirefootballarchive.com/1915-16-season/"
+    ],
+    "notes": "Reference only (D17). One source, a club-history archive; it names the Management Committee but not the meeting place or votes."
+  },
+  {
+    "id": "history-blackpool-conference-1915",
+    "kind": "other",
+    "date": "1915-07-03",
+    "clubs": [],
+    "summary": "A conference was held in Blackpool's Winter Gardens on 3 July 1915 to consider whether football should be played in 1915-16; a Football League Management Committee meeting followed and decided football should continue, each league organising its own programme; the national League was suspended, regional leagues formed and the registration policy scrapped (Wikipedia, Blackpool 1915-16 season).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1915%E2%80%9316_Blackpool_F.C._season"
+    ],
+    "notes": "Reference only (D17). The page prints no date for the Management Committee meeting and no word on players' pay; the conference's English, Irish, Scottish and Southern League representatives are not on the page read."
+  },
+  {
+    "id": "history-fa-league-agms-wartime-pay-1915",
+    "kind": "agm",
+    "date": "1915-07-19",
+    "clubs": [],
+    "summary": "On 19 July 1915 the FA and the Football League held their annual meetings: the League voted in favour of paying footballers during wartime, the FA against, 'resulting in chaos'; eventually the League conceded. The FA then met the League and the Southern League and agreed there would be no FA Cup but regional leagues in the north-west and midlands, which left the south and the north-east without football (Woolwich Arsenal history blog, article of 19 July).",
+    "confidence": "low",
+    "sources": [
+      "https://blog.woolwicharsenal.co.uk/archives/26980"
+    ],
+    "notes": "Reference only (D17). One blog source, no votes or counts printed; how the 'concession' set players' pay is not printed (the playupliverpool reprint of the resolutions is a dead source). The London Combination was formed separately for London clubs (Wikipedia London Combination: inaugurated 1915)."
+  }
+]

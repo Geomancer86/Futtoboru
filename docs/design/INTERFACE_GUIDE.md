@@ -4,7 +4,7 @@ How Futtoboru screens look and behave, for anyone adding or changing a screen. T
 from the screenshot tour (section 8). The audit behind this guide is `docs/design/UI_AUDIT.md`.
 
 ## 1. Principles
-- **Black background, one bitmap font family** (the `tixel` skin, `skin/tixel.json`). No FreeType (P1-4).
+- **Themes (U-20).** The front end and the game are drawn by `ui/shell/ShellSkin` from `ui/themes/<id>.json` (Pavilion default, Broadsheet light, Ledger, Classic = the old tixel look). Screens build plain VisUI widgets; the game screen runs `ShellSkin.dressGame` on its stage every frame (U-20h): UiTheme font roles map to the theme fonts (Cinzel display/title/heading, Inter the rest), `UiTheme.color` tokens come in the theme's shade (`ui/shell/ThemeTokens`, 4.5:1 on the panel), data tables get a dim header, row bands, a hover row and numbers on the right.
 - **Tokens only.** Colours, pads, sizes, font roles and styles come from `ui/theme.json` through `UiTheme`
   (`UiTheme.color("state.positive")`, `space("sm")`, `size("col.club")`). `UiThemeTest` fails on new literals.
 - **Words come from the language files** (`mods/language/BaseBundle_*.properties`, all 4 bundles; `LanguageBundleKeysTest`).
@@ -24,7 +24,7 @@ The in-game screen (`MainGameScreen`) has three parts:
 
 | Part | What is in it |
 |---|---|
-| Top bar (`MainGameMenuTable`) | Back (left, only when there is somewhere to go back to) · Options box · date and time · the one action button (Continue / Match Preview / Match Result / "Inbox: Make the Draw") with the busy bar under it |
+| Top bar (`MainGameMenuTable`) | Back (left, only when there is somewhere to go back to) · Options box · date and time · the one action button (Continue / Match Preview / Match Result / "Make the draw", which turns back into Continue once the draw is shown) with the busy bar under it |
 | Left menu (`MainMenuManager`, `MenuEntries`) | One toggle button per entry, grouped by separators; the entry of the screen shown is highlighted (orange), drill-downs keep their entry highlighted |
 | Content | One `*ScreenTable` at a time. It starts at the **top**, and when it has no scroll pane of its own `MainMenuManager.fitContent` puts it in a vertical scroll pane. Content that is too wide scrolls sideways (`UiScale.newWideOverflowScrollPane`) |
 

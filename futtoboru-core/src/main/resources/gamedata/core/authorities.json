@@ -1,0 +1,668 @@
+[
+  {
+    "id": "ifab",
+    "name": "International Football Association Board",
+    "shortName": "IFAB",
+    "country": "england",
+    "level": 1,
+    "founded": "1886-06-02T19:30:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+    ]
+  },
+  {
+    "id": "football-association",
+    "name": "The Football Association",
+    "shortName": "FA",
+    "country": "england",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1863-10-26T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Football_Association"
+    ]
+  },
+  {
+    "id": "football-league",
+    "name": "The Football League",
+    "shortName": "FL",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1888-04-17T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League"
+    ]
+  },
+  {
+    "id": "scottish-fa",
+    "name": "Scottish Football Association",
+    "shortName": "SFA",
+    "country": "scotland",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1873-03-13T00:00:00",
+    "amateurUntil": "1893-05-01T00:00:00",
+    "amateurStartOnly": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_Association",
+      "https://en.wikipedia.org/wiki/Scotch_Professors"
+    ],
+    "notes": "SCOT-PLAY-1: amateur until the SFA allowed professionals in May 1893 (the month recruitment/rules.json sfa-professional-ban ends; the vote was at the May 1893 annual meeting, exact day not read). Applied in a career that starts in Scotland (amateurStartOnly, DatabaseLoader.startPlays) and, SCOT-PLAY-2, in a career the Scots enter later (DatabaseLoader.entersLater: an 1888-89 or 1889-90 start, from 30 April 1890); a later English start that has the Scots in its world from day one keeps their old rules (placeholder scope)."
+  },
+  {
+    "id": "fa-wales",
+    "name": "Football Association of Wales",
+    "shortName": "FAW",
+    "country": "wales",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1876-02-02T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Wales"
+    ]
+  },
+  {
+    "id": "irish-fa",
+    "name": "Irish Football Association",
+    "shortName": "IFA",
+    "country": "ireland",
+    "parent": "ifab",
+    "level": 2,
+    "founded": "1880-11-18T00:00:00",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Irish_Football_Association"
+    ]
+  },
+  {
+    "id": "football-alliance",
+    "name": "Football Alliance",
+    "shortName": "Alliance",
+    "country": "england",
+    "level": 3,
+    "founded": "1889-01-01T00:00:00",
+    "dissolved": "1892-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+      "docs/data/staging/era/events.json#press-1889-football-alliance-formed"
+    ],
+    "notes": "Founded: only \"1889\" is printed, the first day of that period is stored. Founding day not printed; 'founded' 1889-05-01 is the staged placeholder (certainty season), 'dissolved' likewise (1892 merger into League Second Division, 23 March 1892 resolution staged). Bootle and others failed election to the League in 1890. Stoke joined Alliance for 1890-91. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "scottish-football-league",
+    "name": "Scottish Football League",
+    "shortName": "SFL",
+    "country": "scotland",
+    "parent": "scottish-fa",
+    "parentFrom": "1890-04-30T00:00:00",
+    "level": 3,
+    "founded": "1890-04-30T00:00:00",
+    "amateurUntil": "1893-05-01T00:00:00",
+    "amateurStartOnly": true,
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scottish_Football_League",
+      "docs/data/staging/era/events.json#press-1890-scottish-league-formed"
+    ],
+    "notes": "Name 'Scottish Football League' printed; president and management committee not on page read. Renton expelled after five games and reinstated via Court of Session. Six founder members left before 1900."
+  },
+  {
+    "id": "southern-league",
+    "name": "Southern Football League",
+    "shortName": "SL",
+    "country": "england",
+    "level": 3,
+    "founded": "1894-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Southern_Football_League",
+      "docs/data/staging/era/events.json#press-1894-southern-league-founded"
+    ],
+    "notes": "Founded: only \"1894\" is printed, the first day of that period is stored. Founding day/month and meeting not printed (founded date is a placeholder, year only). Relation to the FA not stated. An earlier Woolwich Arsenal attempt failed against the London FA. Southern Alliance 1892 was a separate amateur league that folded. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month). 1900-1914 (R-761): Reuses R-730 id southern-league; this row carries the 1900-1914 changes only (founded repeats R-730's league; check against it on fold). Players' movement restrictions of the Football League 1893-1901 pushed players to the Southern League; ended 1910 by a reciprocal agreement between the two leagues. 1899-1900 'reverted to the old format' after the South-West section resigned. FA sanction not printed for the period. Stalybridge Celtic and Stoke joined 'before the First World War' (no date). Only first 100k chars of 212k read."
+  },
+  {
+    "id": "midland-league",
+    "name": "Midland Football League",
+    "shortName": "ML",
+    "country": "england",
+    "level": 3,
+    "founded": "1889-01-01T00:00:00",
+    "dissolved": "1982-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Midland_Football_League_(1889)"
+    ],
+    "notes": "Founded: only \"1889\" is printed, the first day of that period is stored. Founded 'in 1889'; dissolved 1982 merging into Northern Counties East League (day/month not printed; dates are year placeholders). Closed once in 1960 and re-formed 1961 as Midland Counties League. Derby County first league club to place a reserve side, 1894-95. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "northern-league",
+    "name": "Northern League",
+    "shortName": "NL",
+    "country": "england",
+    "level": 3,
+    "founded": "1889-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_League_(football)"
+    ],
+    "notes": "Founded: only \"1889\" is printed, the first day of that period is stored. Article titled Northern Football League. Amateur-only from 1906 (professional section split 1905). Founding day, founders and any link with the 1888 Northern Football Association not on page read. Date is a year placeholder. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "lancashire-fa",
+    "name": "Lancashire Football Association",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1878-09-28T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lancashire_Football_Association"
+    ],
+    "notes": "Formed 28 September 1878 at The Volunteer Inn, Bromley Cross. Date of affiliation to the FA not printed. Founders not listed. Also called Lancashire County FA."
+  },
+  {
+    "id": "birmingham-county-fa",
+    "name": "Birmingham County Football Association",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1875-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_County_Football_Association"
+    ],
+    "notes": "Founded: only \"1875\" is printed, the first day of that period is stored. Originally named 'Birmingham District and Counties Football Association' (rename date not printed). Formed 1875 after a request from 10 local teams (day not printed; date is a year placeholder). First president Charles Crump, first secretary John Campbell Orr. Brief says 'Birmingham & District/Staffordshire': Staffordshire is a separate row. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "staffordshire-fa",
+    "name": "Staffordshire Football Association",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1877-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Staffordshire_County_Football_Association"
+    ],
+    "notes": "Founded: only \"1877\" is printed, the first day of that period is stored. Infobox year 1877 only; page is a stub with no history. Senior Cup not mentioned. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "sheffield-and-hallamshire-fa",
+    "name": "Sheffield and Hallamshire County Football Association",
+    "country": "england",
+    "parent": "football-association",
+    "parentFrom": "1871-01-01T00:00:00",
+    "level": 3,
+    "founded": "1867-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sheffield_and_Hallamshire_County_Football_Association"
+    ],
+    "notes": "Founded: only \"1867\" is printed, the first day of that period is stored. Names: Sheffield Football Association (1867; Harry Chambers of Sheffield FC first president), rival 'Sheffield New' 1877 became the Hallamshire FA, the two merged at end of 1886-87 as Sheffield and Hallamshire. Exact dates of renaming not printed. FA affiliation 1871 (infobox). Founded date year placeholder (end of January 1867 per text). PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "northumberland-fa",
+    "name": "Northumberland Football Association",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1883-05-11T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Football_Association"
+    ],
+    "notes": "Joint Durham and Northumberland FA existed from 1879. 1888 'country clubs' formed the rival Northern Football Association, based in Morpeth, short-lived after the FA refused to recognise it. Aleck Peters first secretary; Lord Bishop of Newcastle first president."
+  },
+  {
+    "id": "durham-fa",
+    "name": "Durham County Football Association",
+    "country": "england",
+    "parent": "football-association",
+    "level": 3,
+    "founded": "1883-05-25T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Durham_County_Football_Association"
+    ],
+    "notes": "Wikipedia gives both 25 March 1883 (lead) and 25 May 1883 (history): conflict, 25 May stored with low confidence. Split from the joint 1879 body because of travel problems."
+  },
+  {
+    "id": "glasgow-fa",
+    "name": "Glasgow Football Association",
+    "country": "scotland",
+    "parent": "scottish-fa",
+    "parentFrom": "1883-03-06T00:00:00",
+    "level": 3,
+    "founded": "1883-03-06T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glasgow_Football_Association"
+    ],
+    "notes": "Formed to compete with the older Edinburgh Association (1877). Seventh founder not named. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "east-of-scotland-fa",
+    "name": "East of Scotland Football Association",
+    "country": "scotland",
+    "parent": "scottish-fa",
+    "level": 3,
+    "founded": "1877-01-01T00:00:00",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/data/staging/proposed/bodies_R-730.json"
+    ],
+    "notes": "Founded date unknown: 1877-01-01 is a placeholder (Edinburgh FA 1877). NOT RESEARCHED: Wikipedia pages tried (East_of_Scotland_Football_Association, Edinburgh_Football_Association) returned 404. Glasgow FA page mentions an 'Edinburgh Association (1877)': not matched to this body, no fact stored. Name, founding and affiliation all null."
+  },
+  {
+    "id": "northern-fa",
+    "name": "Northern Football Association",
+    "country": "england",
+    "level": 3,
+    "founded": "1888-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Football_Association"
+    ],
+    "notes": "Founded: only \"1888\" is printed, the first day of that period is stored. Rival body formed 1888 by Northumberland 'country clubs', based in Morpeth, 'short-lived' after the FA in London refused to recognise it. No dates beyond 1888, no source beyond one sentence; extra row because it is a governing-body conflict with the FA. PM 2026-12-04: year-only dates cut back to the printed year (no invented day/month)."
+  },
+  {
+    "id": "fifa",
+    "name": "Federation Internationale de Football Association",
+    "shortName": "FIFA",
+    "country": "france",
+    "level": 1,
+    "founded": "1904-05-21T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA",
+      "https://en.wikipedia.org/wiki/History_of_FIFA"
+    ],
+    "notes": "Presidents: Robert Guerin 1904-1906 (infobox start 23 May 1904), Daniel Burley Woolfall 1906-1918. First Congress officers: Victor E. Schneider and Carl Anton Wilhelm Hirschmann vice-presidents, Louis Muhlinghaus secretary and treasurer. Scotland, Wales, Ireland joining dates not printed: null. UIAFA (1909, USFSA + AFA + Bohemian CSF) was a short-lived rival, no dates beyond 1909 printed. Not in core authorities.json: new id."
+  },
+  {
+    "id": "dfb",
+    "name": "Deutscher Fussball-Bund",
+    "shortName": "DFB",
+    "country": "germany",
+    "parent": "fifa",
+    "parentFrom": "1904-05-21T00:00:00",
+    "level": 2,
+    "founded": "1900-01-28T00:00:00",
+    "dissolved": "1940-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/German_Football_Association"
+    ],
+    "notes": "Founded in Leipzig by representatives of 86 clubs, vote 62:22. 'Formally dissolved in 1940'; re-founded in Stuttgart 21 January 1950 (outside range). No dated name change printed. Professionalism stance 1900-1914 not printed: null."
+  },
+  {
+    "id": "austrian-football-association",
+    "name": "Oesterreichischer Fussball-Bund (Austrian Football Association)",
+    "shortName": "OFB",
+    "country": "austria",
+    "parent": "fifa",
+    "parentFrom": "1905-01-01T00:00:00",
+    "level": 2,
+    "founded": "1904-03-18T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Austrian_Football_Association"
+    ],
+    "notes": "Infobox founding 18 March 1904, Vienna HQ; body text prints only 'established in 1904'. The page lists an 'Austrian Football Union in 1904' among former Austria-Hungary associations without detail and prints no name change, so no link to an Oesterreichischer Fussball-Verband is recorded. In 1913 it 'supervised the Galicja national team'. Powers 1904-1914 not printed: empty list."
+  },
+  {
+    "id": "hungarian-football-federation",
+    "name": "Magyar Labdarugo Szovetseg (MLSZ)",
+    "shortName": "MLSZ",
+    "country": "hungary",
+    "parent": "fifa",
+    "parentFrom": "1907-01-01T00:00:00",
+    "level": 2,
+    "founded": "1901-01-19T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hungarian_Football_Federation"
+    ],
+    "notes": "Founding place not printed (HQ Budapest). Presidents: Geza Jasz 1901-1902, Viktor Rakosi 1902, Kajetan Banovits 1903-1906, Bela Karpati 1907-1909, Gyorgy Szacellary 1909-1916. No dated name changes or 1901-1914 powers printed."
+  },
+  {
+    "id": "belgian-football-association",
+    "name": "Royal Belgian Football Association (URBSFA / KBVB)",
+    "shortName": "URBSFA",
+    "country": "belgium",
+    "parent": "fifa",
+    "parentFrom": "1904-05-21T00:00:00",
+    "level": 2,
+    "founded": "1895-09-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Belgian_Football_Association"
+    ],
+    "notes": "Founding place not printed. Names printed without years: Koninklijke Belgische Voetbalbond, Union royale belge des societes de football association, Koeniglicher Belgischer Fussballverband. Louis Muhlinghaus (Belgium) was FIFA's first secretary and treasurer. Powers 1895-1914 not printed."
+  },
+  {
+    "id": "knvb",
+    "name": "Koninklijke Nederlandse Voetbalbond (KNVB)",
+    "shortName": "KNVB",
+    "country": "netherlands",
+    "parent": "fifa",
+    "parentFrom": "1904-05-21T00:00:00",
+    "level": 2,
+    "founded": "1889-12-08T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Dutch_Football_Association"
+    ],
+    "notes": "Page says a 'Nederlandse Voetbal en Athletiek Bond' was founded in 1889, several clubs left and formed the KNVB, 'later renamed to its present name': intermediate title and year not printed, so the 8 Dec 1889 date is the infobox founding date of the KNVB and no name history is stored. Founding place not printed. In 1909 it 'strongly opposed professional football... will protest against it by all means necessary' (eligibility stance, no formal power printed). C. A. W. Hirschmann (Netherlands) was a FIFA vice-president 1904."
+  },
+  {
+    "id": "figc",
+    "name": "Federazione Italiana del Football / Federazione Italiana Giuoco Calcio",
+    "shortName": "FIGC",
+    "country": "italy",
+    "parent": "fifa",
+    "parentFrom": "1905-01-01T00:00:00",
+    "level": 2,
+    "founded": "1898-03-26T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Italian_Football_Federation"
+    ],
+    "notes": "Established in Turin as the Federazione Italiana del Football (FIF); first official president Mario Vicary, elected 26 March 1898. The name Federazione Italiana Giuoco del Calcio (FIGC) was chosen at the 1909 board elections in Milan; the year it was formally approved is not printed. Powers 1898-1914 not printed. Only 1 page chunk of 109k chars read after 100000: tail unread."
+  },
+  {
+    "id": "usfsa",
+    "name": "Union des Societes Francaises de Sports Athletiques (USFSA)",
+    "shortName": "USFSA",
+    "country": "france",
+    "parent": "fifa",
+    "parentFrom": "1904-05-21T00:00:00",
+    "parentUntil": "1907-01-01T00:00:00",
+    "level": 2,
+    "founded": "1890-11-01T00:00:00",
+    "dissolved": "1919-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Union_des_Soci%C3%A9t%C3%A9s_Fran%C3%A7aises_de_Sports_Athl%C3%A9tiques"
+    ],
+    "notes": "Founded: only \"1890-11\" is printed, the first day of that period is stored. Founded November 1890 by merger of the Union des Societes Francaises de Course a Pied (29 Dec 1885) and the Comite pour la Propagation des Exercices Physiques (1 Jun 1888). Multi-sport body (football and rugby union). Closure printed only as 1919 (infobox), exact date not printed: dissolved stays a year. Rivals: FGSPF 1905, FCAF 1906. UIAFA founded 1909 with the AFA and Bohemian CSF."
+  },
+  {
+    "id": "cfi",
+    "name": "Comite Francais Interfederal (CFI)",
+    "shortName": "CFI",
+    "country": "france",
+    "parent": "fifa",
+    "parentFrom": "1907-01-01T00:00:00",
+    "level": 2,
+    "founded": "1907-01-01T00:00:00",
+    "dissolved": "1919-04-07T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Comit%C3%A9_Fran%C3%A7ais_Interf%C3%A9d%C3%A9ral",
+      "https://en.wikipedia.org/wiki/French_Football_Federation"
+    ],
+    "notes": "Founded: only \"1907\" is printed, the first day of that period is stored. Founding printed as 23 March 1907 in the body text and 27 March 1907 in the infobox (conflict, so only the year is stored). 'Officially renamed the French Football Federation' on 7 April 1919 (dissolved here = renamed; see fff). FIFA recognition date not printed beyond 1907 (FFF page) / 1908 (CFI page). 1912 decision to 'focus exclusively on association football'."
+  },
+  {
+    "id": "fff",
+    "name": "Federation Francaise de Football (FFFA/FFF)",
+    "shortName": "FFF",
+    "country": "france",
+    "parent": "fifa",
+    "parentFrom": "1919-01-01T00:00:00",
+    "level": 2,
+    "founded": "1919-04-07T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/French_Football_Federation"
+    ],
+    "notes": "Formed 7 April 1919 when the CFI transformed into the FFFA; Jules Rimet first president, Henri Delaunay general secretary (CFI page). Outside the 1900-1914 window but staged seasons end 1913-14, kept as the CFI successor. FFF page infobox lists FIFA affiliations 1904 (USFSA), 1907 (CFI), 1919."
+  },
+  {
+    "id": "amateur-football-association",
+    "name": "Amateur Football Association (from 1934 Amateur Football Alliance)",
+    "shortName": "AFA",
+    "country": "england",
+    "parent": "football-association",
+    "parentFrom": "1914-01-01T00:00:00",
+    "level": 3,
+    "founded": "1907-07-07T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Amateur_Football_Association"
+    ],
+    "notes": "Formed May 1906 in London as the Amateur Football Defence Council, renamed Amateur Football Defence Federation September 1906, reconstituted as the AFA on 7 July 1907 (founded stores the 1907 date; the 1906 start is in this note). Renamed Alliance April 1934. Tried to join FIFA, not admitted; co-founded the UIAFA in March 1909. 'A county football association in England' (not geographical). Parent from 1914 is the FA; whether it was a member before 1907 is not printed."
+  },
+  {
+    "id": "argentine-association-football-league-1891",
+    "name": "Argentine Association Football League (1891)",
+    "shortName": "AAFL 1891",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1891-01-01T00:00:00",
+    "dissolved": "1892-01-01T00:00:00",
+    "amateurUntil": "1892-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1891.html"
+    ],
+    "notes": "ARG-PLAY-3 (D71 Q4). Founded: only \"1891\" is printed, the first day of that period is stored. The first league of Argentina ran the 1891 championship only and lapsed after it (dissolved stores the year after); a different body from the 1893 league of the same name. Amateur for its whole life (amateurUntil = its end)."
+  },
+  {
+    "id": "argentine-association-football-league",
+    "name": "Argentine Association Football League",
+    "shortName": "AAFL",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1893-02-21T00:00:00",
+    "amateurUntil": "1931-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names dated on the era body `aafl`, W65-04). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
+  },
+  {
+    "id": "federacion-argentina-de-football",
+    "name": "Federación Argentina de Football",
+    "shortName": "FAF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1912-06-14T00:00:00",
+    "dissolved": "1915-02-22T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Buenos_Aires"
+    ],
+    "ran": [
+      "FAF Copa Campeonato (Primera División), 1912-1914"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31), dates from RES-GOVBODY-PTS (es/en Wikipedia, two reads per date; docs/data/staging/incoming/RES-GOVBODY-PTS on origin/research): the split federation of 1912. Founded 14 June 1912 (es AFA table); Gimnasia y Esgrima (BA) and others left the Asociacion Argentina de Football and founded it (staging press-1912-faf-founded-split says July 1912: kept as the conflict), presided by Ricardo Aldao. Ran parallel tournaments with the AAF 1912-1914 (Porteno 1912, Estudiantes (LP) 1913, Porteno 1914) and its own national side. Ended by the merger of 22 February 1915 (es); the en page says only 'until 1914' (kept in this note). Renamed AFAF on 23 December 1914 (es). Not wired to competitions: the data holds no FAF league yet."
+  },
+  {
+    "id": "asociacion-amateurs-de-football",
+    "name": "Asociación Amateurs de Football",
+    "shortName": "AAmF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1919-09-22T00:00:00",
+    "dissolved": "1926-11-28T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football"
+    ],
+    "ran": [
+      "AAmF Copa Campeonato (Primera División), 1919-1926"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31), dates from RES-GOVBODY-PTS (es/en Wikipedia, two reads per date; docs/data/staging/incoming/RES-GOVBODY-PTS on origin/research): the dissident Amateurs of 1919 (Racing, River Plate, Independiente, San Lorenzo ... and Velez Sarsfield), the schism over 'amateurismo marron'. Founded 22 September 1919 per the AFA table; the staged era row press-1919-afa-aamf-split has 31 August 1919 (the annulment of the AAF's 1919 championship): conflict kept here. Ran parallel championships 1919-1926 (Racing 1919, River Plate 1920, Racing 1921, Independiente 1922, San Lorenzo 1923 and 1924, Racing 1925, Independiente 1926). Merged on 28 November 1926 (es table); the AAmF page dates President Alvear's award of the reunification 19 November 1926: conflict kept. The merged body is asociacion-amateurs-argentina-de-football."
+  },
+  {
+    "id": "asociacion-amateurs-argentina-de-football",
+    "name": "Asociación Amateurs Argentina de Football",
+    "shortName": "AAAF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1926-11-28T00:00:00",
+    "dissolved": "1931-05-18T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Argentina_de_Football_(Amateurs_y_Profesionales)"
+    ],
+    "ran": [
+      "Primera Division 1927-1930 (the one first division after the reunification)"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31), dates from RES-GOVBODY-PTS (es/en Wikipedia, two reads per date; docs/data/staging/incoming/RES-GOVBODY-PTS on origin/research): the 1926 merger body (es 'Amateurs' Argentina, en 'Amateur'), forerunner of the AFA: the AAF and the AAmF rejoined under the Amateurs' statute (all 26 Amateurs' clubs stayed in the top tier, staging press-1926-1119-alvear-award-argentine-reunification) and it ran the first division in 1927-1930. Founded 28 November 1926 (en: the 1927 season). Ended by the split of 18 May 1931 when eighteen clubs left for the Liga Argentina de Football (the date conflicts with 10 May and 19 May elsewhere); the clubs that stayed kept an amateur tournament under the AAF line (aafl nameHistory 1931: Amateur y Profesionales). No amateurUntil of its own: the amateur rule stays on argentine-association-football-league (Amateurism reads the country's amateur body from it)."
+  },
+  {
+    "id": "liga-argentina-de-football",
+    "name": "Liga Argentina de Football",
+    "shortName": "LAF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1931-05-19T00:00:00",
+    "dissolved": "1934-11-03T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Argentina_de_Football_(Amateurs_y_Profesionales)"
+    ],
+    "ran": [
+      "Primera Division, the first professional championship, 1931-1934",
+      "a second division in 1934"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31): the professional dissident league: eighteen clubs (Argentinos Juniors, Atlanta, Boca Juniors, Chacarita Juniors, Estudiantes (LP), Ferro Carril Oeste, Gimnasia y Esgrima (LP), Huracán, Independiente, Lanús, Platense, Quilmes, Racing, River Plate, San Lorenzo, Talleres (RdE), Tigre, Vélez Sarsfield) left the official association and founded it on 19 May 1931 (the AAF page gives 10 and 18 May for the meeting and the succession table: dates conflict, 19 May kept). First professional matchday 31 May 1931, Boca Juniors the first champions (to 6 January 1932). Outside FIFA until the merger of 3 November 1934 (era event afa-1934-merger). The era event afa-1931-professional-league is the news of the day. Research RES-GOVBODY-PTS: founded 19 May 1931 (LAF page, read twice); the es AFA page gives 10 and 18 May (conflict kept); 18 teams, first round 31 May 1931; merged into the AFA on 3 November 1934."
+  },
+  {
+    "id": "asociacion-del-football-argentino",
+    "name": "Asociación del Football Argentino",
+    "shortName": "AFA",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1934-11-03T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1934_(Argentina)"
+    ],
+    "ran": [
+      "Primera División from 1935 (professional, one body)"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31): on 3 November 1934 the Liga Argentina de Football merged with the Asociación Argentina de Football (Amateurs y Profesionales) into the Asociación del Football Argentino, from then the only governing body of Argentine football (Ernesto F. Malbec acting president during the unification; first tournament under the name 1935). The 1965 data still carries this body as argentine-association-football-league (era body aafl nameHistory has the same day); competitions keep that id, so this row is the dated name for lookups by day (engine/era/GoverningBodies)."
+  },
+  {
+    "id": "conmebol",
+    "name": "South American Football Confederation",
+    "shortName": "CONMEBOL",
+    "country": "argentina",
+    "parent": "fifa",
+    "parentFrom": "1916-07-09T00:00:00",
+    "level": 1,
+    "founded": "1916-07-09T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "W65-03: founded 9 July 1916 in Buenos Aires by the associations of Argentina, Brazil, Chile and Uruguay (country = founding place). Later members (membership table): Paraguay 1921, Peru 1925, Bolivia 1926, Ecuador 1927, Colombia 1936, Venezuela 1953 (the history section says 1952). The `parent` FIFA link is a placeholder for FIFA's recognition (its date not read): parentFrom = founding. Members: countries.json `memberships`."
+  },
+  {
+    "id": "afc",
+    "name": "Asian Football Confederation",
+    "shortName": "AFC",
+    "country": "philippines",
+    "parent": "fifa",
+    "parentFrom": "1954-05-08T00:00:00",
+    "level": 1,
+    "founded": "1954-05-08T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Asian_Football_Confederation"
+    ],
+    "notes": "W65-03: formed 8 May 1954 at the Asian Games in Manila. Members: countries.json `memberships` (T4 countries later, W65-04)."
+  },
+  {
+    "id": "uefa",
+    "name": "Union of European Football Associations",
+    "shortName": "UEFA",
+    "country": "switzerland",
+    "parent": "fifa",
+    "parentFrom": "1954-06-15T00:00:00",
+    "level": 1,
+    "founded": "1954-06-15T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA"
+    ],
+    "notes": "W65-03: inaugurated 15 June 1954 in Basel after talks between the Italian, French and Belgian associations. Founding members carry UEFA affiliation 15 June 1954 in their association infoboxes (countries.json `memberships`)."
+  },
+  {
+    "id": "caf",
+    "name": "Confederation of African Football",
+    "shortName": "CAF",
+    "country": "sudan",
+    "parent": "fifa",
+    "parentFrom": "1957-02-08T00:00:00",
+    "level": 1,
+    "founded": "1957-02-08T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Confederation_of_African_Football"
+    ],
+    "notes": "W65-03: established 8 February 1957 at the Grand Hotel, Khartoum. Members: countries.json `memberships` (T4, W65-04)."
+  },
+  {
+    "id": "concacaf",
+    "name": "Confederation of North, Central America and Caribbean Association Football",
+    "shortName": "CONCACAF",
+    "country": "mexico",
+    "parent": "fifa",
+    "parentFrom": "1961-09-18T00:00:00",
+    "level": 1,
+    "founded": "1961-09-18T00:00:00",
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/CONCACAF"
+    ],
+    "notes": "W65-03: founded in its current form 18 September 1961 in Mexico City by the merger of the NAFC and the CCCF (the older bodies are not stored)."
+  },
+  {
+    "id": "ofc",
+    "name": "Oceania Football Confederation",
+    "shortName": "OFC",
+    "country": "new-zealand",
+    "parent": "fifa",
+    "parentFrom": "1966-01-01T00:00:00",
+    "level": 1,
+    "founded": "1966-01-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oceania_Football_Confederation"
+    ],
+    "notes": "W65-03. Founded: only \"1966\" is printed, the first day of that period is stored (talks in Tokyo 1964, approved by the FIFA congress in 1966). Founding place not printed: country = its seat, Auckland. Opens mid-career in a 1965-66 start."
+  },
+  {
+    "id": "fai",
+    "name": "Football Association of Ireland",
+    "shortName": "FAI",
+    "country": "republic-of-ireland",
+    "parent": "uefa",
+    "parentFrom": "1954-06-15T00:00:00",
+    "level": 2,
+    "founded": "1921-09-02T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Association_of_Ireland",
+      "https://en.wikipedia.org/wiki/UEFA",
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): founded in Dublin on 2 September 1921 by the Leinster FA (the FAI page prints the day; the team page the year only). Admitted to FIFA in 1923 as the Football Association of the Irish Free State (two pages; day not printed); the FAI name again from 1936 (year only, day a placeholder; dated names on the era body `fai`). UEFA affiliation 15 June 1954 = UEFA's inauguration day (infobox; the UEFA page does not name Ireland a founder, so 'founding member' is unconfirmed): the parent link. The FIFA membership is on the country (countries.json). Seat: only the present National Sports Campus, Abbotstown, Dublin is printed (the historic seat is NOT FOUND): none stored. The FAI name for 1921-23 is not printed (the FAIFS name is tied to the 1923 FIFA admission): no 1921 FAIFS start is invented."
+  }
+]

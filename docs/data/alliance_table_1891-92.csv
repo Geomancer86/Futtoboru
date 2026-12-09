@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1891-92,1,nottingham-forest,22,14,5,3,59,22,33,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,2,newton-heath,22,12,7,3,69,33,31,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,3,small-heath,22,12,5,5,53,36,29,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,4,sheffield-wednesday,22,12,4,6,65,35,28,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,5,burton-swifts,22,12,2,8,54,52,26,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,6,crewe-alexandra,22,7,4,11,44,49,18,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,7,ardwick,22,6,6,10,39,51,18,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,8,bootle,22,8,2,12,42,64,18,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,9,lincoln-city,22,6,5,11,37,65,17,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,10,grimsby-town,22,6,6,10,40,39,16,points 16 vs 2W+D 18,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,11,walsall,22,6,3,13,33,59,15,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html
+1891-92,12,birmingham-st-georges,22,5,3,14,34,64,11,points 11 vs 2W+D 13,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance;https://rsssf.org/tablese/engfootalliancehist.html

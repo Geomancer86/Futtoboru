@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1935-09-15,cerro-porteno,nacional-asuncion,,,,"SRC:https://www.rsssf.org/tablesp/parahist.html;void: printed 1-0 for Cerro Porteno, 'abandoned in 65'; Nacional walked off after being refused a penalty' (round '1?', date [Sep 15] has no year in RSSSF, taken from its section); the page prints no award, no credited side decided here (the table gives Cerro 8 wins in 9)"
+1935-11-17,sol-de-america-asuncion,cerro-porteno,4,3,,"SRC:https://www.rsssf.org/tablesp/parahist.html;round 3, date [Nov 17] (no year in RSSSF, taken from its section); 'Cerro had led 3-0'"
+1935-12-08,olimpia-asuncion,cerro-porteno,1,3,,"SRC:https://www.rsssf.org/tablesp/parahist.html;final round, date [Dec 8] (no year in RSSSF, taken from its section)"

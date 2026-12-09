@@ -1,0 +1,38 @@
+{
+  "rows": [],
+  "anchors": [
+    {
+      "country": "Argentina",
+      "season": "1965-66",
+      "fact": "Boca Juniors Ciudad Deportiva: proceeds of titulos propatrimoniales issued Feb 1965 to Nov 1966",
+      "value": "2.500 millones",
+      "unit": "pesos",
+      "year": "1965-1966",
+      "source": "https://bocajuniors2016.wordpress.com/la-ex-ciudad-deportiva-de-boca-juniors/",
+      "confidence": "unverified",
+      "note": "Printed: 'los Titulos Propatrimoniales lanzados para financiar las obras suministran a Boca 2.500 millones de pesos'. Fan blog, not official; no per-titulo price printed."
+    },
+    {
+      "country": "Argentina",
+      "season": "1967",
+      "fact": "Boca Juniors projected socios by late 1967",
+      "value": "200.000",
+      "unit": "socios",
+      "year": "1967",
+      "source": "https://bocajuniors2016.wordpress.com/la-ex-ciudad-deportiva-de-boca-juniors/",
+      "confidence": "unverified",
+      "note": "Printed as a projection ('el club con mayor numero de socios -200.000- de todo el mundo'), not a count; each titulo represented the cuota de ingreso, no amount printed. Fan blog."
+    },
+    {
+      "country": "Argentina",
+      "season": "1967",
+      "fact": "Boca Juniors projected capitalisation after Ciudad Deportiva works",
+      "value": "13.000 millones",
+      "unit": "pesos",
+      "year": "1967",
+      "source": "https://bocajuniors2016.wordpress.com/la-ex-ciudad-deportiva-de-boca-juniors/",
+      "confidence": "unverified",
+      "note": "Printed: works 'capitalizaran a Boca en 13.000 millones de pesos'. Projection. Fan blog."
+    }
+  ]
+}

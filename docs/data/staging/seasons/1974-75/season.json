@@ -1,0 +1,45 @@
+{
+  "id": "1974-75",
+  "name": "1974-75 Season",
+  "description": "Staged pack for the 1974-75 season: the Mexico Primera Division (reference; start state stays 1888-89).",
+  "start": "1974-07-10T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex75.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1974-75",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1974-75 Primera Division",
+      "participants": [
+        "club-leon",
+        "deportivo-toluca",
+        "cruz-azul",
+        "necaxa-mexico-city",
+        "club-america-mexico-city",
+        "union-de-curtidores",
+        "monterrey-mexico-1956",
+        "leones-negros-udeg",
+        "atlas-guadalajara",
+        "puebla-fc",
+        "cd-guadalajara",
+        "cd-oro-guadalajara",
+        "tigres-uanl",
+        "pumas-unam",
+        "cd-veracruz",
+        "club-atletico-zacatepec",
+        "atletico-potosino-mexico",
+        "atlante-mexico-city",
+        "cd-laguna-torreon",
+        "ciudad-madero-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex75.html"
+      ],
+      "notes": "R-916: Primera Division 1974-75: 20 clubs, 38 rounds (380 matches, 381 rows: one suspended match is a scoreless row plus its continuation row), 2-1-0 points. Rounds 1 to 19 each club once, then 'before the start of the Round 20 the teams were divided in two groups according to their position in the table (even or odd)' for the final tables (Odds and Evens, ten clubs each); rounds 20 to 38 are played against all clubs again as printed. The staged table is the two printed group tables as one table, ordered by points, goal difference, goals for (no overall table printed). Match dates are blank (month and day printed, year not). Rescheduled matches (round 1 Atlante v Jalisco and Cruz Azul v Ciudad Madero, round 4 Atletico Espanol v Atlas, round 18 Veracruz v Laguna, round 20 U. de G. v America) are staged once, as the rescheduled match; round 9 Veracruz v Cruz Azul suspended at 66 and continued [Sep 25]. Liguilla (Toluca, Leon, Union de Curtidores, Cruz Azul; 6 rounds) in the playoff file: Toluca champions. Ciudad Madero relegated (printed dissolved), Tecos U.A. de G. promoted. Atletico Espanol = necaxa-mexico-city; U. de N.L. = tigres-uanl; U. de G. = leones-negros-udeg; Atletico Potosino is a new club (atletico-potosino-mexico, not merged with San Luis on the name). Copa Mexico tables not staged. All 20 computed rows equal the printed rows."
+    }
+  ]
+}

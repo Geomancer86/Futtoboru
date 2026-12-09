@@ -23,7 +23,7 @@ public class Budget implements Serializable {
     private BigDecimal expectedWages = BigDecimal.ZERO;
     private BigDecimal expectedGround = BigDecimal.ZERO;
     private BigDecimal expectedOther = BigDecimal.ZERO;
-    /** How much the bank lets the club overdraw before its patrons must step in */
+    /** How much the bank lets the club overdraw before its guarantors are called (FIN-OD: ground and guarantors) */
     private BigDecimal facilityLimit = BigDecimal.ZERO;
 
     // the period in weeks
@@ -47,6 +47,10 @@ public class Budget implements Serializable {
     private boolean committeeConcern;
     private boolean spendWarned;
     private boolean gatesWarned;
+    /** FIX-DEBT: the season's call on the guarantors was made (once a season, from the retained list's day) */
+    private boolean guarantorsCalled;
+    /** FIN-OD: the bank wrote that the overdraft limit is near (once until the club is out of debt; optional) */
+    private boolean nearWarned;
 
     public boolean isPlanned() {
         return season != null;
@@ -251,5 +255,21 @@ public class Budget implements Serializable {
 
     public void setGatesWarned(boolean gatesWarned) {
         this.gatesWarned = gatesWarned;
+    }
+
+    public boolean isGuarantorsCalled() {
+        return guarantorsCalled;
+    }
+
+    public void setGuarantorsCalled(boolean guarantorsCalled) {
+        this.guarantorsCalled = guarantorsCalled;
+    }
+
+    public boolean isNearWarned() {
+        return nearWarned;
+    }
+
+    public void setNearWarned(boolean nearWarned) {
+        this.nearWarned = nearWarned;
     }
 }

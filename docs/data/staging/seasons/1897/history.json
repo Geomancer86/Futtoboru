@@ -1,0 +1,55 @@
+[
+  {
+    "id": "history-league-table-1897",
+    "kind": "other",
+    "date": "1897",
+    "clubs": [
+      "lomas-athletic",
+      "lanus-athletic-club",
+      "belgrano-athletic-club",
+      "flores-athletic",
+      "palermo-athletic-club",
+      "banfield-athletic-club"
+    ],
+    "summary": "Final 1897 table as printed by RSSSF (position, club, played-won-drawn-lost, goals, points): 1 lomas-athletic 12-9-2-1 55:9 20; 2 lanus-athletic-club 12-10-0-2 39:8 20; 3 belgrano-athletic-club 12-9-1-2 47:15 19; 4 flores-athletic 12-6-1-5 44:22 13; 5 palermo-athletic-club 12-4-0-8 11:50 8; 6 Belgrano \"B\" 12-1-1-10 10:56 3; 7 banfield-athletic-club 12-0-1-11 6:52 1. Champions: Lomas Athletic, after a playoff with Lanus Athletic (en Wikipedia: its 4th title in five seasons). en Wikipedia top scorer William Stirling (Lomas), 20 goals.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "en Wikipedia prints the same figures. The Belgrano \"B\" row is the second Belgrano Athletic team, not a separate club record. Reference only (D17)."
+  },
+  {
+    "id": "history-1897-championship-playoff",
+    "kind": "other",
+    "date": "1897-09-19",
+    "clubs": [
+      "lomas-athletic",
+      "lanus-athletic-club"
+    ],
+    "summary": "Lomas Athletic and Lanus Athletic finished level on 20 points and met in a three-match playoff: 8 September 1-1 (after extra time), 12 September 0-0 (after extra time), 19 September Lomas 1-0, deciding the championship (RSSSF, en Wikipedia).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Dates as printed by both sources; the third match is listed on RSSSF with the venue Stirling. Reference only (D17)."
+  },
+  {
+    "id": "history-1897-new-members",
+    "kind": "other",
+    "date": "1897",
+    "clubs": [
+      "lanus-athletic-club",
+      "banfield-athletic-club",
+      "palermo-athletic-club",
+      "lomas-athletic"
+    ],
+    "summary": "en Wikipedia: Lanus Athletic, Banfield and Palermo Athletic made their top-flight debuts in 1897, and Belgrano Athletic entered a second (\"B\") team. It also says Lomas Academy had been dissolved a year earlier and its players returned to the parent club Lomas Athletic.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Year only; RSSSF prints no new-member note for 1897. Reference only (D17)."
+  }
+]

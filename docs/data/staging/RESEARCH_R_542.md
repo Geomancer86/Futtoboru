@@ -1,0 +1,249 @@
+# R-542: PACK C, squads 1908-09 and 1909-10
+
+Branch ws/R-R-542, 2026-12-04. Participants: the 40 League clubs of each staged season.json (first two editions).
+
+## Sources (fetch tool, free)
+- lfchistory.net/games/4360-4397 (1908-09) and 4398-4435 (1909-10): Liverpool league games; opposition XI of the First Division clubs (label order of teams ignored: XI taken by its players). Liverpool's own men not re-added (27 and 21 already staged).
+- bounder.friardale.co.uk Results/1908.htm and Results/1909.htm: both XIs of every Chelsea match incl. FA Cup ties v Hull City (Jan 1909, Jan 1910), Blackburn (1909), Tottenham (Feb 1910); Chelsea's own men go to chelsea.
+- Wikidata SPARQL full p:P54/ps:P54 statements with P580+P582 years (start <= first year, end >= second year of the season; single-year, open-ended spans, two-birth items such as Alf Walker, Herbert Lyon, Tom Kelly, James Williams, Lot Jones, John Tait Robertson, and the 1801 birth for Harry Swift left out) for 23 Second Division/other clubs; Wikidata items cited per new man (ike-whelpton-1887 only has the query URL).
+- Wikipedia season pages: 1908-09 and 1909-10 Blackpool (squad lists). 404: Hull City 1908-09/1909-10, Bolton 1908-09. A Wikipedia search shows no season pages for the other short Second Division clubs.
+
+## Rules applied
+Method of R-539: nickname-only forenames (Jock, Ginger, Kilty, English, Tiny, Tosh, Tosher, Jackery) and names with an initial left out; a man is reused only when an exact-name staged man is at that club (any season) and his staged birth makes him 15-45, or when exactly one staged man of that name exists and the Wikidata birth year equals his staged birth year; a short/long form of a surname already staged at the club is listed, not added; within a club-season the longer form wins, the other is listed. Harry Hampton at Bradford City 1909-10 (printed by friardale, but he is Aston Villa's man that day) left out. New men carry the 1865 placeholder birth (Wikidata men their printed birth), England default, unverified; ids are first-last-year, club-suffixed when the plain id is taken.
+
+## Sourced men per club-season, before -> after
+- 1908-09 newcastle-united 0->14; everton 0->14; sunderland 0->15; blackburn-rovers 0->18; sheffield-wednesday 0->17; royal-arsenal 0->16; aston-villa 24->31; bristol-city 11->17; middlesbrough 0->17; preston-north-end 0->18; chelsea 2->22; sheffield-united 0->17; newton-heath 30->33; nottingham-forest 0->14; notts-county 0->14; liverpool 27->27; bury 0->16; bradford-city 0->21; ardwick 28->35; leicester-fosse 0->21; bolton-wanderers 0->6; tottenham-hotspur 21->21; west-bromwich-albion 0->12; hull-city 0->13; derby-county 0->12; oldham-athletic 0->11; wolverhampton-wanderers 0->10; glossop-north-end 0->5; gainsborough-trinity 0->5; fulham 0->15; small-heath 29->30; leeds-city 0->6; grimsby-town 0->12; burnley 0->18; clapton-orient 0->7; bradford-park-avenue 0->12; barnsley 0->7; stockport-county 0->5; chesterfield-town 0->4; blackpool 0->27
+- 1909-10 aston-villa 10->18; liverpool 21->21; blackburn-rovers 0->14; newcastle-united 12->15; newton-heath 11->20; sheffield-united 0->13; bradford-city 0->17; sunderland 0->17; notts-county 0->14; everton 0->19; sheffield-wednesday 0->20; preston-north-end 0->20; bury 0->20; nottingham-forest 0->21; tottenham-hotspur 0->18; bristol-city 0->14; middlesbrough 0->19; royal-arsenal 0->20; chelsea 1->31; bolton-wanderers 0->20; ardwick 27->29; oldham-athletic 0->8; hull-city 0->13; derby-county 0->13; leicester-fosse 0->9; glossop-north-end 0->10; fulham 0->10; wolverhampton-wanderers 0->11; barnsley 11->13; bradford-park-avenue 0->10; west-bromwich-albion 0->10; blackpool 0->10; stockport-county 0->4; burnley 0->18; lincoln-city 0->14; clapton-orient 0->8; leeds-city 0->8; gainsborough-trinity 0->3; grimsby-town 0->8; small-heath 27->27
+
+## Still short (< 11 sourced)
+1908-09: chesterfield-town 4, glossop-north-end 5, gainsborough-trinity 5, stockport-county 5, bolton-wanderers 6, leeds-city 6, clapton-orient 7, barnsley 7, wolverhampton-wanderers 10
+1909-10: gainsborough-trinity 3, stockport-county 4, oldham-athletic 8, clapton-orient 8, leeds-city 8, grimsby-town 8, leicester-fosse 9, glossop-north-end 10, fulham 10, bradford-park-avenue 10, west-bromwich-albion 10, blackpool 10
+No free line-up source reached for these (no Liverpool/Chelsea games against them; Wikidata P54 spans cover few men; Wikipedia season pages absent).
+
+## Next
+1. Player articles / club histories for the short Second Division clubs (Stockport, Gainsborough, Chesterfield, Glossop, Clapton Orient, Barnsley, Bolton 1908-09).
+2. Wikidata births for the 1865 placeholder men of these seasons.
+
+## Forms and pairs listed, not merged
+- 1908-09 ardwick: David Ross ~ staged Davie (davie-ross-1865-2) at this club: not added
+- 1908-09 ardwick: Jimmy Blair ~ staged James (james-blair-1865) at this club: not added
+- 1908-09 ardwick: Tommy Kelso ~ staged Thomas (thomas-kelso-1882) at this club: not added
+- 1908-09 aston-villa: form of same man? printed Bert Hall and Albert Hall (kept the longer, same club-season)
+- 1908-09 aston-villa: Charles Wallace ~ staged Charlie (charlie-wallace-1865) at this club: not added
+- 1908-09 aston-villa: John McKenzie ~ staged Jock (jock-mckenzie-1865-2) at this club: not added
+- 1908-09 aston-villa: Tommy Lyons ~ staged Tom (tom-lyons-1865) at this club: not added
+- 1908-09 barnsley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1908-09 blackburn-rovers: Wattie Aitkenhead ~ staged Walter (walter-aitkenhead-1887) at this club: not added
+- 1908-09 blackpool: Amos Baddeley reused amos-baddeley-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 blackpool: George Beare reused george-beare-1885 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 blackpool: Sam Whittingham reused sam-whittingham-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bolton-wanderers: Samuel Marsh ~ staged Sam (sam-marsh-1865) at this club: not added
+- 1908-09 bolton-wanderers: Tommy Barber reused tommy-barber-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bradford-city: form of same man? printed Wally Smith and Walter Smith (kept the longer, same club-season)
+- 1908-09 bradford-city: Walter Smith ~ staged Wally (wally-smith-1865) at this club: not added
+- 1908-09 bradford-park-avenue: Alec Fraser reused alec-fraser-1883 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bradford-park-avenue: Ambrose Hartwell reused ambrose-hartwell-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bradford-park-avenue: Arthur Dixon reused arthur-dixon-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bradford-park-avenue: Billy Green reused billy-green-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bradford-park-avenue: Jack Manning reused jack-manning-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bradford-park-avenue: Tom Baddeley reused tom-baddeley-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bristol-city: form of same man? printed Archie Annan and Archibald Annan (kept the longer, same club-season)
+- 1908-09 bristol-city: form of same man? printed Joe Cottle and Joseph Cottle (kept the longer, same club-season)
+- 1908-09 bristol-city: form of same man? printed Andy Burton and Andrew Burton (kept the longer, same club-season)
+- 1908-09 bristol-city: form of same man? printed Bob Hardy and Robert Hardy (kept the longer, same club-season)
+- 1908-09 bristol-city: form of same man? printed Pat Hanlin and Patrick Hanlin (kept the longer, same club-season)
+- 1908-09 bristol-city: Andrew Burton ~ staged Andy (andy-burton-1865) at this club: not added
+- 1908-09 bristol-city: Archibald Annan ~ staged Archie (archie-annan-1865-2) at this club: not added
+- 1908-09 bristol-city: Joseph Cottle ~ staged Joe (joe-cottle-1886) at this club: not added
+- 1908-09 bristol-city: Patrick Hanlin ~ staged Pat (pat-hanlin-1865) at this club: not added
+- 1908-09 bristol-city: Robert Hardy ~ staged Bob (bob-hardy-1865) at this club: not added
+- 1908-09 bristol-city: William Wedlock ~ staged Billy (billy-wedlock-1880-bristol-city) at this club: not added
+- 1908-09 burnley: two staged men named Rupert Cawthorne at this club, skipped
+- 1908-09 burnley: Walter Abbott reused walter-abbott-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 bury: Billy Hibbert ~ staged William (billy-hibbert-1884) at this club: not added
+- 1908-09 bury: James Raeside ~ staged Jimmy (jimmy-raeside-1865) at this club: not added
+- 1908-09 chelsea: form of same man? printed Tommy Miller and Thomas Miller (kept the longer, same club-season)
+- 1908-09 chelsea: form of same man? printed Bob McRoberts and Bobby McRoberts (kept the longer, same club-season)
+- 1908-09 chelsea: Bobby McRoberts ~ staged Bob (bob-mcroberts-1865-2) at this club: not added
+- 1908-09 chelsea: Norman Fairgray ~ staged Norrie (norrie-fairgray-1865) at this club: not added
+- 1908-09 chelsea: Thomas Miller ~ staged Tommy (tommy-miller-1865) at this club: not added
+- 1908-09 chelsea: William Bridgeman ~ staged Billy (billy-bridgeman-1865) at this club: not added
+- 1908-09 chesterfield-town: Tommy Broad reused tommy-broad-1887 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 chesterfield-town: Tommy Crawshaw reused tommy-crawshaw-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 clapton-orient: two staged men named Frank Oliver at this club, skipped
+- 1908-09 derby-county: Horace Barnes reused horace-barnes-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 everton: form of same man? printed Bert Freeman and Bertie Freeman (kept the longer, same club-season)
+- 1908-09 fulham: Bert Lipsham reused bert-lipsham-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 fulham: Bob Suart reused bob-suart-1882 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 fulham: Jack Fryer reused jack-fryer-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 fulham: Robert Carter reused robert-carter-1880 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 gainsborough-trinity: Jack Curtis reused jack-curtis-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 gainsborough-trinity: Len Smelt reused len-smelt-1885 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 glossop-north-end: Harold Stapley reused harold-stapley-1883 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 glossop-north-end: Ivan Sharpe reused ivan-sharpe-1889 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 grimsby-town: Bill Bidmead reused bill-bidmead-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 grimsby-town: Crosby Henderson reused crosby-henderson-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 grimsby-town: Tom Coxon reused tom-coxon-1865-2 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 hull-city: two staged men named Joe Smith at this club, skipped
+- 1908-09 leeds-city: Adam Bowman reused adam-bowman-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 leeds-city: Dickie Joynes reused dickie-joynes-notts-county-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 leeds-city: Jack White reused jack-white-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 leicester-fosse: form of same man? printed Bob Mackie and Robert Mackie (kept the longer, same club-season)
+- 1908-09 leicester-fosse: form of same man? printed Billy Goldie and William Goldie (kept the longer, same club-season)
+- 1908-09 leicester-fosse: form of same man? printed Andy Aitken and Andrew Aitken (kept the longer, same club-season)
+- 1908-09 leicester-fosse: two staged men named Billy Leech at this club, skipped
+- 1908-09 leicester-fosse: Robert Mackie ~ staged Bob (bob-mackie-1882) at this club: not added
+- 1908-09 leicester-fosse: Wally Smith ~ staged Walter (walter-smith-1865) at this club: not added
+- 1908-09 leicester-fosse: William Goldie reused william-goldie-1878 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 middlesbrough: form of same man? printed Andy Aitken and Andrew Aitken (kept the longer, same club-season)
+- 1908-09 middlesbrough: form of same man? printed Sam Aitken and Samuel Aitken (kept the longer, same club-season)
+- 1908-09 middlesbrough: form of same man? printed Teddy Verrill and Edward Verrill (kept the longer, same club-season)
+- 1908-09 middlesbrough: William Barker ~ staged Billy (billy-barker-1865) at this club: not added
+- 1908-09 newcastle-united: form of same man? printed Tony Whitson and Anthony Whitson (kept the longer, same club-season)
+- 1908-09 newcastle-united: Anthony Whitson ~ staged Tony (tony-whitson-1865) at this club: not added
+- 1908-09 newcastle-united: Jack Allan ~ staged John (john-allan-1865-2) at this club: not added
+- 1908-09 newcastle-united: Jimmy Stewart ~ staged James (tadger-stewart-1865) at this club: not added
+- 1908-09 newton-heath: Jimmy Turnbull ~ staged James (james-turnbull-1865) at this club: not added
+- 1908-09 newton-heath: John Picken ~ staged Jack (jack-picken-1865) at this club: not added
+- 1908-09 nottingham-forest: form of same man? printed Ted Hughes and Teddy Hughes (kept the longer, same club-season)
+- 1908-09 nottingham-forest: form of same man? printed Bill Hooper and William Hooper (kept the longer, same club-season)
+- 1908-09 nottingham-forest: William Hooper ~ staged Bill (bill-hooper-1865) at this club: not added
+- 1908-09 oldham-athletic: Finlay Speedie reused finlay-speedie-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 oldham-athletic: Howard Matthews reused howard-matthews-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 oldham-athletic: William Cope reused william-cope-1865-2 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 preston-north-end: Charlie Dawson ~ staged Charles (charles-dawson-1865) at this club: not added
+- 1908-09 preston-north-end: Jack Carlin ~ staged John (john-carlin-preston-north-end-1865) at this club: not added
+- 1908-09 preston-north-end: Joe McCall ~ staged Joseph (joe-mccall-1886) at this club: not added
+- 1908-09 sheffield-united: form of same man? printed Bobby Evans and Robert Evans (kept the longer, same club-season)
+- 1908-09 sheffield-wednesday: form of same man? printed Billy Bartlett and William Bartlett (kept the longer, same club-season)
+- 1908-09 sheffield-wednesday: form of same man? printed Andy Wilson and Andrew Wilson (kept the longer, same club-season)
+- 1908-09 stockport-county: Jimmy Settle reused jimmy-settle-1875 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 stockport-county: Peter Proudfoot reused peter-proudfoot-1882 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 sunderland: form of same man? printed Tommy Tait and Thomas Tait (kept the longer, same club-season)
+- 1908-09 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1908-09 sunderland: Jackie Mordue ~ staged John (jackie-mordue-1865) at this club: not added
+- 1908-09 west-bromwich-albion: Charlie Hewitt reused charlie-hewitt-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 west-bromwich-albion: two staged men named Dick Betteley at this club, skipped
+- 1908-09 west-bromwich-albion: Freddie Brown reused freddie-brown-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 west-bromwich-albion: Joe Dorsett reused joe-dorsett-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1908-09 west-bromwich-albion: Ross Fielding reused ross-fielding-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 ardwick: Tommy Kelso ~ staged Thomas (thomas-kelso-1882) at this club: not added
+- 1909-10 aston-villa: form of same man? printed Bert Hall and Albert Hall (kept the longer, same club-season)
+- 1909-10 aston-villa: Charles Wallace ~ staged Charlie (charlie-wallace-1865) at this club: not added
+- 1909-10 aston-villa: Tommy Lyons ~ staged Tom (tom-lyons-1865) at this club: not added
+- 1909-10 barnsley: Frederick Mearns ~ staged Fred (fred-mearns-1865) at this club: not added
+- 1909-10 barnsley: Tommy Boyle ~ staged Thomas (tommy-boyle-1865) at this club: not added
+- 1909-10 blackburn-rovers: Wattie Aitkenhead ~ staged Walter (walter-aitkenhead-1887) at this club: not added
+- 1909-10 blackpool: Arthur Wolstenholme reused arthur-wolstenholme-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 blackpool: George Beare reused george-beare-1885 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 blackpool: Sid Hoad reused sid-hoad-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bolton-wanderers: form of same man? printed Sam Marsh and Samuel Marsh (kept the longer, same club-season)
+- 1909-10 bolton-wanderers: Hugh Edmonds reused hugh-edmonds-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bolton-wanderers: Jack Slater ~ staged John (john-slater-bolton-wanderers-1865) at this club: not added
+- 1909-10 bolton-wanderers: Samuel Marsh ~ staged Sam (sam-marsh-1865) at this club: not added
+- 1909-10 bolton-wanderers: Tommy Barber reused tommy-barber-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bradford-city: Jimmy Speirs ~ staged James (james-speirs-1886) at this club: not added
+- 1909-10 bradford-park-avenue: Arthur Dixon reused arthur-dixon-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bradford-park-avenue: Billy Green reused billy-green-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bradford-park-avenue: Jack Manning reused jack-manning-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bradford-park-avenue: Tom Baddeley reused tom-baddeley-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bristol-city: form of same man? printed Archie Annan and Archibald Annan (kept the longer, same club-season)
+- 1909-10 bristol-city: form of same man? printed Joe Cottle and Joseph Cottle (kept the longer, same club-season)
+- 1909-10 bristol-city: form of same man? printed Andy Burton and Andrew Burton (kept the longer, same club-season)
+- 1909-10 bristol-city: form of same man? printed Bob Hardy and Robert Hardy (kept the longer, same club-season)
+- 1909-10 bristol-city: form of same man? printed Sammy Gilligan and Samuel Gilligan (kept the longer, same club-season)
+- 1909-10 bristol-city: Andrew Burton ~ staged Andy (andy-burton-1865) at this club: not added
+- 1909-10 bristol-city: Archibald Annan ~ staged Archie (archie-annan-1865-2) at this club: not added
+- 1909-10 bristol-city: Joseph Cottle ~ staged Joe (joe-cottle-1886) at this club: not added
+- 1909-10 bristol-city: Patrick Hanlin ~ staged Pat (pat-hanlin-1865) at this club: not added
+- 1909-10 bristol-city: Robert Hardy ~ staged Bob (bob-hardy-1865) at this club: not added
+- 1909-10 bristol-city: William Wedlock ~ staged Billy (billy-wedlock-1880-bristol-city) at this club: not added
+- 1909-10 burnley: Benny Green reused benny-green-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 burnley: Joe Chadbourne reused joe-chadbourne-1883 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 burnley: Stephen Tillotson reused stephen-tillotson-1884 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 burnley: Walter Abbott reused walter-abbott-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 bury: Billy Hibbert ~ staged William (billy-hibbert-1884) at this club: not added
+- 1909-10 bury: James Raeside ~ staged Jimmy (jimmy-raeside-1865) at this club: not added
+- 1909-10 chelsea: form of same man? printed Joe Walton and Joseph Walton (kept the longer, same club-season)
+- 1909-10 chelsea: form of same man? printed Andy Ormiston and Andrew Ormiston (kept the longer, same club-season)
+- 1909-10 chelsea: form of same man? printed Wally Bettridge and Walter Bettridge (kept the longer, same club-season)
+- 1909-10 chelsea: form of same man? printed Fred Taylor and Frederick Taylor (kept the longer, same club-season)
+- 1909-10 chelsea: Frederick Taylor ~ staged Fred (fred-taylor-1865) at this club: not added
+- 1909-10 chelsea: Norman Fairgray ~ staged Norrie (norrie-fairgray-1865) at this club: not added
+- 1909-10 chelsea: William Bridgeman ~ staged Billy (billy-bridgeman-1865) at this club: not added
+- 1909-10 clapton-orient: two staged men named Frank Oliver at this club, skipped
+- 1909-10 derby-county: Alf Tinkler reused alf-tinkler-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 derby-county: Horace Barnes reused horace-barnes-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 everton: form of same man? printed Bert Freeman and Bertie Freeman (kept the longer, same club-season)
+- 1909-10 fulham: Bert Lipsham reused bert-lipsham-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 fulham: Bob Suart reused bob-suart-1882 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 fulham: Jimmy Sharp reused jimmy-sharp-royal-arsenal-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 glossop-north-end: Gordon Hoare reused gordon-hoare-1884 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 glossop-north-end: Harold Stapley reused harold-stapley-1883 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 glossop-north-end: Ivan Sharpe reused ivan-sharpe-1889 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 grimsby-town: Crosby Henderson reused crosby-henderson-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 grimsby-town: Tom Coxon reused tom-coxon-1865-2 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 hull-city: two staged men named Joe Smith at this club, skipped
+- 1909-10 hull-city: Wallace Smith reused wallace-smith-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 leeds-city: Billy Halligan reused billy-halligan-1886 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 leeds-city: Dickie Joynes reused dickie-joynes-notts-county-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 leeds-city: Jack White reused jack-white-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 leicester-fosse: two staged men named Billy Leech at this club, skipped
+- 1909-10 leicester-fosse: Dick Pudan reused dick-pudan-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 leicester-fosse: John Lang reused john-lang-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 leicester-fosse: William Goldie reused william-goldie-1878 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 middlesbrough: form of same man? printed Sam Aitken and Samuel Aitken (kept the longer, same club-season)
+- 1909-10 middlesbrough: form of same man? printed Teddy Verrill and Edward Verrill (kept the longer, same club-season)
+- 1909-10 middlesbrough: Samuel Cail ~ staged Sammy (sammy-cail-1865) at this club: not added
+- 1909-10 middlesbrough: William Barker ~ staged Billy (billy-barker-1865) at this club: not added
+- 1909-10 newcastle-united: form of same man? printed Tony Whitson and Anthony Whitson (kept the longer, same club-season)
+- 1909-10 newcastle-united: Anthony Whitson ~ staged Tony (tony-whitson-1865) at this club: not added
+- 1909-10 newcastle-united: Jimmy Stewart ~ staged James (tadger-stewart-1865) at this club: not added
+- 1909-10 newcastle-united: Wilf Low ~ staged Wilfred (wilf-low-1884) at this club: not added
+- 1909-10 newton-heath: form of same man? printed Tom Homer and Thomas Homer (kept the longer, same club-season)
+- 1909-10 newton-heath: Jimmy Turnbull ~ staged James (james-turnbull-1865) at this club: not added
+- 1909-10 newton-heath: Thomas Homer ~ staged Tom (tom-homer-1865) at this club: not added
+- 1909-10 nottingham-forest: form of same man? printed Ted Hughes and Teddy Hughes (kept the longer, same club-season)
+- 1909-10 oldham-athletic: Alex Downie reused alex-downie-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 oldham-athletic: Howard Matthews reused howard-matthews-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 oldham-athletic: Tommy Broad reused tommy-broad-1887 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 oldham-athletic: William Cope reused william-cope-1865-2 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 preston-north-end: Joe McCall ~ staged Joseph (joe-mccall-1886) at this club: not added
+- 1909-10 royal-arsenal: form of same man? printed Matt Thomson and Matthew Thomson (kept the longer, same club-season)
+- 1909-10 sheffield-united: form of same man? printed Bobby Evans and Robert Evans (kept the longer, same club-season)
+- 1909-10 sheffield-united: Jim Simmons ~ staged Jimmy (jimmy-simmons-1865) at this club: not added
+- 1909-10 sheffield-wednesday: form of same man? printed Andy Wilson and Andrew Wilson (kept the longer, same club-season)
+- 1909-10 sheffield-wednesday: Billy Bartlett ~ staged Bill (bill-bartlett-1865) at this club: not added
+- 1909-10 stockport-county: Bill Berry reused bill-berry-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 sunderland: form of same man? printed Tommy Tait and Thomas Tait (kept the longer, same club-season)
+- 1909-10 sunderland: form of same man? printed Billy Clark and Willie Clark (kept the longer, same club-season)
+- 1909-10 sunderland: two staged men named Charlie Thomson at this club, skipped
+- 1909-10 sunderland: Jackie Mordue ~ staged John (jackie-mordue-1865) at this club: not added
+- 1909-10 tottenham-hotspur: form of same man? printed Ernie Coquet and Ernest Coquet (kept the longer, same club-season)
+- 1909-10 tottenham-hotspur: Bobby Steel ~ staged Robert (robert-steel-1865) at this club: not added
+- 1909-10 tottenham-hotspur: Danny Steel ~ staged Daniel (daniel-steel-1865-2) at this club: not added
+- 1909-10 tottenham-hotspur: Ernest Coquet ~ staged Ernie (ernie-coquet-1865) at this club: not added
+- 1909-10 tottenham-hotspur: Tom Leslie ~ staged Thomas (thomas-leslie-1865) at this club: not added
+- 1909-10 west-bromwich-albion: Charlie Hewitt reused charlie-hewitt-1865 (same name, same Wikidata birth year; staged at other clubs)
+- 1909-10 west-bromwich-albion: two staged men named Dick Betteley at this club, skipped
+- 1909-10 west-bromwich-albion: Joe Dorsett reused joe-dorsett-1865 (same name, same Wikidata birth year; staged at other clubs)
+
+## Fold (R-542, 2026-12-04)
+- `incoming/R-542/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 279 new, 0 identical, 0 differing, 0 squads unioned
+- `seasons/1908-09/squads.json`: 33 new, 0 identical, 6 differing, 6 squads unioned
+- `seasons/1909-10/squads.json`: 33 new, 0 identical, 7 differing, 6 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - seasons/1908-09/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `bristol-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1908-09/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `ardwick` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `aston-villa` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `barnsley` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `chelsea` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `newcastle-united` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `newton-heath` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1909-10/squads.json: `small-heath` differs from the top-level record (top-level kept, sources/notes merged)

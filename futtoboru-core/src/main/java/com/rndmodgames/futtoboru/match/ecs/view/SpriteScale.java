@@ -25,6 +25,8 @@ public final class SpriteScale {
     public static final double BASE_PIXELS_PER_METRE = 5.0;
     /** Screen pixels per metre of a 2x sheet at one screen pixel per texel: the default view's floor (D28). */
     public static final double FINE_PIXELS_PER_METRE = 10.0;
+    /** A choice packs the sheet in the bits above 8: a ball or man almost on the camera must not overflow the texel into them. */
+    public static final int MAX_TEXEL = 64;
 
     private SpriteScale() {
     }
@@ -47,7 +49,7 @@ public final class SpriteScale {
         int m = Math.max(1, magnification);
         double wanted = Math.max(1e-3, artPixelsPerMetre * m);
         if (viewPixelsPerMetre * m >= FINE_PIXELS_PER_METRE - 1e-9) {
-            int fine = Math.max(1, (int) Math.round(wanted / FINE_PIXELS_PER_METRE));
+            int fine = Math.max(1, Math.min(MAX_TEXEL, (int) Math.round(wanted / FINE_PIXELS_PER_METRE)));
             int s = Math.max(1, Math.min(2, maxSheet));
             return s * 256 + fine * (2 / s);
         }
@@ -77,7 +79,7 @@ public final class SpriteScale {
         int m = Math.max(1, magnification);
         if (viewPixelsPerMetre * m >= FINE_PIXELS_PER_METRE - 1e-9) {
             double wanted = Math.max(1e-3, artPixelsPerMetre * m);
-            return 256 + Math.max(1, (int) Math.round(wanted / FINE_PIXELS_PER_METRE));
+            return 256 + Math.max(1, Math.min(MAX_TEXEL, (int) Math.round(wanted / FINE_PIXELS_PER_METRE)));
         }
         return choose(artPixelsPerMetre, magnification, 1, viewPixelsPerMetre);
     }
@@ -85,6 +87,45 @@ public final class SpriteScale {
     /** Sheet scale of a choice (1 or 2). */
     public static int sheet(int choice) {
         return choice >> 8;
+    }
+
+    /**
+     * E-21n: screen pixels per texel that draw a sheet at exactly the perspective size of its depth. Players, officials
+     * and the ball use this instead of the whole-pixel {@link #texel(int)}: rounding the texel to whole screen pixels
+     * made the drawn size a step function of depth (at magnification 2 a man at 14.9 screen px/m drew at 1 px per
+     * texel, one a few centimetres nearer at 15.1 at 2: half and double size side by side). Size is now continuous in
+     * depth, the same for every man at the same depth; the sheet choice ({@link #choose}) is unchanged.
+     *
+     * @param artPixelsPerMetre perspective scale at the sprite's depth ({@link ViewCamera#scale(double)})
+     * @param magnification     screen pixels per art pixel (at least 1)
+     * @param sheet             sheet scale drawn (1 or 2)
+     */
+    public static float size(double artPixelsPerMetre, int magnification, int sheet) {
+        int m = Math.max(1, magnification);
+        return (float) (Math.max(1e-3, artPixelsPerMetre) * m / (BASE_PIXELS_PER_METRE * Math.max(1, sheet)));
+    }
+
+    /**
+     * VIEW-SCALE: the continuous texel size of any standing figure (player, official, trainer, touchline person) at a
+     * depth: the sheet {@link #choose} picks, drawn at {@link #size}. Every man on the pitch or its edge goes through
+     * this one size so men at one depth are drawn alike; trainers and touchline people used the whole-pixel
+     * {@link #texel(int)} and were drawn at up to half or 4/3 of the player beside them (28 Nov playtest, E-21n part 2).
+     */
+    public static float figureSize(double artPixelsPerMetre, int magnification, int maxSheet, double viewPixelsPerMetre) {
+        return size(artPixelsPerMetre, magnification,
+                sheet(choose(artPixelsPerMetre, magnification, maxSheet, viewPixelsPerMetre)));
+    }
+
+    /**
+     * The ball's continuous texel size, matching {@link #chooseBall}: in the default view the small 1x frame at the 2x
+     * players' texel size (so it keeps its proportion to them), in the wide view {@link #size} of its sheet.
+     */
+    public static float ballSize(double artPixelsPerMetre, int magnification, double viewPixelsPerMetre) {
+        int m = Math.max(1, magnification);
+        if (viewPixelsPerMetre * m >= FINE_PIXELS_PER_METRE - 1e-9) {
+            return size(artPixelsPerMetre, m, 2);
+        }
+        return size(artPixelsPerMetre, m, sheet(chooseBall(artPixelsPerMetre, m, viewPixelsPerMetre)));
     }
 
     /** Screen pixels per texel of a choice. */
@@ -108,10 +149,22 @@ public final class SpriteScale {
      * snapped to the screen grid, so every texel edge is a screen pixel edge.
      */
     public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, int texel, int magnification) {
+        draw(batch, s, sx, sy, (float) texel, magnification);
+    }
+
+    /** As {@link #draw(Batch, ActorSprites.Sprite, double, double, int, int)} at a fractional texel size ({@link #size}). */
+    public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, float texel, int magnification) {
+        draw(batch, s, sx, sy, texel, 1f, magnification);
+    }
+
+    /** As above with the sprite stretched across by {@code widthScale} about its feet pivot (SPR-01: a man's build). */
+    public static void draw(Batch batch, ActorSprites.Sprite s, double sx, double sy, float texel, float widthScale,
+            int magnification) {
         int m = Math.max(1, magnification);
         float k = texel / (float) m;
+        float kx = k * widthScale;
         float px = snap(sx, m);
         float py = snap(sy, m);
-        batch.draw(s.region, px - s.pivotX * k, py - s.footY * k, s.width * k, s.height * k);
+        batch.draw(s.region, px - s.pivotX * kx, py - s.footY * k, s.width * kx, s.height * k);
     }
 }

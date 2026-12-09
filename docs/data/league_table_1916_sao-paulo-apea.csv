@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1916,1,clube-athletico-paulistano,12,9,1,2,39,17,19,champions; pt Wikipedia table (GF 39; the rows and RSSSF give 40),SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm
+1916,2,club-athletico-ypiranga-sao-paulo,13,7,1,5,24,22,15,,SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm
+1916,3,associacao-atletica-sao-bento-sao-paulo,11,6,2,3,26,27,14,,SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm
+1916,4,mackenzie-college-sao-paulo,13,6,1,6,30,28,13,,SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm
+1916,5,santos-futebol-clube,11,4,1,6,23,31,9,,SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm
+1916,6,palestra-italia-sao-paulo,13,3,2,8,20,27,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm
+1916,7,athletica-das-palmeiras-sao-paulo,13,4,0,9,21,32,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1916.htm

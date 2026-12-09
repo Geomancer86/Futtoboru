@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1912,1,olimpia-asuncion,6,4,1,1,,,9,champions; Nacional did not appear for the final match v Olimpia (RSSSF); es Wikipedia: crowned 1 September,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1912
+1912,2,sol-de-america-asuncion,6,,,,,,8,only played and points printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1912,3,nacional-asuncion,6,,,,,,5,did not show up for the final match v Olimpia (RSSSF),SRC:https://www.rsssf.org/tablesp/parahist.html
+1912,4,presidente-hayes-asuncion,6,,,,,,2,relegated; lost several matches by walkover (RSSSF),SRC:https://www.rsssf.org/tablesp/parahist.html

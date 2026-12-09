@@ -32,6 +32,12 @@ public class ClubStaffManager {
     public static final List<String> STAFF_POSITIONS = List.of(Profession.MANAGER, Profession.DIRECTOR,
             Profession.SCOUT);
 
+    /**
+     * D36-9b: the posts the job board advertises and the clubs fill through it: the secretary only. The posts of
+     * {@link #STAFF_POSITIONS} stay for old saves that have a manager, a director or a scout in them.
+     */
+    public static final List<String> BOARD_POSITIONS = List.of(Profession.SECRETARY);
+
     /** Age range of an appointed AI candidate (placeholder, D30). */
     static final int CANDIDATE_MIN_AGE = 28;
     static final int CANDIDATE_AGE_SPAN = 30;
@@ -114,6 +120,29 @@ public class ClubStaffManager {
                 && STAFF_POSITIONS.contains(profession.getDataId());
     }
 
+    /** @return true for a post the job board lists ({@link #BOARD_POSITIONS}) */
+    public static boolean isBoardPost(Profession profession) {
+        return profession != null && profession.getDataId() != null && BOARD_POSITIONS.contains(profession.getDataId());
+    }
+
+    /** D36-9b: true while the player works at this club (a dismissed player's old club is just a club again) */
+    boolean isPlayersClub(Club club) {
+        Person owner = currentGame != null ? currentGame.getOwner() : null;
+        return club != null && owner != null && club.getId() != null && club.getId().equals(owner.getCurrentClubId());
+    }
+
+    /** @return the posts the job board lists ({@link #BOARD_POSITIONS}), as the database's professions */
+    public List<Profession> getBoardPositions() {
+        List<Profession> posts = new ArrayList<>();
+        for (String dataId : BOARD_POSITIONS) {
+            Profession profession = DatabaseLoader.getInstance().getProfessionByDataId(dataId);
+            if (profession != null && profession.getId() != null) {
+                posts.add(profession);
+            }
+        }
+        return posts;
+    }
+
     /** @return the posts every club fills ({@link #STAFF_POSITIONS}), as the database's professions */
     public List<Profession> getStaffPositions() {
         List<Profession> posts = new ArrayList<>();
@@ -137,7 +166,14 @@ public class ClubStaffManager {
         if (club == null) {
             return vacant;
         }
-        for (Profession profession : getStaffPositions()) {
+        // D36-9b: the player's club's secretary is the player (never stored), so it is never vacant
+        if (isPlayersClub(club)) {
+            return vacant;
+        }
+        if (com.rndmodgames.futtoboru.engine.era.ClubDissolution.dissolved(currentGame, club)) {
+            return vacant; // a folded club advertises and appoints no one
+        }
+        for (Profession profession : getBoardPositions()) {
             if (isPositionVacant(club, profession)) {
                 vacant.add(profession);
             }
@@ -192,22 +228,54 @@ public class ClubStaffManager {
      * @return the person appointed
      */
     public Person appointCandidate(Club club, Profession profession, RandomSource rng) {
+        Person candidate = pickCandidate(club, profession, rng);
+        if (candidate != null) {
+            hireStaff(club, profession, candidate);
+        }
+        return candidate;
+    }
+
+    /** MGR-11 (D73): BUG-10's standing test on his name as the club hears it (discounted by distance abroad) */
+    private boolean lacksStandingAt(Person person, Club club, Integer min) {
+        return min != null && min > 0
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, person, club) < min;
+    }
+
+    /**
+     * JOB-02: the man {@link #appointCandidate} would appoint, not yet hired (a generated man is already among the
+     * game's persons, out of work), so the club can weigh him against other clubs' secretaries who apply
+     * ({@link SecretaryMoves}).
+     *
+     * @return the pick, or null
+     */
+    public Person pickCandidate(Club club, Profession profession, RandomSource rng) {
         if (club == null || profession == null || rng == null || currentGame == null) {
             return null;
         }
         Person owner = currentGame.getOwner();
+        Integer min = JobManager.minStanding(currentGame, club);
+        // MGR-08 (D73): a top post's rung today; a man two rungs below it needs the name (PostAdvert)
+        String rung = com.rndmodgames.futtoboru.engine.club.RoleTitles.isTopPost(profession)
+                ? com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(currentGame, club) : null;
         List<Person> pool = new ArrayList<>();
         for (Person person : currentGame.getAllPersons()) {
             if (person != null && person != owner && person.getId() != null && person.getCurrentClubId() == null
+                    && !person.isRetired()
                     && person.getPrimaryProfession() != null
                     && profession.getId().equals(person.getPrimaryProfession().getId())
-                    && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())) {
-                pool.add(person); // G-05: never the man this club's committee dismissed
+                    && !com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, person.getId())
+                    && !lacksStandingAt(person, club, min)
+                    && (rung == null || com.rndmodgames.futtoboru.engine.club.PostAdvert.mayApply(person, rung))
+                    && (rung == null || com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(currentGame,
+                            person, club))) { // MGR-11 (D73): the foreign-coach era rule, as for the player
+                pool.add(person); // G-05: never the man this club's committee dismissed; BUG-10: a man of its standing
             }
         }
         pool.sort((a, b) -> Long.compare(a.getId(), b.getId()));
         Person candidate = !pool.isEmpty() ? pool.get(rng.nextInt(pool.size())) : newCandidate(club, profession, rng);
-        hireStaff(club, profession, candidate);
+        if (JobManager.lacksStanding(candidate, min)) {
+            candidate.setReputation(min); // a man found for a leading club has its standing
+        }
         return candidate;
     }
 
@@ -288,6 +356,7 @@ public class ClubStaffManager {
             return;
         }
 
+        Long cameFrom = person.getCurrentClubId();
         // J-01: a move leaves the old club's post vacant
         if (person.getCurrentClubId() != null && !person.getCurrentClubId().equals(club.getId())) {
             vacatePostsOf(currentGame.getClubById(person.getCurrentClubId()), person);
@@ -301,6 +370,13 @@ public class ClubStaffManager {
         if (person.getPrimaryProfession() == null ||
             !person.getPrimaryProfession().getId().equals(profession.getId())) {
             person.setPrimaryProfession(profession);
+        }
+        // MGR-03b: a man taking a club's top post is engaged under the club's rung today (player and AI alike)
+        com.rndmodgames.futtoboru.engine.club.TopPost.engaged(currentGame, club, profession, person);
+
+        if (Profession.SECRETARY.equals(profession.getDataId())) {
+            // CAREER-05: his old ways: the side starts nearer a style he has run
+            com.rndmodgames.futtoboru.engine.team.StyleHabits.arrive(currentGame, club, person, cameFrom);
         }
 
         Log.info(Log.ENGINE_JOBS, "ClubStaffManager", "Hired " + person.getName() +

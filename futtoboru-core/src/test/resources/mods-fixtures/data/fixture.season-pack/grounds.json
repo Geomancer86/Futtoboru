@@ -1,0 +1,14 @@
+[
+  {
+    "id": "fixture.athletic-ground",
+    "name": "Fixture Lane",
+    "opened": 1880,
+    "capacity": 4000,
+    "value": 400,
+    "annualRent": 20,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_football"
+    ],
+    "notes": "MOD-01b test fixture."
+  }
+]

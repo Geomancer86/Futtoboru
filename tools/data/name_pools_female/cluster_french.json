@@ -1,0 +1,35 @@
+{
+  "_comment": "SUCC-12 (D83 Q-1): placeholder stand-in (D30), one list for every decade 1850-1960, until a national list is found; no national source was read for these countries.",
+  "countries": [
+    "france",
+    "belgium",
+    "haiti",
+    "algeria",
+    "tunisia",
+    "morocco",
+    "senegal",
+    "ivory-coast",
+    "cameroon",
+    "democratic-republic-of-the-congo"
+  ],
+  "source": "placeholder: French-language given names, no national list read",
+  "decades": {
+    "1900": [
+      "Marie",
+      "Jeanne",
+      "Marguerite",
+      "Anne",
+      "Louise",
+      "Françoise",
+      "Catherine",
+      "Madeleine",
+      "Suzanne",
+      "Élisabeth",
+      "Hélène",
+      "Berthe",
+      "Germaine",
+      "Yvonne",
+      "Jacqueline"
+    ]
+  }
+}

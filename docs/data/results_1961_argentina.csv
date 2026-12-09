@@ -1,0 +1,241 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1961-04-30,club-atletico-atlanta,club-atletico-huracan,4,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,gimnasia-y-esgrima-la-plata,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,club-atletico-lanus,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,racing-club-avellaneda,club-atletico-los-andes,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,river-plate-buenos-aires,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,rosario-central,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,san-lorenzo-de-almagro,argentinos-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-30,velez-sarsfield,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,argentinos-juniors,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,boca-juniors,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,chacarita-juniors,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,estudiantes-la-plata,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,ferro-carril-oeste,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,club-atletico-huracan,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-23,club-atletico-independiente,club-atletico-lanus,3,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Racing Club
+1961-04-23,club-atletico-los-andes,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-04-16,club-atletico-atlanta,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-16,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,7,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-16,club-atletico-los-andes,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-04-16,racing-club-avellaneda,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-16,river-plate-buenos-aires,club-atletico-lanus,5,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-16,rosario-central,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-16,san-lorenzo-de-almagro,club-atletico-huracan,5,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-04-16,velez-sarsfield,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,argentinos-juniors,rosario-central,2,5,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,boca-juniors,club-atletico-los-andes,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,chacarita-juniors,velez-sarsfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,estudiantes-la-plata,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,ferro-carril-oeste,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,club-atletico-huracan,gimnasia-y-esgrima-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-07,club-atletico-independiente,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Racing Club
+1961-05-07,club-atletico-lanus,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,club-atletico-atlanta,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,boca-juniors,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,club-atletico-los-andes,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-05-14,racing-club-avellaneda,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,rosario-central,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,san-lorenzo-de-almagro,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-14,velez-sarsfield,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-21,argentinos-juniors,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Atlanta
+1961-05-21,chacarita-juniors,gimnasia-y-esgrima-la-plata,5,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-21,estudiantes-la-plata,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-21,ferro-carril-oeste,club-atletico-los-andes,6,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-21,club-atletico-huracan,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-21,club-atletico-independiente,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Racing Club
+1961-05-21,club-atletico-lanus,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-21,river-plate-buenos-aires,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,argentinos-juniors,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,boca-juniors,ferro-carril-oeste,4,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,gimnasia-y-esgrima-la-plata,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,club-atletico-los-andes,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-05-28,racing-club-avellaneda,chacarita-juniors,7,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,rosario-central,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,san-lorenzo-de-almagro,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-05-28,velez-sarsfield,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,club-atletico-atlanta,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,chacarita-juniors,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,estudiantes-la-plata,club-atletico-los-andes,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,ferro-carril-oeste,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,club-atletico-huracan,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,club-atletico-independiente,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Racing Club
+1961-07-08,club-atletico-lanus,racing-club-avellaneda,1,4,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-08,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,argentinos-juniors,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,boca-juniors,estudiantes-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,ferro-carril-oeste,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,club-atletico-los-andes,chacarita-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-07-16,racing-club-avellaneda,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,rosario-central,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-16,san-lorenzo-de-almagro,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,club-atletico-atlanta,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,chacarita-juniors,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,estudiantes-la-plata,argentinos-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,club-atletico-huracan,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,club-atletico-independiente,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Racing Club
+1961-07-23,club-atletico-lanus,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,river-plate-buenos-aires,rosario-central,4,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-23,velez-sarsfield,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,argentinos-juniors,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,boca-juniors,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,ferro-carril-oeste,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,club-atletico-huracan,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,club-atletico-los-andes,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-07-30,racing-club-avellaneda,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-07-30,rosario-central,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,club-atletico-atlanta,club-atletico-los-andes,4,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,chacarita-juniors,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,estudiantes-la-plata,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,club-atletico-independiente,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Racing Club
+1961-08-06,club-atletico-lanus,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,river-plate-buenos-aires,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,san-lorenzo-de-almagro,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-06,velez-sarsfield,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-13,argentinos-juniors,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Atlanta
+1961-08-13,boca-juniors,club-atletico-atlanta,2,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-13,estudiantes-la-plata,club-atletico-independiente,3,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-13,ferro-carril-oeste,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-13,club-atletico-huracan,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-13,club-atletico-los-andes,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-08-13,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-13,rosario-central,san-lorenzo-de-almagro,4,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,club-atletico-atlanta,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,chacarita-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,gimnasia-y-esgrima-la-plata,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,club-atletico-independiente,racing-club-avellaneda,4,0,,"SRC:https://www.rsssf.org/tablesa/arg61.html;at Independiente, with new facilities"
+1961-08-20,club-atletico-lanus,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,river-plate-buenos-aires,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,san-lorenzo-de-almagro,club-atletico-los-andes,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-20,velez-sarsfield,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-15,club-atletico-huracan,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-27,argentinos-juniors,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-27,boca-juniors,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-27,estudiantes-la-plata,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-27,ferro-carril-oeste,club-atletico-atlanta,1,4,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-27,club-atletico-independiente,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-08-27,club-atletico-los-andes,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-08-27,rosario-central,racing-club-avellaneda,3,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,argentinos-juniors,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,boca-juniors,gimnasia-y-esgrima-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,chacarita-juniors,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,estudiantes-la-plata,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,ferro-carril-oeste,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,club-atletico-huracan,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,club-atletico-independiente,rosario-central,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-03,club-atletico-los-andes,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-09-10,club-atletico-atlanta,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,gimnasia-y-esgrima-la-plata,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,club-atletico-lanus,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,racing-club-avellaneda,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,river-plate-buenos-aires,chacarita-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,rosario-central,club-atletico-los-andes,4,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,san-lorenzo-de-almagro,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-10,velez-sarsfield,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,argentinos-juniors,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Atlanta
+1961-09-17,boca-juniors,rosario-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,chacarita-juniors,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,estudiantes-la-plata,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,club-atletico-huracan,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,club-atletico-independiente,club-atletico-los-andes,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-17,club-atletico-lanus,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,club-atletico-atlanta,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,gimnasia-y-esgrima-la-plata,club-atletico-huracan,3,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,club-atletico-los-andes,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Banfield
+1961-09-24,racing-club-avellaneda,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,river-plate-buenos-aires,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,rosario-central,argentinos-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,san-lorenzo-de-almagro,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-09-24,velez-sarsfield,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,argentinos-juniors,club-atletico-los-andes,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,chacarita-juniors,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,ferro-carril-oeste,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,club-atletico-huracan,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,club-atletico-independiente,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,club-atletico-lanus,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-01,river-plate-buenos-aires,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,club-atletico-atlanta,club-atletico-independiente,4,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,boca-juniors,argentinos-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,gimnasia-y-esgrima-la-plata,chacarita-juniors,3,5,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,club-atletico-los-andes,ferro-carril-oeste,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-10-08,racing-club-avellaneda,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,rosario-central,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,san-lorenzo-de-almagro,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-08,velez-sarsfield,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,club-atletico-atlanta,velez-sarsfield,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,chacarita-juniors,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,estudiantes-la-plata,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,ferro-carril-oeste,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,club-atletico-huracan,club-atletico-los-andes,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,club-atletico-independiente,argentinos-juniors,5,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,club-atletico-lanus,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-15,river-plate-buenos-aires,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,argentinos-juniors,ferro-carril-oeste,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,boca-juniors,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,club-atletico-los-andes,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-10-22,racing-club-avellaneda,club-atletico-lanus,5,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,rosario-central,chacarita-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,san-lorenzo-de-almagro,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-22,velez-sarsfield,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,2,1,,"SRC:https://www.rsssf.org/tablesa/arg61.html;abandoned at 2:1 in 57 min, remaining 33 min played on Nov 10"
+1961-10-29,chacarita-juniors,club-atletico-los-andes,6,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,estudiantes-la-plata,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,club-atletico-huracan,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,club-atletico-independiente,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,club-atletico-lanus,rosario-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,river-plate-buenos-aires,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-29,velez-sarsfield,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-10-31,boca-juniors,chacarita-juniors,6,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-01,argentinos-juniors,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-01,ferro-carril-oeste,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-01,gimnasia-y-esgrima-la-plata,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-01,club-atletico-los-andes,club-atletico-lanus,4,1,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-11-01,racing-club-avellaneda,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-01,rosario-central,river-plate-buenos-aires,2,4,,"SRC:https://www.rsssf.org/tablesa/arg61.html;abandoned at 2:4 in 89 min, score stood on Nov 9"
+1961-11-01,san-lorenzo-de-almagro,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,club-atletico-atlanta,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,chacarita-juniors,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,estudiantes-la-plata,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,club-atletico-independiente,club-atletico-huracan,4,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,club-atletico-lanus,boca-juniors,0,5,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,river-plate-buenos-aires,club-atletico-los-andes,1,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-05,velez-sarsfield,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-12,argentinos-juniors,club-atletico-lanus,5,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-12,boca-juniors,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-12,ferro-carril-oeste,chacarita-juniors,4,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-12,gimnasia-y-esgrima-la-plata,club-atletico-independiente,4,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-12,club-atletico-huracan,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-12,club-atletico-los-andes,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-11-12,rosario-central,velez-sarsfield,4,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Newell's Old Boys
+1961-11-12,racing-club-avellaneda,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html;Racing Club won the championship in this round
+1961-11-21,river-plate-buenos-aires,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,club-atletico-atlanta,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,chacarita-juniors,club-atletico-huracan,5,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,8,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,club-atletico-independiente,estudiantes-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,club-atletico-lanus,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,san-lorenzo-de-almagro,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-22,velez-sarsfield,club-atletico-los-andes,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,argentinos-juniors,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,boca-juniors,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,estudiantes-la-plata,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,ferro-carril-oeste,river-plate-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,club-atletico-huracan,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,club-atletico-los-andes,san-lorenzo-de-almagro,3,5,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Quilmes
+1961-11-26,racing-club-avellaneda,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-11-26,rosario-central,gimnasia-y-esgrima-la-plata,4,3,,SRC:https://www.rsssf.org/tablesa/arg61.html;at Newell's Old Boys
+1961-12-01,river-plate-buenos-aires,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-02,gimnasia-y-esgrima-la-plata,club-atletico-los-andes,2,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-03,club-atletico-atlanta,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-03,chacarita-juniors,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-03,club-atletico-lanus,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-03,racing-club-avellaneda,rosario-central,6,2,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-03,san-lorenzo-de-almagro,boca-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg61.html
+1961-12-03,velez-sarsfield,argentinos-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg61.html

@@ -1,0 +1,22 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1932-12-26,tramore-rookies,drumcondra,0,8,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R1,1932-12-31,shelbourne,jacobs,5,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R1,1933-01-01,bray-unknowns,cork-bohemians,0,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R1ra,1933-01-04,cork-bohemians,bray-unknowns,0,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; abandoned after 38 minutes (page note)
+R1r,1933-01-11,cork-bohemians,bray-unknowns,2,2,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; printed as the refix
+R1r2,1933-01-18,bray-unknowns,cork-bohemians,1,2,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R1,1933-01-01,fordsons,rossville,6,1,,,"https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R1,1933-01-01,dundalk-gnr,dolphin-fc-dublin,1,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; printed 'Dundalk'
+R1r,1933-01-04,dolphin-fc-dublin,dundalk-gnr,2,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; printed 'Dundalk'
+R1,1933-01-01,shamrock-rovers,st-jamess-gate,3,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R1,1933-01-01,sligo-rovers-fc,brideville,3,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R1,1933-01-01,waterford-fc,bohemians,0,4,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R2,1933-01-21,bohemians,cork-bohemians,7,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R2,1933-01-22,fordsons,shamrock-rovers,1,1,,,"https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R2r,1933-01-25,shamrock-rovers,fordsons,3,0,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; printed 'Cork'
+R2,1933-01-22,dolphin-fc-dublin,drumcondra,2,1,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+R2,1933-01-22,shelbourne,sligo-rovers-fc,5,2,,,https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup
+SF,1933-02-11,shamrock-rovers,bohemians,3,1,,"Shelbourne Park, Dublin","https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; page: Byrne, Buchanan, Smith for Shamrock Rovers; Ellis for Bohemians"
+SF,1933-02-26,dolphin-fc-dublin,shelbourne,1,0,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; page: McCarney
+F,1933-03-17,shamrock-rovers,dolphin-fc-dublin,3,3,22000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; page: Byrne, Buchanan, Matthews (pen) for Shamrock Rovers; Lennox (pen) (2), Fallon for Dolphin; referee not printed"
+Fr,1933-03-26,shamrock-rovers,dolphin-fc-dublin,3,0,18000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1932%E2%80%9333_FAI_Cup; page: Daly (2), Byrne; referee not printed"

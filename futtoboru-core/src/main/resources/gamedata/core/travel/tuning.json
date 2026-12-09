@@ -1,0 +1,852 @@
+[
+ {
+  "id": "travel-rail-from-season-1888",
+  "group": "travel",
+  "key": "rail-from-season",
+  "value": 1888,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): first season (start year) a League town can be reached by train; all League towns by 1888; estimate"
+ },
+ {
+  "id": "travel-rail-factor-1888",
+  "group": "travel",
+  "key": "rail-factor",
+  "value": 1.3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): track distance as a multiple of the great-circle distance; estimate"
+ },
+ {
+  "id": "travel-train-kmh-1888",
+  "group": "travel",
+  "key": "train-kmh",
+  "value": 38,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): average train speed with stops and changes, km/h; estimate"
+ },
+ {
+  "id": "travel-brake-kmh-1888",
+  "group": "travel",
+  "key": "brake-kmh",
+  "value": 10,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a horse brake, km/h; estimate"
+ },
+ {
+  "id": "travel-brake-max-km-1888",
+  "group": "travel",
+  "key": "brake-max-km",
+  "value": 25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): the longest trip a club will make by brake; estimate"
+ },
+ {
+  "id": "travel-unknown-km-1888",
+  "group": "travel",
+  "key": "unknown-km",
+  "value": 120,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): journey length when a ground has no known place; estimate"
+ },
+ {
+  "id": "travel-party-1888",
+  "group": "travel",
+  "key": "party",
+  "value": 14,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): men travelling: the eleven, reserves, trainer and secretary; estimate"
+ },
+ {
+  "id": "travel-fare-third-pence-per-km-1888",
+  "group": "travel",
+  "key": "fare-third-pence-per-km",
+  "value": 0.45,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): third class, single, per man, pence per km; estimate"
+ },
+ {
+  "id": "travel-fare-saloon-mul-1888",
+  "group": "travel",
+  "key": "fare-saloon-mul",
+  "value": 2.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a saloon carriage as a multiple of the third-class fare; estimate"
+ },
+ {
+  "id": "travel-brake-hire-pence-per-km-1888",
+  "group": "travel",
+  "key": "brake-hire-pence-per-km",
+  "value": 28,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): two brakes hired, pence per km one way; estimate"
+ },
+ {
+  "id": "travel-hotel-pence-per-man-1888",
+  "group": "travel",
+  "key": "hotel-pence-per-man",
+  "value": 72,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a night at a hotel, supper, bed and breakfast, per man; estimate"
+ },
+ {
+  "id": "travel-fatigue-per-hour-third-1888",
+  "group": "travel",
+  "key": "fatigue-per-hour-third",
+  "value": 2.2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): fatigue per hour of the journey above the free hours, third class; estimate"
+ },
+ {
+  "id": "travel-fatigue-saloon-mul-1888",
+  "group": "travel",
+  "key": "fatigue-saloon-mul",
+  "value": 0.6,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a saloon tires less; estimate"
+ },
+ {
+  "id": "travel-fatigue-per-hour-brake-1888",
+  "group": "travel",
+  "key": "fatigue-per-hour-brake",
+  "value": 3.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): fatigue per hour in a brake; estimate"
+ },
+ {
+  "id": "travel-fatigue-free-hours-1888",
+  "group": "travel",
+  "key": "fatigue-free-hours",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): hours of journey that cost nothing; estimate"
+ },
+ {
+  "id": "travel-overnight-keep-1888",
+  "group": "travel",
+  "key": "overnight-keep",
+  "value": 0.25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): share of the fatigue that remains when the side travels the night before; estimate"
+ },
+ {
+  "id": "travel-fatigue-max-1888",
+  "group": "travel",
+  "key": "fatigue-max",
+  "value": 14,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): most fatigue a journey adds; estimate"
+ },
+ {
+  "id": "travel-late-min-hours-1888",
+  "group": "travel",
+  "key": "late-min-hours",
+  "value": 3.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): same-day journeys of at least this many hours may arrive late; estimate"
+ },
+ {
+  "id": "travel-late-base-1888",
+  "group": "travel",
+  "key": "late-base",
+  "value": 0.03,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): chance of a late arrival at the minimum journey; estimate"
+ },
+ {
+  "id": "travel-late-per-hour-1888",
+  "group": "travel",
+  "key": "late-per-hour",
+  "value": 0.03,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): added chance per hour beyond the minimum; estimate"
+ },
+ {
+  "id": "travel-late-cap-1888",
+  "group": "travel",
+  "key": "late-cap",
+  "value": 0.2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): highest chance of a late arrival; estimate"
+ },
+ {
+  "id": "travel-late-saloon-mul-1888",
+  "group": "travel",
+  "key": "late-saloon-mul",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): a saloon is rarely late; estimate"
+ },
+ {
+  "id": "travel-late-minutes-min-1888",
+  "group": "travel",
+  "key": "late-minutes-min",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): fewest minutes late; estimate"
+ },
+ {
+  "id": "travel-late-minutes-span-1888",
+  "group": "travel",
+  "key": "late-minutes-span",
+  "value": 25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): minutes late range above the least; estimate"
+ },
+ {
+  "id": "travel-late-fatigue-1888",
+  "group": "travel",
+  "key": "late-fatigue",
+  "value": 2.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): extra fatigue when the side came in late and hurried; estimate"
+ },
+ {
+  "id": "travel-ai-overnight-hours-1888",
+  "group": "travel",
+  "key": "ai-overnight-hours",
+  "value": 3.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): an AI club stays the night before beyond this many hours, when it can pay; estimate"
+ },
+ {
+  "id": "travel-ai-comfort-pounds-1888",
+  "group": "travel",
+  "key": "ai-comfort-pounds",
+  "value": 150,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): balance an AI club needs to stay the night; estimate"
+ },
+ {
+  "id": "travel-ai-rich-pounds-1888",
+  "group": "travel",
+  "key": "ai-rich-pounds",
+  "value": 600,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "TRAVEL-01 (D30): balance an AI club needs to travel by saloon; estimate"
+ },
+ {
+  "id": "reserve-friendly-notice-days-1888",
+  "group": "reserve-friendly",
+  "key": "notice-days",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): days of notice before a second-eleven friendly; estimate"
+ },
+ {
+  "id": "reserve-friendly-horizon-days-1888",
+  "group": "reserve-friendly",
+  "key": "horizon-days",
+  "value": 28,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): how far ahead a second-eleven friendly may be arranged, days; estimate"
+ },
+ {
+  "id": "reserve-friendly-max-open-1888",
+  "group": "reserve-friendly",
+  "key": "max-open",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): second-eleven friendlies a club has arranged at once; estimate"
+ },
+ {
+  "id": "reserve-friendly-gate-mul-1888",
+  "group": "reserve-friendly",
+  "key": "gate-mul",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): the host's gate at a friendly of two second elevens, times the reserve match gate; estimate"
+ },
+ {
+  "id": "reserve-friendly-local-gate-mul-1888",
+  "group": "reserve-friendly",
+  "key": "local-gate-mul",
+  "value": 0.75,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): the host's gate against a local works or junior side, times the reserve match gate; estimate"
+ },
+ {
+  "id": "reserve-friendly-host-cost-1888",
+  "group": "reserve-friendly",
+  "key": "host-cost",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): pounds the host pays for pitch and umpire at an arranged friendly; estimate"
+ },
+ {
+  "id": "reserve-friendly-travel-mul-1888",
+  "group": "reserve-friendly",
+  "key": "travel-mul",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): the visitors' travel at an arranged friendly, times the reserve match travel (pounds); estimate"
+ },
+ {
+  "id": "reserve-friendly-ai-chance-1888",
+  "group": "reserve-friendly",
+  "key": "ai-chance",
+  "value": 0.3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): chance an AI club arranges a second-eleven friendly on a Monday of the season; estimate"
+ },
+ {
+  "id": "reserve-friendly-ai-local-share-1888",
+  "group": "reserve-friendly",
+  "key": "ai-local-share",
+  "value": 0.4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): share of an AI club's second-eleven friendlies played against a local side; estimate"
+ },
+ {
+  "id": "reserve-friendly-ai-horizon-days-1888",
+  "group": "reserve-friendly",
+  "key": "ai-horizon-days",
+  "value": 12,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "XI2-FR (D30, D28 A): days ahead an AI club looks for a date for a second-eleven friendly; estimate"
+ },
+ {
+  "id": "travel-sea-anchor-year-1-1888",
+  "group": "travel",
+  "key": "sea-anchor-year-1",
+  "value": 1900,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): first anchor year of the ocean crossing time (steamer, UK to the River Plate); estimate"
+ },
+ {
+  "id": "travel-sea-days-1-1888",
+  "group": "travel",
+  "key": "sea-days-1",
+  "value": 24,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days at sea UK to South America in the first anchor year (about 3-4 weeks around 1900); estimate"
+ },
+ {
+  "id": "travel-sea-anchor-year-2-1888",
+  "group": "travel",
+  "key": "sea-anchor-year-2",
+  "value": 1925,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): second anchor year of the ocean crossing time; estimate"
+ },
+ {
+  "id": "travel-sea-days-2-1888",
+  "group": "travel",
+  "key": "sea-days-2",
+  "value": 16,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days at sea UK to South America in the second anchor year (about 2-3 weeks by the 1920s); estimate"
+ },
+ {
+  "id": "travel-sea-days-min-1888",
+  "group": "travel",
+  "key": "sea-days-min",
+  "value": 12,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fewest days an ocean crossing takes in any year; estimate"
+ },
+ {
+  "id": "travel-sea-days-max-1888",
+  "group": "travel",
+  "key": "sea-days-max",
+  "value": 32,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): most days an ocean crossing takes in any year; estimate"
+ },
+ {
+  "id": "travel-sea-fare-pounds-per-man-1888",
+  "group": "travel",
+  "key": "sea-fare-pounds-per-man",
+  "value": 22,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): ocean fare, second class, one way, per man, pounds; estimate"
+ },
+ {
+  "id": "travel-sea-fatigue-per-day-1888",
+  "group": "travel",
+  "key": "sea-fatigue-per-day",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fatigue per day at sea (the men can train on deck, little more); estimate"
+ },
+ {
+  "id": "travel-sea-fatigue-max-1888",
+  "group": "travel",
+  "key": "sea-fatigue-max",
+  "value": 9,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): most fatigue an ocean crossing adds; estimate"
+ },
+ {
+  "id": "travel-ferry-from-season-1888",
+  "group": "travel",
+  "key": "ferry-from-season",
+  "value": 1888,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): first season a ferry serves the short sea crossings (Irish Sea); estimate"
+ },
+ {
+  "id": "travel-ferry-hours-1888",
+  "group": "travel",
+  "key": "ferry-hours",
+  "value": 8,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): hours of a short ferry crossing, one way; estimate"
+ },
+ {
+  "id": "travel-ferry-fare-pence-per-man-1888",
+  "group": "travel",
+  "key": "ferry-fare-pence-per-man",
+  "value": 120,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): ferry fare one way per man, pence; estimate"
+ },
+ {
+  "id": "travel-ferry-fatigue-1888",
+  "group": "travel",
+  "key": "ferry-fatigue",
+  "value": 1.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fatigue a ferry crossing adds; estimate"
+ },
+ {
+  "id": "travel-tour-from-season-1888",
+  "group": "travel",
+  "key": "tour-from-season",
+  "value": 1904,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): first season (start year) English clubs are asked on a summer tour to South America; estimate"
+ },
+ {
+  "id": "travel-tour-min-stature-1888",
+  "group": "travel",
+  "key": "tour-min-stature",
+  "value": 30,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): stature points a club needs to be invited on a tour; estimate"
+ },
+ {
+  "id": "travel-tour-games-1888",
+  "group": "travel",
+  "key": "tour-games",
+  "value": 4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): friendlies played on a tour; estimate"
+ },
+ {
+  "id": "travel-tour-game-gap-days-1888",
+  "group": "travel",
+  "key": "tour-game-gap-days",
+  "value": 3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days between two tour friendlies; estimate"
+ },
+ {
+  "id": "travel-tour-first-departure-days-1888",
+  "group": "travel",
+  "key": "tour-first-departure-days",
+  "value": 14,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): departure, days after 1 May; estimate"
+ },
+ {
+  "id": "travel-tour-latest-return-days-1888",
+  "group": "travel",
+  "key": "tour-latest-return-days",
+  "value": 118,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): latest day home, days after 1 May; estimate"
+ },
+ {
+  "id": "travel-tour-offer-window-days-1888",
+  "group": "travel",
+  "key": "tour-offer-window-days",
+  "value": 40,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): days after 1 May the invitation stays open; estimate"
+ },
+ {
+  "id": "travel-tour-keep-pence-per-man-day-1888",
+  "group": "travel",
+  "key": "tour-keep-pence-per-man-day",
+  "value": 60,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): keep of a man a day away from home, pence; estimate"
+ },
+ {
+  "id": "travel-tour-guarantee-pounds-1888",
+  "group": "travel",
+  "key": "tour-guarantee-pounds",
+  "value": 900,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): the hosts' guarantee for the whole tour, pounds, before the stature factor; estimate"
+ },
+ {
+  "id": "travel-tour-guarantee-stature-mul-1888",
+  "group": "travel",
+  "key": "tour-guarantee-stature-mul",
+  "value": 0.01,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): the guarantee grows by this share of the base per stature point (0.8 + points x this); estimate"
+ },
+ {
+  "id": "travel-tour-gate-pounds-1888",
+  "group": "travel",
+  "key": "tour-gate-pounds",
+  "value": 120,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): a tour friendly's gate, pounds; estimate"
+ },
+ {
+  "id": "travel-tour-gate-share-1888",
+  "group": "travel",
+  "key": "tour-gate-share",
+  "value": 0.4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): the visitors' share of a tour friendly's gate; estimate"
+ },
+ {
+  "id": "travel-tour-return-fatigue-per-game-1888",
+  "group": "travel",
+  "key": "tour-return-fatigue-per-game",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): fatigue each tour friendly adds; estimate"
+ },
+ {
+  "id": "travel-tour-goal-par-1888",
+  "group": "travel",
+  "key": "tour-goal-par",
+  "value": 1.6,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): goals a side of equal stature scores in a tour friendly; estimate"
+ },
+ {
+  "id": "travel-tour-goal-edge-1888",
+  "group": "travel",
+  "key": "tour-goal-edge",
+  "value": 40,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): stature points that double the goals; estimate"
+ },
+ {
+  "id": "travel-tour-host-stature-1888",
+  "group": "travel",
+  "key": "tour-host-stature",
+  "value": 35,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): stature of a generated host side; estimate"
+ },
+ {
+  "id": "travel-tour-ai-chance-1888",
+  "group": "travel",
+  "key": "tour-ai-chance",
+  "value": 0.25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): chance an AI club that is invited accepts the tour; estimate"
+ },
+ {
+  "id": "travel-tour-ai-max-1888",
+  "group": "travel",
+  "key": "tour-ai-max",
+  "value": 3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): most AI clubs on tour in one summer; estimate"
+ },
+ {
+  "id": "travel-tour-ai-reserve-mul-1888",
+  "group": "travel",
+  "key": "tour-ai-reserve-mul",
+  "value": 2.0,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): an AI club needs its tour cost times this in the bank; estimate"
+ },
+ {
+  "id": "travel-tour-rumour-chance-1888",
+  "group": "travel",
+  "key": "tour-rumour-chance",
+  "value": 0.3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "SEA-LEG-01 (D30): chance the tour's paper mentions a man the hosts admired (news only, no signing); estimate"
+ },
+ {
+  "id": "travel-air-from-season-1888",
+  "group": "travel",
+  "key": "air-from-season",
+  "value": 1950,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): first season (start year) a continental away leg is flown; estimate"
+ },
+ {
+  "id": "travel-air-kmh-1888",
+  "group": "travel",
+  "key": "air-kmh",
+  "value": 400,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): a 1950s-60s airliner's speed, ground to ground in the air; estimate"
+ },
+ {
+  "id": "travel-air-airport-hours-1888",
+  "group": "travel",
+  "key": "air-airport-hours",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): hours at the two airports and the roads to the grounds; estimate"
+ },
+ {
+  "id": "travel-air-unknown-km-1888",
+  "group": "travel",
+  "key": "air-unknown-km",
+  "value": 1500,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): km flown when a ground has no known place; estimate"
+ },
+ {
+  "id": "travel-air-party-1888",
+  "group": "travel",
+  "key": "air-party",
+  "value": 18,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): men in the travelling party (players, trainer, directors); estimate"
+ },
+ {
+  "id": "travel-air-fare-pounds-per-man-1888",
+  "group": "travel",
+  "key": "air-fare-pounds-per-man",
+  "value": 30,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): one man's charter fare one way, pounds; estimate"
+ },
+ {
+  "id": "travel-air-hotel-pounds-per-man-night-1888",
+  "group": "travel",
+  "key": "air-hotel-pounds-per-man-night",
+  "value": 8,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): one man's hotel night abroad with meals, pounds; estimate"
+ },
+ {
+  "id": "travel-air-fatigue-base-1888",
+  "group": "travel",
+  "key": "air-fatigue-base",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): fatigue of a flight before the hours count; estimate"
+ },
+ {
+  "id": "travel-air-fatigue-per-hour-1888",
+  "group": "travel",
+  "key": "air-fatigue-per-hour",
+  "value": 1.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): fatigue per hour of the journey by air; estimate"
+ },
+ {
+  "id": "travel-air-fatigue-max-1888",
+  "group": "travel",
+  "key": "air-fatigue-max",
+  "value": 16,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): most fatigue a flight adds; estimate"
+ },
+ {
+  "id": "travel-air-keep-day-before-1888",
+  "group": "travel",
+  "key": "air-keep-day-before",
+  "value": 0.5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): share of the flight's fatigue left when the party flies the day before; estimate"
+ },
+ {
+  "id": "travel-air-keep-two-days-1888",
+  "group": "travel",
+  "key": "air-keep-two-days",
+  "value": 0.2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): share of the flight's fatigue left when the party flies two days before; estimate"
+ },
+ {
+  "id": "travel-air-letter-days-1888",
+  "group": "travel",
+  "key": "air-letter-days",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): days before the away leg the travel-choice letter arrives; estimate"
+ },
+ {
+  "id": "travel-air-ai-early-pounds-1888",
+  "group": "travel",
+  "key": "air-ai-early-pounds",
+  "value": 5000,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CONT-13 (D30): an AI club flies two days before when its balance holds this, pounds; estimate"
+ }
+]

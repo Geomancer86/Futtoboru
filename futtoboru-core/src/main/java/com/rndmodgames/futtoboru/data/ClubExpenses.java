@@ -33,7 +33,10 @@ public class ClubExpenses implements Serializable {
     
     // Staff Wages
     private BigDecimal staffWages = BigDecimal.ZERO; // Trainer, groundsmen, etc.
-    
+
+    /** BUG-10: the club secretary's weekly salary (the player at his own club); absent (zero) in older saves. */
+    private BigDecimal secretaryWage = BigDecimal.ZERO;
+
     // Stadium & Ground Maintenance
     private BigDecimal stadiumMaintenance = BigDecimal.ZERO; // Stands, facilities
     private BigDecimal pitchMaintenance = BigDecimal.ZERO; // Pitch upkeep
@@ -58,6 +61,12 @@ public class ClubExpenses implements Serializable {
     
     // Interest on the overdraft (G-12)
     private BigDecimal interestExpenses = BigDecimal.ZERO;
+
+    /**
+     * SCOT-PLAY-2: the week's "expenses" paid to the men of a strictly amateur Scottish club (broken time, travel;
+     * engine/era/AmateurExpenses). Part of {@link #calculateTotal()}; absent (zero) in older saves and other clubs.
+     */
+    private BigDecimal menExpenses = BigDecimal.ZERO;
     
     // Calculated Total
     private BigDecimal totalExpenses = BigDecimal.ZERO;
@@ -67,10 +76,38 @@ public class ClubExpenses implements Serializable {
      * {@link #calculateTotal()}; absent (zero) in older saves.
      */
     private BigDecimal subscriptions = BigDecimal.ZERO;
+
+    /**
+     * S-02: a one-off income booked with a {@code ONE_OFF} record (retaining fees repaid when a man is let go to a
+     * rival). Income, so not part of {@link #calculateTotal()}; absent (zero) in older saves.
+     */
+    private BigDecimal otherIncome = BigDecimal.ZERO;
     
     /**
      * Metadata for calculation context
      */
+    /** VH-4b: what a one-off record was for (MEDICAL, FINE), so the finance screen can name it; null otherwise. */
+    private String tag;
+
+    public String getTag() {
+        return tag;
+    }
+
+    public void setTag(String tag) {
+        this.tag = tag;
+    }
+
+    /** ECO-10: a line explaining a one-off record (a fee across moneys names both amounts and the rate); or null. */
+    private String memo;
+
+    public String getMemo() {
+        return memo;
+    }
+
+    public void setMemo(String memo) {
+        this.memo = memo;
+    }
+
     private Integer rosterSize; // For scaling calculations
     private Integer stadiumCapacity; // For scaling calculations
     private BigDecimal stadiumValue; // For maintenance calculations
@@ -93,6 +130,7 @@ public class ClubExpenses implements Serializable {
         totalExpenses = BigDecimal.ZERO
             .add(getPlayerWages())
             .add(getStaffWages())
+            .add(getSecretaryWage())
             .add(getStadiumMaintenance())
             .add(getPitchMaintenance())
             .add(getMaterialsEquipment())
@@ -101,11 +139,21 @@ public class ClubExpenses implements Serializable {
             .add(getAdministrativeExpenses())
             .add(getStadiumRent())
             .add(getOtherExpenses())
-            .add(getInterestExpenses());
+            .add(getInterestExpenses())
+            .add(getMenExpenses());
         return totalExpenses;
     }
     
     // Getters and Setters
+    /** SCOT-PLAY-2: the men's expenses of the week (zero for a club that pays none) */
+    public BigDecimal getMenExpenses() {
+        return menExpenses != null ? menExpenses : BigDecimal.ZERO;
+    }
+
+    public void setMenExpenses(BigDecimal menExpenses) {
+        this.menExpenses = menExpenses != null ? menExpenses : BigDecimal.ZERO;
+    }
+
     public BigDecimal getInterestExpenses() {
         return interestExpenses != null ? interestExpenses : BigDecimal.ZERO;
     }
@@ -170,6 +218,14 @@ public class ClubExpenses implements Serializable {
         this.staffWages = staffWages;
     }
 
+    public BigDecimal getSecretaryWage() {
+        return secretaryWage != null ? secretaryWage : BigDecimal.ZERO;
+    }
+
+    public void setSecretaryWage(BigDecimal secretaryWage) {
+        this.secretaryWage = secretaryWage;
+    }
+
     public BigDecimal getStadiumMaintenance() {
         return stadiumMaintenance != null ? stadiumMaintenance : BigDecimal.ZERO;
     }
@@ -227,6 +283,14 @@ public class ClubExpenses implements Serializable {
     }
 
     /** G-12a: the week's subscriptions income (never an expense) */
+    public BigDecimal getOtherIncome() {
+        return otherIncome != null ? otherIncome : BigDecimal.ZERO;
+    }
+
+    public void setOtherIncome(BigDecimal otherIncome) {
+        this.otherIncome = otherIncome;
+    }
+
     public BigDecimal getSubscriptions() {
         return subscriptions != null ? subscriptions : BigDecimal.ZERO;
     }

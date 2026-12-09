@@ -1,0 +1,430 @@
+{
+  "batch": "RP-ARG65S3",
+  "season": "1965",
+  "source_batch": "RP-ARG65S",
+  "source": "es.wikipedia.org player articles, each fetched once; values as printed on the article",
+  "identities": [
+    {
+      "printed": "Aldo Poy",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Aldo_Poy",
+      "full_name": "Aldo Pedro Poy",
+      "birth_date": null,
+      "birthplace": "Rosario, Santa Fe",
+      "position": "delantero",
+      "club_span_quoted": "infobox Años activo 1965-1975 (Rosario Central); table row 1965: 10 apps",
+      "birth_dates_seen": [
+        "1945-09-14",
+        "1945-07-28"
+      ],
+      "note": "birth date conflict inside the page: lead 14 September 1945 vs infobox 28 July 1945; neither set"
+    },
+    {
+      "printed": "Edgardo Andrada",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Edgardo_Andrada",
+      "full_name": "Edgardo Norberto Andrada",
+      "birth_date": "1939-01-02",
+      "birthplace": "Rosario, Santa Fe",
+      "position": "arquero",
+      "club_span_quoted": "Rosario Central (1959-1969)"
+    },
+    {
+      "printed": "Carlos Bulla",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Carlos_Bulla",
+      "full_name": "Carlos Alberto Bulla",
+      "birth_date": "1943-10-06",
+      "birthplace": "Oliveros, Santa Fe",
+      "position": "delantero",
+      "club_span_quoted": "Rosario Central (1963-1966)"
+    },
+    {
+      "printed": "Néstor Manfredi",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/N%C3%A9stor_Manfredi",
+      "full_name": "Néstor Manfredi",
+      "birth_date": "1942-08-22",
+      "birthplace": "Rosario, Santa Fe",
+      "position": "delantero",
+      "club_span_quoted": "Rosario Central (1961-1965)",
+      "note": "span ends 1965; URL from es Anexo list"
+    },
+    {
+      "printed": "Norberto Bautista",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Norberto_Claudio_Bautista",
+      "full_name": "Norberto Claudio Bautista",
+      "birth_date": "1940-12-30",
+      "birthplace": "Rosario, Santa Fe",
+      "position": "defensor (marcador de punta izquierda)",
+      "club_span_quoted": "Rosario Central 1959-1967 (119 apps)",
+      "note": "article title Norberto Claudio Bautista; URL from es Anexo list of Rosario Central players"
+    },
+    {
+      "printed": "Domingo Aranda",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Domingo_Pausides_Aranda",
+      "full_name": "Domingo Pausides Aranda",
+      "birth_date": null,
+      "birthplace": "Gualeguaychu, Entre Rios",
+      "position": "defensor",
+      "club_span_quoted": "Rosario Central (1961-1966)",
+      "birth_dates_seen": [
+        "1937-01-04",
+        "1935 (category year only)"
+      ],
+      "note": "birth conflict inside the page: text/infobox 4 January 1937 vs category Nacidos en 1935; neither set; URL from es Anexo list"
+    },
+    {
+      "printed": "José Casares",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Casares_(futbolista)",
+      "full_name": "José Casares",
+      "birth_date": "1938-10-15",
+      "birthplace": "La Banda, Santiago del Estero",
+      "position": "defensor",
+      "club_span_quoted": "Rosario Central (1960-1967)",
+      "note": "URL from es Anexo list"
+    },
+    {
+      "printed": "José Mesiano",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Agust%C3%ADn_Mesiano",
+      "full_name": "José Agustín Mesiano",
+      "birth_date": "1942-05-01",
+      "birthplace": "Buenos Aires",
+      "position": "defensor central",
+      "club_span_quoted": "Rosario Central | Argentina | 1965-1972",
+      "note": "printed José Mesiano, article José Agustín Mesiano (Anexo list shows the long form); joined 1965"
+    },
+    {
+      "printed": "Ricardo Giménez",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Ricardo_Gim%C3%A9nez",
+      "full_name": "Ricardo Fortunato Giménez",
+      "birth_date": "1937-02-26",
+      "birthplace": "Granadero Baigorria, Santa Fe",
+      "position": "delantero (puntero izquierdo)",
+      "club_span_quoted": "Rosario Central (1961-1965)",
+      "note": "URL from es Anexo list (a guessed Ricardo_Giménez_(futbolista) was 404, dead, not retried); span ends 1965"
+    },
+    {
+      "printed": "Otto Sesana",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Otto_Sesana",
+      "full_name": "Otto Norberto Sesana",
+      "birth_date": "1943-07-16",
+      "birthplace": "Pujato, Santa Fe",
+      "position": "defensor",
+      "club_span_quoted": "Rosario Central (1963-1969)"
+    },
+    {
+      "printed": "Adolfo Bielli",
+      "club": "rosario-central",
+      "article_url": "https://es.wikipedia.org/wiki/Adolfo_Bielli",
+      "full_name": "Adolfo Alberto Bielli",
+      "birth_date": "1940-06-15",
+      "birthplace": "Buenos Aires",
+      "position": "delantero (puntero izquierdo)",
+      "club_span_quoted": "Rosario Central (1965-1968)",
+      "note": "joined in 1965"
+    },
+    {
+      "printed": "Eladio Zárate",
+      "club": "club-atletico-huracan",
+      "article_url": "https://es.wikipedia.org/wiki/Eladio_Z%C3%A1rate",
+      "full_name": "Eladio Zárate León",
+      "birth_date": "1942-01-14",
+      "birthplace": "Alberdi, Paraguay",
+      "position": "delantero",
+      "club_span_quoted": "Huracán | 1965 (Como jugador table)",
+      "note": "one-year span"
+    },
+    {
+      "printed": "Carlos Buttice",
+      "club": "club-atletico-huracan",
+      "article_url": "https://es.wikipedia.org/wiki/Carlos_Buttice",
+      "full_name": "Carlos Adolfo Buttice",
+      "birth_date": "1942-12-17",
+      "birthplace": "Monte Grande, Buenos Aires",
+      "position": "arquero",
+      "club_span_quoted": "Huracán, Argentina, 1965; text: debut in primera 1965 at Huracán",
+      "note": "moved to San Lorenzo a year later per text"
+    },
+    {
+      "printed": "Héctor Facundo",
+      "club": "club-atletico-huracan",
+      "article_url": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Facundo",
+      "full_name": "Héctor Osvaldo Facundo",
+      "birth_date": "1937-11-27",
+      "birthplace": "Buenos Aires",
+      "position": "extremo derecho",
+      "club_span_quoted": "1964 - 1965 | Huracán | Primera División | 15 | 5",
+      "note": "span ends 1965"
+    },
+    {
+      "printed": "Jorge Ginarte",
+      "club": "club-atletico-huracan",
+      "article_url": "https://es.wikipedia.org/wiki/Jorge_Ginarte",
+      "full_name": "Jorge Ginarte",
+      "birth_date": "1940-05-16",
+      "birthplace": "Buenos Aires",
+      "position": "defensor",
+      "club_span_quoted": "prose only: \"De ahí es llamado a Huracán en 1963\" and spent five seasons with the club",
+      "evidence": "weaker: prose",
+      "note": "WEAKER: prose, no year table for Huracán; covering 1965 is derived from \"five seasons\" from 1963"
+    },
+    {
+      "printed": "Carlos Griguol",
+      "club": "club-atletico-atlanta",
+      "article_url": "https://es.wikipedia.org/wiki/Carlos_Griguol",
+      "full_name": "Carlos Timoteo Griguol",
+      "birth_date": null,
+      "birthplace": "Las Palmas, Córdoba",
+      "position": "volante (centrocampista defensivo)",
+      "club_span_quoted": "Atlanta 1957-1965 (infobox Como jugador)",
+      "birth_dates_seen": [
+        "1934-09-04",
+        "1936-09-04"
+      ],
+      "note": "birth conflict inside the page: infobox/lead 4 September 1934 vs section text 4 September 1936; neither set; span ends 1965"
+    },
+    {
+      "printed": "Bernardo Acosta",
+      "club": "club-atletico-lanus",
+      "article_url": "https://es.wikipedia.org/wiki/Bernardo_Acosta",
+      "full_name": "Bernardo Acosta Miranda",
+      "birth_date": "1944-08-02",
+      "birthplace": "Asunción, Paraguay",
+      "position": "delantero",
+      "club_span_quoted": "CA Lanús | Argentina | 1962-1968",
+      "note": "URL from es Anexo list"
+    },
+    {
+      "printed": "Juan De Mario",
+      "club": "club-atletico-lanus",
+      "article_url": "https://es.wikipedia.org/wiki/Juan_Jos%C3%A9_De_Mario",
+      "full_name": "Juan José De Mario",
+      "birth_date": "1941-09-29",
+      "birthplace": "Buenos Aires",
+      "position": "delantero",
+      "club_span_quoted": "CA Lanús | Argentina | 1964-1969",
+      "note": "URL from es Anexo list"
+    },
+    {
+      "printed": "Angel Silva",
+      "club": "club-atletico-lanus",
+      "article_url": "https://es.wikipedia.org/wiki/%C3%81ngel_Silva",
+      "full_name": "Ángel Manuel Silva",
+      "birth_date": "1942-03-05",
+      "birthplace": "San Martín, Buenos Aires",
+      "position": "delantero",
+      "club_span_quoted": "Lanús: 1964-1970 (career table)",
+      "note": "printed Angel (no accent), article Ángel; URL from es Anexo list"
+    },
+    {
+      "printed": "Juan Guidi",
+      "club": "club-atletico-lanus",
+      "article_url": "https://es.wikipedia.org/wiki/Juan_H%C3%A9ctor_Guidi",
+      "full_name": "Juan Héctor Guidi",
+      "birth_date": "1930-07-11",
+      "birthplace": "Avellaneda, Buenos Aires",
+      "position": "mediocampista",
+      "club_span_quoted": "Club Atlético Lanús | 1963-1966 (second spell)",
+      "note": "printed Juan Guidi, article Juan Héctor Guidi (title also Héctor Guidi); URL from es Anexo list"
+    },
+    {
+      "printed": "Ramón Cabrero",
+      "club": "club-atletico-lanus",
+      "article_url": "https://es.wikipedia.org/wiki/Ram%C3%B3n_Cabrero",
+      "full_name": "Ramón Armando Cabrero Muñiz",
+      "birth_date": "1947-11-07",
+      "birthplace": "Santander, Cantabria, España",
+      "position": "centrocampista",
+      "club_span_quoted": "Lanús (1965-1968) infobox player row",
+      "note": "URL from es Anexo list"
+    },
+    {
+      "printed": "Carlos Minoián",
+      "club": "gimnasia-y-esgrima-la-plata",
+      "article_url": "https://es.wikipedia.org/wiki/Carlos_Minoian",
+      "full_name": "Carlos José Minoian",
+      "birth_date": "1939-04-21",
+      "birthplace": "Berisso, Buenos Aires",
+      "position": "arquero",
+      "club_span_quoted": "Gimnasia y Esgrima La Plata | Argentina | 1961-1965",
+      "name_from_article": "Carlos José Minoian",
+      "note": "printed with accent Minoián, article spells Minoian; span ends 1965"
+    },
+    {
+      "printed": "Héctor Antonio",
+      "club": "gimnasia-y-esgrima-la-plata",
+      "article_url": "https://es.wikipedia.org/wiki/H%C3%A9ctor_Antonio",
+      "full_name": "Héctor Edelmiro Antonio",
+      "birth_date": "1929-07-09",
+      "birthplace": "Chivilcoy, Buenos Aires",
+      "position": "delantero (entreala izquierdo)",
+      "club_span_quoted": "Gimnasia y Esgrima La Plata (1962-1966)",
+      "note": "article full name has a middle name"
+    },
+    {
+      "printed": "Walter Davoine",
+      "club": "gimnasia-y-esgrima-la-plata",
+      "article_url": "https://es.wikipedia.org/wiki/Walter_Davoine",
+      "full_name": "Walter Davoine",
+      "birth_date": "1935-03-27",
+      "birthplace": "Montevideo, Uruguay",
+      "position": "defensor",
+      "club_span_quoted": "Gimnasia de La Plata | Argentina | 1961 - 1965 (\"jugó hasta 1965\")",
+      "note": "span ends 1965"
+    },
+    {
+      "printed": "José Yudica",
+      "club": "platense",
+      "article_url": "https://es.wikipedia.org/wiki/Jos%C3%A9_Yudica",
+      "full_name": "José Yudica",
+      "birth_date": "1936-02-26",
+      "birthplace": "Rosario, Santa Fe",
+      "position": "mediocampista",
+      "club_span_quoted": "Platense: 1965-1966 (infobox table)"
+    },
+    {
+      "printed": "Néstor Togneri",
+      "club": "platense",
+      "article_url": "https://es.wikipedia.org/wiki/N%C3%A9stor_Togneri",
+      "full_name": "Néstor Rubén Togneri",
+      "birth_date": "1942-11-27",
+      "birthplace": "San Martín, Buenos Aires",
+      "position": "defensor",
+      "club_span_quoted": "prose only: Club Atlético Platense \"entre 1957 ... y 1967\"",
+      "evidence": "weaker: prose",
+      "note": "WEAKER: prose, infobox has no club rows"
+    },
+    {
+      "printed": "Roberto Puppo",
+      "club": "argentinos-juniors",
+      "article_url": "https://es.wikipedia.org/wiki/Roberto_Puppo",
+      "full_name": "Roberto Jesús Puppo",
+      "birth_date": "1937-01-15",
+      "birthplace": "Rosario",
+      "position": "mediocampista (centrocampista ofensivo)",
+      "club_span_quoted": "Argentinos Juniors: 1962-1969",
+      "note": "infobox birthplace text says Santa Fe (links to Rosario); lead and category say Rosario"
+    },
+    {
+      "printed": "Hugo Gatti",
+      "club": "river-plate-buenos-aires",
+      "article_url": "https://es.wikipedia.org/wiki/Hugo_Gatti",
+      "full_name": "Hugo Orlando Gatti Caire",
+      "birth_date": "1944-08-19",
+      "birthplace": "Carlos Tejedor, Buenos Aires",
+      "position": "arquero",
+      "club_span_quoted": "River Plate (1964-68)",
+      "note": "OVERLAP: already staged as hugo-gatti-1944 (born 1944-08-19, same date); not linked here"
+    },
+    {
+      "printed": "Luis Artime",
+      "club": "river-plate-buenos-aires",
+      "article_url": "https://es.wikipedia.org/wiki/Luis_Artime",
+      "full_name": "Luis Artime",
+      "birth_date": "1938-12-02",
+      "birthplace": "Palmira, Mendoza",
+      "position": "delantero",
+      "club_span_quoted": "River Plate: transferred 1962; stats cover 1962-1965; Independiente from 1966",
+      "note": "span from text and stats table, not infobox rows"
+    },
+    {
+      "printed": "Jorge Solari",
+      "club": "river-plate-buenos-aires",
+      "article_url": "https://es.wikipedia.org/wiki/Jorge_Solari",
+      "full_name": "Jorge Raúl Solari",
+      "birth_date": "1941-11-11",
+      "birthplace": "Buenos Aires",
+      "position": "mediocampista",
+      "club_span_quoted": "River Plate | Argentina | 1964-1969",
+      "note": "OVERLAP: already staged as jorge-solari-1941 (same date); not linked here; URL Jorge_Solari redirects to Jorge Solari (futbolista)"
+    },
+    {
+      "printed": "César Menotti",
+      "club": "boca-juniors",
+      "article_url": "https://es.wikipedia.org/wiki/C%C3%A9sar_Luis_Menotti",
+      "full_name": "César Luis Menotti",
+      "birth_date": null,
+      "birthplace": "Rosario, Santa Fe",
+      "position": "mediocampista",
+      "club_span_quoted": "Boca Juniors (1965-1966)",
+      "birth_dates_seen": [
+        "1938-10-22",
+        "1938-11-05"
+      ],
+      "note": "birth conflict inside the page: 22 October 1938 (his statement, infobox/lead) vs registered 5 November; neither set; printed César Menotti, article César Luis Menotti"
+    },
+    {
+      "printed": "Oreste Corbatta",
+      "club": "boca-juniors",
+      "article_url": "https://es.wikipedia.org/wiki/Oreste_Corbatta",
+      "full_name": "Oreste Osmar Corbatta",
+      "birth_date": "1936-03-11",
+      "birthplace": "Daireaux, Buenos Aires",
+      "position": "extremo derecho",
+      "club_span_quoted": "C. A. Boca Juniors (1963-1965)",
+      "note": "span ends 1965; article notes media spelling Orestes Omar"
+    },
+    {
+      "printed": "Carlos Pachamé",
+      "club": "estudiantes-la-plata",
+      "article_url": "https://es.wikipedia.org/wiki/Carlos_Pacham%C3%A9",
+      "full_name": "Carlos Pachamé",
+      "birth_date": "1944-02-25",
+      "birthplace": "Fortín Olavarría, Buenos Aires",
+      "position": "centrocampista (defensivo)",
+      "club_span_quoted": "Estudiantes de La Plata, Argentina, 1963-1972",
+      "note": "full name not stated in article body"
+    },
+    {
+      "printed": "Rogelio Antonio Domínguez",
+      "club": "velez-sarsfield",
+      "article_url": "https://es.wikipedia.org/wiki/Rogelio_Dom%C3%ADnguez",
+      "full_name": "Rogelio Antonio Domínguez López",
+      "birth_date": "1931-03-09",
+      "birthplace": "Buenos Aires",
+      "position": "guardameta",
+      "club_span_quoted": "Vélez Sarsfield | 1964-1965",
+      "name_from_article": "Rogelio Antonio Domínguez",
+      "note": "printed form in RP-ARG65S is Rogelio Antonio Dom?nguez (U+FFFD); article spelling in name_from_article; span ends 1965"
+    },
+    {
+      "printed": "Angel Bargas",
+      "club": "racing-club-avellaneda",
+      "article_url": "https://es.wikipedia.org/wiki/%C3%81ngel_Bargas",
+      "full_name": "Ángel Hugo Bargas",
+      "birth_date": "1946-10-29",
+      "birthplace": "Buenos Aires",
+      "position": "defensor",
+      "club_span_quoted": "Racing Club: 1965 (clubs table; professional debut 1965)",
+      "note": "printed Angel, article Ángel; one-year span"
+    },
+    {
+      "printed": "Alberto Rendo",
+      "club": "san-lorenzo-de-almagro",
+      "article_url": "https://es.wikipedia.org/wiki/Alberto_Rendo",
+      "full_name": "Alberto Rendo",
+      "birth_date": "1940-01-03",
+      "birthplace": "Buenos Aires",
+      "position": "centrocampista",
+      "club_span_quoted": "San Lorenzo de Almagro (1965-1969)",
+      "note": "joined 1965"
+    },
+    {
+      "printed": "Victorio Casa",
+      "club": "san-lorenzo-de-almagro",
+      "article_url": "https://es.wikipedia.org/wiki/Victorio_Casa",
+      "full_name": "Victorio Francisco Casa",
+      "birth_date": "1943-10-28",
+      "birthplace": "Mar del Plata, Buenos Aires",
+      "position": "delantero",
+      "club_span_quoted": "San Lorenzo de Almagro | Argentina | 1962-1966"
+    }
+  ]
+}

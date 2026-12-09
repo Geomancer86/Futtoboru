@@ -1,0 +1,432 @@
+[
+  {
+    "season": "1902-03",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox Opened 2 September 1899, tenant \"Sheffield Wednesday (1899-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Sunderland (1898-1997)\"; lead \"home of Sunderland from 1898 to 1997\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground_(Stoke)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox Opened March 1878, Closed May 1997; lead \"home ground of Stoke City from 1878 until 1997\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"West Bromwich Albion (1900-present)\", Opened 3 September 1900; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Bury (1885-2019, 2023-)\"; lead \"continuous use by Bury until August 2019\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Nottingham Forest (1898-present)\", Opened 3 September 1898; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Wolverhampton Wanderers (1889-present)\", Opened 1889; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Everton (1892-2025)\", Opened 24 August 1892."
+  },
+  {
+    "season": "1902-03",
+    "club": "middlesbrough",
+    "ground": "linthorpe-road-middlesbrough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: Middlesbrough F.C. article: \"moved into the Linthorpe Road ground in 1882\" and \"had to move to a new ground in 1903, Ayresome Park\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Newcastle United (1892-present)\", Opened 1892; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenancy \"Notts County F.C. (1873-1877, 1894-1910)\"; text says the club \"finally left in 1910\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"1881, 1890-present\"; lead \"since 1890\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Grimsby Town (1899-present)\", Opened 2 September 1899; text \"moved into their new Blundell Park stadium in the summer of 1899\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Bolton Wanderers F.C. (1895-1997)\"; lead \"between 1895 and 1997\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Royal/Woolwich Arsenal (1888-1890, 1893-1913)\"; text says the club moved back before the start of 1893-94."
+  },
+  {
+    "season": "1902-03",
+    "club": "bristol-city",
+    "ground": "st-johns-lane-bristol",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_John%27s_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: lead \"the home ground of Bristol City between 1894 and 1904\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "newton-heath",
+    "ground": "bank-street-clayton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bank_Street_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Manchester United F.C. (1893-1910; known as Newton Heath, 1893-1902)\"; club id newton-heath is Manchester United from April 1902."
+  },
+  {
+    "season": "1902-03",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox Opened 1871, Closed 2010; lead has the ground the historic home of Chesterfield in use from 1871 until the club left in July 2010 (no separate tenants field)."
+  },
+  {
+    "season": "1902-03",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Preston North End F.C. (1878-present)\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Barnsley (1887-present)\", Opened 1888; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "burslem-port-vale",
+    "ground": "athletic-ground-cobridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Cobridge)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Port Vale F.C. (1886-1913)\", Opened 4 September 1886 (the ground record R-65 text names 1892-93 use; the page prints 1886-1913)."
+  },
+  {
+    "season": "1902-03",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Lincoln City (1895-present)\", Opened 1895; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Glossop North End (1898-1955)\"."
+  },
+  {
+    "season": "1902-03",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Gainsborough Trinity (1884-)\"; text \"moved to the ground in 1884\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "burton-united",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Burton United: 1901-1910\", Burton Swifts 1890-1901 (United formed 1901 from the merger); Opened 1890."
+  },
+  {
+    "season": "1902-03",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Blackpool F.C. (1900, 1901-present)\"; text \"start of the 1901-02 season ... permanent home\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Leicester City FC (1891-2002)\", Opened 1891, Closed 2002; body text says the club was then named Leicester Fosse."
+  },
+  {
+    "season": "1902-03",
+    "club": "doncaster-rovers",
+    "ground": "intake-ground-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intake_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: lead \"home ground of Doncaster Rovers between 1885 and 1919\"; body: started playing there in 1885, moved to Bennetthorpe in 1919 (infobox prints no years)."
+  },
+  {
+    "season": "1902-03",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Stockport County (1902-present)\", Opened 1891; text \"moved there from Green Lane in 1902\", first game v Gainsborough Trinity in 1902; open end, start printed, club still there."
+  },
+  {
+    "season": "1902-03",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Burnley F.C. (1883-present)\", Opened 17 February 1883; open end, start printed, club still there."
+  },
+  {
+    "season": "1903-04",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Barnsley (1887-present)\", Opened 1888; open end, start printed, club still there."
+  },
+  {
+    "season": "1903-04",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Gainsborough Trinity (1884-)\"; text \"moved to the ground in 1884\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1903-04",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox Opened 1871, Closed 2010; lead has the ground the historic home of Chesterfield in use from 1871 until the club left in July 2010 (no separate tenants field)."
+  },
+  {
+    "season": "1903-04",
+    "club": "burton-united",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Burton United: 1901-1910\", Burton Swifts 1890-1901 (United formed 1901 from the merger); Opened 1890."
+  },
+  {
+    "season": "1903-04",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Blackpool F.C. (1900, 1901-present)\"; text \"start of the 1901-02 season ... permanent home\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1903-04",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Stockport County (1902-present)\", Opened 1891; text \"moved there from Green Lane in 1902\", first game v Gainsborough Trinity in 1902; open end, start printed, club still there."
+  },
+  {
+    "season": "1903-04",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Glossop North End (1898-1955)\"."
+  },
+  {
+    "season": "1904-05",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox Opened 1871, Closed 2010; lead has the ground the historic home of Chesterfield in use from 1871 until the club left in July 2010 (no separate tenants field)."
+  },
+  {
+    "season": "1904-05",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Gainsborough Trinity (1884-)\"; text \"moved to the ground in 1884\"; open end, start printed, club still there."
+  },
+  {
+    "season": "1904-05",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenant \"Barnsley (1887-present)\", Opened 1888; open end, start printed, club still there."
+  },
+  {
+    "season": "1904-05",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Glossop North End (1898-1955)\"."
+  },
+  {
+    "season": "1904-05",
+    "club": "burton-united",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: infobox tenants \"Burton United: 1901-1910\", Burton Swifts 1890-1901 (United formed 1901 from the merger); Opened 1890."
+  },
+  {
+    "season": "1904-05",
+    "club": "doncaster-rovers",
+    "ground": "intake-ground-doncaster",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Intake_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-777: lead \"home ground of Doncaster Rovers between 1885 and 1919\"; body: started playing there in 1885, moved to Bennetthorpe in 1919 (infobox prints no years)."
+  }
+]

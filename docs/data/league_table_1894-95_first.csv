@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1894-95,1,sunderland,30,21,5,4,80,37,47,champions,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,2,everton,30,18,6,6,82,50,42,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,3,aston-villa,30,17,5,8,82,43,39,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,4,preston-north-end,30,15,5,10,62,46,35,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,5,blackburn-rovers,30,11,10,9,59,49,32,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,6,sheffield-united,30,14,4,12,57,55,32,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,7,nottingham-forest,30,13,5,12,50,56,31,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,8,sheffield-wednesday,30,12,4,14,50,55,28,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,9,burnley,30,11,4,15,44,56,26,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,10,bolton-wanderers,30,9,7,14,61,62,25,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,11,wolverhampton-wanderers,30,9,7,14,43,63,25,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,12,small-heath,30,9,7,14,50,74,25,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,13,west-bromwich-albion,30,10,4,16,51,66,24,,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,14,stoke,30,9,6,15,50,67,24,test match v Newton Heath won 3-0: stayed up,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,15,derby-county,30,7,9,14,45,68,23,test match v Notts County won 2-1: stayed up,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League
+1894-95,16,liverpool,30,7,8,15,51,70,22,test match v Bury lost 0-1: relegated,SRC:https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League

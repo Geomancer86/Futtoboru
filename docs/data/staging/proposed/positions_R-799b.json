@@ -1,0 +1,23 @@
+{
+  "_comment": "R-799b: positions for symmetric/widened short-name matches (D61 PM) with no staged position row.",
+  "rows": [
+    {
+      "person": "alf-strange-burslem-port-vale-1865",
+      "nameAsPrinted": "Alfred Strange",
+      "club": "burslem-port-vale",
+      "season": "1925-26",
+      "position": "half-back",
+      "printedAs": "HB",
+      "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    },
+    {
+      "person": "wallace-harris-small-heath-1865",
+      "nameAsPrinted": "Wally Harris",
+      "club": "small-heath",
+      "season": "1925-26",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+    }
+  ]
+}

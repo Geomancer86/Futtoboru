@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1920,1,sport-inca-lima,16,,,,,,,champions (first title); RSSSF and es Wikipedia,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,2,sport-progreso-lima,16,,,,,,,runners-up,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,3,alianza-lima,16,,,,,,,"printed ""Sport Alianza"" (renamed Alianza Lima in 1920)",SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,4,sportivo-jorge-chavez-lima,16,,,,,,,"es Wikipedia ""Sportivo Jorge Chávez""; RSSSF ""Jorge Chávez No. 2""; PM 2026-12-05: es Wikipedia name only (RSSSF prints only the top two this year) -> own id; same club as jorge-chavez-no-2-lima undecided",SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,5,sport-jose-galvez-lima,16,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,6,jorge-chavez-lima,16,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,7,sport-huascar-lima,16,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,8,association-alianza-lima,16,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920
+1920,9,sport-saenz-pena-lima,16,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1920.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1920

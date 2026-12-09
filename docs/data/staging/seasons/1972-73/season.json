@@ -1,0 +1,43 @@
+{
+  "id": "1972-73",
+  "name": "1972-73 Season",
+  "description": "Staged pack for the 1972-73 season: the Mexico Primera Division (reference; start state stays 1888-89).",
+  "start": "1972-09-28T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex73.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1972-73",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1972-73 Primera Division",
+      "participants": [
+        "cruz-azul",
+        "atlas-guadalajara",
+        "club-leon",
+        "club-america-mexico-city",
+        "deportivo-toluca",
+        "necaxa-mexico-city",
+        "pumas-unam",
+        "puebla-fc",
+        "cd-guadalajara",
+        "atlante-mexico-city",
+        "monterrey-mexico-1956",
+        "cd-veracruz",
+        "cd-oro-guadalajara",
+        "san-luis-de-potosi",
+        "club-atletico-zacatepec",
+        "cd-torreon-mexico",
+        "cd-laguna-torreon",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex73.html"
+      ],
+      "notes": "R-911: Primera Division 1972-73: 18 clubs in two groups of nine (Pirata Fuente, Juan Carreno), 34 rounds, 306 regular-season matches (printed [Sep 28] to [May 20], year not printed so dates blank; postponed matches staged once as the rescheduled match), plus the round 22 Puebla v America match suspended at 89 (scoreless row, not counted) and its replay, and the round 33 Torreon v Laguna match suspended by rain (scoreless row, not counted) and its continuation: 308 rows. Cruz Azul champions (2-1 aet over Leon in the final play-off); Pachuca relegated after the relegation play-offs, Ciudad Madero promoted (as printed). Atletico Espanol = necaxa-mexico-city (as in R-908). All 18 computed rows equal the printed rows."
+    }
+  ]
+}

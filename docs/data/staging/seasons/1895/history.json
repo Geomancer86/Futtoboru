@@ -1,0 +1,36 @@
+[
+  {
+    "id": "history-league-table-1895",
+    "kind": "other",
+    "date": "1895",
+    "clubs": [
+      "lomas-athletic",
+      "lomas-academy",
+      "flores-athletic",
+      "buenos-aires-english-high-school",
+      "retiro-athletic-club",
+      "quilmes-rovers"
+    ],
+    "summary": "Final 1895 table as printed by RSSSF (position, club, played-won-drawn-lost, goals, points; ~ marks provisional figures): 1 lomas-athletic 10-8-2-0 ~29:~8 18; 2 lomas-academy 10-6-1-3 ~20:~11 13; 3 flores-athletic 10-6-0-4 22:15 12; 4 buenos-aires-english-high-school 10-3-1-6 ~12:~15 7; 5 retiro-athletic-club 10-2-1-7 ~6:~18 5; 6 quilmes-rovers 10-2-1-7 ~10:~32 5. RSSSF names no champion in words; Lomas Athletic is first in the table. en Wikipedia: Lomas champion (third title, third in a row), Lomas Academy runner-up (a second team of the same institution).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1895.html",
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Sources conflict: en Wikipedia swaps the 4th and 5th places (Retiro A.C. 3-1-6 7 pts fourth, English High School 2-1-7 5 pts fifth); RSSSF has English High School fourth. RSSSF marks seven results as not found (25 May, 8 June, 15 June, 13 July, 20 July, 27 July, 15 August) and the 30 August match English High School v Lomas Athletic as a walkover ('did not show up'). en Wikipedia spells the Quilmes side 'Quilmes Rowers' in a match note. Reference only (D17)."
+  },
+  {
+    "id": "history-1895-railway-last-tournament",
+    "kind": "other",
+    "date": "1895",
+    "clubs": [
+      "buenos-aires-and-rosario-railway"
+    ],
+    "summary": "en Wikipedia: the 1895 tournament was the last played by Buenos Aires and Rosario Railway before it merged with Belgrano Athletic Club (the merger is dated 17 August 1896 by RSSSF, see the 1896 history).",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Railway is not among the 1895 participants printed by RSSSF or the en table; the claim is a single sentence on en Wikipedia, kept as printed. Reference only (D17)."
+  }
+]

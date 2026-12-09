@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1938-39,1,barnsley,42,30,7,5,94,34,67,champions; promoted,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,2,doncaster-rovers,42,21,14,7,87,47,56,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,3,bradford-city,42,22,8,12,89,56,52,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,4,southport-central,42,20,10,12,75,54,50,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,5,oldham-athletic,42,22,5,15,76,59,49,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,6,chester,42,20,9,13,88,70,49,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,7,hull-city,42,18,10,14,83,74,46,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,8,crewe-alexandra,42,19,6,17,82,70,44,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,9,stockport-county,42,17,9,16,91,77,43,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,10,south-shields,42,14,14,14,74,67,42,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,11,rotherham-united,42,17,8,17,64,64,42,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,12,halifax-town,42,13,16,13,52,54,42,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,13,barrow,42,16,9,17,66,65,41,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,14,wrexham,42,17,7,18,66,79,41,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,15,rochdale,42,15,9,18,92,82,39,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,16,new-brighton,42,15,9,18,68,73,39,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,17,lincoln-city,42,12,9,21,66,92,33,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,18,darlington,42,13,7,22,62,92,33,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,19,carlisle-united,42,13,7,22,66,111,33,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,20,york-city,42,12,8,22,64,92,32,,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,21,hartlepools-united,42,12,7,23,55,94,31,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League
+1938-39,22,accrington-stanley,42,7,6,29,49,103,20,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1938%E2%80%9339_Football_League

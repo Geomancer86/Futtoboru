@@ -1,0 +1,22 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1891-04-12,buenos-aires-football-club,st-andrews-athletic-ar,2,5,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-04-12,old-caledonians,belgrano-football-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-04-19,belgrano-football-club,buenos-aires-football-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-04-26,belgrano-football-club,st-andrews-athletic-ar,1,2,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-05-03,st-andrews-athletic-ar,buenos-aires-and-rosario-railway,3,2,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-05-17,old-caledonians,st-andrews-athletic-ar,0,4,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-05-28,buenos-aires-football-club,buenos-aires-and-rosario-railway,2,2,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-05-31,buenos-aires-football-club,old-caledonians,2,6,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-06-07,old-caledonians,buenos-aires-and-rosario-railway,4,1,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-06-21,buenos-aires-and-rosario-railway,st-andrews-athletic-ar,4,0,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-07-05,st-andrews-athletic-ar,buenos-aires-football-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-07-12,st-andrews-athletic-ar,belgrano-football-club,5,0,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-07-19,belgrano-football-club,buenos-aires-and-rosario-railway,2,3,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-07-19,old-caledonians,buenos-aires-football-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-07-26,buenos-aires-and-rosario-railway,old-caledonians,0,4,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-08-02,belgrano-football-club,old-caledonians,0,7,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-08-02,buenos-aires-and-rosario-railway,buenos-aires-football-club,3,5,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-08-23,buenos-aires-and-rosario-railway,belgrano-football-club,4,4,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-08-30,st-andrews-athletic-ar,old-caledonians,3,3,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-09-06,buenos-aires-football-club,belgrano-football-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg1891.html
+1891-09-13,st-andrews-athletic-ar,old-caledonians,3,1,,"SRC:https://www.rsssf.org/tablesa/arg1891.html;badges playoff, after extra time; counted in the printed table"

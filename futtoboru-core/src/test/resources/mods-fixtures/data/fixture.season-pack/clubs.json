@@ -1,0 +1,13 @@
+[
+  {
+    "id": "fixture.athletic",
+    "name": "Fixture Athletic",
+    "fullName": "Fixture Athletic Football Club",
+    "founded": 1880,
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Association_football"
+    ],
+    "notes": "MOD-01b test fixture: an invented club, never shipped."
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "club": {
+    "kettering": {
+      "hook": "The Poppies of Kettering: Northamptonshire's club since 1872.",
+      "history": [
+        "Kettering FC was founded in 1872 and played at North Park and then Green Lane; the move to Rockingham Road came in 1897. It won the Northamptonshire Senior Cup in 1883-84 and joined the Midland League in the early 1890s, taking its title in 1895-96."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
+      ]
+    },
+    "tottenham-hotspur": {
+      "hook": "Schoolboys' cricket-club team that won the Southern League in 1900 and the FA Cup in 1901 as a non-League side.",
+      "history": [
+        "Hotspur F.C. was formed on 5 September 1882 by schoolboys led by Bobby Buckle, who also played for the Hotspur Cricket Club; the Tottenham was added in April 1884. They played on Tottenham Marshes and, from 1888, on a rented pitch in Northumberland Park, where they charged 3d. They turned professional on 20 December 1895.",
+        "In summer 1896 they were admitted to Division One of the Southern League and finished fourth. In 1899 the club moved a short way to White Hart Lane, a former nursery behind the pub, opened with a 4-1 friendly win over Notts County on 4 September.",
+        "In 1899-1900 Spurs won the Southern League with 20 wins in 28 games, their first trophy. In April 1901 they drew 2-2 with Sheffield United at Crystal Palace and won the replay 3-1 at Bolton: the only non-League club to win the Cup since the Football League began."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+        "https://en.wikipedia.org/wiki/White_Hart_Lane",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "wolverton-lnwr": {
+      "hook": "The railway works side of Wolverton that won Division Two at its first attempt and went up in 1896.",
+      "history": [
+        "The club was founded in 1887 as Wolverton and was Wolverton London and North Western Railway from 1890 to 1902, then Wolverton Town. It joined the Southern League in 1895 and the page prints the Division Two title of 1895-96.",
+        "It beat Ilford 2-0 in the 1896 test match and was promoted, finished bottom of Division One in 1896-97 and 1897-98 and played in Division Two from 1898 to 1900, as runners-up in the London Section in 1898-99. It left after five seasons and the club folded in January 1992; its nicknames include the Wolves and the Railwaymen."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolverton_A.F.C.",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      ]
+    }
+  }
+}

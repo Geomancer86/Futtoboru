@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1960-61,1,cd-guadalajara,26,17,5,4,53,29,39,champion (printed),SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,2,cd-oro-guadalajara,26,14,4,8,37,24,32,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,3,atlas-guadalajara,26,11,7,8,38,31,29,printed GF 38; the staged rows give GF 39 (see exception),SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,4,necaxa-mexico-city,26,9,11,6,35,34,29,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,5,club-leon,26,11,4,11,36,34,26,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,6,club-america-mexico-city,26,8,10,8,29,28,26,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,7,tampico-mexico,26,10,6,10,44,43,26,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,8,club-atletico-zacatepec,26,10,6,10,44,51,26,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,9,deportivo-toluca,26,8,8,10,41,37,24,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,10,atlante-mexico-city,26,8,7,11,33,40,23,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,11,atletico-morelia,26,6,11,9,25,31,23,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,12,deportivo-irapuato,26,7,7,12,39,47,21,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,13,monterrey-mexico-1956,26,7,7,12,31,44,21,,SRC:https://www.rsssf.org/tablesm/mex61.html
+1960-61,14,celaya-fc,26,6,7,13,25,38,19,relegated (printed),SRC:https://www.rsssf.org/tablesm/mex61.html

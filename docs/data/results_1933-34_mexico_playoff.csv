@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1934-06-10,asturias-mexico-city,atlante-mexico-city,5,4,,SRC:https://www.rsssf.org/tablesm/mex34.html
+1934-06-17,atlante-mexico-city,real-club-espana-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex34.html
+1934-06-24,real-club-espana-mexico-city,asturias-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex34.html

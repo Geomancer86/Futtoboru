@@ -1,0 +1,386 @@
+{
+  "_comment": "RP-SCOT65: Scottish Division Two 1965-66 grounds, en Wikipedia only via WebFetch, two reads per number; no ground-wide capacity for 1960-70 is printed on any page, so capacity is null everywhere.",
+  "rows": [
+    {
+      "ground": "somerset-park",
+      "club": "ayr-united",
+      "name_1965": "Somerset Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 25225,
+        "date": "1969-09-13",
+        "match": "v Rangers",
+        "quote": "The ground's record attendance of 25,225 was set on 13 September 1969 in a match against Rangers."
+      },
+      "opened": "1888",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Somerset_Park"
+      ],
+      "conflicts": [],
+      "note": "Ayr commissioned Somerset Park in 1888 to replace Beresford Park. No 1960-70 capacity printed (current 10,185, no year).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "palmerston-park",
+      "club": "queen-of-the-south",
+      "name_1965": "Palmerston Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 26552,
+        "date": "1952-02-23",
+        "match": "v Hearts, Scottish Cup 3rd round",
+        "quote": "The highest recorded attendance at Palmerston Park was set on 23 February 1952, when a crowd of 26,552..."
+      },
+      "opened": "1919",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Palmerston_Park"
+      ],
+      "conflicts": [],
+      "note": "Match (Hearts, Scottish Cup 3rd round, lost 3-1) from the first read only. Opened 1919: 'Palmerston Park was first opened in 1919, when Queen of the South were formed'. No 1960-70 capacity; 'Up until the late 1990s ... a capacity of 8,352'; main stand built 1965 (first read).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "broomfield-park",
+      "club": "airdrieonians",
+      "name_1965": "Broomfield Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 24000,
+        "date": "1952-03-08",
+        "match": "v Heart of Midlothian",
+        "quote": "24,000 | -v- Heart of Midlothian on 8 March 1952 at Broomfield Park"
+      },
+      "opened": "1892",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+      ],
+      "conflicts": [],
+      "note": "Source is the club article (ground article URLs Broomfield_Park_(Airdrie) and Broomfield_Stadium were 404, not retried). 'For most of its history, Airdrieonians played at Broomfield Park, which was opened in 1892.' Infobox 10,171 is the Excelsior Stadium line, no year: not a capacity of this ground.",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "bayview-park-methil",
+      "club": "east-fife",
+      "name_1965": "Bayview Park (Methil)",
+      "capacity": null,
+      "record_attendance": {
+        "value": 22515,
+        "date": "1950",
+        "match": "v Raith Rovers (local derby)",
+        "quote": "a record attendance of 22,515 was present for a local derby against Raith Rovers"
+      },
+      "opened": "1902",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayview_Park,_Methil"
+      ],
+      "conflicts": [],
+      "note": "East Fife tenant 1903-1998 (infobox, first read). Year only for the record, no day printed. Opened 1902 (infobox, Leven Thistle); 'reopened with a match against Heart of Midlothian on 15 August 1903' after Town Hall Park was renamed Bayview Park. No capacity printed (1923 estimate: terracing 20,000 standing 'in comfort'; grandstand 400 seats 1906).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "starks-park",
+      "club": "raith-rovers",
+      "name_1965": "Stark's Park",
+      "capacity": null,
+      "record_attendance": null,
+      "opened": "1891",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stark%27s_Park"
+      ],
+      "conflicts": [],
+      "note": "Opened: 'Raith started using the ground in 1891' (both reads). No record attendance and no 1960-70 capacity printed on the page (both reads).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "gayfield-park",
+      "club": "arbroath",
+      "name_1965": "Gayfield Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 13510,
+        "date": "1952-02-23",
+        "match": "v Rangers, Scottish Cup 3rd round",
+        "quote": "Gayfield's record attendance of 13,510 was set against Rangers in February 1952."
+      },
+      "opened": "1880",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gayfield_Park"
+      ],
+      "conflicts": [],
+      "note": "Day 23 Feb 1952 from the Records line 'Record attendance: 13,510 v Rangers, Scottish Cup 3rd round, 23 February 1952' (second read; first read gave the same date). 'The new ground was opened in 1880, with the first match being a Scottish Cup tie against Rob Roy.' No 1960-70 capacity.",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "cliftonhill",
+      "club": "albion-rovers",
+      "name_1965": "Cliftonhill",
+      "capacity": null,
+      "record_attendance": {
+        "value": 27381,
+        "date": "1936-02-08",
+        "match": "v Rangers",
+        "quote": "Cliftonhill's record attendance was set on 8 February 1936 when 27,381 watched the visit of Rangers."
+      },
+      "opened": "1919",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cliftonhill"
+      ],
+      "conflicts": [],
+      "note": "'Rovers moved from Meadow Park to Cliftonhill in 1919, with the new ground opening on 25 December.' No 1960-70 capacity (1,572 in 2015).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "recreation-park-alloa",
+      "club": "alloa-athletic",
+      "name_1965": "Recreation Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 15467,
+        "date": "1954-55",
+        "match": "v Celtic, Scottish Cup",
+        "quote": "A record attendance of 15,467 was set by a 1954-55 Scottish Cup match against Celtic."
+      },
+      "opened": "1895",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Recreation_Park,_Alloa"
+      ],
+      "conflicts": [],
+      "note": "Season only, no day printed. 'Alloa Athletic have played at Recreation Park since 1895.' No 1960-70 capacity (current 3,100). URL Recreation_Park_(Alloa) was 404, not retried.",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "links-park",
+      "club": "montrose",
+      "name_1965": "Links Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 8983,
+        "date": "1973-03",
+        "match": "v Dundee, Scottish Cup quarter-final",
+        "quote": "The record attendance at the ground was 8,983, for a Scottish Cup quarter-final tie against Dundee in March 1973."
+      },
+      "opened": "1887",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Links_Park"
+      ],
+      "conflicts": [],
+      "note": "'Links Park was opened in 1887 on land rented from the 'Auld Kirk'.' Record is after 1965-66; no 1960-70 capacity printed (roof over Wellington Street end in the 1960s, no number).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "central-park-cowdenbeath",
+      "club": "cowdenbeath",
+      "name_1965": "Central Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 25586,
+        "date": "1949",
+        "match": "v Rangers, League Cup tie",
+        "quote": "A record crowd of 25,586 attended a Scottish League Cup tie against Rangers in 1949."
+      },
+      "opened": "1917",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Central_Park,_Cowdenbeath"
+      ],
+      "conflicts": [],
+      "note": "Year only. 'The club moved to Central Park when it was opened in 1917.' No 1960-70 capacity.",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "shielfield-park",
+      "club": "berwick-rangers",
+      "name_1965": "Shielfield Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 13365,
+        "date": "1967-01-28",
+        "match": "v Rangers, Scottish Cup (Berwick won 1-0)",
+        "quote": "The record attendance at Shielfield Park is 13,365, for the Scottish Cup game against Rangers on 28 January 1967..."
+      },
+      "opened": "1954",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shielfield_Park"
+      ],
+      "conflicts": [],
+      "note": "'The ground was opened with a game against Aston Villa.' (no year in the sentence; year 1954 is the infobox Opened cell, per the second read). No 1960-70 capacity (current 4,099).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "boghead-park",
+      "club": "dumbarton",
+      "name_1965": "Boghead Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 18001,
+        "date": "1957",
+        "match": "v Raith Rovers, Scottish Cup (lost 4-1)",
+        "quote": "...the ground's record attendance was set in the same year, 18,001..."
+      },
+      "opened": "1879",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boghead_Park"
+      ],
+      "conflicts": [],
+      "note": "Year 1957 is the 'same year' of the previous sentence (first read said 1957); second read returned only the 'same year' fragment. 'Dumbarton first used Boghead Park in 1879.' Closed 2000. No 1960-70 capacity (around 10,000 in the mid-1980s).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "hampden-park",
+      "club": "queens-park",
+      "name_1965": "Hampden Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 149415,
+        "date": null,
+        "match": "Scotland v England, 1937",
+        "quote": "The record attendance of 149,415, for Scotland v England in 1937, is the European record for an international football match."
+      },
+      "opened": "1903-10-31",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hampden_Park"
+      ],
+      "conflicts": [
+        {
+          "value": 149547,
+          "date": "1937-04-17",
+          "quote": "149,547 (Scotland v. England, 17 April 1937)"
+        }
+      ],
+      "note": "DIFFERS on the page: infobox '149,547 (Scotland v. England, 17 April 1937)' vs body 149,415 (year 1937 only); both kept, none chosen. 'A stadium on the present site opened on 31 October 1903'; first match Queen's Park 1-0 Celtic. Queen's Park tenant 1903-2021. No 1960-70 capacity (figures printed are for 1937, 1977, 1999); 127,621 at the 1960 European Cup final is an attendance, not a capacity.",
+      "verified": "differs",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "cathkin-park",
+      "club": "third-lanark",
+      "name_1965": "Cathkin Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 51518,
+        "date": null,
+        "match": null,
+        "quote": "Record attendance | 51,518"
+      },
+      "opened": "1884",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cathkin_Park"
+      ],
+      "conflicts": [],
+      "note": "Infobox gives 51,518 with no date or match (both reads). 'The first match, a goalless draw against Dumbarton, was played on 18 October 1884 watched by 7,000.' Third Lanark tenant 1903-1967 (infobox, first read); last match 25 Apr 1967. Infobox capacity 50,000, no year.",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "stair-park",
+      "club": "stranraer-fc",
+      "name_1965": "Stair Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 6000,
+        "date": "1948",
+        "match": "v Rangers, Scottish Cup",
+        "quote": "The record attendance of 6,000 was set by a Scottish Cup tie against Rangers in 1948."
+      },
+      "opened": "1907",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stair_Park"
+      ],
+      "conflicts": [],
+      "note": "Infobox Opened 1907 (both reads). No 1960-70 capacity (4,178 restricted July 2013).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "glebe-park-brechin",
+      "club": "brechin-city",
+      "name_1965": "Glebe Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 8123,
+        "date": "1973-02-03",
+        "match": "v Aberdeen, Scottish Cup",
+        "quote": "The biggest ever attendance was 8,123, against Aberdeen in a Scottish Cup tie played on 3 February 1973."
+      },
+      "opened": "1919",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glebe_Park,_Brechin"
+      ],
+      "conflicts": [],
+      "note": "Glebe_Park_(Brechin) was 404, Glebe_Park a disambiguation (not retried). 'Glebe Park opened in 1919.' No 1960-70 capacity (4,083 current, no year).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "firs-park",
+      "club": "east-stirlingshire",
+      "name_1965": "Firs Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 12000,
+        "date": "1921-02-21",
+        "match": "v Partick Thistle, Scottish Cup 3rd round",
+        "quote": "...when 12,000 people watched the match."
+      },
+      "opened": "1921",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firs_Park"
+      ],
+      "conflicts": [],
+      "note": "The number and Partick Thistle match read twice; the day 21 Feb 1921 only on the first read (second read did not return it: date not re-readable). 'was officially opened in 1921'. No 1960-70 capacity (1,800 at closure 2008).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "ochilview-park",
+      "club": "stenhousemuir",
+      "name_1965": "Ochilview Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 12525,
+        "date": "1950-03-11",
+        "match": "v East Fife, Scottish Cup quarter-final",
+        "quote": "Ochilview Park recorded its largest official attendance on 11 March 1950, when 12,525 spectators attended"
+      },
+      "opened": "1890",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ochilview_Park"
+      ],
+      "conflicts": [],
+      "note": "'Ochilview was opened in 1890 and has been the home of Stenhousemuir since then.' Opponent East Fife from the first read only. No 1960-70 capacity (current 3,746).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    },
+    {
+      "ground": "station-park-forfar",
+      "club": "forfar-athletic",
+      "name_1965": "Station Park",
+      "capacity": null,
+      "record_attendance": {
+        "value": 10780,
+        "date": "1970",
+        "match": "v Rangers",
+        "quote": "The record crowd is 10,780 against Rangers in 1970."
+      },
+      "opened": "1888",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Station_Park,_Forfar"
+      ],
+      "conflicts": [],
+      "note": "Opened 1888 is the infobox cell only (second read: no body sentence). Seated grandstand opened 1959 (first read). Station_Park is a disambiguation (not retried). No 1960-70 capacity (current 6,777).",
+      "verified": "verified",
+      "second_read": "RP-SCOT65 second independent WebFetch of the same page; sentence re-quoted"
+    }
+  ]
+}

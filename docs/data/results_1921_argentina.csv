@@ -1,0 +1,100 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1921-04-03,club-atletico-del-plata,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,club-el-porvenir,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-10,porteno-athletic-club,club-atletico-del-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,porteno-athletic-club,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,sportivo-del-norte,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,nueva-chicago,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-17,club-atletico-del-plata,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,club-el-porvenir,sportivo-del-norte,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,club-atletico-huracan,sportivo-palermo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,sportivo-barracas,porteno-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,nueva-chicago,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-04-24,estudiantes-la-plata,club-atletico-del-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,club-atletico-huracan,sportivo-del-norte,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,club-atletico-del-plata,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,sportivo-palermo-buenos-aires,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-08,club-el-porvenir,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,porteno-athletic-club,nueva-chicago,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,sportivo-barracas,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,estudiantes-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,club-atletico-del-plata,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-15,sportivo-palermo-buenos-aires,club-el-porvenir,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,boca-juniors,porteno-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,sportivo-del-norte,sportivo-palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,sportivo-barracas,estudiantes-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-22,club-el-porvenir,club-atletico-del-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Everton (Gerli)
+1921-05-22,nueva-chicago,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,sportivo-barracas,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,club-el-porvenir,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Huracan
+1921-05-29,estudiantes-la-plata,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,porteno-athletic-club,sportivo-del-norte,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-05-29,club-atletico-del-plata,sportivo-palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,club-el-porvenir,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Huracan
+1921-06-05,sportivo-palermo-buenos-aires,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,sportivo-barracas,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,boca-juniors,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-05,sportivo-del-norte,club-atletico-del-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended, then continued or played again (RSSSF): printed 1:1 at suspension; the played match is the later row; no goals here (Suspended at 65'; continued on Dec 25)"
+1921-06-12,club-atletico-huracan,sportivo-barracas,7,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,sportivo-palermo-buenos-aires,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,sportivo-del-norte,nueva-chicago,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,porteno-athletic-club,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-12,club-atletico-del-plata,club-el-porvenir,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,nueva-chicago,club-atletico-del-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,estudiantes-la-plata,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,sportivo-palermo-buenos-aires,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-06-26,club-el-porvenir,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Boca Juniors
+1921-07-03,sportivo-barracas,club-atletico-del-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,sportivo-del-norte,boca-juniors,1,5,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Boca Juniors
+1921-07-03,estudiantes-la-plata,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,nueva-chicago,sportivo-palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-03,club-atletico-huracan,porteno-athletic-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,boca-juniors,club-atletico-del-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,nueva-chicago,porteno-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-10,sportivo-barracas,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,club-atletico-huracan,club-el-porvenir,6,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,porteno-athletic-club,sportivo-barracas,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Del Plata
+1921-07-17,nueva-chicago,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,sportivo-palermo-buenos-aires,sportivo-del-norte,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-17,boca-juniors,platense,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:1 (RSSSF)
+1921-07-31,club-atletico-del-plata,sportivo-del-norte,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,sportivo-barracas,sportivo-palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,club-atletico-huracan,nueva-chicago,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-07-31,boca-juniors,estudiantes-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,sportivo-del-norte,club-atletico-huracan,0,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,club-atletico-del-plata,porteno-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,estudiantes-la-plata,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,boca-juniors,sportivo-palermo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-07,club-el-porvenir,nueva-chicago,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;suspended; printed 0:0; awarded to club-el-porvenir (printed: Suspended at 65'; El Porvenir won points), no score (RSSSF);at Everton (Gerli)"
+1921-08-14,sportivo-del-norte,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,club-atletico-huracan,estudiantes-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-08-14,porteno-athletic-club,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Boca Juniors
+1921-08-21,porteno-athletic-club,platense,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 2:1 (RSSSF)
+1921-09-04,boca-juniors,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,sportivo-palermo-buenos-aires,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,club-atletico-del-plata,nueva-chicago,1,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,estudiantes-la-plata,porteno-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-09-04,platense,sportivo-del-norte,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:0 (RSSSF);at Urquiza
+1921-11-06,nueva-chicago,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,platense,porteno-athletic-club,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 0:2 (RSSSF);at Porteno
+1921-11-06,club-el-porvenir,sportivo-palermo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;at Everton (Gerli)
+1921-11-06,boca-juniors,sportivo-del-norte,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-06,club-atletico-del-plata,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Finished at 84 (RSSSF)
+1921-11-13,estudiantes-la-plata,sportivo-del-norte,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to estudiantes-la-plata (wp-lp as printed), no score (RSSSF);printed note: Sportivo del Norte withdrew"
+1921-11-27,sportivo-barracas,club-atletico-huracan,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-11-27,porteno-athletic-club,sportivo-palermo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,sportivo-palermo-buenos-aires,platense,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 4:0 (RSSSF)
+1921-12-04,club-atletico-huracan,club-atletico-del-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,boca-juniors,club-el-porvenir,2,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-04,nueva-chicago,sportivo-del-norte,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to nueva-chicago (wp-lp as printed), no score (RSSSF);printed note: Sportivo del Norte withdrew"
+1921-12-11,boca-juniors,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 77; not continued (score stood: the printed table counts it)
+1921-12-11,estudiantes-la-plata,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-11,sportivo-barracas,platense,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 1:1 (RSSSF)
+1921-12-11,sportivo-del-norte,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg21.html;printed note: Suspended at 45; not continued (score stood: the printed table counts it)
+1921-12-16,sportivo-del-norte,porteno-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to sportivo-del-norte (wp-lp as printed), no score (RSSSF);printed note: Porteno withdrew"
+1921-12-18,club-atletico-huracan,platense,,,,SRC:https://www.rsssf.org/tablesa/arg21.html;annulled (not counted in the printed table); printed 4:0 (RSSSF)
+1921-12-18,sportivo-palermo-buenos-aires,club-atletico-del-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-18,porteno-athletic-club,club-el-porvenir,,,,"SRC:https://www.rsssf.org/tablesa/arg21.html;awarded to club-el-porvenir (lp-wp as printed), no score (RSSSF)"
+1921-12-25,sportivo-palermo-buenos-aires,nueva-chicago,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1921-12-25,sportivo-del-norte,club-atletico-del-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg21.html
+1922-01-08,club-atletico-huracan,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg21.html

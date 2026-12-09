@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1896-04-18,liverpool,small-heath,4,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-18,ardwick,west-bromwich-albion,1,1,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-20,small-heath,liverpool,0,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-20,west-bromwich-albion,ardwick,6,1,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-25,liverpool,west-bromwich-albion,2,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-25,ardwick,small-heath,3,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-27,west-bromwich-albion,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1896-04-27,small-heath,ardwick,8,0,,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches

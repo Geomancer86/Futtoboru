@@ -1,0 +1,2231 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "sources": [
+    "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357",
+    "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack",
+    "Alcock (1890), A.M. and P.M. Walters on defence",
+    "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+  ],
+  "notes": "TAC-01/TAC-02 (Tactics Core): one catalogue compiled to every engine. Each setting has 2-4 notched steps in period words; the first-listed default of every setting is today's behaviour (instant multipliers 1, no ECS knob change). All numbers are placeholders (D30): instant multipliers within +-5%, variance widens the side's form-on-the-day range. ECS knob deltas are read by the ECS engine (TAC-03, match.ecs.ai.TacticKnobs). One back (1-3-6) is a shape step since TAC-03. TAC-13: era gates follow era/events.json (eraFrom/eraUntil name the event; validate.py checks the seasons); a needsEngine step plays the default on every engine until the engine can run it (none since ERA-25); ERA-25 made the third back, the W-M and the free-kick specialist playable (ECS knobs thirdBack / freeKickSpecialist and the W_M shape; instant multipliers). The anachronism world option lifts the era gates, never needsEngine.",
+  "instantCap": 0.08,
+  "understanding": {
+    "note": "TAC-08 (producer C5/C6/C8): familiarity and cohesion move the instant result. Neutral points are the start of a new game (the identity tactic seeded at 60 'knows it well', the first eleven's pairs at 60: the 1888 clubs had played together before the League), where everything is exactly neutral. Below: attack and defence fall (at most cap) and the form range widens; above: a small lift (at most liftCap) and a narrower range. Combined marking hangs on the backs' and half-backs' cohesion, combination passing on the forwards'. The ECS engine's numbers are AiParams/ActionParams understanding* (ticks.json tuning). Placeholders (D30).",
+    "neutralFamiliarity": 0.6,
+    "neutralCohesion": 0.6,
+    "lossFamiliarity": 0.03,
+    "lossCohesion": 0.04,
+    "liftFamiliarity": 0.01,
+    "liftCohesion": 0.01,
+    "cap": 0.06,
+    "liftCap": 0.02,
+    "varianceLoss": 0.06,
+    "varianceLift": 0.03,
+    "combinationWeight": 1.0,
+    "otherPassingWeight": 0.5,
+    "combinedWeight": 1.0,
+    "independentWeight": 0.5,
+    "reportBelow": 0.4
+  },
+  "knobs": [
+    "centreHalfDepthM",
+    "chargeKeeperRange",
+    "clearUtility",
+    "cornerTakerHalfBack",
+    "crossEarly",
+    "crossFieldWeight",
+    "dribbleFactor",
+    "extraChasers",
+    "fatigueRate",
+    "freeKickSpecialist",
+    "fullBackDuty",
+    "keeperThrowWeight",
+    "lateralPull",
+    "lineBiasM",
+    "loftUtility",
+    "markWeight",
+    "offsideLineNoise",
+    "passFactor",
+    "pushAttackM",
+    "reserveSpend",
+    "screenRuns",
+    "shadowWeight",
+    "shortPassBiasM",
+    "spreadAttack",
+    "thirdBack",
+    "tossKickOff",
+    "tossWindFirst",
+    "wingHalfWidth",
+    "pressFromM",
+    "tempo",
+    "counterS",
+    "keepBall",
+    "restartDelayS",
+    "cornerRoutine",
+    "freeKickRoutine",
+    "throwRoutine",
+    "trapStep"
+  ],
+  "groups": [
+    {
+      "id": "shape",
+      "labelKey": "tac_group_shape"
+    },
+    {
+      "id": "attack",
+      "labelKey": "tac_group_attack"
+    },
+    {
+      "id": "defence",
+      "labelKey": "tac_group_defence"
+    },
+    {
+      "id": "goalmouth",
+      "labelKey": "tac_group_goalmouth"
+    },
+    {
+      "id": "day",
+      "labelKey": "tac_group_day"
+    }
+  ],
+  "settings": [
+    {
+      "id": "shape",
+      "group": "shape",
+      "labelKey": "tac_set_shape",
+      "default": "twoThreeFive",
+      "steps": [
+        {
+          "id": "twoThreeFive",
+          "labelKey": "tac_step_shape_twothreefive",
+          "doesKey": "tac_does_shape_twothreefive",
+          "counterKey": "tac_counter_shape_twothreefive",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.339"
+          },
+          "shape": "TWO_THREE_FIVE",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "twoTwoSix",
+          "labelKey": "tac_step_shape_twotwosix",
+          "doesKey": "tac_does_shape_twotwosix",
+          "counterKey": "tac_counter_shape_twotwosix",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "shape": "TWO_TWO_SIX",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "oneTwoSeven",
+          "labelKey": "tac_step_shape_onetwoseven",
+          "doesKey": "tac_does_shape_onetwoseven",
+          "counterKey": "tac_counter_shape_onetwoseven",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+          },
+          "shape": "ONE_TWO_SEVEN",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "wm",
+          "labelKey": "tac_step_shape_wm",
+          "doesKey": "tac_does_shape_wm",
+          "counterKey": "tac_counter_shape_wm",
+          "source": {
+            "tag": "M",
+            "ref": "The W-M (3-2-2-3), created in the mid-1920s by Herbert Chapman of Arsenal to counter the 1925 offside change (https://en.wikipedia.org/wiki/Formation_(association_football); https://en.wikipedia.org/wiki/Herbert_Chapman); most English clubs had it by the late 1930s"
+          },
+          "shape": "W_M",
+          "fromSeason": 1926,
+          "gateKey": "tac_why_wm",
+          "note": "ERA-25: the 2-3-5's eleven places with the centre-half as a third back (knob thirdBack: back line, takes the centre forward, full backs on the wingers) and the inside forwards and wing halves making the square behind three forwards (ECS shape W_M). Gate 1926-27: the third back came in October 1925, the full W at Arsenal grew over the following seasons (M). Effect: ERA25TacticEffectTest.",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.03,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "thirdBack": 1
+            }
+          }
+        },
+        {
+          "id": "oneThreeSix",
+          "labelKey": "tac_step_shape_onethreesix",
+          "doesKey": "tac_does_shape_onethreesix",
+          "counterKey": "tac_counter_shape_onethreesix",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+          },
+          "shape": "ONE_THREE_SIX",
+          "note": "TAC-03: one back playing up to catch the forwards offside, three halves, six forwards; it never took firm root (Shearman p.348). Rare and risky: the back plays up with a ragged line; the shape effect itself lives in TeamStrength (instant) and the ECS slot anchors",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.03
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": 4,
+              "offsideLineNoise": 0.1
+            }
+          }
+        },
+        {
+          "id": "fourTwoFour",
+          "labelKey": "tac_step_shape_fourtwofour",
+          "doesKey": "tac_does_shape_fourtwofour",
+          "counterKey": "tac_counter_shape_fourtwofour",
+          "source": {
+            "tag": "M",
+            "ref": "The 4-2-4, brought to world notice by Brazil at the 1958 World Cup (https://en.wikipedia.org/wiki/Formation_(association_football)#4%E2%80%932%E2%80%934); English clubs took it up from about 1958-59 (verify, RP-40)"
+          },
+          "shape": "FOUR_TWO_FOUR",
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fourtwofour",
+          "note": "TAC65-03: placeholder gate and multipliers (D30) until RP-40. Four up: more attack, a thin middle concedes a little more. ECS anchors come with TAC65-05 (no knob here).",
+          "instant": {
+            "attack": 1.04,
+            "defence": 0.98,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "fourThreeThree",
+          "labelKey": "tac_step_shape_fourthreethree",
+          "doesKey": "tac_does_shape_fourthreethree",
+          "counterKey": "tac_counter_shape_fourthreethree",
+          "source": {
+            "tag": "M",
+            "ref": "The 4-3-3, a winger of the 4-2-4 dropped into midfield (Brazil 1962; https://en.wikipedia.org/wiki/Formation_(association_football)#4%E2%80%933%E2%80%933); gate 1958 placeholder (verify, RP-40)"
+          },
+          "shape": "FOUR_THREE_THREE",
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fourthreethree",
+          "note": "TAC65-03: placeholder gate and multipliers (D30) until RP-40. A balanced shape: a touch more attack and a touch more cover. ECS anchors come with TAC65-05 (no knob here).",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.02,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "fourFourTwo",
+          "labelKey": "tac_step_shape_fourfourtwo",
+          "doesKey": "tac_does_shape_fourfourtwo",
+          "counterKey": "tac_counter_shape_fourfourtwo",
+          "source": {
+            "tag": "M",
+            "ref": "Alf Ramsey's wingless 4-4-2, England's World Cup winners of 1966 (https://en.wikipedia.org/wiki/Formation_(association_football)#4%E2%80%934%E2%80%932); clubs from 1966-67 (verify, RP-40)"
+          },
+          "shape": "FOUR_FOUR_TWO",
+          "fromSeason": 1966,
+          "gateKey": "tac_why_fourfourtwo",
+          "note": "TAC65-03: placeholder gate and multipliers (D30) until RP-40. Four across the middle: harder to break down, fewer men up. ECS anchors come with TAC65-05 (no knob here).",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.04,
+            "variance": -0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "catenaccio",
+          "labelKey": "tac_step_shape_catenaccio",
+          "doesKey": "tac_does_shape_catenaccio",
+          "counterKey": "tac_counter_shape_catenaccio",
+          "source": {
+            "tag": "M",
+            "ref": "Catenaccio, the sweeper system of Nereo Rocco and Helenio Herrera's Inter (early 1960s; https://en.wikipedia.org/wiki/Catenaccio); Italy from 1960, elsewhere 1967 placeholder (verify, RP-40)"
+          },
+          "shape": "CATENACCIO",
+          "fromSeason": 1967,
+          "countryFrom": {
+            "italy": 1960
+          },
+          "gateKey": "tac_why_catenaccio",
+          "note": "TAC65-03: placeholder gates and multipliers (D30) until RP-40. The bolt: a sweeper behind four, much harder to score against, few goals of its own. ECS libero and markers come with TAC65-06 (no knob here).",
+          "instant": {
+            "attack": 0.95,
+            "defence": 1.06,
+            "variance": -0.01
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "centreHalf",
+      "group": "shape",
+      "labelKey": "tac_set_centrehalf",
+      "default": "feeder",
+      "steps": [
+        {
+          "id": "feeder",
+          "labelKey": "tac_step_centrehalf_feeder",
+          "doesKey": "tac_does_centrehalf_feeder",
+          "counterKey": "tac_counter_centrehalf_feeder",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "watchCentre",
+          "labelKey": "tac_step_centrehalf_watchcentre",
+          "doesKey": "tac_does_centrehalf_watchcentre",
+          "counterKey": "tac_counter_centrehalf_watchcentre",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instant": {
+            "attack": 0.98,
+            "defence": 1.02,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "centreHalfDepthM": -6,
+              "markWeight": 0.1
+            }
+          }
+        },
+        {
+          "id": "thirdBack",
+          "labelKey": "tac_step_centrehalf_thirdback",
+          "doesKey": "tac_does_centrehalf_thirdback",
+          "counterKey": "tac_counter_centrehalf_thirdback",
+          "source": {
+            "tag": "M",
+            "ref": "Offside law of June 1925 (two opponents, not three); Buchan's idea, implemented by Chapman at Arsenal in 1925-26, to move the centre half to a stopper position in defence, the full-backs pushed wider (https://en.wikipedia.org/wiki/Herbert_Chapman); era/events.json ifab-1925-offside-two"
+          },
+          "eraFrom": "ifab-1925-offside-two",
+          "fromSeason": 1925,
+          "gateKey": "tac_why_thirdback",
+          "note": "ERA-25: ECS knob thirdBack: the centre-half plays in the back line level with the full backs and takes their centre forward; the full backs go wider onto the wingers; he no longer joins the attack. Effect: ERA25TacticEffectTest.",
+          "instant": {
+            "attack": 0.97,
+            "defence": 1.03,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "thirdBack": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "wingHalves",
+      "group": "shape",
+      "labelKey": "tac_set_winghalves",
+      "default": "watchProwlers",
+      "steps": [
+        {
+          "id": "watchProwlers",
+          "labelKey": "tac_step_winghalves_watchprowlers",
+          "doesKey": "tac_does_winghalves_watchprowlers",
+          "counterKey": "tac_counter_winghalves_watchprowlers",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "pushUp",
+          "labelKey": "tac_step_winghalves_pushup",
+          "doesKey": "tac_does_winghalves_pushup",
+          "counterKey": "tac_counter_winghalves_pushup",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.98,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "wingHalfWidth": 0.1,
+              "pushAttackM": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "passing",
+      "group": "attack",
+      "labelKey": "tac_set_passing",
+      "default": "combination",
+      "steps": [
+        {
+          "id": "combination",
+          "labelKey": "tac_step_passing_combination",
+          "doesKey": "tac_does_passing_combination",
+          "counterKey": "tac_counter_passing_combination",
+          "source": {
+            "tag": "H",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk (Preston, 1889)"
+          },
+          "legacyStyle": "COMBINATION",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "longShort",
+          "labelKey": "tac_step_passing_longshort",
+          "doesKey": "tac_does_passing_longshort",
+          "counterKey": "tac_counter_passing_longshort",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "legacyStyle": "COMBINATION",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01,
+            "conditions": {
+              "mud": {
+                "attack": 1.01,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "passFactor": -0.1,
+              "loftUtility": 0.2,
+              "crossFieldWeight": 0.3
+            }
+          }
+        },
+        {
+          "id": "longRushes",
+          "labelKey": "tac_step_passing_longrushes",
+          "doesKey": "tac_does_passing_longrushes",
+          "counterKey": "tac_counter_passing_longrushes",
+          "source": {
+            "tag": "H",
+            "ref": "Blackburn Olympic, FA Cup 1883; Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "legacyStyle": "DRIBBLING",
+          "instruction": "LONG_KICKS",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.01,
+            "variance": 0.04,
+            "conditions": {
+              "mud": {
+                "attack": 1.03,
+                "defence": 1.0
+              },
+              "wind": {
+                "attack": 0.97,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "loftUtility": 0.5,
+              "clearUtility": 0.5,
+              "passFactor": -0.2
+            }
+          }
+        },
+        {
+          "id": "dribbling",
+          "labelKey": "tac_step_passing_dribbling",
+          "doesKey": "tac_does_passing_dribbling",
+          "counterKey": "tac_counter_passing_dribbling",
+          "source": {
+            "tag": "H",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk (1888: 'that system has been exploded')"
+          },
+          "legacyStyle": "DRIBBLING",
+          "note": "neutral here: the shape and style effects already live in TeamStrength (instant) and the ECS slot anchors and brains, so old sides play bit for bit",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "wings",
+      "group": "attack",
+      "labelKey": "tac_set_wings",
+      "default": "asItComes",
+      "steps": [
+        {
+          "id": "asItComes",
+          "labelKey": "tac_step_wings_asitcomes",
+          "doesKey": "tac_does_wings_asitcomes",
+          "counterKey": "tac_counter_wings_asitcomes",
+          "source": {
+            "tag": "M",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "toWings",
+          "labelKey": "tac_step_wings_towings",
+          "doesKey": "tac_does_wings_towings",
+          "counterKey": "tac_counter_wings_towings",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+          },
+          "instruction": "WINGS",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "spreadAttack": 0.1
+            }
+          }
+        },
+        {
+          "id": "centre",
+          "labelKey": "tac_step_wings_centre",
+          "doesKey": "tac_does_wings_centre",
+          "counterKey": "tac_counter_wings_centre",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instruction": "KEEP_TIGHT",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "spreadAttack": -0.1,
+              "shortPassBiasM": 6
+            }
+          }
+        },
+        {
+          "id": "switchPlay",
+          "labelKey": "tac_step_wings_switchplay",
+          "doesKey": "tac_does_wings_switchplay",
+          "counterKey": "tac_counter_wings_switchplay",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack (40-50 yards)"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.99,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "crossFieldWeight": 0.5,
+              "lateralPull": 0.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "height",
+      "group": "attack",
+      "labelKey": "tac_set_height",
+      "default": "mixed",
+      "steps": [
+        {
+          "id": "mixed",
+          "labelKey": "tac_step_height_mixed",
+          "doesKey": "tac_does_height_mixed",
+          "counterKey": "tac_counter_height_mixed",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "ground",
+          "labelKey": "tac_step_height_ground",
+          "doesKey": "tac_does_height_ground",
+          "counterKey": "tac_counter_height_ground",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": -0.01,
+            "conditions": {
+              "mud": {
+                "attack": 0.98,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "loftUtility": -0.3
+            }
+          }
+        },
+        {
+          "id": "lofted",
+          "labelKey": "tac_step_height_lofted",
+          "doesKey": "tac_does_height_lofted",
+          "counterKey": "tac_counter_height_lofted",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 1.0,
+            "variance": 0.06,
+            "conditions": {
+              "wind": {
+                "attack": 0.95,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "loftUtility": 0.6,
+              "crossEarly": 0.2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "forwards",
+      "group": "attack",
+      "labelKey": "tac_set_forwards",
+      "default": "holdPlaces",
+      "steps": [
+        {
+          "id": "holdPlaces",
+          "labelKey": "tac_step_forwards_holdplaces",
+          "doesKey": "tac_does_forwards_holdplaces",
+          "counterKey": "tac_counter_forwards_holdplaces",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "hustle",
+          "labelKey": "tac_step_forwards_hustle",
+          "doesKey": "tac_does_forwards_hustle",
+          "counterKey": "tac_counter_forwards_hustle",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.02,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 0.99,
+                "defence": 1.0
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "screenRuns": 0.3,
+              "fatigueRate": 0.05
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "defence",
+      "group": "defence",
+      "labelKey": "tac_set_defence",
+      "default": "independent",
+      "steps": [
+        {
+          "id": "independent",
+          "labelKey": "tac_step_defence_independent",
+          "doesKey": "tac_does_defence_independent",
+          "counterKey": "tac_counter_defence_independent",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock (1890), A.M. and P.M. Walters on defence"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "combined",
+          "labelKey": "tac_step_defence_combined",
+          "doesKey": "tac_does_defence_combined",
+          "counterKey": "tac_counter_defence_combined",
+          "source": {
+            "tag": "H",
+            "ref": "Alcock (1890), A.M. and P.M. Walters on defence"
+          },
+          "instruction": "MAN_FOR_MAN",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.03,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {
+              "markWeight": 0.3
+            }
+          }
+        },
+        {
+          "id": "mixed",
+          "labelKey": "tac_step_defence_mixed",
+          "doesKey": "tac_does_defence_mixed",
+          "counterKey": "tac_counter_defence_mixed",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "needsEngine": true,
+          "gateKey": "tac_why_defence_mixed",
+          "note": "TAC66-04: placeholder (D30).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.02,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "markWeight": 0.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "backs",
+      "group": "defence",
+      "labelKey": "tac_set_backs",
+      "default": "usual",
+      "steps": [
+        {
+          "id": "usual",
+          "labelKey": "tac_step_backs_usual",
+          "doesKey": "tac_does_backs_usual",
+          "counterKey": "tac_counter_backs_usual",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "stayHome",
+          "labelKey": "tac_step_backs_stayhome",
+          "doesKey": "tac_does_backs_stayhome",
+          "counterKey": "tac_counter_backs_stayhome",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instruction": "STAY_HOME",
+          "instant": {
+            "attack": 0.98,
+            "defence": 1.03,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": -6
+            }
+          }
+        },
+        {
+          "id": "playUp",
+          "labelKey": "tac_step_backs_playup",
+          "doesKey": "tac_does_backs_playup",
+          "counterKey": "tac_counter_backs_playup",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348; Alcock (1890), A.M. and P.M. Walters on defence"
+          },
+          "instruction": "BACKS_UP",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.01,
+            "variance": 0.03
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": 8,
+              "offsideLineNoise": 0.1
+            }
+          }
+        },
+        {
+          "id": "offsideTrap",
+          "labelKey": "tac_step_backs_offsidetrap",
+          "doesKey": "tac_does_backs_offsidetrap",
+          "counterKey": "tac_counter_backs_offsidetrap",
+          "source": {
+            "tag": "M",
+            "ref": "1907 law: no offside in a side's own half (era/events.json ifab-1907-offside-own-half); backs stepping up as a line"
+          },
+          "eraFrom": "ifab-1907-offside-own-half",
+          "fromSeason": 1907,
+          "gateKey": "tac_why_offsidetrap",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.01,
+            "variance": 0.04
+          },
+          "ecs": {
+            "knobs": {
+              "lineBiasM": 10,
+              "offsideLineNoise": 0.15
+            }
+          },
+          "backFour": {
+            "note": "TAC66-07 (D84 Q-4): the step's second meaning for a back four (two centre halves between the full backs) under the two-opponent offside law: the four step up together when the ball goes back or square, called by the centre back who leads the line; a man out of step (the backs' cohesion and the side's familiarity) plays the runners on. Replaces the jitter of the static line for that shape; the old shapes keep the 1907 form. Numbers placeholder (D30).",
+            "source": {
+              "tag": "M",
+              "ref": "Offside law of June 1925, two opponents (era/events.json ifab-1925-offside-two); the coordinated offside trap of the flat back four (Wilson, Inverting the Pyramid, 2008, on the 1960s back four; https://en.wikipedia.org/wiki/Offside_trap)"
+            },
+            "eraFrom": "ifab-1925-offside-two",
+            "fromSeason": 1925,
+            "instant": {
+              "attack": 1.0,
+              "defence": 1.01,
+              "variance": 0.02
+            },
+            "ecs": {
+              "knobs": {
+                "trapStep": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "fullBacks",
+      "group": "defence",
+      "labelKey": "tac_set_fullbacks",
+      "default": "asShape",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asShape",
+          "labelKey": "tac_step_fullbacks_asshape",
+          "doesKey": "tac_does_fullbacks_asshape",
+          "counterKey": "tac_counter_fullbacks_asshape",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "note": "TAC66-01: the neutral default: the full backs play the duty of the formation (4-2-4 stay, 4-3-3 push, 4-4-2 overlap, catenaccio mark); a sheet that never touched the setting plays as before.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "stay",
+          "labelKey": "tac_step_fullbacks_stay",
+          "doesKey": "tac_does_fullbacks_stay",
+          "counterKey": "tac_counter_fullbacks_stay",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_stay",
+          "note": "TAC66-01: placeholder (D30) until RP-40. The full backs stay home on the wingers whatever the formation (ECS fullBackDuty 1 = Shape.Duty.STAY); instant neutral, the old default.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "fullBackDuty": 1
+            }
+          }
+        },
+        {
+          "id": "push",
+          "labelKey": "tac_step_fullbacks_push",
+          "doesKey": "tac_does_fullbacks_push",
+          "counterKey": "tac_counter_fullbacks_push",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_push",
+          "note": "TAC66-01: placeholder (D30) until RP-40. The full backs push up a little in attack (ECS fullBackDuty 2 = Shape.Duty.PUSH); half the overlap's instant change.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 0.99,
+            "variance": 0.005
+          },
+          "ecs": {
+            "knobs": {
+              "fullBackDuty": 2
+            }
+          }
+        },
+        {
+          "id": "overlap",
+          "labelKey": "tac_step_fullbacks_overlap",
+          "doesKey": "tac_does_fullbacks_overlap",
+          "counterKey": "tac_counter_fullbacks_overlap",
+          "source": {
+            "tag": "M",
+            "ref": "Overlapping full-backs came into the English game with the 4-2-4 and 4-3-3 from about 1958 (George Cohen and Ray Wilson for England, 1966; https://en.wikipedia.org/wiki/Full-back_(association_football)); gate 1958 placeholder (verify, RP-40)"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_fullbacks_overlap",
+          "note": "TAC65-11: placeholder (D30) until RP-40. The full-backs run past the wide man to cross: a little more attack, a little more space behind. TAC66-01: the ECS full backs overlap whatever the formation (fullBackDuty 3 = Shape.Duty.OVERLAP).",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.98,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "fullBackDuty": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "group": "defence",
+      "labelKey": "tac_set_closing",
+      "default": "wait",
+      "steps": [
+        {
+          "id": "wait",
+          "labelKey": "tac_step_closing_wait",
+          "doesKey": "tac_does_closing_wait",
+          "counterKey": "tac_counter_closing_wait",
+          "source": {
+            "tag": "M",
+            "ref": "generic manager-game mechanic, no period source (M)"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "goToMan",
+          "labelKey": "tac_step_closing_gotoman",
+          "doesKey": "tac_does_closing_gotoman",
+          "counterKey": "tac_counter_closing_gotoman",
+          "source": {
+            "tag": "M",
+            "ref": "generic manager-game mechanic, no period source (M)"
+          },
+          "instruction": "PRESS",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.02,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 1.0,
+                "defence": 0.98
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "extraChasers": 1,
+              "fatigueRate": 0.05
+            }
+          }
+        },
+        {
+          "id": "pressHigh",
+          "labelKey": "tac_step_closing_presshigh",
+          "doesKey": "tac_does_closing_presshigh",
+          "counterKey": "tac_counter_closing_presshigh",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_closing_presshigh",
+          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM, played by TAC66-06 (the press zone).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.03,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 1.0,
+                "defence": 0.97
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "extraChasers": 1,
+              "pressFromM": 35,
+              "fatigueRate": 0.08
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "rushKeeper",
+      "group": "goalmouth",
+      "labelKey": "tac_set_rushkeeper",
+      "default": "atCorners",
+      "steps": [
+        {
+          "id": "no",
+          "labelKey": "tac_step_rushkeeper_no",
+          "doesKey": "tac_does_rushkeeper_no",
+          "counterKey": "tac_counter_rushkeeper_no",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "chargeKeeperRange": -2
+            }
+          }
+        },
+        {
+          "id": "atCorners",
+          "labelKey": "tac_step_rushkeeper_atcorners",
+          "doesKey": "tac_does_rushkeeper_atcorners",
+          "counterKey": "tac_counter_rushkeeper_atcorners",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "always",
+          "labelKey": "tac_step_rushkeeper_always",
+          "doesKey": "tac_does_rushkeeper_always",
+          "counterKey": "tac_counter_rushkeeper_always",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357; keeper charging protected from 1892 (IFAB, disputed: the FA may have followed in 1894, flagged in era/events.json)"
+          },
+          "eraUntil": "ifab-1892-keeper-charge",
+          "gateKey": "tac_why_rushkeeper_always",
+          "untilSeason": 1891,
+          "instant": {
+            "attack": 1.02,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "chargeKeeperRange": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "keeperBall",
+      "group": "goalmouth",
+      "labelKey": "tac_set_keeperball",
+      "default": "throwSide",
+      "steps": [
+        {
+          "id": "throwSide",
+          "labelKey": "tac_step_keeperball_throwside",
+          "doesKey": "tac_does_keeperball_throwside",
+          "counterKey": "tac_counter_keeperball_throwside",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "kickLong",
+          "labelKey": "tac_step_keeperball_kicklong",
+          "doesKey": "tac_does_keeperball_kicklong",
+          "counterKey": "tac_counter_keeperball_kicklong",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "keeperThrowWeight": -0.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "setPieces",
+      "group": "goalmouth",
+      "labelKey": "tac_set_setpieces",
+      "default": "halfBacks",
+      "steps": [
+        {
+          "id": "halfBacks",
+          "labelKey": "tac_step_setpieces_halfbacks",
+          "doesKey": "tac_does_setpieces_halfbacks",
+          "counterKey": "tac_counter_setpieces_halfbacks",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "bestKicker",
+          "labelKey": "tac_step_setpieces_bestkicker",
+          "doesKey": "tac_does_setpieces_bestkicker",
+          "counterKey": "tac_counter_setpieces_bestkicker",
+          "source": {
+            "tag": "H",
+            "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+          },
+          "instant": {
+            "attack": 1.01,
+            "defence": 0.99,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "cornerTakerHalfBack": -1
+            }
+          }
+        },
+        {
+          "id": "freeKickSpecialist",
+          "labelKey": "tac_step_setpieces_freekickspecialist",
+          "doesKey": "tac_does_setpieces_freekickspecialist",
+          "counterKey": "tac_counter_setpieces_freekickspecialist",
+          "source": {
+            "tag": "M",
+            "ref": "1903 law: a free kick may score direct (era/events.json ifab-1903-direct-free-kicks)"
+          },
+          "eraFrom": "ifab-1903-direct-free-kicks",
+          "fromSeason": 1903,
+          "gateKey": "tac_why_freekickspecialist",
+          "note": "ERA-25: ECS knob freeKickSpecialist: the side's best free kicker takes every free kick wherever it is (not only the best within 25 m) and shoots direct from up to 32 m instead of 25 m. Effect: ERA25TacticEffectTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {
+              "freeKickSpecialist": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "toss",
+      "group": "day",
+      "labelKey": "tac_set_toss",
+      "default": "captainDecides",
+      "steps": [
+        {
+          "id": "captainDecides",
+          "labelKey": "tac_step_toss_captaindecides",
+          "doesKey": "tac_does_toss_captaindecides",
+          "counterKey": "tac_counter_toss_captaindecides",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "windFirst",
+          "labelKey": "tac_step_toss_windfirst",
+          "doesKey": "tac_does_toss_windfirst",
+          "counterKey": "tac_counter_toss_windfirst",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "tossWindFirst": 1
+            }
+          }
+        },
+        {
+          "id": "windLater",
+          "labelKey": "tac_step_toss_windlater",
+          "doesKey": "tac_does_toss_windlater",
+          "counterKey": "tac_counter_toss_windlater",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "tossWindFirst": -1
+            }
+          }
+        },
+        {
+          "id": "kickOff",
+          "labelKey": "tac_step_toss_kickoff",
+          "doesKey": "tac_does_toss_kickoff",
+          "counterKey": "tac_counter_toss_kickoff",
+          "source": {
+            "tag": "H",
+            "ref": "Laws of the Game 1873 (choice of ends); 1888-89 match reports"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "tossKickOff": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "effort",
+      "group": "day",
+      "labelKey": "tac_set_effort",
+      "default": "usual",
+      "steps": [
+        {
+          "id": "easy",
+          "labelKey": "tac_step_effort_easy",
+          "doesKey": "tac_does_effort_easy",
+          "counterKey": "tac_counter_effort_easy",
+          "source": {
+            "tag": "M",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk (an agreed easy draw on hard ground, 1889)"
+          },
+          "instant": {
+            "attack": 0.98,
+            "defence": 0.98,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "reserveSpend": -0.2,
+              "fatigueRate": -0.1
+            }
+          }
+        },
+        {
+          "id": "usual",
+          "labelKey": "tac_step_effort_usual",
+          "doesKey": "tac_does_effort_usual",
+          "counterKey": "tac_counter_effort_usual",
+          "source": {
+            "tag": "M",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+          },
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "allOut",
+          "labelKey": "tac_step_effort_allout",
+          "doesKey": "tac_does_effort_allout",
+          "counterKey": "tac_counter_effort_allout",
+          "source": {
+            "tag": "M",
+            "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+          },
+          "instant": {
+            "attack": 1.03,
+            "defence": 1.02,
+            "variance": 0.0,
+            "conditions": {
+              "secondHalf": {
+                "attack": 0.98,
+                "defence": 0.98
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "reserveSpend": 0.3,
+              "fatigueRate": 0.15
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "tempo",
+      "group": "attack",
+      "labelKey": "tac_set_tempo",
+      "default": "usual",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "usual",
+          "labelKey": "tac_step_tempo_usual",
+          "doesKey": "tac_does_tempo_usual",
+          "counterKey": "tac_counter_tempo_usual",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "patient",
+          "labelKey": "tac_step_tempo_patient",
+          "doesKey": "tac_does_tempo_patient",
+          "counterKey": "tac_counter_tempo_patient",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_tempo_patient",
+          "note": "TAC66-04: placeholder (D30); ECS knob tempo, played since TAC66-05.",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": -0.01
+          },
+          "ecs": {
+            "knobs": {
+              "tempo": -1
+            }
+          }
+        },
+        {
+          "id": "quick",
+          "labelKey": "tac_step_tempo_quick",
+          "doesKey": "tac_does_tempo_quick",
+          "counterKey": "tac_counter_tempo_quick",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_tempo_quick",
+          "note": "TAC66-04: placeholder (D30); ECS knob tempo, played since TAC66-05.",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.99,
+            "variance": 0.02
+          },
+          "ecs": {
+            "knobs": {
+              "tempo": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "transition",
+      "group": "attack",
+      "labelKey": "tac_set_transition",
+      "default": "asItComes",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asItComes",
+          "labelKey": "tac_step_transition_asitcomes",
+          "doesKey": "tac_does_transition_asitcomes",
+          "counterKey": "tac_counter_transition_asitcomes",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "buildUp",
+          "labelKey": "tac_step_transition_buildup",
+          "doesKey": "tac_does_transition_buildup",
+          "counterKey": "tac_counter_transition_buildup",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_transition_buildup",
+          "note": "TAC66-04: placeholder (D30); ECS knob shortPassBiasM, played since TAC66-05.",
+          "instant": {
+            "attack": 0.99,
+            "defence": 1.01,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {
+              "shortPassBiasM": 3
+            }
+          }
+        },
+        {
+          "id": "counter",
+          "labelKey": "tac_step_transition_counter",
+          "doesKey": "tac_does_transition_counter",
+          "counterKey": "tac_counter_transition_counter",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_transition_counter",
+          "note": "TAC66-04: placeholder (D30); ECS knob counterS, played since TAC66-05.",
+          "instant": {
+            "attack": 1.02,
+            "defence": 0.99,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "counterS": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "leadPlay",
+      "group": "day",
+      "labelKey": "tac_set_leadplay",
+      "default": "playOn",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "playOn",
+          "labelKey": "tac_step_leadplay_playon",
+          "doesKey": "tac_does_leadplay_playon",
+          "counterKey": "tac_counter_leadplay_playon",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "keepBall",
+          "labelKey": "tac_step_leadplay_keepball",
+          "doesKey": "tac_does_leadplay_keepball",
+          "counterKey": "tac_counter_leadplay_keepball",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_leadplay_keepball",
+          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knob keepBall, played by TAC66-08 (LeadPlay: safer passes, fewer shots, slower dead balls while ahead).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "ahead": {
+                "attack": 0.97,
+                "defence": 1.01
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "keepBall": 1
+            }
+          }
+        },
+        {
+          "id": "wasteTime",
+          "labelKey": "tac_step_leadplay_wastetime",
+          "doesKey": "tac_does_leadplay_wastetime",
+          "counterKey": "tac_counter_leadplay_wastetime",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_leadplay_wastetime",
+          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knobs keepBall, restartDelayS, played by TAC66-08 (the referee adds part back from 1898, cautions where the era takes names).",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0,
+            "conditions": {
+              "ahead": {
+                "attack": 0.95,
+                "defence": 1.02
+              }
+            }
+          },
+          "ecs": {
+            "knobs": {
+              "keepBall": 1,
+              "restartDelayS": 8
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "corners",
+      "group": "goalmouth",
+      "labelKey": "tac_set_corners",
+      "default": "asTaker",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asTaker",
+          "labelKey": "tac_step_corners_astaker",
+          "doesKey": "tac_does_corners_astaker",
+          "counterKey": "tac_counter_corners_astaker",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "nearPost",
+          "labelKey": "tac_step_corners_nearpost",
+          "doesKey": "tac_does_corners_nearpost",
+          "counterKey": "tac_counter_corners_nearpost",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_corners_nearpost",
+          "note": "TAC66-12: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/*_nearPost); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerRoutine": 1
+            }
+          }
+        },
+        {
+          "id": "farPost",
+          "labelKey": "tac_step_corners_farpost",
+          "doesKey": "tac_does_corners_farpost",
+          "counterKey": "tac_counter_corners_farpost",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_corners_farpost",
+          "note": "TAC66-12: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/*_farPost); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerRoutine": 2
+            }
+          }
+        },
+        {
+          "id": "short",
+          "labelKey": "tac_step_corners_short",
+          "doesKey": "tac_does_corners_short",
+          "counterKey": "tac_counter_corners_short",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_corners_short",
+          "note": "TAC66-12: placeholder (D30); ECS knob cornerRoutine picks the restart side's tree (engine/trees/*_short); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "cornerRoutine": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "freeKicks",
+      "group": "goalmouth",
+      "labelKey": "tac_set_freekicks",
+      "default": "asTaker",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "asTaker",
+          "labelKey": "tac_step_freekicks_astaker",
+          "doesKey": "tac_does_freekicks_astaker",
+          "counterKey": "tac_counter_freekicks_astaker",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "shoot",
+          "labelKey": "tac_step_freekicks_shoot",
+          "doesKey": "tac_does_freekicks_shoot",
+          "counterKey": "tac_counter_freekicks_shoot",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_freekicks_shoot",
+          "note": "TAC66-12: placeholder (D30); ECS knob freeKickRoutine picks the restart side's tree (engine/trees/*_shoot); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "freeKickRoutine": 1
+            }
+          }
+        },
+        {
+          "id": "cross",
+          "labelKey": "tac_step_freekicks_cross",
+          "doesKey": "tac_does_freekicks_cross",
+          "counterKey": "tac_counter_freekicks_cross",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_freekicks_cross",
+          "note": "TAC66-12: placeholder (D30); ECS knob freeKickRoutine picks the restart side's tree (engine/trees/*_cross); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "freeKickRoutine": 2
+            }
+          }
+        },
+        {
+          "id": "workIt",
+          "labelKey": "tac_step_freekicks_workit",
+          "doesKey": "tac_does_freekicks_workit",
+          "counterKey": "tac_counter_freekicks_workit",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_freekicks_workit",
+          "note": "TAC66-12: placeholder (D30); ECS knob freeKickRoutine picks the restart side's tree (engine/trees/*_workIt); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "freeKickRoutine": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "throwIns",
+      "group": "goalmouth",
+      "labelKey": "tac_set_throwins",
+      "default": "short",
+      "fromSeason": 1958,
+      "steps": [
+        {
+          "id": "short",
+          "labelKey": "tac_step_throwins_short",
+          "doesKey": "tac_does_throwins_short",
+          "counterKey": "tac_counter_throwins_short",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "note": "TAC66-04: the neutral first step: today's play, no knob.",
+          "instant": {
+            "attack": 1.0,
+            "defence": 1.0,
+            "variance": 0.0
+          },
+          "ecs": {
+            "knobs": {}
+          }
+        },
+        {
+          "id": "long",
+          "labelKey": "tac_step_throwins_long",
+          "doesKey": "tac_does_throwins_long",
+          "counterKey": "tac_counter_throwins_long",
+          "source": {
+            "tag": "M",
+            "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+          },
+          "fromSeason": 1958,
+          "gateKey": "tac_why_throwins_long",
+          "note": "TAC66-12: placeholder (D30); ECS knob throwRoutine picks the restart side's tree (engine/trees/*_long); effect: SetPieceTakersTest.",
+          "instant": {
+            "attack": 1.01,
+            "defence": 1.0,
+            "variance": 0.01
+          },
+          "ecs": {
+            "knobs": {
+              "throwRoutine": 1
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "placeNotes": [
+    {
+      "id": "middleEarly",
+      "positions": [
+        "RIGHT_WING",
+        "LEFT_WING"
+      ],
+      "labelKey": "tac_note_middleearly",
+      "doesKey": "tac_note_does_middleearly",
+      "source": {
+        "tag": "H",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      },
+      "ecs": {
+        "knobs": {
+          "crossEarly": 0.3
+        }
+      }
+    },
+    {
+      "id": "runToFlag",
+      "positions": [
+        "RIGHT_WING",
+        "LEFT_WING"
+      ],
+      "labelKey": "tac_note_runtoflag",
+      "doesKey": "tac_note_does_runtoflag",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "crossEarly": -0.3
+        }
+      }
+    },
+    {
+      "id": "shadowCentreHalf",
+      "positions": [
+        "INSIDE_RIGHT",
+        "INSIDE_LEFT"
+      ],
+      "labelKey": "tac_note_shadowcentrehalf",
+      "doesKey": "tac_note_does_shadowcentrehalf",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "shadowWeight": 0.3
+        }
+      }
+    },
+    {
+      "id": "chargeKeeper",
+      "positions": [
+        "CENTRE_FORWARD"
+      ],
+      "labelKey": "tac_note_chargekeeper",
+      "doesKey": "tac_note_does_chargekeeper",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "chargeKeeperRange": 2
+        }
+      }
+    },
+    {
+      "id": "feedWings",
+      "positions": [
+        "HALF_BACK"
+      ],
+      "labelKey": "tac_note_feedwings",
+      "doesKey": "tac_note_does_feedwings",
+      "source": {
+        "tag": "M",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      },
+      "ecs": {
+        "knobs": {
+          "spreadAttack": 0.05
+        }
+      }
+    },
+    {
+      "id": "kickHard",
+      "positions": [
+        "FULL_BACK"
+      ],
+      "labelKey": "tac_note_kickhard",
+      "doesKey": "tac_note_does_kickhard",
+      "source": {
+        "tag": "L",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "clearUtility": 0.3
+        }
+      }
+    },
+    {
+      "id": "fistOut",
+      "positions": [
+        "GOALKEEPER"
+      ],
+      "labelKey": "tac_note_fistout",
+      "doesKey": "tac_note_does_fistout",
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      },
+      "ecs": {
+        "knobs": {
+          "keeperThrowWeight": -0.3
+        }
+      }
+    }
+  ],
+  "counters": [
+    {
+      "id": "combinedStopsCombination",
+      "side": "defence:combined",
+      "opponent": "passing:combination",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Alcock (1890), A.M. and P.M. Walters on defence"
+      }
+    },
+    {
+      "id": "pressStopsDribbling",
+      "side": "closing:goToMan",
+      "opponent": "passing:dribbling",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), bluecorrespondent.co.uk"
+      }
+    },
+    {
+      "id": "overTheTop",
+      "side": "passing:longRushes",
+      "opponent": "backs:playUp",
+      "attack": 1.03,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "passingBeatsTrap",
+      "side": "passing:combination",
+      "opponent": "backs:playUp",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "prowlersWatched",
+      "side": "wingHalves:watchProwlers",
+      "opponent": "wings:toWings",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      }
+    },
+    {
+      "id": "inBehindPushedHalves",
+      "side": "wings:toWings",
+      "opponent": "wingHalves:pushUp",
+      "attack": 1.03,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"
+      }
+    },
+    {
+      "id": "backsHeadItAway",
+      "side": "backs:stayHome",
+      "opponent": "height:lofted",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342"
+      }
+    },
+    {
+      "id": "centreHalfOnCentre",
+      "side": "centreHalf:watchCentre",
+      "opponent": "wings:centre",
+      "attack": 1.0,
+      "defence": 1.02,
+      "source": {
+        "tag": "H",
+        "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack"
+      }
+    },
+    {
+      "id": "wingsBeatTheStopper",
+      "side": "wings:toWings",
+      "opponent": "centreHalf:thirdBack",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "With a third back the full-backs were pushed wider onto the wingers (https://en.wikipedia.org/wiki/Herbert_Chapman); a side that plays to its wings meets the backs one against one (inferred, D30)"
+      }
+    },
+    {
+      "id": "stopperOnTheCentre",
+      "side": "centreHalf:thirdBack",
+      "opponent": "wings:centre",
+      "attack": 1.0,
+      "defence": 1.03,
+      "source": {
+        "tag": "M",
+        "ref": "The stopper centre-half marks the centre forward (https://en.wikipedia.org/wiki/Formation_(association_football)); play through the centre runs into him"
+      }
+    },
+    {
+      "id": "switchBeatsTheW",
+      "side": "wings:switchPlay",
+      "opponent": "shape:wm",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "The W-M's full backs each take a winger; the cross-field ball finds the far winger before his back can get across (inferred, D30)"
+      }
+    },
+    {
+      "id": "passingBeatsOneBack",
+      "side": "passing:combination",
+      "opponent": "shape:oneThreeSix",
+      "attack": 1.03,
+      "defence": 1.0,
+      "source": {
+        "tag": "H",
+        "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348"
+      }
+    },
+    {
+      "id": "overlapStretchesFourFourTwo",
+      "side": "fullBacks:overlap",
+      "opponent": "shape:fourFourTwo",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
+      }
+    },
+    {
+      "id": "overlapStretchesFourThreeThree",
+      "side": "fullBacks:overlap",
+      "opponent": "shape:fourThreeThree",
+      "attack": 1.01,
+      "defence": 1.0,
+      "source": {
+        "tag": "L",
+        "ref": "placeholder (D30, TAC65-11) until RP-40: attacking full-backs give width to a side whose shape has none of its own"
+      }
+    },
+    {
+      "id": "counterBeatsHighLine",
+      "side": "transition:counter",
+      "opponent": "backs:playUp",
+      "attack": 1.02,
+      "defence": 1.0,
+      "source": {
+        "tag": "M",
+        "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
+      }
+    }
+  ]
+}

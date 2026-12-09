@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1933-01-29,nueva-chicago,sportivo-buenos-aires,2,2,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;relegation play-off, first leg at Sportivo Barracas; championship play-off (RSSSF)"
+1933-02-04,sportivo-buenos-aires,nueva-chicago,1,1,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;relegation play-off, second leg at Sportivo Barracas; championship play-off (RSSSF)"
+1933-02-18,nueva-chicago,sportivo-buenos-aires,2,2,,"SRC:https://www.rsssf.org/tablesa/arg32a.html;relegation play-off, third match at Sportivo Barracas; championship play-off (RSSSF)"

@@ -1,0 +1,57 @@
+[
+  {
+    "id": "buenos-aires-and-rosario-railway-ground",
+    "name": "Buenos Aires and Rosario Railway ground",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "generated D65/D67 (tools/data/gen_fill.py): no ground printed in any season; generated ground for buenos-aires-and-rosario-railway (placeholder, D30): no source names where the club played; a start-season club needs a ground to host its matches. Replace when research finds it. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 4500
+  },
+  {
+    "id": "english-high-school-ground",
+    "name": "English High School ground",
+    "description": "The Buenos Aires English High School's field: venue of the Lomas 11-0 English High School match of 29 Jun 1893 and of the 9 Sep 1899 Lobos v Belgrano Athletic decider.",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://www.rsssf.org/tablesa/arg1899.html"
+    ],
+    "notes": "Location (Palermo, Coghlan later, per the Alumni page) and opening not established; the Alumni page says the school bought a Coghlan facility. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 4500
+  },
+  {
+    "id": "flores-old-ground",
+    "name": "Flores Old Ground",
+    "description": "Lot in Caballito (Flores district, Buenos Aires) beside Ferro Carril Oeste, where Argentina's first polo match was played in 1875. Home of Flores Athletic and of Buenos Aires F.C.; venue of the 13 September 1891 playoff between St. Andrew's and Old Caledonians.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Flores_Athletic_Club",
+      "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Opening year of the football ground not sourced; part sold to Ferro Carril Oeste in 1907. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 5000
+  },
+  {
+    "id": "lomas-athletic-field",
+    "name": "Lomas Athletic Field",
+    "description": "The Lomas Athletic Club's field in Lomas de Zamora, scene of the 1897 league and playoff matches (a footnote places the regular home games on a field on Meeks avenue between Fonrouge street and the Hospital); Lomas Academy's round-10 and Lomas v Retiro/Flores matches of 1894-96 are also given 'at Lomas Athletic'.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1897.html",
+      "https://www.rsssf.org/tablesa/arg1894.html",
+      "https://www.rsssf.org/tablesa/arg1896.html"
+    ],
+    "notes": "Opening year not found. Distinct from the club's later headquarters on Calle Arenales and the Longchamps field (Spanish club page). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 4000
+  },
+  {
+    "id": "quilmes-old-ground",
+    "name": "The Old Ground (Quilmes)",
+    "description": "Playing field west of Quilmes railway station used by the Quilmes clubs before January 1898.",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Quilmes_Athletic_Club",
+      "https://es.wikipedia.org/wiki/Quilmes_Atl%C3%A9tico_Club"
+    ],
+    "notes": "Opening year not sourced. | R-51: es Wikipedia places it \"en las manzanas conformadas por las actuales calles Guido, Sarmiento, Solís y Pringles\" and says the Quilmes Cricket Club took possession of the historic site in January 1898; the page also describes it west of the railway station (the two descriptions do not clearly agree). Owner, rent and capacity not found. Place Quilmes (-34.7167, -58.2667). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 5000
+  }
+]

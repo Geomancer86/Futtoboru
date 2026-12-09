@@ -1,0 +1,51 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1906-04-29,club-atletico-san-isidro,estudiantes-buenos-aires,3,4,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-04-29,reformer-athletic-club,lomas-athletic,5,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-06,barracas-athletic-club,reformer-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-06,lomas-athletic,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-06,san-martin-athletic-club,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-20,club-atletico-san-isidro,lomas-athletic,2,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-24,barracas-athletic-club,lomas-athletic,0,4,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-24,club-atletico-san-isidro,reformer-athletic-club,4,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-24,san-martin-athletic-club,estudiantes-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-25,barracas-athletic-club,san-martin-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-06-17,barracas-athletic-club,estudiantes-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at CA Estudiantes
+1906-06-17,lomas-athletic,san-martin-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-07-01,barracas-athletic-club,club-atletico-san-isidro,2,4,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-07-01,estudiantes-buenos-aires,san-martin-athletic-club,2,1,,"SRC:https://www.rsssf.org/tablesa/arg1906.html;first reported 2-2; the signed report showed 2-1, confirmed by the Association on 3 Oct (Minvielle's goal annulled)"
+1906-07-01,lomas-athletic,reformer-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-07-29,lomas-athletic,barracas-athletic-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html;lasted 75 minutes
+1906-08-05,reformer-athletic-club,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-12,estudiantes-buenos-aires,barracas-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-15,estudiantes-buenos-aires,reformer-athletic-club,5,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-15,club-atletico-san-isidro,san-martin-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-19,reformer-athletic-club,club-atletico-san-isidro,4,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-26,estudiantes-buenos-aires,lomas-athletic,0,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-26,reformer-athletic-club,barracas-athletic-club,11,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-30,san-martin-athletic-club,reformer-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-02,estudiantes-buenos-aires,club-atletico-san-isidro,1,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-02,san-martin-athletic-club,barracas-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-08,lomas-athletic,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-16,club-atletico-san-isidro,barracas-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-16,san-martin-athletic-club,lomas-athletic,3,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-23,reformer-athletic-club,san-martin-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-06,argentino-de-quilmes,buenos-aires-english-high-school,0,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-06,belgrano-athletic-club-b,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at Belgrano AC
+1906-05-20,argentino-de-quilmes,belgrano-athletic-club,0,4,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-20,belgrano-athletic-club-b,buenos-aires-english-high-school,1,5,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at Belgrano AC
+1906-05-24,quilmes-cricket-club,belgrano-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-05-25,belgrano-athletic-club-b,belgrano-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at Belgrano AC
+1906-05-25,quilmes-cricket-club,argentino-de-quilmes,3,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-06-17,argentino-de-quilmes,belgrano-athletic-club-b,3,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-06-17,belgrano-athletic-club,buenos-aires-english-high-school,0,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-07-01,buenos-aires-english-high-school,belgrano-athletic-club-b,9,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html;lasted 60 minutes; played at Sociedad Sportiva Argentina
+1906-08-12,belgrano-athletic-club,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-19,belgrano-athletic-club,belgrano-athletic-club-b,6,3,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-08-26,argentino-de-quilmes,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-02,belgrano-athletic-club,argentino-de-quilmes,5,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-02,quilmes-cricket-club,buenos-aires-english-high-school,4,2,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-08,buenos-aires-english-high-school,belgrano-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at Sociedad Sportiva Argentina
+1906-09-08,quilmes-cricket-club,belgrano-athletic-club-b,8,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html
+1906-09-09,belgrano-athletic-club-b,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at Belgrano AC
+1906-09-23,buenos-aires-english-high-school,quilmes-cricket-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg1906.html;played at Sociedad Sportiva Argentina
+1906-09-30,buenos-aires-english-high-school,argentino-de-quilmes,,,,"SRC:https://www.rsssf.org/tablesa/arg1906.html;awarded to buenos-aires-english-high-school (wp-lp as printed), no score (RSSSF); played at Sociedad Sportiva Argentina"

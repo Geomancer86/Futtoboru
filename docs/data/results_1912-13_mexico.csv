@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1912-10-06,rovers-fc-mexico-city,real-club-espana-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-10-13,reforma-athletic-club-mexico-city,club-mexico-city-1910,1,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-10-20,reforma-athletic-club-mexico-city,real-club-espana-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-10-27,rovers-fc-mexico-city,club-mexico-city-1910,1,2,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-10-27,cf-pachuca,real-club-espana-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-02,reforma-athletic-club-mexico-city,real-club-espana-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-03,cf-pachuca,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-10,reforma-athletic-club-mexico-city,club-mexico-city-1910,1,2,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-10,cf-pachuca,rovers-fc-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-17,real-club-espana-mexico-city,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-24,rovers-fc-mexico-city,club-mexico-city-1910,3,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-11-24,cf-pachuca,reforma-athletic-club-mexico-city,6,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-12-01,club-mexico-city-1910,real-club-espana-mexico-city,5,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-12-08,rovers-fc-mexico-city,cf-pachuca,1,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-12-15,rovers-fc-mexico-city,reforma-athletic-club-mexico-city,3,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html;printed scorers include an own goal
+1912-12-22,club-mexico-city-1910,cf-pachuca,2,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1912-12-29,rovers-fc-mexico-city,real-club-espana-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1913-01-01,reforma-athletic-club-mexico-city,cf-pachuca,2,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1913-01-05,club-mexico-city-1910,real-club-espana-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex1913.html
+1913-01-12,reforma-athletic-club-mexico-city,rovers-fc-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1913.html

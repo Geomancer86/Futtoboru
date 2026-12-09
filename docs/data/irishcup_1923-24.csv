@@ -1,0 +1,17 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,ards,distillery,0,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1,,barn,newry-town,1,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1,,cliftonville,larne,3,4,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1,,crusaders-fc,glentoran,1,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1,,queens-island,glenavon,2,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1,,willowfield,linfield,2,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1r,,glentoran,crusaders-fc,1,3,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+R1r,,newry-town,barn,4,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+QF,,crusaders-fc,distillery,5,4,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup; Larne and Queen's Island drew byes
+QF,,willowfield,newry-town,2,2,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+QFr,,newry-town,willowfield,1,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+QFr2,,willowfield,newry-town,3,0,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+SF,,crusaders-fc,queens-island,1,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+SF,,willowfield,larne,1,0,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+SFr,,queens-island,crusaders-fc,1,0,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup
+F,1924-03-29,queens-island,willowfield,1,0,10000,"Windsor Park, Belfast","https://en.wikipedia.org/wiki/1923%E2%80%9324_Irish_Cup; page: Burns, referee W. McLean"

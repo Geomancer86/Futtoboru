@@ -1,0 +1,142 @@
+{
+  "id": "1900-01",
+  "name": "1900-01 Season",
+  "description": "The 1900-01 season, history for a career that starts in 1905-06 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1900-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League",
+    "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1900-01",
+      "competition": "football-league",
+      "name": "1900-01 Football League First Division",
+      "participants": [
+        "liverpool",
+        "sunderland",
+        "notts-county",
+        "nottingham-forest",
+        "bury",
+        "newcastle-united",
+        "everton",
+        "sheffield-wednesday",
+        "blackburn-rovers",
+        "bolton-wanderers",
+        "ardwick",
+        "derby-county",
+        "wolverhampton-wanderers",
+        "sheffield-united",
+        "aston-villa",
+        "stoke",
+        "preston-north-end",
+        "west-bromwich-albion"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page (positions as printed; results are staged separately by R-501). Manchester City is `ardwick` and The Wednesday `sheffield-wednesday`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1900-01",
+      "competition": "football-league-second",
+      "name": "1900-01 Football League Second Division",
+      "participants": [
+        "grimsby-town",
+        "small-heath",
+        "burnley",
+        "new-brighton-tower",
+        "glossop-north-end",
+        "middlesbrough",
+        "royal-arsenal",
+        "lincoln-city",
+        "burslem-port-vale",
+        "newton-heath",
+        "leicester-fosse",
+        "blackpool",
+        "gainsborough-trinity",
+        "chesterfield-town",
+        "barnsley",
+        "walsall",
+        "stockport-county",
+        "burton-swifts"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page. Woolwich Arsenal is `royal-arsenal`; Glossop is `glossop-north-end`; Chesterfield Town `chesterfield-town`. Entry: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1900-01",
+      "competition": "fa-cup",
+      "name": "1900-01 FA Cup",
+      "participants": [
+        "kettering",
+        "chesterfield-town",
+        "southampton",
+        "everton",
+        "stoke",
+        "small-heath",
+        "reading",
+        "bristol-rovers",
+        "notts-county",
+        "liverpool",
+        "nottingham-forest",
+        "leicester-fosse",
+        "aston-villa",
+        "millwall-athletic",
+        "sheffield-wednesday",
+        "bury",
+        "bolton-wanderers",
+        "derby-county",
+        "wolverhampton-wanderers",
+        "new-brighton-tower",
+        "middlesbrough",
+        "newcastle-united",
+        "west-bromwich-albion",
+        "ardwick",
+        "sunderland",
+        "sheffield-united",
+        "newton-heath",
+        "burnley",
+        "royal-arsenal",
+        "blackburn-rovers",
+        "tottenham-hotspur",
+        "preston-north-end",
+        "walsall",
+        "darwen",
+        "crewe-alexandra",
+        "glossop-north-end",
+        "bristol-city",
+        "grimsby-town",
+        "burslem-port-vale",
+        "luton-town",
+        "portsmouth",
+        "west-ham-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Real entry (Wikipedia 1900-01 FA Cup): round 1 proper had 16 First Division clubs, Small Heath, Burnley and Leicester Fosse of the Second Division and Southampton, Millwall Athletic and Tottenham Hotspur of the Southern League on byes (16 + 3 + 3 = 22 exempt), plus ten winners of a new intermediate round (the page's bye list for the intermediate round: Liverpool and Stoke; Burslem Port Vale, Glossop, Grimsby Town, Newton Heath, New Brighton Tower and Woolwich Arsenal; Portsmouth and Bristol City). The page's own counts do not fully reconcile, so the 32 ties are taken as printed. The previous-run round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup"
+        ],
+        "notes": "Qualifying rounds: preliminary round Sat 1900-09-22 and five qualifying rounds (6 Oct, 20 Oct, 3 Nov, 17 Nov, 8 Dec), then a new intermediate round on 5 Jan 1901 (replays 9 and 14 Jan) before round 1 proper. Proper rounds: intermediate round Sat 1901-01-05, R1 proper Sat 1901-02-09 (replay 02-13), R2 02-23 (replay 02-27), R3 03-23 (replays 03-27), SF 04-06 (Tottenham v West Bromwich Albion moved to 04-08; Sheffield United v Aston Villa drew and replayed 04-11), F 04-20 (replay 04-27 at Burnden Park, Bolton)."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. The real entry is reference (D17). PACK-05: walsall, darwen, crewe-alexandra, glossop-north-end, bristol-city, grimsby-town, burslem-port-vale, luton-town, portsmouth, west-ham-united added to the participants: they play in the proper rounds of the results (docs/data/facup_1900-01.csv)."
+    }
+  ]
+}

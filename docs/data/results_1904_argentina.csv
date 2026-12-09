@@ -1,0 +1,31 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1904-05-09,estudiantes-buenos-aires,quilmes-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-12,buenos-aires-english-high-school,barracas-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-12,belgrano-athletic-club,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-12,lomas-athletic,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-15,lomas-athletic,belgrano-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-22,barracas-athletic-club,belgrano-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-24,barracas-athletic-club,lomas-athletic,1,0,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-05-29,belgrano-athletic-club,barracas-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-02,belgrano-athletic-club,estudiantes-buenos-aires,6,2,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-02,quilmes-cricket-club,barracas-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-05,estudiantes-buenos-aires,barracas-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-12,belgrano-athletic-club,buenos-aires-english-high-school,3,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-12,estudiantes-buenos-aires,lomas-athletic,1,0,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-19,estudiantes-buenos-aires,buenos-aires-english-high-school,0,3,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-19,lomas-athletic,quilmes-cricket-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-24,barracas-athletic-club,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-24,belgrano-athletic-club,lomas-athletic,2,0,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-06-24,quilmes-cricket-club,buenos-aires-english-high-school,0,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-07-17,lomas-athletic,buenos-aires-english-high-school,1,0,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-07-31,estudiantes-buenos-aires,belgrano-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-08-07,barracas-athletic-club,buenos-aires-english-high-school,0,5,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-08-07,quilmes-cricket-club,belgrano-athletic-club,0,4,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-08-21,buenos-aires-english-high-school,belgrano-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-08-21,quilmes-cricket-club,lomas-athletic,0,1,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-08-28,buenos-aires-english-high-school,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1904.html;awarded to buenos-aires-english-high-school (wp-lp as printed), no score (RSSSF)"
+1904-08-28,lomas-athletic,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1904.html;awarded to lomas-athletic (wp-lp as printed), no score (RSSSF)"
+1904-08-30,buenos-aires-english-high-school,lomas-athletic,0,0,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-09-11,buenos-aires-english-high-school,estudiantes-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-09-18,quilmes-cricket-club,estudiantes-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg1904.html
+1904-09-24,barracas-athletic-club,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1904.html;awarded to barracas-athletic-club (wp-lp as printed), no score (RSSSF)"

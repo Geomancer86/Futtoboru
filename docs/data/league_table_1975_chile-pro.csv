@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1975,1,union-espanola,34,20,10,4,76,36,50,"champions (printed)",https://www.rsssf.org/tablesc/chile75.html
+1975,2,deportes-concepcion,34,20,8,6,56,30,48,,https://www.rsssf.org/tablesc/chile75.html
+1975,3,huachipato-talcahuano,34,18,6,10,57,40,42,"level on 42 with Green Cross (printed order)",https://www.rsssf.org/tablesc/chile75.html
+1975,4,green-cross-temuco,34,15,12,7,51,38,42,"level on 42 with Huachipato (printed order)",https://www.rsssf.org/tablesc/chile75.html
+1975,5,palestino,34,13,13,8,66,49,39,"level on 39 with Colo Colo (printed order); winners of the Liguilla Pre-Libertadores (playoff file)",https://www.rsssf.org/tablesc/chile75.html
+1975,6,colo-colo,34,16,7,11,56,44,39,"level on 39 with Palestino (printed order)",https://www.rsssf.org/tablesc/chile75.html
+1975,7,club-de-deportes-lota-schwager,34,14,9,11,44,46,37,,https://www.rsssf.org/tablesc/chile75.html
+1975,8,santiago-morning,34,13,7,14,59,68,33,,https://www.rsssf.org/tablesc/chile75.html
+1975,9,cd-antofagasta,34,9,13,12,64,62,31,,https://www.rsssf.org/tablesc/chile75.html
+1975,10,santiago-wanderers,34,9,12,13,33,43,30,,https://www.rsssf.org/tablesc/chile75.html
+1975,11,deportes-la-serena,34,11,8,15,50,61,30,,https://www.rsssf.org/tablesc/chile75.html
+1975,12,everton-vina-del-mar,34,8,13,13,57,59,29,,https://www.rsssf.org/tablesc/chile75.html
+1975,13,universidad-de-chile,34,10,9,15,50,56,29,,https://www.rsssf.org/tablesc/chile75.html
+1975,14,deportes-naval,34,9,11,14,32,47,29,,https://www.rsssf.org/tablesc/chile75.html
+1975,15,rangers-talca,34,9,9,16,50,66,27,,https://www.rsssf.org/tablesc/chile75.html
+1975,16,magallanes,34,9,8,17,45,65,26,"relegation play-off, lost 0-1 to Aviacion (in the playoff file): relegated (printed)",https://www.rsssf.org/tablesc/chile75.html
+1975,17,aviacion-santiago,34,8,10,16,40,63,26,"relegation play-off, won 1-0 against Magallanes (in the playoff file): stayed up (printed)",https://www.rsssf.org/tablesc/chile75.html
+1975,18,cd-ohiggins,34,8,9,17,46,59,25,"relegated (printed)",https://www.rsssf.org/tablesc/chile75.html

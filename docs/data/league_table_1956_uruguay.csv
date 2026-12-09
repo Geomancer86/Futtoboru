@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1956,1,nacional-uruguay,18,15,2,1,54,19,32,champions,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,2,curcc,18,13,3,2,50,17,29,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,3,cerro-montevideo,18,10,4,4,42,30,24,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,4,defensor-montevideo,18,6,6,6,34,33,18,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,5,montevideo-wanderers-uruguay,18,3,9,6,16,23,15,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,6,liverpool-montevideo,18,6,3,9,31,40,15,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,7,rampla-juniors-montevideo,18,3,8,7,27,34,14,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,8,danubio-montevideo,18,6,2,10,18,31,14,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,9,racing-club-montevideo,18,5,3,10,25,45,13,,SRC:https://www.rsssf.org/tablesu/uru56.html
+1956,10,sud-america-montevideo,18,1,4,13,18,43,6,relegated,SRC:https://www.rsssf.org/tablesu/uru56.html

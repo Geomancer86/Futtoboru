@@ -1,0 +1,215 @@
+[
+  {
+    "id": "history-league-table-1935-36-first",
+    "kind": "other",
+    "date": "1936",
+    "clubs": [
+      "sunderland",
+      "derby-county",
+      "huddersfield-town",
+      "stoke",
+      "brentford",
+      "royal-arsenal",
+      "preston-north-end",
+      "chelsea",
+      "ardwick",
+      "portsmouth",
+      "leeds-united",
+      "small-heath",
+      "bolton-wanderers",
+      "middlesbrough",
+      "wolverhampton-wanderers",
+      "everton",
+      "grimsby-town",
+      "west-bromwich-albion",
+      "liverpool",
+      "sheffield-wednesday",
+      "aston-villa",
+      "blackburn-rovers"
+    ],
+    "summary": "Final 1935-36 First Division table (position, club, points): 1 sunderland 56; 2 derby-county 48; 3 huddersfield-town 48; 4 stoke 47; 5 brentford 46; 6 royal-arsenal 45; 7 preston-north-end 44; 8 chelsea 43; 9 ardwick 42; 10 portsmouth 42; 11 leeds-united 41; 12 small-heath 41; 13 bolton-wanderers 41; 14 middlesbrough 40; 15 wolverhampton-wanderers 40; 16 everton 39; 17 grimsby-town 39; 18 west-bromwich-albion 38; 19 liverpool 38; 20 sheffield-wednesday 38; 21 aston-villa 35; 22 blackburn-rovers 33.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1935-36_first.csv."
+  },
+  {
+    "id": "history-league-table-1935-36-second",
+    "kind": "other",
+    "date": "1936",
+    "clubs": [
+      "newton-heath",
+      "charlton-athletic",
+      "sheffield-united",
+      "west-ham-united",
+      "tottenham-hotspur",
+      "leicester-fosse",
+      "plymouth-argyle",
+      "newcastle-united",
+      "fulham",
+      "blackpool",
+      "norwich-city",
+      "bradford-city",
+      "swansea-town",
+      "bury",
+      "burnley",
+      "bradford-park-avenue",
+      "southampton",
+      "doncaster-rovers",
+      "nottingham-forest",
+      "barnsley",
+      "burslem-port-vale",
+      "hull-city"
+    ],
+    "summary": "Final 1935-36 Second Division table (position, club, points): 1 newton-heath 56; 2 charlton-athletic 55; 3 sheffield-united 52; 4 west-ham-united 52; 5 tottenham-hotspur 49; 6 leicester-fosse 48; 7 plymouth-argyle 48; 8 newcastle-united 46; 9 fulham 44; 10 blackpool 43; 11 norwich-city 43; 12 bradford-city 43; 13 swansea-town 39; 14 bury 38; 15 burnley 37; 16 bradford-park-avenue 37; 17 southampton 37; 18 doncaster-rovers 37; 19 nottingham-forest 35; 20 barnsley 33; 21 burslem-port-vale 32; 22 hull-city 20.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1935-36_second.csv."
+  },
+  {
+    "id": "history-league-table-1935-36-third-north",
+    "kind": "other",
+    "date": "1936",
+    "clubs": [
+      "chesterfield-fc",
+      "chester",
+      "tranmere-rovers",
+      "lincoln-city",
+      "stockport-county",
+      "crewe-alexandra",
+      "oldham-athletic",
+      "hartlepools-united",
+      "accrington-stanley",
+      "walsall",
+      "rotherham-united",
+      "darlington",
+      "carlisle-united",
+      "south-shields",
+      "barrow",
+      "york-city",
+      "halifax-town",
+      "wrexham",
+      "mansfield-town",
+      "rochdale",
+      "southport-central",
+      "new-brighton"
+    ],
+    "summary": "Final 1935-36 Third Division North table (position, club, points): 1 chesterfield-fc 60; 2 chester 55; 3 tranmere-rovers 55; 4 lincoln-city 53; 5 stockport-county 48; 6 crewe-alexandra 47; 7 oldham-athletic 45; 8 hartlepools-united 42; 9 accrington-stanley 42; 10 walsall 41; 11 rotherham-united 41; 12 darlington 40; 13 carlisle-united 40; 14 south-shields 40; 15 barrow 38; 16 york-city 38; 17 halifax-town 37; 18 wrexham 37; 19 mansfield-town 37; 20 rochdale 33; 21 southport-central 31; 22 new-brighton 24.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1935-36_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1935-36-third-south",
+    "kind": "other",
+    "date": "1936",
+    "clubs": [
+      "coventry-city",
+      "luton-town",
+      "reading",
+      "queens-park-rangers",
+      "watford",
+      "crystal-palace",
+      "brighton-and-hove-albion",
+      "afc-bournemouth",
+      "notts-county",
+      "torquay-united",
+      "aldershot",
+      "millwall-athletic",
+      "bristol-city",
+      "clapton-orient",
+      "northampton-town",
+      "new-brompton",
+      "bristol-rovers",
+      "southend-united",
+      "swindon-town",
+      "cardiff-city",
+      "newport-county",
+      "exeter-city"
+    ],
+    "summary": "Final 1935-36 Third Division South table (position, club, points): 1 coventry-city 57; 2 luton-town 56; 3 reading 54; 4 queens-park-rangers 53; 5 watford 49; 6 crystal-palace 49; 7 brighton-and-hove-albion 44; 8 afc-bournemouth 43; 9 notts-county 42; 10 torquay-united 41; 11 aldershot 40; 12 millwall-athletic 40; 13 bristol-city 40; 14 clapton-orient 38; 15 northampton-town 38; 16 new-brompton 37; 17 bristol-rovers 37; 18 southend-united 36; 19 swindon-town 36; 20 cardiff-city 36; 21 newport-county 31; 22 exeter-city 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1935-36_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1935-36",
+    "kind": "other",
+    "date": "1936-04-25",
+    "clubs": [
+      "royal-arsenal",
+      "sheffield-united"
+    ],
+    "summary": "1935-36 FA Cup final: Arsenal 1-0 Sheffield United, Wembley Stadium, London, Sat 25 April 1936, attendance 93,384 as printed; Drake 74'; referee Harry Nattrass. Semi-finals (21 March 1936): Sheffield United 2-1 Fulham (Molineux, Wolverhampton); Arsenal 1-0 Grimsby Town (Leeds Road, Huddersfield).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1935-36.csv (147 rows). Round 1 proper ties and replays as printed; the non-League sides use the ids in that file (table-only records where no page ties name, town and era)."
+  },
+  {
+    "id": "history-promotion-relegation-1936",
+    "kind": "other",
+    "date": "1936",
+    "clubs": [
+      "aston-villa",
+      "blackburn-rovers",
+      "newton-heath",
+      "charlton-athletic",
+      "burslem-port-vale",
+      "hull-city",
+      "chesterfield-fc",
+      "coventry-city",
+      "walsall",
+      "southport-central",
+      "new-brighton",
+      "newport-county",
+      "exeter-city"
+    ],
+    "summary": "End of 1935-36 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Aston Villa, Blackburn Rovers); Second Division champions Manchester United and second Charlton Athletic promoted, 21st Port Vale and 22nd Hull City relegated; Third Division North champions Chesterfield and Third Division South champions Coventry City promoted; Walsall (North, 10th) transferred to the Third Division South; the bottom two of each Third Division (Southport, New Brighton; Newport County, Exeter City) sought re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1936-third-north",
+    "kind": "re-election",
+    "date": "1936",
+    "clubs": [
+      "southport-central",
+      "new-brighton"
+    ],
+    "summary": "1936 re-election, Third Division North (City Ground list): Southport (21st, second election) and New Brighton (22nd, third election) both Pass. The list prints the positions, the number of elections and the result; no replacement, vote counts or meeting day.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1936-third-south",
+    "kind": "re-election",
+    "date": "1936",
+    "clubs": [
+      "newport-county",
+      "exeter-city"
+    ],
+    "summary": "1936 re-election, Third Division South (City Ground list): Newport County (21st, fifth election) and Exeter City (22nd, third election) both Pass. The list prints the positions, the number of elections and the result; no replacement, vote counts or meeting day.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  }
+]

@@ -169,7 +169,7 @@ class MatchViewerTest {
         MatchViewer viewer = new MatchViewer(w, frame(), clock(w));
         class Nudger extends EntitySystem implements DrawPass {
             Nudger() {
-                super(SystemPriority.DRAW_PARTICLES);
+                super(SystemPriority.DRAW_OVERHEAD + 2); // OverheadPass holds DRAW_OVERHEAD
             }
 
             @Override
@@ -350,7 +350,7 @@ class MatchViewerTest {
     /** A buggy simulation system that asks for art. */
     static final class ArtAskingSystem extends EntitySystem implements SimSystem {
         ArtAskingSystem() {
-            super(SystemPriority.LAWS + 5); // a free slot (LAWS is taken by E-16)
+            super(SystemPriority.LAWS + 7); // a free slot (LAWS is E-16, LAWS + 5 is SUB-05b)
         }
 
         @Override
@@ -400,7 +400,7 @@ class MatchViewerTest {
         int frames;
 
         TexturePass() {
-            super(SystemPriority.DRAW_MARKS);
+            super(SystemPriority.DRAW_OVERHEAD + 1);
             Pixmap pixmap = new Pixmap(8, 4, Pixmap.Format.RGBA8888);
             pixmap.setColor(0.2f, 0.6f, 0.2f, 1f);
             pixmap.fill();

@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1935-36,1,chesterfield-fc,42,24,12,6,92,39,60,champions; promoted,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,2,chester,42,22,11,9,100,45,55,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,3,tranmere-rovers,42,22,11,9,93,58,55,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,4,lincoln-city,42,22,9,11,91,51,53,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,5,stockport-county,42,20,8,14,65,49,48,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,6,crewe-alexandra,42,19,9,14,80,76,47,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,7,oldham-athletic,42,18,9,15,86,73,45,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,8,hartlepools-united,42,15,12,15,57,61,42,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,9,accrington-stanley,42,17,8,17,63,72,42,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,10,walsall,42,16,9,17,79,59,41,transferred to Third Division South,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,11,rotherham-united,42,16,9,17,69,66,41,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,12,darlington,42,17,6,19,74,79,40,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,13,carlisle-united,42,14,12,16,56,62,40,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,14,south-shields,42,13,14,15,56,76,40,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,15,barrow,42,13,12,17,58,65,38,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,16,york-city,42,13,12,17,62,95,38,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,17,halifax-town,42,15,7,20,57,61,37,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,18,wrexham,42,15,7,20,66,75,37,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,19,mansfield-town,42,14,9,19,80,91,37,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,20,rochdale,42,10,13,19,58,88,33,,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,21,southport-central,42,11,9,22,48,90,31,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League
+1935-36,22,new-brighton,42,9,6,27,43,102,24,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1935%E2%80%9336_Football_League

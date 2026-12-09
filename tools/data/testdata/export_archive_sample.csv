@@ -1,0 +1,4 @@
+id,firstName,lastName,season,country,position,tier,peakR,born,roles,fame,temperament,dataId,speed,passing,tackling,heading,dribbling
+sample.one,Arthur,Inventa,1925-26,england,full-back,4,,1899-05-01,tough-tackler,60,40,,9,11,17,15,8
+,Hugh,Madeup,1891,scotland,inside-left,,0.62,1866,clever-passer;skilful-dribbler,,,,,,,,
+,Pedro,Ficticio,1965,argentina,goalkeeper,5,,1938-12-24,safe-goalkeeper,88,,,,,,,

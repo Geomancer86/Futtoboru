@@ -1,0 +1,12 @@
+{
+  "id": "keeper_1888",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-07, B-12 (MATCH_AI_HYBRID 5): the keeper holding the ball. While he may be charged (until 1892) and a forward closes, he lets it go at once; with space, well inside his own half where he may handle, he walks it forward and bounces it (up to twice) before his steps run out; else he releases it in time (a throw to a free man, else a punt).",
+  "when": {"keeper": "holding"},
+  "taker_tree": {"sel": [
+    {"seq": [{"not": {"cond": "rules.keeperChargeProtected"}}, {"cond": "opponentClose"}, {"act": "releaseNow"}]},
+    {"seq": [{"cond": "rules.keeperHandsOwnHalf"}, {"cond": "spaceAhead"}, {"cond": "bouncesBelow:2"}, {"act": "bounce"}]},
+    {"act": "release"}
+  ]}
+}

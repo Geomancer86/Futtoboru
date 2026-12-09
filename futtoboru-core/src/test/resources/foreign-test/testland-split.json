@@ -1,0 +1,27 @@
+[
+  {
+    "id": "testland-liga",
+    "country": "testland",
+    "resource": "foreign/testland.csv",
+    "calendar": "CY",
+    "firstYear": 1950,
+    "detail": "scores",
+    "split": {
+      "from": 1960,
+      "first": {
+        "id": "testland-apertura",
+        "zones": 3,
+        "finalGroundClub": "testland-fc",
+        "opening": "02-10",
+        "openings": [
+          { "from": "1961", "until": "1961", "opening": "03-03" }
+        ]
+      },
+      "second": {
+        "id": "testland-clausura",
+        "opening": "08-20"
+      },
+      "secondClubs": 8
+    }
+  }
+]

@@ -6,6 +6,7 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
+import java.math.BigDecimal;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
@@ -71,7 +72,10 @@ class ContractSeasonTests extends BaseTest {
                     assertFalse(c.hasSummerPay());
                 } else {
                     professionals++;
-                    assertTrue(c.getWeeklyWage().compareTo(band.getSeasonWageMin()) >= 0
+                    // FIX-STOKE: a League club on a small ground starts below the band, cut to its means
+                    BigDecimal floor = league ? ContractBand.ofShillings(StartingTerms.MIN_WAGE_SHILLINGS)
+                            : band.getSeasonWageMin();
+                    assertTrue(c.getWeeklyWage().compareTo(floor) >= 0
                             && c.getWeeklyWage().compareTo(band.getSeasonWageMax()) <= 0,
                             club.getDataId() + " wage " + c.getWeeklyWage() + " in " + band.getStanding());
                     if (c.hasSummerPay()) {
@@ -100,6 +104,11 @@ class ContractSeasonTests extends BaseTest {
 
         LocalDateTime april = LocalDateTime.of(1889, 4, 16, 4, 0);
         game.setGameDate(april);
+        // CLUB-ARRIVALS re-pin: the days skipped to 16 April 1889 would have taken in Sheffield United (22 March)
+        // and the 1889-90 handover's clubs (1 April); take them in as the day loop does, so the save round-trips
+        com.rndmodgames.futtoboru.engine.season.ClubArrivals.daily(new com.rndmodgames.futtoboru.engine.season
+                .ClubArrivals.Context(game, com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(),
+                        application.random(), null), april);
         contracts.afterDay(april);
         List<PlayerContract> ending = contracts.endingContracts(preston);
         assertEquals(preston.getPlayers().size(), ending.size());
@@ -114,6 +123,9 @@ class ContractSeasonTests extends BaseTest {
         LocalDateTime may = LocalDateTime.of(1889, 5, 1, 4, 0);
         game.setGameDate(may);
         contracts.afterDay(may);
+        // RET-02f re-pin: more of Preston's men now decline (spirits, place), so the player's club, which signs only
+        // through the committee's proposal (BUG-12), is short until the proposal is answered: agree to it
+        contracts.answerProposal(null, false);
         assertEquals(Integer.valueOf(1889), game.getContractsSeason());
         assertFalse(game.getFreeAgents().isEmpty(), "men not retained or who declined are free agents");
 
@@ -138,6 +150,21 @@ class ContractSeasonTests extends BaseTest {
 
         // after the rollover a save keeps the new engagements and the free agents
         roundTrip(game);
+    }
+
+    @Test
+    void stokesRenewalsAndSigningsOf1889StayWithinItsMeans() {
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        ContractManager contracts = application.getGameEngine().getContractManager();
+        LocalDateTime may = LocalDateTime.of(1889, 5, 1, 4, 0);
+        game.setGameDate(may);
+        contracts.afterDay(may);
+        Club stoke = game.getAllClubs().stream().filter(c -> "stoke".equals(c.getDataId())).findFirst().orElseThrow();
+        BigDecimal means = StartingTerms.meansOf(game, stoke, 1889);
+        assertNotNull(means, "Stoke is a League club with a ground");
+        BigDecimal bill = ContractTerms.wageBill(stoke, false);
+        assertTrue(bill.compareTo(means.add(new BigDecimal("2"))) <= 0, "Stoke 1889-90 bill " + bill + ", means " + means);
     }
 
     private static void roundTrip(SaveGame game) {

@@ -19,6 +19,12 @@ public final class PossessionComponent implements Component, HashedComponent {
     public int lastTouchIntent;
     /** Tick of the last touch, -1 = none. */
     public long lastTouchTick = -1;
+    /**
+     * B-14: the last touch by another player before the current toucher's run of touches (who gave him the ball):
+     * creation index (-1 none), team, intent ordinal and tick.
+     */
+    public int prevTouchIndex = -1, prevTouchTeam = -1, prevTouchIntent;
+    public long prevTouchTick = -1;
     /** Touches so far this match. */
     public long touches;
 
@@ -33,7 +39,19 @@ public final class PossessionComponent implements Component, HashedComponent {
     /** Times a keeper reached the carrying limit and had to let the ball go (for the laws, E-16). */
     public int carryLimitReleases;
 
+    /**
+     * TAC65-06: through balls played by each side (team ordinal), counted at the kick. A stat for tests and reports:
+     * not hashed, never read by play, so it changes no match.
+     */
+    public final int[] throughBalls = new int[2];
+
     public void touch(int index, int team, ActionIntent intent, long tick) {
+        if (index != lastTouchIndex) {
+            prevTouchIndex = lastTouchIndex;
+            prevTouchTeam = lastTouchTeam;
+            prevTouchIntent = lastTouchIntent;
+            prevTouchTick = lastTouchTick;
+        }
         lastTouchIndex = index;
         lastTouchTeam = team;
         lastTouchIntent = intent.ordinal();
@@ -67,6 +85,10 @@ public final class PossessionComponent implements Component, HashedComponent {
         h.mix("pos.lastIntent", lastTouchIntent);
         h.mix("pos.lastTick", lastTouchTick);
         h.mix("pos.touches", touches);
+        h.mix("pos.prevIndex", prevTouchIndex);
+        h.mix("pos.prevTeam", prevTouchTeam);
+        h.mix("pos.prevIntent", prevTouchIntent);
+        h.mix("pos.prevTick", prevTouchTick);
         h.mix("pos.held", held ? 1 : 0);
         h.mix("pos.holder", holderIndex);
         h.mix("pos.carried", carriedM);

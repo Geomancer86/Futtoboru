@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1936,1,daring-guayaquil,6,5,0,1,22,12,10,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936
+1936,2,panama-guayaquil-amateur,6,3,1,2,24,10,7,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936
+1936,3,italia-guayaquil,6,3,1,2,11,11,7,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936
+1936,4,patria-guayaquil,6,3,0,3,14,25,6,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936
+1936,5,lde-g-guayaquil,6,2,1,3,14,15,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936
+1936,6,norteamerica-guayaquil,6,1,2,3,11,15,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936
+1936,7,9-de-octubre-guayaquil,6,0,2,4,8,15,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1936

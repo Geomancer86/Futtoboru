@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1937-12-28,aston-villa,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-09-11,aston-villa,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-04-27,aston-villa,bradford-park-avenue,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-11-13,aston-villa,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-03-19,aston-villa,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-10-09,aston-villa,chesterfield-fc,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-10-30,aston-villa,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-09-25,aston-villa,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-09-06,aston-villa,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-04-02,aston-villa,newton-heath,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/ date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-10-16,aston-villa,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-05-07,aston-villa,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-03-09,aston-villa,nottingham-forest,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-02-23,aston-villa,plymouth-argyle,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-11-27,aston-villa,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-01-29,aston-villa,sheffield-wednesday,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-01-15,aston-villa,southampton,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-12-11,aston-villa,stockport-county,7,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-04-19,aston-villa,swansea-town,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1938-04-16,aston-villa,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-08-28,aston-villa,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+1937-12-18,barnsley,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,barnsley,blackburn-rovers,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,bradford-park-avenue,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,bury,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,luton-town,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-02,barnsley,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,barnsley,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,plymouth-argyle,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,southampton,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,barnsley,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-27,blackburn-rovers,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,blackburn-rovers,barnsley,5,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,burnley,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,chesterfield-fc,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,coventry-city,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,fulham,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,luton-town,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-16,blackburn-rovers,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,blackburn-rovers,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,norwich-city,5,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,nottingham-forest,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,plymouth-argyle,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,southampton,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,stockport-county,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,swansea-town,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,blackburn-rovers,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-27,bradford-park-avenue,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,bradford-park-avenue,barnsley,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,blackburn-rovers,7,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,bury,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,chesterfield-fc,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,coventry-city,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-11,bradford-park-avenue,newton-heath,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,bradford-park-avenue,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,norwich-city,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,sheffield-united,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,swansea-town,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bradford-park-avenue,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-05,burnley,aston-villa,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,burnley,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,chesterfield-fc,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,coventry-city,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,luton-town,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-15,burnley,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,burnley,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,norwich-city,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,nottingham-forest,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,plymouth-argyle,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,southampton,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,burnley,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-06,bury,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,bury,barnsley,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,bradford-park-avenue,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,burnley,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,chesterfield-fc,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,coventry-city,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,fulham,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,luton-town,3,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-13,bury,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,bury,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,norwich-city,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,sheffield-wednesday,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,southampton,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,stockport-county,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,swansea-town,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,tottenham-hotspur,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,bury,west-ham-united,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-19,chesterfield-fc,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,chesterfield-fc,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,bradford-park-avenue,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,burnley,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,coventry-city,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,fulham,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,luton-town,5,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-13,chesterfield-fc,newton-heath,1,7,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,chesterfield-fc,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,norwich-city,6,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,plymouth-argyle,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,sheffield-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,southampton,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,swansea-town,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,chesterfield-fc,west-ham-united,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-12,coventry-city,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,coventry-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,bradford-park-avenue,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,bury,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,chesterfield-fc,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-08-30,coventry-city,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,coventry-city,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,norwich-city,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,nottingham-forest,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,plymouth-argyle,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,southampton,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,swansea-town,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,coventry-city,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-05,fulham,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,fulham,barnsley,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,bury,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,coventry-city,3,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,luton-town,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-30,fulham,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,fulham,newcastle-united,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,norwich-city,3,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,plymouth-argyle,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,southampton,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,swansea-town,8,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,fulham,west-ham-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-01,luton-town,aston-villa,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,luton-town,barnsley,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,blackburn-rovers,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,bradford-park-avenue,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,coventry-city,1,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-04,luton-town,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,luton-town,newcastle-united,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,nottingham-forest,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,sheffield-united,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,southampton,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,stockport-county,6,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,swansea-town,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,tottenham-hotspur,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,luton-town,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-20,newton-heath,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/ date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-09-11,newton-heath,barnsley,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-02-26,newton-heath,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-04-23,newton-heath,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-04-18,newton-heath,burnley,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-05-07,newton-heath,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-03-26,newton-heath,chesterfield-fc,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-09-08,newton-heath,coventry-city,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-03-12,newton-heath,fulham,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-01-15,newton-heath,luton-town,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-08-28,newton-heath,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-04-09,newton-heath,norwich-city,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-12-27,newton-heath,nottingham-forest,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-11-06,newton-heath,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-10-02,newton-heath,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-10-23,newton-heath,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-09-25,newton-heath,southampton,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-01-29,newton-heath,stockport-county,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1937-12-04,newton-heath,swansea-town,5,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-02-19,newton-heath,tottenham-hotspur,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-02-23,newton-heath,west-ham-united,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+1938-02-26,newcastle-united,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,newcastle-united,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,bradford-park-avenue,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,burnley,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,chesterfield-fc,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,coventry-city,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,luton-town,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-01,newcastle-united,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,newcastle-united,norwich-city,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,nottingham-forest,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,plymouth-argyle,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,sheffield-united,6,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,southampton,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,stockport-county,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,newcastle-united,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-16,norwich-city,aston-villa,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,norwich-city,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,bradford-park-avenue,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,bury,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,chesterfield-fc,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,coventry-city,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,fulham,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,luton-town,0,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-11-27,norwich-city,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,norwich-city,newcastle-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,plymouth-argyle,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,sheffield-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,southampton,4,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,norwich-city,west-ham-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-23,nottingham-forest,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,nottingham-forest,barnsley,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,burnley,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,chesterfield-fc,4,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,coventry-city,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,fulham,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,luton-town,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-28,nottingham-forest,newton-heath,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,nottingham-forest,newcastle-united,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,norwich-city,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,southampton,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,stockport-county,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,nottingham-forest,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-02,plymouth-argyle,aston-villa,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,plymouth-argyle,barnsley,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,burnley,2,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,coventry-city,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,luton-town,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-19,plymouth-argyle,newton-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,plymouth-argyle,newcastle-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,sheffield-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,sheffield-wednesday,2,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,southampton,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,stockport-county,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,swansea-town,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,tottenham-hotspur,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,plymouth-argyle,west-ham-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-09,sheffield-united,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,sheffield-united,barnsley,6,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,bury,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,chesterfield-fc,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,coventry-city,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,luton-town,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,newton-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,newcastle-united,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,norwich-city,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,southampton,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-united,west-ham-united,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-18,sheffield-wednesday,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,sheffield-wednesday,barnsley,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,bradford-park-avenue,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,burnley,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,bury,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,coventry-city,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,fulham,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,luton-town,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-03-05,sheffield-wednesday,newton-heath,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,sheffield-wednesday,newcastle-united,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,nottingham-forest,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,plymouth-argyle,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,sheffield-united,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,stockport-county,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,tottenham-hotspur,0,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,sheffield-wednesday,west-ham-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-04,southampton,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,southampton,barnsley,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,burnley,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,bury,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,chesterfield-fc,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,coventry-city,0,4,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,fulham,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,luton-town,3,6,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-02-05,southampton,newton-heath,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,southampton,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,norwich-city,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,nottingham-forest,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,plymouth-argyle,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,sheffield-united,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,sheffield-wednesday,5,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,stockport-county,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,swansea-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,southampton,west-ham-united,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-23,stockport-county,aston-villa,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,stockport-county,barnsley,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,bradford-park-avenue,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,bury,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,chesterfield-fc,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,coventry-city,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,luton-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-09-18,stockport-county,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,stockport-county,newcastle-united,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,norwich-city,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,plymouth-argyle,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,sheffield-united,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,swansea-town,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,tottenham-hotspur,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,stockport-county,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-18,swansea-town,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,swansea-town,barnsley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,blackburn-rovers,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,bradford-park-avenue,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,burnley,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,bury,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,chesterfield-fc,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,coventry-city,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,fulham,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,luton-town,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-16,swansea-town,newton-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,swansea-town,newcastle-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,norwich-city,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,nottingham-forest,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,plymouth-argyle,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,sheffield-united,3,5,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,southampton,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,stockport-county,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,tottenham-hotspur,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,swansea-town,west-ham-united,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-12-04,tottenham-hotspur,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,tottenham-hotspur,barnsley,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,bradford-park-avenue,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,burnley,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,bury,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,chesterfield-fc,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,coventry-city,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,fulham,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,luton-town,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-10-09,tottenham-hotspur,newton-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,tottenham-hotspur,newcastle-united,2,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,norwich-city,4,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,nottingham-forest,3,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,plymouth-argyle,3,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,sheffield-united,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,southampton,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,stockport-county,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,swansea-town,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,tottenham-hotspur,west-ham-united,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-01-01,west-ham-united,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://www.thevillablog.co.uk/results/1937-38/
+,west-ham-united,barnsley,4,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,bradford-park-avenue,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,burnley,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,bury,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,chesterfield-fc,5,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,coventry-city,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,fulham,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,luton-town,0,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1938-04-30,west-ham-united,newton-heath,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League date:https://en.wikipedia.org/wiki/1937%E2%80%9338_Manchester_United_F.C._season
+,west-ham-united,newcastle-united,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,norwich-city,3,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,nottingham-forest,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,plymouth-argyle,0,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,sheffield-united,0,2,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,sheffield-wednesday,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,southampton,3,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,stockport-county,1,0,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,swansea-town,2,1,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+,west-ham-united,tottenham-hotspur,1,3,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League

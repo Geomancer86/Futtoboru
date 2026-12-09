@@ -1,0 +1,41 @@
+{
+  "id": "1968-69",
+  "name": "1968-69 Season",
+  "description": "Staged pack for the 1968-69 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1968-03-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex69.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1968-69",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1968-69 Liga Mayor",
+      "participants": [
+        "atlante-mexico-city",
+        "cd-oro-guadalajara",
+        "monterrey-mexico-1956",
+        "nuevo-leon-mexico",
+        "club-leon",
+        "atlas-guadalajara",
+        "deportivo-toluca",
+        "necaxa-mexico-city",
+        "cd-guadalajara",
+        "cd-laguna-torreon",
+        "club-america-mexico-city",
+        "deportivo-irapuato",
+        "cruz-azul",
+        "pumas-unam",
+        "cd-veracruz",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex69.html"
+      ],
+      "notes": "R-903: Liga Mayor 1968-69: 16 clubs (Laguna promoted the year before; Torreon promoted in for 1969-70), 30 rounds, 240 matches staged (printed 14 Mar 1968 to 2 Mar 1969, years not printed so match dates blank); tournament suspended 16 Sep to 8 Nov for the Olympic Games (printed). Cruz Azul champions; Nuevo Leon lost the relegation play-off to Oro (1-1, 2-2, 1-0; playoff file) and was relegated, Torreon promoted. Three suspended/postponed matches (America v Necaxa round 12, Veracruz v Necaxa round 19, UNAM v Laguna round 21, UNAM v Cruz Azul round 16) are staged once with the later played match. Table equals the rows for every club."
+    }
+  ]
+}

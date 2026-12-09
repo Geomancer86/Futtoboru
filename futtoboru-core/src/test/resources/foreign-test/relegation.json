@@ -1,0 +1,41 @@
+[
+  {
+    "id": "swap-league",
+    "country": "argentina",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "CY",
+    "firstYear": 1964,
+    "detail": "scores",
+    "relegation": {"mode": "swap", "count": 1, "pool": ["pool-a", {"id": "pool-b", "name": "Pool Beta"}, "pool-c"]},
+    "notes": "W65-09: the bottom club swaps with a seeded pick from a pool of three"
+  },
+  {
+    "id": "two-down-league",
+    "country": "argentina",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "CY",
+    "firstYear": 1964,
+    "detail": "scores",
+    "relegation": {"mode": "swap", "count": 2, "pool": ["pool-a", "pool-b", "pool-c", "pool-d"]},
+    "notes": "W65-09: two down, two up"
+  },
+  {
+    "id": "closed-league",
+    "country": "argentina",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "CY",
+    "firstYear": 1964,
+    "detail": "scores",
+    "notes": "W65-09: no relegation key = closed membership"
+  },
+  {
+    "id": "unknown-mode-league",
+    "country": "argentina",
+    "resource": "foreign-test/calendar.csv",
+    "calendar": "CY",
+    "firstYear": 1964,
+    "detail": "scores",
+    "relegation": {"mode": "averages", "count": 1, "pool": ["pool-a"]},
+    "notes": "W65-09: an unknown mode is logged and read as closed"
+  }
+]

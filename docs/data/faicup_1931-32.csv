@@ -1,0 +1,16 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1931-12-27,drumcondra,cork-bohemians,3,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R1,1932-01-09,bohemians,cobh-ramblers-fc,8,0,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R1,1932-01-09,bray-unknowns,fordsons,1,2,,,"https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R1,1932-01-09,edenville,jacobs,2,1,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R1,1932-01-09,shamrock-rovers,ormeau,9,3,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R1,1932-01-10,brideville,waterford-fc,1,4,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R1,1932-01-10,dundalk-gnr,shelbourne,1,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup; printed 'Dundalk'
+R1,1932-01-10,st-jamess-gate,dolphin-fc-dublin,0,10,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R2,1932-02-06,bohemians,drumcondra,2,0,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R2,1932-02-06,shamrock-rovers,edenville,4,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+R2,1932-02-07,dolphin-fc-dublin,fordsons,3,2,,,"https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R2,1932-02-07,shelbourne,waterford-fc,4,2,,,https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup
+SF,1932-03-05,shamrock-rovers,bohemians,3,2,,"Iveagh Grounds, Crumlin, Dublin","https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup; page: Moore (2), Smith for Shamrock Rovers; Horlacher, Foy for Bohemians"
+SF,1932-03-27,dolphin-fc-dublin,shelbourne,3,1,,"Glenmalure Park, Milltown, Dublin","https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup; page: Somers, Smith, Paterson for Dolphin; Jones for Shelbourne"
+F,1932-04-17,shamrock-rovers,dolphin-fc-dublin,1,0,32000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1931%E2%80%9332_FAI_Cup; page: Moore; referee not printed

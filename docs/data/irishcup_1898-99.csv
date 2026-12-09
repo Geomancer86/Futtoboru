@@ -1,0 +1,40 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,8th-hussars,royal-fusiliers,1,5,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R1,,south-staffordshire-regiment,hampshire-regiment,,,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;walkover advanced: Hampshire Regiment (bold in source)
+R1,,cheshire-regiment,kings-own-rifles,1,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R1,,connaught-rangers,oxfordshire-regiment,1,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R1,,royal-inniskilling-fusiliers,inniskilling-dragoons,3,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R2,,kings-own-rifles,royal-irish-rifles,,,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;walkover advanced: King's Own Rifles (bold in source)
+R3,,bohemians,bedford-regiment,4,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,rifle-brigade,east-yorkshire-regiment,1,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,freebooters,trinity,,,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;walkover advanced: Freebooters (bold in source)
+R3,,yorkshire-regiment,connaught-rangers,3,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,argyll-and-sutherland-highlanders,royal-fusiliers,3,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,14th-hussars,kosb-belfast,0,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,north-staffordshire-regiment,linfield,2,4,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,glentoran,distillery,3,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,belfast-celtic,cliftonville,7,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,north-end,derry-hibernians,3,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3,,st-columbs-court,limavady,,,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;walkover advanced: St Columb's Court (bold in source)
+R3,,royal-inniskilling-fusiliers,st-columbs-hall-celtic,5,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3r,,east-yorkshire-regiment,rifle-brigade,1,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3r,,derry-hibernians,north-end,1,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R3r2,,east-yorkshire-regiment,rifle-brigade,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R4,,glentoran,north-end,4,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R4,,linfield,royal-inniskilling-fusiliers,,,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;walkover advanced: Linfield (bold in source)
+R4,,st-columbs-court,1st-inniskilling-fusiliers,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;after extra time
+R4,,freebooters,yorkshire-regiment,5,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R4,,bohemians,argyll-and-sutherland-highlanders,3,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R4,,kosb-belfast,kings-own-rifles,1,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R4,,east-yorkshire-regiment,hampshire-regiment,1,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R4r,,kosb-belfast,kings-own-rifles,0,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R5,,linfield,hampshire-regiment,7,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R5,,glentoran,kings-own-rifles,8,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R5,,st-columbs-court,belfast-celtic,2,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+R5,,freebooters,bohemians,2,4,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+SF,,glentoran,belfast-celtic,2,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+SF,,linfield,bohemians,4,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup
+SFr,,glentoran,belfast-celtic,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;replay ordered after a protest
+SFr2,,belfast-celtic,glentoran,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;another replay ordered after a protest
+SFr3,,glentoran,belfast-celtic,2,0,,,"https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;after a pitch incursion the match was suspended, Celtic refused to return, tie awarded to Glentoran"
+F,1899-03-18,linfield,glentoran,2,1,7000,"Solitude, Belfast","https://en.wikipedia.org/wiki/1898%E2%80%9399_Irish_Cup;page prints 1-0 (scorer Peden), 19 March 1898 (typo), ended early when Glentoran walked off; Irish Cup list and staged final event 2-1 18 Mar 1899"

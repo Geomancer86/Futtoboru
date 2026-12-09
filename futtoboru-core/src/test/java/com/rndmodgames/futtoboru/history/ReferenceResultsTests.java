@@ -44,7 +44,13 @@ class ReferenceResultsTests {
     void resultsLoadWithoutErrors() {
         assertEquals("", data.getReport().errorsText());
         assertEquals(170, data.records("result", "1888-89").size(), "132 league matches + 38 FA Cup rows");
-        assertEquals(List.of("1888-89"), ReferenceResults.seasonsWithResults(data));
+        // Season packs ship their history results too (D56/D61): the list starts at 1888-89, is in order, has no
+        // wartime gap season, and reaches the last shipped start season.
+        List<String> seasons = ReferenceResults.seasonsWithResults(data);
+        assertEquals("1888-89", seasons.get(0));
+        assertTrue(seasons.contains("1925-26"), seasons.toString());
+        assertFalse(seasons.contains("1916-17"), "no league football in the war years");
+        assertEquals(seasons.stream().sorted().toList(), seasons, "seasons in order");
     }
 
     @Test

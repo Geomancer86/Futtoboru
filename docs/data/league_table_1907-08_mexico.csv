@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1907-08,1,british-club-mexico-city,6,4,2,0,10,3,10,champions,SRC:https://www.rsssf.org/tablesm/mex1908.html
+1907-08,2,mexico-fc-mexico-city,6,2,2,2,6,7,6,"printed ""Mexico FC"" (Churubusco)",SRC:https://www.rsssf.org/tablesm/mex1908.html
+1907-08,3,cf-pachuca,6,0,4,2,0,2,4,,SRC:https://www.rsssf.org/tablesm/mex1908.html
+1907-08,4,reforma-athletic-club-mexico-city,6,0,4,2,1,5,4,,SRC:https://www.rsssf.org/tablesm/mex1908.html

@@ -1,17 +1,16 @@
 package com.rndmodgames.futtoboru.tables.club;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import java.util.List;
 
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
-import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.history.HistoryFacts;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
-import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.HistoryName;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -38,10 +37,17 @@ public final class ClubHistoryPanel {
         if (h.isEmpty()) {
             return null;
         }
-        float wrap = UiTheme.size("text.wrap.narrow");
+        // U-20 lane D: about 70 characters a line, left-aligned (the panel sits in a full-width card)
+        float wrap = UiTheme.size("text.wrap");
         VisTable body = new VisTable(true);
+        body.top().left();
         if (h.hook != null && !h.hook.isEmpty()) {
             body.add(wrapped(h.hook, "text.primary")).left().width(wrap).row();
+        }
+        if (h.origin != null) {
+            body.add(wrapped(LanguageModLoader.getValue("history_origin") + ": "
+                    + LanguageModLoader.getValue(HistoryFacts.originKey(h.origin)), "text.primary"))
+                    .left().width(wrap).row();
         }
         for (String paragraph : h.history) {
             body.add(wrapped(paragraph, "text.secondary")).left().width(wrap).row();
@@ -79,24 +85,23 @@ public final class ClubHistoryPanel {
             }
         }
 
-        VisScrollPane scroll = new VisScrollPane(body);
-        scroll.setFadeScrollBars(false);
-        scroll.setScrollingDisabled(true, false);
+        // PT-A02: no pane of its own, the screen scrolls (one scroll per screen)
         VisTable panel = new VisTable(true);
+        panel.top().left();
         panel.add(heading(LanguageModLoader.getValue("history_header"))).left().row();
-        panel.add(scroll).left().width(wrap + 2 * UiTheme.space("lg")).height(UiTheme.size("history.panel.h"));
+        panel.add(body).left().width(wrap + 2 * UiTheme.space("lg"));
         return panel;
     }
 
     private static VisLabel heading(String text) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         return label;
     }
 
     private static VisLabel wrapped(String text, String colorToken) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setWrap(true);
         label.setColor(UiTheme.color(colorToken));
         return label;
@@ -108,13 +113,12 @@ public final class ClubHistoryPanel {
         final Club target = findClub(game, rivalId);
         String name = target != null ? target.getName() : facts.clubName(rivalId);
         if (target == null || menu == null) {
-            return new VisLabel(name);
+            return new WrapLabel(name);
         }
         LinkLabel link = new LinkLabel(name);
         link.setListener(new LinkLabel.LinkLabelListener() {
             @Override
             public void clicked(String url) {
-                Log.info(Log.UI_CLUB, "ClubHistoryPanel", "Rival link: " + target.getName());
                 menu.setSelectedClubForDetail(target);
                 menu.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
             }

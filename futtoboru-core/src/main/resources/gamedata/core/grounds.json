@@ -11,7 +11,27 @@
     "annualRent": 0,
     "sources": [
       "https://en.wikipedia.org/wiki/Deepdale"
-    ]
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 25000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1938-04-23",
+      "attendance": 42684,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Preston North End v Arsenal, First Division. Quote: \"The record league attendance for Preston North End at Deepdale is 42,684 v Arsenal in the First Division, 23 April 1938.\"."
+    }
   },
   {
     "id": "wellington-road",
@@ -23,6 +43,7 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["capacity", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Aston_Villa_F.C._season",
@@ -40,6 +61,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Dudley_Road",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Wolverhampton_Wanderers_F.C._season"
@@ -55,9 +77,21 @@
     "landValue": 3000,
     "ownedByClub": false,
     "annualRent": 250,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Ewood_Park",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Blackburn_Rovers_F.C._season"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 29000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -70,6 +104,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Leamington_Road"
     ],
@@ -85,6 +120,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Pike%27s_Lane",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Bolton_Wanderers_F.C._season"
@@ -115,6 +151,7 @@
     "landValue": 1500,
     "ownedByClub": false,
     "annualRent": 150,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Thorneyholme_Road",
       "https://en.wikipedia.org/wiki/Accrington_F.C."
@@ -130,11 +167,32 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 100,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Anfield",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Everton_F.C._season",
       "https://www.evertonfc.com/club/history/our-former-homes"
-    ]
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 43500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1952-02-02",
+      "attendance": 61905,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anfield"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Liverpool v Wolverhampton Wanderers. Quote: \"61,905 (Liverpool v Wolverhampton Wanderers, 2 February 1952)\"."
+    }
   },
   {
     "id": "turf-moor",
@@ -146,10 +204,31 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Turf_Moor",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season"
-    ]
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1924-02-23",
+      "attendance": 54775,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turf_Moor"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Burnley v Huddersfield Town, FA Cup 3rd round. Quote: \"54,775 (Burnley vs Huddersfield Town, 23 February 1924)\"."
+    }
   },
   {
     "id": "racecourse-ground",
@@ -161,6 +240,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Derby",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Derby_County_F.C._season",
@@ -179,6 +259,7 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 300,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Trent_Bridge",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Notts_County_F.C._season"
@@ -189,14 +270,28 @@
     "name": "Victoria Ground",
     "opened": 1878,
     "capacity": 5000,
-    "value": 4000,
+    "value": 2500,
     "description": "The Victoria Ground served as Stoke's home from 1878 until 1997, marking 119 years of football history. At the time of its demolition, it was the oldest operational ground in the Football League. First league match was September 8, 1888, a 2-0 defeat against West Bromwich Albion.",
     "landValue": 2000,
     "ownedByClub": false,
-    "annualRent": 200,
+    "annualRent": 50,
+    "estimates": ["landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Victoria_Ground",
-      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Stoke_F.C._season"
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Stoke_F.C._season",
+      "https://oldvelodromes.co.uk/HTML%20tracks/804.html"
+    ],
+    "notes": "FIX-STOKE (docs/data/history/GROUNDS_1888-89.md): value = the GBP 2,500 the Stoke Victoria Athletic Club had spent on the ground by 1889 (oldvelodromes; was 4,000, an estimate). The athletic club owned it (Stoke bought it in 1919) and used it for its own meetings; Stoke's rent is not found, so annualRent is a placeholder (D30) in line with the sourced rents of small grounds of the time: Stoney Lane GBP 28, Pikes Lane GBP 35, Molineux GBP 50 (1889), Turf Moor GBP 77 (1889); was 200, an estimate. landValue is a game estimate.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 39500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -209,6 +304,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Vincent_Square",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
@@ -224,6 +320,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Slough_Town_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Swifts_F.C."
@@ -239,6 +336,7 @@
     "landValue": 300,
     "ownedByClub": false,
     "annualRent": 30,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Brighton_College",
       "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
@@ -256,6 +354,17 @@
     "annualRent": 0,
     "sources": [
       "https://en.wikipedia.org/wiki/Racecourse_Ground"
+    ],
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
     ]
   },
   {
@@ -268,6 +377,7 @@
     "landValue": 1000,
     "ownedByClub": false,
     "annualRent": 100,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Grounds"
     ]
@@ -282,6 +392,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Linfield_F.C."
@@ -298,6 +409,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["capacity", "value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
@@ -313,6 +425,7 @@
     "landValue": 200,
     "ownedByClub": false,
     "annualRent": 20,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_Albion_F.C.#Grounds"
     ]
@@ -326,6 +439,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["capacity", "value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_F.C."
     ],
@@ -358,6 +472,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.#Grounds"
@@ -373,6 +488,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 0,
+    "estimates": ["value", "landValue"],
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/South_Shore_F.C.",
@@ -420,6 +536,7 @@
     "landValue": 1500,
     "ownedByClub": true,
     "annualRent": 0,
+    "estimates": ["value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Grimsby_Town_F.C.",
       "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)",
@@ -437,6 +554,7 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.",
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.#Grounds"
@@ -452,6 +570,7 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Halliwell_F.C.",
       "https://en.wikipedia.org/wiki/Halliwell_F.C.#Grounds"
@@ -482,6 +601,7 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Charterhouse_School",
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C."
@@ -497,6 +617,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
     ]
@@ -511,6 +632,7 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.",
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.#Grounds"
@@ -527,6 +649,7 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
+    "estimates": ["capacity", "value", "landValue", "annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C."
     ],
@@ -542,6 +665,7 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Olive_Grove"
     ]
@@ -556,6 +680,7 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.#Grounds"
@@ -571,6 +696,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.",
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.#Grounds"
@@ -600,6 +726,7 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Walsall_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Walsall_F.C."
@@ -616,6 +743,7 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
+    "estimates": ["annualRent"],
     "sources": [
       "https://en.wikipedia.org/wiki/Heeley_F.C.",
       "https://en.wikipedia.org/wiki/Heeley_F.C.#Grounds"
@@ -646,6 +774,427 @@
       "https://en.wikipedia.org/wiki/Bramall_Lane",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season"
     ],
-    "notes": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game."
+    "notes": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game.",
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 45500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1936-02-15",
+      "attendance": 68287,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bramall_Lane"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sheffield United v Leeds United, FA Cup 5th round. Quote: \"The record attendance at the ground is 68,287, set during an FA Cup fifth round tie between Sheffield United and Leeds United on 15 February 1936.\"."
+    }
+  },
+  {
+    "id": "underwood-park",
+    "name": "Underwood Park",
+    "opened": 1889,
+    "description": "Abercorn's ground in Paisley 1889-99 (Blackstoun Park before it). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abercorn_F.C."
+    ],
+    "capacity": 5000,
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+  },
+  {
+    "id": "whitefield-park",
+    "name": "Whitefield Park",
+    "opened": 1887,
+    "description": "Cambuslang's ground 1887-97, opened August 1887 with a match v Dumbarton Athletic. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cambuslang_F.C."
+    ],
+    "capacity": 5000,
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+  },
+  {
+    "id": "celtic-park-1888",
+    "name": "Celtic Park (first)",
+    "opened": 1888,
+    "description": "The original Celtic Park, north-east junction of Springfield Road and London Road, Parkhead; first match 28 May 1888 (5-2 v Rangers). Left in 1892 when the rent rose from GBP 50 to GBP 450. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Celtic_Park"
+    ],
+    "notes": "R-07: built by volunteers within six months of the club's formation; Celtic's first match there 28 May 1888 (5-2 v Rangers); Scotland v Ireland played there 28 March 1891. The annual rent rose from 50 to 450 pounds, which forced Celtic out in 1892. Capacity, stands and landlord not given. R-23: annual rent 50 pounds until the landlord raised it to 450 pounds, which forced the club out in 1892 (the page does not date the rise or name the landlord). The replacement ground, the new Celtic Park on a disused brickyard at Janefield Street about 200 yards away, opened 20 August 1892 v Renton (staged as celtic-park-1892). | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "annualRent": 50,
+    "capacity": 5000
+  },
+  {
+    "id": "gourlay-park",
+    "name": "Gourlay Park",
+    "description": "Cowlairs' ground on Cowlairs Road, Springburn, used from at least 1880 (the press sometimes called it Springvale Park). Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cowlairs_F.C."
+    ],
+    "capacity": 5000,
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+  },
+  {
+    "id": "boghead-park",
+    "name": "Boghead Park",
+    "opened": 1879,
+    "description": "Dumbarton's ground from 1879 to 2000, in Dumbarton. Capacity in the 1890s not stated by the source.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boghead_Park"
+    ],
+    "notes": "R-23: the ground was owned by Dumbarton FC in later decades (not dated for the 1890s); record 18,001 v Raith Rovers (Scottish Cup, 1957); the pitch was turned 90 degrees in 1913. No figures for 1888-93. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "tynecastle-park",
+    "name": "Tynecastle Park",
+    "opened": 1886,
+    "description": "Hearts' ground in Gorgie, Edinburgh, opened 10 April 1886 with a friendly v Bolton Wanderers, across Gorgie Road from Old Tynecastle. Capacity in the 1890s not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tynecastle_Park"
+    ],
+    "notes": "R-07: Hearts leased the ground from Edinburgh Corporation; opened 10 April 1886 v Bolton Wanderers; the original South stand was roofed in 1892; Scotland v Wales (1892) drew 1,200 in a snowstorm. Capacity and rent not given. Coordinates 55.9392, -3.2322. R-23: the 1891 Scottish Cup win paid for a new clubhouse; the South stand was roofed in 1892. No capacity or rent figure for 1886-93 (the first capacity quoted, 61,784, is the 1906 terrace total). The ground was leased from Edinburgh Corporation. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 31000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1932",
+      "attendance": 53396,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tynecastle_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Heart of Midlothian v Rangers, Scottish Cup. Quote: \"Tynecastle's record attendance was achieved in 1932, when 53,396 attended a Scottish Cup tie against Rangers.\"."
+    }
+  },
+  {
+    "id": "ibrox-park-1887",
+    "name": "Ibrox Park (first)",
+    "opened": 1887,
+    "description": "Rangers' first Ibrox ground, just east of the present stadium; first match 20 August 1887 (an 8-1 defeat to Preston North End, abandoned after 70 minutes by a pitch invasion; over 15,000 attended). Last match 9 December 1899. Capacity not given.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ibrox_Stadium"
+    ],
+    "notes": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox. | R-77: last match 9 December 1899; the second Ibrox (ibrox-park-1899) opened on 30 December 1899. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "capacity": 5000
+  },
+  {
+    "id": "tontine-park",
+    "name": "Tontine Park",
+    "opened": 1878,
+    "description": "Renton's ground from 1878 to the end of the club (built over in 1928). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Renton_F.C."
+    ],
+    "notes": "R-23: Renton moved there in 1878; no capacity, record, landlord or rent given by Wikipedia. Built over for housing in 1928. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "capacity": 5000
+  },
+  {
+    "id": "west-march",
+    "name": "West March",
+    "opened": 1883,
+    "description": "St Mirren's ground in Paisley 1883-94 (Love Street from 1894); first game a win over Queen's Park. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Mirren_F.C.",
+      "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
+    ],
+    "notes": "R-23: the Westmarch Estate on Greenhill Road, two pitches, a grandstand and a pavilion; the move to Love Street followed a landlord's 100 per cent rent increase (the rent itself is not given). Love Street (opened 1894) is staged as love-street. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "capacity": 5000
+  },
+  {
+    "id": "cathkin-park-old",
+    "name": "Cathkin Park (old)",
+    "opened": 1872,
+    "description": "Third Lanark's ground in Glasgow before 1903, about 500 yards north of the Hampden Park that Queen's Park used 1884-1903 (the later Cathkin Park). A grandstand installed in 1891 was moved to the new site in 1903.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cathkin_Park",
+      "https://en.wikipedia.org/wiki/Cathkin_Park_(1872%E2%80%931903)",
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+    ],
+    "notes": "R-07: the Wikipedia page for the later Cathkin Park says the earlier ground (1872-1903) was separate and about 500 yards north; capacity, rent and landlord not found. Unverified: the page's own summary of this older ground is brief. R-23: Third Lanark's record crowd there was 16,000 v Rangers on 19 August 1899 (league); 14,000 watched the 1882 Scottish Cup final. Layout: grandstand (installed 1891) on the west side, pavilion in the north-west corner, open terracing on the north and east, embankments at the south end. Site began as part of the regiment's drill field; Allison Street/Hollybrook Street. Landlord and rent not stated. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "capacity": 5000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 7500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "millburn-park",
+    "name": "Millburn Park",
+    "opened": 1888,
+    "description": "Vale of Leven's ground at Alexandria, laid out 1888 (sod cut 28 June 1888). The page's 3,000 capacity is today's, not staged. North Street Park was the older ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
+    ],
+    "capacity": 5000,
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+  },
+  {
+    "id": "hurlford-ground",
+    "name": "Hurlford ground",
+    "capacity": 2000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hurlford"
+    ],
+    "notes": "PACK-89: generated ground for hurlford 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground."
+  },
+  {
+    "id": "raith-rovers-ground",
+    "name": "Raith Rovers ground",
+    "capacity": 2000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+    ],
+    "notes": "PACK-89: generated ground for raith-rovers 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground."
+  },
+  {
+    "id": "mossend-park",
+    "name": "Mossend Park",
+    "opened": 1888,
+    "description": "Mossend Swifts' ground in the West Lothian shale village of Mossend from 1888 until the 1903 merger; the club played at Burnvale Park before. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
+    ],
+    "notes": "R-29: no capacity, landlord or rent found. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2000
+  },
+  {
+    "id": "links-park-1887",
+    "name": "Links Park",
+    "opened": 1887,
+    "description": "Montrose ground on rented Auld Kirk land, moved to in 1887 after the first Links Park east of Dorward House proved unsuitable for football. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Montrose_F.C."
+    ],
+    "notes": "R-35: the present ground, in use from 1887; the earlier site had no separate name beyond 'Links Park'. No capacity or rent. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2500,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 9000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "somerset-park",
+    "name": "Somerset Park",
+    "opened": 1888,
+    "description": "Ayr FC's ground from 1888 (after a clash with the Annual Cattle Show at Beresford Park) until the 1910 merger into Ayr United and beyond. First match a 3-0 win over Aston Villa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayr_F.C.",
+      "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+    ],
+    "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "langlands-park",
+    "name": "Langlands Park",
+    "description": "Linthouse's ground on the southern edge of Govan until the move to Govandale Park in 1894.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linthouse_F.C."
+    ],
+    "notes": "R-38: opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2500
+  },
+  {
+    "id": "raploch-park",
+    "name": "Raploch Park",
+    "description": "Royal Albert's ground at Larkhall, where a record 5,000 saw the 1890-91 Scottish Cup tie with Celtic.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
+    ],
+    "notes": "R-38: opening year and capacity not given; 5,000 is a crowd, not a capacity. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 5000
+  },
+  {
+    "id": "well-village-cricket-field",
+    "name": "Well Village Cricket Field",
+    "description": "Moffat's ground on Ballplay Road, shared with cricket.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Moffat_F.C."
+    ],
+    "notes": "R-38: opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 2000
+  },
+  {
+    "id": "thistle-park-paisley",
+    "name": "Thistle Park (Paisley)",
+    "description": "The Paisley Thistle cricket club's ground, rented by Dykebar from October 1885 (earlier Greenhill). About 5,000 attended the 1888-89 Scottish Cup tie with St Mirren.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dykebar_F.C."
+    ],
+    "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 5000
+  },
+  {
+    "id": "alloa-athletic-ground",
+    "name": "Alloa Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+    ],
+    "notes": "START-89: generated ground for alloa-athletic 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "bank-park",
+    "name": "Bank Park",
+    "description": "Leith Athletic's ground at its 1891 election to the League (renamed Beechwood Park in 1895). Opening year and capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
+    ],
+    "capacity": 3000,
+    "notes": "START-89: capacity generated (placeholder, D67); no source gave one."
+  },
+  {
+    "id": "hampden-park-1884",
+    "name": "Hampden Park (second)",
+    "opened": 1884,
+    "ownedByClub": false,
+    "description": "Queen's Park's second Hampden, about 150 yards from the first, opened in October 1884 (first match a goalless draw with Dumbarton on 18 October 1884, watched by 7,000) when the Cathcart District Railway planned a line through the first ground's terrace. Leased, not owned; the club owned the pavilion and fittings. Used until 1903, then taken over by Third Lanark as New Cathkin Park.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cathkin_Park",
+      "https://en.wikipedia.org/wiki/Hampden_Park"
+    ],
+    "notes": "R-23: landlord and rent not named; the club's landlords refused more land in the late 1890s. Capacity not staged: Wikipedia's 50,000 and record 51,518 (undated) belong to the ground's later life. Distinct from cathkin-park-old (Third Lanark's ground 500 yards north). | R-77: replaced by the third Hampden (hampden-park-1903), opened 31 October 1903. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 17500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "hibernian-ground",
+    "name": "Hibernian ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hibernian_F.C."
+    ],
+    "notes": "START-89: generated ground for hibernian 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "kilbirnie-ground",
+    "name": "Kilbirnie ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kilbirnie"
+    ],
+    "notes": "START-89: generated ground for kilbirnie 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "merchiston-park",
+    "name": "Merchiston Park",
+    "opened": 1881,
+    "description": "Bainsford, Falkirk ground of East Stirlingshire for many late-19th-century matches; thought to stand on the Burnhouse site of the club's first known match (a 0-7 friendly defeat by Falkirk's second XI, December 1880). Some home games were at Randyford Park. Firs Park only from 1921. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/East_Stirlingshire_F.C."
+    ],
+    "notes": "R-35: opening year 1881 is an interpretation (club formed 1881; page gives no date). No capacity or rent. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 8000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "motherwell-ground",
+    "name": "Motherwell ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Motherwell_F.C."
+    ],
+    "notes": "START-89: generated ground for motherwell 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "partick-thistle-ground",
+    "name": "Partick Thistle ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
+    ],
+    "notes": "START-89: generated ground for partick-thistle 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "greenock-morton-ground",
+    "name": "Greenock Morton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
+    ],
+    "notes": "START-89: generated ground for greenock-morton 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rugby-park-1877",
+    "name": "Rugby Park (old)",
+    "opened": 1872,
+    "description": "Kilmarnock's ground off Dundonald Road: named Rugby Park in November 1872, left in April 1874 for The Grange, back at about the same field in December 1877 and used until 1899, when the club moved to the present site; the old field is now under Charles Street. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rugby_Park"
+    ],
+    "notes": "R-29: The Grange 1874-76 and 1877 and Holm Quarry (single games) were the other early venues; Wards Park is thought the earliest. Capacity, landlord and rent not stated. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 44500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ]
   }
 ]

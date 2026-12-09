@@ -1,0 +1,103 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1964-09-09,ferencvarosi-tc,fc-zbrojovka-brno,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-16,fc-zbrojovka-brno,ferencvarosi-tc,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-02,wiener-sport-club,1-fc-lokomotive-leipzig,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-09,1-fc-lokomotive-leipzig,wiener-sport-club,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-16,aris-thessaloniki,as-roma,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,as-roma,aris-thessaloniki,3,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-24,nk-zagreb,grazer-ak,3,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-07,grazer-ak,nk-zagreb,0,6,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-13,dunfermline-athletic,orgryte-is,4,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-20,orgryte-is,dunfermline-athletic,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-08,b1913-1965,vfb-stuttgart,1,3,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-22,vfb-stuttgart,b1913-1965,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-03,hertha-bsc,antwerp-fc,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-14,antwerp-fc,hertha-bsc,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-09,athletic-club,ofk-belgrade,2,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,ofk-belgrade,athletic-club,0,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,valerenga-fotball,everton,2,5,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-14,everton,valerenga-fotball,4,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-02,eintracht-frankfurt,kilmarnock,3,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-22,kilmarnock,eintracht-frankfurt,5,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,djurgardens-if,newton-heath,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-14,newton-heath,djurgardens-if,6,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,borussia-dortmund,girondins-de-bordeaux,4,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,girondins-de-bordeaux,borussia-dortmund,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,leixoes-sc,celtic,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-07,celtic,leixoes-sc,3,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,fc-barcelona,acf-fiorentina,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-07,acf-fiorentina,fc-barcelona,0,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-09,rc-strasbourg,ac-milan,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,ac-milan,rc-strasbourg,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-09,fc-basel,ca-spora-luxembourg,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-08,ca-spora-luxembourg,fc-basel,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,servette-fc,athletic-club-de-madrid,2,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-07,athletic-club-de-madrid,servette-fc,6,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-16,clube-de-futebol-os-belenenses,shelbourne,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-14,shelbourne,clube-de-futebol-os-belenenses,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1-PO,1964-10-28,shelbourne,clube-de-futebol-os-belenenses,2,1,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+R1,1964-09-23,valencia-cf,rfc-liege,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-08,rfc-liege,valencia-cf,3,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,kjobenhavns-boldklub,dos-1965,3,4,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-14,dos-1965,kjobenhavns-boldklub,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-16,fk-vojvodina,pfc-lokomotiv-plovdiv,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,pfc-lokomotiv-plovdiv,fk-vojvodina,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1-PO,1964-10-07,pfc-lokomotiv-plovdiv,fk-vojvodina,2,0,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+R1,1964-09-09,goztepe-sk,petrolul-ploiesti,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,petrolul-ploiesti,goztepe-sk,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-09,real-betis,stade-francais,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-30,stade-francais,real-betis,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-09-23,union-saint-gilloise,juventus,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-10-07,juventus,union-saint-gilloise,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-10-28,wiener-sport-club,ferencvarosi-tc,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-04,ferencvarosi-tc,wiener-sport-club,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2-PO,1964-11-18,ferencvarosi-tc,wiener-sport-club,2,0,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+R2,1964-10-28,nk-zagreb,as-roma,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-25,as-roma,nk-zagreb,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-12,dunfermline-athletic,vfb-stuttgart,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-01,vfb-stuttgart,dunfermline-athletic,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-18,athletic-club,antwerp-fc,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-09,antwerp-fc,athletic-club,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-11,kilmarnock,everton,0,2,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-23,everton,kilmarnock,4,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-11,borussia-dortmund,newton-heath,1,6,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-02,newton-heath,borussia-dortmund,4,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-18,fc-barcelona,celtic,3,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-02,celtic,fc-barcelona,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-03,fc-basel,rc-strasbourg,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-11,rc-strasbourg,fc-basel,5,2,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-25,shelbourne,athletic-club-de-madrid,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-02,athletic-club-de-madrid,shelbourne,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-19,dos-1965,rfc-liege,0,2,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-09,rfc-liege,dos-1965,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-11-11,petrolul-ploiesti,pfc-lokomotiv-plovdiv,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-02,pfc-lokomotiv-plovdiv,petrolul-ploiesti,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-10-28,stade-francais,juventus,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R2,1964-12-02,juventus,stade-francais,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-03-10,as-roma,ferencvarosi-tc,1,2,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-03-16,ferencvarosi-tc,as-roma,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-01-27,athletic-club,dunfermline-athletic,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-03-03,dunfermline-athletic,athletic-club,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3-PO,1965-03-16,athletic-club,dunfermline-athletic,2,1,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+R3,1965-01-20,rc-strasbourg,fc-barcelona,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-02-10,fc-barcelona,rc-strasbourg,2,2,,,https://www.rsssf.org/ec/ec196465det.html
+R3-PO,1965-03-19,fc-barcelona,rc-strasbourg,0,0,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed; RSSSF: RC Strasbourg qualified on a coin toss
+R3,1965-01-20,newton-heath,everton,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-02-09,everton,newton-heath,1,2,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-01-13,rfc-liege,athletic-club-de-madrid,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-03-03,athletic-club-de-madrid,rfc-liege,2,0,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-02-11,juventus,pfc-lokomotiv-plovdiv,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R3,1965-03-10,pfc-lokomotiv-plovdiv,juventus,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R3-PO,1965-04-14,juventus,pfc-lokomotiv-plovdiv,2,1,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed; RSSSF marks it [aet]
+QF,1965-04-07,ferencvarosi-tc,athletic-club,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-04-21,athletic-club,ferencvarosi-tc,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+QF-PO,1965-05-13,ferencvarosi-tc,athletic-club,3,0,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+QF,1965-05-12,rc-strasbourg,newton-heath,0,5,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-05-19,newton-heath,rc-strasbourg,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-05-31,newton-heath,ferencvarosi-tc,3,2,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-06-05,ferencvarosi-tc,newton-heath,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+SF-PO,1965-06-16,ferencvarosi-tc,newton-heath,2,1,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+SF,1965-05-19,athletic-club-de-madrid,juventus,3,1,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-05-26,juventus,athletic-club-de-madrid,3,1,,,https://www.rsssf.org/ec/ec196465det.html
+SF-PO,1965-06-03,juventus,athletic-club-de-madrid,3,1,,,https://www.rsssf.org/ec/ec196465det.html;third match as printed by RSSSF without a label (play-off after level aggregate); venue not printed
+F,1965-06-23,ferencvarosi-tc,juventus,1,0,40000,"Stadio Comunale, Turin","https://www.rsssf.org/ec/ec196465det.html;attendance printed with an unreadable leading character in the text returned (read as about 40,000); Ferencváros listed first, played at Juventus's Stadio Comunale"

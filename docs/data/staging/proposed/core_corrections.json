@@ -1,0 +1,2843 @@
+[
+  {
+    "record": "core era/events ifab-1889-ball-weight, ifab-1889-referee-free-kick",
+    "field": "announced",
+    "current": "1889-06-03",
+    "proposed": "1889-06-01",
+    "detail": "Wikipedia IFAB table: 1889 meeting 1 June, Commercial Hotel, Belfast (cited Northern Whig report is dated 3 June, which may be the source of 3 June).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+    ]
+  },
+  {
+    "record": "core era/events ifab-1892-keeper-charge",
+    "field": "announced",
+    "current": "1892-06-01",
+    "proposed": "1892-06-13",
+    "detail": "IFAB 1892 meeting: 13 June, Prince of Wales Hotel, Llandudno (FAW host).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+    ]
+  },
+  {
+    "record": "staging era/events ifab-1890 and ifab-1891 events",
+    "field": "venue note",
+    "proposed": "Meetings 2 June 1890 at Anderton's Hotel, London (FA host); 2 June 1891 at Alexandra Hotel, Glasgow (SFA host).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/International_Football_Association_Board"
+    ]
+  },
+  {
+    "record": "staging era/events league-1890-stoke-not-reelected",
+    "field": "notes",
+    "proposed": "The 1890 meeting took no vote: Burnley and Notts County were re-elected and Sunderland elected in place of Stoke by agreement; Alliance applicants Bootle, Darwen, Grimsby, Newton Heath, Sunderland Albion rejected.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League"
+    ]
+  },
+  {
+    "record": "staging era/events league-1891-stoke-darwen-elected",
+    "field": "notes",
+    "proposed": "Votes: Accrington 8, Aston Villa 8, Darwen 7, Stoke 7, Derby 6, West Bromwich Albion 6; not elected Ardwick 4, Nottingham Forest 1, Sunderland Albion 1, Newton Heath 0. Wikipedia pages disagree on how the table lines up with the 1890 Sunderland election (see RESEARCH.md).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance"
+    ]
+  },
+  {
+    "record": "staging people william-mcgregor-1846 / william-sudell-1850 / harry-lockett-1855",
+    "field": "notes",
+    "proposed": "See proposed/officials.json R-05 rows: League offices 1888-92 (McGregor president/chairman, Sudell treasurer to 1892, Lockett secretary 1888-1902 and treasurer from 1892). Lockett secretary-manager of Stoke 1884-90/91, left to concentrate on League work.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Harry_Lockett"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "gregory-ground",
+    "field": "opened",
+    "old": 1882,
+    "new": 1885,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gregory_Ground"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "gregory-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: Wikipedia has Forest there 1885-1890 (first match 26 September 1885, 2,000 present; two small wooden stands; floodlit game March 1889), not 1882. Core opened 1882 changed to 1885. Coordinates 52.9507, -1.1779.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gregory_Ground",
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "stoney-lane",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: 600-seat grandstand on the south touchline with open wooden stands each side and banking on the north; record 20,977 v Wolves (FA Cup, March 1895). Coordinates 52.5237, -1.9902.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoney_Lane"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "pikes-lane",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: opened 10 September 1880 v Great Lever; embankments both sides, later a north-touchline grandstand and wooden terracing behind the east goal; record 20,000 v Liverpool (FA Cup) 24 February 1894. Coordinates 53.5704, -2.4499.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pike%27s_Lane"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "thorneyholme-road",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: record 10,000 v Blackburn Rovers (League) 2 January 1893; covered stand and uncovered seating on the west touchline, uncovered seating behind both goals. Coordinates 53.7647, -2.3594.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Thorneyholme_Road"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "leamington-road",
+    "field": "notes",
+    "old": "Capacity set to the record crowd; value, landValue and annualRent are game estimates (not sourced), in line with the other grounds of the period.",
+    "new": "Capacity set to the record crowd; value, landValue and annualRent are game estimates (not sourced), in line with the other grounds of the period. R-07: 600-seat stand on the north-east touchline and a pavilion in the east corner; 5,000 at the first League match there; record 15,000 v Preston North End 2 November 1889. Coordinates 53.7536, -2.5042.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leamington_Road"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "anfield",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: owner John Orrell lent the pitch to Everton for a small rent (amount not given); ground held about 20,000 and often had 8,000-plus; Houlding-Everton dispute ended the tenancy in 1892 (Wikipedia body text says 1891, infobox 1892). Coordinates 53.4308, -2.9608.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "turf-moor",
+    "field": "annualRent",
+    "old": 200,
+    "new": 77,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "turf-moor",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: Burnley Cricket Club leased seven acres in January 1883; first football match 17 February 1883; in 1889 the football club split from the cricket club and agreed to pay 77 pounds a year. An 800-seat wooden south stand went up in 1885; in 1891 the stand of the disbanded Burnley Union Star was bought and re-erected as the north-side Star Stand; early crowd about 12,000 (Padiham, March 1884). Coordinates 53.7892, -2.2303.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "victoria-ground",
+    "field": "notes",
+    "old": "FIX-STOKE (docs/data/history/GROUNDS_1888-89.md): value = the GBP 2,500 the Stoke Victoria Athletic Club had spent on the ground by 1889 (oldvelodromes; was 4,000, an estimate). The athletic club owned it (Stoke bought it in 1919) and used it for its own meetings; Stoke's rent is not found, so annualRent is a placeholder (D30) in line with the sourced rents of small grounds of the time: Stoney Lane GBP 28, Pikes Lane GBP 35, Molineux GBP 50 (1889), Turf Moor GBP 77 (1889); was 200, an estimate. landValue is a game estimate.",
+    "new": "FIX-STOKE (docs/data/history/GROUNDS_1888-89.md): value = the GBP 2,500 the Stoke Victoria Athletic Club had spent on the ground by 1889 (oldvelodromes; was 4,000, an estimate). The athletic club owned it (Stoke bought it in 1919) and used it for its own meetings; Stoke's rent is not found, so annualRent is a placeholder (D30) in line with the sourced rents of small grounds of the time: Stoney Lane GBP 28, Pikes Lane GBP 35, Molineux GBP 50 (1889), Turf Moor GBP 77 (1889); was 200, an estimate. landValue is a game estimate. R-07: opened March 1878 (Staffordshire Cup final v Talke Rangers, 28 March, 2,500); an oval with open banks at each end, a 1,000-capacity wooden stand on the Boothen Road side and a 4,000-capacity bank opposite. Coordinates 52.9992, -2.1825.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Victoria_Ground_(Stoke)"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "ewood-park",
+    "field": "annualRent",
+    "old": 250,
+    "new": 60,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "ewood-park",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: officially opened April 1882; Rovers took a ten-year lease in 1890 at 60 pounds a year, first match there September 1890 v Accrington, and bought the freehold in 1893 for 2,500 pounds. Coordinates 53.7286, -2.4892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "trent-bridge",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: Notts County moved there permanently in 1883 when Forest left; early- and late-season games had to be played elsewhere because of cricket; left for Meadow Lane in 1910. Coordinates 52.9369, -1.1322.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "bramall-lane",
+    "field": "notes",
+    "old": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game.",
+    "new": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game. R-07: leased by Michael Ellison from the Duke of Norfolk in 1855 at 70 pounds a year; first football match 29 December 1862 (Sheffield v Hallam); 1889 FA Cup semi-final drew 22,688. Coordinates 53.3703, -1.4708.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "olive-grove",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: first match 12 September 1887 (4-4 v Blackburn Rovers); land leased from the Duke of Norfolk; probable record about 20,000 for the FA Cup tie v West Bromwich Albion 14 February 1891 (an estimate, above the 10,000 capacity). Coordinates 53.3661, -1.4656.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olive_Grove"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "ownedByClub",
+    "old": true,
+    "new": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "annualRent",
+    "old": 0,
+    "new": 5,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: opened 11 September 1877 (5-0 v Saltley College). Owned by the Gessey family: rent began at 5 pounds a year and was 300 by the 1900s (1888-92 value not found; 5 is the first-year figure); in 1895 the club bought the remaining lease (11 years) for 275 pounds. Terracing for about 10,000 at first; covered wooden stand on the Coventry Road side. Coordinates 52.4703, -1.8550.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "abbey-park",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90.",
+    "new": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90. R-07: opened 30 August 1889 (6-1 v West Bromwich Albion friendly); main seated stand on the north touchline, raised south bank, a 300-seat stand moved from Clee Park behind the east goal, 800-capacity terrace; record 10,000 on 26 December 1896. Owner not stated by Wikipedia (ownedByClub unverified). Coordinates 53.5582, -0.0812.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)",
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "wellington-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd).",
+    "new": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd). R-07: sub-let to the club at 5 pounds a year at first, rising with success; the Bridge Trust landlords would not grant a lease long enough to justify improvements; later a grandstand on the east touchline, pavilions on the west touchline and behind the south goal. Coordinates 52.5149, -1.9039.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "deepdale",
+    "field": "notes",
+    "old": null,
+    "new": "R-07: land leased 21 January 1875 by the North End sports club (rent not stated); a West Paddock came in the 1890s. Coordinates 53.7722, -2.6881.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-moon-1868",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (5): 23 Feb 1889 v Wales (4-1, Stoke); 13 Apr 1889 v Scotland (2-3, London); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow); 4 Apr 1891 v Scotland (2-1, Blackburn). Cap 3 for England by 23 Feb 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "percy-walters-1863",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/old-carthusians.md): an Old Carthusian (England full-back pair 'Morning' and 'Afternoon'), not an Old Westminster: moved to the Old Carthusians squad (docs/data/history/clubs/old-westminsters.md).",
+    "new": "H-01b (docs/data/history/clubs/old-carthusians.md): an Old Carthusian (England full-back pair 'Morning' and 'Afternoon'), not an Old Westminster: moved to the Old Carthusians squad (docs/data/history/clubs/old-westminsters.md). | R-11: England caps in the 1888-92 Home Championship (4): 23 Feb 1889 v Wales (4-1, Stoke); 13 Apr 1889 v Scotland (2-3, London); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow). Cap 10 for England by 23 Feb 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "arthur-walters-1864",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/old-carthusians.md): an Old Carthusian (England full-back pair 'Morning' and 'Afternoon'), not an Old Westminster: moved to the Old Carthusians squad (docs/data/history/clubs/old-westminsters.md).",
+    "new": "H-01b (docs/data/history/clubs/old-carthusians.md): an Old Carthusian (England full-back pair 'Morning' and 'Afternoon'), not an Old Westminster: moved to the Old Carthusians squad (docs/data/history/clubs/old-westminsters.md). | R-11: England caps in the 1888-92 Home Championship (4): 23 Feb 1889 v Wales (4-1, Stoke); 13 Apr 1889 v Scotland (2-3, London); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow). Cap 6 for England by 23 Feb 1889 (first cap before the 1888-92 window). englandfootballonline gives his birth as 1865-01-26 (record: 1864-01-26).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "albert-fletcher-1867",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 23 Feb 1889 v Wales (4-1, Stoke); 15 Mar 1890 v Wales (3-1, Wrexham). Debut for England on 23 Feb 1889. englandfootballonline gives his birth as 1866-04-01 (record: 1867-06-04).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "arthur-lowder-1863",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 23 Feb 1889 v Wales (4-1, Stoke). Debut for England on 23 Feb 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "billy-betts-1864",
+    "field": "notes",
+    "old": "In The Wednesday XI v Wolves, FA Cup R3, 2 March 1889.",
+    "new": "In The Wednesday XI v Wolves, FA Cup R3, 2 March 1889. | R-11: England caps in the 1888-92 Home Championship (1): 23 Feb 1889 v Wales (4-1, Stoke). Debut for England on 23 Feb 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "billy-bassett-1869",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (7): 23 Feb 1889 v Wales (4-1, Stoke); 13 Apr 1889 v Scotland (2-3, London); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow); 7 Mar 1891 v Ireland (6-1, Wolverhampton); 4 Apr 1891 v Scotland (2-1, Blackburn); 2 Apr 1892 v Scotland (4-1, Glasgow). Cap 2 for England by 23 Feb 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-goodall-1863",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (5): 23 Feb 1889 v Wales (4-1, Stoke); 13 Apr 1889 v Scotland (2-3, London); 7 Mar 1891 v Wales (4-1, Sunderland); 4 Apr 1891 v Scotland (2-1, Blackburn); 2 Apr 1892 v Scotland (4-1, Glasgow). Cap 3 for England by 23 Feb 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-southworth-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (3): 23 Feb 1889 v Wales (4-1, Stoke); 7 Mar 1891 v Wales (4-1, Sunderland); 2 Apr 1892 v Scotland (4-1, Glasgow). Debut for England on 23 Feb 1889. englandfootballonline gives his birth as 1866-12-29 (record: 1866-12-11).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "fred-dewhurst-1863",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 23 Feb 1889 v Wales (4-1, Stoke). Cap 9 for England by 23 Feb 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-townley-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 23 Feb 1889 v Wales (4-1, Stoke); 15 Mar 1890 v Ireland (9-1, Belfast). Debut for England on 23 Feb 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-trainer-1863",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (5): 23 Feb 1889 v England (1-4, Stoke); 22 Mar 1890 v Scotland (0-5, Paisley); 21 Mar 1891 v Scotland (3-4, Wrexham); 27 Feb 1892 v Ireland (1-1, Bangor); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 23 Feb 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18900322.html",
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "di-jones-1867",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (6): 23 Feb 1889 v England (1-4, Stoke); 15 Apr 1889 v Scotland (0-0, Wrexham); 27 Apr 1889 v Ireland (3-1, Belfast); 15 Mar 1890 v England (1-3, Wrexham); 21 Mar 1891 v Scotland (3-4, Wrexham); 27 Feb 1892 v Ireland (1-1, Bangor). First Wales cap of the 1888-92 matches read here: 23 Feb 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-roberts-1864",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (6): 23 Feb 1889 v England (1-4, Stoke); 15 Apr 1889 v Scotland (0-0, Wrexham); 22 Mar 1890 v Scotland (0-5, Paisley); 7 Feb 1891 v Ireland (2-7, Belfast); 27 Feb 1892 v Ireland (1-1, Bangor); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 23 Feb 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.londonhearts.com/scotland/games/18900322.html",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "billy-lewis-1864",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-11: Wales caps in the 1888-92 Home Championship (9): 23 Feb 1889 v England (1-4, Stoke); 15 Apr 1889 v Scotland (0-0, Wrexham); 27 Apr 1889 v Ireland (3-1, Belfast); 15 Mar 1890 v England (1-3, Wrexham); 7 Mar 1891 v England (1-4, Sunderland); 21 Mar 1891 v Scotland (3-4, Wrexham); 27 Feb 1892 v Ireland (1-1, Bangor); 5 Mar 1892 v England (0-2, Wrexham); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 23 Feb 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bill-rowley-1863",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/stoke.md): born 11 Sep 1865. The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/stoke.md): born 11 Sep 1865. The id keeps the old year (D11). | R-11: England caps in the 1888-92 Home Championship (2): 2 Mar 1889 v Ireland (6-1, Liverpool); 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tommy-clare-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 2 Mar 1889 v Ireland (6-1, Liverpool); 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 2 Mar 1889. englandfootballonline gives his birth as 1865-02-04 (record: 1865-03-12).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "albert-aldridge-1863",
+    "field": "notes",
+    "old": "Walsall Town Swifts in 1888-89. Sources differ on his birth: 1863-08-04 or 1864-04-13.",
+    "new": "Walsall Town Swifts in 1888-89. Sources differ on his birth: 1863-08-04 or 1864-04-13. | R-11: England caps in the 1888-92 Home Championship (1): 2 Mar 1889 v Ireland (6-1, Liverpool). Cap 2 for England by 2 Mar 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charles-wreford-brown-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 2 Mar 1889 v Ireland (6-1, Liverpool). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "david-weir-1863",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 2 Mar 1889 v Ireland (6-1, Liverpool); 13 Apr 1889 v Scotland (2-3, London). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "david-weir-1863",
+    "field": "born",
+    "old": "1863",
+    "new": "1863-08-29",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alf-shelton-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (6): 2 Mar 1889 v Ireland (6-1, Liverpool); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow); 7 Mar 1891 v Wales (4-1, Sunderland); 4 Apr 1891 v Scotland (2-1, Blackburn); 2 Apr 1892 v Scotland (4-1, Glasgow). Debut for England on 2 Mar 1889. englandfootballonline gives his birth as 1865-09-12 (record: 1865-09-11).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-lofthouse-1864",
+    "field": "notes",
+    "old": "Accrington all of 1888-89 (21 league + 2 cup); the Bootle/Crewe/Long Eaton copies were merged here.",
+    "new": "Accrington all of 1888-89 (21 league + 2 cup); the Bootle/Crewe/Long Eaton copies were merged here. | R-11: England caps in the 1888-92 Home Championship (2): 2 Mar 1889 v Ireland (6-1, Liverpool); 15 Mar 1890 v Ireland (9-1, Belfast). Cap 6 for England by 2 Mar 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "frank-burton-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 2 Mar 1889 v Ireland (6-1, Liverpool). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-brodie-1862",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (3): 2 Mar 1889 v Ireland (6-1, Liverpool); 13 Apr 1889 v Scotland (2-3, London); 7 Mar 1891 v Ireland (6-1, Wolverhampton). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harry-daft-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (5): 2 Mar 1889 v Ireland (6-1, Liverpool); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow); 7 Mar 1891 v Ireland (6-1, Wolverhampton); 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-yates-1861",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 2 Mar 1889 v Ireland (6-1, Liverpool). Debut for England on 2 Mar 1889.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-peden-1863",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-11: Ireland caps in the 1888-92 Home Championship (6): 2 Mar 1889 v England (1-6, Liverpool); 9 Mar 1889 v Scotland (0-7, Glasgow); 29 Mar 1890 v Scotland (1-4, Belfast); 7 Mar 1891 v England (1-6, Wolverhampton); 27 Feb 1892 v Wales (1-1, Bangor); 5 Mar 1892 v England (0-2, Belfast). Cap 5 for Ireland by 2 Mar 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18890309.html",
+      "https://www.londonhearts.com/scotland/games/18900329.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harry-allen-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 13 Apr 1889 v Scotland (2-3, London); 5 Apr 1890 v Scotland (1-1, Glasgow). Cap 4 for England by 13 Apr 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-forrest-1864",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 13 Apr 1889 v Scotland (2-3, London); 15 Mar 1890 v Ireland (9-1, Belfast). Cap 10 for England by 13 Apr 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tinsley-lindley-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (4): 13 Apr 1889 v Scotland (2-3, London); 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow); 7 Mar 1891 v Ireland (6-1, Wolverhampton). Cap 10 for England by 13 Apr 1889 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "sam-gillam-1865",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/bolton-wanderers.md): nationality: Welsh per the 1888-89 season article.",
+    "new": "H-01b (docs/data/history/clubs/bolton-wanderers.md): nationality: Welsh per the 1888-89 season article. | R-11: Wales caps in the 1888-92 Home Championship (4): 15 Apr 1889 v Scotland (0-0, Wrexham); 27 Apr 1889 v Ireland (3-1, Belfast); 8 Feb 1890 v Ireland (5-2, Shrewsbury); 15 Mar 1890 v England (1-3, Wrexham). First Wales cap of the 1888-92 matches read here: 15 Apr 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alfred-davies-1863",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-11: Wales caps in the 1888-92 Home Championship (2): 15 Apr 1889 v Scotland (0-0, Wrexham); 15 Mar 1890 v England (1-3, Wrexham). First Wales cap of the 1888-92 matches read here: 15 Apr 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alfred-davies-1863",
+    "field": "born",
+    "old": "1863",
+    "new": "1862-12-05",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "walter-evans-1867",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-11: Wales caps in the 1888-92 Home Championship (3): 15 Mar 1890 v England (1-3, Wrexham); 7 Mar 1891 v England (1-4, Sunderland); 5 Mar 1892 v England (0-2, Wrexham). First Wales cap of the 1888-92 matches read here: 15 Mar 1890 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "johnny-holt-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (5): 15 Mar 1890 v Wales (3-1, Wrexham); 7 Mar 1891 v Wales (4-1, Sunderland); 4 Apr 1891 v Scotland (2-1, Blackburn); 5 Mar 1892 v Ireland (2-0, Belfast); 2 Apr 1892 v Scotland (4-1, Glasgow). Debut for England on 15 Mar 1890. englandfootballonline gives his birth as 1866-10-16 (record: 1865-04-10).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harry-wood-1868",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 15 Mar 1890 v Wales (3-1, Wrexham); 5 Apr 1890 v Scotland (1-1, Glasgow). Debut for England on 15 Mar 1890.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-roberts-1859",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 15 Mar 1890 v Ireland (9-1, Belfast). Cap 3 for England by 15 Mar 1890 (first cap before the 1888-92 window). englandfootballonline gives his birth as 1863-12-18 (record: 1859-04-09).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "dickie-baugh-1864",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 15 Mar 1890 v Ireland (9-1, Belfast). Cap 2 for England by 15 Mar 1890 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charlie-mason-1863",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 15 Mar 1890 v Ireland (9-1, Belfast). Cap 3 for England by 15 Mar 1890 (first cap before the 1888-92 window). englandfootballonline gives his birth as 1863-04-01 (record: 1863-04-13).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-barton-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 15 Mar 1890 v Ireland (9-1, Belfast). Debut for England on 15 Mar 1890.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charlie-perry-1864",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 3 Jan 1866. The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 3 Jan 1866. The id keeps the old year (D11). | R-11: England caps in the 1888-92 Home Championship (2): 15 Mar 1890 v Ireland (9-1, Belfast); 7 Mar 1891 v Ireland (6-1, Wolverhampton). Debut for England on 15 Mar 1890.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "kenny-davenport-1862",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 15 Mar 1890 v Ireland (9-1, Belfast). Cap 2 for England by 15 Mar 1890 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "fred-geary-1868",
+    "field": "notes",
+    "old": "Notts Rangers in 1888-89.",
+    "new": "Notts Rangers in 1888-89. | R-11: England caps in the 1888-92 Home Championship (2): 15 Mar 1890 v Ireland (9-1, Belfast); 4 Apr 1891 v Scotland (2-1, Blackburn). Debut for England on 15 Mar 1890.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "nat-walton-1867",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 15 Mar 1890 v Ireland (9-1, Belfast). Debut for England on 15 Mar 1890. englandfootballonline gives his birth as 1867-05-24 (record: 1867-05-28).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "george-haworth-1863",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/accrington.md): born 17 Oct 1864, Accrington. The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/accrington.md): born 17 Oct 1864, Accrington. The id keeps the old year (D11). | R-11: England caps in the 1888-92 Home Championship (1): 5 Apr 1890 v Scotland (1-1, Glasgow). Cap 5 for England by 5 Apr 1890 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "leonard-wilkinson-1868",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 7 Mar 1891 v Wales (4-1, Sunderland). Debut for England on 7 Mar 1891. englandfootballonline gives his birth as 1868-10-15 (record: 1868-10-27).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "albert-smith-1869",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 7 Mar 1891 v Wales (4-1, Sunderland); 4 Apr 1891 v Scotland (2-1, Blackburn). Debut for England on 7 Mar 1891. englandfootballonline gives his birth as 1869-07-23 (record: 1869-04-28).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "edgar-chadwick-1869",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (3): 7 Mar 1891 v Wales (4-1, Sunderland); 4 Apr 1891 v Scotland (2-1, Blackburn); 2 Apr 1892 v Scotland (4-1, Glasgow). Debut for England on 7 Mar 1891.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alf-milward-1865",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/everton.md): born 12 Sep 1870, Great Marlow. The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/everton.md): born 12 Sep 1870, Great Marlow. The id keeps the old year (D11). | R-11: England caps in the 1888-92 Home Championship (2): 7 Mar 1891 v Wales (4-1, Sunderland); 4 Apr 1891 v Scotland (2-1, Blackburn). Debut for England on 7 Mar 1891.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "seth-powell-1862",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (4): 7 Mar 1891 v England (1-4, Sunderland); 21 Mar 1891 v Scotland (3-4, Wrexham); 5 Mar 1892 v England (0-2, Wrexham); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 7 Mar 1891 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "seth-powell-1862",
+    "field": "born",
+    "old": "1862",
+    "new": "1862-07-11",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-turner-1866",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (3): 22 Mar 1890 v Scotland (0-5, Paisley); 7 Mar 1891 v England (1-4, Sunderland); 21 Mar 1891 v Scotland (3-4, Wrexham). First Wales cap of the 1888-92 matches read here: 22 Mar 1890 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18900322.html",
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-turner-1866",
+    "field": "born",
+    "old": "1866",
+    "new": "1867-05-04",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alf-underwood-1869",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 7 Mar 1891 v Ireland (6-1, Wolverhampton); 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 7 Mar 1891.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alf-underwood-1869",
+    "field": "born",
+    "old": "1869",
+    "new": "1869-04-14",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jem-bayliss-1865",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 1 Aug 1863, Tipton (Matthews: 14 Jan 1863). The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 1 Aug 1863, Tipton (Matthews: 14 Jan 1863). The id keeps the old year (D11). | R-11: England caps in the 1888-92 Home Championship (1): 7 Mar 1891 v Ireland (6-1, Wolverhampton). Debut for England on 7 Mar 1891. englandfootballonline gives his birth as 1863-08-14 (record: 1863-08-01).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "gh-cotterill-1868",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/old-brightonians.md): George Huth Cotterill, capped for England as an Old Brightonian; merged with the Swifts entry `george-cotterill-1868` (same birth date, aliased); kept at Old Brightonians only (docs/data/history/clubs/swifts.md [4]).",
+    "new": "H-01b (docs/data/history/clubs/old-brightonians.md): George Huth Cotterill, capped for England as an Old Brightonian; merged with the Swifts entry `george-cotterill-1868` (same birth date, aliased); kept at Old Brightonians only (docs/data/history/clubs/swifts.md [4]). | R-11: England caps in the 1888-92 Home Championship (2): 7 Mar 1891 v Ireland (6-1, Wolverhampton); 5 Mar 1892 v Wales (2-0, Wrexham). Debut for England on 7 Mar 1891.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-howarth-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 4 Apr 1891 v Scotland (2-1, Blackburn). Cap 4 for England by 4 Apr 1891 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "robert-holmes-1867",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (2): 4 Apr 1891 v Scotland (2-1, Blackburn); 2 Apr 1892 v Scotland (4-1, Glasgow). Cap 2 for England by 4 Apr 1891 (first cap before the 1888-92 window).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "robert-mills-roberts-1862",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (1): 5 Mar 1892 v England (0-2, Wrexham). First Wales cap of the 1888-92 matches read here: 5 Mar 1892 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "joe-davies-1870",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/everton.md): Joseph Davies, b. 1870 Chirk; outside right, League debut 1 Dec 1888 v WBA, 8 apps and 2 goals in 1888-89; 11 Wales caps from 15 Apr 1889.",
+    "new": "H-01b (docs/data/history/clubs/everton.md): Joseph Davies, b. 1870 Chirk; outside right, League debut 1 Dec 1888 v WBA, 8 apps and 2 goals in 1888-89; 11 Wales caps from 15 Apr 1889. | R-11: Wales caps in the 1888-92 Home Championship (6): 15 Apr 1889 v Scotland (0-0, Wrexham); 27 Apr 1889 v Ireland (3-1, Belfast); 7 Feb 1891 v Ireland (2-7, Belfast); 7 Mar 1891 v England (1-4, Sunderland); 21 Mar 1891 v Scotland (3-4, Wrexham); 5 Mar 1892 v England (0-2, Wrexham). First Wales cap of the 1888-92 matches read here: 15 Apr 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "caesar-jenkyns-1866",
+    "field": "notes",
+    "old": "At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md). | R-11: Wales caps in the 1888-92 Home Championship (3): 27 Feb 1892 v Ireland (1-1, Bangor); 5 Mar 1892 v England (0-2, Wrexham); 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 27 Feb 1892 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "rupert-sandilands-1868",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: England caps in the 1888-92 Home Championship (1): 5 Mar 1892 v Wales (2-0, Wrexham). Debut for England on 5 Mar 1892. englandfootballonline gives his birth as 1868-08-07 (record: 1868-08-14).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-dalton-1864",
+    "field": "notes",
+    "old": "Born 1870-03-16 (the id keeps the old 1864). Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Born 1870-03-16 (the id keeps the old 1864). Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-11: Ireland caps in the 1888-92 Home Championship (5): 29 Mar 1890 v Scotland (1-4, Belfast); 28 Mar 1891 v Scotland (1-2, Glasgow); 27 Feb 1892 v Wales (1-1, Bangor); 5 Mar 1892 v England (0-2, Belfast); 19 Mar 1892 v Scotland (2-3, Belfast). First Ireland cap of the 1888-92 matches read here: 29 Mar 1890 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18900329.html",
+      "https://www.londonhearts.com/scotland/games/18910328.html",
+      "https://www.londonhearts.com/scotland/games/18920319.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "george-gaffikin-1868",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-11: Ireland caps in the 1888-92 Home Championship (5): 29 Mar 1890 v Scotland (1-4, Belfast); 28 Mar 1891 v Scotland (1-2, Glasgow); 27 Feb 1892 v Wales (1-1, Bangor); 5 Mar 1892 v England (0-2, Belfast); 19 Mar 1892 v Scotland (2-3, Belfast). First Ireland cap of the 1888-92 matches read here: 29 Mar 1890 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18900329.html",
+      "https://www.londonhearts.com/scotland/games/18910328.html",
+      "https://www.londonhearts.com/scotland/games/18920319.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "samuel-torrans-1869",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-11: Ireland caps in the 1888-92 Home Championship (6): 9 Mar 1889 v Scotland (0-7, Glasgow); 29 Mar 1890 v Scotland (1-4, Belfast); 28 Mar 1891 v Scotland (1-2, Glasgow); 27 Feb 1892 v Wales (1-1, Bangor); 5 Mar 1892 v England (0-2, Belfast); 19 Mar 1892 v Scotland (2-3, Belfast). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://playupliverpool.com/1892/02/27/wales-v-ireland-1-1-international-february-27-1892/",
+      "https://www.londonhearts.com/scotland/games/18890309.html",
+      "https://www.londonhearts.com/scotland/games/18900329.html",
+      "https://www.londonhearts.com/scotland/games/18910328.html",
+      "https://www.londonhearts.com/scotland/games/18920319.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "michael-whitham-1867",
+    "field": "notes",
+    "old": "Uncertain for 1888-89 (1 app in 1887-88).",
+    "new": "Uncertain for 1888-89 (1 app in 1887-88). | R-11: England caps in the 1888-92 Home Championship (1): 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 5 Mar 1892.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-pearson-1868",
+    "field": "notes",
+    "old": "Crewe Alexandra 1886-95.",
+    "new": "Crewe Alexandra 1886-95. | R-11: England caps in the 1888-92 Home Championship (1): 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 5 Mar 1892.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-devey-1866",
+    "field": "notes",
+    "old": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Birmingham forward with local clubs (Mitchell St George's) before Aston Villa in 1891; brother of Harry Devey.",
+    "new": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Birmingham forward with local clubs (Mitchell St George's) before Aston Villa in 1891; brother of Harry Devey. | R-11: England caps in the 1888-92 Home Championship (1): 5 Mar 1892 v Ireland (2-0, Belfast). Debut for England on 5 Mar 1892.",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "thompson-1865",
+    "field": "notes",
+    "old": "In The Wednesday XI v Wolves, FA Cup R3, 2 March 1889. First name not found. Birth year not found; the year is an estimate.",
+    "new": "In The Wednesday XI v Wolves, FA Cup R3, 2 March 1889. First name not found. Birth year not found; the year is an estimate. | R-11: Ireland caps in the 1888-92 Home Championship (1): 9 Mar 1889 v Scotland (0-7, Glasgow). First Ireland cap of the 1888-92 matches read here: 9 Mar 1889 (earlier caps not checked).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://www.londonhearts.com/scotland/games/18890309.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-hannah-1868",
+    "field": "notes",
+    "old": "Born 1869-03-17 (the id keeps the old 1868). Not found in 1888-89; sourced to the club in 1889-90 (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Born 1869-03-17 (the id keeps the old 1868). Not found in 1888-89; sourced to the club in 1889-90 (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-11: Scotland caps in the 1888-92 Home Championship (1): 15 Apr 1889 v Wales (0-0, Wrexham). Debut for Scotland on 15 Apr 1889.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "george-owen-1865",
+    "field": "notes",
+    "old": "",
+    "new": "R-11: Wales caps in the 1888-92 Home Championship (2): 15 Apr 1889 v Scotland (0-0, Wrexham); 27 Apr 1889 v Ireland (3-1, Belfast). First Wales cap of the 1888-92 matches read here: 15 Apr 1889 (earlier caps not checked).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "job-wilding-1862",
+    "field": "notes",
+    "old": "Bootle from 1888. H-01b (docs/data/history/clubs/bootle.md): nationality: Welsh international capped while at Bootle.",
+    "new": "Bootle from 1888. H-01b (docs/data/history/clubs/bootle.md): nationality: Welsh international capped while at Bootle. | R-11: Wales caps in the 1888-92 Home Championship (1): 26 Mar 1892 v Scotland (1-6, Edinburgh). First Wales cap of the 1888-92 matches read here: 26 Mar 1892 (earlier caps not checked).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.rsssf.org/tabless/scot-intres1890.html",
+      "https://www.rsssf.org/tabless/scot-intres1900.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42"
+    ]
+  },
+  {
+    "record": "core seasons/1888-89/squads.json club linfield",
+    "field": "players",
+    "current": "11 men",
+    "proposed": "add james-christian-1865, john-mcvicker-1868",
+    "detail": "Capped in the 1888-89 Home Championship while at this club (cap source names the club).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890309.html"
+    ]
+  },
+  {
+    "record": "core seasons/1888-89/squads.json club wrexham",
+    "field": "players",
+    "current": "11 men",
+    "proposed": "add alfred-davies-1863, arthur-lea-1866, sam-gillam-1865, tom-mccarthy-1868",
+    "detail": "Capped in the 1888-89 Home Championship while at this club (cap source names the club).",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.londonhearts.com/scotland/games/18890309.html"
+    ]
+  },
+  {
+    "record": "core people william-hopewell-1864",
+    "field": "born",
+    "current": "1864",
+    "proposed": "1867",
+    "detail": "William Turtle Hopewell, half back, born Q1 1867 York; Long Eaton Rangers 1886, Grimsby 1887, Derby County 1888, Grimsby 1889-90, Doncaster Rovers 1890-93.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/William_Hopewell"
+    ]
+  },
+  {
+    "record": "core people billy-hutchinson-1865",
+    "field": "born",
+    "current": "1865",
+    "proposed": "1870-07",
+    "detail": "William Hutchinson, right winger, born July 1870 Stoke-upon-Trent; Stoke 1888-89 (1 League app, v Derby Jan 1889), Long Eaton Rangers 1890. Match with the core Stoke man is by name and that app: unverified.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Hutchinson_(footballer,_born_1870)"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "recreation-ground",
+    "field": "opened",
+    "old": 1881,
+    "new": 1885,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "recreation-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-23: Wikipedia (Long Eaton Rangers): 'They played at the Recreation Ground, later the site of Long Eaton Stadium, from its opening in 1885.' Core opened 1881 changed to 1885. Capacity, landlord and rent not found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "alexandra-recreation-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-23: Wikipedia (Gresty Road): Crewe left the Alexandra Recreation Ground (also on Gresty Road) near the end of 1895-96, played at various venues including Sandbach, and moved in 1897 to the original Gresty Road ground (demolished 1906 for railway lines), so the description's '1877 to 1898' is loose. Capacity, owner and rent not found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gresty_Road",
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "chuckery-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-23: Wikipedia (Chuckery): Walsall played at the Chuckery from their foundation in 1888 until 1893 (site now housing). Landlord, rent and capacity not found; core annualRent 80 and capacity 5000 remain game estimates.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chuckery"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "hawthorne-road",
+    "field": "notes",
+    "old": null,
+    "new": "R-23: Wikipedia (Bootle FC): the club moved from Bibby's Lane to Marsh Lane in 1882 and in 1883 built a new ground on Hawthorne Road jointly with Bootle Cricket Club (core opened 1884 left unchanged, see note). Club dissolved 1893. Hobson Street/Vernon Road not mentioned by the page; capacity, landlord, rent not found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "abbey-park",
+    "field": "notes",
+    "old": null,
+    "new": "R-23: Wikipedia (Blundell Park): Grimsby used Abbey Park 1889-1899, Clee Park 1878-79 and 1880-89 (Lovett Street 1879-80), and moved to Blundell Park (opened 2 September 1899; groundbreaking 1897) taking the Abbey Park and Hazel Grove stands. Capacity, rent not given.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ]
+  },
+  {
+    "record": "core people archie-goodall-1865",
+    "field": "born",
+    "current": "1865-01-03",
+    "proposed": "1864-06-19",
+    "detail": "national-football-teams.com Derby 1892/93: Archie Goodall born 19 Jun 1864 (Wikipedia: born Belfast 19 June 1864); the id keeps 1865.",
+    "sources": [
+      "https://www.national-football-teams.com/club/683/1892_1/Derby_County.html",
+      "https://en.wikipedia.org/wiki/Archie_Goodall"
+    ]
+  },
+  {
+    "record": "core people seth-powell-1862",
+    "field": "born",
+    "current": "1862",
+    "proposed": "1861-11-30",
+    "detail": "national-football-teams.com Burton Swifts 1892/93: Seth Powell (Wales) born 30 Nov 1861.",
+    "sources": [
+      "https://www.national-football-teams.com/club/16071/1892_1/Burton_Swifts.html"
+    ]
+  },
+  {
+    "record": "core people bob-roberts-1859",
+    "field": "born",
+    "current": "1859-04-09",
+    "proposed": "1859-04-25",
+    "detail": "national-football-teams.com Aston Villa 1892/93: goalkeeper Bob Roberts born 25 Apr 1859 (core 9 Apr 1859); same year, day differs.",
+    "sources": [
+      "https://www.national-football-teams.com/club/659/1892_1/Aston_Villa_Fc.html"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "chris-charsley-1864",
+    "field": "notes",
+    "old": "Goalkeeper. At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Goalkeeper. At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Small Heath.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "albert-smith-1869",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Notts Forest.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "gh-cotterill-1868",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/old-brightonians.md): George Huth Cotterill, capped for England as an Old Brightonian; merged with the Swifts entry `george-cotterill-1868` (same birth date, aliased); kept at Old Brightonians only (docs/data/history/clubs/swifts.md [4]).",
+    "new": "H-01b (docs/data/history/clubs/old-brightonians.md): George Huth Cotterill, capped for England as an Old Brightonian; merged with the Swifts entry `george-cotterill-1868` (same birth date, aliased); kept at Old Brightonians only (docs/data/history/clubs/swifts.md [4]). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Old Brightonians; 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Old Brightonians.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "rupert-sandilands-1868",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (4): 25 Feb 1893 v Ireland (Wellington Road (Perry Barr)) for Old Westminsters; 12 Mar 1894 v Wales (Racecourse Ground) for Old Westminsters; 18 Mar 1895 v Wales (Queen's Club) for Old Westminsters; 16 Mar 1896 v Wales (Arms Park) for Old Westminsters.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "george-gaffikin-1868",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (6): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 8 Apr 1893 v Wales (Solitude) for Linfield; 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Linfield; 9 Mar 1895 v England (County Cricket Ground).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "samuel-torrans-1869",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (13): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Linfield; 9 Mar 1895 v England (County Cricket Ground); 7 Mar 1896 v England (Solitude); 28 Mar 1896 v Scotland (Solitude) for Linfield; 20 Feb 1897 v England (Trent Bridge); 27 Mar 1897 v Scotland (Ibrox Park) for Linfield; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Linfield; 18 Feb 1899 v England (Roker Park); 4 Mar 1899 v Wales (Grosvenor Park).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-peden-1863",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (10): 25 Feb 1893 v England (Wellington Road (Perry Barr)); 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 8 Apr 1893 v Wales (Solitude) for Linfield; 7 Mar 1896 v England (Solitude); 28 Mar 1896 v Scotland (Solitude) for Linfield; 27 Mar 1897 v Scotland (Ibrox Park) for Linfield; 19 Feb 1898 v Wales (The Oval (Council Field)) for Distillery; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Linfield; 4 Mar 1899 v Wales (Grosvenor Park).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "tommy-clare-1865",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 13 Mar 1893 v Wales (Victoria Ground) for Stoke; 7 Apr 1894 v Scotland (Celtic Park) for Stoke.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "robert-holmes-1867",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (4): 13 Mar 1893 v Wales (Victoria Ground) for Preston NE; 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Preston NE; 3 Mar 1894 v Ireland (Solitude) for Preston NE; 9 Mar 1895 v Ireland (County Cricket Ground) for Preston NE.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charlie-perry-1864",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 3 Jan 1866. The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/west-bromwich-albion.md): born 3 Jan 1866. The id keeps the old year (D11). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 13 Mar 1893 v Wales (Victoria Ground) for WBA.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jimmy-turner-1865",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (3): 13 Mar 1893 v Wales (Victoria Ground) for Bolton; 9 Mar 1895 v Ireland (County Cricket Ground) for Derby; 5 Mar 1898 v Ireland (Solitude) for Stoke.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "billy-bassett-1869",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (8): 13 Mar 1893 v Wales (Victoria Ground) for WBA; 1 Apr 1893 v Scotland (Richmond Athletic Ground) for WBA; 7 Apr 1894 v Scotland (Celtic Park) for WBA; 9 Mar 1895 v Ireland (County Cricket Ground) for WBA; 6 Apr 1895 v Scotland (Goodison Park) for WBA; 7 Mar 1896 v Ireland (Solitude) for WBA; 16 Mar 1896 v Wales (Arms Park) for WBA; 4 Apr 1896 v Scotland (Celtic Park) for WBA.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "john-goodall-1863",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (7): 13 Mar 1893 v Wales (Victoria Ground) for Derby; 7 Apr 1894 v Scotland (Celtic Park) for Derby; 9 Mar 1895 v Ireland (County Cricket Ground) for Derby; 6 Apr 1895 v Scotland (Goodison Park) for Derby; 16 Mar 1896 v Wales (Arms Park) for Derby; 4 Apr 1896 v Scotland (Celtic Park) for Derby; 28 Mar 1898 v Wales (Racecourse Ground) for Derby.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "james-trainer-1863",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (13): 13 Mar 1893 v England (Victoria Ground) for Preston North End; 24 Feb 1894 v Ireland (St Helen's Rugby Ground) for Preston North End; 12 Mar 1894 v England (Racecourse Ground) for Preston North End; 16 Mar 1895 v Ireland (Solitude) for Preston North End; 18 Mar 1895 v England (Queen's Club) for Preston North End; 21 Mar 1896 v Scotland (Carolina Port) for Preston North End; 6 Mar 1897 v Ireland (Solitude) for Preston North End; 20 Mar 1897 v Scotland (Racecourse Ground) for Preston North End; 29 Mar 1897 v England (Bramall Lane) for Preston North End; 19 Mar 1898 v Scotland (Fir Park) for Preston North End; 28 Mar 1898 v England (Racecourse Ground) for Preston North End; 4 Mar 1899 v Ireland (Grosvenor Park) for Preston North End; 18 Mar 1899 v Scotland (Racecourse Ground) for Preston North End.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "di-jones-1867",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (6): 13 Mar 1893 v England (Victoria Ground) for Bolton Wanderers; 12 Mar 1894 v England (Racecourse Ground) for Bolton Wanderers; 18 Mar 1895 v England (Queen's Club) for Bolton Wanderers; 19 Mar 1898 v Scotland (Fir Park) for Bolton Wanderers; 24 Feb 1900 v Ireland (The Oval (Council Field)) for Manchester City; 26 Mar 1900 v England (Arms Park) for Manchester City.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-roberts-1864",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 13 Mar 1893 v England (Victoria Ground) for Crewe Alexandra.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "sam-johnston-1866",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89. Birth not found: 1866 belongs to the Distillery player of the same name, so treat it as unknown.",
+    "new": "Linfield Athletic in 1888-89. Birth not found: 1866 belongs to the Distillery player of the same name, so treat it as unknown. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (3): 25 Mar 1893 v Scotland (Celtic Park) for Linfield; 8 Apr 1893 v Wales (Solitude) for Linfield; 3 Mar 1894 v England (Solitude).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "johnny-holt-1865",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (5): 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Everton; 3 Mar 1894 v Ireland (Solitude) for Everton; 7 Apr 1894 v Scotland (Celtic Park) for Everton; 6 Apr 1895 v Scotland (Goodison Park) for Everton; 17 Mar 1900 v Ireland (Lansdowne Road) for Reading.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "edgar-chadwick-1869",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (4): 1 Apr 1893 v Scotland (Richmond Athletic Ground) for Everton; 7 Apr 1894 v Scotland (Celtic Park) for Everton; 7 Mar 1896 v Ireland (Solitude) for Everton; 3 Apr 1897 v Scotland (Crystal Palace) for Everton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "george-owen-1865",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 8 Apr 1893 v Ireland (Solitude) for Chirk.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "billy-lewis-1864",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (12): 24 Feb 1894 v Ireland (St Helen's Rugby Ground) for Chester; 12 Mar 1894 v England (Racecourse Ground) for Chester; 24 Mar 1894 v Scotland (Rugby Park) for Chester; 16 Mar 1895 v Ireland (Solitude) for Chester; 18 Mar 1895 v England (Queen's Club) for Chester; 23 Mar 1895 v Scotland (Racecourse Ground) for Chester; 29 Feb 1896 v Ireland (Racecourse Ground) for Chester; 16 Mar 1896 v England (Arms Park) for Chester; 21 Mar 1896 v Scotland (Carolina Port) for Chester; 20 Mar 1897 v Scotland (Racecourse Ground) for Manchester City; 29 Mar 1897 v England (Bramall Lane) for Manchester City; 19 Feb 1898 v Ireland (The Oval (Council Field)) for Chester.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "robert-milne-1870",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (12): 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Linfield; 9 Mar 1895 v England (County Cricket Ground); 7 Mar 1896 v England (Solitude); 28 Mar 1896 v Scotland (Solitude) for Linfield; 20 Feb 1897 v England (Trent Bridge); 27 Mar 1897 v Scotland (Ibrox Park) for Linfield; 19 Feb 1898 v Wales (The Oval (Council Field)) for Linfield; 5 Mar 1898 v England (Solitude); 26 Mar 1898 v Scotland (Solitude) for Linfield; 18 Feb 1899 v England (Roker Park); 4 Mar 1899 v Wales (Grosvenor Park).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "william-dalton-1864",
+    "field": "notes",
+    "old": "Born 1870-03-16 (the id keeps the old 1864). Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Born 1870-03-16 (the id keeps the old 1864). Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (2): 3 Mar 1894 v England (Solitude); 31 Mar 1894 v Scotland (Solitude) for Belfast YMCA.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-howarth-1865",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Everton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "jack-devey-1866",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in 1889-90 (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in 1889-90 (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Aston Villa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "dennis-hodgetts-1863",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 3 Mar 1894 v Ireland (Solitude) for Aston Villa.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charles-wreford-brown-1866",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (3): 12 Mar 1894 v Wales (Racecourse Ground) for Old Carthusians; 18 Mar 1895 v Wales (Queen's Club) for Old Carthusians; 2 Apr 1898 v Scotland (Celtic Park) for Old Carthusians.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "sam-gillam-1865",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/bolton-wanderers.md): nationality: Welsh per the 1888-89 season article.",
+    "new": "H-01b (docs/data/history/clubs/bolton-wanderers.md): nationality: Welsh per the 1888-89 season article. | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 24 Mar 1894 v Scotland (Rugby Park) for Clapton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "ernest-needham-1873",
+    "field": "notes",
+    "old": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9).",
+    "new": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (12): 7 Apr 1894 v Scotland (Celtic Park) for Sheffield United; 6 Apr 1895 v Scotland (Goodison Park) for Sheffield United; 20 Feb 1897 v Ireland (Trent Bridge) for Sheffield United; 29 Mar 1897 v Wales (Bramall Lane) for Sheffield United; 3 Apr 1897 v Scotland (Crystal Palace) for Sheffield United; 28 Mar 1898 v Wales (Racecourse Ground) for Sheffield United; 2 Apr 1898 v Scotland (Celtic Park) for Sheffield United; 18 Feb 1899 v Ireland (Roker Park) for Sheffield United; 20 Mar 1899 v Wales (Ashton Gate) for Sheffield United; 8 Apr 1899 v Scotland (Villa Park) for Sheffield United; 17 Mar 1900 v Ireland (Lansdowne Road) for Sheffield United; 7 Apr 1900 v Scotland (Celtic Park) for Sheffield United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "maurice-stanbrough-1870",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 18 Mar 1895 v Wales (Queen's Club) for Old Carthusians.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "caesar-jenkyns-1866",
+    "field": "notes",
+    "old": "At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "At Small Heath across 1888-89 (docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (5): 18 Mar 1895 v England (Queen's Club) for Small Heath; 21 Mar 1896 v Scotland (Carolina Port) for Small Heath; 6 Mar 1897 v Ireland (Solitude) for Small Heath; 19 Mar 1898 v Scotland (Fir Park) for Walsall; 28 Mar 1898 v England (Racecourse Ground) for Walsall.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "bob-mcfarlane-1866",
+    "field": "notes",
+    "old": "Bootle 1888-90. Born c.1866.",
+    "new": "Bootle 1888-90. Born c.1866. | R-61: Scotland caps in the Home Championship 1892-93 to 1899-1900 (1): 21 Mar 1896 v Wales (Carolina Port) for Greenock Morton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "harry-wood-1868",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 4 Apr 1896 v Scotland (Celtic Park) for Wolves.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1895%E2%80%9396_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "alf-milward-1865",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/everton.md): born 12 Sep 1870, Great Marlow. The id keeps the old year (D11).",
+    "new": "H-01b (docs/data/history/clubs/everton.md): born 12 Sep 1870, Great Marlow. The id keeps the old year (D11). | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (2): 29 Mar 1897 v Wales (Bramall Lane) for Everton; 3 Apr 1897 v Scotland (Crystal Palace) for Everton.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "richard-jones-1867",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (3): 19 Mar 1898 v Scotland (Fir Park) for Leicester Fosse; 3 Feb 1900 v Scotland (Pittodrie) for Bangor; 24 Feb 1900 v Ireland (The Oval (Council Field)) for Bangor.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1897%E2%80%9398_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "archie-goodall-1865",
+    "field": "notes",
+    "old": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888.",
+    "new": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888. | R-61: Ireland caps in the Home Championship 1892-93 to 1899-1900 (4): 4 Mar 1899 v Wales (Grosvenor Park); 25 Mar 1899 v Scotland (Celtic Park) for Derby County; 24 Feb 1900 v Wales (The Oval (Council Field)); 17 Mar 1900 v England (Lansdowne Road).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "billy-jackson-1866",
+    "field": "notes",
+    "old": "Not found as a Bootle player in any online source; kept until an offline source decides.",
+    "new": "Not found as a Bootle player in any online source; kept until an offline source decides. | R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (1): 4 Mar 1899 v Ireland (Grosvenor Park) for St Helens Recreation.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "r-morris-1865",
+    "field": "notes",
+    "old": null,
+    "new": "R-61: Wales caps in the Home Championship 1892-93 to 1899-1900 (2): 24 Feb 1900 v Ireland (The Oval (Council Field)) for Chirk; 26 Mar 1900 v England (Arms Park) for Chirk.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "charles-sagar-1867",
+    "field": "notes",
+    "old": "Not found as a Crewe player in any online source; kept until an offline source decides.",
+    "new": "Not found as a Crewe player in any online source; kept until an offline source decides. | R-61: England caps in the Home Championship 1892-93 to 1899-1900 (1): 17 Mar 1900 v Ireland (Lansdowne Road) for Bury.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1899%E2%80%931900_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "archie-goodall-1865",
+    "field": "notes",
+    "old": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888.",
+    "new": "Real mid-season transfer: Preston to 30 Sep 1888, Aston Villa from 1 Oct 1888. | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (4): 9 Mar 1901 v England (The Dell, Southampton); 1 Mar 1902 v Scotland (Grosvenor Park, Belfast) for Derby County; 14 Feb 1903 v England (Molineux, Wolverhampton); 12 Mar 1904 v England (Solitude, Belfast).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "ernest-needham-1873",
+    "field": "notes",
+    "old": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9).",
+    "new": "R-03 pool man (recruitment/pools.json): a real person outside every 1888-89 squad; only his identity comes from the data, his ability is generated (D28 Q2). Born at Newbold, Chesterfield; Staveley before Sheffield United in 1891. Under 17 until January 1890, so he enters the pools only from 1889-90 (D28 Q9). | R-67: England caps in the Home Championship 1900-01 to 1905-06 (4): 9 Mar 1901 v Ireland (The Dell, Southampton) for Sheffield United; 18 Mar 1901 v Wales (St James' Park, Newcastle) for Sheffield United; 30 Mar 1901 v Scotland (The Crystal Palace, London) for Sheffield United; 3 Mar 1902 v Wales (Racecourse Ground, Wrexham) for Sheffield United.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "robert-milne-1870",
+    "field": "notes",
+    "old": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md).",
+    "new": "Not found in 1888-89; sourced to the club in a nearby season (producer short-squad rule, docs/data/REVIEW_1888-89_FINDINGS.md). | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (10): 22 Feb 1902 v Wales (Cardiff Arms Park, Cardiff) for Linfield; 1 Mar 1902 v Scotland (Grosvenor Park, Belfast) for Linfield; 22 Mar 1902 v England (Balmoral Showgrounds, Belfast); 14 Feb 1903 v England (Molineux, Wolverhampton); 21 Mar 1903 v Scotland (Celtic Park, Glasgow) for Linfield; 12 Mar 1904 v England (Solitude, Belfast); 26 Mar 1904 v Scotland (Dalymount Park, Dublin) for Linfield; 17 Feb 1906 v England (Solitude, Belfast); 17 Mar 1906 v Scotland (Dalymount Park, Dublin) for Linfield; 2 Apr 1906 v Wales (Racecourse Ground, Wrexham) for Linfield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1903%E2%80%9304_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_British_Home_Championship"
+    ]
+  },
+  {
+    "kind": "person",
+    "id": "samuel-torrans-1869",
+    "field": "notes",
+    "old": "Linfield Athletic in 1888-89.",
+    "new": "Linfield Athletic in 1888-89. | R-67: Ireland caps in the Home Championship 1900-01 to 1905-06 (1): 23 Feb 1901 v Scotland (Celtic Park, Glasgow) for Linfield.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_British_Home_Championship"
+    ]
+  },
+  {
+    "record": "core grounds anfield",
+    "field": "notes",
+    "current": null,
+    "proposed": "append",
+    "detail": "R-80: 1895 stand for 3,000 on the site of the present Main Stand (page credits Leitch); 1903 Anfield Road end stand (timber and corrugated iron); after the 1906 title a stand along Walton Breck Road named the Spion Kop and one along Kemlyn Road. Liverpool first match 1 September 1892, first League match 9 September 1893 (4-0 v Lincoln, 5,000). Coordinates 53.4308, -2.9608. The page gives no pre-1914 record and no 1906-14 capacity.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield"
+    ]
+  },
+  {
+    "record": "core grounds ewood-park",
+    "field": "ownedByClub",
+    "current": false,
+    "proposed": true,
+    "detail": "Rovers bought the freehold in 1893 for 2,500 pounds (the core description says so; the flag still says rented). Economy-affecting: with ownership the 60-pound rent proposed in R-07 would end from 1893.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "record": "core grounds ewood-park",
+    "field": "notes",
+    "current": null,
+    "proposed": "append",
+    "detail": "R-80: Darwen End roofed 1903 (1,680 pounds, held 12,000); Nuttall Street main stand designed by Leitch (24,000 pounds), first used New Year's Day 1907, upper tier 4,112 seats with a paddock for 9,320 (construction began 1906); double-tier Riverside Stand 1913. The page says capacity reached 70,886 with 7,000 seats after 1913, not believed (unreconciled with its other figures). No dated pre-1914 record. Coordinates 53.7286, -2.4892.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "record": "core grounds bramall-lane",
+    "field": "notes",
+    "current": null,
+    "proposed": "append",
+    "detail": "R-80: John Street stand for 6,000 (seated and standing) 1896; Shoreham Street stand 1897; cricket pavilion 1900; cycle track removed 1901; Bramall Lane End roofed 1911. Hosted England 1-2 Scotland 4 April 1903 and the 1912 FA Cup final replay (Barnsley 1-0 West Bromwich Albion). The page gives no 1895-1914 landlord, rent, capacity or record (Duke of Norfolk lease and 70-pound rent are 1855). Coordinates 53.3703, -1.4708.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ]
+  },
+  {
+    "record": "core grounds deepdale",
+    "field": "notes",
+    "current": null,
+    "proposed": "append",
+    "detail": "R-80: the page gives no Preston purchase or rent; the land was leased on 21 January 1875 by the town's North End sports club; West Paddock built in the 1890s; crowds regularly over 10,000 by 1900; the Spion Kop (1921) and Town End (1928) are later. No pre-1914 capacity or record found. Coordinates 53.7722, -2.6881.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ]
+  },
+  {
+    "record": "core grounds meadow-lane-1886",
+    "field": "notes",
+    "current": null,
+    "proposed": "append",
+    "detail": "R-80: Notts County moved to Meadow Lane on 3 September 1910 (see staged meadow-lane-1910: land near the cattle market leased from the city council); the page still does not say whether it is the same field Notts Rangers used in 1886.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ]
+  },
+  {
+    "record": "core clubs everton",
+    "field": "ground link",
+    "current": "Goodison Park from 1892 (staged goodison-park)",
+    "proposed": "record",
+    "detail": "Everton played at Goodison Park (goodison-park) from the 1892-93 season and bought it after 22 March 1895. Anfield is the right ground for 1888-92 only.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ]
+  },
+  {
+    "record": "core clubs aston-villa",
+    "field": "ground link",
+    "current": "Wellington Road to 1897",
+    "proposed": "Villa Park (villa-park) from 1897-98",
+    "detail": "Villa Park opened 17 April 1897; rent 300 pounds a year to Flower & Sons until the 1911 freehold purchase (8,250 pounds).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Villa_Park"
+    ]
+  },
+  {
+    "record": "core clubs west-bromwich-albion",
+    "field": "ground link",
+    "current": "Stoney Lane to 1900",
+    "proposed": "The Hawthorns (the-hawthorns) from 1900-01",
+    "detail": "Opened 3 September 1900; leased from Sandwell Park Colliery 14 May 1900, freehold June 1913.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ]
+  },
+  {
+    "record": "core clubs small-heath",
+    "field": "ground link",
+    "current": "Muntz Street",
+    "proposed": "St Andrew's (st-andrews-birmingham) from 1906-07",
+    "detail": "Opened 26 December 1906, 21-year lease. Squads of 1897-98 to 1902-03 stay at muntz-street.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_Andrew%27s_(stadium)"
+    ]
+  },
+  {
+    "record": "core clubs sheffield-wednesday",
+    "field": "ground link",
+    "current": "Olive Grove",
+    "proposed": "Owlerton (owlerton-hillsborough) from 1899-1900",
+    "detail": "Opened 2 September 1899 (5-1 v Chesterfield), bought for 5,000 pounds.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ]
+  },
+  {
+    "record": "core clubs bolton-wanderers",
+    "field": "ground link",
+    "current": "Pikes Lane",
+    "proposed": "Burnden Park (burnden-park) from 1895-96",
+    "detail": "Completed August/September 1895; leased at 130 pounds a year.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ]
+  },
+  {
+    "record": "core clubs nottingham-forest",
+    "field": "ground link",
+    "current": "Town Ground",
+    "proposed": "City Ground (city-ground-nottingham) from 1898-99",
+    "detail": "Opened 3 September 1898 v Blackburn (15,000), 21-year lease from the city council.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ]
+  },
+  {
+    "record": "core clubs notts-county",
+    "field": "ground link",
+    "current": "Trent Bridge",
+    "proposed": "Meadow Lane (meadow-lane-1910) from 1910-11",
+    "detail": "Moved 3 September 1910 after the cricket trustees declined to renew the lease in 1908.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Meadow_Lane"
+    ]
+  },
+  {
+    "record": "core clubs derby-county",
+    "field": "ground link",
+    "current": "Racecourse Ground",
+    "proposed": "Baseball Ground (baseball-ground-derby) from 1895-96",
+    "detail": "Permanent home from 1895 (already staged).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ]
+  },
+  {
+    "record": "core clubs wolverhampton-wanderers",
+    "field": "ground link",
+    "current": "Molineux",
+    "proposed": "Molineux (molineux) 1889-1914 rented from the Northampton Brewery",
+    "detail": "Freehold bought 1923.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ]
+  },
+  {
+    "record": "core clubs preston-north-end",
+    "field": "ground link",
+    "current": "Deepdale",
+    "proposed": "Deepdale throughout 1895-1914",
+    "detail": "No change on the page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ]
+  },
+  {
+    "record": "core clubs blackburn-rovers",
+    "field": "ground link",
+    "current": "Ewood Park",
+    "proposed": "Ewood Park throughout, freehold since 1893",
+    "detail": "See the ewood-park rows.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "record": "staging clubs distillery, glentoran, cliftonville, belfast-celtic, glenavon, linfield (core), ards, coleraine, portadown, crusaders, larne, ballymena",
+    "field": "country (from 1921)",
+    "proposed": "Keep country `ireland` for the Irish League years 1890-1921 (all staged events use it). From the partition of May 1921 these Belfast clubs play in Northern Ireland; the game has no `northern-ireland` country yet (core countries.json has only `ireland`), so no change is applied now. Add the country and move the post-1921 events when 1.x needs it. One club = one id: never a second Linfield/Glentoran/Distillery/Cliftonville/Belfast Celtic record.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Irish_League"
+    ]
+  },
+  {
+    "record": "core text/en/history.json and text/es/history.json club `linfield` (core club, cannot be folded)",
+    "field": "history",
+    "proposed": {
+      "en": {
+        "hook": "The Blues of Windsor Park, formed by mill workers in 1886.",
+        "history": [
+          "Linfield Athletic Club was founded in March 1886 by workers at the Ulster Spinning Company's Linfield Mill in Sandy Row, south Belfast, and played first at the Meadow behind the mill, then Ulsterville Avenue from 1889 and Myrtlefield, Balmoral, from 1897.",
+          "They were founder members of the Irish League in 1890 and won its first title in 1890-91. Windsor Park, bought as land on 1 October 1904, opened with a friendly on 29 August 1905. Linfield took seven trophies in 1921-22 and a treble in 1922-23, and won six titles in a row from 1981-82 to 1986-87.",
+          "In 1948 Boxing Day violence against Belfast Celtic at Windsor Park led Celtic to leave the league the next year. Linfield entered the European Cup in 1959 and reached the quarter-finals in 1966-67, and in 2001-02 won the Irish Cup and League Cup double."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Linfield_F.C.",
+          "https://en.wikipedia.org/wiki/Irish_Cup"
+        ]
+      },
+      "es": {
+        "hook": "Los Blues de Windsor Park, fundados por obreros de una hilandería en 1886.",
+        "history": [
+          "El Linfield Athletic Club se fundó en marzo de 1886 por obreros de la hilandería Linfield Mill de la Ulster Spinning Company, en Sandy Row, al sur de Belfast. Jugó primero en el Meadow, detrás de la fábrica, desde 1889 en Ulsterville Avenue y desde 1897 en Myrtlefield, Balmoral.",
+          "Fue miembro fundador de la Irish League en 1890 y ganó su primer título en 1890-91. Windsor Park, cuyo terreno se compró el 1 de octubre de 1904, se inauguró con un amistoso el 29 de agosto de 1905. El Linfield ganó siete trofeos en 1921-22, el triplete en 1922-23 y seis ligas seguidas de 1981-82 a 1986-87.",
+          "En 1948 la violencia del Boxing Day contra el Belfast Celtic en Windsor Park llevó al Celtic a dejar la liga al año siguiente. El Linfield debutó en la Copa de Europa en 1959, llegó a cuartos de final en 1966-67 y en 2001-02 ganó la Copa de Irlanda y la Copa de la Liga."
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/Linfield_F.C.",
+          "https://en.wikipedia.org/wiki/Irish_Cup"
+        ]
+      }
+    },
+    "sources": [
+      "https://en.wikipedia.org/wiki/Linfield_F.C.",
+      "https://en.wikipedia.org/wiki/Irish_Cup"
+    ]
+  },
+  {
+    "record": "core clubs small-heath",
+    "field": "nameHistory",
+    "current": null,
+    "proposed": [
+      {
+        "name": "Small Heath Alliance",
+        "from": 1875,
+        "to": 1888,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Small Heath",
+        "from": 1888,
+        "to": 1905,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Birmingham",
+        "from": 1905,
+        "to": 1943,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      },
+      {
+        "name": "Birmingham City",
+        "from": 1943,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+        ]
+      }
+    ],
+    "detail": "R-359: names and years as printed on the Birmingham City page (renamed Small Heath in 1888; Small Heath to Birmingham in 1905; Birmingham City adopted in 1943).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_City_F.C."
+    ]
+  },
+  {
+    "record": "core grounds/ewood-park",
+    "field": "annualRent",
+    "current": 250,
+    "proposed": 60,
+    "detail": "Wikipedia Ewood Park: in 1890 Blackburn Rovers moved in 'signing a ten-year lease at an initial annual rent of £60'. Core has 250, and the freehold was bought in 1893 for £2,500 (core description), so ownedByClub false only for 1890-93. Not read: the 1888-89 season page cited by core.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ]
+  },
+  {
+    "record": "core grounds/turf-moor",
+    "field": "annualRent",
+    "current": 200,
+    "proposed": 77,
+    "detail": "Wikipedia Turf Moor: in 1889 the club 'agreed to pay £77 per year' and 'increased their ticket prices from four to six pence' (1889). Core has 200, which core's own victoria-ground note already sets against 'Turf Moor GBP 77 (1889)'. Also on that page: 1885 800-seat wooden grandstand and standing for 5,000 at each end of the pitch.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "record": "core grounds/anfield",
+    "field": "annualRent",
+    "current": 100,
+    "proposed": "150 in 1888-89, 250 in 1889-90 and 1890-91 (Everton's own accounts); 125 still owed at May 1892",
+    "detail": "Everton balance sheets: 'rent £150' (Liverpool Daily Post 7 Jun 1889, year to 31 May 1889), 'rent, £250' (Athletic News 9 Jun 1890), 'rent £250, 0s 0d' (Liverpool Mercury 9 May 1891), 'Due to Mr. John Houlding for rent, £125' (Liverpool Mercury 14 May 1892). Core description says rent rose from 100 (1888) to 240 (1891): the accounts print 150 and 250 as the sums charged for those years. Re-check which year the 100/240 come from before changing.",
+    "sources": [
+      "https://bluecorrespondent.co.uk/1888-89/june1889.html",
+      "https://bluecorrespondent.co.uk/1889-90/june1890.html",
+      "https://bluecorrespondent.co.uk/1890-91/may1891.html",
+      "https://bluecorrespondent.co.uk/1891-92/may1892.html"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "cape-hill",
+    "field": "opened",
+    "old": 1875,
+    "new": 1886,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ],
+    "notes": "Wikipedia: Grounds list '1886-92: Cape Hill Brewery, Smethwick'; 'The Cape Hill ground was ready for 1886-87'. Core 1875 is the club's first-ground era (Fentham Road from end of 1877, Bellefield 1885-86), not Cape Hill."
+  },
+  {
+    "kind": "ground",
+    "id": "cape-hill",
+    "field": "capacity",
+    "old": 5000,
+    "new": 12000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ],
+    "notes": "Wikipedia infobox 'c. 12,000' (no date for the figure); the page notes 'a lack of suitable stands'. Record 12,000 v Notts County FA Cup 1st round 18 January 1889, venue not named on the page."
+  },
+  {
+    "kind": "ground",
+    "id": "cape-hill",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Birmingham St George's): Cape Hill Brewery ground, Smethwick, 1886-92, 'considered one of the finest pitches in the country' but lacking suitable stands; the brewery 'allowed free use of the ground' after the club left the Alliance (so no rent is printed). Earlier grounds: Fentham Road, Aston ('the Basin', moved there end of 1877, to 1885), Bellefield, Winson Green 1885-86. Alliance crowds: Small Heath derby 5,000; Senior Cup February 1890 8,500 or over 10,000; 1890-91 peaks about 2,000. The page names no separate Alliance ground: Cape Hill is implied.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "dudley-road",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Dudley Road): ground in use from 1881; last match 2 March 1889, the FA Cup tie v The Wednesday, which also set the record 10,000; early facilities 'a lean-to shelter on the southern touchline and a small standing area'; 'Wolves moved to Molineux Stadium for the start of the 1889-90 season'. No capacity, stands or rent printed (the staged annualRent 200 is an estimate). So 1889-90 home games belong to molineux, not dudley-road.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dudley_Road"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "blue-house-field",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Sunderland Albion): 'The club played at the Blue House Field in Hendon'; the ground 'had a track and stands, all of which were sold on the club's liquidation'. Opening year, capacity, record, rent and the years used are not printed (capacity 'Unknown' in the infobox); in 1891-92 the club shared its ground with Sunderland Olympic. The only other venue named is the Ashville Ground for a 1888 friendly.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "anfield",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Anfield): first match 28 September 1884, Everton 5-0 Earlestown; ground 'capable of holding around 20,000'; stands 'for some of the 8,000-plus spectators' (no dates). Wikipedia (Everton F.C.): Houlding bought the land from Orrell in 1885; rent 'rose from 100 to 240 pounds a year by 1888 and kept rising until 1892' (the description here puts 240 in 1891 and the Blue Correspondent accounts show 150/250/250/125 owed 1888-92: three versions, not resolved). The Anfield page lead gives Everton's tenancy as 1884 to 1891 and its infobox 1884-1892 (Goodison opened 24 August 1892). Liverpool's first match at Anfield 1 September 1892, a friendly v Rotherham Town, 7-1, before 200; Liverpool joined the Second Division for 1893-94. No 1884-92 record crowd printed. The 6,000 pounds price (description) is not on either page read.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Anfield",
+      "https://en.wikipedia.org/wiki/Everton_F.C.",
+      "https://en.wikipedia.org/wiki/Liverpool_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "hawthorne-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880.",
+    "new": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880. | R-451: Wikipedia (Hawthorne Road): football from 1884 when Bootle moved there (tenant 1884-1893); a seated stand behind the west goal and a covered stand on the south touchline, both opened 1889; record 20,000 on 26 December 1889 (friendly v Everton), so the core capacity 5,000 sits far below a printed crowd; first League match 10 September 1892 (2-0 v Sheffield United), last 15 April 1893 (4-1 v Lincoln City); housing was later built over the football part when Wadham Road was extended. Rent not printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hawthorne_Road"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "wellington-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd).",
+    "new": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd). | R-451: Wikipedia (Wellington Road, Perry Barr): opened 1876; land first sub-let at 5 pounds a year, the Bridge Trust landlords would not grant a long enough lease as the rent rose (no later figure printed, so the staged 200 is an estimate); grandstand on the eastern touchline, pavilions on the western touchline and behind the south goal (no dates); last League match 22 March 1897 (6-2 v Bolton); record 26,849 v Preston 7 January 1888. No capacity printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Muntz Street): opened 11 September 1877; first rented field 5 pounds a year; the club bought the lease in 1895 for 275 pounds; a grandstand bought from Villa's Wellington Road for 90 pounds in 1897 and re-erected as terrace cover; early standing for roughly 10,000, infobox ~30,000 (a later figure); record 28,000 official (up to 35,000) v Aston Villa February 1905; last match 22 December 1906. Wooden stand and Coventry Road covered stand undated. Before 1877: Arthur Street waste ground, a Ladypool Road field in 1876 (about 3,000).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Muntz_Street"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "trent-bridge",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: conflict on the Trent Bridge page: text 'moved there permanently in 1883 when Nottingham Forest left' against infobox tenancy '(1873-1877, 1894-1910)'. Wikipedia (Notts County): Meadows to October 1877, Beeston 1877, a split between Meadows, Trent Bridge and Beeston 1878-80, the Castle Ground 1880-83, Trent Bridge from 1883 'taking over the tenancy from Forest'; only a small stand at the Radcliffe Road end and the pavilion in the early years (undated). The 17,500 figure on the page is the cricket capacity.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge",
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "turf-moor",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Turf Moor): about 12,000 attended the March 1884 match v Padiham (early crowds averaged about 2,000); the 1885 wooden grandstand held 800 on the south side with terraces for 5,000 behind each goal (core capacity 12,000 is not printed as a capacity); Burnley bought the stand of the disbanded Burnley Union Star in 1891 and moved it to the north side; the 77 pounds a year rent dates from the 1889 split from the cricket club. Freehold bought 1922 (4,500 pounds).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "olive-grove",
+    "field": "notes",
+    "old": null,
+    "new": "R-451: Wikipedia (Olive Grove): the 20,000 crowd for the FA Cup tie v West Bromwich Albion on 14 February 1891 'probably a record' for the ground, against the core capacity 10,000; record receipts 889 pounds 6s 9d for the 1896 Cup tie v Everton; no stands dated; land leased from the Duke of Norfolk (rent not printed); lease not renewed because of railway expansion.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olive_Grove"
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "bramall-lane",
+    "field": "notes",
+    "old": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game.",
+    "new": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue in 1888-89, no club's home that season. Capacity = the 1889 semi-final crowd (22,688), rounded; not a measured capacity. No value, land value or rent: no club rents it in the game. | R-451: Wikipedia (Bramall Lane): opened 30 April 1855 as a cricket ground; Michael Ellison leased the site from the Duke of Norfolk at 70 pounds a year (the club's own rent is not printed: the game keeps no club rent for it); 'effectively The Wednesday's permanent home between 1880' and the move to Olive Grove in 1887; after the FA Cup semi-final (22,688, dated 22 March 1889 on the Bramall Lane page) 'it was decided to create a home football team', while the Sheffield United page gives its formation as 22 March 1889 at the Adelphi Hotel (the same day: the two pages are not reconciled); stands dated only from 1896-97 (John Street, Shoreham Street). Sheffield United's first match there is not printed on either page.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane",
+      "https://en.wikipedia.org/wiki/Sheffield_United_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "chuckery-ground",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year).",
+    "new": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year). | R-451: conflict on the opening year: Wikipedia (Walsall F.C.) says 'first ever home ground ... from 1875 until 1893' (core opened 1881 from the club history file, an earlier row says the club's foundation 1888); 7,000 attended a friendly v West Bromwich Albion in 1888; 'some 12 football pitches and four good-sized cricket squares' near the Arboretum; the club left in 1893 after complaints from residents for West Bromwich Road (capacity just over 4,500, 1893-96) and Fellows Park from 1896 (history section says 1895). No stands or rent printed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ]
+  },
+  {
+    "kind": "ground",
+    "id": "olive-grove",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: stevesfootballstats.uk lists the matches at Olive Grove 1889-93. Highest crowd listed 20,000 (The Wednesday 3-2 Sunderland, League, 29 Oct 1892), then 18,000 v Preston (14 Jan 1893), 17,000 v Bolton FA Cup replay (23 Jan 1892), 16,871 v West Bromwich Albion FA Cup quarter-final (14 Feb 1891) and 15,000 v West Bromwich (2 Jan 1893); Football Alliance v English League 20 Apr 1891 7,000; Test Match replay Newton Heath 5-2 Small Heath 27 Apr 1893, 6,000. The page prints 16,871 for 14 Feb 1891, against the 20,000 recorded for that date in the R-451 row (Wikipedia). Core capacity 10,000 is below crowds the page lists in 1892-93. Opening and rent not printed.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/olive_grove_sheffield.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "muntz-street",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: stevesfootballstats.uk lists 28 matches at Muntz Street 1889-93: highest crowd listed 5,000 (Small Heath 3-4 Liverpool, League, 14 Oct 1893); 3,000 for the FA Cup tie v Royal Arsenal (16 Jan 1892); 1892-93 Division Two gates 2,000 to 4,000 (4,000 v Burton Swifts 12 Nov 1892); no crowd listed for the 1889-91 FA Cup ties. No capacity, opening or rent printed; core capacity 10,000 not contradicted.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/muntz_street_birmingham.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "hawthorne-road",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880.",
+    "new": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880. | R-454: stevesfootballstats.uk lists 19 matches at Hawthorne Road 1889-93 (FA Cup ties 1889-90 incl. quarter-final v Blackburn 15 Feb 1890, 0-7, no crowd listed; 1892-93 Division Two). Highest crowd listed 3,000 (four matches: v Sheffield United 10 Sep 1892, v Burslem Port Vale 17 Sep 1892, v Liverpool Caledonians 29 Oct 1892, v Burton Swifts 25 Feb 1893); other 1892-93 gates 800 to 2,500. No capacity or rent printed; the 20,000 friendly of 26 Dec 1889 (R-451, Wikipedia) is not on this page.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/hawthorne_road_bootle.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "alexandra-recreation-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: oldvelodromes.co.uk (Alexandra Recreation Ground): built 1877 by Charles Welsh at his Royal Hotel near the railway station (first the Royal Hotel Recreation Ground); four acres with an oval track and a \"100ft grandstand\"; first Amateur Athletic Festival 23 Jun 1877; cinder cycle track opened 4 Jul 1885 before about 10,000; the 1889 annual festival drew 6,000; Crewe Alexandra left in 1896, athletics and cycling moved to Earle Street in 1898. Crewe Cricket Club \"negotiated terms\" (no rent printed). stevesfootballstats.uk (89 matches 1888-96): FA Cup semi-final Wolves 1-1 Blackburn 16 Mar 1889 and replay 23 Mar 1889 (Blackburn v Wolves 1-3), no crowds listed; highest football crowd listed 8,000 (Crewe 3-0 Newcastle United, League, 25 Jan 1896); 1892-93 Division Two gates 1,000 to 4,000. Opening 1877 agrees with core; no football capacity printed.",
+    "sources": [
+      "https://oldvelodromes.co.uk/HTML%20tracks/138.html",
+      "https://www.stevesfootballstats.uk/alexandra_recreation_ground_crewe.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "abbey-park",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90.",
+    "new": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90. | R-454: stevesfootballstats.uk lists 26 matches at Abbey Park 1891-93 (none 1889-90): FA Cup ties from 3 Oct 1891 with no crowd listed except 5,000 v Stockton (21 Jan 1893); 1892-93 Division Two gates 500 to 4,000 (4,000 v Sheffield United 31 Mar 1893); 5,000 v Burton Swifts 16 Sep 1893. Highest listed 5,000, below core capacity 10,000 (the 10,000 record of 26 Dec 1896 is Wikipedia's). No rent printed.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/abbey_park_grimsby.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "recreation-ground",
+    "field": "notes",
+    "old": null,
+    "new": "R-454: Long Eaton Recreation Ground: thecityground.com lists one recorded visit, Forest's Football Alliance match there on 23 Nov 1889 (Long Eaton Rangers 5-3 Nottingham Forest; attendance 0 = not recorded). The Wikipedia Long Eaton Rangers article says the club played there \"from its opening in 1885\" and prints no capacity, stands, rent or record; no stevesfootballstats page for it exists at the URL tried. Core opened 1881 and capacity 2,000 are unsupported by these pages.",
+    "sources": [
+      "https://thecityground.com/ground.php?ground_parent=Recreation+Ground+%28Long+Eaton%29",
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ],
+    "applied": false
+  },
+  {
+    "kind": "ground",
+    "id": "chuckery-ground",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year).",
+    "new": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year). | R-454: stevesfootballstats.uk (the_chuckery_walsall.html): the 1893 League matches listed carry crowds 750 to 3,000 (highest 3,000 v Burton Swifts, 4 Mar 1893). Highest listed crowd only; no capacity printed. The 7,000 friendly v West Bromwich Albion in 1888 (R-451, Wikipedia) is not on that page.",
+    "sources": [
+      "https://www.stevesfootballstats.uk/the_chuckery_walsall.html"
+    ],
+    "applied": false
+  },
+  {
+    "kind": "club",
+    "id": "accrington",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-89 to 1891-92 (R-456): red jerseys (red since 1880), knickers serge blue 1888 to 1892 (Wikipedia: 'changing the knickers to serge blue from 1888 to 1892'); 1892-93 not stated",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "aston-villa",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-93 (R-456), conflict: club minute 8 Nov 1886 ordered chocolate and sky blue shirts ('the chocolate colour later became claret', undated); a footnote says Villa are believed to have adopted claret and blue in 1888. Black jerseys with Lion Rampant 1880 to c.1886",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aston_Villa_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "burnley",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): 1890-91 all-blue shirt adopted before the season, changed to all-white mid-season; white shirts with a blue sash (crest) from Dec 1887; royal arms worn regularly until 1894-95. 1888-89, 1889-90 and 1891-93 shirt colour not stated (first eight years 1882-90 'various permutations of blue and white')",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnley_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "everton",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1892-93 (R-456): salmon pink and dark blue striped shirts with dark blue shorts when the club moved to Goodison Park in 1892; 1888-92 not stated on the page",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Everton_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "notts-county",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): chocolate-and-blue halved shirts 1880 to 1890 (1888-89, 1889-90); black-and-white striped shirts first worn 1890, black and white adopted 1890 (1890-91 to 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "stoke",
+    "field": "notes",
+    "old": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed.",
+    "new": "H-01b (docs/data/history/clubs/stoke.md): founded 1863 is the club's own (official) year; 1868 is the first documented match and was the value here before. Both are defensible: disputed. | Colours (R-456): red and white stripes settled 1883 (1888-89 to 1890-91 by implication); from 1891 the League allowed one club one strip style, so 1891 to 1908 Stoke used a variety of kits, plain maroon the most common (1891-92, 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "west-bromwich-albion",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): blue and white stripes from 1885-86 (then a lighter blue), so 1888-89 to 1892-93 by implication; change strip of white jerseys with black shorts worn 'as long ago as the 1890s' (no season printed)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "nottingham-forest",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-93 (R-456): Garibaldi red, official colours since 1865 ('have worn red since the club's foundation in 1865')",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "long-eaton-rangers",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): white shirts with red trimmings from 1887 (1888-89 to 1891-92); trimmings blue by 1893; original halved chocolate and sky blue shirt, white knickers, dark socks",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "grimsby-town",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): chocolate brown and blue quartered shirts from 1884; 1884 to 1910 various colours, most commonly pale blue and chocolate brown, with white shorts and black socks (1888-89 to 1892-93)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grimsby_Town_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "crewe-alexandra",
+    "field": "notes",
+    "old": null,
+    "new": "Colours 1888-89 to 1895-96 (R-456): white shirts and blue shorts from 1886 to 1896",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "sunderland-albion",
+    "field": "notes",
+    "old": null,
+    "new": "Colours (R-456): dark blue and white, originally striped shirts; start of 1889-90 white shirts and dark blue knickers, new striped shirts in September 1889; Alliance matches white shirts, change kit dark blue shirts and black knickers; all blue by 1890-91",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C."
+    ],
+    "notes": "R-456: colours as printed with the page's dates; no field for kit colours in DATA_MODEL (kit shape not agreed), so appended to club notes"
+  },
+  {
+    "kind": "club",
+    "id": "notts-county",
+    "field": "notes",
+    "old": null,
+    "new": "1890-91 (R-460): Notts County became a limited company in 1890 under the legal name 'the Notts. Incorporated Football Club'. After the third-place finish and FA Cup final run of 1890-91 the club made plans to open a billiard room and clubhouse on Nottingham's Thurland Street; attendances then fell and, with higher player salaries after the Cup run, the club was in a poor financial state. After relegation at the end of 1892-93 the chairman and four directors resigned (unnamed) and the club considered playing in the Midland Football League instead of the Second Division (plan not carried out)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Notts_County_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Notts_County_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  },
+  {
+    "kind": "club",
+    "id": "derby-county",
+    "field": "notes",
+    "old": null,
+    "new": "R-460: John Goodall, the League's top scorer of 1888-89, was signed in May 1889 (Wikipedia 'shock capture'); in the 1891 close season Derby absorbed Derby Midland, who had just beaten them 1-0 in the Derbyshire Senior Cup final; in 1891-92 a home game v Sunderland (1-0 win) was played at the Baseball Ground because of a date clash with the County Ground's lessee, the Derby Recreation Company; the 1892-93 FA Cup first-round tie v Sheffield Wednesday was declared void twice (a 2-3 defeat, then a 1-0 win) before Wednesday won 4-2 at the third attempt (no dates printed for the three games)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C._(1884%E2%80%931967)",
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  },
+  {
+    "kind": "club",
+    "id": "preston-north-end",
+    "field": "notes",
+    "old": null,
+    "new": "R-460: in 1893 William Sudell lost his control of the club and it was established as a limited liability company (Wikipedia, section '1893 to 1904'; no month or cause printed in the part read)",
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C."
+    ],
+    "notes": "R-460: dated fact printed on the Wikipedia page; appended to the existing note (old copied by script)"
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "club": "newton-heath",
+    "players": [
+      "peter-schmeichel-1963",
+      "gary-neville-1975",
+      "david-may-1970",
+      "ronny-johnsen-1969",
+      "phil-neville-1977",
+      "roy-keane-1971",
+      "david-beckham-1975",
+      "paul-scholes-1974",
+      "ryan-giggs-1973",
+      "andy-cole-1971",
+      "ole-gunnar-solskjaer-1973",
+      "teddy-sheringham-1966",
+      "jaap-stam-1972",
+      "dwight-yorke-1971",
+      "raimond-van-der-gouw-1963",
+      "jesper-blomqvist-1974",
+      "denis-irwin-1965",
+      "nicky-butt-1975",
+      "wes-brown-1979",
+      "jonathan-greening-1979"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 1998-99 as printed on https://en.wikipedia.org/wiki/1999_FA_Cup_final, https://en.wikipedia.org/wiki/1999_UEFA_Champions_League_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "newcastle-united",
+    "players": [
+      "steve-harper-1975",
+      "laurent-charvet-1973",
+      "nikos-dabizas-1973",
+      "andy-griffin-1979",
+      "dietmar-hamann-1973",
+      "nolberto-solano-1865",
+      "rob-lee-1966",
+      "gary-speed-1969",
+      "didier-domi-1978",
+      "temuri-ketsbaia-1865",
+      "alan-shearer-1970",
+      "duncan-ferguson-1971",
+      "silvio-maric-1975",
+      "stephen-glass-1976",
+      "shay-given-1976",
+      "warren-barton-1969"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 1998-99 as printed on https://en.wikipedia.org/wiki/1999_FA_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "ian-walker-1971",
+      "stephen-carr-1976",
+      "ramon-vega-1971",
+      "sol-campbell-1974",
+      "justin-edinburgh-1969",
+      "steffen-freund-1865",
+      "david-ginola-1967",
+      "allan-nielsen-1971",
+      "darren-anderton-1972",
+      "steffen-iversen-1976",
+      "les-ferdinand-1966",
+      "andy-sinton-1966",
+      "espen-baardsen-1977",
+      "luke-young-1979",
+      "jose-dominguez-1974",
+      "chris-armstrong-1971"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 1998-99 as printed on https://en.wikipedia.org/wiki/1999_Football_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "kasey-keller-1969",
+      "matt-elliott-1968",
+      "steve-walsh-1964",
+      "gerry-taggart-1970",
+      "muzzy-izzet-1974",
+      "robbie-savage-1974",
+      "neil-lennon-1971",
+      "steve-guppy-1969",
+      "tony-cottee-1965",
+      "emile-heskey-1978",
+      "robert-ullathorne-1971",
+      "ian-marshall-1966",
+      "theodoros-zagorakis-1971",
+      "pegguy-arphexad-1973",
+      "pontus-kamark-1969",
+      "stuart-campbell-1977"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 1998-99 as printed on https://en.wikipedia.org/wiki/1999_Football_League_Cup_final. Players listed once even if in several finals."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "ed-de-goey-1966",
+      "albert-ferrer-1970",
+      "marcel-desailly-1968",
+      "frank-leboeuf-1968",
+      "graeme-le-saux-1968",
+      "michael-duberry-1975",
+      "dennis-wise-1966",
+      "roberto-di-matteo-1970",
+      "celestine-babayaro-1978",
+      "gianfranco-zola-1966",
+      "pierluigi-casiraghi-1969",
+      "gus-poyet-1967",
+      "brian-laudrup-1969",
+      "tore-andre-flo-1973",
+      "kevin-hitchcock-1962",
+      "bernard-lambourde-1971",
+      "eddie-newton-1971",
+      "jody-morris-1978"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-242: the XI, substitutes used and named unused substitutes of the final(s) of 1998-99 as printed on https://en.wikipedia.org/wiki/1998_UEFA_Super_Cup. Players listed once even if in several finals."
+  },
+  {
+    "club": "rcd-mallorca",
+    "players": [
+      "carlos-roa-1969",
+      "javier-olaizola-1969",
+      "marcelino-1865",
+      "gustavo-siviero-1969",
+      "miquel-soler-1965",
+      "vicente-engonga-1965",
+      "lauren-1977",
+      "jovan-stankovic-1971",
+      "ariel-ibagaza-1976",
+      "dani-1865",
+      "leonardo-biagini-1977",
+      "veljko-paunovic-1977"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "luca-marchegiani-1966",
+      "giuseppe-pancaro-1971",
+      "alessandro-nesta-1976",
+      "sinisa-mihajlovic-1969",
+      "giuseppe-favalli-1972",
+      "dejan-stankovic-1978",
+      "roberto-mancini-1964",
+      "matias-almeyda-1973",
+      "pavel-nedved-1972",
+      "marcelo-salas-1865",
+      "christian-vieri-1865",
+      "sergio-conceicao-1974",
+      "attilio-lombardo-1966",
+      "fernando-couto-1969"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "parma-calcio-1913",
+    "players": [
+      "gianluigi-buffon-1978",
+      "lilian-thuram-1972",
+      "fabio-cannavaro-1973",
+      "roberto-sensini-1966",
+      "dino-baggio-1971",
+      "alain-boghossian-1970",
+      "diego-fuser-1968",
+      "juan-sebastian-veron-1975",
+      "paolo-vanoli-1972",
+      "hernan-crespo-1975",
+      "enrico-chiesa-1970",
+      "abel-balbo-1966",
+      "stefano-fiore-1975",
+      "faustino-asprilla-1969"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "stephane-porato-1973",
+      "laurent-blanc-1965",
+      "pierre-issa-1975",
+      "cyril-domoraud-1971",
+      "patrick-blondeau-1968",
+      "edson-1865",
+      "frederic-brando-1973",
+      "daniel-bravo-1963",
+      "jocelyn-gourvennec-1972",
+      "robert-pires-1973",
+      "florian-maurice-1974",
+      "titi-camara-1972"
+    ],
+    "notes": "R-244: the XI and used substitutes of the final(s) staged for this season (see the events); only men a page places in the match."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "stefan-klos-1865",
+      "sergio-porrini-1865",
+      "lorenzo-amoruso-1971",
+      "colin-hendry-1965",
+      "tony-vidmar-1970",
+      "neil-mccann-1974",
+      "derek-mcinnes-1971",
+      "giovanni-van-bronckhorst-1975",
+      "jorg-albertz-1971",
+      "rod-wallace-1969",
+      "gabriel-amato-1865",
+      "scott-wilson-1977",
+      "ian-ferguson-1967",
+      "andrei-kanchelskis-1969"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-248: the 1998-99 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1999_Scottish_Cup_final."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "jonathan-gould-1968",
+      "tom-boyd-1965",
+      "stephane-mahe-1968",
+      "alan-stubbs-1971",
+      "enrico-annoni-1865",
+      "morten-wieghorst-1971",
+      "paul-lambert-1969",
+      "johan-mjallby-1971",
+      "regi-blinker-1969",
+      "lubomir-moravcik-1965",
+      "henrik-larsson-1971",
+      "stewart-kerr-1974",
+      "phil-o-donnell-1972",
+      "tommy-johnson-1971"
+    ],
+    "ground": "celtic-park-1892",
+    "notes": "R-248: the 1998-99 Scottish Cup final XI, substitutes used and named unused substitutes as printed on https://en.wikipedia.org/wiki/1999_Scottish_Cup_final."
+  }
+]

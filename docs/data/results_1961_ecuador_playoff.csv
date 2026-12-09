@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,everest-guayaquil,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961;cuadrangularfecha 1; no date printed
+,emelec,patria-guayaquil,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961;cuadrangularfecha 1; no date printed
+,barcelona-sc,emelec,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961;cuadrangularfecha 2; no date printed
+,patria-guayaquil,everest-guayaquil,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961;cuadrangularfecha 2; no date printed
+,barcelona-sc,patria-guayaquil,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961;cuadrangularfecha 3; no date printed
+,emelec,everest-guayaquil,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1961;cuadrangularfecha 3; no date printed

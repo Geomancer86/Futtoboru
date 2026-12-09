@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionKind;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
@@ -71,6 +72,10 @@ public class CompetitionScheduler {
             int awayIndex = rng.nextInt(auxiliarClubsIds.size());
             match.setAwayClubId(auxiliarClubsIds.remove(awayIndex));
             
+            // CONT-08: a continental competition's ties carry its kind, so every screen tells them from a cup tie
+            if (competition.isContinental()) {
+                match.setCompetitionKind(CompetitionKind.CONTINENTAL);
+            }
             competitionMatches.add(match);
         }
 

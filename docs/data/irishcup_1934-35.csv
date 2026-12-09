@@ -1,0 +1,20 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,belfast-celtic,derry-city,3,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+R1,,belfast-celtic-ii,linfield,0,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+R1,,broadway-united,distillery,1,5,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+R1,,cliftonville,ballymena-united-fc,0,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+R1,,glenavon,newry-town,1,0,,,"https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup; page inconsistency kept: Glenavon win this tie but appear in no later round, and Newry Town (the loser) play the quarter-finals"
+R1,,glentoran,ards,3,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+R1,,larne,coleraine,3,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+R1,,portadown,bangor-ni,5,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+QF,,distillery,ballymena-united-fc,2,3,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+QF,,glentoran,linfield,4,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+QF,,larne,newry-town,4,4,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+QF,,portadown,belfast-celtic,0,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+QFr,,newry-town,larne,2,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+QFr2,,larne,newry-town,2,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+SF,,glentoran,ballymena-united-fc,3,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+SF,,larne,belfast-celtic,1,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup
+F,1935-04-06,glentoran,larne,0,0,15000,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup; page: no scorers; referee T. Bentley (Manchester)
+Fr,1935-04-10,glentoran,larne,0,0,8000,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup; page: no scorers; referee T. Bentley (Manchester)
+Fr2,1935-04-30,glentoran,larne,1,0,10545,"Windsor Park, Belfast",https://en.wikipedia.org/wiki/1934%E2%80%9335_Irish_Cup; page: Goodwin 30; referee T. Bentley (Manchester)

@@ -1,0 +1,15 @@
+[
+ {
+  "id": "testland-fa",
+  "name": "Testland Football Association",
+  "shortName": "TFA",
+  "country": "testland",
+  "level": 2,
+  "founded": "1899-01-01T00:00:00",
+  "confidence": "placeholder",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ }
+]

@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1929-30,1,plymouth-argyle,42,30,8,4,98,38,68,champions; promoted,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,2,brentford,42,28,5,9,94,44,61,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,3,queens-park-rangers,42,21,9,12,80,68,51,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,4,norwich-city,42,21,8,13,82,58,50,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,5,brighton-and-hove-albion,42,21,8,13,87,63,50,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,6,coventry-city,42,19,9,14,88,73,47,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,7,fulham,42,18,11,13,87,83,47,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,8,newport-county,42,18,10,14,88,77,46,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,9,crystal-palace,42,17,12,13,81,74,46,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,10,afc-bournemouth,42,15,13,14,72,61,43,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,11,southend-united,42,15,13,14,69,59,43,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,12,clapton-orient,42,14,13,15,55,62,41,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,13,luton-town,42,14,12,16,64,78,40,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,14,swindon-town,42,13,12,17,73,83,38,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,15,watford,42,15,8,19,60,73,38,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,16,exeter-city,42,12,11,19,67,73,35,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,17,walsall,42,13,8,21,71,78,34,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,18,northampton-town,42,12,10,20,74,85,34,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,19,torquay-united,42,10,11,21,64,94,31,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,20,bristol-rovers,42,11,8,23,67,93,30,,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,21,new-brompton,42,11,8,23,51,80,30,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League
+1929-30,22,merthyr-town,42,6,9,27,60,135,21,re-election; failed re-election,SRC:https://en.wikipedia.org/wiki/1929%E2%80%9330_Football_League

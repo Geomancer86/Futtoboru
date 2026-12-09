@@ -1,0 +1,256 @@
+[
+  {
+    "club": "feyenoord",
+    "players": [
+      "eddy-treijtel-1946",
+      "piet-romeijn-1939",
+      "rinus-israel-1942",
+      "theo-laseroms-1940",
+      "theo-van-duivenbode-1943",
+      "franz-hasil-1944",
+      "wim-jansen-1946",
+      "willem-van-hanegem-1944",
+      "henk-wery-1865",
+      "ove-kindvall-1943",
+      "coen-moulijn-1937",
+      "johan-boskamp-1948",
+      "joop-van-daele-1947"
+    ],
+    "notes": "R-184: men printed in the XI of Intercontinental Cup 1970, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1970, second leg (not a full club squad)."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "bob-wilson-1941",
+      "pat-rice-1949",
+      "frank-mclintock-1939",
+      "peter-simpson-1945",
+      "bob-mcnab-1943",
+      "peter-storey-1945",
+      "charlie-george-1950",
+      "george-graham-1944",
+      "george-armstrong-1944",
+      "john-radford-1947",
+      "ray-kennedy-1951",
+      "eddie-kelly-1951"
+    ],
+    "ground": "highbury",
+    "notes": "R-191: the XI of the 1971 FA Cup final (Bertie Mee; Frank McLintock captain) plus substitute Eddie Kelly (on for Peter Storey, 64'). Winners 2-1 a.e.t. v Liverpool, Wembley, 8 May 1971 (Graham 101', George 111'); the page notes the 101' goal is sometimes credited to Kelly. Staged club id royal-arsenal = Arsenal. Event fa-1971-cup-final-arsenal-liverpool."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "ray-clemence-1948",
+      "chris-lawler-1943",
+      "tommy-smith-1945",
+      "larry-lloyd-1948",
+      "alec-lindsay-1948",
+      "ian-callaghan-1942",
+      "brian-hall-1946",
+      "emlyn-hughes-1947",
+      "steve-heighway-1947",
+      "alun-evans-1949",
+      "john-toshack-1949",
+      "peter-thompson-1942"
+    ],
+    "ground": "anfield",
+    "notes": "R-191: the XI of the 1971 FA Cup final (Bill Shankly; Tommy Smith captain) plus substitute Peter Thompson (on for Alun Evans, 68'). Lost 1-2 a.e.t. v Arsenal (Heighway 92'). Event fa-1971-cup-final-arsenal-liverpool."
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "joe-kinnear-1946",
+      "cyril-knowles-1944",
+      "alan-mullery-1941",
+      "peter-collins-1948",
+      "phil-beal-1945",
+      "alan-gilzean-1938",
+      "steve-perryman-1951",
+      "martin-chivers-1945",
+      "martin-peters-1943",
+      "jimmy-neighbour-1950",
+      "jimmy-pearce-1947"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-191: the XI of the 1971 League Cup final (Bill Nicholson; Alan Mullery captain; the page prints the XIs under swapped headings, assigned by manager and captain) plus the named substitute Jimmy Pearce (no minute printed). Winners 2-0 v Aston Villa, Wembley, 27 February 1971 (Chivers 78', 82'). Event press-1971-0227-football-league-cup-final-tottenham-hotspur-aston-villa."
+  },
+  {
+    "club": "aston-villa",
+    "players": [
+      "john-dunn-1944",
+      "keith-bradley-1946",
+      "charlie-aitken-1942",
+      "brian-godfrey-1940",
+      "fred-turnbull-1946",
+      "brian-tiler-1943",
+      "pat-mcmahon-1945",
+      "bruce-rioch-1947",
+      "andy-lochhead-1941",
+      "ian-hamilton-1950",
+      "willie-anderson-1947",
+      "dave-gibson-1938"
+    ],
+    "ground": "villa-park",
+    "notes": "R-191: the XI of the 1971 League Cup final (Vic Crowe; Brian Godfrey captain), a Third Division club, plus the named substitute Dave Gibson (no minute printed). Lost 0-2 v Tottenham Hotspur. Staged/core club id aston-villa. Event press-1971-0227-football-league-cup-final-tottenham-hotspur-aston-villa."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "peter-bonetti-1941",
+      "john-boyle-1946",
+      "ron-harris-1944",
+      "john-hollins-1946",
+      "john-dempsey-1946",
+      "david-webb-1946",
+      "keith-weller-1946",
+      "alan-hudson-1951",
+      "peter-osgood-1947",
+      "charlie-cooke-1942",
+      "peter-houseman-1945",
+      "paddy-mulligan-1945",
+      "tommy-baldwin-1945",
+      "derek-smethurst-1947"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-191: the first-match XI of the 1971 Cup Winners' Cup final, Karaiskakis Stadium, Piraeus, 19 May 1971 (Dave Sexton; Ron Harris captain; 1-1 a.e.t. v Real Madrid, Osgood 56'), with the substitutes of both games (Mulligan on 91', Baldwin on 86'; Derek Smethurst on 73' in the replay). The replay XI differed only by Tommy Baldwin for John Hollins, and Chelsea won 2-1 on 21 May 1971 (Dempsey 33', Osgood 39'). Event press-1971-0521-cup-winners-cup-final-chelsea-real-madrid."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-luis-borja-1865",
+      "jose-luis-1865",
+      "goyo-benito-1946",
+      "ignacio-zoco-1939",
+      "pirri-madrid-fc-1865",
+      "fernando-zunzunegui-1943",
+      "ramon-grosso-1943",
+      "manuel-velazquez-1943",
+      "miguel-perez-1865",
+      "amancio-amaro-1939",
+      "paco-gento-1933",
+      "sebastian-fleitas-1947",
+      "toni-grande-1865",
+      "manuel-bueno-1865-2"
+    ],
+    "notes": "R-191: the first-match XI of the 1971 Cup Winners' Cup final (Miguel Muñoz; Paco Gento captain; 1-1 a.e.t. v Chelsea, Zoco 90') plus the men named in either game (Fleitas, Grande, Manuel Bueno; the replay lost 1-2, Fleitas 75'). The page prints both teams' XIs under swapped headings. Staged club id madrid-fc = Real Madrid (renamed 'Real' only after 1920). Event press-1971-0521-cup-winners-cup-final-chelsea-real-madrid."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "gary-sprake-1945",
+      "paul-reaney-1944",
+      "terry-cooper-1944",
+      "billy-bremner-1942",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "peter-lorimer-1946",
+      "allan-clarke-1946",
+      "mick-jones-1945",
+      "johnny-giles-1940",
+      "paul-madeley-1944",
+      "mick-bates-1947"
+    ],
+    "ground": "elland-road",
+    "notes": "R-191: the XI of both legs of the 1971 Fairs Cup final (Don Revie; Billy Bremner captain), with substitute Mick Bates (on 72' for Mick Jones in Turin, scoring 77'; on 57' for Paul Madeley at Elland Road). Drew 2-2 in Turin (Madeley 48', Bates 77') and 1-1 at Elland Road (Clarke 12'): winners on away goals. The abandoned first game of 26 May (0-0 after 51 minutes, rain) is not counted. Event press-1971-0603-fairs-cup-final-leeds-united-juventus."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "massimo-piloni-1948",
+      "luciano-spinosi-1950",
+      "gianpietro-marchetti-1948",
+      "giuseppe-furino-1946",
+      "francesco-morini-1944",
+      "sandro-salvadore-1939",
+      "franco-causio-1949",
+      "fabio-capello-1946",
+      "pietro-anastasi-1948",
+      "helmut-haller-1939",
+      "roberto-bettega-1950",
+      "roberto-tancredi-1944",
+      "adriano-novellini-1948"
+    ],
+    "notes": "R-191: the first-leg XI of the 1971 Fairs Cup final in Turin (Čestmír Vycpalek; Sandro Salvadore captain) with substitute Adriano Novellini (72'); at Elland Road Roberto Tancredi played in goal in place of Piloni (the page's second-leg headings are swapped). Lost on away goals. Event press-1971-0603-fairs-cup-final-leeds-united-juventus."
+  },
+  {
+    "club": "ajax-amsterdam",
+    "players": [
+      "heinz-stuy-1945",
+      "velibor-vasovic-1939",
+      "wim-suurbier-1945",
+      "barry-hulshoff-1946",
+      "nico-rijnders-1947",
+      "johan-neeskens-1951",
+      "sjaak-swart-1938",
+      "gerrie-muhren-1946",
+      "dick-van-dijk-1946",
+      "piet-keizer-1943",
+      "johan-cruyff-1947",
+      "ruud-suurendonk-1943",
+      "horst-blankenburg-1947",
+      "sies-wever-1947",
+      "arie-haan-1948"
+    ],
+    "notes": "R-194: the XI of the 1971 European Cup final (Ajax 2-0 Panathinaikos, Wembley, 2 June 1971; manager Rinus Michels, captain Velibor Vasovic) plus the four unused or used substitutes the page prints; event press-1971-0602-european-cup-final-ajax-panathinaikos."
+  },
+  {
+    "club": "panathinaikos",
+    "players": [
+      "takis-ikonomopoulos-1943",
+      "yiannis-tomaras-panathinaikos-1865",
+      "giorgos-vlachos-panathinaikos-1865",
+      "kostas-eleftherakis-1950",
+      "aristidis-kamaras-1939",
+      "frangiskos-sourpis-panathinaikos-1865",
+      "charis-grammos-panathinaikos-1865",
+      "totis-filakouris-1947",
+      "antonis-antoniadis-1946",
+      "mimis-domazos-1942",
+      "anthimos-kapsis-panathinaikos-1865",
+      "vasilis-konstantinou-1947",
+      "victor-mitropoulos-panathinaikos-1865",
+      "kostas-athanasopoulos-1947",
+      "mitsos-dimitriou-panathinaikos-1865",
+      "dimitris-kaligeris-panathinaikos-1865"
+    ],
+    "notes": "R-194: the XI of the 1971 European Cup final (manager Ferenc Puskas, captain Mimis Domazos) plus the five substitutes the page prints; event press-1971-0602-european-cup-final-ajax-panathinaikos."
+  },
+  {
+    "club": "beerschot-ac",
+    "players": [
+      "helmut-brosch-beerschot-1865",
+      "julien-van-opdorp-1947",
+      "bob-dalving-1950",
+      "guillaume-raskin-1937",
+      "yves-bare-1938",
+      "herman-houben-beerschot-1865",
+      "jan-verheyen-1944",
+      "jean-pierre-kasprzak-beerschot-1865",
+      "chris-stroybant-1946",
+      "arto-tolsa-1945",
+      "lothar-emmerich-1941",
+      "ivan-de-ferm-1938"
+    ],
+    "notes": "R-197: the XI and substitutes of the 1971 Belgian Cup final printed on fr.wikipedia (https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1970-1971); event press-1971-0516-belgian-cup-final-beerschot-sint-truiden."
+  },
+  {
+    "club": "sint-truidense-vv",
+    "players": [
+      "mathieu-brands-sint-truiden-1865",
+      "gustaaf-henderix-sint-truiden-1865",
+      "jean-pierre-buntinx-1865",
+      "gustaaf-van-houdt-sint-truiden-1865",
+      "kamiel-menten-sint-truiden-1865",
+      "antoine-celis-sint-truiden-1865",
+      "robert-jeuris-sint-truiden-1865",
+      "eddy-lievens-sint-truiden-1865",
+      "eddy-koens-sint-truiden-1865",
+      "odilon-polleunis-1943",
+      "michel-vanderloop-sint-truiden-1865",
+      "roger-appeltans-sint-truiden-1865",
+      "karl-heinz-wissmann-sint-truiden-1865"
+    ],
+    "notes": "R-197: the XI and substitutes of the 1971 Belgian Cup final printed on fr.wikipedia (https://fr.wikipedia.org/wiki/Coupe_de_Belgique_de_football_1970-1971); event press-1971-0516-belgian-cup-final-beerschot-sint-truiden."
+  }
+]

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "history-league-table-1933-34-first",
+    "kind": "other",
+    "date": "1934",
+    "clubs": [
+      "royal-arsenal",
+      "huddersfield-town",
+      "tottenham-hotspur",
+      "derby-county",
+      "ardwick",
+      "sunderland",
+      "west-bromwich-albion",
+      "blackburn-rovers",
+      "leeds-united",
+      "portsmouth",
+      "sheffield-wednesday",
+      "stoke",
+      "aston-villa",
+      "everton",
+      "wolverhampton-wanderers",
+      "middlesbrough",
+      "leicester-fosse",
+      "liverpool",
+      "chelsea",
+      "small-heath",
+      "newcastle-united",
+      "sheffield-united"
+    ],
+    "summary": "Final 1933-34 First Division table (position, club, points): 1 royal-arsenal 59; 2 huddersfield-town 56; 3 tottenham-hotspur 49; 4 derby-county 45; 5 ardwick 45; 6 sunderland 44; 7 west-bromwich-albion 44; 8 blackburn-rovers 43; 9 leeds-united 42; 10 portsmouth 42; 11 sheffield-wednesday 41; 12 stoke 41; 13 aston-villa 40; 14 everton 40; 15 wolverhampton-wanderers 40; 16 middlesbrough 39; 17 leicester-fosse 39; 18 liverpool 38; 19 chelsea 36; 20 small-heath 36; 21 newcastle-united 34; 22 sheffield-united 31.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1933-34_first.csv."
+  },
+  {
+    "id": "history-league-table-1933-34-second",
+    "kind": "other",
+    "date": "1934",
+    "clubs": [
+      "grimsby-town",
+      "preston-north-end",
+      "bolton-wanderers",
+      "brentford",
+      "bradford-park-avenue",
+      "bradford-city",
+      "west-ham-united",
+      "burslem-port-vale",
+      "oldham-athletic",
+      "plymouth-argyle",
+      "blackpool",
+      "bury",
+      "burnley",
+      "southampton",
+      "hull-city",
+      "fulham",
+      "nottingham-forest",
+      "notts-county",
+      "swansea-town",
+      "newton-heath",
+      "millwall-athletic",
+      "lincoln-city"
+    ],
+    "summary": "Final 1933-34 Second Division table (position, club, points): 1 grimsby-town 59; 2 preston-north-end 52; 3 bolton-wanderers 51; 4 brentford 51; 5 bradford-park-avenue 49; 6 bradford-city 46; 7 west-ham-united 45; 8 burslem-port-vale 45; 9 oldham-athletic 44; 10 plymouth-argyle 43; 11 blackpool 43; 12 bury 43; 13 burnley 42; 14 southampton 38; 15 hull-city 38; 16 fulham 37; 17 nottingham-forest 35; 18 notts-county 35; 19 swansea-town 35; 20 newton-heath 34; 21 millwall-athletic 33; 22 lincoln-city 26.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1933-34_second.csv."
+  },
+  {
+    "id": "history-league-table-1933-34-third-north",
+    "kind": "other",
+    "date": "1934",
+    "clubs": [
+      "barnsley",
+      "chesterfield-fc",
+      "stockport-county",
+      "walsall",
+      "doncaster-rovers",
+      "wrexham",
+      "tranmere-rovers",
+      "barrow",
+      "halifax-town",
+      "chester",
+      "hartlepools-united",
+      "york-city",
+      "carlisle-united",
+      "crewe-alexandra",
+      "new-brighton",
+      "darlington",
+      "mansfield-town",
+      "southport-central",
+      "south-shields",
+      "accrington-stanley",
+      "rotherham-united",
+      "rochdale"
+    ],
+    "summary": "Final 1933-34 Third Division North table (position, club, points): 1 barnsley 62; 2 chesterfield-fc 61; 3 stockport-county 59; 4 walsall 53; 5 doncaster-rovers 53; 6 wrexham 51; 7 tranmere-rovers 47; 8 barrow 47; 9 halifax-town 44; 10 chester 40; 11 hartlepools-united 39; 12 york-city 38; 13 carlisle-united 38; 14 crewe-alexandra 36; 15 new-brighton 36; 16 darlington 35; 17 mansfield-town 34; 18 southport-central 33; 19 south-shields 33; 20 accrington-stanley 33; 21 rotherham-united 28; 22 rochdale 24.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1933-34_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1933-34-third-south",
+    "kind": "other",
+    "date": "1934",
+    "clubs": [
+      "norwich-city",
+      "coventry-city",
+      "reading",
+      "queens-park-rangers",
+      "charlton-athletic",
+      "luton-town",
+      "bristol-rovers",
+      "swindon-town",
+      "exeter-city",
+      "brighton-and-hove-albion",
+      "clapton-orient",
+      "crystal-palace",
+      "northampton-town",
+      "aldershot",
+      "watford",
+      "southend-united",
+      "new-brompton",
+      "newport-county",
+      "bristol-city",
+      "torquay-united",
+      "afc-bournemouth",
+      "cardiff-city"
+    ],
+    "summary": "Final 1933-34 Third Division South table (position, club, points): 1 norwich-city 61; 2 coventry-city 54; 3 reading 54; 4 queens-park-rangers 54; 5 charlton-athletic 52; 6 luton-town 52; 7 bristol-rovers 51; 8 swindon-town 45; 9 exeter-city 43; 10 brighton-and-hove-albion 43; 11 clapton-orient 42; 12 crystal-palace 41; 13 northampton-town 40; 14 aldershot 38; 15 watford 37; 16 southend-united 34; 17 new-brompton 33; 18 newport-county 33; 19 bristol-city 33; 20 torquay-united 33; 21 afc-bournemouth 27; 22 cardiff-city 24.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1933-34_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1933-34",
+    "kind": "other",
+    "date": "1934-04-28",
+    "clubs": [
+      "ardwick",
+      "portsmouth"
+    ],
+    "summary": "1933-34 FA Cup final: Manchester City 2-1 Portsmouth, Wembley Stadium, London, Sat 28 April 1934, attendance 93,258 as printed; Fred Tilson 74' and 88', Septimus Rutherford 28' for Portsmouth; referee Stanley Rous (Hertfordshire). Semi-finals Sat 17 March 1934: Manchester City 6-1 Aston Villa at Leeds Road, Huddersfield; Portsmouth 4-1 Leicester City at St Andrew's, Birmingham. Round 1 proper had 68 clubs (34 ties).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1933-34.csv (dates as printed on the page; second replays use the replay code and are told apart by the date)."
+  },
+  {
+    "id": "history-promotion-relegation-1934",
+    "kind": "other",
+    "date": "1934",
+    "clubs": [
+      "newcastle-united",
+      "sheffield-united",
+      "grimsby-town",
+      "preston-north-end",
+      "millwall-athletic",
+      "lincoln-city",
+      "barnsley",
+      "norwich-city"
+    ],
+    "summary": "End of 1933-34 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Newcastle United, Sheffield United); Second Division champions Grimsby Town and second Preston North End promoted, 21st Millwall relegated to the Third Division South and 22nd Lincoln City to the Third Division North; Third Division North champions Barnsley and Third Division South champions Norwich City promoted; the bottom two of each Third Division marked as seeking re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1934-third-north",
+    "kind": "re-election",
+    "date": "1934",
+    "clubs": [
+      "rotherham-united",
+      "rochdale"
+    ],
+    "summary": "1934 re-election, Third Division North, bottom two of 1933-34 (City Ground list): Rotherham United (21st, first election) and Rochdale (22nd, fourth election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1934-third-south",
+    "kind": "re-election",
+    "date": "1934",
+    "clubs": [
+      "afc-bournemouth",
+      "cardiff-city"
+    ],
+    "summary": "1934 re-election, Third Division South, bottom two of 1933-34 (City Ground list): Bournemouth & Boscombe Athletic (21st, second election) and Cardiff City (22nd, first election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  }
+]

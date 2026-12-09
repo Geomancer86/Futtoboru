@@ -1,0 +1,35 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1888-10-13,holywell,ruthin,2,4,,Holywell,https://www.rsssf.org/tablesw/wal1889.html
+R1,1888-10-13,st-asaph,bangor,0,7,,St Asaph,https://www.rsssf.org/tablesw/wal1889.html
+R1,1888-10-27,mold,portmadoc,3,0,,Corwen,https://www.rsssf.org/tablesw/wal1889.html
+R1,1888-10-13,builth,chirk,1,8,,Knighton,https://www.rsssf.org/tablesw/wal1889.html
+R1,1888-10-13,oswestry,royal-welsh-warehouse-newtown,1,0,,"Cricket Field, Oswestry",https://www.rsssf.org/tablesw/wal1889.html;Wikipedia prints Newtown RWW
+R1,1888-10-13,llangollen-rovers,alyn-stars-gwersyllt,4,4,,Llangollen,"https://www.rsssf.org/tablesw/wal1889.html;actually 5-4 to Rovers, referee's report gave 4-4 (RSSSF); replay ordered after Alyn's appeal"
+R1,1888-10-13,rhostyllen-victoria,corwen,8,1,,Rhostyllen,https://www.rsssf.org/tablesw/wal1889.html
+R1,1888-10-13,druids,wrexham,2,2,,Ruabon,https://www.rsssf.org/tablesw/wal1889.html
+R1,1888-10-13,chester-st-oswalds,crewe-athletic,,,,Chester,"https://www.rsssf.org/tablesw/wal1889.html;walkover Crewe Athletic scratched; a friendly was played instead, St Oswald's won 5-1 (Wikipedia prints it as a 5-1 tie)"
+R1,1888-10-13,winsford-united,northwich-victoria,1,2,,Winsford,https://www.rsssf.org/tablesw/wal1889.html
+R1,,nantwich-town,crewe-alexandra,,,,,https://www.rsssf.org/tablesw/wal1889.html;walkover Crewe Alexandra scratched
+R1r,1888-10-20,wrexham,druids,2,1,,Wrexham,"https://www.rsssf.org/tablesw/wal1889.html;originally annulled, decision later revoked"
+R1r,1888-10-27,alyn-stars-gwersyllt,llangollen-rovers,7,2,,Gwersyllt,https://www.rsssf.org/tablesw/wal1889.html
+R1r,1888-11-24,druids,wrexham,,,,Chirk,https://www.rsssf.org/tablesw/wal1889.html;not played; Wrexham did not start (won appeal against the annulment of the 20 Oct replay)
+R2,1888-11-10,ruthin,mold,9,2,,Ruthin,https://www.rsssf.org/tablesw/wal1889.html;annulled; Wikipedia prints 9-0 and calls it a protest about poor light
+R2,1888-11-03,chirk,oswestry,,,,Chirk,https://www.rsssf.org/tablesw/wal1889.html;walkover Oswestry scratched
+R2,1888-11-10,vale-of-llangollen,rhostyllen-victoria,3,3,,Llangollen,https://www.rsssf.org/tablesw/wal1889.html
+R2,1888-11-10,wrexham,alyn-stars-gwersyllt,4,1,,Wrexham,"https://www.rsssf.org/tablesw/wal1889.html;annulled (Wikipedia: protest, ineligible man)"
+R2,1888-11-10,northwich-victoria,chester-st-oswalds,2,1,,Northwich,https://www.rsssf.org/tablesw/wal1889.html
+R2,1888-11-17,nantwich-town,davenham,2,2,,Nantwich,https://www.rsssf.org/tablesw/wal1889.html
+R2r,1888-11-24,ruthin,mold,3,0,,"Elwy Grove Park, St Asaph",https://www.rsssf.org/tablesw/wal1889.html
+R2r,1888-11-24,rhostyllen-victoria,vale-of-llangollen,2,1,,Rhostyllen,https://www.rsssf.org/tablesw/wal1889.html
+R2r,1888-12-15,wrexham,alyn-stars-gwersyllt,3,0,,Wrexham,https://www.rsssf.org/tablesw/wal1889.html
+R2r,,davenham,nantwich-town,2,3,,,https://www.rsssf.org/tablesw/wal1889.html;abandoned at 2-3 (darkness)
+R2r2,1888-12-08,davenham,nantwich-town,5,1,,Crewe,https://www.rsssf.org/tablesw/wal1889.html
+R3,1888-12-15,ruthin,bangor,1,4,,Ruthin,https://www.rsssf.org/tablesw/wal1889.html
+R3,1888-12-29,wrexham,rhostyllen-victoria,1,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1889.html;annulled (Wikipedia: protested)
+R3,,davenham,northwich-victoria,0,0,,,https://www.rsssf.org/tablesw/wal1889.html
+R3r,1889-01-26,wrexham,rhostyllen-victoria,4,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1889.html
+R3r,1889-01-26,northwich-victoria,davenham,4,3,,,https://www.rsssf.org/tablesw/wal1889.html
+SF,1889-02-16,wrexham,bangor,2,3,2000,"Faulkner Street, Chester","https://www.rsssf.org/tablesw/wal1889.html;Wikipedia crowd; scorers Wrexham Hewitt, P Leary (o.g.); Bangor D Lewis, P Leary, W Lewis"
+SF,1889-03-09,chirk,northwich-victoria,1,1,3000,Chester,https://www.rsssf.org/tablesw/wal1889.html;Wikipedia crowd
+SFr,1889-04-06,northwich-victoria,chirk,3,2,,Chester,https://www.rsssf.org/tablesw/wal1889.html
+F,1889-04-22,bangor,northwich-victoria,2,1,4000,"Racecourse Ground, Wrexham","https://www.rsssf.org/tablesw/wal1889.html;Easter Monday; crowd from Wikipedia and List of Welsh Cup finals; scorers Whitley-Hughes, R O Roberts v Leather; referee Mr Mitchell (Blackburn)"

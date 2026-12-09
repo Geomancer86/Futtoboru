@@ -1,0 +1,63 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1936-01-29,aberdeen,hamilton-academical,4,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,,albion-rovers,wigtown,7,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,1936-01-29,arbroath,motherwell,1,3,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,,ayr-united,st-mirren,2,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,berwick-rangers,celtic,,,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;printed 'wo' (walkover), no score; celtic advanced (it plays the next round); the page does not say which side scratched;no own date printed (the round header date is the round's first match, not used)"
+R1,,burntisland-shipyard,dumbarton,2,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,clyde,forfar-athletic,2,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,dundee,babcock-and-wilcox,6,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,dundee-united,alloa-athletic,2,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,1936-01-29,dunfermline-athletic,brechin-city,6,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,,edinburgh-city-1928,cowdenbeath,2,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,1936-02-01,elgin-city-fc,chirnside-united,2,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-01-29,east-stirlingshire,kilmarnock,2,5,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-02-01,boness,airdrieonians,1,3,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-02-01,galston,stranraer-fc,5,3,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-02-01,kings-park,wick-academy,6,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,,leith-athletic,buckie-thistle,3,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,montrose,falkirk,0,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,1936-02-01,greenock-morton,blairgowrie,11,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;printed '!' mark (not explained on the page);own date printed on the tie's line
+R1,,peebles-rovers,dalbeattie-star,3,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,queen-of-the-south,partick-thistle,2,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,,raith-rovers,st-johnstone,2,4,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1,1936-01-29,rangers,east-fife,3,1,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-02-01,ross-county,st-bernards,0,5,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-01-29,stenhousemuir,queens-park,1,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-01-29,third-lanark,heart-of-midlothian,2,0,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1,1936-02-01,vale-ocuba,hibernian,1,3,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1r,,alloa-athletic,dundee-united,1,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;printed 'aet';no own date printed (the round header date is the round's first match, not used)"
+R1r,,buckie-thistle,leith-athletic,1,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1r,1936-02-05,chirnside-united,elgin-city-fc,3,4,,,https://www.rsssf.org/tabless/scotcuphistfull.html;printed 'aet';own date printed on the tie's line
+R1r,,dalbeattie-star,peebles-rovers,1,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R1r,1936-02-01,dumbarton,burntisland-shipyard,4,2,,,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line
+R1r2,1936-02-03,dundee-united,alloa-athletic,2,1,,Tynecastle,https://www.rsssf.org/tabless/scotcuphistfull.html;own date printed on the tie's line;venue printed on the tie's line
+R2,,aberdeen,kings-park,6,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,albion-rovers,rangers,1,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,celtic,st-johnstone,1,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,clyde,hibernian,4,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,cowdenbeath,dundee-united,5,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,dalbeattie-star,st-mirren,0,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,dundee,airdrieonians,2,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,dunfermline-athletic,galston,5,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,elgin-city-fc,queen-of-the-south,0,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,falkirk,kilmarnock,1,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,greenock-morton,stenhousemuir,3,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,motherwell,st-bernards,3,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2,,third-lanark,leith-athletic,2,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R2r,,kilmarnock,falkirk,1,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;printed 'aet';no own date printed (the round header date is the round's first match, not used)"
+R3,,aberdeen,st-johnstone,1,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3,,clyde,dundee,1,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3,,cowdenbeath,motherwell,1,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3,,greenock-morton,queen-of-the-south,2,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3,,st-mirren,rangers,1,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3,,third-lanark,dumbarton,8,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3r,,dundee,clyde,0,3,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+R3r,,st-johnstone,aberdeen,0,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+QF,,aberdeen,rangers,0,1,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+QF,,clyde,motherwell,3,2,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+QF,,falkirk,dunfermline-athletic,5,0,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+QF,,greenock-morton,third-lanark,3,5,,,"https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used)"
+SF,,rangers,clyde,3,0,,"Hampden Park, Glasgow","https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used);venue from the page's legend (footnote)"
+SF,,third-lanark,falkirk,5,3,,"Tynecastle, Edinburgh","https://www.rsssf.org/tabless/scotcuphistfull.html;no own date printed (the round header date is the round's first match, not used);venue from the page's legend (footnote)"
+F,1936-04-18,rangers,third-lanark,1,0,,Hampden Park,https://www.rsssf.org/tabless/scotcuphistfull.html;date printed in the round header (a final)

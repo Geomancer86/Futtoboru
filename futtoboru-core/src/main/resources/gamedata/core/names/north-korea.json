@@ -1,0 +1,173 @@
+[
+  {
+    "country": "north-korea",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1930,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Bong-hwan": 1
+        },
+        "lastNames": {
+          "Kim": 1
+        }
+      },
+      {
+        "decade": 1940,
+        "origin": "staging",
+        "people": 21,
+        "firstNames": {
+          "Bong-chil": 1,
+          "Bong-zin": 1,
+          "Chan-myung": 1,
+          "Chang-kil": 1,
+          "Chi-an": 1,
+          "Dong-woon": 1,
+          "Doo-ik": 1,
+          "Jung-won": 1,
+          "Keun-hak": 1,
+          "Li-sup": 1,
+          "Ryong-woon": 1,
+          "Se-bok": 1,
+          "Seung-hwi": 1,
+          "Seung-il": 1,
+          "Seung-kook": 1,
+          "Seung-woon": 1,
+          "Seung-zin": 1,
+          "Yoon-kyung": 1,
+          "Yung-kil": 1,
+          "Yung-kyoo": 1,
+          "Zoong-sun": 1
+        },
+        "lastNames": {
+          "Li": 3,
+          "Pak": 3,
+          "Kang": 2,
+          "Kim": 2,
+          "An": 1,
+          "Ha": 1,
+          "Han": 1,
+          "Im": 1,
+          "Ke": 1,
+          "Lee": 1,
+          "Lim": 1,
+          "Oh": 1,
+          "Ryoo": 1,
+          "Shin": 1,
+          "Yang": 1
+        }
+      },
+      {
+        "decade": 1970,
+        "origin": "staging",
+        "people": 3,
+        "firstNames": {
+          "In-guk": 1,
+          "Yong-hak": 1,
+          "Yun-nam": 1
+        },
+        "lastNames": {
+          "An": 1,
+          "Ji": 1,
+          "Mun": 1
+        }
+      },
+      {
+        "decade": 1980,
+        "origin": "staging",
+        "people": 19,
+        "firstNames": {
+          "Nam-chol": 2,
+          "Chol-hyok": 1,
+          "Chol-jin": 1,
+          "Chol-myong": 1,
+          "Jong-hyok": 1,
+          "Jun-il": 1,
+          "Kum-chol": 1,
+          "Kum-il": 1,
+          "Kwang-chon": 1,
+          "Kwang-hyok": 1,
+          "Kyong-il": 1,
+          "Myong-gil": 1,
+          "Myong-guk": 1,
+          "Myong-won": 1,
+          "Song-chol": 1,
+          "Tae-se": 1,
+          "Yong-jo": 1,
+          "Yong-jun": 1
+        },
+        "lastNames": {
+          "Kim": 5,
+          "Ri": 5,
+          "Pak": 3,
+          "An": 1,
+          "Cha": 1,
+          "Choe": 1,
+          "Hong": 1,
+          "Jong": 1,
+          "Nam": 1
+        }
+      },
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 1,
+        "firstNames": {
+          "Sung-hyok": 1
+        },
+        "lastNames": {
+          "Pak": 1
+        }
+      }
+    ],
+    "barred": [
+      "Bong-chil Kang",
+      "Bong-hwan Kim",
+      "Bong-zin Han",
+      "Chan-myung Li",
+      "Chang-kil Ryoo",
+      "Chi-an Li",
+      "Chol-hyok An",
+      "Chol-jin Pak",
+      "Chol-myong Ri",
+      "Dong-woon Li",
+      "Doo-ik Pak",
+      "In-guk Mun",
+      "Jong-hyok Cha",
+      "Jun-il Ri",
+      "Jung-won Ha",
+      "Keun-hak Lee",
+      "Kum-chol Choe",
+      "Kum-il Kim",
+      "Kwang-chon Ri",
+      "Kwang-hyok Ri",
+      "Kyong-il Kim",
+      "Li-sup Pak",
+      "Myong-gil Kim",
+      "Myong-guk Ri",
+      "Myong-won Kim",
+      "Nam-chol Pak",
+      "Ryong-woon Kang",
+      "Se-bok An",
+      "Seung-hwi Im",
+      "Seung-il Kim",
+      "Seung-kook Yang",
+      "Seung-woon Ke",
+      "Seung-zin Pak",
+      "Song-chol Nam",
+      "Sung-hyok Pak",
+      "Tae-se Jong",
+      "Yong-hak An",
+      "Yong-jo Hong",
+      "Yong-jun Kim",
+      "Yoon-kyung Oh",
+      "Yun-nam Ji",
+      "Yung-kil Kim",
+      "Yung-kyoo Shin",
+      "Zoong-sun Lim"
+    ]
+  }
+]

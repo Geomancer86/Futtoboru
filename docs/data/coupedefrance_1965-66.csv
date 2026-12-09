@@ -1,0 +1,73 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R64,,as-aix-1965,cuiseaux-1965,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,as-mutzig-1965,stade-francais,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,fc-nantes,stade-lavallois,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,ogc-nice,as-monaco-fc,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,nimes-olympique,ssmc-miramas-1965,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,chamois-niortais-1965,as-beziers-1965,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time
+R64,,racing-club-de-france,ac-cambrai-1965,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,stade-de-reims,as-strasbourg-1965,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,stade-briochin-1965,uck-vannes-1965,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,red-star-fc,montpellier-hsc,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,sochaux,grenoble-foot-38,4,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,rc-strasbourg,saint-etienne,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,sporting-toulon-var,as-decize-1965,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,toulouse-fc-1937,sc-angouleme-1965,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,us-valenciennes-anzin,ca-mantes-la-ville-1965,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,olympique-de-marseille,girondins-de-bordeaux,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,olympique-lyonnais,aaj-blois-1965,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,rc-vichy-1965,rc-agde-1965,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,olympique-avignonnais-1965,gfc-ajaccio-1965,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time
+R64,,as-cannes,us-marignane-1965,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,as-cherbourg-1965,us-boulogne,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,ac-ajaccio,cs-sedan-ardennes,1,0,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;fr page prints the opponent as UA Sedan-Torcy; staged as cs-sedan-ardennes, the Division 1 club"
+R64,,fc-gueugnon-1965,entente-chaumont-1965,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,lille-osc,rc-lens,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,limoges-fc-1965,fc-rouen-1965,0,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R64,,bastia,us-cazeres-1965,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,angers-sco,lb-chateauroux,6,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,as-aulnoye-1965,us-quevilly,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,rcfc-besancon-1965,fc-mulhouse,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,stade-rennais-fc,rc-calais-1965,5,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,us-forbach-1965,co-saint-dizier-1965,5,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R64,,usl-dunkerque,as-beauvais-marissel-1965,2,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R64,,limoges-fc-1965,fc-rouen-1965,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 0-0 match
+R64,,usl-dunkerque,as-beauvais-marissel-1965,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 2-2 match
+R32,,toulouse-fc-1937,fc-gueugnon-1965,5,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,stade-de-reims,sporting-toulon-var,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,stade-briochin-1965,olympique-de-marseille,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,fc-nantes,us-forbach-1965,7,3,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,red-star-fc,olympique-avignonnais-1965,4,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,sochaux,rc-vichy-1965,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,olympique-lyonnais,rcfc-besancon-1965,0,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R32,,lille-osc,limoges-fc-1965,4,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,as-cherbourg-1965,usl-dunkerque,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,rc-strasbourg,as-aulnoye-1965,4,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,as-cannes,as-mutzig-1965,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R32,,angers-sco,racing-club-de-france,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,ac-ajaccio,bastia,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,stade-rennais-fc,chamois-niortais-1965,5,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,as-aix-1965,us-valenciennes-anzin,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time
+R32,,nimes-olympique,ogc-nice,2,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R32,,olympique-lyonnais,rcfc-besancon-1965,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 0-0 match; after extra time; the fr page lists it as a replay row and a further row (1-0) as a second replay
+R32,,olympique-lyonnais,rcfc-besancon-1965,1,0,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;second replay, as listed on the fr page"
+R32,,as-cannes,as-mutzig-1965,4,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 1-1 match
+R16,,ac-ajaccio,as-aix-1965,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R16,,toulouse-fc-1937,olympique-lyonnais,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R16,,sochaux,nimes-olympique,4,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R16,,stade-de-reims,stade-rennais-fc,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R16,,fc-nantes,red-star-fc,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R16,,as-cherbourg-1965,lille-osc,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R16,,angers-sco,as-cannes,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; replayed
+R16,,rc-strasbourg,stade-briochin-1965,5,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+R16,,angers-sco,as-cannes,3,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 1-1 match
+R16,,fc-nantes,red-star-fc,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 1-1 match
+R16,,stade-de-reims,stade-rennais-fc,1,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;replay of the 1-1 match; after extra time; a second replay followed
+R16,,stade-de-reims,stade-rennais-fc,3,2,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;second replay
+QF,,angers-sco,stade-de-reims,3,1,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time
+QF,,fc-nantes,ac-ajaccio,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+QF,,rc-strasbourg,as-cherbourg-1965,1,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+QF,,toulouse-fc-1937,sochaux,2,0,,,https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966
+SF,1966-04-29,rc-strasbourg,toulouse-fc-1937,3,1,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;after extra time; goals Merschel 90, Farias 109, Szczepaniak 119 (Strasbourg), Soukhane 11 (Toulouse); venue not printed"
+SF,1966-04-29,fc-nantes,angers-sco,3,0,,,"https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;goals Gondet 29 and 74, Simon 71; venue not printed"
+F,1966-05-22,rc-strasbourg,fc-nantes,1,0,36285,"Parc des Princes, Paris","https://en.wikipedia.org/wiki/1965%E2%80%9366_Coupe_de_France;https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1965-1966;goal Pierre Sbaiz (51 on the en page, 50 on the fr page); half-time 0-0; referee Jean Tricot; receipts 349,901.50 francs (fr page); XIs in RESEARCH.md"

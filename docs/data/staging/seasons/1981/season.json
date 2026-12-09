@@ -1,0 +1,121 @@
+{
+  "id": "1981",
+  "name": "1981 Season",
+  "description": "Staged pack for the 1981 season (calendar-year season): the Peruvian and Uruguayan Primera Divisions (rules and reference; start state stays 1888-89).",
+  "start": "1981-01-01T04:00:00",
+  "sources": [
+    "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1981",
+    "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1981"
+  ],
+  "countries": [
+    "peru",
+    "uruguay"
+  ],
+  "countryCalendars": [
+    {
+      "country": "peru",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1981",
+          "notes": "No opening date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1981",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1981"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1981, every month in the start year (inverted)."
+    },
+    {
+      "country": "uruguay",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "04-01",
+          "weekday": "wednesday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1981",
+          "notes": "No match date printed; placeholder bound (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-31",
+          "weekday": "thursday",
+          "confidence": "placeholder",
+          "source": "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1981",
+          "notes": "No close date printed; placeholder (D30). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1981"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1981, every month in the start year (inverted)."
+    }
+  ],
+  "editions": [
+    {
+      "id": "peruvian-primera-division-1981",
+      "competition": "peruvian-primera-division",
+      "name": "1981 Peruvian Primera Division (Campeonato Descentralizado)",
+      "participants": [
+        "foot-ball-club-melgar",
+        "universitario-de-deportes",
+        "alianza-lima",
+        "alfonso-ugarte-peru",
+        "leon-de-huanuco",
+        "atletico-chalaco",
+        "sport-boys",
+        "deportivo-junin-peru",
+        "sporting-cristal",
+        "cni-peru",
+        "deportivo-municipal-lima",
+        "cd-coronel-bolognesi",
+        "juan-aurich",
+        "asociacion-deportiva-tarma",
+        "union-huaral",
+        "atletico-torino"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Descentralizado_1981"
+      ],
+      "notes": "R-928: 16 clubs, 2-1-0 points (every printed row fits 2W+D). Torneo Descentralizado, 30 rounds, one grid (home = row, Local \\ Visitante): table only: only 8 of the 16 printed rows reproduce from it after a second read (the others: Universitario, Alianza Lima, Alfonso Ugarte, Sporting Cristal, Municipal, Coronel Bolognesi, Union Huaral, Torino), so the 240 grid rows are not staged. The Torneo Regional (Grupo Metropolitano grid, semifinals, final) and the Copa Libertadores play-off Municipal v Universitario (Feb 1982) are in the play-off file, not counted in the table. Melgar champions (first title), Universitario second, Municipal won the Libertadores play-off; Atletico Torino relegated."
+    },
+    {
+      "id": "uruguayan-primera-division-1981",
+      "competition": "uruguayan-primera-division",
+      "name": "1981 Uruguayan Primera Division",
+      "participants": [
+        "curcc",
+        "nacional-uruguay",
+        "montevideo-wanderers-uruguay",
+        "bella-vista-montevideo",
+        "ca-river-plate-montevideo",
+        "defensor-montevideo",
+        "club-sportivo-miramar-misiones",
+        "club-huracan-buceo",
+        "cerro-montevideo",
+        "rampla-juniors-montevideo",
+        "liverpool-montevideo",
+        "danubio-montevideo",
+        "progreso-montevideo",
+        "sud-america-montevideo",
+        "centro-atletico-fenix"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1981"
+      ],
+      "notes": "R-928: 15 clubs, 28 rounds (the page prints 209 matches and 555 goals; the rows give 210 matches), 2-1-0 points fit every row, table only (no match list). Penarol champions (35th title as printed). Defensor beat Miramar Misiones 2-1 for the sixth Liguilla place; Liguilla Pre-Libertadores won by Defensor; Penarol 4-0 Bella Vista in the play-off for the second Copa Libertadores place (1 Feb 1982); Rampla Juniors v Liverpool relegation play-off, Liverpool stays; Fenix relegated."
+    }
+  ]
+}

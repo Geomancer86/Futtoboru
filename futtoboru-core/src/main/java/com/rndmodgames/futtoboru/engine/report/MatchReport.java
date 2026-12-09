@@ -1,6 +1,5 @@
 package com.rndmodgames.futtoboru.engine.report;
 
-import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedHashMap;
@@ -9,9 +8,14 @@ import java.util.Map;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.engine.officials.MatchOfficials;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.simulation.GoalMinutes;
+import com.rndmodgames.futtoboru.engine.simulation.MatchToss;
+import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.match.ecs.Surface;
+import com.rndmodgames.futtoboru.match.ecs.events.MatchEvent;
 import com.rndmodgames.futtoboru.match.ecs.events.MatchEventType;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -27,7 +31,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * report without minutes or half-time score.
  *
  * Era: no penalty kicks, no cards; each club's umpire appeals and the referee settles; no goal nets before 1891-92,
- * so now and then a goal is disputed (an appeal that the ball went over the bar or outside the post).
+ * so now and then a goal is disputed (an appeal that the ball went over the bar or outside the post). MATCH-05: from
+ * the 1891 laws a match may have penalty kicks; the first is told (scored, saved or put wide), on its own stream.
  */
 public final class MatchReport {
 
@@ -79,11 +84,36 @@ public final class MatchReport {
         VARIANTS.put("report_lace_cut", 2);
         VARIANTS.put("report_sent_off", 2);
         VARIANTS.put("report_heavy_ball", 2);
+        VARIANTS.put("report_woodwork_bar", 2); // EV-POST
+        VARIANTS.put("report_voice_lean", 2); // B-19: the home umpire's lean decided an appeal
+        VARIANTS.put("report_voice_lean_named", 2); // REF-01: the same, the home umpire named ({2})
+        VARIANTS.put("report_voice_crowd", 2); // B-19: the crowd's roar did
+        // ERA-1891-VIEW: the same counts as the umpire-era groups, so a report's stream does not move with the era
+        VARIANTS.put("report_disputed_lm", 3);
+        VARIANTS.put("report_disputed_denied_lm", 2);
+        VARIANTS.put("report_voice_crowd_lm", 2);
+        VARIANTS.put("report_voice_flag_lm", 2); // ENG-LINESMEN: a club linesman's flag decided a call
+        VARIANTS.put("report_woodwork_post", 2);
         VARIANTS.put("report_keeper", 3);
+        // F-06: the man of the match
+        VARIANTS.put("report_motm", 4);
+        // MATCH-04: the toss, the ends chosen and whether the wind told
+        VARIANTS.put("report_toss_wind_first", 2);
+        VARIANTS.put("report_toss_wind_later", 2);
+        VARIANTS.put("report_toss_sun", 2);
+        VARIANTS.put("report_toss_slope", 2);
+        VARIANTS.put("report_wind_told", 2);
+        VARIANTS.put("report_wind_little", 2);
+        // MATCH-05: a penalty kick (from the 1891 laws)
+        VARIANTS.put("report_penalty_scored", 2);
+        VARIANTS.put("report_penalty_saved", 2);
+        VARIANTS.put("report_penalty_missed", 2);
+        // RULE-90: 1890-91, the penalty kick proposed and put off: the cry for it after a foul under the bar
+        VARIANTS.put("report_penalty_debate", 3);
     }
 
     /** E-17: most sentences a report from events may have (one without events has 3 to 6). */
-    static final int MAX_SENTENCES_WITH_EVENTS = 8;
+    static final int MAX_SENTENCES_WITH_EVENTS = 9;
     /** E-17: a keeper this busy gets a sentence. */
     static final int BUSY_KEEPER_SAVES = 4;
     /** E-17: a side with this many shots in the opening minutes (and twice the other's) pressed from the kick-off. */
@@ -99,8 +129,12 @@ public final class MatchReport {
     static final int LATE = 75;
     /** Share of matches with a goal (before nets) whose report has a disputed goal. */
     static final double DISPUTED_CHANCE = 0.12;
-    /** Goal nets came in League-wide in 1891-92 (ERA_TIMELINE.md): after that no "was it in?" disputes. */
-    static final LocalDate NETS = LocalDate.of(1891, 9, 1);
+    /**
+     * RULE-90: share of close matches (a draw with goals or a one-goal margin) whose report, while the penalty kick is
+     * proposed but not law ({@link EraRules#penaltyKickDebated}), tells of a foul under the bar the kick would have
+     * punished. D30 placeholder: no source counts such cries.
+     */
+    static final double PENALTY_DEBATE_CHANCE = 0.15;
 
     enum Situation {
         GOALLESS("goalless"), DRAW("draw"), NARROW("narrow"), COMFORTABLE("comfortable"), ROUT("rout");
@@ -154,11 +188,49 @@ public final class MatchReport {
 
     /** @param text the language: key to template ({@code LanguageModLoader::getValue}, or one bundle in tests) */
     public static MatchReport of(SaveGame game, Match match, Function<String, String> text) {
-        return write(MatchFacts.of(game, match), text);
+        MatchReport report = write(MatchFacts.of(game, match), MatchToss.decode(match.getToss()),
+                MatchFacts.penalties(game, match), MatchOfficials.of(game, match), text);
+        // SUB-06: who came on, for whom and when (no draw; nothing for a match without substitutions)
+        for (String line : SubstituteWords.reportLines(game, match, text)) {
+            report = report.withLine(line);
+        }
+        // TRAVEL-01: one line when the away side's long journey ran late (no draw: the minutes were rolled at kick-off)
+        Integer late = match.getAwayLateMinutes();
+        if (late != null && late > 0 && game != null) {
+            com.rndmodgames.futtoboru.data.Club away = game.getClubById(match.getAwayClubId());
+            String line = text.apply("report_travel_late");
+            if (line != null && !line.isBlank() && away != null) {
+                return report.withLine(line.replace("{0}", String.valueOf(away.getName())).replace("{1}",
+                        String.valueOf(late)));
+            }
+        }
+        return report;
+    }
+
+    private MatchReport withLine(String line) {
+        return new MatchReport(headline, paragraph + " " + line, goals, minutesKnown, halfTimeHome, halfTimeAway,
+                sentences, disputed);
     }
 
     public static MatchReport write(MatchFacts facts, Function<String, String> text) {
-        return new Writer(facts, text).write();
+        return write(facts, null, text);
+    }
+
+    /** MATCH-04: with the toss the instant result recorded (null: none, no toss sentence). */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, Function<String, String> text) {
+        return write(facts, toss, List.of(), text);
+    }
+
+    /** MATCH-05: with the match's penalty kicks (empty: none, no penalty sentence). */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
+            Function<String, String> text) {
+        return write(facts, toss, penalties, null, text);
+    }
+
+    /** REF-01: with the match's officials, so the umpires' lean names the man (null: "the home umpire"). */
+    public static MatchReport write(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties,
+            MatchOfficials.Crew crew, Function<String, String> text) {
+        return new Writer(facts, toss, penalties, crew, text).write();
     }
 
     /** Every language key a report can use (for the bundle tests). */
@@ -185,6 +257,9 @@ public final class MatchReport {
                 "report_round_semi", "report_round_quarter", "report_round_ordinal", "report_round_number",
                 "report_man_of", "report_a_man_of", "report_when_early", "report_when_first", "report_when_second",
                 "report_when_late"));
+        for (MatchWeather.Wind w : MatchWeather.Wind.values()) {
+            keys.add("report_wind_" + w.name().toLowerCase(java.util.Locale.ROOT)); // MATCH-04
+        }
         return keys;
     }
 
@@ -224,7 +299,7 @@ public final class MatchReport {
     }
 
     /** True when the report tells of a disputed goal (tests). */
-    boolean hasDisputedGoal() {
+    public boolean hasDisputedGoal() {
         return disputed;
     }
 
@@ -234,11 +309,32 @@ public final class MatchReport {
         private final MatchFacts f;
         private final Function<String, String> text;
         private final RandomSource random;
+        private final MatchToss toss;
+        /** MATCH-04: the toss sentence's own stream, so the other sentences read as before */
+        private final RandomSource tossRandom;
+        /** MATCH-05: the penalty kicks and their sentence's own stream */
+        private final List<MatchFacts.Penalty> penalties;
+        private final RandomSource penaltyRandom;
+        /** RULE-90: the penalty-debate sentence's own stream, so the other sentences read as before */
+        private final RandomSource debateRandom;
+        /** REF-01: the officials (null: unnamed) */
+        private final MatchOfficials.Crew crew;
+        /** ERA-1891-VIEW: a referee on the field and two linesmen (from 1891-92), not two deciding umpires */
+        private final boolean linesmen;
 
-        Writer(MatchFacts facts, Function<String, String> text) {
+        Writer(MatchFacts facts, MatchToss toss, List<MatchFacts.Penalty> penalties, MatchOfficials.Crew crew,
+                Function<String, String> text) {
             this.f = facts;
+            this.crew = crew;
+            this.linesmen = crew != null ? crew.linesmen()
+                    : EraRules.refereeOnField(facts.date(), facts.competitionId(), facts.homeCountry());
             this.text = text;
             this.random = RandomSource.seeded(facts.seed()).fork("report:" + facts.matchKey());
+            this.toss = toss;
+            this.tossRandom = RandomSource.seeded(facts.seed()).fork("report-toss:" + facts.matchKey());
+            this.penalties = penalties != null ? penalties : List.of();
+            this.penaltyRandom = RandomSource.seeded(facts.seed()).fork("report-penalty:" + facts.matchKey());
+            this.debateRandom = RandomSource.seeded(facts.seed()).fork("report-penalty-debate:" + facts.matchKey());
         }
 
         MatchReport write() {
@@ -286,12 +382,14 @@ public final class MatchReport {
             boolean press = false;
             boolean keeper = false;
             if (play != null) {
-                int room = MAX_SENTENCES_WITH_EVENTS - sentences.size() - 2 - (h + a > 0 ? 1 : 0);
+                int room = MAX_SENTENCES_WITH_EVENTS - 1 - sentences.size() - 2 - (h + a > 0 ? 1 : 0);
                 MatchFacts.Incident dispute = null;
                 List<MatchFacts.Incident> others = new ArrayList<>();
                 for (MatchFacts.Incident i : play.incidents()) {
                     if (i.type() == MatchEventType.DISPUTED_GOAL) {
                         dispute = dispute == null ? i : dispute;
+                    } else if (linesmen && umpiresLean(i)) {
+                        continue; // ERA-1891-VIEW: linesmen did not decide, so no umpire's partiality to tell
                     } else {
                         others.add(i);
                     }
@@ -343,7 +441,25 @@ public final class MatchReport {
             if (h + a > 0) {
                 sentences.add(scorers(known));
             }
+            if (f.motm() != null) {
+                sentences.add(format(variant("report_motm"), f.motm()));
+            }
+            // MATCH-05: the first penalty kick, before the close, while the report has room for it
+            if (!penalties.isEmpty() && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
+                sentences.add(penaltySentence(penalties.get(0)));
+            }
+            // RULE-90: while the penalty kick is proposed but not law (1890-91), a close match may end in the cry for it
+            if (penalties.isEmpty() && sentences.size() + 1 < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
+                String debate = debateSentence(s, loser);
+                if (debate != null) {
+                    sentences.add(debate);
+                }
+            }
             sentences.add(close(s, winner, loser));
+            // MATCH-04: who won the toss and why it mattered, second, while the report has room for it
+            if (toss != null && sentences.size() < (play != null ? MAX_SENTENCES_WITH_EVENTS : 6)) {
+                sentences.add(1, tossSentence(lines, known));
+            }
 
             StringBuilder paragraph = new StringBuilder();
             for (String sentence : sentences) {
@@ -357,6 +473,63 @@ public final class MatchReport {
         }
 
         // ------------------------------------------------------------------------------------- sentences
+
+        /**
+         * MATCH-04: the toss: who won it and the end he chose; with the wind, whether it told (goals with it at a man's
+         * back against goals into it, when the minutes are known); on mud or frost, what the ground did.
+         */
+        private String tossSentence(List<GoalLine> goals, boolean known) {
+            String winner = toss.homeWon() ? f.home() : f.away();
+            String loser = toss.homeWon() ? f.away() : f.home();
+            String windWord = t("report_wind_" + toss.wind().name().toLowerCase(java.util.Locale.ROOT));
+            StringBuilder out = new StringBuilder(format(tossVariant("report_toss_"
+                    + toss.choice().name().toLowerCase(java.util.Locale.ROOT)), winner, loser, windWord));
+            if (toss.windMatters() && known && !goals.isEmpty()) {
+                int with = 0;
+                int against = 0;
+                for (GoalLine g : goals) {
+                    int side = toss.windWith(g.minute() <= 45 ? 1 : 2);
+                    if ((side > 0) == g.home()) {
+                        with++;
+                    } else {
+                        against++;
+                    }
+                }
+                out.append(' ').append(capitalise(format(tossVariant(with > against ? "report_wind_told"
+                        : "report_wind_little"), num(with), num(against))));
+            }
+            return out.toString();
+        }
+
+        /**
+         * RULE-90: the penalty kick McCrum proposed and the Board put off in June 1890: in a close match of the season
+         * that waits for it, the side a goal down (either side in a draw) had a shot stopped under the bar by a foul,
+         * and the paper says the proposed kick would have punished it. Null when the era, the score or the draw says no.
+         */
+        private String debateSentence(Situation s, String loser) {
+            if (!EraRules.penaltyKickDebated(f.date()) || (s != Situation.NARROW && s != Situation.DRAW)
+                    || debateRandom.nextDouble() >= PENALTY_DEBATE_CHANCE) {
+                return null;
+            }
+            boolean homeWronged = s == Situation.DRAW ? debateRandom.nextBoolean() : f.home().equals(loser);
+            String wronged = homeWronged ? f.home() : f.away();
+            String other = homeWronged ? f.away() : f.home();
+            String group = "report_penalty_debate";
+            return format(group + "_" + (1 + debateRandom.nextInt(VARIANTS.get(group))), wronged, other);
+        }
+
+        /** MATCH-05: a penalty kick: who was given it, who took it and how it ended. */
+        private String penaltySentence(MatchFacts.Penalty p) {
+            String side = p.home() ? f.home() : f.away();
+            String other = p.home() ? f.away() : f.home();
+            String taker = p.taker() != null ? p.taker() : format("report_a_man_of", side);
+            String group = "report_penalty_" + p.result().name().toLowerCase(java.util.Locale.ROOT);
+            return format(group + "_" + (1 + penaltyRandom.nextInt(VARIANTS.get(group))), side, taker, other);
+        }
+
+        private String tossVariant(String group) {
+            return group + "_" + (1 + tossRandom.nextInt(VARIANTS.get(group)));
+        }
 
         private String occasion() {
             String ground = f.ground() != null ? f.ground() : format("report_ground_of", f.home());
@@ -511,6 +684,12 @@ public final class MatchReport {
             return saves >= BUSY_KEEPER_SAVES && name != null ? (home ? 1 : -1) : 0;
         }
 
+        /** ERA-1891-VIEW: an appeal the home umpire's lean decided (not the crowd's roar, detail 2) */
+        static boolean umpiresLean(MatchFacts.Incident i) {
+            return (i.type() == MatchEventType.OFFSIDE_APPEAL || i.type() == MatchEventType.FOUL) && i.detail() != 2
+                    && i.detail() != 3; // ENG-LINESMEN: 2 the crowd, 3 a linesman's flag (both told from 1891)
+        }
+
         /** How telling an incident is: a sending-off over a man carried off over a lace cut over a passenger. */
         private static int rank(MatchFacts.Incident i) {
             switch (i.type()) {
@@ -519,6 +698,11 @@ public final class MatchReport {
                 case INJURY:
                     return i.detail() >= 3 ? 4 : 2;
                 case LACE_CUT:
+                    return 3;
+                case WOODWORK: // EV-POST: told when nothing graver happened
+                    return 2;
+                case OFFSIDE_APPEAL:
+                case FOUL: // B-19: a decision the lean decided
                     return 3;
                 default:
                     return 1; // the ball grown heavy
@@ -531,8 +715,9 @@ public final class MatchReport {
                 case DISPUTED_GOAL: {
                     String attackers = team(i.home());
                     String defenders = team(!i.home());
-                    return i.detail() == 1 ? format(variant("report_disputed"), defenders, attackers)
-                            : format(variant("report_disputed_denied"), attackers, defenders);
+                    String lm = linesmen ? "_lm" : ""; // ERA-1891-VIEW: the referee rules on the field
+                    return i.detail() == 1 ? format(variant("report_disputed" + lm), defenders, attackers)
+                            : format(variant("report_disputed_denied" + lm), attackers, defenders);
                 }
                 case SENDING_OFF:
                     return format(variant("report_sent_off"), man(i), when);
@@ -541,6 +726,20 @@ public final class MatchReport {
                             when);
                 case LACE_CUT:
                     return format(variant("report_lace_cut"), man(i), when);
+                case WOODWORK:
+                    return format(variant(i.detail() == MatchEvent.WOODWORK_BAR ? "report_woodwork_bar"
+                            : "report_woodwork_post"), man(i), when);
+                case OFFSIDE_APPEAL:
+                case FOUL: // B-19 (MATCH_VOICES 5.1): only when the lean changed the outcome
+                    if (i.detail() == 2) {
+                        return format(variant(linesmen ? "report_voice_crowd_lm" : "report_voice_crowd"), f.home(), when);
+                    }
+                    if (i.detail() == 3) { // ENG-LINESMEN: a club linesman's flag carried the referee
+                        return format(variant("report_voice_flag_lm"), team(i.home()), when);
+                    }
+                    // REF-01: the home umpire by name (same variant count, so the report's stream is unchanged)
+                    return crew == null ? format(variant("report_voice_lean"), f.home(), when)
+                            : format(variant("report_voice_lean_named"), f.home(), when, crew.homeUmpire().surname());
                 default:
                     return format(variant("report_heavy_ball"), f.home(), f.away());
             }
@@ -678,7 +877,8 @@ public final class MatchReport {
         }
 
         private boolean beforeNets() {
-            return f.date() == null || f.date().isBefore(NETS);
+            // G-11: goal nets from the era profile (League-wide 1891-92, ERA_TIMELINE.md): no "was it in?" after
+            return f.date() == null || !EraRules.goalNets(f.date(), f.competitionId(), f.homeCountry());
         }
 
         private String variant(String group) {

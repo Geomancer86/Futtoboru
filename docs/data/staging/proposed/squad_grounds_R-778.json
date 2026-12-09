@@ -1,0 +1,684 @@
+[
+  {
+    "season": "1906-07",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Barnsley (1887-present); both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1906-07",
+    "club": "leeds-city",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: fetched Elland Road infobox tenants \"Leeds City (1904-1919)\" and \"Leeds United (1919-present)\"; Leeds City is the 1904 club, range covers the season."
+  },
+  {
+    "season": "1906-07",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Stockport County (1902-present); both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1906-07",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Gainsborough Trinity (1884-); both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1906-07",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Glossop North End (1898-1955); both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1906-07",
+    "club": "clapton-orient",
+    "ground": "millfields-road-clapton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-762 sidecar (not refetched): Clapton Orient (1896-1930); both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1906-07",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Opened 1871, Closed 2010; club in use from 1871 until it left in 2010; both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1906-07",
+    "club": "burton-united",
+    "ground": "peel-croft",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peel_Croft"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Burton United: 1901-1910; both ends printed or open end with start printed and club still there; covers 1906-07."
+  },
+  {
+    "season": "1907-08",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Sheffield Wednesday (1899-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-764 sidecar (not refetched): home to Middlesbrough from its construction in time for 1903-04 until the Riverside Stadium opened; both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Bury (1885-2019, 2023-); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Nottingham Forest (1898-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "bristol-city",
+    "ground": "ashton-gate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashton_Gate_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): Bristol City F.C. (1904-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Everton (1892-2025); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Preston North End F.C. (1878-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): tenants 1881, 1890-present; both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Royal/Woolwich Arsenal (1888-1890, 1893-1913); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Sunderland (1898-1997); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-770 sidecar (not refetched): Sheffield United (1889-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Notts County F.C. (1873-1877, 1894-1910); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Bolton Wanderers F.C. (1895-1997); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Leicester City FC (1891-2002), then named Leicester Fosse; both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): Fulham (1896-2002, 2004-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): West Bromwich Albion (1900-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-776 sidecar (not refetched): Derby County (1895-1997); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Burnley F.C. (1883-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Gainsborough Trinity (1884-); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "leeds-city",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: fetched Elland Road infobox tenants \"Leeds City (1904-1919)\" and \"Leeds United (1919-present)\"; Leeds City is the 1904 club, range covers the season."
+  },
+  {
+    "season": "1907-08",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Stockport County (1902-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "clapton-orient",
+    "ground": "millfields-road-clapton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-762 sidecar (not refetched): Clapton Orient (1896-1930); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Blackpool F.C. (1900, 1901-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Barnsley (1887-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Glossop North End (1898-1955); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Grimsby Town (1899-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Opened 1871, Closed 2010; club in use from 1871 until it left in 2010; both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1907-08",
+    "club": "lincoln-city",
+    "ground": "sincil-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Sincil_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Lincoln City (1895-present); both ends printed or open end with start printed and club still there; covers 1907-08."
+  },
+  {
+    "season": "1908-09",
+    "club": "newcastle-united",
+    "ground": "st-james-park-newcastle",
+    "sources": [
+      "https://en.wikipedia.org/wiki/St_James%27_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Newcastle United (1892-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "everton",
+    "ground": "goodison-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Everton (1892-2025); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "sunderland",
+    "ground": "roker-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Roker_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Sunderland (1898-1997); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "blackburn-rovers",
+    "ground": "ewood-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ewood_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): tenants 1881, 1890-present; both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "sheffield-wednesday",
+    "ground": "owlerton-hillsborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Sheffield Wednesday (1899-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "royal-arsenal",
+    "ground": "manor-ground-plumstead",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manor_Ground_(Plumstead)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Royal/Woolwich Arsenal (1888-1890, 1893-1913); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-764 sidecar (not refetched): home to Middlesbrough from its construction in time for 1903-04 until the Riverside Stadium opened; both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Preston North End F.C. (1878-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "sheffield-united",
+    "ground": "bramall-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bramall_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-770 sidecar (not refetched): Sheffield United (1889-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "nottingham-forest",
+    "ground": "city-ground-nottingham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/City_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Nottingham Forest (1898-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trent_Bridge"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Notts County F.C. (1873-1877, 1894-1910); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "bury",
+    "ground": "gigg-lane",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gigg_Lane"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Bury (1885-2019, 2023-); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "bradford-city",
+    "ground": "valley-parade-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Valley_Parade"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): Bradford City (1903-1985, 1986-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "leicester-fosse",
+    "ground": "filbert-street",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Filbert_Street"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Leicester City FC (1891-2002), then named Leicester Fosse; both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "bolton-wanderers",
+    "ground": "burnden-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burnden_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Bolton Wanderers F.C. (1895-1997); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "west-bromwich-albion",
+    "ground": "the-hawthorns",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Hawthorns"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): West Bromwich Albion (1900-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "hull-city",
+    "ground": "anlaby-road-hull",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hull_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): permanent home ground opened March 1906, \"would house the team until 1939\"; both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "derby-county",
+    "ground": "baseball-ground-derby",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Baseball_Ground"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-776 sidecar (not refetched): Derby County (1895-1997); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "oldham-athletic",
+    "ground": "boundary-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boundary_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): Oldham Athletic (1906-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Molineux_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Wolverhampton Wanderers (1889-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "glossop-north-end",
+    "ground": "north-road-glossop",
+    "sources": [
+      "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Glossop North End (1898-1955); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "gainsborough-trinity",
+    "ground": "northolme",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Gainsborough Trinity (1884-); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "fulham",
+    "ground": "craven-cottage",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Craven_Cottage"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): Fulham (1896-2002, 2004-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "leeds-city",
+    "ground": "elland-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Elland_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: fetched Elland Road infobox tenants \"Leeds City (1904-1919)\" and \"Leeds United (1919-present)\"; Leeds City is the 1904 club, range covers the season."
+  },
+  {
+    "season": "1908-09",
+    "club": "grimsby-town",
+    "ground": "blundell-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Blundell_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Grimsby Town (1899-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "burnley",
+    "ground": "turf-moor",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Turf_Moor"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Burnley F.C. (1883-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "clapton-orient",
+    "ground": "millfields-road-clapton",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Millfields_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-762 sidecar (not refetched): Clapton Orient (1896-1930); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "bradford-park-avenue",
+    "ground": "park-avenue-bradford",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_(Park_Avenue)_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-760 sidecar (not refetched): club founded 1907, played at Park Avenue until selling it in 1973; both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "barnsley",
+    "ground": "oakwell",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Oakwell_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Barnsley (1887-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "stockport-county",
+    "ground": "edgeley-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Edgeley_Park"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Stockport County (1902-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "chesterfield-town",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Opened 1871, Closed 2010; club in use from 1871 until it left in 2010; both ends printed or open end with start printed and club still there; covers 1908-09."
+  },
+  {
+    "season": "1908-09",
+    "club": "blackpool",
+    "ground": "bloomfield-road",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bloomfield_Road"
+    ],
+    "confidence": "unverified",
+    "notes": "R-778: range as printed and already recorded in the R-777 sidecar (not refetched): Blackpool F.C. (1900, 1901-present); both ends printed or open end with start printed and club still there; covers 1908-09."
+  }
+]

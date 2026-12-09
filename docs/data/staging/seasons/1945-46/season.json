@@ -1,0 +1,41 @@
+{
+  "id": "1945-46",
+  "name": "1945-46 Season",
+  "description": "Staged pack for the 1945-46 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1945-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex46.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1945-46",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1945-46 Liga Mayor",
+      "participants": [
+        "cd-veracruz",
+        "atlante-mexico-city",
+        "puebla-fc",
+        "cd-oro-guadalajara",
+        "club-leon",
+        "moctezuma-orizaba",
+        "real-club-espana-mexico-city",
+        "atlas-guadalajara",
+        "ado-orizaba",
+        "asturias-mexico-city",
+        "cd-guadalajara",
+        "marte-mexico-city",
+        "tampico-mexico",
+        "club-america-mexico-city",
+        "san-sebastian-leon-mexico",
+        "monterrey-mexico-1945"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex46.html"
+      ],
+      "notes": "R-872: Liga Mayor 1945-46: 16 clubs, 30 matches each, 240 matches staged. Veracruz champions. Awarded match A.D.O. v San Sebastian (10 Jun, row without goals; exception filed). A.D.O. 2 points deducted (a second deduction of 2 on 18 June is printed without saying whether the table includes it). Matches of rounds 1-10 carry one date per round (applied); later rounds print several dates per round, so no match date is staged there. Copa Mexico (Atlas) and Campeon de Campeones (Atlas) not staged. Monterrey dissolved before the next season. New ids: moctezuma-orizaba, ado-orizaba, monterrey-mexico-1945, san-sebastian-leon-mexico, tampico-mexico."
+    }
+  ]
+}

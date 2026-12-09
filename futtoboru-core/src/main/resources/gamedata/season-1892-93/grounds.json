@@ -1,0 +1,204 @@
+[
+  {
+    "id": "blackpool-ground",
+    "name": "Blackpool ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablese/englancashirehist.html"
+    ],
+    "notes": "START-89: generated ground for blackpool 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "burton-wanderers-ground",
+    "name": "Burton Wanderers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Burton_Wanderers_F.C."
+    ],
+    "notes": "START-89: generated ground for burton-wanderers 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "casuals-ground",
+    "name": "Casuals ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Casuals_F.C."
+    ],
+    "notes": "START-89: generated ground for casuals 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "drill-field-northwich",
+    "name": "The Drill Field",
+    "description": "Northwich Victoria's ground in central Northwich, 1874 to 2002.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northwich_Victoria_F.C.",
+      "https://en.wikipedia.org/wiki/The_Drill_Field"
+    ],
+    "notes": "Capacity not given. R-23: Northwich Victoria moved there in 1875 from Stumper's Field; the land was first used free of cost, then leased from its original owners; the club bought it in 1914 for 1,000 pounds from Colonel Sir Thomas Marshall. A 600-seat grandstand was built in the 1890s. It staged Second Division football 1892-94. The infobox capacity 6,000 is modern; rent not given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "opened": 1875,
+    "ownedByClub": false,
+    "capacity": 10000
+  },
+  {
+    "id": "goodison-park",
+    "name": "Goodison Park",
+    "opened": 1892,
+    "ownedByClub": false,
+    "description": "Everton's ground from 1892, on the Mere Green Field in Walton, Liverpool (land owned by Christopher Leyland, rented at first; groundwork 552 pounds). Two uncovered stands of 4,000 and a covered stand of 3,000 were built by the Kelly Brothers of Walton (stands 1,640 pounds, total about 3,000 pounds; Dr James Baxter lent 1,000 pounds interest free). Opened 24 August 1892 by Lord Kinnaird and Frederick Wall of the FA with athletics, music and fireworks before about 12,000; first football match 2 September 1892 (Everton 4-2 Bolton, exhibition), first League match 3 September 1892 (2-2 v Nottingham Forest).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Goodison_Park",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Everton_F.C._season",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "https://bluecorrespondent.co.uk/1892-93/june1893.html",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "Capacity not stated by the page (planned stands 11,000, opening crowd about 12,000): left empty. Everton announced on 22 March 1895 that they could buy it (a price 650 pounds below Anfield's). The move followed the 25 January 1892 meeting (George Mahon) and the rent dispute with John Houlding, see press-1892-everton-anfield-dispute. | R-80: Everton bought the ground after the 22 March 1895 announcement (Dr James Baxter later lent 5,000 pounds at 3.5 percent to redeem the mortgage early). Bullens Road stand built summer 1895 and the original Goodison Road stand roofed; double-decker Goodison Avenue (Park End) stand 1906 (page; some sources say 1907), upper tier 2,657 seats; Leitch replaced the Goodison Road main stand in 1909. Hosted the 1894 FA Cup final (Notts County 4-1 Bolton, 37,000) and the 1910 final replay (Newcastle United 2-0 Barnsley). No pre-1914 record or total capacity on the page. R-179: venue of 5 matches of the 1966 World Cup: Brazil 2-0 Bulgaria (12 July, 47,308); Hungary 3-1 Brazil (15 July, 51,387); Portugal 3-1 Brazil (19 July, 58,479); Portugal 5-3 North Korea (23 July, 40,248); West Germany 2-1 Soviet Union (25 July, 38,273). Source: https://en.wikipedia.org/wiki/1966_FIFA_World_Cup and its group and knockout pages. | R-418: stands, hoarding and erections at Goodison Park 'cost the company GBP 3820 16s 6d' (Liverpool Mercury 17 Jun 1893 via Blue Correspondent; the Wikipedia 'stands 1,640 pounds' is the stands alone). Wikipedia Goodison Park: hoardings GBP 150, twelve turnstiles at GBP 7 each. Everton's first-year (ten months to 29 Apr 1893) gate receipts GBP 8815 19s 1d; average League home gate 1892-93 13,230, the First Division's highest (Wikipedia 1892-93 Football League). Admission prices and capacity: not found. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 35500,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "recordGate": {
+      "date": "1948-09-18",
+      "attendance": 78299,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodison_Park"
+      ],
+      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Everton v Liverpool. Quote: \"78,299 (Everton vs Liverpool, 18 September 1948)\"."
+    }
+  },
+  {
+    "id": "loughborough-ground",
+    "name": "Loughborough ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "notes": "START-89: generated ground for loughborough 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "marlow-ground",
+    "name": "Marlow ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Marlow_F.C."
+    ],
+    "notes": "START-89: generated ground for marlow 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "middlesbrough-ground",
+    "name": "Middlesbrough ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_F.C."
+    ],
+    "notes": "START-89: generated ground for middlesbrough 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "middlesbrough-ironopolis-ground",
+    "name": "Middlesbrough Ironopolis ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Middlesbrough_Ironopolis_F.C."
+    ],
+    "notes": "START-89: generated ground for middlesbrough-ironopolis 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "newcastle-east-end-ground",
+    "name": "Newcastle East End ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_East_End_F.C."
+    ],
+    "notes": "START-89: generated ground for newcastle-east-end 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "newcastle-united-ground",
+    "name": "Newcastle United ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Newcastle_United_F.C."
+    ],
+    "notes": "START-89: generated ground for newcastle-united 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "queens-park-ground",
+    "name": "Queen's Park ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Queen%27s_Park_F.C."
+    ],
+    "notes": "START-89: generated ground for queens-park 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "rotherham-town-ground",
+    "name": "Rotherham Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_Town_F.C._(1878)"
+    ],
+    "notes": "START-89: generated ground for rotherham-town 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "royal-arsenal-ground",
+    "name": "Royal Arsenal ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Arsenal_F.C."
+    ],
+    "notes": "START-89: generated ground for royal-arsenal 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "shankhouse-ground",
+    "name": "Shankhouse ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Shankhouse_F.C."
+    ],
+    "notes": "START-89: generated ground for shankhouse 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "stenhousemuir-ground",
+    "name": "Stenhousemuir ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stenhousemuir_F.C."
+    ],
+    "notes": "START-89: generated ground for stenhousemuir 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "stockton-ground",
+    "name": "Stockton ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stockton_F.C."
+    ],
+    "notes": "START-89: generated ground for stockton 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "vale-of-leven-ground",
+    "name": "Vale of Leven ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
+    ],
+    "notes": "START-89: generated ground for vale-of-leven 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "wednesbury-old-athletic-ground",
+    "name": "Wednesbury Old Athletic ground",
+    "capacity": 3000,
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "START-89: generated ground for wednesbury-old-athletic 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  }
+]

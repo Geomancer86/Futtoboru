@@ -1,0 +1,105 @@
+season,tournament,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1916-17,lancashire-principal,1,liverpool,30,19,8,3,62,26,46,champions,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,2,stockport-county,30,18,7,5,61,31,43,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,3,stoke,30,16,7,7,64,36,39,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,4,ardwick,30,14,9,7,49,29,37,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,5,everton,30,15,7,8,62,41,37,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,6,burnley,30,15,4,11,73,56,34,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,7,newton-heath,30,13,6,11,48,54,32,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,8,rochdale,30,12,5,13,47,54,29,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,9,southport-central,30,10,8,12,40,43,28,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,10,bolton-wanderers,30,9,6,15,59,65,24,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,11,blackburn-rovers,30,10,4,16,52,66,24,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,12,preston-north-end,30,8,7,15,47,65,23,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,13,bury,30,7,8,15,40,63,22,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,14,oldham-athletic,30,8,6,16,36,65,22,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,15,burslem-port-vale,30,7,7,16,50,60,21,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-principal,16,blackpool,30,6,7,17,44,80,19,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,1,leeds-city,30,18,10,2,68,29,46,champions,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,2,barnsley,30,15,8,7,65,41,38,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,3,small-heath,30,14,9,7,56,38,37,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,4,huddersfield-town,30,15,6,9,41,31,36,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,5,bradford-park-avenue,30,14,6,10,51,32,34,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,6,nottingham-forest,30,14,5,11,57,39,33,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,7,notts-county,30,13,6,11,47,52,32,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,8,bradford-city,30,12,7,11,41,41,31,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,9,rotherham-county,30,12,6,12,53,52,30,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,10,sheffield-united,30,11,7,12,43,47,29,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,11,hull-city,30,10,7,13,36,57,27,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,12,chesterfield-town,30,11,4,15,59,62,26,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,13,sheffield-wednesday,30,9,6,15,36,48,24,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,14,grimsby-town,30,8,6,16,38,71,22,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,15,leicester-fosse,30,6,7,17,29,53,19,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-principal,16,lincoln-city,30,5,6,19,38,65,16,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,1,west-ham-united,40,30,5,5,110,45,65,champions,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,2,millwall-athletic,40,26,6,8,85,48,58,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,3,chelsea,40,24,5,11,93,48,53,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,4,tottenham-hotspur,40,24,5,11,112,64,53,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,5,royal-arsenal,40,19,10,11,62,47,48,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,6,fulham,40,21,3,16,102,63,45,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,7,luton-town,39,20,3,16,101,82,43,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,8,crystal-palace,38,14,7,17,68,72,35,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,9,southampton,39,13,8,18,57,80,34,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,10,queens-park-rangers,39,10,9,20,48,86,29,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,11,watford,39,8,9,22,69,115,25,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,12,brentford,40,9,7,24,56,99,25,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,13,portsmouth,40,9,4,27,58,117,22,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,london-principal,14,clapton-orient,40,6,7,27,49,104,19,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-a,1,rochdale,6,5,1,0,15,6,11,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-a,2,bolton-wanderers,6,3,0,3,12,12,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-a,3,oldham-athletic,6,2,1,3,9,8,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-a,4,bury,6,1,0,5,6,16,2,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-b,1,everton,6,4,1,1,16,5,9,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-b,2,stockport-county,6,2,3,1,6,10,7,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-b,3,liverpool,6,2,1,3,13,10,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-b,4,southport-central,6,1,1,4,5,15,3,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-c,1,burnley,6,4,1,1,14,9,9,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-c,2,preston-north-end,6,2,2,2,8,7,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-c,3,blackpool,6,2,1,3,10,12,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-c,4,blackburn-rovers,6,2,0,4,11,15,4,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-d,1,newton-heath,6,4,0,2,15,9,8,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-d,2,stoke,6,3,0,3,11,6,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-d,3,burslem-port-vale,6,2,1,3,9,12,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,lancashire-subsidiary-d,4,ardwick,6,2,1,3,3,11,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-a,1,bradford-park-avenue,6,3,2,1,10,5,8,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-a,2,huddersfield-town,6,3,1,2,6,4,7,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-a,3,leeds-city,6,2,2,2,8,7,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-a,4,bradford-city,6,0,3,3,5,13,3,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-b,1,sheffield-united,6,4,0,2,12,7,8,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-b,2,sheffield-wednesday,6,2,2,2,12,12,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-b,3,barnsley,6,1,3,2,8,9,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-b,4,rotherham-county,6,2,1,3,9,13,5,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-c,1,small-heath,6,3,2,1,17,12,8,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-c,2,leicester-fosse,6,4,0,2,12,12,8,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-c,3,nottingham-forest,6,1,2,3,12,14,4,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-c,4,notts-county,6,1,2,3,9,12,4,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-d,1,chesterfield-town,6,4,0,2,15,16,8,group winners,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-d,2,grimsby-town,6,2,2,2,12,11,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-d,3,hull-city,6,2,2,2,13,12,6,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,midland-subsidiary-d,4,lincoln-city,6,1,2,3,11,12,4,,SRC:https://www.rsssf.org/tablese/eng17.html
+1916-17,scottish-league,1,celtic,38,27,10,1,79,17,64,champions; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,2,greenock-morton,38,24,6,8,72,39,54,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,3,rangers,38,24,5,9,68,32,53,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,4,airdrieonians,38,21,8,9,71,38,50,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,5,third-lanark,38,19,11,8,53,37,49,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,6,kilmarnock,38,18,7,13,69,46,43,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,7,st-mirren,38,15,10,13,49,43,40,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,8,motherwell,38,16,6,16,57,59,38,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,9,dumbarton,38,12,11,15,56,73,35,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,10,partick-thistle,38,14,7,17,44,43,35,page position override 9 (level with Dumbarton); played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,11,hamilton-academical,38,13,9,16,54,73,35,page position override 9; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,12,clyde,38,10,14,14,41,53,34,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,13,falkirk,38,12,10,16,58,57,34,page position override 12; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,14,heart-of-midlothian,38,14,4,20,44,59,32,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,15,ayr-united,38,12,7,19,47,59,31,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,16,dundee,38,13,4,21,58,71,30,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,17,hibernian,38,10,10,18,57,72,30,page position override 16; played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,18,queens-park,38,11,7,20,56,81,29,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,19,raith-rovers,38,8,7,23,42,91,23,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,scottish-league,20,aberdeen,38,7,7,24,36,68,21,played and points computed (page prints none),SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League
+1916-17,belfast-district,1,glentoran,10,7,3,0,28,16,17,champions; table as printed; grid reproduces it,SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League
+1916-17,belfast-district,2,distillery,10,5,4,1,23,14,14,table as printed; grid reproduces it,SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League
+1916-17,belfast-district,3,linfield,10,5,3,2,19,12,13,table as printed; grid reproduces it,SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League
+1916-17,belfast-district,4,cliftonville,10,3,3,4,9,10,9,table as printed; grid reproduces it,SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League
+1916-17,belfast-district,5,glenavon,10,1,2,7,13,28,4,table as printed; grid reproduces it,SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League
+1916-17,belfast-district,6,belfast-united,10,0,3,7,7,19,3,table as printed; grid reproduces it,SRC:https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League

@@ -25,9 +25,27 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     static final int REFEREE_CALLED = 1 << 6, GIVEN = 1 << 7, KIND_SHIFT = 8;
     /** DISPUTED_GOAL: the goal counted in the end. */
     public static final int GOAL_STOOD = 1 << 12;
+    /** B-19 (MATCH_VOICES 5.1) appeals: the umpires' lean decided it; the crowd's part of the lean did. */
+    public static final int LEAN_DECIDED = 1 << 13, CROWD_SWAYED = 1 << 14;
+    /** ENG-LINESMEN (1891+) appeals: a linesman's club lean in his flag decided it. */
+    public static final int FLAG_LEAN = 1 << 15;
 
     /** FOUL kinds beyond the LawRecord foul kinds (1 from behind, 2 keeper charge, 3 rough charge). */
     public static final int FOUL_HANDBALL = 4, FOUL_CARRYING = 5;
+    /** MD-02h: CHARGE kinds. */
+    public static final int CHARGE_FAIR = 1, CHARGE_FORBIDDEN = 2, BALL_WON = 3;
+    /** MD-02h: PASS data bit: it found a team-mate. */
+    public static final int PASS_FOUND = 1;
+    /** PASS-WHY: PASS data bit: a long ball (a lofted kick to a man, or a cross), not a pass along the ground. */
+    public static final int PASS_LONG = 2;
+    /** EV-POST: SAVE data bit: a big save (a hard shot going in under the bar). */
+    public static final int BIG_SAVE = 1 << 8;
+    /** EV-POST: NEAR_MISS data bit: it went over the bar (else wide). */
+    public static final int MISS_OVER = 1;
+    /** EV-POST: WOODWORK data: the crossbar (FrameMember.CROSSBAR ordinal); 0 and 1 are the posts. */
+    public static final int WOODWORK_BAR = 2;
+    /** ECS-PEN-TAKER: PENALTY results. */
+    public static final int PENALTY_SCORED = 0, PENALTY_SAVED = 1, PENALTY_MISSED = 2;
     /** Injury severities. */
     public static final int KNOCK = 1, PASSENGER = 2, CARRIED_OFF = 3;
 
@@ -46,12 +64,20 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
             case SHOT:
             case SAVE:
             case HEAVY_BALL:
+            case NEAR_MISS:
                 return MatchEventLevel.EXTENDED;
             case OFFSIDE_APPEAL:
             case FOUL:
                 return given() ? MatchEventLevel.EXTENDED : MatchEventLevel.FULL;
             case INJURY:
                 return severity() >= PASSENGER ? MatchEventLevel.KEY : MatchEventLevel.EXTENDED;
+            case PASS:
+            case CHARGE:
+            case CORNER:
+            case FREE_KICK:
+            case BALL_CONTROL:
+            case PENALTY_AWARDED: // PEN-WHISTLE: the whistle's cue; the later PENALTY carries the story
+                return MatchEventLevel.FULL; // MD-02h: counted for the stats, the reporter has no line for them
             default:
                 return MatchEventLevel.KEY;
         }
@@ -87,6 +113,21 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
         return (data >> KIND_SHIFT) & 15;
     }
 
+    /** B-19 appeals: the home umpire's lean (or the crowd through it) changed the decision. */
+    public boolean leanDecided() {
+        return (data & LEAN_DECIDED) != 0;
+    }
+
+    /** B-19 appeals: the crowd's pressure changed the decision. */
+    public boolean crowdSwayed() {
+        return (data & CROWD_SWAYED) != 0;
+    }
+
+    /** ENG-LINESMEN appeals: a linesman's club lean in his flag changed the referee's decision. */
+    public boolean flagLean() {
+        return (data & FLAG_LEAN) != 0;
+    }
+
     /** DISPUTED_GOAL: the goal counted in the end. */
     public boolean goalStood() {
         return (data & GOAL_STOOD) != 0;
@@ -100,6 +141,51 @@ public record MatchEvent(long tick, int minute, MatchEventType type, Team side, 
     /** SHOT: a header. */
     public boolean header() {
         return type == MatchEventType.SHOT && (data & 1) != 0;
+    }
+
+    /** EV-POST: SAVE: a big save (a hard shot going in). */
+    public boolean bigSave() {
+        return type == MatchEventType.SAVE && (data & BIG_SAVE) != 0;
+    }
+
+    /** EV-POST: WOODWORK: it struck the crossbar (else a post). */
+    public boolean hitBar() {
+        return type == MatchEventType.WOODWORK && data == WOODWORK_BAR;
+    }
+
+    /** EV-POST: NEAR_MISS: over the bar (else wide of a post). */
+    public boolean missOver() {
+        return type == MatchEventType.NEAR_MISS && (data & MISS_OVER) != 0;
+    }
+
+    /** EV-POST: NEAR_MISS: by how many centimetres it missed. */
+    public int missCm() {
+        return type == MatchEventType.NEAR_MISS ? data >>> 1 : 0;
+    }
+
+    /** EV-POST: a near thing for the crowd: the woodwork, a near miss or a big save. */
+    public boolean nearThing() {
+        return type == MatchEventType.WOODWORK || type == MatchEventType.NEAR_MISS || bigSave();
+    }
+
+    /** PASS: it found a team-mate. */
+    public boolean passFound() {
+        return type == MatchEventType.PASS && (data & PASS_FOUND) != 0;
+    }
+
+    /** PASS-WHY: PASS: a long ball (lofted kick or cross); false for a pass along the ground and in an older log. */
+    public boolean passLong() {
+        return type == MatchEventType.PASS && (data & PASS_LONG) != 0;
+    }
+
+    /** CHARGE: {@link #CHARGE_FAIR}, {@link #CHARGE_FORBIDDEN} or {@link #BALL_WON}; 0 for other events. */
+    public int chargeKind() {
+        return type == MatchEventType.CHARGE ? data : 0;
+    }
+
+    /** ECS-PEN-TAKER: PENALTY: {@link #PENALTY_SCORED}, {@link #PENALTY_SAVED} or {@link #PENALTY_MISSED}; -1 otherwise. */
+    public int penaltyResult() {
+        return type == MatchEventType.PENALTY ? data : -1;
     }
 
     /** INJURY: {@link #KNOCK}, {@link #PASSENGER} or {@link #CARRIED_OFF}. */

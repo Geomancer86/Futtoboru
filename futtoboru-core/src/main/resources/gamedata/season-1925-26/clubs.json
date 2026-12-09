@@ -1,0 +1,498 @@
+[
+  {
+    "id": "aberdare-athletic",
+    "name": "Aberdare Athletic",
+    "fullName": "Aberdare Athletic Football Club",
+    "country": "wales",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One"
+    ],
+    "notes": "R-105: founded 1893 (Athletic Ground, Aberdare); Welsh Cup finalist 1903-04 (lost 3-2 to Druids), 1904-05 (lost 3-0 to Wrexham) and 1922-23; Welsh League champions 1904-05 (first champions), 1908-09, 1911-12 and 1920-21 (the Welsh League page says 'Aberdare'); Southern League Division Two 9th in 1912-13 (22 points). The Southern League 1909-10 record already staged as 'aberdare' is the same club name (unsure id pair). Joined the Welsh Section of the Southern League 1920-21 (runners-up, 12-3-5, 29-23, 27 points); elected to the Football League Third Division South with 38 votes for 1921-22 (8th). Merged with Aberaman Athletic in 1926; finished bottom in 1926-27 and lost the re-election vote to Torquay United (21-21, then 19-26); dissolved 1928."
+  },
+  {
+    "id": "afc-bournemouth",
+    "name": "AFC Bournemouth",
+    "fullName": "AFC Bournemouth",
+    "country": "england",
+    "origin": "other",
+    "founded": 1899,
+    "nicknames": [
+      {
+        "name": "The Cherries",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Boscombe",
+        "from": 1899,
+        "to": 1923,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      },
+      {
+        "name": "Bournemouth & Boscombe Athletic",
+        "from": 1923,
+        "to": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      },
+      {
+        "name": "AFC Bournemouth",
+        "from": 1971,
+        "sources": [
+          "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/A.F.C._Bournemouth"
+    ],
+    "notes": "R-329: formed in autumn 1899 as Boscombe out of the older Boscombe St. John's Institute Football Club (exact date unknown; the page does not print the name 'Boscombe St John's Lads Institute'); Bournemouth & Boscombe Athletic from 1923; AFC Bournemouth from the start of 1971-72. First two seasons at Castlemain Avenue (Pokesdown), then King's Park, Boscombe; Dean Court since 1910 (long lease granted that year), capacity 12,357 (infobox). Elected to the Football League (Third Division South) in 1923; Third Division champions 1986-87; Championship champions 2014-15, first Premier League promotion that year. No staged early-name id existed, so this is the one record for the club. Page read to 100,000 of 252,323 characters."
+  },
+  {
+    "id": "as-valentigney",
+    "name": "AS Valentigney",
+    "fullName": "Association sportive de Valentigney",
+    "origin": "other",
+    "country": "france",
+    "sources": [
+      "https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1925-1926"
+    ],
+    "notes": "R-279: Doubs club (Peugeot works town), runner-up of the 1925-26 Coupe de France (lost 4-1 to Olympique de Marseille, Colombes, 9 May 1926). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "ashington",
+    "name": "Ashington",
+    "founded": 1883,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ashington_A.F.C.",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "R-104: founded 1883 (how not on the page), FA Cup entrant from 1887. Northern Alliance 1892-93 (11th of 12, asked to leave), East Northumberland League 1895-1902 (champions 1897-98), Northern Alliance from 1902-03 (champions 1913-14), North Eastern League 1914-21. Elected to the Third Division North in 1921; 10th of 20 in 1921-22 (17-4-17, 59-66, 38) and 19th in 1922-23 (30). Left the League in 1929 after finishing bottom and not being re-elected. Ground Portland Park (staged)."
+  },
+  {
+    "id": "bath-city",
+    "name": "Bath City",
+    "country": "england",
+    "founded": 1889,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bath_City_F.C.",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Bath_City"
+    ],
+    "notes": "R-431: Bath, Somerset. Bath AFC formed 19 July 1889; the page prints that the club was in financial trouble by 1891, amalgamated with a rugby club and ceased play for nine years; re-formed 11 September 1900 as Bath City. Wikipedia's 1890-91 qualifying page links 'Bath City' here; the page read does not mention an FA Cup qualifying entry. Placeholder identity on that link only. | R-578: Formed 19 July 1889 as Bath AFC; ceased play after the 1891 amalgamation with the rugby club and re-formed 11 September 1900 (\"officially born\" as Bath City); the 1920-21 and 1922-23 FA Cup pages link Bath City to this article, which has no text for those seasons."
+  },
+  {
+    "id": "blyth-spartans",
+    "name": "Blyth Spartans",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northumberland_Senior_Cup",
+      "https://en.wikipedia.org/wiki/Blyth_Spartans"
+    ],
+    "notes": "R-562 minimal record: name as printed as a county cup finalist 1905-15 on the Northumberland Senior Cup page. No club page read: founding, town and ground not researched. Not the staged placeholder `blyth` (its note says no page ties it to Blyth Spartans). confidence placeholder. | R-578: Blyth, Northumberland; founded September 1899 by Fred Stoker; the article has no 1922-23 or 1925-26 FA Cup text (North Eastern League champions 1922-23).",
+    "founded": 1899
+  },
+  {
+    "id": "bologna-fc-1909",
+    "name": "Bologna",
+    "fullName": "Bologna Football Club",
+    "founded": 1909,
+    "country": "italy",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bologna_F.C._1909",
+      "https://en.wikipedia.org/wiki/1910%E2%80%9311_Prima_Categoria"
+    ],
+    "notes": "Founded on 3 October 1909 in Bologna; orchestrated by the Austrian Emilio Arnstein, Carlo Sandoni sponsor and general manager, Swiss Louis Rauch president, Guido Della Valle vice-president, Enrico Penaglia secretary, Sergio Lampronti cashier. First match 20 March 1910 v Virtus 9-1 (Arrigo Gradi captain). Won the regional league, then the Veneto-Emilia group (finished 3rd of four, 6 games, in 1910-11, 4th in 1911-12, 5th and 6th in 1912-13 groups). 'Bologna' is the club; the page gives no nickname before the Rossoblu."
+  },
+  {
+    "id": "boston-town",
+    "name": "Boston Town",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Boston_Town_F.C.",
+      "https://en.wikipedia.org/wiki/1900%E2%80%9301_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/1902%E2%80%9303_FA_Cup_qualifying_rounds",
+      "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)",
+      "https://en.wikipedia.org/wiki/1932%E2%80%9333_FA_Cup"
+    ],
+    "notes": "R-523: 1 FA Cup tie rows in 1900-01, 1 FA Cup tie rows in 1901-02, 1 FA Cup tie rows in 1902-03 as printed on the Wikipedia qualifying pages. Boston (town from the name). Wikipedia Boston_Town_F.C. (read 2026-12-04): the 1964 club, renamed Boston Town in 1994; a hatnote names a \"Boston Town F.C. (1894)\" with no page read; not this club. Staged `boston` and `boston-united` are different records. Placeholder: no club page read that states this club; record is the name as printed on the FA Cup qualifying pages. confidence placeholder. | R-578: Boston, Lincolnshire; the 1925-26 FA Cup page links Boston Town to this article (not Boston United): formed 1894, called Boston Football Club after the First World War (Midland League 1921), \"Town\" re-adopted 1924, wound up June 1933 (Boston United was formed in its place). The article has no 1925-26 FA Cup text. R-578 (PM fold): dissolved 1933 as printed on the club page cited (no `dissolved` field in the schema). | R-584: 1926-27 FA Cup page prints Boston and links Boston Town F.C. (1920s): staged boston-fc (R-577 placeholder) merged here and deleted; the article says the club reverted to Boston Football Club after the First World War and re-adopted Town in 1924. | R-587: 1932-33 page prints Boston Town and links Boston Town F.C. (1920s), the article of this id: staged boston-town-1932 (R-583) merged here and deleted, its CSV rows repointed. The article says the club was wound up in June 1933 (no `dissolved` field).",
+    "founded": 1894,
+    "nameHistory": [
+      {
+        "name": "Boston",
+        "from": 1921,
+        "to": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)"
+        ]
+      },
+      {
+        "name": "Boston Town",
+        "from": 1924,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Boston_Town_F.C._(1920s)"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "charlton-athletic",
+    "name": "Charlton Athletic",
+    "founded": 1905,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Charlton_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "R-104: founded 9 June 1905 by a group of 14- and 15-year-olds in East Street, Charlton, with no link to any church, school or existing club. Grounds Siemens Meadow (1905-07), Woolwich Common (1907-08), Pound Park (1908-13), Angerstein Lane (1913-15); then The Valley, a former chalk quarry (the 'Swamps'), first used in September 1919. Kent League 1919-20, Southern League 1920-21; elected to the Football League in 1921 with Aberdare Athletic (Third Division South). First League match a 1-0 win over Exeter City, Aug 1921; 16th in 1921-22 (13-11-18, 43-56, 37), 12th in 1922-23 (42). Reached the 1923 FA Cup quarter-finals, beating Manchester City, West Bromwich Albion and Preston North End, then lost to Bolton. Played at The Mount, Catford in 1923-24 under a failed merger with Catford Southend, then returned to The Valley."
+  },
+  {
+    "id": "chesterfield-fc",
+    "name": "Chesterfield",
+    "fullName": "Chesterfield Football Club",
+    "country": "england",
+    "origin": "other",
+    "founded": 1919,
+    "nicknames": [
+      {
+        "name": "The Spireites",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+        ]
+      }
+    ],
+    "nameHistory": [
+      {
+        "name": "Chesterfield Municipal",
+        "from": 1919,
+        "to": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+        ]
+      },
+      {
+        "name": "Chesterfield",
+        "from": 1920,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "notes": "R-329: decision in RESEARCH.md. The page prints the infobox dates 19 October 1866 'original' and 24 April 1919 'current'; the text says the 1867 club (staged `chesterfield-town`, the 1884 Chesterfield Town that joined the Football League in 1899) was followed in April 1919 by a council-formed club, Chesterfield Municipal, renamed Chesterfield FC in December 1920. Kept as its own id, not a rename of `chesterfield-town`. Founder members of the Third Division North 1921-22; Saltergate 1872-2010, then the SMH Group Stadium (capacity 10,600, opened 2010 as the B2net Stadium); FA Cup semi-finalists 1996-97; League Two champions 2010-11 and 2013-14, National League champions 2023-24. Page read to 100,000 of 138,753 characters. | R-439: not a duplicate of `chesterfield-town` (the R-329 decision stands, from the Wikipedia page: the 1919 club is a different club). Every 'Chesterfield' tie of the 1893-97 FA Cup uses `chesterfield-town`; this id is unused in those files (R-435 'probably the same club' is withdrawn)."
+  },
+  {
+    "id": "chilton-colliery-recreation",
+    "name": "Chilton Colliery Recreation",
+    "fullName": "Chilton Colliery Recreation",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_FA_Cup",
+      "https://en.wikipedia.org/wiki/Chilton_Colliery_Recreation"
+    ],
+    "notes": "R-574: table-only record: Chilton Colliery Recreation as printed in the 1925-26 FA Cup page (docs/data/facup_1925-26.csv, rounds 1 and 2 and round 3 proper; lost 0-3 to South Shields in round 3). No club article read; nothing else stated. | R-578: Chilton, County Durham; 1925-26 third round proper (beat Carlisle United and Rochdale, lost to South Shields); dissolved 1940 per the infobox. R-578 (PM fold): dissolved 1940 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1919
+  },
+  {
+    "id": "eccles-united",
+    "name": "Eccles United",
+    "country": "england",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_FA_Cup",
+      "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+    ],
+    "notes": "R-564 minimal record: printed name in the 1920-21 FA Cup first round proper (sixth qualifying round winner); lost 1-5 at Southend United on 8 January 1921 (Southend named first on the Wikipedia page). No club page read: founding, town and ground not researched. confidence placeholder. | R-578: Eccles, Greater Manchester; 1920-21 first round proper (lost 5-1 away to Southend United); wound up September 1929. R-578 (PM fold): dissolved 1929 as printed on the club page cited (no `dissolved` field in the schema).",
+    "founded": 1901,
+    "nameHistory": [
+      {
+        "name": "Springfield Athletic",
+        "from": 1901,
+        "to": 1907,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+        ]
+      },
+      {
+        "name": "Eccles Borough",
+        "from": 1907,
+        "to": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+        ]
+      },
+      {
+        "name": "Eccles United",
+        "from": 1919,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Eccles_United_F.C."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fc-bern",
+    "name": "FC Bern",
+    "fullName": "FC Bern",
+    "origin": "other",
+    "country": "switzerland",
+    "sources": [
+      "https://de.wikipedia.org/wiki/Schweizer_Cup_(Fussball,_M%C3%A4nner)_1925/26"
+    ],
+    "notes": "R-283: Runner-up of the 1925-26 Swiss Cup (lost 2-1 to Grasshopper Club Zürich, 11 April 1926). Minimal record: no founding date or ground read."
+  },
+  {
+    "id": "ferencvarosi-tc",
+    "name": "FTC",
+    "fullName": "Ferencvárosi Torna Club",
+    "country": "hungary",
+    "founded": 1899,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC",
+      "https://en.wikipedia.org/wiki/1949%E2%80%9350_Nemzeti_Bajnoks%C3%A1g_I"
+    ],
+    "notes": "Founded 3 May 1899 by Ferenc Springer and residents of the ninth district. 1901: 10 Feb v BTC (called the first championship match, not recognised by the federation); 25 Mar lost 0-9 to Vienna Cricketers (first international); 21 Apr lost 3-5 to MUE (first official match); 16 Jun beat Budapesti SC 5-1 (first win). Third in the 1901 championship (3 wins, 1 draw, 4 defeats, 7 points). First title 1903.",
+    "nameHistory": [
+      {
+        "name": "ÉDOSZ SE",
+        "from": 1950,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+        ]
+      },
+      {
+        "name": "Kinizsi",
+        "from": 1951,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+        ]
+      },
+      {
+        "name": "Ferencvárosi Torna Club",
+        "from": 1956,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Ferencv%C3%A1rosi_TC"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fk-austria-wien",
+    "name": "Wiener Amateur-SV",
+    "fullName": "Wiener Amateur-Sportverein",
+    "country": "austria",
+    "founded": 1911,
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/FK_Austria_Wien",
+      "https://en.wikipedia.org/wiki/1912%E2%80%9313_Austrian_football_championship",
+      "https://en.wikipedia.org/wiki/List_of_Austrian_football_champions"
+    ],
+    "notes": "Infobox founding 15 Mar 1911; traces to Wiener Cricketer (20 Oct 1910, Vienna), renamed Wiener Amateur-SV in Dec 1910; took the name Fußballklub Austria Wien on 28 Nov 1926. Played as SV Amateure in the first national league: eighth in 1911-12, fourth in 1912-13 (19 points), fifth in 1913-14. Founders and pre-1914 grounds not on the page.",
+    "nameHistory": [
+      {
+        "name": "Wiener Amateur-SV",
+        "from": 1910,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+        ]
+      },
+      {
+        "name": "FK Austria Wien",
+        "from": 1926,
+        "sources": [
+          "https://en.wikipedia.org/wiki/FK_Austria_Wien"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grasshopper-club-zurich",
+    "name": "Grasshoppers",
+    "fullName": "Grasshopper Club Zurich",
+    "founded": 1886,
+    "country": "switzerland",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Grasshopper_Club_Z%C3%BCrich",
+      "https://en.wikipedia.org/wiki/Swiss_Football_Association"
+    ],
+    "notes": "Founded 1 Sept 1886 by English student Tom E. Griffith; 1893 first Swiss team to play in Germany (1-0 v Strasbourg); founding member of the Swiss football association 7 Apr 1895; champion of the first Swiss championship 1897-98 (Serie A) and the first league-format championship 1899-1900. Early venues not named (Hardturm only 1929-2007)."
+  },
+  {
+    "id": "hertha-bsc",
+    "name": "Hertha",
+    "fullName": "Berliner Fußball-Club Hertha 92",
+    "founded": 1892,
+    "country": "germany",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hertha_BSC"
+    ],
+    "notes": "Formed 1892 as BFC Hertha 92 by four young men, named after a steamship. First played on the Exer on Schönhauser Allee (Prenzlauer Berg) to 1904, then the Schebera-Sportplatz in Gesundbrunnen; won the first Berlin championship final in 1905 and entered the 1906 German championship (Berliner FC Hertha 92 on the season page; its result is not on the pages read). Merged 1920 with Berliner Sport-Club into Hertha BSC. Stadion am Gesundbrunnen (\"Die Plumpe\") built 1923."
+  },
+  {
+    "id": "juventus",
+    "name": "Juventus",
+    "fullName": "Foot-Ball Club Juventus",
+    "founded": 1897,
+    "country": "italy",
+    "origin": "school",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juventus_FC",
+      "https://en.wikipedia.org/wiki/History_of_Juventus_F.C.",
+      "https://en.wikipedia.org/wiki/1905_Italian_Football_Championship"
+    ],
+    "notes": "Founded in Turin in late 1897 (convention 1 November 1897) as Sport-Club Juventus by students of the Massimo d'Azeglio Lyceum including Eugenio and Enrico Canfari; first meetings in the back room of the Canfari brothers' bicycle workshop at 42 Corso Re Umberto. Renamed Foot-Ball Club Juventus in 1899. Pink-and-black shirts until black-and-white stripes from 1901-02 (inspired by Notts County). Entered the championship in 1900 (lost 1-0 to Torinese on 11 March 1900). 1904: Marco Ajmone-Marsan steadied the finances and the training ground moved from Piazza d'Armi to the Velodromo Umberto I. Champions 1905 (final round of three, 6 points); president Alfred Dick left in 1906 with players to found Torino. Won the 1908 Federal Championship (not recognised by the FIGC) and the 1909 Italian (Italian-players-only) Championship (also disregarded). R-91 sources disagree on whether the page text names the foundation date (infobox 1 Nov 1897; text 'late 1897')."
+  },
+  {
+    "id": "llanelli",
+    "name": "Llanelli",
+    "fullName": "Llanelli Football Club",
+    "country": "wales",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals",
+      "https://en.wikipedia.org/wiki/1912–13_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/1920–21_Southern_Football_League",
+      "https://en.wikipedia.org/wiki/Welsh_Football_League_Division_One",
+      "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C.",
+      "https://en.wikipedia.org/wiki/Llanelli_A.F.C."
+    ],
+    "notes": "R-105: Welsh Cup finalist 1913-14 (0-0 at the Vetch Field, lost the replay 3-0 to Wrexham). Elected to the Southern League Division Two in 1912 as Llanelly (6th in 1912-13, 24 points); Welsh League champions 1913-14; Welsh Section 9th in 1920-21 (16 points) and resigned from the Southern League that summer. Spelling 'Llanelly' in the Southern League pages. Table-only record. | R-110 spelling: the id and name stay Llanelli. The club article (Llanelli_Town_A.F.C.) and the Welsh League and Welsh Cup list pages print Llanelli; only the Southern League season pages print the period spelling Llanelly, which is the same club. PM: later name(s) Llanelli AFC printed without a year (held in proposed/held_corrections.json). | R-578: The 1923-24 FA Cup page links Llanelli to Llanelli_A.F.C. (redirect to the Llanelli Town A.F.C. article): formed 1896; wound up 22 April 2013 and reformed as Llanelli Town; activities ceased about 1925-28 (\"three years in the wilderness\"); the 1925 Fulham tie is printed in the article.",
+    "nameHistory": [
+      {
+        "name": "Llanelli Town",
+        "from": 2013,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Llanelli_Town_A.F.C."
+        ]
+      }
+    ],
+    "founded": 1896
+  },
+  {
+    "id": "longa",
+    "name": "LONGA",
+    "fullName": "LONGA",
+    "origin": "other",
+    "country": "netherlands",
+    "sources": [
+      "https://nl.wikipedia.org/wiki/KNVB_Beker_1925/26"
+    ],
+    "notes": "R-283: Winner of the 1926 KNVB Beker (5-2 v De Spartaan, 13 June 1926, Utrecht). Minimal record: no town, founding date or ground read."
+  },
+  {
+    "id": "new-brighton",
+    "name": "New Brighton",
+    "founded": 1921,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/New_Brighton_A.F.C._(1921)",
+      "https://en.wikipedia.org/wiki/Sandheys_Park"
+    ],
+    "notes": "R-106: New Brighton A.F.C., formed in 1921 from the bankrupt South Liverpool club (staged separately from the 1890s `new-brighton-tower`); Sandheys Park, Rake Lane; Lancashire Combination 1921-23; elected to the Third Division North in 1923 when the division was enlarged to 22 clubs; top ten every season 1924-28, best finish third in 1924-25 (53 points level with Nelson, five behind champions Darlington); FA Cup fourth round in 1925-26 (0-2 Notts County). Nickname the Rakers. Last League match at Sandheys Park 2 September 1939."
+  },
+  {
+    "id": "olympique-de-marseille",
+    "name": "OM",
+    "fullName": "Olympique de Marseille",
+    "founded": 1899,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olympique_de_Marseille"
+    ],
+    "notes": "R-100: Omnisport club founded 1892 by René Dufaure de Montmirail as Football Club de Marseille, named Olympique de Marseille in 1899 (infobox 31 Aug 1899); rugby first, USFSA affiliation 1898, football from 1902. Stade de l'Huveaune (owned) from 1904. First Championnat du Littoral in 1904. No national title before 1914. Founder's name printed 'Montmirail' on the page (not 'Lajarte').",
+    "country": "france"
+  },
+  {
+    "id": "rotherham-united",
+    "name": "Rotherham United",
+    "fullName": "Rotherham United Football Club",
+    "country": "england",
+    "origin": "merger",
+    "founded": 1925,
+    "nicknames": [
+      {
+        "name": "The Millers",
+        "period": false,
+        "sources": [
+          "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+        ]
+      }
+    ],
+    "sources": [
+      "https://en.wikipedia.org/wiki/Rotherham_United_F.C."
+    ],
+    "notes": "R-329: infobox founded 27 May 1925, by the merger of Rotherham County (staged `rotherham-county`) and Rotherham Town (staged `rotherham-town`); the page traces its roots to 1877 as Thornhill FC. A merger of two staged clubs, so its own id. Millmoor 1907-2008, Don Valley Stadium in Sheffield 2008-12, New York Stadium since 2012 (capacity 12,021; AESSEAL New York Stadium). Football League 1925; Third Division North champions 1950-51; League Cup runners-up 1961 (inaugural); Third Division champions 1980-81; Fourth Division champions 1988-89; Football League/EFL Trophy winners 1995-96 and 2021-22; relegated to League Two in 2025-26. Colours yellow and black, red and white from about 1930. Page read to 100,000 of 173,756 characters."
+  },
+  {
+    "id": "sparta-prague",
+    "name": "Sparta Prague",
+    "fullName": "Athletic Club Sparta Praha",
+    "country": "czech-republic",
+    "founded": 1893,
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/AC_Sparta_Prague",
+      "https://rsssf.org/tableso/oost-habs-challenge.html"
+    ],
+    "notes": "Founded 16 Nov 1893 as Athletic Club Královské Vinohrady by young men round the Rudl brothers Václav, Bohumil and Rudolf (AC Sparta from 1894; the page gives no year for football). President Dr Petřík brought red shirts from Woolwich Arsenal in 1906. Won the 1903-04 Bohemian Challenge Cup tournament (CAFC 4-4, then 4-0 replay, 24 Apr 1904) but the final tournament was never played; withdrew before the 1904-05 semi-final. Josef Bělka (4 Bohemia caps) was a Sparta man in 1911."
+  },
+  {
+    "id": "stalybridge-celtic",
+    "name": "Stalybridge Celtic",
+    "founded": 1909,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Stalybridge_Celtic_F.C.",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "R-104: usually dated 1909 (an amateur club of the name may have existed in 1905); Lancashire and Cheshire Amateur League, Lancashire Combination 1911-12 (won in its first season but left for the Central League), Central League runners-up 1913-14 and again from 1919-20. Founder member of the Third Division North in 1921 (7th in 1921-22: 18-5-15, 62-63, 41; average attendance 5,480 in 1922, nearly 2,000 above neighbours Rochdale). 11th in 1922-23 (15-6-17, 42-47, 36) and marked 'resigned from league' in the table: the page says it could not attract enough support to justify a League side after two seasons; the resignation date is not given. Bower Fold (ground on the site since 1906). Cheshire County League Cup 1922, Manchester Senior Cup 1923."
+  },
+  {
+    "id": "tranmere-rovers",
+    "name": "Tranmere Rovers",
+    "founded": 1884,
+    "country": "england",
+    "origin": "cricket",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tranmere_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "R-104: founded 1884 as Belmont FC when the football sections of two cricket clubs merged; renamed Tranmere Rovers in Sept 1885 (Birkenhead). Steeles Field, then Ravenshaws Field (bought 1887, renamed Prenton Park 1895); the present Prenton Park opened 9 March 1912 with an 800-seat stand. West Lancashire League, Combination champions 1908, Lancashire Combination champions 1914; Central League after Leeds City Reserves were expelled in 1919. One of the clubs elected to found the Third Division North in 1921; first League match 27 Aug 1921, won 4-1 v Crewe Alexandra at Prenton Park. 18th in 1921-22 (9-11-18, 51-61, 29), 16th in 1922-23 (32). Bert Cooke managed from the early 1920s for 23 years in total."
+  },
+  {
+    "id": "wigan-borough",
+    "name": "Wigan Borough",
+    "founded": 1920,
+    "country": "england",
+    "origin": "other",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wigan_Borough_F.C.",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "R-104: Wigan United (1919) closed in 1920 after the Lancashire FA found it had paid players for lost time; Wigan Association was formed on 6 Nov 1920 and renamed Wigan Borough in Dec 1920 (to avoid confusion with the rugby league club). Finished 17th of 18 in the 1920-21 Lancashire Combination and was granted a Third Division North place for 1921-22 (with Barrow and Accrington Stanley). First League match 27 Aug 1921: beat Nelson 2-1 after trailing 0-1 (the Nelson page also gives the date, a 2-1 defeat by Wigan Borough; which ground is not stated). 17th in 1921-22 (11-9-18, 46-72, 31), 5th in 1922-23 (18-8-12, 64-39, 44). Resigned in 1931-32 and went out of business 26 Oct 1931 (liabilities 30,000 pounds); Wigan Athletic founded 1932. Ground Springfield Park."
+  }
+]

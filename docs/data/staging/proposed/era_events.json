@@ -1,0 +1,31 @@
+[
+  {
+    "id": "league-1894-reelection-bottom-three",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-09-01",
+    "effective": "1894-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.reElectionBottom",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-1894-reelection-bottom-three"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League",
+      "https://en.wikipedia.org/wiki/1896%E2%80%9397_Football_League"
+    ],
+    "notes": "The 1894-95 League page says re-election 'had concerned the clubs which finished in the bottom four of the league' and that 'as of the 1894-95 season the re-election requirement was reduced to the last three clubs' (that page words it for Division Two); the 1896-97 page (per R-406) says the bottom three sought re-election from 1894-95 to 1920-21. No page read gives the day of the decision, so announced = effective = the season opening (certainty season). Message text for the language bundle: 'From this season only the three clubs at the foot of a division must seek re-election at the annual meeting, not four.' Core baseline holds reElectionBottom 4. league.promotion TEST_MATCHES 1892-98 needs no event: core league-1892-second-division (verified, 1892-09-01) sets it and core league-1898-automatic-promotion ends it."
+  }
+]

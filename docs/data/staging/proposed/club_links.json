@@ -1,0 +1,368 @@
+[
+  {
+    "id": "accrington--accrington-cricket-club--landlord",
+    "club": "accrington",
+    "institution": "accrington-cricket-club",
+    "relation": "landlord",
+    "from": "1878",
+    "channels": [
+      "ground"
+    ],
+    "strength": 1,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/accrington.md",
+      "https://en.wikipedia.org/wiki/Accrington_F.C.",
+      "https://en.wikipedia.org/wiki/Thorneyholme_Road"
+    ],
+    "notes": "Cricket club's field; no founding or money tie found."
+  },
+  {
+    "id": "aston-villa--villa-cross-wesleyan-chapel--founded-by",
+    "club": "aston-villa",
+    "institution": "villa-cross-wesleyan-chapel",
+    "relation": "founded-by",
+    "from": "1874",
+    "until": "1877",
+    "channels": [],
+    "strength": 0,
+    "endReason": "lapsed",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/aston-villa.md",
+      "https://en.wikipedia.org/wiki/History_of_Aston_Villa_F.C._(1874%E2%80%931961)"
+    ],
+    "notes": "Heritage only. Year of lapse not sourced (1877 is when committee men such as McGregor joined)."
+  },
+  {
+    "id": "blackburn-rovers--blackburn-shrewsbury-old-boys--founded-by",
+    "club": "blackburn-rovers",
+    "institution": "blackburn-shrewsbury-old-boys",
+    "relation": "founded-by",
+    "from": "1875",
+    "channels": [],
+    "strength": 0,
+    "endReason": "lapsed",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/blackburn-rovers.md",
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Blackburn_Rovers_F.C."
+    ],
+    "notes": "Heritage only; no backing found."
+  },
+  {
+    "id": "blackburn-rovers--st-leger-hotel-blackburn--meeting-place",
+    "club": "blackburn-rovers",
+    "institution": "st-leger-hotel-blackburn",
+    "relation": "meeting-place",
+    "from": "1875-11-05",
+    "channels": [],
+    "strength": 0,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/blackburn-rovers.md",
+      "https://en.wikipedia.org/wiki/Blackburn_Rovers_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Blackburn_Rovers_F.C."
+    ],
+    "notes": "Founding meeting only."
+  },
+  {
+    "id": "bolton-wanderers--christ-church-bolton--founded-by",
+    "club": "bolton-wanderers",
+    "institution": "christ-church-bolton",
+    "relation": "founded-by",
+    "from": "1874",
+    "until": "1877",
+    "channels": [],
+    "strength": 0,
+    "endReason": "quarrel",
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/bolton-wanderers.md",
+      "https://en.wikipedia.org/wiki/Bolton_Wanderers_F.C."
+    ],
+    "notes": "Left the church grounds in 1877 after a falling-out with the vicar (repo club file; Wikipedia)."
+  },
+  {
+    "id": "burnley--burnley-rovers-rugby-club--founded-by",
+    "club": "burnley",
+    "institution": "burnley-rovers-rugby-club",
+    "relation": "founded-by",
+    "from": "1882",
+    "until": "1882",
+    "channels": [],
+    "strength": 0,
+    "endReason": "unknown",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/burnley.md",
+      "https://en.wikipedia.org/wiki/Burnley_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Burnley_F.C.",
+      "https://www.clarets-mad.co.uk/feat/edx1/in_the_beginning__burnley_fc_1880_to_1890_797560/index.shtml"
+    ],
+    "notes": "Rugby club switched code and became the club."
+  },
+  {
+    "id": "burnley--burnley-cricket-club--landlord",
+    "club": "burnley",
+    "institution": "burnley-cricket-club",
+    "relation": "landlord",
+    "from": "1883",
+    "channels": [
+      "ground"
+    ],
+    "strength": 1,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/burnley.md",
+      "https://en.wikipedia.org/wiki/Burnley_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Burnley_F.C.",
+      "https://www.clarets-mad.co.uk/feat/edx1/in_the_beginning__burnley_fc_1880_to_1890_797560/index.shtml"
+    ],
+    "notes": "Turf Moor shared with the cricket club."
+  },
+  {
+    "id": "burnley--charles-massey--patron",
+    "club": "burnley",
+    "person": "charles-massey",
+    "relation": "patron",
+    "from": "1882",
+    "channels": [
+      "money"
+    ],
+    "strength": 2,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/burnley.md",
+      "https://en.wikipedia.org/wiki/Burnley_F.C.",
+      "https://en.wikipedia.org/wiki/History_of_Burnley_F.C.",
+      "https://www.clarets-mad.co.uk/feat/edx1/in_the_beginning__burnley_fc_1880_to_1890_797560/index.shtml"
+    ],
+    "notes": "Benefactor, the main early income [Clarets Mad]. Person id not in staging or core people: the people lane creates it (dates unknown). Strength is a placeholder."
+  },
+  {
+    "id": "derby-county--derbyshire-ccc--founded-by",
+    "club": "derby-county",
+    "institution": "derbyshire-ccc",
+    "relation": "founded-by",
+    "from": "1884",
+    "channels": [
+      "ground",
+      "members",
+      "standing"
+    ],
+    "strength": 3,
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/derby-county.md",
+      "https://en.wikipedia.org/wiki/History_of_Derby_County_F.C._(1884%E2%80%931967)",
+      "https://spartacus-educational.com/Fderby.htm"
+    ],
+    "notes": "The only League club of 1888-89 with a living founding body: ground, colours (amber, chocolate, blue), committee."
+  },
+  {
+    "id": "everton--st-domingo-methodist-chapel-liverpool--founded-by",
+    "club": "everton",
+    "institution": "st-domingo-methodist-chapel-liverpool",
+    "relation": "founded-by",
+    "from": "1878",
+    "until": "1879",
+    "channels": [],
+    "strength": 0,
+    "endReason": "unknown",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/everton.md",
+      "https://en.wikipedia.org/wiki/History_of_Everton_F.C.",
+      "https://spartacus-educational.com/Feverton.htm"
+    ],
+    "notes": "Renamed Everton Nov 1879; no live tie."
+  },
+  {
+    "id": "everton--john-houlding-1833--patron",
+    "club": "everton",
+    "person": "john-houlding-1833",
+    "relation": "patron",
+    "from": "1884",
+    "until": "1892",
+    "channels": [
+      "ground",
+      "money",
+      "standing"
+    ],
+    "strength": 3,
+    "endReason": "quarrel",
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/everton.md",
+      "https://en.wikipedia.org/wiki/History_of_Everton_F.C.",
+      "https://spartacus-educational.com/Feverton.htm"
+    ],
+    "notes": "Brewer, president and landlord (bought the Anfield field); left over a rent dispute in 1892 and founded Liverpool. One row covers patron and landlord (channel ground)."
+  },
+  {
+    "id": "notts-county--nottinghamshire-ccc--landlord",
+    "club": "notts-county",
+    "institution": "nottinghamshire-ccc",
+    "relation": "landlord",
+    "from": "1883",
+    "channels": [
+      "ground"
+    ],
+    "strength": 1,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/notts-county.md",
+      "https://en.wikipedia.org/wiki/Notts_County_F.C."
+    ],
+    "notes": "Trent Bridge from 1883; no founding body (gentlemen's club of bankers, solicitors, lace men)."
+  },
+  {
+    "id": "preston-north-end--preston-north-end-cricket-club--section-of",
+    "club": "preston-north-end",
+    "institution": "preston-north-end-cricket-club",
+    "relation": "section-of",
+    "from": "1863",
+    "channels": [
+      "ground",
+      "members"
+    ],
+    "strength": 2,
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/preston-north-end.md",
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C.",
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "The club is the old cricket club; leased Deepdale 1875."
+  },
+  {
+    "id": "preston-north-end--william-sudell-1850--patron",
+    "club": "preston-north-end",
+    "person": "william-sudell-1850",
+    "relation": "patron",
+    "from": "1881",
+    "channels": [
+      "jobs",
+      "money"
+    ],
+    "strength": 3,
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/preston-north-end.md",
+      "https://en.wikipedia.org/wiki/History_of_Preston_North_End_F.C.",
+      "https://en.wikipedia.org/wiki/Preston_North_End_F.C."
+    ],
+    "notes": "Mill manager, chairman, ran the team; found the Scots jobs at his mill. Embezzlement conviction (1895) is later reference data, not a 1888 fact."
+  },
+  {
+    "id": "stoke--north-staffordshire-railway-stoke-works--founded-by",
+    "club": "stoke",
+    "institution": "north-staffordshire-railway-stoke-works",
+    "relation": "founded-by",
+    "from": "1863",
+    "channels": [],
+    "strength": 0,
+    "endReason": "unknown",
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/stoke.md",
+      "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C.",
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "Club's own claim; origin disputed; no live tie."
+  },
+  {
+    "id": "stoke--stoke-victoria-athletic-club--absorbed",
+    "club": "stoke",
+    "institution": "stoke-victoria-athletic-club",
+    "relation": "absorbed",
+    "from": "1878",
+    "until": "1878",
+    "channels": [
+      "ground"
+    ],
+    "strength": 0,
+    "endReason": "unknown",
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/stoke.md",
+      "https://en.wikipedia.org/wiki/History_of_Stoke_City_F.C.",
+      "https://en.wikipedia.org/wiki/Stoke_City_F.C."
+    ],
+    "notes": "The 1878 merger brought the Victoria Ground; the body ended in the merger."
+  },
+  {
+    "id": "west-bromwich-albion--salters-spring-works--works-team-of",
+    "club": "west-bromwich-albion",
+    "institution": "salters-spring-works",
+    "relation": "works-team-of",
+    "from": "1878",
+    "channels": [
+      "members"
+    ],
+    "strength": 1,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/west-bromwich-albion.md",
+      "https://en.wikipedia.org/wiki/West_Bromwich_Albion_F.C.",
+      "https://spartacus-educational.com/Fwba.htm"
+    ],
+    "notes": "Men from the works; no works control or money found. Strength is a placeholder."
+  },
+  {
+    "id": "wolverhampton-wanderers--st-lukes-church-school-blakenhall--founded-by",
+    "club": "wolverhampton-wanderers",
+    "institution": "st-lukes-church-school-blakenhall",
+    "relation": "founded-by",
+    "from": "1877",
+    "channels": [
+      "members"
+    ],
+    "strength": 1,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/wolverhampton-wanderers.md",
+      "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Weak: secretary Addenbrooke was a St Luke's teacher."
+  },
+  {
+    "id": "wolverhampton-wanderers--blakenhall-wanderers-cricket-club--absorbed",
+    "club": "wolverhampton-wanderers",
+    "institution": "blakenhall-wanderers-cricket-club",
+    "relation": "absorbed",
+    "from": "1879",
+    "until": "1879",
+    "channels": [],
+    "strength": 0,
+    "endReason": "unknown",
+    "confidence": "verified",
+    "sources": [
+      "docs/data/history/clubs/wolverhampton-wanderers.md",
+      "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "Merger Aug 1879."
+  },
+  {
+    "id": "wolverhampton-wanderers--northampton-brewery-company--landlord",
+    "club": "wolverhampton-wanderers",
+    "institution": "northampton-brewery-company",
+    "relation": "landlord",
+    "from": "1889",
+    "channels": [
+      "ground"
+    ],
+    "strength": 1,
+    "confidence": "unverified",
+    "sources": [
+      "docs/data/history/clubs/wolverhampton-wanderers.md",
+      "https://en.wikipedia.org/wiki/History_of_Wolverhampton_Wanderers_F.C.",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Wanderers_F.C."
+    ],
+    "notes": "After the 1888-89 start; start-of-game state is none. Company name unverified."
+  }
+]

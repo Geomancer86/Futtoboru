@@ -47,6 +47,12 @@ public final class GameplayRun {
         public int days;
         /** stop when this many seasons rolled over (1 May) and the next league season exists (0: no season stop) */
         public int seasons;
+        /** LG-1892h: stop on the morning of this day (null: no date stop) */
+        public LocalDate until;
+        /** LG-1892h: called once on the new game before the first day (era stubs of a lane's test) */
+        public java.util.function.Consumer<PlayerBot> setup;
+        /** LG-1892h: called after each day's checks (a probe of the run, e.g. a fingerprint on a date) */
+        public java.util.function.Consumer<GameplayRun> afterDay;
         /** the manual save + load on these days of each run (days since the start) */
         public Set<Integer> manualReloadDays = new HashSet<>();
         /** the autosave reloaded on the first autosave day of each of these months (1-12) */
@@ -56,7 +62,10 @@ public final class GameplayRun {
         /** fail when a single day takes longer than this (ms; rollover days included) */
         public long msMaxDay = 15_000;
         /** at most this many dismissals (all clubs) in a season */
-        public int dismissalsPerSeason = 3;
+        // FIX-AGM: 5-6 in 1888-89 over seeds 1888-1891 (1-3 at the annual meeting, the rest in-season at clubs deep in
+        // debt); develop before AGM-01 already had 4-5 (BUG-08's double-counted overdraft), bound 3 was stale.
+        // FIX-ECO: no in-season running costs in the close season: 3, 3, 4, 5 over seeds 1888-1891
+        public int dismissalsPerSeason = 5;
         /**
          * On this day the bot's committee has lost patience (two warnings, confidence 5, the last warning long ago):
          * its own weekly judgement dismisses him (G-05) and he plays on as a job seeker (J-01). Null: never.
@@ -70,6 +79,17 @@ public final class GameplayRun {
         public static Plan of(long seed) {
             Plan p = new Plan();
             p.seed = seed;
+            if (PlayerBot.onEcs()) {
+                // ECS-CAREER: a bot career on the ECS engine (-Dbot.engine=ecs) plays every match of the world on it;
+                // 1888-89 measured ~1.3 s a day mean, 16.5 s on the 2 Feb 1889 Saturday (16 threads): the instant
+                // result's budgets would stop the run on time alone, not on a broken invariant
+                p.msPerDayBudget = 3_000;
+                p.msMaxDay = 60_000;
+                // ECS results are more lopsided (seed 1888: H/D/A 63/16/19 %): 6 dismissals in 1888-89 (Derby County
+                // twice, Sheffield Wednesday in-season; Bolton, Everton, Notts County at the annual meeting), each
+                // through G-05's warnings, the 5-6 FIX-AGM measured before FIX-ECO
+                p.dismissalsPerSeason = 6;
+            }
             return p;
         }
     }
@@ -85,12 +105,26 @@ public final class GameplayRun {
     public final List<String> seasonLines = new ArrayList<>();
     public final List<Integer> dismissalsBySeason = new ArrayList<>();
     public int moved;
+    /** SQD-03b: AI-to-AI approaches made, of them men who left or were let go, and the most men listed at once */
+    public int aiApproaches;
+    public int aiMoves;
+    public int aiLetGo;
+    public int aiMostListed;
+    private final Set<Long> aiSeen = new HashSet<>();
+    private final Set<Long> aiSettled = new HashSet<>();
     public int released;
     public int stayed;
     public int joined;
     public String fingerprint;
     public String failure;
     private long startedAt;
+    /** LP-01: the first day played and the milliseconds of each day, for the loop probe. */
+    private LocalDate firstDay;
+    private final Map<LocalDate, Long> dayMillis = new java.util.TreeMap<>();
+    /** LP-01b: the day of the first match of the human's club, the presses before it, and his League match days. */
+    private LocalDate firstKickOff;
+    private int pressesToKickOff;
+    private final Set<LocalDate> leagueMatchDays = new java.util.TreeSet<>();
 
     private final Set<String> injuriesSeen = new HashSet<>();
     private Map<Long, Long> clubOfPlayer;
@@ -159,11 +193,20 @@ public final class GameplayRun {
         startedAt = System.currentTimeMillis();
         long start = startedAt;
         bot = PlayerBot.newGame(plan.seed, plan.strategy);
+        if (plan.setup != null) {
+            plan.setup.accept(bot);
+        }
         bot.app.getGameEngine().getAutosave().setEnabled(true);
         noErrors();
         clubOfPlayer = clubOfPlayer(bot.game());
-        int budget = plan.days > 0 ? plan.days : plan.seasons * 420 + 60;
+        int budget = plan.days > 0 ? plan.days : plan.seasons > 0 ? plan.seasons * 420 + 60 : 0;
+        if (plan.until != null) {
+            budget = Math.max(budget, (int) java.time.temporal.ChronoUnit.DAYS.between(bot.today(), plan.until));
+        }
         while (true) {
+            if (plan.until != null && !bot.today().isBefore(plan.until)) {
+                break;
+            }
             if (plan.days > 0 && days >= plan.days) {
                 break;
             }
@@ -175,8 +218,12 @@ public final class GameplayRun {
         }
         endOfRun();
         millis = System.currentTimeMillis() - start;
-        check(millis / Math.max(1, days) <= plan.msPerDayBudget, "mean " + millis / Math.max(1, days)
-                + " ms a day, budget " + plan.msPerDayBudget);
+        // D55 Q-8 (producer, 2026-12-03): speed is information, never a gate; a loaded machine ran clean develop at
+        // ~300 ms a day against the 250 budget. The run reports its pace; only invariants fail it.
+        long perDay = millis / Math.max(1, days);
+        if (perDay > plan.msPerDayBudget) {
+            System.out.println("AUTOTEST pace (info, D55): mean " + perDay + " ms a day, reference " + plan.msPerDayBudget);
+        }
     }
 
     void check(boolean ok, String what) {
@@ -190,11 +237,48 @@ public final class GameplayRun {
 
     boolean nextSeasonReady() {
         for (League l : bot.game().getMainAuthority().getLeagues()) {
-            if (l.getEditions().size() < seasonsDone() + 1) {
+            if (l.isLapsed()) {
+                continue; // LG-1892e: a lapsed league has no next season
+            }
+            // ALL-01b: a league founded during the run (the Alliance, 1889) has had fewer seasons
+            int first = l.getEditions().isEmpty() || l.getEditions().get(0).getStartDate() == null ? 1888
+                    : l.getEditions().get(0).getStartDate().getYear();
+            if (l.getEditions().size() < seasonsDone() + 1 - Math.max(0, first - 1888)) {
                 return false;
             }
         }
         return true;
+    }
+
+    /** SQD-03b: counts the approaches between AI clubs (kept a while after they settle) and the men listed */
+    private void countAiApproaches() {
+        SaveGame g = bot.game();
+        Long mine = g.getCurrentClub() != null ? g.getCurrentClub().getId() : null; // null: between posts
+        for (com.rndmodgames.futtoboru.data.recruitment.Approach a : g.getApproaches()) {
+            Club own = g.getClubById(a.getOwnClub());
+            Club rival = g.getClubById(a.getClub());
+            if (own == null || rival == null || own.getId().equals(mine) || rival.getId().equals(mine)) {
+                continue;
+            }
+            if (aiSeen.add(a.getId())) {
+                aiApproaches++;
+            }
+            if (!a.isOpen() && aiSettled.add(a.getId())) {
+                if (a.isReleased()) {
+                    aiLetGo++;
+                }
+                if (com.rndmodgames.futtoboru.data.recruitment.Approach.LEFT.equals(a.getStatus())) {
+                    aiMoves++;
+                }
+            }
+        }
+        if (bot.today().getDayOfWeek() == DayOfWeek.TUESDAY) {
+            int listed = 0;
+            for (Club c : ContractManager.uniqueClubs(g)) {
+                listed += com.rndmodgames.futtoboru.engine.recruitment.OpenToOffers.listed(c).size();
+            }
+            aiMostListed = Math.max(aiMostListed, listed);
+        }
     }
 
     private void day() {
@@ -204,6 +288,12 @@ public final class GameplayRun {
         long t0 = System.nanoTime();
         Map<String, Integer> fit = bot.playDay();
         long ms = (System.nanoTime() - t0) / 1_000_000;
+        if (firstDay == null) {
+            firstDay = today;
+        }
+        dayMillis.put(today, ms);
+        humanMatches(today);
+        countAiApproaches();
         days++;
         if (ms > slowestDay) {
             slowestDay = ms;
@@ -215,7 +305,11 @@ public final class GameplayRun {
         noErrors();
         String w = where();
         GameInvariants.oneClubPerMan(w, bot.game());
+        GameInvariants.oneLeaguePerClub(w, bot.game());
         GameInvariants.todaysSides(w, bot.game(), fit, today);
+        // INV-01: something to press at every stop, no stuck letter or offer queue
+        GameInvariants.noDeadEnd(w, bot.game(), bot.app.getGameEngine().getNextGameAction());
+        GameInvariants.wayForward(w, bot.game(), GameInvariants.Stop.of(bot.app.getGameEngine(), bot.game()));
         countInjuries();
         rolloverBookkeeping();
 
@@ -226,6 +320,9 @@ public final class GameplayRun {
         }
         if (now.getMonthValue() == 9 && now.getDayOfMonth() == 1) {
             GameInvariants.clubsAtSeasonStart(w, bot.game(), bot.game().getActiveJobOpenings());
+        }
+        if (plan.afterDay != null) {
+            plan.afterDay.accept(this);
         }
         // saves and reloads
         if (plan.manualReloadDays.contains(days)) {
@@ -270,6 +367,11 @@ public final class GameplayRun {
         GameInvariants.finishedCupsLeaveNoTies(w, g);
         GameInvariants.values(w, g, bot.today());
         GameInvariants.injuriesHeal(w, g, bot.today());
+        GameInvariants.perceivedRangesHoldTheTruth(w, g, bot.app.random());
+        GameInvariants.shortlistsAreSound(w, g);
+        GameInvariants.signingsAreSound(w, g);
+        GameInvariants.training(w, g);
+        GameInvariants.leagueCondition(w, g, days);
         GameInvariants.contracts(w, g, bot.app.getGameEngine().getContractManager().runningSeason(g));
     }
 
@@ -325,6 +427,15 @@ public final class GameplayRun {
     }
 
     /** At each 1 May rollover: who stayed, moved, left, joined; the season's dismissals; re-election places. */
+    /**
+     * DISMISS-1891: rate-based, a fifth of the clubs with a committee (the plan's number stays the floor). The world
+     * grew after the bound of 5 was set for 35 clubs: the Alliance 1889, Scotland and the non-league clubs 1890.
+     */
+    int dismissalBound(SaveGame g) {
+        return com.rndmodgames.futtoboru.engine.SeasonGuards.dismissalBound(
+                com.rndmodgames.futtoboru.engine.SeasonGuards.committeeClubs(g.getAllClubs()), plan.dismissalsPerSeason);
+    }
+
     private void rolloverBookkeeping() {
         SaveGame g = bot.game();
         Integer cs = g.getContractsSeason();
@@ -348,8 +459,8 @@ public final class GameplayRun {
             int d = GameInvariants.dismissals(g) - dismissalsAtSeasonStart;
             dismissalsBySeason.add(d);
             dismissalsAtSeasonStart = GameInvariants.dismissals(g);
-            check(d <= plan.dismissalsPerSeason, d + " secretaries dismissed in the season (bound "
-                    + plan.dismissalsPerSeason + ")");
+            int bound = dismissalBound(g);
+            check(d <= bound, d + " secretaries dismissed in the season (bound " + bound + ")");
             seasonLines.add(seasonLine(g, cs - 1));
             checkSaveRoundTrip();
         }
@@ -369,6 +480,8 @@ public final class GameplayRun {
         String text = SaveCodec.encode(g, "round trip", LocalDateTime.of(2000, 1, 1, 0, 0));
         String live = GameFingerprint.of(g).toString();
         LoadResult back = SaveCodec.decode(text);
+        // FIX-CLUBREF: the decode bound the database to the copy; the bot plays on with the live game
+        SaveCodec.rebind(g);
         check(back.isLoaded(), "the round trip does not load: " + back);
         String loaded = GameFingerprint.of(back.getGame()).toString();
         if (!live.equals(loaded)) {
@@ -514,13 +627,69 @@ public final class GameplayRun {
                 + "%d days unemployed", a.lettersRead, a.injuryLetters, a.committeeLetters, a.reElectionLetters,
                 a.drawsOpened, a.matchesPrepared, a.autoPicks, a.tinkers, a.termsSent, a.offersRaised, a.jobsAccepted,
                 a.unemployedDays));
+        out.add(String.format(Locale.ROOT, "- signings: %d recruitment letters, %d offers (%d meeting his ask), %d signed, "
+                + "%d registered, %d refused, %d voted down; approaches %d countered, %d let go", a.recruitmentLetters,
+                a.offersMade, a.asksMet, a.signed, a.registrations, a.refusals, a.votedDown, a.counters, a.letGo));
+        out.add("- AI-to-AI approaches: " + aiApproaches + " made, " + aiMoves + " moves, " + aiLetGo
+                + " let go, most men listed at once " + aiMostListed);
         out.add("- dismissals by season: " + dismissalsBySeason + ", running season "
                 + bot.app.getGameEngine().getContractManager().runningSeason(bot.game()) + ", next action "
                 + bot.app.getGameEngine().getNextGameAction() + ", contracts season " + bot.game().getContractsSeason()
                 + " (" + ContractManager.MESSAGE_CLOSE_SEASON + " letters "
                 + bot.game().getAllMessages().stream().filter(m -> ContractManager.MESSAGE_CLOSE_SEASON
                         .equals(m.getMessageType())).count() + ")");
+        out.add("- levers pulled (LP-02): " + bot.leversPulled);
+        out.addAll(loopLines().stream().map(l -> "- " + l).toList());
         return out;
+    }
+
+    /** LP-01b: notes the first match of the human's club and his League match days, once {@code today} is played. */
+    private void humanMatches(LocalDate today) {
+        Club club = bot.game().getCurrentClub();
+        if (club == null) {
+            return;
+        }
+        for (Match m : club.getPlayedMatches()) {
+            if (m.getMatchDateTime() == null || !m.getMatchDateTime().toLocalDate().equals(today)) {
+                continue;
+            }
+            if (firstKickOff == null) {
+                firstKickOff = today;
+                pressesToKickOff = bot.presses;
+            }
+            if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH) {
+                leagueMatchDays.add(today);
+            }
+        }
+    }
+
+    /** LP-01: the loop probe of each report season (July to June) the run played, as {@code loop ...} lines. */
+    public List<String> loopLines() {
+        List<String> out = new ArrayList<>();
+        if (firstDay == null) {
+            return out;
+        }
+        out.add(LoopProbe.firstKickOffLine(firstDay, firstKickOff, pressesToKickOff));
+        LocalDate last = bot.today().minusDays(1);
+        for (int y = reportYear(firstDay); y <= reportYear(last); y++) {
+            LocalDate from = firstDay.isAfter(LocalDate.of(y, 7, 1)) ? firstDay : LocalDate.of(y, 7, 1);
+            LocalDate to = last.isBefore(LocalDate.of(y + 1, 6, 30)) ? last : LocalDate.of(y + 1, 6, 30);
+            String title = y + "-" + String.valueOf(y + 1).substring(2);
+            LoopProbe.Result r = LoopProbe.analyse(title, bot.loop, from, to, dayMillis);
+            out.addAll(r.lines());
+            out.add(LoopProbe.decisionsPerWeekLine(r, leagueMatchDays));
+        }
+        return out;
+    }
+
+    /** LP-02: the loop probe of the days {@code from}..{@code to} played. */
+    public LoopProbe.Result loopResult(String title, LocalDate from, LocalDate to) {
+        return LoopProbe.analyse(title, bot.loop, from, to, dayMillis);
+    }
+
+    /** LP-02: the human's League match days so far. */
+    public Set<LocalDate> leagueMatchDays() {
+        return Collections.unmodifiableSet(leagueMatchDays);
     }
 
     /** Appends {@code lines} under {@code title} to target/autotest/{@code scenario}.md (the file is replaced per JVM). */

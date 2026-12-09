@@ -256,6 +256,33 @@ class EventReportTests {
         assertFalse(calm.hasDisputedGoal());
     }
 
+    /** EV-POST: a goalless match where Ross struck the bar: the report says so, in every language. */
+    private static MatchEventLog offTheBar() {
+        MatchEventLog log = new MatchEventLog(HZ, 45, Surface.DRY.ordinal(), 0);
+        log.add(0, MatchEventType.KICK_OFF, H, ref(H, 8), -1, 0, 0, 1);
+        log.add(30 * MIN, MatchEventType.SHOT, H, ref(H, 7), -1, 40, 0, 250 << 1);
+        log.add(30 * MIN + 8, MatchEventType.WOODWORK, H, ref(H, 7), -1, 50, 0, MatchEvent.WOODWORK_BAR);
+        log.add(45 * MIN - 1, MatchEventType.HALF_TIME, -1, -1, -1, 0, 0, 0);
+        log.add(45 * MIN + 100, MatchEventType.KICK_OFF, A, ref(A, 8), -1, 0, 0, 1);
+        log.add(90 * MIN - 1, MatchEventType.FULL_TIME, -1, -1, -1, 0, 0, 0);
+        return log;
+    }
+
+    @Test
+    void theReportSaysWhoStruckTheBar() {
+        Properties en = bundles.get("BaseBundle_en_uk");
+        Match m = match(offTheBar());
+        MatchFacts.Play play = MatchFacts.of(game, m).play();
+        assertEquals(MatchEventType.WOODWORK, play.incidents().get(0).type());
+        assertEquals("Ross", play.incidents().get(0).name());
+        String text = MatchReport.of(game, m, en::getProperty).getParagraph();
+        assertTrue(text.contains("Ross of Preston North End"), text);
+        assertTrue(containsOneOf(text, en, "report_woodwork_bar", 2), text);
+        for (Map.Entry<String, Properties> b : bundles.entrySet()) {
+            assertClean(MatchReport.of(game, m, b.getValue()::getProperty), b.getKey());
+        }
+    }
+
     @Test
     void everyLanguageReadsCleanAndAMatchAlwaysReadsTheSame() {
         for (Map.Entry<String, Properties> b : bundles.entrySet()) {

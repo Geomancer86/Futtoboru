@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1959,1,universitario-de-deportes,18,14,1,3,43,19,29,"first-stage table (90 matches); title liguilla, won it and was champion (liguilla table 33 points after 22 games)",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,2,centro-iqueno-lima,18,10,4,4,34,27,24,first-stage table; title liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,3,sport-boys,18,10,2,6,28,18,22,first-stage table; title liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,4,deportivo-municipal-lima,18,6,6,6,26,24,18,first-stage table; title liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,5,sporting-cristal,18,7,3,8,30,31,17,first-stage table; title liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,6,ciclista-lima,18,6,5,7,35,34,17,first-stage table; relegation liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,7,alianza-lima,18,5,4,9,30,33,14,first-stage table; relegation liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,8,mariscal-castilla,18,4,6,8,27,34,14,first-stage table; relegation liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,9,atletico-chalaco,18,5,3,10,29,45,13,first-stage table; relegation liguilla,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959
+1959,10,union-america-lima,18,4,4,10,16,33,12,"first-stage table; relegation liguilla, finished last (14 points after 22 games) and was relegated",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1959

@@ -77,6 +77,28 @@ public record PitchParams(double lengthM, double widthM, double goalWidthM, doub
         return base.withNets(seasonStartYear >= 1891).withMarkings(marks);
     }
 
+    /**
+     * ERA-94: equipment and markings from the era data of the match's day ({@code EraProfile.at(date)}): nets from
+     * {@code rules.goalNets}; {@code rules.penaltyArea} {@code LINE_1891} gives the twelve-yard line, the goal-area arcs
+     * and the centre circle, {@code BOX_1902} the penalty area and goal-area box (with the centre circle); {@code NONE}
+     * (1888-91) no markings. Same values as {@link #forSeason} on every League match day; a date before the 1 September
+     * change days (a friendly in August) now keeps the old season's ground.
+     */
+    public static PitchParams forEra(com.rndmodgames.futtoboru.system.data.EraProfile.Resolved era, double lengthYd,
+            double widthYd) {
+        EnumSet<EraMarking> marks = EnumSet.noneOf(EraMarking.class);
+        String area = era.has("rules.penaltyArea") ? era.getString("rules.penaltyArea") : "NONE";
+        if ("LINE_1891".equals(area)) {
+            marks.add(EraMarking.CENTRE_CIRCLE_1891);
+            marks.add(EraMarking.PENALTY_LINE_1891);
+            marks.add(EraMarking.GOAL_AREA_ARCS_1891);
+        } else if ("BOX_1902".equals(area)) {
+            marks.add(EraMarking.CENTRE_CIRCLE_1891);
+            marks.add(EraMarking.PENALTY_AREA_1902);
+        }
+        return laws1888(lengthYd, widthYd).withNets(era.getBoolean("rules.goalNets")).withMarkings(marks);
+    }
+
     public PitchParams withNets(boolean withNets) {
         return new PitchParams(lengthM, widthM, goalWidthM, crossbarHeightM, postRadiusM, crossbarRadiusM, withNets,
                 markings, disputedMarginM);

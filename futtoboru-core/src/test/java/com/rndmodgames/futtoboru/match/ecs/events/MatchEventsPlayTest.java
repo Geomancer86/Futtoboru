@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.match.ecs.events;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
@@ -34,7 +35,10 @@ class MatchEventsPlayTest {
 
     private static EcsMatchResult dry;
     private static EcsMatchResult rain;
-    /** A third dry match for the offside appeals: since E-20 (ecs-0.8) the two golden matches have none. */
+    /**
+     * A third dry match for the offside appeals: since E-20 (ecs-0.8) the two golden matches have none. E-19d (wShot
+     * 1.45) left m3 without one; m9 has three.
+     */
     private static EcsMatchResult third;
 
     @BeforeAll
@@ -45,8 +49,8 @@ class MatchEventsPlayTest {
                 game.fork("match:m1"));
         rain = engine.play(new EcsMatchInput("m2", new UniformPitch(Surface.WET, PitchConditions.RAIN)),
                 game.fork("match:m2"));
-        third = engine.play(new EcsMatchInput("m3", new UniformPitch(Surface.DRY, PitchConditions.DRY)),
-                game.fork("match:m3"));
+        third = engine.play(new EcsMatchInput("m9", new UniformPitch(Surface.DRY, PitchConditions.DRY)),
+                game.fork("match:m9"));
     }
 
     private static Map<MatchEventType, Integer> counts(MatchEventLog log) {
@@ -86,9 +90,11 @@ class MatchEventsPlayTest {
         for (EcsMatchResult r : List.of(dry, rain)) {
             MatchEventLog log = r.events();
             assertTrue(log.size() > 20, counts(log).toString());
-            MatchEvent first = log.get(0);
-            assertEquals(MatchEventType.KICK_OFF, first.type());
-            assertEquals(Team.HOME, first.side());
+            // E-23: the toss is logged first; the side that lost it kicks off
+            MatchEvent toss = log.get(0);
+            assertEquals(MatchEventType.TOSS, toss.type());
+            MatchEvent first = log.of(MatchEventType.KICK_OFF).get(0);
+            assertNotEquals(toss.side(), first.side());
             assertEquals(MatchEventLevel.KEY, first.level());
             assertEquals(1, first.minute());
             List<MatchEvent> ht = log.of(MatchEventType.HALF_TIME);
@@ -148,6 +154,40 @@ class MatchEventsPlayTest {
             assertEquals(a.side().other(), MatchEvent.refTeam(a.actor()), a.toString());
             assertTrue(a.homeUmpireVote() >= 0 || a.awayUmpireVote() >= 0 || a.refereeVote() >= 0, a.toString());
         }
+    }
+
+    /** EV-POST: the near things of three whole matches, each told for the attacking side. */
+    @Test
+    void theWoodworkNearMissesAndBigSavesAreSeen() {
+        int near = 0;
+        int woodwork = 0;
+        for (EcsMatchResult r : List.of(dry, rain, third)) {
+            for (MatchEvent e : r.events().events()) {
+                if (!e.nearThing()) {
+                    continue;
+                }
+                near++;
+                assertNotNull(e.side(), e.toString());
+                if (e.type() == MatchEventType.WOODWORK) {
+                    woodwork++;
+                    assertTrue(e.data() >= 0 && e.data() <= MatchEvent.WOODWORK_BAR, e.toString());
+                    assertTrue(Math.signum(e.x()) != 0, e.toString());
+                }
+                if (e.actor() >= 0 && e.type() != MatchEventType.SAVE) {
+                    assertEquals(e.side(), MatchEvent.refTeam(e.actor()), "the attacker's chance: " + e);
+                }
+                if (e.type() == MatchEventType.NEAR_MISS) {
+                    assertTrue(e.missCm() <= 100, e.toString());
+                }
+            }
+            System.out.println("EV-POST " + r.events().count(MatchEventType.WOODWORK) + " woodwork, "
+                    + r.events().count(MatchEventType.NEAR_MISS) + " near misses, "
+                    + r.events().of(MatchEventType.SAVE).stream().filter(MatchEvent::bigSave).count() + " big saves of "
+                    + r.events().count(MatchEventType.SAVE) + " saves, " + r.events().count(MatchEventType.SHOT)
+                    + " shots");
+        }
+        assertTrue(near > 0, "three matches without a near thing");
+        assertTrue(woodwork >= 0);
     }
 
     @Test

@@ -1,0 +1,33 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,deportivo-la-coruna,30,18,7,5,53,19,43,north group; promoted to La Liga (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,2,rc-celta-de-vigo,30,17,5,8,54,28,39,north group; promotion play-offs (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,3,real-gijon-1965,30,15,6,9,67,50,36,north group,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,4,real-oviedo,30,13,8,9,38,22,34,north group,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,5,burgos-cf-i-1965,30,13,6,11,42,41,32,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,6,indauchu-1965,30,14,4,12,47,47,32,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,7,condal-1965,30,14,4,12,55,46,32,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,8,real-santander-1965,30,11,9,10,38,40,31,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,9,ca-osasuna,30,13,5,12,39,41,31,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,10,real-sociedad,30,13,5,12,50,48,31,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,11,lerida-1965,30,10,10,10,37,31,30,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,12,badalona-1965,30,13,4,13,32,41,30,north group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,13,langreo-1965,30,10,3,17,37,58,23,north group; relegation play-offs (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,14,cd-europa,30,9,5,16,33,49,23,north group; relegation play-offs (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,15,hospitalet-1965,30,9,1,20,37,63,19,north group; relegated to Tercera (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,16,baracaldo-1965,30,5,4,21,24,59,14,north group; relegated to Tercera (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,1,hercules-cf,30,16,7,7,44,24,39,south group; promoted to La Liga (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,2,granada-cf,30,16,5,9,40,29,37,"south group; promotion play-off winner, promoted (printed)",SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,3,algeciras-1965,30,14,7,9,42,29,35,south group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,4,real-valladolid,30,13,9,8,49,32,35,south group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,5,levante-ud,30,13,8,9,42,22,34,south group,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,6,mestalla-1965,30,10,13,7,45,44,33,south group,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,7,calvo-sotelo-1965,30,13,6,11,33,36,32,south group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,8,cd-tenerife,30,13,6,11,40,34,32,south group; tiebreak head-to-head (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,9,rayo-vallecano,30,12,7,11,37,26,31,south group,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,10,real-murcia,30,12,5,13,31,37,29,south group; tiebreak goal difference (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,11,recreativo-de-huelva,30,11,7,12,31,30,29,south group; tiebreak goal difference (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,12,cadiz-cf,30,10,7,13,25,28,27,south group,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,13,constancia-1965,30,10,6,14,34,49,26,south group; relegation play-offs (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,14,ad-ceuta-fc,30,11,3,16,35,47,25,south group; relegation play-offs (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,15,melilla-1965,30,7,6,17,26,51,20,south group; relegated to Tercera (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n
+1965-66,16,badajoz-1965,30,4,8,18,22,58,16,south group; relegated to Tercera (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Segunda_Divisi%C3%B3n

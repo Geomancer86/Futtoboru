@@ -51,6 +51,66 @@ class BallPhysicsTest {
         throw new AssertionError("never landed");
     }
 
+    // ---- wind (ECS-WIND) -----------------------------------------------------------------------------------------
+
+    /** Where a ball kicked along +x at 35 degrees first lands, with this air velocity. */
+    static BallComponent landing(double windX, double windY) {
+        PhysicsParams p = new PhysicsParams();
+        BallPhysics physics = new BallPhysics(p);
+        physics.setWind(windX, windY);
+        BallComponent b = ball(p);
+        carry(physics, p, b, 9.0, 35);
+        return b;
+    }
+
+    @Test
+    void windDriftsALoftedBallDownwind() {
+        BallComponent still = landing(0, 0);
+        BallComponent across = landing(0, 5);
+        BallComponent behind = landing(5, 0);
+        BallComponent against = landing(-5, 0);
+        assertEquals(0.0, still.contactY, 0.0);
+        assertTrue(across.contactY > 0.5, "a wind toward +y carries it toward +y: " + across.contactY);
+        assertTrue(behind.contactX > still.contactX + 0.5, "a following wind carries it further: " + behind.contactX
+                + " vs " + still.contactX);
+        assertTrue(against.contactX < still.contactX - 0.5, "a head wind holds it up: " + against.contactX);
+        // small: a fresh breeze moves a long ball yards, not the length of the ground
+        assertTrue(Math.abs(across.contactY) < 8, "drift stays small: " + across.contactY);
+    }
+
+    @Test
+    void calmWindLeavesTheFlightBitForBitAndARollingBallFeelsNoWind() {
+        PhysicsParams p = new PhysicsParams();
+        BallPhysics plain = new BallPhysics(p);
+        BallPhysics calm = new BallPhysics(p);
+        calm.setWind(0.0, 0.0);
+        BallComponent a = ball(p);
+        BallComponent b = ball(p);
+        plain.kick(a, 9.0, StrictMath.toRadians(30), 0.4, 6);
+        calm.kick(b, 9.0, StrictMath.toRadians(30), 0.4, 6);
+        for (int i = 0; i < 600; i++) {
+            plain.step(a, p.dry, DT);
+            calm.step(b, p.dry, DT);
+        }
+        assertEquals(a.x, b.x, 0.0);
+        assertEquals(a.y, b.y, 0.0);
+        assertEquals(a.vx, b.vx, 0.0);
+        assertEquals(a.vy, b.vy, 0.0);
+
+        BallPhysics windy = new BallPhysics(p);
+        windy.setWind(0, 12);
+        BallComponent r1 = ball(p);
+        BallComponent r2 = ball(p);
+        plain.kick(r1, 4.0, 0, 0, 0);
+        windy.kick(r2, 4.0, 0, 0, 0);
+        for (int i = 0; i < 120; i++) {
+            plain.step(r1, p.dry, DT);
+            windy.step(r2, p.dry, DT);
+        }
+        assertEquals(r1.x, r2.x, 0.0, "a ball along the ground does not drift");
+        assertEquals(0.0, r2.y, 0.0);
+    }
+
     // ---- flight --------------------------------------------------------------------------------------------------
 
     @Test
@@ -359,8 +419,10 @@ class BallPhysicsTest {
      * it only in a PR that intentionally changes the physics (and bump EcsMatchEngine.ENGINE_VERSION).
      * Re-pinned by E-14 (ecs-0.3): the full simulation now includes the action system, which adds a
      * {@code PossessionComponent} to the ball (hashed); the ball's flight is unchanged.
+     * Re-pinned by ENG-MEN2 (ecs-0.29): the possession record hashes the previous touch (B-14 one-twos); the flight
+     * is unchanged.
      */
-    static final long GOLDEN = 0x374bc8c5e47bad57L;
+    static final long GOLDEN = 0x32621d753d5ff2d7L;
 
     @Test
     void sameInputGivesTheSameBitsOnEveryMachine() {

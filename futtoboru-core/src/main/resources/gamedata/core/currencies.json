@@ -1,0 +1,193 @@
+[
+  {
+    "id": "gbp",
+    "name": "Pound sterling",
+    "symbol": "£",
+    "code": "GBP",
+    "minorUnits": 240,
+    "display": "sd",
+    "redenominations": [
+      {"date": "1971-02-15", "to": "gbp", "ratio": 1, "minorUnits": 100, "display": "decimal", "confidence": "high", "sources": ["Decimal Currency Act 1969 (Decimal Day, 15 February 1971)"], "notes": "Same pound, 100 new pence instead of 240 old pence: a display switch, nothing is converted (ECONOMY_1965 §2.2, Q9 A)."}
+    ],
+    "confidence": "high",
+    "sources": ["ERA_ECONOMY_MONEY.md 1.1 (the £sd format)"],
+    "notes": "ECO-01 (D73): pounds, shillings (20 to the pound) and pence (12 to the shilling), 240 pence to the pound until Decimal Day. The engine's own unit."
+  },
+  {
+    "id": "usd",
+    "name": "US dollar",
+    "symbol": "US$",
+    "code": "USD",
+    "minorUnits": 100,
+    "display": "decimal",
+    "confidence": "high",
+    "sources": ["Coinage Act 1792"],
+    "notes": "ECO-01 (D73 Q4): every cross-border fee is recorded in US$, then converted to each club's money on the day (ECO-10); the pivot of the 1946-71 exchange rates (ECO-02)."
+  },
+  {
+    "id": "ars-mn",
+    "name": "Peso moneda nacional",
+    "symbol": "$",
+    "code": "m$n",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1881-11-05",
+    "until": "1969-12-31",
+    "redenominations": [
+      {"date": "1970-01-01", "to": "ars-ley", "ratio": 100, "confidence": "medium", "sources": ["Ley 18.188 (Argentina, 1969)"], "notes": "100 m$n make one peso ley 18.188 (ECONOMY_1965 §2.2; the day to verify, §9)."}
+    ],
+    "confidence": "medium",
+    "sources": ["Ley 1130 (Argentina, 5 November 1881, monetary unification)"],
+    "notes": "ECO-01 (D73): the D71 m$n (countries.json currencyCode). Shown in whole pesos in 1965 text; centavos kept for rounding."
+  },
+  {
+    "id": "ars-ley",
+    "name": "Peso ley 18.188",
+    "symbol": "$",
+    "code": "$a",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1970-01-01",
+    "confidence": "medium",
+    "sources": ["Ley 18.188 (Argentina, 1969)"],
+    "notes": "ECO-01 (D73): Argentina's money from 1 January 1970 (1 = 100 m$n). Code to verify (§9)."
+  },
+  {
+    "id": "frf-old",
+    "name": "French franc",
+    "symbol": "F",
+    "code": "FRF",
+    "minorUnits": 100,
+    "display": "decimal",
+    "until": "1959-12-31",
+    "redenominations": [
+      {"date": "1960-01-01", "to": "frf", "ratio": 100, "confidence": "high", "sources": ["Ordonnance 58-1341 of 27 December 1958 (nouveau franc)"], "notes": "1 new franc = 100 old francs."}
+    ],
+    "confidence": "high",
+    "sources": ["Ordonnance 58-1341 of 27 December 1958 (nouveau franc)"],
+    "notes": "ECO-01 (D73): the franc before the new franc of 1960."
+  },
+  {
+    "id": "frf",
+    "name": "New franc",
+    "symbol": "NF",
+    "code": "FRF",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1960-01-01",
+    "confidence": "high",
+    "sources": ["Ordonnance 58-1341 of 27 December 1958 (nouveau franc)"],
+    "notes": "ECO-01 (D73): France's money from 1 January 1960."
+  },
+  {
+    "id": "brl-reis",
+    "name": "Real (réis)",
+    "symbol": "Rs",
+    "code": "BRR",
+    "minorUnits": 1,
+    "display": "decimal",
+    "until": "1942-10-31",
+    "redenominations": [
+      {"date": "1942-11-01", "to": "brl-cruzeiro", "ratio": 1000, "confidence": "medium", "sources": ["Decreto-Lei 4.791 of 5 October 1942 (Brazil)"], "notes": "1000 réis (one mil-réis) make one cruzeiro."}
+    ],
+    "confidence": "medium",
+    "sources": ["Decreto-Lei 4.791 of 5 October 1942 (Brazil)"],
+    "notes": "ECO-01 (D73): Brazil's money before the cruzeiro, kept in whole réis."
+  },
+  {
+    "id": "brl-cruzeiro",
+    "name": "Cruzeiro",
+    "symbol": "Cr$",
+    "code": "BRZ",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1942-11-01",
+    "until": "1967-02-12",
+    "redenominations": [
+      {"date": "1967-02-13", "to": "brl-cruzeiro-novo", "ratio": 1000, "confidence": "medium", "sources": ["Decreto-Lei 1 of 13 November 1965 (Brazil)"], "notes": "1000 cruzeiros make one cruzeiro novo (the day to verify, §9)."}
+    ],
+    "confidence": "medium",
+    "sources": ["Decreto-Lei 4.791 of 5 October 1942 (Brazil)"],
+    "notes": "ECO-01 (D73): Brazil's money in 1965-66."
+  },
+  {
+    "id": "brl-cruzeiro-novo",
+    "name": "Cruzeiro novo",
+    "symbol": "NCr$",
+    "code": "BRB",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1967-02-13",
+    "confidence": "medium",
+    "sources": ["Decreto-Lei 1 of 13 November 1965 (Brazil)"],
+    "notes": "ECO-01 (D73): Brazil's money from 13 February 1967 (renamed cruzeiro in 1970, same unit)."
+  },
+  {
+    "id": "itl",
+    "name": "Lira",
+    "symbol": "L.",
+    "code": "ITL",
+    "minorUnits": 1,
+    "display": "decimal",
+    "confidence": "medium",
+    "sources": ["ECONOMY_1965 §2.1 (centesimi not used in 1965 ledgers, to verify)"],
+    "notes": "ECO-01 (D73): no redenomination; 1965 ledgers in whole lire."
+  },
+  {
+    "id": "esp",
+    "name": "Peseta",
+    "symbol": "Pts",
+    "code": "ESP",
+    "minorUnits": 100,
+    "display": "decimal",
+    "confidence": "high",
+    "sources": ["Decreto of 19 October 1868 (Spain, the peseta)"],
+    "notes": "ECO-01 (D73): no redenomination; 100 céntimos."
+  },
+  {
+    "id": "dem",
+    "name": "Deutsche Mark",
+    "symbol": "DM",
+    "code": "DEM",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1948-06-21",
+    "confidence": "high",
+    "sources": ["Währungsgesetz of 20 June 1948 (West German currency reform)"],
+    "notes": "ECO-01 (D73): West Germany's money from 21 June 1948, 100 Pfennig. The Mark/Reichsmark before it is not staged yet (T1 starts are after 1948)."
+  },
+  {
+    "id": "nlg",
+    "name": "Guilder",
+    "symbol": "fl.",
+    "code": "NLG",
+    "minorUnits": 100,
+    "display": "decimal",
+    "confidence": "high",
+    "sources": ["ECONOMY_1965 §2.2 (no redenomination 1888-1971)"],
+    "notes": "ECO-01 (D73): the Netherlands' money; 100 cents."
+  },
+  {
+    "id": "pte",
+    "name": "Escudo",
+    "symbol": "Esc",
+    "code": "PTE",
+    "minorUnits": 100,
+    "display": "decimal",
+    "from": "1911-05-22",
+    "confidence": "medium",
+    "sources": ["Decree of 22 May 1911 (Portugal, the escudo)"],
+    "notes": "ECO-01 (D73): Portugal's money from 1911 (1000 réis = 1 escudo before; the réis are not staged yet); 100 centavos."
+  },
+  {
+    "id": "bef",
+    "name": "Belgian franc",
+    "symbol": "FB",
+    "code": "BEF",
+    "minorUnits": 100,
+    "display": "decimal",
+    "confidence": "high",
+    "sources": ["ECONOMY_1965 §2.2 (no redenomination 1888-1971)"],
+    "notes": "ECO-01 (D73): Belgium's money; 100 centimes."
+  }
+]

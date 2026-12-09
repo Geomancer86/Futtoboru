@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1924-25,1,darlington,42,24,10,8,78,33,58,champions; promoted,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,2,nelson,42,23,7,12,79,50,53,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,3,new-brighton,42,23,7,12,75,50,53,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,4,southport-central,42,22,7,13,59,37,51,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,5,bradford-park-avenue,42,19,12,11,84,42,50,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,6,rochdale,42,21,7,14,75,53,49,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,7,chesterfield-fc,42,17,11,14,60,44,45,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,8,lincoln-city,42,18,8,16,53,58,44,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,9,halifax-town,42,16,11,15,56,52,43,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,10,ashington,42,16,10,16,68,76,42,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,11,wigan-borough,42,15,11,16,62,65,41,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,12,grimsby-town,42,15,9,18,60,60,39,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,13,durham-city,42,13,13,16,50,68,39,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,14,barrow,42,16,7,19,51,74,39,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,15,crewe-alexandra,42,13,13,16,53,78,39,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,16,wrexham,42,15,8,19,53,61,38,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,17,accrington-stanley,42,15,8,19,60,72,38,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,18,doncaster-rovers,42,14,10,18,54,65,38,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,19,walsall,42,13,11,18,44,53,37,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,20,hartlepools-united,42,12,11,19,45,63,35,,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,21,tranmere-rovers,42,14,4,24,59,78,32,re-election,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League
+1924-25,22,rotherham-county,42,7,7,28,42,88,21,re-election; re-elected as Rotherham United,SRC:https://en.wikipedia.org/wiki/1924%E2%80%9325_Football_League

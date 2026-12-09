@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1907-05-05,internacional-rio-de-janeiro,fluminense-football-club,0,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-05-26,paysandu-cricket-club,internacional-rio-de-janeiro,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-06-02,fluminense-football-club,botafogo-football-club,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-06-16,botafogo-football-club,paysandu-cricket-club,5,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-06-23,paysandu-cricket-club,fluminense-football-club,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-07-14,internacional-rio-de-janeiro,botafogo-football-club,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-09-15,paysandu-cricket-club,botafogo-football-club,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-09-22,botafogo-football-club,fluminense-football-club,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-09-29,botafogo-football-club,internacional-rio-de-janeiro,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm; walkover awarded to botafogo-football-club as printed, no score printed; Internacional did not appear (printed 0-WO)"
+1907-10-06,fluminense-football-club,internacional-rio-de-janeiro,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm; walkover awarded to fluminense-football-club as printed, no score printed; Internacional suspended by LMSA for not showing up against Botafogo (printed 0-WO)"
+1907-10-20,internacional-rio-de-janeiro,paysandu-cricket-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm
+1907-10-27,fluminense-football-club,paysandu-cricket-club,2,0,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1907.htm; RSSSF match list gives 27 Oct; its detailed match entry is dated 22/10/1907 (not explained, date conflict kept)"

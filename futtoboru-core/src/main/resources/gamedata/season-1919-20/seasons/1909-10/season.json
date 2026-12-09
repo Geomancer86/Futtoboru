@@ -1,0 +1,169 @@
+{
+  "id": "1909-10",
+  "name": "1909-10 Season",
+  "description": "The 1909-10 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1909-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+    "https://en.wikipedia.org/wiki/1909%E2%80%9310_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1909-10",
+      "competition": "football-league",
+      "name": "1909-10 Football League First Division",
+      "participants": [
+        "aston-villa",
+        "liverpool",
+        "blackburn-rovers",
+        "newcastle-united",
+        "newton-heath",
+        "sheffield-united",
+        "bradford-city",
+        "sunderland",
+        "notts-county",
+        "everton",
+        "sheffield-wednesday",
+        "preston-north-end",
+        "bury",
+        "nottingham-forest",
+        "tottenham-hotspur",
+        "bristol-city",
+        "middlesbrough",
+        "royal-arsenal",
+        "chelsea",
+        "bolton-wanderers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1909-10_first.csv, reproduced from the 380 results in code). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1909-10",
+      "competition": "football-league-second",
+      "name": "1909-10 Football League Second Division",
+      "participants": [
+        "ardwick",
+        "oldham-athletic",
+        "hull-city",
+        "derby-county",
+        "leicester-fosse",
+        "glossop-north-end",
+        "fulham",
+        "wolverhampton-wanderers",
+        "barnsley",
+        "bradford-park-avenue",
+        "west-bromwich-albion",
+        "blackpool",
+        "stockport-county",
+        "burnley",
+        "lincoln-city",
+        "clapton-orient",
+        "leeds-city",
+        "gainsborough-trinity",
+        "grimsby-town",
+        "small-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1909-10_second.csv, reproduced from the 380 results in code). Glossop is `glossop-north-end`, Chesterfield Town `chesterfield-town`, Birmingham `small-heath`, Bradford (Park Avenue) `bradford-park-avenue`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1909-10",
+      "competition": "fa-cup",
+      "name": "1909-10 FA Cup",
+      "participants": [
+        "small-heath",
+        "leicester-fosse",
+        "blackpool",
+        "barnsley",
+        "chesterfield-town",
+        "fulham",
+        "bristol-city",
+        "liverpool",
+        "burnley",
+        "newton-heath",
+        "bury",
+        "glossop-north-end",
+        "preston-north-end",
+        "coventry-city",
+        "stoke",
+        "newcastle-united",
+        "leyton",
+        "new-brompton",
+        "nottingham-forest",
+        "sheffield-united",
+        "blackburn-rovers",
+        "accrington-stanley",
+        "grimsby-town",
+        "bristol-rovers",
+        "wolverhampton-wanderers",
+        "reading",
+        "middlesbrough",
+        "everton",
+        "west-bromwich-albion",
+        "clapton-orient",
+        "sunderland",
+        "leeds-city",
+        "derby-county",
+        "millwall-athletic",
+        "gainsborough-trinity",
+        "southend-united",
+        "workington",
+        "ardwick",
+        "royal-arsenal",
+        "watford",
+        "stockport-county",
+        "bolton-wanderers",
+        "northampton-town",
+        "sheffield-wednesday",
+        "portsmouth",
+        "shrewsbury-town",
+        "west-ham-united",
+        "carlisle-united",
+        "brighton-and-hove-albion",
+        "southampton",
+        "norwich-city",
+        "queens-park-rangers",
+        "plymouth-argyle",
+        "tottenham-hotspur",
+        "bradford-city",
+        "notts-county",
+        "oldham-athletic",
+        "aston-villa",
+        "crystal-palace",
+        "swindon-town",
+        "chelsea",
+        "hull-city",
+        "bradford-park-avenue",
+        "bishop-auckland"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1909%E2%80%9310_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "placeholder",
+          "notes": "Round 1 proper has 64 clubs; the qualifying rounds and the split of exempt League/Southern League clubs were not read in this lane, so the count 52 is carried from the 1907-08 pack (36 League clubs + 16 Southern League clubs) as a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1909%E2%80%9310_FA_Cup"
+        ],
+        "notes": "1909-10: Round 1 proper Sat 1910-01-15; replays 19, 20 and 24 January; R2 02-05 (replays 9 Feb), R3 02-19 (replay 02-24), R4 03-05 (no replays), SF 03-26 (replay 03-31), F 04-23 (replay 04-28). Qualifying rounds not read in this lane (carried from the 1907-08 pack as placeholders)."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1909-10.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    }
+  ]
+}

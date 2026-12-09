@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1946-11-15,botafogo-football-club,america-football-club-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-11-16,fluminense-football-club,clube-de-regatas-do-flamengo,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-11-23,clube-de-regatas-do-flamengo,botafogo-football-club,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-11-24,fluminense-football-club,america-football-club-rio,8,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-11-30,clube-de-regatas-do-flamengo,america-football-club-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-11-30,fluminense-football-club,botafogo-football-club,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-12-07,clube-de-regatas-do-flamengo,fluminense-football-club,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-12-07,america-football-club-rio,botafogo-football-club,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-12-14,botafogo-football-club,clube-de-regatas-do-flamengo,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-12-14,america-football-club-rio,fluminense-football-club,2,6,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-12-21,america-football-club-rio,clube-de-regatas-do-flamengo,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament
+1946-12-22,botafogo-football-club,fluminense-football-club,0,1,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1946.htm; tie-break tournament; the page's final-match report lists this game at Sao Januario, refereed by Mario Vianna, Ademir Menezes scoring at 36'"

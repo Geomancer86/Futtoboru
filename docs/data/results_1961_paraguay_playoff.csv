@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,presidente-hayes-asuncion,atletico-tembetary-paraguay,5,1,,"SRC:https://www.rsssf.org/tablesp/para61.html;playoff against 11th place,leg; listed under [Nov 12]; match dates not assigned, year not printed; at LPF"
+,atletico-tembetary-paraguay,presidente-hayes-asuncion,1,1,,"SRC:https://www.rsssf.org/tablesp/para61.html;playoff against 11th place,leg; listed under [Nov 18]; match dates not assigned, year not printed; at LPF"
+,olimpia-asuncion,cerro-porteno,2,2,,"SRC:https://www.rsssf.org/tablesp/para61.html;championship playoff,leg; listed under [Nov 19]; match dates not assigned, year not printed; at LPF"
+,cerro-porteno,sportivo-luqueno,4,1,,"SRC:https://www.rsssf.org/tablesp/para61.html;championship playoff,leg; listed under [Nov 26]; match dates not assigned, year not printed; at LPF"
+,olimpia-asuncion,sportivo-luqueno,3,1,,"SRC:https://www.rsssf.org/tablesp/para61.html;championship playoff,leg; listed under [Dec 3]; match dates not assigned, year not printed; at LPF"
+,cerro-porteno,olimpia-asuncion,4,0,,"SRC:https://www.rsssf.org/tablesp/para61.html;championship playoff,leg; listed under [Dec 10]; match dates not assigned, year not printed; at LPF"
+,cerro-porteno,sportivo-luqueno,1,0,,"SRC:https://www.rsssf.org/tablesp/para61.html;championship playoff,leg; listed under [Dec 17]; match dates not assigned, year not printed; at LPF"
+,olimpia-asuncion,sportivo-luqueno,3,2,,"SRC:https://www.rsssf.org/tablesp/para61.html;championship playoff,leg; listed under [Dec 23]; match dates not assigned, year not printed; at LPF"

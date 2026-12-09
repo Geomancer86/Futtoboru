@@ -4,8 +4,6 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import static org.junit.jupiter.api.Assertions.fail;
 
 import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -20,6 +18,8 @@ import java.util.regex.Pattern;
 import java.util.stream.Stream;
 
 import org.junit.jupiter.api.Test;
+
+import com.rndmodgames.localization.BundleFragments;
 
 /**
  * D18 / U-10 guard for the language files.
@@ -42,7 +42,6 @@ public class LanguageBundleKeysTest {
     /** UI sources (relative to src/main/java) the hard-coded-text guard walks. */
     static final List<String> UI = List.of(
             "com/rndmodgames/components",
-            "com/rndmodgames/darkblade/screens",
             "com/rndmodgames/futtoboru/dialogs",
             "com/rndmodgames/futtoboru/menu",
             "com/rndmodgames/futtoboru/screens",
@@ -53,9 +52,7 @@ public class LanguageBundleKeysTest {
      * Classes that may keep hard-coded English, with the reason. Keep this list short: a dev tool only, never a screen
      * the player reaches in normal play.
      */
-    static final Map<String, String> DEV_ONLY = Map.of(
-            "com/rndmodgames/futtoboru/screens/MatchEngineDebugScreen.java",
-            "dev-only match engine test bench (main menu 'Match Engine Debug'), replaced by the E-21 viewer");
+    static final Map<String, String> DEV_ONLY = Map.of();
 
     /**
      * Sources another lane is converting right now: skipped by both checks until it merges. Remove the entry then
@@ -89,20 +86,18 @@ public class LanguageBundleKeysTest {
 
     private static Map<String, Properties> bundles;
 
+    /**
+     * The four bundles as the game sees them: base bundle plus its language fragments, and the English (UK) fragments
+     * for keys a language lacks (BUNDLE-FRAG), so a key defined only in a fragment counts as present.
+     */
     static synchronized Map<String, Properties> bundles() throws IOException {
         if (bundles == null) {
             Map<String, Properties> loaded = new LinkedHashMap<>();
             for (String name : BUNDLES) {
-                Properties properties = new Properties();
-                try (InputStream in = LanguageBundleKeysTest.class.getResourceAsStream(
-                        "/mods/language/" + name + ".properties")) {
-                    if (in == null) {
-                        fail("language bundle missing on the classpath: " + name);
-                    }
-                    // the game reads the bundles as UTF-8 (I18NBundleLoader default)
-                    properties.load(new InputStreamReader(in, StandardCharsets.UTF_8));
+                if (LanguageBundleKeysTest.class.getResource("/mods/language/" + name + ".properties") == null) {
+                    fail("language bundle missing on the classpath: " + name);
                 }
-                loaded.put(name, properties);
+                loaded.put(name, BundleFragments.builtIn(name.substring("BaseBundle_".length())));
             }
             bundles = loaded;
         }

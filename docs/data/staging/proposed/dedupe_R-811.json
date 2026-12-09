@@ -1,0 +1,137 @@
+[
+  {
+    "keep": "bobby-kennedy-1937",
+    "drop": "bobby-kennedy-ardwick-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bobby_Kennedy_(footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "ardwick"
+      }
+    ],
+    "notes": "R-811: the article prints 1937-06-23, the staged bobby-kennedy-1937 date; its career box has his staged club (Kilmarnock 1957-1961) and ardwick in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "ralph-brand-1936",
+    "drop": "ralph-brand-ardwick-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ralph_Brand"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "ardwick"
+      }
+    ],
+    "notes": "R-811: the article prints 1936-12-08, the staged ralph-brand-1936 date; its career box has his staged club (Rangers 1954-1965) and ardwick in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "matt-gray-1936",
+    "drop": "matt-gray-ardwick-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Matt_Gray_(footballer,_born_1936)"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "ardwick"
+      }
+    ],
+    "notes": "R-811: the article prints 1936-07-11, the staged matt-gray-1936 date; its career box has his staged club (Third Lanark 1957-1963) and ardwick in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "jimmy-murray-1935",
+    "drop": "jimmy-murray-ardwick-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Murray_(English_footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "ardwick"
+      }
+    ],
+    "notes": "R-811: the article prints 1935-10-11, the staged jimmy-murray-1935 date; its career box has his staged club (Wolverhampton Wanderers 1955-1963) and ardwick in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "mick-meagan-1934",
+    "drop": "mick-meagan-huddersfield-town-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mick_Meagan"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "huddersfield-town"
+      }
+    ],
+    "notes": "R-811: the article prints 1934-05-29, the staged mick-meagan-1934 date; its career box has his staged club (Drogheda 1969-1973) and huddersfield-town in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "jimmy-nicholson-1943",
+    "drop": "jimmy-nicholson-huddersfield-town-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Nicholson_(Northern_Irish_footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "huddersfield-town"
+      }
+    ],
+    "notes": "R-811: the article prints 1943-02-27, the staged jimmy-nicholson-1943 date; its career box has his staged club (Manchester United 1960-1963) and huddersfield-town in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "jim-herriot-1939",
+    "drop": "jim-herriot-small-heath-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jim_Herriot"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "small-heath"
+      }
+    ],
+    "notes": "R-811: the article prints 1939-12-20, the staged jim-herriot-1939 date; its career box has his staged club (Dunfermline Athletic 1958-1965) and small-heath in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "malcolm-page-1947",
+    "drop": "malcolm-page-small-heath-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Malcolm_Page_(footballer)"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "small-heath"
+      }
+    ],
+    "notes": "R-811: the article prints 1947-02-05, the staged malcolm-page-1947 date; its career box has his staged club (Birmingham City 1964-1981) and small-heath in 1965-66. Same name, same birth, both clubs in one career box."
+  },
+  {
+    "keep": "trevor-hockey-1943",
+    "drop": "trevor-hockey-small-heath-1865",
+    "confidence": "probable",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Trevor_Hockey"
+    ],
+    "squads": [
+      {
+        "season": "1965-66",
+        "club": "small-heath"
+      }
+    ],
+    "notes": "R-811: the article prints 1943-05-01, the staged trevor-hockey-1943 date; its career box has his staged club (Norwich City 1973) and small-heath in 1965-66. Same name, same birth, both clubs in one career box."
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "id": "1946-47",
+  "name": "1946-47 Season",
+  "description": "Staged pack for the 1946-47 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1946-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex47.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1946-47",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1946-47 Liga Mayor",
+      "participants": [
+        "atlante-mexico-city",
+        "club-leon",
+        "cd-veracruz",
+        "puebla-fc",
+        "atlas-guadalajara",
+        "tampico-mexico",
+        "moctezuma-orizaba",
+        "cd-oro-guadalajara",
+        "real-club-espana-mexico-city",
+        "asturias-mexico-city",
+        "cd-guadalajara",
+        "ado-orizaba",
+        "san-sebastian-leon-mexico",
+        "club-america-mexico-city",
+        "marte-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex47.html"
+      ],
+      "notes": "R-872: Liga Mayor 1946-47: 15 clubs, 28 matches each, 210 matches staged; table equals the rows for every club. Atlante champions. League paused 5 Jan-6 Feb 1947 (visit of Racing Club). Rounds with several printed dates carry no match date. Copa Mexico not staged."
+    }
+  ]
+}

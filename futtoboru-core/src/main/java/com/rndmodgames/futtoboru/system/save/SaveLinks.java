@@ -76,6 +76,12 @@ final class SaveLinks {
             }
             club.setStaff(longKeys(club.getStaff(), club, problems));
         }
+        // FIX-SAVESIZE: an older save's attribute history is trimmed to what a save now keeps
+        int trimmed = SavePruning.trimSnapshotsOnLoad(game);
+        if (trimmed > 0) {
+            com.rndmodgames.futtoboru.system.Log.info(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT, "SaveLinks",
+                    "attribute snapshots trimmed on load: " + trimmed);
+        }
 
         DatabaseLoader.getInstance().bindGame(reading.all(Club.class), reading.all(Person.class), reading.all(Competition.class),
                 game.getMainAuthority());

@@ -1,0 +1,203 @@
+[
+ {
+  "id": "dates-invite-days-1888",
+  "group": "dates",
+  "key": "invite-days",
+  "value": 28,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): the invitation goes out this many days before the first round"
+ },
+ {
+  "id": "dates-reply-days-1888",
+  "group": "dates",
+  "key": "reply-days",
+  "value": 7,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): the committee must answer this many days before the first round"
+ },
+ {
+  "id": "dates-round-gap-days-1888",
+  "group": "dates",
+  "key": "round-gap-days",
+  "value": 7,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): days between rounds"
+ },
+ {
+  "id": "dates-min-clubs-1888",
+  "group": "dates",
+  "key": "min-clubs",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): fewest accepting clubs for the cup to be held"
+ },
+ {
+  "id": "entry-congestion-matches-1888",
+  "group": "entry",
+  "key": "congestion-matches",
+  "value": 3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): an AI club with this many matches in the cup's weeks declines"
+ },
+ {
+  "id": "effects-win-stature-1888",
+  "group": "effects",
+  "key": "win-stature",
+  "value": 1,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): stature points the winner gains"
+ },
+ {
+  "id": "effects-win-mood-1888",
+  "group": "effects",
+  "key": "win-mood",
+  "value": 4,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): supporters' mood the winner gains"
+ },
+ {
+  "id": "effects-final-mood-1888",
+  "group": "effects",
+  "key": "final-mood",
+  "value": 1,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): supporters' mood the beaten finalist gains"
+ },
+ {
+  "id": "effects-decline-mood-1888",
+  "group": "effects",
+  "key": "decline-mood",
+  "value": 1,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): local goodwill (supporters' mood) a declined invitation costs"
+ },
+ {
+  "id": "effects-match-expense-pence-1888",
+  "group": "effects",
+  "key": "match-expense-pence",
+  "value": 240,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): the home club's own cost of a charity match (stewards, the ground), pence, paid whatever the gate"
+ },
+ {
+  "id": "tickets-cup-home-1888",
+  "group": "tickets",
+  "key": "cup-home",
+  "value": 1,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): 1: holders pass the gate of home cup matches free"
+ },
+ {
+  "id": "tickets-friendly-home-1888",
+  "group": "tickets",
+  "key": "friendly-home",
+  "value": 0,
+  "from": 1888,
+  "to": 1913,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): 1: holders pass the gate of home friendlies free"
+ },
+ {
+  "id": "tickets-friendly-home-1914",
+  "group": "tickets",
+  "key": "friendly-home",
+  "value": 1,
+  "from": 1914,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): 1: holders pass the gate of home friendlies free"
+ },
+ {
+  "id": "tickets-refund-after-1888",
+  "group": "tickets",
+  "key": "refund-after",
+  "value": 3,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): home League matches postponed before a holder is owed a refund"
+ },
+ {
+  "id": "tickets-refund-share-pct-1888",
+  "group": "tickets",
+  "key": "refund-share-pct",
+  "value": 5,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): per cent of the ticket price refunded for each postponed home match past the threshold"
+ },
+ {
+  "id": "tickets-refund-cap-pct-1888",
+  "group": "tickets",
+  "key": "refund-cap-pct",
+  "value": 25,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): most per cent of the ticket price refunded"
+ },
+ {
+  "id": "tickets-dear-pct-1888",
+  "group": "tickets",
+  "key": "dear-pct",
+  "value": 135,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): a price over this per cent of the fair one for the club's stature sours the holders"
+ },
+ {
+  "id": "tickets-cheap-pct-1888",
+  "group": "tickets",
+  "key": "cheap-pct",
+  "value": 85,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): a price under this per cent of the fair one pleases them"
+ },
+ {
+  "id": "tickets-mood-dear-1888",
+  "group": "tickets",
+  "key": "mood-dear",
+  "value": 2,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): supporters' mood lost when the price is dear"
+ },
+ {
+  "id": "tickets-mood-cheap-1888",
+  "group": "tickets",
+  "key": "mood-cheap",
+  "value": 1,
+  "from": 1888,
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "CHARITY-01 (D30): supporters' mood gained when the price is cheap"
+ }
+]

@@ -116,7 +116,16 @@ class InjuryGameTests extends BaseTest {
         List<String> second = new ArrayList<>();
         int mine = 0;
         int ai = 0;
+        // TRAVEL-01: an away side's journey adds to its men's fatigue at kick-off (and fatigue scales the knock), so
+        // each run starts from the same fatigue, as the same seed on the same world must give the same injuries
+        java.util.Map<Player, Double> fresh = new java.util.IdentityHashMap<>();
+        for (Club c : clubs) {
+            for (Player p : c.getPlayers()) {
+                fresh.put(p, p.getFatigue());
+            }
+        }
         for (int run = 0; run < 2; run++) {
+            fresh.forEach(Player::setFatigue);
             MatchSimulator sim = new MatchSimulator(application, RandomSource.seeded(1888));
             for (int r = 0; r < 6; r++) {
                 for (int i = 0; i < clubs.size(); i++) {
@@ -175,7 +184,10 @@ class InjuryGameTests extends BaseTest {
         new MatchResultRecorder(application, gameEngine.getMessageManager()).record(m);
 
         assertNotNull(hurt.getInjury());
-        assertEquals(DAY.toLocalDate().plusDays(12), hurt.getInjury().getUntil().toLocalDate());
+        // G-09: the club's trainer shortens the days out (Training.recoveryDays), so the 12 may come out fewer
+        int out = m.getHomeInjuries().get(0).getDaysOut();
+        assertTrue(out >= 1 && out <= 12, "days out: " + out);
+        assertEquals(DAY.toLocalDate().plusDays(out), hurt.getInjury().getUntil().toLocalDate());
         assertNull(knocked.getInjury(), "a knock of no days keeps him fit");
         assertNotNull(aiHurt.getInjury(), "an AI club's man gets his days out too");
         assertEquals(InjuryKind.CARRIED_OFF, aiHurt.getInjury().getKindEnum());
@@ -186,15 +198,16 @@ class InjuryGameTests extends BaseTest {
                 "only his own men");
         assertFalse(letter.getTitle().contains("msg_"), letter.getTitle());
 
-        InjuryManager.recoverDaily(game, DAY.plusDays(11), gameEngine.getMessageManager());
+        InjuryManager.recoverDaily(game, DAY.plusDays(out - 1), gameEngine.getMessageManager());
         assertNotNull(hurt.getInjury());
         assertFalse(TeamSheets.isAvailable(hurt));
-        InjuryManager.recoverDaily(game, DAY.plusDays(12), gameEngine.getMessageManager());
+        InjuryManager.recoverDaily(game, DAY.plusDays(out), gameEngine.getMessageManager());
         assertNull(hurt.getInjury(), "fit again on his day");
         assertTrue(TeamSheets.isAvailable(hurt));
         assertNotNull(aiHurt.getInjury());
         assertNotNull(last(game, InjuryManager.MSG_FIT_AGAIN));
-        InjuryManager.recoverDaily(game, DAY.plusDays(30), gameEngine.getMessageManager());
+        // MED-01: the AI club chose his treatment; a bone-setter's bad setting keeps him out up to 42 of the 30 days
+        InjuryManager.recoverDaily(game, DAY.plusDays(60), gameEngine.getMessageManager());
         assertNull(aiHurt.getInjury(), "AI clubs recover the same way");
     }
 

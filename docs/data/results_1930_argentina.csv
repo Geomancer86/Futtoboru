@@ -1,0 +1,638 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1930-03-23,barracas-central,club-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,gimnasia-y-esgrima-la-plata,club-atletico-defensores-de-belgrano,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,velez-sarsfield,chacarita-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,talleres-remedios-de-escalada,argentino-del-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,estudiantes-buenos-aires,club-atletico-lanus,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-03-23,sportivo-barracas,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,river-plate-buenos-aires,club-san-fernando,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,racing-club-avellaneda,sportivo-palermo-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,quilmes-cricket-club,excursionistas-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,argentinos-juniors,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,club-el-porvenir,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Boca Juniors
+1930-03-23,honor-y-patria-buenos-aires,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Argentino de Quilmes
+1930-03-23,club-atletico-atlanta,estudiantil-porteno,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,platense,estudiantes-la-plata,5,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-23,club-atletico-colegiales-argentina,argentino-de-banfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-30,club-atletico-colegiales-argentina,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-30,argentino-de-banfield,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Huracán
+1930-03-30,boca-juniors,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-30,sportivo-buenos-aires,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-03-30,club-atletico-independiente,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1930-03-30,excursionistas-buenos-aires,club-atletico-san-isidro,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-30,sportivo-palermo-buenos-aires,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-30,san-lorenzo-de-almagro,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Almagro
+1930-03-30,club-atletico-lanus,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-03-30,chacarita-juniors,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-03-30,club-atletico-defensores-de-belgrano,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,barracas-central,club-atletico-defensores-de-belgrano,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,club-almagro,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,gimnasia-y-esgrima-la-plata,argentino-del-sud,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,velez-sarsfield,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,talleres-remedios-de-escalada,san-lorenzo-de-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,estudiantes-buenos-aires,club-san-fernando,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-04-06,sportivo-barracas,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,river-plate-buenos-aires,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,racing-club-avellaneda,excursionistas-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,club-atletico-san-isidro,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,quilmes-cricket-club,sportivo-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,club-atletico-tigre,ferro-carril-oeste,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,club-atletico-huracan,banfield-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,club-el-porvenir,estudiantil-porteno,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Argentinos Juniors
+1930-04-06,honor-y-patria-buenos-aires,estudiantes-la-plata,2,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,club-atletico-atlanta,argentino-de-banfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-06,platense,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,platense,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,club-atletico-colegiales-argentina,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,argentino-de-banfield,honor-y-patria-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,estudiantes-la-plata,club-el-porvenir,7,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,estudiantil-porteno,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,banfield-athletic-club,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,ferro-carril-oeste,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,boca-juniors,quilmes-cricket-club,3,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,sportivo-buenos-aires,club-atletico-san-isidro,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-04-13,club-atletico-independiente,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,excursionistas-buenos-aires,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,argentino-de-quilmes,sportivo-barracas,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,sportivo-palermo-buenos-aires,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,club-san-fernando,talleres-remedios-de-escalada,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,san-lorenzo-de-almagro,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,club-atletico-lanus,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,argentino-del-sud,club-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-13,chacarita-juniors,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-17,club-atletico-san-isidro,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-17,estudiantes-la-plata,club-atletico-atlanta,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-17,estudiantil-porteno,honor-y-patria-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-17,banfield-athletic-club,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-17,club-san-fernando,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-17,argentino-del-sud,velez-sarsfield,1,6,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,barracas-central,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-atletico-defensores-de-belgrano,argentino-del-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-almagro,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,velez-sarsfield,club-san-fernando,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,talleres-remedios-de-escalada,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,estudiantes-buenos-aires,argentino-de-quilmes,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-04-20,sportivo-barracas,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,river-plate-buenos-aires,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,racing-club-avellaneda,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-atletico-san-isidro,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,quilmes-cricket-club,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 82
+1930-04-20,argentinos-juniors,banfield-athletic-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-atletico-tigre,estudiantil-porteno,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-atletico-huracan,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-el-porvenir,argentino-de-banfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Lanús
+1930-04-20,honor-y-patria-buenos-aires,club-atletico-colegiales-argentina,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-20,club-atletico-atlanta,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,platense,honor-y-patria-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,argentino-de-banfield,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,estudiantes-la-plata,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,estudiantil-porteno,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,banfield-athletic-club,quilmes-cricket-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,ferro-carril-oeste,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,boca-juniors,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,sportivo-palermo-buenos-aires,velez-sarsfield,3,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-04-27,club-san-fernando,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,barracas-central,argentino-del-sud,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,chacarita-juniors,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,club-atletico-defensores-de-belgrano,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,club-almagro,club-san-fernando,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,gimnasia-y-esgrima-la-plata,sportivo-palermo-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,velez-sarsfield,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,talleres-remedios-de-escalada,excursionistas-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,estudiantes-buenos-aires,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-05-04,sportivo-barracas,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,river-plate-buenos-aires,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,racing-club-avellaneda,ferro-carril-oeste,7,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,club-atletico-san-isidro,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,quilmes-cricket-club,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,argentinos-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,club-atletico-tigre,argentino-de-banfield,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,club-atletico-huracan,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-04,club-el-porvenir,platense,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Boca Juniors
+1930-05-04,honor-y-patria-buenos-aires,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,honor-y-patria-buenos-aires,barracas-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,club-atletico-atlanta,club-el-porvenir,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,platense,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,club-atletico-colegiales-argentina,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,argentino-de-banfield,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,estudiantes-la-plata,quilmes-cricket-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,estudiantil-porteno,club-atletico-san-isidro,5,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,banfield-athletic-club,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,ferro-carril-oeste,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,boca-juniors,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,sportivo-buenos-aires,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-05-18,club-atletico-independiente,talleres-remedios-de-escalada,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,excursionistas-buenos-aires,velez-sarsfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,argentino-de-quilmes,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 67; not continued
+1930-05-18,sportivo-palermo-buenos-aires,club-almagro,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,club-san-fernando,club-atletico-defensores-de-belgrano,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,san-lorenzo-de-almagro,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-18,club-atletico-lanus,argentino-del-sud,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,club-atletico-huracan,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,argentino-de-quilmes,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,club-atletico-atlanta,barracas-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,club-atletico-colegiales-argentina,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,sportivo-buenos-aires,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1930-05-29,club-atletico-independiente,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,excursionistas-buenos-aires,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,san-lorenzo-de-almagro,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,club-atletico-lanus,club-atletico-defensores-de-belgrano,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-05-29,argentino-del-sud,chacarita-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-01,gimnasia-y-esgrima-la-plata,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-01,estudiantes-buenos-aires,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-06-01,club-atletico-san-isidro,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-01,argentinos-juniors,club-atletico-colegiales-argentina,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-01,club-atletico-tigre,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-01,club-atletico-huracan,club-atletico-atlanta,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 80
+1930-06-08,honor-y-patria-buenos-aires,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,club-atletico-atlanta,club-atletico-tigre,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,platense,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,club-atletico-colegiales-argentina,quilmes-cricket-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,argentino-de-banfield,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,estudiantes-la-plata,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,estudiantil-porteno,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Huracán
+1930-06-08,banfield-athletic-club,sportivo-barracas,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,ferro-carril-oeste,estudiantes-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,boca-juniors,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,sportivo-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-06-08,club-atletico-independiente,gimnasia-y-esgrima-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,sportivo-palermo-buenos-aires,chacarita-juniors,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;decided on points for chacarita-juniors (printed 1-1 when suspended at 44), no goals here (RSSSF);printed note: Suspended at 44; not continued, Chacarita Juniors won points"
+1930-06-08,club-san-fernando,argentino-del-sud,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-08,san-lorenzo-de-almagro,club-atletico-lanus,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,barracas-central,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,club-atletico-lanus,club-san-fernando,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,argentino-del-sud,sportivo-palermo-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,club-atletico-defensores-de-belgrano,excursionistas-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,club-almagro,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,gimnasia-y-esgrima-la-plata,sportivo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,velez-sarsfield,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,talleres-remedios-de-escalada,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,estudiantes-buenos-aires,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-06-15,river-plate-buenos-aires,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,racing-club-avellaneda,argentino-de-banfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,club-atletico-san-isidro,club-atletico-colegiales-argentina,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,quilmes-cricket-club,platense,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,argentinos-juniors,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,club-atletico-tigre,honor-y-patria-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-15,club-atletico-huracan,club-el-porvenir,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,club-atletico-tigre,sportivo-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,ferro-carril-oeste,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,argentino-de-quilmes,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,barracas-central,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,velez-sarsfield,club-atletico-independiente,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,argentino-del-sud,san-lorenzo-de-almagro,1,6,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Independiente
+1930-06-19,chacarita-juniors,club-san-fernando,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,club-atletico-defensores-de-belgrano,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,river-plate-buenos-aires,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,racing-club-avellaneda,estudiantil-porteno,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,quilmes-cricket-club,argentino-de-banfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-19,club-el-porvenir,honor-y-patria-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Boca Juniors
+1930-06-19,excursionistas-buenos-aires,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,club-atletico-huracan,barracas-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,club-el-porvenir,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Racing Club
+1930-06-22,honor-y-patria-buenos-aires,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,club-atletico-atlanta,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,platense,club-atletico-san-isidro,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,club-atletico-colegiales-argentina,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,argentino-de-banfield,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1930-06-22,estudiantes-la-plata,sportivo-barracas,5,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,estudiantil-porteno,estudiantes-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,banfield-athletic-club,talleres-remedios-de-escalada,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,ferro-carril-oeste,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,boca-juniors,gimnasia-y-esgrima-la-plata,6,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,sportivo-buenos-aires,club-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-06-22,club-atletico-independiente,club-atletico-defensores-de-belgrano,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,excursionistas-buenos-aires,chacarita-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,argentino-de-quilmes,argentino-del-sud,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,sportivo-palermo-buenos-aires,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-22,club-san-fernando,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,barracas-central,club-san-fernando,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,san-lorenzo-de-almagro,sportivo-palermo-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,club-atletico-lanus,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,chacarita-juniors,club-atletico-independiente,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Boca Juniors
+1930-06-29,club-atletico-defensores-de-belgrano,sportivo-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at San Fernando
+1930-06-29,club-almagro,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,velez-sarsfield,banfield-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,talleres-remedios-de-escalada,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,estudiantes-buenos-aires,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-06-29,sportivo-barracas,argentino-de-banfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,river-plate-buenos-aires,club-atletico-colegiales-argentina,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,racing-club-avellaneda,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,club-atletico-san-isidro,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,quilmes-cricket-club,honor-y-patria-buenos-aires,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,argentinos-juniors,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-06-29,club-atletico-tigre,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,club-atletico-tigre,barracas-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,club-atletico-huracan,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,club-el-porvenir,quilmes-cricket-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1930-08-17,honor-y-patria-buenos-aires,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,club-atletico-atlanta,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,platense,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,club-atletico-colegiales-argentina,sportivo-barracas,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,argentino-de-banfield,estudiantes-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,estudiantes-la-plata,talleres-remedios-de-escalada,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,estudiantil-porteno,velez-sarsfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,banfield-athletic-club,gimnasia-y-esgrima-la-plata,3,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,ferro-carril-oeste,club-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,boca-juniors,club-atletico-defensores-de-belgrano,8,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,sportivo-buenos-aires,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-08-17,club-atletico-independiente,argentino-del-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,excursionistas-buenos-aires,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,argentino-de-quilmes,san-lorenzo-de-almagro,1,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-17,sportivo-palermo-buenos-aires,club-san-fernando,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,barracas-central,sportivo-palermo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,club-san-fernando,argentino-de-quilmes,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,san-lorenzo-de-almagro,excursionistas-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,club-atletico-lanus,club-atletico-independiente,0,6,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,argentino-del-sud,sportivo-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;decided on points (credited side not printed; Argentino del Sud lost points; printed 0-0 when suspended at 10), no goals here (RSSSF);printed note: Suspended at 10; not continued, Argentino del Sud lost points"
+1930-08-24,chacarita-juniors,boca-juniors,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Huracán
+1930-08-24,club-atletico-defensores-de-belgrano,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,club-almagro,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,gimnasia-y-esgrima-la-plata,estudiantil-porteno,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,velez-sarsfield,estudiantes-la-plata,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,talleres-remedios-de-escalada,argentino-de-banfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,estudiantes-buenos-aires,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-08-24,sportivo-barracas,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,river-plate-buenos-aires,club-atletico-atlanta,3,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,racing-club-avellaneda,honor-y-patria-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,club-atletico-san-isidro,club-el-porvenir,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,quilmes-cricket-club,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-08-24,argentinos-juniors,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,argentinos-juniors,barracas-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,club-atletico-tigre,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,club-atletico-huracan,club-atletico-san-isidro,5,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,club-el-porvenir,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1930-09-14,honor-y-patria-buenos-aires,river-plate-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,club-atletico-atlanta,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,platense,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,club-atletico-colegiales-argentina,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,argentino-de-banfield,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,estudiantil-porteno,club-almagro,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,banfield-athletic-club,club-atletico-defensores-de-belgrano,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,ferro-carril-oeste,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,boca-juniors,argentino-del-sud,5,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,sportivo-buenos-aires,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-09-14,club-atletico-independiente,san-lorenzo-de-almagro,2,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,excursionistas-buenos-aires,club-san-fernando,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-14,argentino-de-quilmes,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,barracas-central,argentino-de-quilmes,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,sportivo-palermo-buenos-aires,excursionistas-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,club-san-fernando,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,san-lorenzo-de-almagro,sportivo-buenos-aires,2,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,club-atletico-lanus,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,argentino-del-sud,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,chacarita-juniors,banfield-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,club-atletico-defensores-de-belgrano,estudiantil-porteno,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,club-almagro,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,gimnasia-y-esgrima-la-plata,argentino-de-banfield,7,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,velez-sarsfield,club-atletico-colegiales-argentina,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,talleres-remedios-de-escalada,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,estudiantes-buenos-aires,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste; Suspended at 67; not continued
+1930-09-21,sportivo-barracas,honor-y-patria-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,river-plate-buenos-aires,club-el-porvenir,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,racing-club-avellaneda,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,club-atletico-san-isidro,club-atletico-tigre,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-21,quilmes-cricket-club,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,quilmes-cricket-club,barracas-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,argentinos-juniors,club-atletico-san-isidro,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,club-atletico-tigre,racing-club-avellaneda,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,club-atletico-huracan,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,club-el-porvenir,sportivo-barracas,1,5,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Racing Club
+1930-09-28,honor-y-patria-buenos-aires,estudiantes-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,platense,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,club-atletico-colegiales-argentina,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,argentino-de-banfield,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,estudiantes-la-plata,club-atletico-defensores-de-belgrano,6,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 75
+1930-09-28,estudiantil-porteno,chacarita-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,banfield-athletic-club,argentino-del-sud,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,ferro-carril-oeste,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,boca-juniors,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,sportivo-buenos-aires,club-san-fernando,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-09-28,club-atletico-independiente,sportivo-palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-09-28,excursionistas-buenos-aires,argentino-de-quilmes,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,barracas-central,excursionistas-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,argentino-de-quilmes,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,sportivo-palermo-buenos-aires,sportivo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,club-san-fernando,boca-juniors,0,6,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Platense
+1930-10-05,san-lorenzo-de-almagro,ferro-carril-oeste,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,club-atletico-lanus,banfield-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,argentino-del-sud,estudiantil-porteno,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,chacarita-juniors,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,club-atletico-defensores-de-belgrano,argentino-de-banfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,club-almagro,club-atletico-colegiales-argentina,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,gimnasia-y-esgrima-la-plata,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,velez-sarsfield,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,talleres-remedios-de-escalada,honor-y-patria-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,estudiantes-buenos-aires,club-el-porvenir,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-10-05,sportivo-barracas,club-atletico-huracan,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,river-plate-buenos-aires,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,racing-club-avellaneda,argentinos-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-05,club-atletico-san-isidro,quilmes-cricket-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,club-atletico-san-isidro,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,quilmes-cricket-club,racing-club-avellaneda,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,argentinos-juniors,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,club-atletico-tigre,sportivo-barracas,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,club-atletico-huracan,estudiantes-buenos-aires,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,club-el-porvenir,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Lanús
+1930-10-12,honor-y-patria-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,platense,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,club-atletico-colegiales-argentina,club-atletico-defensores-de-belgrano,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,argentino-de-banfield,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,estudiantes-la-plata,argentino-del-sud,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,estudiantil-porteno,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,banfield-athletic-club,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,ferro-carril-oeste,club-san-fernando,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,boca-juniors,sportivo-palermo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-12,sportivo-buenos-aires,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-10-12,club-atletico-independiente,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,barracas-central,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 82; not continued
+1930-10-19,excursionistas-buenos-aires,sportivo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 50; not continued
+1930-10-19,argentino-de-quilmes,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,sportivo-palermo-buenos-aires,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,club-san-fernando,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,san-lorenzo-de-almagro,estudiantil-porteno,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Boca Juniors; Suspended at 80; not continued
+1930-10-19,club-atletico-lanus,estudiantes-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,argentino-del-sud,argentino-de-banfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,chacarita-juniors,club-atletico-colegiales-argentina,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,club-atletico-defensores-de-belgrano,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,club-almagro,club-atletico-atlanta,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,gimnasia-y-esgrima-la-plata,honor-y-patria-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,velez-sarsfield,club-el-porvenir,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,talleres-remedios-de-escalada,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,estudiantes-buenos-aires,club-atletico-tigre,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-10-19,sportivo-barracas,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,river-plate-buenos-aires,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-19,racing-club-avellaneda,club-atletico-san-isidro,6,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,racing-club-avellaneda,barracas-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,club-atletico-san-isidro,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,quilmes-cricket-club,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,argentinos-juniors,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,club-atletico-tigre,talleres-remedios-de-escalada,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,club-atletico-huracan,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,club-el-porvenir,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Lanús
+1930-10-26,honor-y-patria-buenos-aires,club-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Independiente
+1930-10-26,club-atletico-atlanta,club-atletico-defensores-de-belgrano,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,platense,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,club-atletico-colegiales-argentina,argentino-del-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,argentino-de-banfield,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,estudiantes-la-plata,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,estudiantil-porteno,club-san-fernando,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,banfield-athletic-club,sportivo-palermo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,ferro-carril-oeste,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,boca-juniors,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-10-26,sportivo-buenos-aires,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-11-02,argentinos-juniors,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Huracán
+1930-11-02,club-el-porvenir,barracas-central,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Racing Club
+1930-11-02,argentino-de-quilmes,club-atletico-defensores-de-belgrano,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-02,sportivo-barracas,estudiantil-porteno,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-02,argentino-del-sud,excursionistas-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Dock Sud
+1930-11-02,club-atletico-atlanta,talleres-remedios-de-escalada,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-02,velez-sarsfield,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-02,club-atletico-tigre,san-lorenzo-de-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Boca Juniors
+1930-11-02,sportivo-buenos-aires,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-11-09,barracas-central,sportivo-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,club-atletico-independiente,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,excursionistas-buenos-aires,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;decided on points for excursionistas-buenos-aires (printed 1-1 when suspended at 50), no goals here (RSSSF);printed note: Suspended at 50; not continued, Excursionistas won points"
+1930-11-09,argentino-de-quilmes,banfield-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,sportivo-palermo-buenos-aires,estudiantil-porteno,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,club-san-fernando,estudiantes-la-plata,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,san-lorenzo-de-almagro,argentino-de-banfield,7,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,club-atletico-lanus,club-atletico-colegiales-argentina,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,argentino-del-sud,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,chacarita-juniors,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,club-atletico-defensores-de-belgrano,honor-y-patria-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,club-almagro,club-el-porvenir,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,gimnasia-y-esgrima-la-plata,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,velez-sarsfield,club-atletico-tigre,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,talleres-remedios-de-escalada,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,estudiantes-buenos-aires,quilmes-cricket-club,6,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-11-09,sportivo-barracas,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-09,river-plate-buenos-aires,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,river-plate-buenos-aires,barracas-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,racing-club-avellaneda,sportivo-barracas,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,club-atletico-san-isidro,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,quilmes-cricket-club,talleres-remedios-de-escalada,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,argentinos-juniors,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,club-atletico-tigre,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,club-atletico-huracan,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,club-el-porvenir,club-atletico-defensores-de-belgrano,2,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,honor-y-patria-buenos-aires,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,club-atletico-atlanta,argentino-del-sud,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,platense,club-atletico-lanus,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,club-atletico-colegiales-argentina,san-lorenzo-de-almagro,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,argentino-de-banfield,club-san-fernando,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,estudiantes-la-plata,sportivo-palermo-buenos-aires,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 75
+1930-11-16,estudiantil-porteno,argentino-de-quilmes,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,banfield-athletic-club,excursionistas-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,ferro-carril-oeste,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-16,boca-juniors,sportivo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,barracas-central,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Huracán
+1930-11-23,sportivo-buenos-aires,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-11-23,club-atletico-independiente,banfield-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,excursionistas-buenos-aires,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,argentino-de-quilmes,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,sportivo-palermo-buenos-aires,argentino-de-banfield,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,club-san-fernando,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,san-lorenzo-de-almagro,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,club-atletico-lanus,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,argentino-del-sud,honor-y-patria-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Dock Sud
+1930-11-23,chacarita-juniors,club-el-porvenir,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,club-atletico-defensores-de-belgrano,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,club-almagro,club-atletico-tigre,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,gimnasia-y-esgrima-la-plata,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,velez-sarsfield,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,talleres-remedios-de-escalada,club-atletico-san-isidro,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-23,estudiantes-buenos-aires,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-11-23,sportivo-barracas,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,sportivo-barracas,barracas-central,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,river-plate-buenos-aires,estudiantes-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,racing-club-avellaneda,talleres-remedios-de-escalada,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;awarded to talleres-remedios-de-escalada (lp-wp as printed), no score (RSSSF);printed note: Racing Club withdrew"
+1930-11-30,club-atletico-san-isidro,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,argentinos-juniors,club-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,club-atletico-tigre,club-atletico-defensores-de-belgrano,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,club-atletico-huracan,chacarita-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,club-el-porvenir,argentino-del-sud,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,honor-y-patria-buenos-aires,club-atletico-lanus,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,club-atletico-atlanta,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,platense,club-san-fernando,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,club-atletico-colegiales-argentina,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,argentino-de-banfield,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,estudiantes-la-plata,excursionistas-buenos-aires,6,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 65; not continued
+1930-11-30,estudiantil-porteno,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,banfield-athletic-club,sportivo-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-11-30,ferro-carril-oeste,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at San Lorenzo
+1930-12-06,talleres-remedios-de-escalada,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1930-12-07,boca-juniors,banfield-athletic-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,sportivo-buenos-aires,estudiantil-porteno,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-12-07,club-atletico-independiente,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,excursionistas-buenos-aires,argentino-de-banfield,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,argentino-de-quilmes,club-atletico-colegiales-argentina,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,sportivo-palermo-buenos-aires,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,barracas-central,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 0-1, no goals taken here); the continuation row follows on 1931-04-05, no goals here (RSSSF);printed note: Suspended at 37; continued on Apr 5, 1931"
+1930-12-07,club-san-fernando,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,san-lorenzo-de-almagro,honor-y-patria-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,club-atletico-lanus,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,argentino-del-sud,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Dock Sud
+1930-12-07,chacarita-juniors,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,club-atletico-defensores-de-belgrano,argentinos-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,club-almagro,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,gimnasia-y-esgrima-la-plata,club-atletico-san-isidro,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-07,estudiantes-buenos-aires,sportivo-barracas,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-12-14,estudiantes-buenos-aires,barracas-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1930-12-14,sportivo-barracas,talleres-remedios-de-escalada,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,river-plate-buenos-aires,velez-sarsfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,club-atletico-san-isidro,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,club-atletico-tigre,argentino-del-sud,5,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 79
+1930-12-14,club-atletico-huracan,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,club-atletico-atlanta,sportivo-palermo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,platense,argentino-de-quilmes,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,club-atletico-colegiales-argentina,excursionistas-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-14,estudiantes-la-plata,sportivo-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 75; not continued
+1930-12-14,quilmes-cricket-club,club-atletico-defensores-de-belgrano,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 0-0, no goals taken here); the replay row follows on 1930-12-28, no goals here (RSSSF);printed note: Suspended at 42; played again on Dec 28"
+1930-12-14,argentinos-juniors,chacarita-juniors,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 1-1, no goals taken here); the replay row follows on 1930-12-28, no goals here (RSSSF);printed note: Suspended at 45; played again on Dec 28"
+1930-12-14,club-el-porvenir,san-lorenzo-de-almagro,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 2-2, no goals taken here); the replay row follows on 1930-12-28, no goals here (RSSSF);printed note: Suspended at 55; played again on Dec 28"
+1930-12-14,argentino-de-banfield,club-atletico-independiente,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 0-1, no goals taken here); the continuation row follows on 1930-12-28, no goals here (RSSSF);printed note: Suspended at 45; continued in Dec 28"
+1930-12-14,estudiantil-porteno,boca-juniors,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 2-1, no goals taken here); the continuation row follows on 1930-12-28, no goals here (RSSSF);printed note: at San Lorenzo; Suspended at 45; continued on Dec 28"
+1930-12-14,banfield-athletic-club,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;first part of a suspended match (printed 2-0, no goals taken here); the continuation row follows on 1930-12-28, no goals here (RSSSF);printed note: Suspended at 35; continued on Dec 28"
+1930-12-21,barracas-central,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,ferro-carril-oeste,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,boca-juniors,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended in 85'; not continued
+1930-12-21,sportivo-buenos-aires,argentino-de-banfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1930-12-21,club-atletico-independiente,club-atletico-colegiales-argentina,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,excursionistas-buenos-aires,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,sportivo-palermo-buenos-aires,honor-y-patria-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,club-san-fernando,club-el-porvenir,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,san-lorenzo-de-almagro,club-atletico-huracan,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,club-atletico-lanus,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,argentino-del-sud,argentinos-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Dock Sud
+1930-12-21,chacarita-juniors,quilmes-cricket-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,club-atletico-defensores-de-belgrano,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 75; not continued
+1930-12-21,club-almagro,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,velez-sarsfield,sportivo-barracas,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,talleres-remedios-de-escalada,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-21,argentino-de-quilmes,club-atletico-atlanta,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-28,talleres-remedios-de-escalada,sportivo-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-28,club-almagro,argentino-de-quilmes,4,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-28,honor-y-patria-buenos-aires,club-san-fernando,3,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1930-12-28,quilmes-cricket-club,club-atletico-defensores-de-belgrano,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;replay of quilmes-cricket-club-club-atletico-defensores-de-belgrano 1930-12-14 (suspended; first part dated 1930-12-14) (RSSSF)
+1930-12-28,argentinos-juniors,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;replay of argentinos-juniors-chacarita-juniors 1930-12-14 (suspended; first part dated 1930-12-14) (RSSSF)
+1930-12-28,club-el-porvenir,san-lorenzo-de-almagro,0,5,,SRC:https://www.rsssf.org/tablesa/arg30.html;replay of club-el-porvenir-san-lorenzo-de-almagro 1930-12-14 (suspended; first part dated 1930-12-14) (RSSSF)
+1930-12-28,argentino-de-banfield,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg30.html;continuation of argentino-de-banfield-club-atletico-independiente 1930-12-14 (suspended; first part dated 1930-12-14) (RSSSF)
+1930-12-28,estudiantil-porteno,boca-juniors,3,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;continuation of estudiantil-porteno-boca-juniors 1930-12-14 (suspended; first part dated 1930-12-14) (RSSSF);printed note: at San Lorenzo
+1930-12-28,banfield-athletic-club,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;continuation of banfield-athletic-club-ferro-carril-oeste 1930-12-14 (suspended; first part dated 1930-12-14) (RSSSF)
+1931-01-03,club-atletico-huracan,club-san-fernando,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;decided on points for club-atletico-huracan (printed 3-3 when suspended at 60), no goals here (RSSSF);printed note: Suspended at 60; not continued, Huracán won points"
+1931-01-06,sportivo-barracas,ferro-carril-oeste,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-01-06,argentino-de-banfield,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at San Lorenzo
+1931-01-06,club-atletico-independiente,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,talleres-remedios-de-escalada,barracas-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,estudiantes-buenos-aires,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1931-03-01,sportivo-barracas,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,river-plate-buenos-aires,club-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,racing-club-avellaneda,club-atletico-defensores-de-belgrano,7,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,club-atletico-san-isidro,chacarita-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,quilmes-cricket-club,argentino-del-sud,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,argentinos-juniors,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,club-el-porvenir,sportivo-palermo-buenos-aires,4,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,honor-y-patria-buenos-aires,argentino-de-quilmes,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,club-atletico-atlanta,excursionistas-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,platense,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,club-atletico-colegiales-argentina,sportivo-buenos-aires,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,estudiantes-la-plata,ferro-carril-oeste,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-01,estudiantil-porteno,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,barracas-central,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,banfield-athletic-club,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,ferro-carril-oeste,argentino-de-banfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,boca-juniors,club-atletico-colegiales-argentina,4,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,sportivo-buenos-aires,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Independiente
+1931-03-08,excursionistas-buenos-aires,honor-y-patria-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,argentino-de-quilmes,club-el-porvenir,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,sportivo-palermo-buenos-aires,club-atletico-huracan,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,club-san-fernando,club-atletico-tigre,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,san-lorenzo-de-almagro,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,club-atletico-lanus,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,argentino-del-sud,club-atletico-san-isidro,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,chacarita-juniors,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Sportivo Barracas
+1931-03-08,club-atletico-defensores-de-belgrano,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,club-almagro,sportivo-barracas,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-08,velez-sarsfield,talleres-remedios-de-escalada,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,velez-sarsfield,barracas-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,talleres-remedios-de-escalada,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,estudiantes-buenos-aires,club-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1931-03-15,sportivo-barracas,club-atletico-defensores-de-belgrano,4,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,river-plate-buenos-aires,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,racing-club-avellaneda,argentino-del-sud,7,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 75
+1931-03-15,club-atletico-san-isidro,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,quilmes-cricket-club,san-lorenzo-de-almagro,1,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,argentinos-juniors,club-san-fernando,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,club-atletico-tigre,sportivo-palermo-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,club-atletico-huracan,argentino-de-quilmes,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,club-el-porvenir,excursionistas-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,honor-y-patria-buenos-aires,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,club-atletico-atlanta,sportivo-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,platense,boca-juniors,2,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,club-atletico-colegiales-argentina,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,argentino-de-banfield,banfield-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-15,estudiantes-la-plata,estudiantil-porteno,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,barracas-central,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,estudiantil-porteno,argentino-de-banfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,banfield-athletic-club,club-atletico-colegiales-argentina,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,ferro-carril-oeste,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,boca-juniors,club-atletico-atlanta,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,sportivo-buenos-aires,honor-y-patria-buenos-aires,6,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at River Plate
+1931-03-22,club-atletico-independiente,club-el-porvenir,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,excursionistas-buenos-aires,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,argentino-de-quilmes,club-atletico-tigre,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,sportivo-palermo-buenos-aires,argentinos-juniors,3,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,club-san-fernando,quilmes-cricket-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,san-lorenzo-de-almagro,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,club-atletico-lanus,racing-club-avellaneda,0,4,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,argentino-del-sud,river-plate-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,chacarita-juniors,sportivo-barracas,0,3,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Atlanta
+1931-03-22,club-atletico-defensores-de-belgrano,estudiantes-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,club-almagro,talleres-remedios-de-escalada,1,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-22,gimnasia-y-esgrima-la-plata,velez-sarsfield,4,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,gimnasia-y-esgrima-la-plata,barracas-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,velez-sarsfield,club-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,talleres-remedios-de-escalada,club-atletico-defensores-de-belgrano,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,estudiantes-buenos-aires,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Ferro Carril Oeste
+1931-03-29,sportivo-barracas,argentino-del-sud,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;awarded to sportivo-barracas (wp-lp as printed), no score (RSSSF);printed note: Argentino del Sud withdrew"
+1931-03-29,river-plate-buenos-aires,club-atletico-lanus,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,racing-club-avellaneda,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,club-atletico-san-isidro,club-san-fernando,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,quilmes-cricket-club,sportivo-palermo-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,argentinos-juniors,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,club-atletico-tigre,excursionistas-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,club-atletico-huracan,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,club-el-porvenir,sportivo-buenos-aires,2,5,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,honor-y-patria-buenos-aires,boca-juniors,1,9,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at San Lorenzo
+1931-03-29,club-atletico-atlanta,ferro-carril-oeste,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 88
+1931-03-29,platense,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,club-atletico-colegiales-argentina,estudiantil-porteno,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-03-29,argentino-de-banfield,estudiantes-la-plata,1,5,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Finished at 85
+1931-04-05,chacarita-juniors,argentino-de-quilmes,5,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: at Atlanta
+1931-04-05,barracas-central,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html;continuation of barracas-central-ferro-carril-oeste 1930-12-07 (suspended; first part dated 1930-12-07) (RSSSF)
+1931-04-05,gimnasia-y-esgrima-la-plata,estudiantes-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-05,boca-juniors,club-el-porvenir,3,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,barracas-central,argentino-de-banfield,3,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,estudiantes-la-plata,club-atletico-colegiales-argentina,5,0,,SRC:https://www.rsssf.org/tablesa/arg30.html;printed note: Suspended at 70; not continued
+1931-04-12,estudiantil-porteno,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,banfield-athletic-club,club-atletico-atlanta,4,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,ferro-carril-oeste,honor-y-patria-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;awarded to ferro-carril-oeste (wp-lp as printed), no score (RSSSF);printed note: Honor y Patria withdrew"
+1931-04-12,club-atletico-independiente,club-atletico-tigre,3,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,excursionistas-buenos-aires,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,argentino-de-quilmes,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,sportivo-palermo-buenos-aires,club-atletico-san-isidro,1,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,club-san-fernando,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;awarded to club-san-fernando (wp-lp as printed), no score (RSSSF);printed note: Racing Club withdrew"
+1931-04-12,san-lorenzo-de-almagro,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,club-atletico-lanus,sportivo-barracas,0,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,argentino-del-sud,estudiantes-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;awarded to estudiantes-buenos-aires (lp-wp as printed), no score (RSSSF);printed note: Argentino del Sud withdrew"
+1931-04-12,chacarita-juniors,talleres-remedios-de-escalada,1,1,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,club-atletico-defensores-de-belgrano,velez-sarsfield,5,0,,SRC:https://www.rsssf.org/tablesa/arg30.html
+1931-04-12,club-almagro,gimnasia-y-esgrima-la-plata,,,,"SRC:https://www.rsssf.org/tablesa/arg30.html;awarded to club-almagro (wp-lp as printed), no score (RSSSF);printed note: Gimnasia y Esgrima LP withdrew"

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "clarin-buenos-aires",
+    "name": "Clarín",
+    "regions": [],
+    "country": "argentina",
+    "language": "es",
+    "kind": "daily",
+    "founded": 1945,
+    "closed": null,
+    "existingCoreId": null,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Clar%C3%ADn_(peri%C3%B3dico)"
+    ],
+    "notes": "Founding printed 28 Aug 1945; no closure printed. In print in 1965."
+  },
+  {
+    "id": "la-nacion-buenos-aires",
+    "name": "La Nación",
+    "regions": [],
+    "country": "argentina",
+    "language": "es",
+    "kind": "daily",
+    "founded": 1870,
+    "closed": null,
+    "existingCoreId": null,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)"
+    ],
+    "notes": "Founding printed 4 Jan 1870; temporary closures printed 1874, 1876, 1890, 1901. In print in 1965."
+  },
+  {
+    "id": "la-prensa-buenos-aires",
+    "name": "La Prensa",
+    "regions": [],
+    "country": "argentina",
+    "language": "es",
+    "kind": "daily",
+    "founded": 1869,
+    "closed": null,
+    "existingCoreId": null,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Prensa_(Argentina)"
+    ],
+    "notes": "Founding printed 18 Oct 1869; closed and confiscated 26 Jan 1951, resumed 3 Feb 1956 (printed). In print in 1965."
+  },
+  {
+    "id": "cronica-buenos-aires",
+    "name": "Crónica",
+    "regions": [],
+    "country": "argentina",
+    "language": "es",
+    "kind": "daily",
+    "founded": 1963,
+    "closed": null,
+    "existingCoreId": null,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cr%C3%B3nica_(diario_argentino)"
+    ],
+    "notes": "Founding printed 29 Jul 1963 (language printed 'Castellano'); no closure printed. In print in 1965 (launched two years earlier); a general (not sports) daily."
+  },
+  {
+    "id": "el-grafico-buenos-aires",
+    "name": "El Gráfico",
+    "regions": [],
+    "country": "argentina",
+    "language": "es",
+    "kind": "weekly sports",
+    "founded": 1919,
+    "closed": null,
+    "existingCoreId": null,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/El_Gr%C3%A1fico"
+    ],
+    "notes": "Founding printed 30 May 1919; weekly until March 2002 (printed), last print edition January 2018. A sports magazine, in print in 1965."
+  },
+  {
+    "id": "buenos-aires-herald-1965",
+    "name": "The Buenos Aires Herald",
+    "regions": [],
+    "country": "argentina",
+    "language": "en",
+    "kind": "daily",
+    "founded": 1876,
+    "closed": 2017,
+    "existingCoreId": "buenos-aires-herald",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires_Herald"
+    ],
+    "notes": "Founded 15 Sep 1876 as The Herald; listed daily 1877-2016, weekly 2016-2017, last edition 28 Jul 2017. Already in core as buenos-aires-herald (no closing year there)."
+  },
+  {
+    "id": "critica-buenos-aires",
+    "name": "Crítica",
+    "regions": [],
+    "country": "argentina",
+    "language": "es",
+    "kind": "daily",
+    "founded": 1913,
+    "closed": 1962,
+    "existingCoreId": null,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Cr%C3%ADtica_(diario)"
+    ],
+    "notes": "Founded 15 Sep 1913; publication ended 30 Mar 1962 (printed): NOT in print in 1965, so not a paper a 1965 career reads."
+  },
+  {
+    "id": "the-standard-buenos-aires-1965",
+    "name": "The Standard",
+    "regions": [],
+    "country": "argentina",
+    "language": "en",
+    "kind": "daily",
+    "founded": 1861,
+    "closed": 1959,
+    "existingCoreId": "the-standard-buenos-aires",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Standard_(Buenos_Aires)"
+    ],
+    "notes": "Infobox 1861 and closing 1959: NOT in print in 1965. Already in core as the-standard-buenos-aires (no closing year there). The article notes it was weekly briefly at its start and again from 1955."
+  }
+]

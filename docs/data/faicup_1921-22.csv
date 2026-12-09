@@ -1,0 +1,14 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1922-01-14,dublin-united,frankfort,8,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+R1,1922-01-14,olympia,shamrock-rovers,1,3,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+R1,1922-01-14,st-jamess-gate,jacobs,3,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+R1,1922-01-14,west-ham-belfast,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+R1r,1922-01-21,shelbourne,west-ham-belfast,2,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+R1,1922-01-14,ymca-dublin,athlone-town,3,4,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup; Bohemians drew a bye
+R2,1922-01-28,bohemians,athlone-town,7,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+R2,1922-01-28,shamrock-rovers,dublin-united,5,1,,,https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup; Shelbourne and St James's Gate drew byes
+SF,1922-02-18,st-jamess-gate,shelbourne,0,0,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup
+SF,1922-02-25,shamrock-rovers,bohemians,1,0,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup; page: Flood
+SFr,1922-03-04,st-jamess-gate,shelbourne,2,1,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup; page: Duncan and Dowdall for Gate
+F,1922-03-17,st-jamess-gate,shamrock-rovers,1,1,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup; page: Kelly, Campbell; referee M. Broderick (Athlone)"
+Fr,1922-04-08,st-jamess-gate,shamrock-rovers,1,0,10000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1921%E2%80%9322_FAI_Cup; page: Kelly 43'; attendance estimated from gate receipts; referee M. Broderick

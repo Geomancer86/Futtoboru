@@ -29,6 +29,11 @@ final class ViewColors {
         ScreenUtils.clear(((rgb >> 16) & 0xFF) / 255f, ((rgb >> 8) & 0xFF) / 255f, (rgb & 0xFF) / 255f, FULL);
     }
 
+    /** Clears the bound target to a colour given as floats (the light map ambient). */
+    static void clear(float r, float g, float b) {
+        ScreenUtils.clear(r, g, b, FULL);
+    }
+
     static void set(Batch batch, int rgb, float alpha) {
         batch.setColor(((rgb >> 16) & 0xFF) / 255f, ((rgb >> 8) & 0xFF) / 255f, (rgb & 0xFF) / 255f, alpha);
     }

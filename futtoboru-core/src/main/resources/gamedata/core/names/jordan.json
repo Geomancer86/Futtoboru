@@ -1,0 +1,103 @@
+[
+  {
+    "country": "jordan",
+    "generatedBy": "tools/data/build_name_pools.py",
+    "barRule": "a drawn full name (first name + ' ' + last name) equal to an entry of `barred`, ignoring case, is re-drawn: it is a sourced man's name",
+    "decades": [
+      {
+        "decade": 1990,
+        "origin": "staging",
+        "people": 16,
+        "firstNames": {
+          "Mohammad": 3,
+          "Abdallah": 1,
+          "Anas": 1,
+          "Ihsan": 1,
+          "Mahmoud": 1,
+          "Musa": 1,
+          "Nizar": 1,
+          "Noor": 1,
+          "Nour": 1,
+          "Rajaei": 1,
+          "Saed": 1,
+          "Salim": 1,
+          "Yazan": 1,
+          "Yazeed": 1
+        },
+        "lastNames": {
+          "Abu Hashish": 1,
+          "Abu Zrayq": 1,
+          "Abulaila": 1,
+          "Al-Arab": 1,
+          "Al-Dawoud": 1,
+          "Al-Mardi": 1,
+          "Al-Rashdan": 1,
+          "Al-Rawabdeh": 1,
+          "Al-Rosan": 1,
+          "Al-Taamari": 1,
+          "Ayed": 1,
+          "Badawi": 1,
+          "Bani Attiah": 1,
+          "Haddad": 1,
+          "Nasib": 1,
+          "Obaid": 1
+        }
+      },
+      {
+        "decade": 2000,
+        "origin": "staging",
+        "people": 10,
+        "firstNames": {
+          "Ali": 2,
+          "Abdallah": 1,
+          "Amer": 1,
+          "Husam": 1,
+          "Ibrahim": 1,
+          "Mo": 1,
+          "Mohammad": 1,
+          "Mohannad": 1,
+          "Odeh": 1
+        },
+        "lastNames": {
+          "Al-Fakhouri": 2,
+          "Abu Dahab": 1,
+          "Abu Ghoush": 1,
+          "Abu Taha": 1,
+          "Abualnadi": 1,
+          "Azaizeh": 1,
+          "Jamous": 1,
+          "Olwan": 1,
+          "Sadeh": 1
+        }
+      }
+    ],
+    "barred": [
+      "Abdallah Al-Fakhouri",
+      "Abdallah Nasib",
+      "Ali Azaizeh",
+      "Ali Olwan",
+      "Amer Jamous",
+      "Anas Badawi",
+      "Husam Abu Dahab",
+      "Ibrahim Sadeh",
+      "Ihsan Haddad",
+      "Mahmoud Al-Mardi",
+      "Mo Abualnadi",
+      "Mohammad Abu Ghoush",
+      "Mohammad Abu Hashish",
+      "Mohammad Abu Zrayq",
+      "Mohammad Al-Dawoud",
+      "Mohannad Abu Taha",
+      "Musa Al-Taamari",
+      "Nizar Al-Rashdan",
+      "Noor Al-Rawabdeh",
+      "Nour Bani Attiah",
+      "Odeh Al-Fakhouri",
+      "Rajaei Ayed",
+      "Saed Al-Rosan",
+      "Salim Obaid",
+      "Yazan Al-Arab",
+      "Yazeed Abulaila"
+    ]
+  }
+]

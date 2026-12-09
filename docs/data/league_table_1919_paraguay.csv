@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1919,1,cerro-porteno,,,,,,,26,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,2,river-plate-asuncion,,,,,,,23,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,3,olimpia-asuncion,,,,,,,22,unnumbered in RSSSF; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,4,libertad-asuncion,,,,,,,21,unnumbered; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,5,guarani-asuncion,,,,,,,21,unnumbered; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,6,sol-de-america-asuncion,,,,,,,,"points not printed (the source estimates 23; with it the total is the 180 of 90 matches); unnumbered, listing order",SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,7,nacional-asuncion,,,,,,,15,unnumbered; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,8,atlantida-sport-club-asuncion,,,,,,,15,unnumbered; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,9,sastre-sport-asuncion,,,,,,,9,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1919,10,marte-atletico-asuncion,,,,,,,5,relegated,SRC:https://www.rsssf.org/tablesp/parahist.html

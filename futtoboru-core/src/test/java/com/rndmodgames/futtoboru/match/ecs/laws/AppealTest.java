@@ -126,8 +126,9 @@ class AppealTest {
         assertFalse(a.judge(crew, 3, false, r, 0, -1, sharp, 0, 0, Double.NaN));
         r.clear();
         a.judge(crew, 3, true, r, 0, 1, sharp, 0, 0, Double.NaN);
-        assertEquals(LawRecord.NO_VOTE, r.homeUmpireVote);
-        assertEquals(LawRecord.NO_VOTE, r.awayUmpireVote);
+        // ENG-LINESMEN: from 1891 one linesman (the nearer) flags and the referee rules
+        assertEquals(1, (r.homeUmpireVote == LawRecord.NO_VOTE ? 0 : 1) + (r.awayUmpireVote == LawRecord.NO_VOTE ? 0 : 1));
+        assertEquals(LawRecord.VOTE_YES, Math.max(r.homeUmpireVote, r.awayUmpireVote), "a sharp linesman flags it");
         assertEquals(LawRecord.VOTE_YES, r.refereeVote);
         r.clear();
         assertTrue(a.judge(crew, 0, false, r, 0, 0.1, sharp, 0, 0, Double.NaN), "no officials: the truth");

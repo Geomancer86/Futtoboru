@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1907-08,1,bradford-city,38,24,6,8,90,42,54,champions; promoted,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,2,leicester-fosse,38,21,10,7,72,47,52,promoted,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,3,oldham-athletic,38,22,6,10,76,42,50,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,4,fulham,38,22,5,11,82,49,49,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,5,west-bromwich-albion,38,19,9,10,61,39,47,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,6,derby-county,38,21,4,13,77,45,46,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,7,burnley,38,20,6,12,67,50,46,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,8,hull-city,38,21,4,13,73,62,46,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,9,wolverhampton-wanderers,38,15,7,16,50,45,37,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,10,stoke,38,16,5,17,57,52,37,resigned,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,11,gainsborough-trinity,38,14,7,17,47,71,35,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,12,leeds-city,38,12,8,18,53,65,32,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,13,stockport-county,38,12,8,18,48,67,32,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,14,clapton-orient,38,11,10,17,40,65,32,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,15,blackpool,38,11,9,18,51,58,31,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,16,barnsley,38,12,6,20,54,68,30,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,17,glossop-north-end,38,11,8,19,54,74,30,,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,18,grimsby-town,38,11,8,19,43,71,30,re-elected,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,19,chesterfield-town,38,6,11,21,46,92,23,re-elected,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League
+1907-08,20,lincoln-city,38,9,3,26,46,83,21,failed re-election,SRC:https://en.wikipedia.org/wiki/1907%E2%80%9308_Football_League

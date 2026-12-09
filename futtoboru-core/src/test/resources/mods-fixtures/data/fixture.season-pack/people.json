@@ -1,0 +1,13 @@
+[
+  {"id": "fixture.adam-ashby-1862", "firstName": "Adam", "lastName": "Ashby", "born": "1862", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.ben-barlow-1863", "firstName": "Ben", "lastName": "Barlow", "born": "1863", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.carl-crook-1864", "firstName": "Carl", "lastName": "Crook", "born": "1864", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.dan-dixon-1865", "firstName": "Dan", "lastName": "Dixon", "born": "1865", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.ed-eccles-1866", "firstName": "Ed", "lastName": "Eccles", "born": "1866", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.fred-fenton-1862", "firstName": "Fred", "lastName": "Fenton", "born": "1862", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.george-gill-1863", "firstName": "George", "lastName": "Gill", "born": "1863", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.harry-hulme-1864", "firstName": "Harry", "lastName": "Hulme", "born": "1864", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.isaac-ingham-1865", "firstName": "Isaac", "lastName": "Ingham", "born": "1865", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.jack-jolly-1866", "firstName": "Jack", "lastName": "Jolly", "born": "1866", "country": "england", "confidence": "placeholder", "sources": []},
+  {"id": "fixture.ken-kay-1864", "firstName": "Ken", "lastName": "Kay", "born": "1864", "country": "england", "confidence": "placeholder", "sources": []}
+]

@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1909-09-16,reforma-athletic-club-mexico-city,cf-pachuca,3,1,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-10-17,british-club-mexico-city,reforma-athletic-club-mexico-city,0,3,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-10-24,popo-fc-mexico-city,british-club-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-10-31,reforma-athletic-club-mexico-city,popo-fc-mexico-city,4,1,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-11-02,cf-pachuca,british-club-mexico-city,3,3,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-11-21,popo-fc-mexico-city,reforma-athletic-club-mexico-city,0,6,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-12-08,british-club-mexico-city,cf-pachuca,3,0,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-12-12,cf-pachuca,popo-fc-mexico-city,2,4,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1909-12-19,reforma-athletic-club-mexico-city,british-club-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1910-01-01,popo-fc-mexico-city,cf-pachuca,5,2,,SRC:https://www.rsssf.org/tablesm/mex1910.html
+1910-02-02,british-club-mexico-city,popo-fc-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1910.html;award: printed ""awd"" with ""British Club dns; awarded match to Popo FC""; no score printed"
+1910-02-05,cf-pachuca,reforma-athletic-club-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1910.html

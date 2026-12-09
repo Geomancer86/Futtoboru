@@ -1,0 +1,23 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1932-01-03,curcc,bella-vista-montevideo,,,,"SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 22; walkover: printed WO, the row shows 0-0; printed ""El motivo fue por los intensos calores""; no goals entered, absent side not stated in the row"
+1931-12-27,montevideo-wanderers-uruguay,curcc,,,,"SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 21; walkover: printed WO, the row shows 0-0; printed ""Penarol perdio por Ausente - W.O. debido a los intensos calores""; no goals entered"
+1931-12-13,curcc,capurro-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 20
+1931-10-25,curcc,racing-club-montevideo,1,1,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 19
+1931-10-11,nacional-uruguay,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 18
+1931-10-04,central-football-club-montevideo,curcc,2,3,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 17
+1931-09-27,curcc,rampla-juniors-montevideo,0,2,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 16
+1931-09-21,misiones-football-club-montevideo,curcc,1,5,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 15
+1931-09-13,curcc,defensor-montevideo,2,2,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 14
+1931-08-16,curcc,sud-america-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 13
+1931-08-09,olimpia-montevideo,curcc,0,3,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 12
+1931-08-02,bella-vista-montevideo,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 11
+1931-07-05,nacional-uruguay,curcc,1,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 10
+1931-06-07,curcc,central-football-club-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 9
+1931-05-31,rampla-juniors-montevideo,curcc,2,1,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 8
+1931-05-25,curcc,misiones-football-club-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 7
+1931-05-17,defensor-montevideo,curcc,0,1,,"SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 6; the row prints 0-1 for Defensor v Penarol; the page link reads penarol-1-0-defensor, score kept as the row prints it"
+1931-05-10,capurro-montevideo,curcc,0,2,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 5
+1931-05-03,montevideo-wanderers-uruguay,curcc,1,1,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 4
+1931-04-26,racing-club-montevideo,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 3
+1931-04-19,sud-america-montevideo,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 2
+1931-04-12,curcc,olimpia-montevideo,3,2,,SRC:https://1891.uy/campeonatos/1/1931/partidos;Fecha 1

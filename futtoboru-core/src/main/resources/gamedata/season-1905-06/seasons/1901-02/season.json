@@ -1,0 +1,142 @@
+{
+  "id": "1901-02",
+  "name": "1901-02 Season",
+  "description": "The 1901-02 season, history for a career that starts in 1905-06 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1901-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+    "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1901-02",
+      "competition": "football-league",
+      "name": "1901-02 Football League First Division",
+      "participants": [
+        "sunderland",
+        "everton",
+        "newcastle-united",
+        "blackburn-rovers",
+        "nottingham-forest",
+        "derby-county",
+        "bury",
+        "aston-villa",
+        "sheffield-wednesday",
+        "sheffield-united",
+        "liverpool",
+        "bolton-wanderers",
+        "notts-county",
+        "wolverhampton-wanderers",
+        "grimsby-town",
+        "stoke",
+        "small-heath",
+        "ardwick"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page (positions as printed; results are staged separately). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1901-02",
+      "competition": "football-league-second",
+      "name": "1901-02 Football League Second Division",
+      "participants": [
+        "west-bromwich-albion",
+        "middlesbrough",
+        "preston-north-end",
+        "royal-arsenal",
+        "lincoln-city",
+        "bristol-city",
+        "doncaster-rovers",
+        "glossop-north-end",
+        "burnley",
+        "burton-united",
+        "barnsley",
+        "burslem-port-vale",
+        "blackpool",
+        "leicester-fosse",
+        "newton-heath",
+        "chesterfield-town",
+        "stockport-county",
+        "gainsborough-trinity"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "18 members from the final table on the Wikipedia League page. Manchester United is staged as `newton-heath` (renamed 1902), Glossop `glossop-north-end`, Woolwich Arsenal `royal-arsenal`, Chesterfield Town `chesterfield-town`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1901-02",
+      "competition": "fa-cup",
+      "name": "1901-02 FA Cup",
+      "participants": [
+        "bury",
+        "west-bromwich-albion",
+        "liverpool",
+        "everton",
+        "stoke",
+        "aston-villa",
+        "walsall",
+        "burnley",
+        "notts-county",
+        "reading",
+        "blackburn-rovers",
+        "derby-county",
+        "sheffield-wednesday",
+        "sunderland",
+        "grimsby-town",
+        "portsmouth",
+        "wolverhampton-wanderers",
+        "bolton-wanderers",
+        "middlesbrough",
+        "bristol-rovers",
+        "royal-arsenal",
+        "newcastle-united",
+        "tottenham-hotspur",
+        "southampton",
+        "ardwick",
+        "preston-north-end",
+        "oxford-city",
+        "lincoln-city",
+        "northampton-town",
+        "sheffield-united",
+        "glossop-north-end",
+        "nottingham-forest",
+        "chesterfield-town",
+        "new-brompton",
+        "newton-heath",
+        "bishop-auckland",
+        "millwall-athletic",
+        "leicester-fosse",
+        "luton-town",
+        "darwen",
+        "small-heath"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 5,
+        "properClubs": 32,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R2",
+          "plusLeague": true,
+          "count": 22,
+          "confidence": "medium",
+          "notes": "Round 1 proper: 17 of the 18 First Division clubs (the page does not name them) on byes, with West Bromwich Albion, Middlesbrough and Preston North End of the Second Division and Southampton and Tottenham Hotspur of the Southern League (17 + 3 + 2 = 22 exempt); ten intermediate-round winners made up the 32. Intermediate round byes: Small Heath (First Division), Chesterfield, Newton Heath, Woolwich Arsenal, Burnley and Leicester Fosse (Second Division), Reading, Portsmouth and Millwall Athletic (Southern League); New Brighton Tower, also exempt, withdrew and Oxford City had a walkover. The previous-run round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup"
+        ],
+        "notes": "Calendar printed on the Wikipedia page: preliminary round Sat 1901-09-21, qualifying rounds 5 Oct, 19 Oct, 2 Nov, 16 Nov, 30 Nov (five), intermediate round Sat 1901-12-14 (replays 18 Dec), R1 proper Sat 1902-01-25 (replays 29 Jan, 3 Feb; Blackburn v Derby played 1 Feb), R2 02-08 (one tie 02-12), R3 (quarter-finals) 02-22 (replays 02-27), SF 03-15 (Sheffield United v Derby County drew at The Hawthorns, replayed at Molineux 03-20, second replay at the City Ground 03-27), F 04-19 (replay 04-26)."
+      },
+      "notes": "Participants are the 32 clubs of round 1 proper, as printed on the Wikipedia page, in tie order. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. The real entry is reference (D17). PACK-05: chesterfield-town, new-brompton, newton-heath, bishop-auckland, millwall-athletic, leicester-fosse, luton-town, darwen, small-heath added to the participants: they play in the proper rounds of the results (docs/data/facup_1901-02.csv)."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1892-11-05,carnarvon-athletic,bangor,2,7,,Carnarvon,https://www.rsssf.org/tablesw/wal1893.html;Bangor were drawn at home but their ground was judged too short
+R1,1892-11-05,flint,llandudno-swifts,0,2,,Flint,https://www.rsssf.org/tablesw/wal1893.html
+R1,1892-11-05,holywell,portmadoc,,,,Holywell,https://www.rsssf.org/tablesw/wal1893.html;walkover Portmadoc scratched
+R1,1892-11-05,brymbo-institute,druids,2,2,,Brymbo,https://www.rsssf.org/tablesw/wal1893.html
+R1,1892-11-05,rhostyllen-victoria,denbigh,,,,Rhostyllen,https://www.rsssf.org/tablesw/wal1893.html;walkover Denbigh scratched
+R1,1892-11-05,ellesmere-volunteers,newtown,0,5,,Ellesmere,https://www.rsssf.org/tablesw/wal1893.html
+R1,1892-11-05,llanidloes,whitchurch-1892,,,,Llanidloes,https://www.rsssf.org/tablesw/wal1893.html;walkover Whitchurch scratched
+R1,1892-11-05,cardiff,ironbridge,,,,Cardiff,https://www.rsssf.org/tablesw/wal1893.html;walkover Ironbridge scratched
+R1,1892-11-05,wellington-town-1892,wellington-st-georges,1,2,,Wellington,https://www.rsssf.org/tablesw/wal1893.html
+R1r,1892-12-03,druids,brymbo-institute,11,1,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1893.html
+R2,1892-12-03,llandudno-swifts,bangor,2,0,,Llandudno,https://www.rsssf.org/tablesw/wal1893.html
+R2,1892-11-28,rhos,rhostyllen-victoria,2,2,,Johnstown,https://www.rsssf.org/tablesw/wal1893.html
+R2,1892-12-03,newtown,nantwich-town,,,,Newtown,https://www.rsssf.org/tablesw/wal1893.html;walkover Nantwich scratched
+R2,1892-12-03,wellington-st-georges,cardiff,,,,Wellington,https://www.rsssf.org/tablesw/wal1893.html;walkover Cardiff scratched
+R2r,1892-12-03,rhostyllen-victoria,rhos,1,1,,Rhostyllen,https://www.rsssf.org/tablesw/wal1893.html
+R2r2,1892-12-12,rhos,rhostyllen-victoria,3,2,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1893.html
+R3,1892-12-31,llandudno-swifts,holywell,,,,Llandudno,https://www.rsssf.org/tablesw/wal1893.html;walkover Holywell declined to play
+R3,1892-12-24,druids,rhos,4,2,,Ruabon,https://www.rsssf.org/tablesw/wal1893.html
+R3,1892-12-31,newtown,llanidloes,3,0,,Newtown,https://www.rsssf.org/tablesw/wal1893.html
+R4,1893-02-06,westminster-rovers,druids,0,1,,"Stansty Park, Wrexham",https://www.rsssf.org/tablesw/wal1893.html
+R4,1893-02-11,chirk,wellington-st-georges,9,0,,Chirk,https://www.rsssf.org/tablesw/wal1893.html
+R4,1893-02-11,llandudno-swifts,shrewsbury-town,4,0,,"Recreation Ground, Llandudno",https://www.rsssf.org/tablesw/wal1893.html
+R4,1893-02-11,wrexham,newtown,2,1,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1893.html;after extra time
+SF,1893-02-25,chirk,druids,6,1,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1893.html
+SF,1893-03-11,wrexham,llandudno-swifts,2,1,,Flint,https://www.rsssf.org/tablesw/wal1893.html
+F,1893-04-03,wrexham,chirk,2,1,5000,"Cricket Field, Oswestry",https://www.rsssf.org/tablesw/wal1893.html;Easter Monday; crowd from Wikipedia List of Welsh Cup finals; the staged event press-1893-welsh-cup-final-wrexham dates the final 30 Apr 1893 at season certainty

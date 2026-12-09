@@ -137,6 +137,56 @@ class ContactSystemTest {
         assertTrue(contacts(w).totalContacts() > 100);
     }
 
+    /** E-19b-4: the broad phase skips only pairs the brute loop would reject; every bit of state matches. */
+    @Test
+    void broadPhaseMatchesTheBruteLoopBitForBit() {
+        MatchWorld fast = Bodies.simWorld(Surface.WET, 0.2);
+        MatchWorld slow = Bodies.simWorld(Surface.WET, 0.2);
+        contacts(slow).bruteForce(true);
+        Entity[] ef = new Entity[22];
+        Entity[] es = new Entity[22];
+        for (int i = 0; i < ef.length; i++) {
+            // two loose lines 30 m apart that charge through each other, a few men converging on a scrum
+            double x = i < 11 ? -15 : 15;
+            double y = -30 + 6 * (i % 11);
+            ef[i] = Bodies.add(fast, x, y);
+            es[i] = Bodies.add(slow, x, y);
+        }
+        long contactsSeen = 0;
+        for (int t = 0; t < 30 * 30; t++) {
+            for (int i = 0; i < ef.length; i++) {
+                double tx = i % 4 == 0 ? 0 : (i < 11 ? 40 : -40);
+                double ty = i % 4 == 0 ? 0 : -30 + 6 * ((i * 7 + t / 90) % 11);
+                Bodies.cmd(ef[i]).toward(Bodies.body(ef[i]).x, Bodies.body(ef[i]).y, tx, ty, 9);
+                Bodies.cmd(es[i]).toward(Bodies.body(es[i]).x, Bodies.body(es[i]).y, tx, ty, 9);
+                Bodies.cmd(ef[i]).charge = i % 3 == 0;
+                Bodies.cmd(es[i]).charge = i % 3 == 0;
+            }
+            fast.tick();
+            slow.tick();
+            ContactSystem cf = contacts(fast);
+            ContactSystem cs = contacts(slow);
+            assertEquals(cs.totalContacts(), cf.totalContacts(), "tick " + t);
+            assertEquals(cs.contactCount(), cf.contactCount(), "tick " + t);
+            for (int k = 0; k < cf.contactCount(); k++) {
+                assertEquals(cs.contact(k).a, cf.contact(k).a);
+                assertEquals(cs.contact(k).b, cf.contact(k).b);
+                assertEquals(Double.doubleToRawLongBits(cs.contact(k).impulseNs),
+                        Double.doubleToRawLongBits(cf.contact(k).impulseNs));
+            }
+            for (int i = 0; i < ef.length; i++) {
+                BodyComponent a = Bodies.body(ef[i]);
+                BodyComponent b = Bodies.body(es[i]);
+                assertEquals(Double.doubleToRawLongBits(b.x), Double.doubleToRawLongBits(a.x), "tick " + t + " x " + i);
+                assertEquals(Double.doubleToRawLongBits(b.y), Double.doubleToRawLongBits(a.y), "tick " + t + " y " + i);
+                assertEquals(Double.doubleToRawLongBits(b.vx), Double.doubleToRawLongBits(a.vx));
+                assertEquals(Double.doubleToRawLongBits(b.vy), Double.doubleToRawLongBits(a.vy));
+            }
+            contactsSeen = cf.totalContacts();
+        }
+        assertTrue(contactsSeen > 50, "contacts " + contactsSeen);
+    }
+
     /** A charger of {@code mass} at {@code speed} into a standing average half back; the victim's record side. */
     static ContactRecord charge(PhysicsParams params, double mass, double speed, boolean charge, Position victimPos,
             double victimFacing, long seed, boolean victimPads) {

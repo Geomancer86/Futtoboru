@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1945,1,green-cross-santiago,22,12,6,4,58,36,30,champions,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,2,union-espanola,22,11,5,6,46,36,27,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,3,universidad-de-chile,22,11,4,7,54,38,26,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,4,audax-italiano,22,10,4,8,52,47,24,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,5,santiago-wanderers,22,7,9,6,44,40,23,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,6,magallanes,22,10,2,10,35,42,22,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,7,santiago-morning,22,9,3,10,50,55,21,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,8,universidad-catolica,22,7,7,8,45,50,21,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,9,everton-vina-del-mar,22,7,6,9,40,44,20,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,10,santiago-national,22,7,6,9,42,53,20,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,11,colo-colo,22,8,3,11,39,38,19,,SRC:https://www.rsssf.org/tablesc/chile45.html
+1945,12,badminton-santiago,22,3,5,14,29,55,11,,SRC:https://www.rsssf.org/tablesc/chile45.html

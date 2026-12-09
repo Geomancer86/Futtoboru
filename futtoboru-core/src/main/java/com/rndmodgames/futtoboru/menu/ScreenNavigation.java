@@ -39,7 +39,36 @@ public final class ScreenNavigation {
         current = screen;
     }
 
+    /**
+     * Where the player came from before the match day's screens. The Team Sheet (Squad) and the preview itself are
+     * stops on the way (preview, Team sheet, Back to the preview), never the place to return to: they keep the earlier
+     * origin, or Home when there is none (FIX-POSTMATCH-SND-KITS).
+     */
     void setBeforeMatch(GameScreenId screen) {
-        beforeMatch = screen;
+        boolean stop = screen == GameScreenId.MAIN_SQUAD || screen == GameScreenId.MATCH_PREVIEW
+                || screen == GameScreenId.MATCH_RESULT || screen == GameScreenId.NONE;
+        if (!stop) {
+            beforeMatch = screen;
+        } else if (beforeMatch == GameScreenId.NONE) {
+            beforeMatch = GameScreenId.HOME;
+        }
+    }
+
+    /**
+     * FIX-SHEET1888-b: where the match day ends, once: the origin {@link #setBeforeMatch} kept (Home when none, or when
+     * it was only a stop on the way), and forgotten so the next match starts from where the player is then.
+     */
+    public GameScreenId takeBeforeMatch() {
+        GameScreenId back = beforeMatch;
+        beforeMatch = GameScreenId.NONE;
+        return back == GameScreenId.NONE || back == GameScreenId.MATCH_RESULT || back == GameScreenId.MAIN_SQUAD
+                || back == GameScreenId.MATCH_PREVIEW ? GameScreenId.HOME : back;
+    }
+
+    /** the screen shown is where a match just played began (stops on the way are skipped by {@link #setBeforeMatch}) */
+    public void noteMatchStarted() {
+        if (current != GameScreenId.MATCH_RESULT) {
+            setBeforeMatch(current);
+        }
     }
 }

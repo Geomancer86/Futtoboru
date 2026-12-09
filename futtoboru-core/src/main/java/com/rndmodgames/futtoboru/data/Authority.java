@@ -23,6 +23,8 @@ public class Authority implements Serializable {
 
     //
     private Long id;
+    /** MC-01: the id in authorities.json (null on an authority from an old save) */
+    private String dataId;
     private String name;
     private String shortName;
     private String description;
@@ -36,13 +38,41 @@ public class Authority implements Serializable {
     @Deprecated
     private List<League> leagues = new ArrayList<>();
 
-    // 
+    /**
+     * FIX-CUPSHARE: the game's own authority: same fields (country and parent stay the loaded objects), its own list
+     * of leagues, so the leagues one game creates never reach the loaded data or a second game of the session.
+     */
+    public Authority copyForGame() {
+        Authority copy = new Authority();
+        copy.id = id;
+        copy.dataId = dataId;
+        copy.name = name;
+        copy.shortName = shortName;
+        copy.description = description;
+        copy.sourceUrl = sourceUrl;
+        copy.foundingDate = foundingDate;
+        copy.country = country;
+        copy.level = level;
+        copy.parent = parent;
+        copy.leagues = leagues != null ? new ArrayList<>(leagues) : new ArrayList<>();
+        return copy;
+    }
+
+    //
     public Long getId() {
         return id;
     }
 
     public void setId(Long id) {
         this.id = id;
+    }
+
+    public String getDataId() {
+        return dataId;
+    }
+
+    public void setDataId(String dataId) {
+        this.dataId = dataId;
     }
 
     public String getName() {

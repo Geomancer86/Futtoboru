@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1914-10-04,real-club-espana-mexico-city,club-mexico-city-1910,1,0,,"SRC:https://www.rsssf.org/tablesm/mex1915.html;printed ""Mexico FC"""
+1914-10-18,real-club-espana-mexico-city,rovers-fc-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1915.html
+1914-10-25,cf-pachuca,rovers-fc-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1915.html
+1914-11-01,club-mexico-city-1910,real-club-espana-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex1915.html;printed ""Mexico FC""; own goal printed"
+1914-11-08,club-mexico-city-1910,cf-pachuca,0,1,,"SRC:https://www.rsssf.org/tablesm/mex1915.html;printed ""Mexico FC"""
+1914-11-15,rovers-fc-mexico-city,real-club-espana-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex1915.html
+1914-11-22,club-mexico-city-1910,rovers-fc-mexico-city,1,0,,"SRC:https://www.rsssf.org/tablesm/mex1915.html;printed ""Mexico FC"""
+1914-11-29,rovers-fc-mexico-city,club-mexico-city-1910,3,1,,"SRC:https://www.rsssf.org/tablesm/mex1915.html;printed ""Mexico FC"""
+1914-12-06,rovers-fc-mexico-city,cf-pachuca,1,1,,SRC:https://www.rsssf.org/tablesm/mex1915.html
+1914-12-13,cf-pachuca,club-mexico-city-1910,5,0,,"SRC:https://www.rsssf.org/tablesm/mex1915.html;printed ""Mexico FC"""
+1914-12-20,real-club-espana-mexico-city,cf-pachuca,3,0,,SRC:https://www.rsssf.org/tablesm/mex1915.html
+1914-12-27,cf-pachuca,real-club-espana-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1915.html

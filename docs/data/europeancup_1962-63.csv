@@ -1,0 +1,60 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+PR,1962-09-12,ac-milan,us-luxembourg-1965,8,0,25824,"San Siro, Milan",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,us-luxembourg-1965,ac-milan,0,6,4299,"Stade Municipal, Luxembourg",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-18,floriana-fc,ipswich-town,1,4,15784,"Empire Stadium, Gżira",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,,ipswich-town,floriana-fc,10,0,25287,"Portman Road, Ipswich",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-09,dinamo-bucuresti,galatasaray-sk,1,1,30550,"Stadionul August 23, Bucharest",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-16,galatasaray-sk,dinamo-bucuresti,3,0,17466,"Mithatpaşa Stadyumu, Istanbul",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-12,polonia-bytom,panathinaikos,2,1,20000,"Stadion Śląski, Chorzów",https://www.rsssf.org/ec/ec196263.html ; first leg played in Chorzow ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,panathinaikos,polonia-bytom,1,4,23245,"Leoforos Alexandras Stadium, Athens",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,cska-sofia,partizan-belgrade,2,1,21421,"Vasil Levski National Stadium, Sofia",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-10-03,partizan-belgrade,cska-sofia,1,4,26890,"Stadion JNA, Belgrade",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-05,madrid-fc,rsc-anderlecht,3,3,90000,"Santiago Bernabéu, Madrid",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-26,rsc-anderlecht,madrid-fc,1,0,64694,"Heysel Stadium, Brussels",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,shelbourne,sporting-clube-de-portugal,0,2,20381,"Dalymount Park, Dublin",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-26,sporting-clube-de-portugal,shelbourne,5,1,30000,"Estádio José Alvalade, Lisbon",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-05,dundee,1-fc-koeln,8,1,23821,"Dens Park, Dundee",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-26,1-fc-koeln,dundee,4,0,37998,"Müngersdorfer Stadion, Cologne",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-12,servette-fc,feyenoord,1,3,18133,"Stade des Charmilles, Genève",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,feyenoord,servette-fc,1,3,30064,"De Kuip, Rotterdam",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR-PO,1962-10-17,feyenoord,servette-fc,3,1,9737,"Rheinstadion, Düsseldorf","https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home ; Wikipedia home/away order used ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+PR,1962-09-05,fredrikstad-fk,vasas-sc,1,4,6024,"Fredrikstad Stadion, Fredrikstad",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,vasas-sc,fredrikstad-fk,7,0,6648,"Népstadion, Budapest",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-05,fk-austria-wien,hifk-helsinki,5,3,31395,"Praterstadion, Vienna",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-26,hifk-helsinki,fk-austria-wien,0,2,2634,Helsinki Olympic Stadium,https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-26,fc-vorwaerts-frankfurt,dukla-prague,0,3,19801,"Friedrich-Ludwig-Jahn-Sportpark, Berlin",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-10-03,dukla-prague,fc-vorwaerts-frankfurt,1,0,6820,"Stadion Juliska, Prague",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-05,linfield,esbjerg-fb,1,2,15674,"Windsor Park, Belfast",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-19,esbjerg-fb,linfield,0,0,13248,"Esbjerg Stadion, Esbjerg",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-08-26,ifk-norrkoping,fk-partizani-tirana,2,0,12271,"Idrottsparken, Norrköping",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+PR,1962-09-12,fk-partizani-tirana,ifk-norrkoping,1,1,18000,"Qemal Stafa Stadium, Tirana",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-14,ac-milan,ipswich-town,3,0,7607,"San Siro, Milan",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-28,ipswich-town,ac-milan,2,1,25001,"Portman Road, Ipswich",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-07,galatasaray-sk,polonia-bytom,4,1,23274,,"https://www.rsssf.org/ec/ec196263.html ; RSSSF note says first leg in Chorzow, Wikipedia prints Istanbul for this leg (Galatasaray home 4-1): venue left blank ; venue not taken (sources disagree: RSSSF note vs Mithatpaşa Stadyumu, Istanbul) ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+R1,1962-11-18,polonia-bytom,galatasaray-sk,1,0,8462,"Stadion Śląski, Chorzów",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-10-24,cska-sofia,rsc-anderlecht,2,2,22230,"Vasil Levski National Stadium, Sofia",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-14,rsc-anderlecht,cska-sofia,2,0,56702,"Heysel Stadium, Brussels",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-10-24,sporting-clube-de-portugal,dundee,1,0,45000,"Estádio José Alvalade, Lisbon",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-10-31,dundee,sporting-clube-de-portugal,4,1,30596,"Dens Park, Dundee",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-14,feyenoord,vasas-sc,1,1,53700,"De Kuip, Rotterdam",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-28,vasas-sc,feyenoord,2,2,5041,"Népstadion, Budapest",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1-PO,1962-12-12,feyenoord,vasas-sc,1,0,44617,"Bosuilstadion, Antwerp","https://www.rsssf.org/ec/ec196263.html ; play-off at a neutral ground, first-named team listed as home ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup"
+R1,1962-10-18,fk-austria-wien,stade-de-reims,3,2,41783,"Praterstadion, Vienna",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-14,stade-de-reims,fk-austria-wien,5,0,36794,"Parc des Princes, Paris",https://www.rsssf.org/ec/ec196263.html ; second leg played in Paris ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-07,esbjerg-fb,dukla-prague,0,0,14620,"Vejle Stadion, Vejle",https://www.rsssf.org/ec/ec196263.html ; first leg played in Vejle ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-14,dukla-prague,esbjerg-fb,5,0,8622,"Stadion Juliska, Prague",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-10-31,ifk-norrkoping,sport-lisboa-e-benfica,1,1,24205,"Idrottsparken, Norrköping",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+R1,1962-11-22,sport-lisboa-e-benfica,ifk-norrkoping,5,1,50000,"Estádio da Luz, Lisbon",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-01-23,galatasaray-sk,ac-milan,1,3,20952,"Mithatpaşa Stadyumu, Istanbul",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-03-13,ac-milan,galatasaray-sk,5,0,22882,"San Siro, Milan",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-03-06,rsc-anderlecht,dundee,1,4,64703,"Heysel Stadium, Brussels",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-03-13,dundee,rsc-anderlecht,2,1,38232,"Dens Park, Dundee",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-02-06,stade-de-reims,feyenoord,0,1,30733,"Parc des Princes, Paris",https://www.rsssf.org/ec/ec196263.html ; first leg played in Paris ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-03-13,feyenoord,stade-de-reims,1,1,52565,"De Kuip, Rotterdam",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-03-06,sport-lisboa-e-benfica,dukla-prague,2,1,60603,"Estádio da Luz, Lisbon",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+QF,1963-03-13,dukla-prague,sport-lisboa-e-benfica,0,0,43989,"Velký strahovský stadion, Prague",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+SF,1963-04-24,ac-milan,dundee,5,1,73933,"San Siro, Milan",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+SF,1963-05-01,dundee,ac-milan,1,0,35169,"Dens Park, Dundee",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+SF,1963-04-10,feyenoord,sport-lisboa-e-benfica,0,0,51826,"De Kuip, Rotterdam",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+SF,1963-05-08,sport-lisboa-e-benfica,feyenoord,3,1,74908,"Estádio da Luz, Lisbon",https://www.rsssf.org/ec/ec196263.html ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup
+F,1963-05-22,sport-lisboa-e-benfica,ac-milan,1,2,,"Wembley Stadium, London",https://www.rsssf.org/ec/ec196263.html ; Wikipedia home/away order used ; attendance 45000 on RSSSF vs 45715 on Wikipedia: left blank ; https://en.wikipedia.org/wiki/1962%E2%80%9363_European_Cup

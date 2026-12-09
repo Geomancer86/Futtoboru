@@ -1,0 +1,14 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1924-01-05,athlone-town,midland-athletic,2,0,,,"https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup; Fordsons, Jacobs and Shelbourne drew byes"
+R1,1924-01-05,bohemians,shamrock-rovers,1,0,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+R1,1924-01-05,brooklyn,bray-unknowns,1,2,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+R1,1924-01-05,st-jamess-gate,pioneers,3,2,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+R1,1924-02-03,clifton-fai,shelbourne-united,0,2,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup; date as printed (after the round-two ties)
+R2,1924-01-19,bohemians,bray-unknowns,1,0,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+R2,1924-01-19,shelbourne,athlone-town,0,2,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+R2,1924-01-27,jacobs,fordsons,0,2,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+R2,1924-02-17,st-jamess-gate,shelbourne-united,2,1,,,https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+SF,1924-02-16,bohemians,athlone-town,0,0,,"Shelbourne Park, Dublin",https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup
+SFr,1924-03-01,athlone-town,bohemians,2,0,,"Shelbourne Park, Dublin",https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup; page: Ghent and Lyster
+SF,1924-03-02,fordsons,st-jamess-gate,4,0,,"The Mardyke, Cork",https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup; page: Collins and Pinkney (two of four goals named)
+F,1924-03-17,athlone-town,fordsons,1,0,18000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1923%E2%80%9324_FAI_Cup; page: Hannon; attendance estimated from gate receipts

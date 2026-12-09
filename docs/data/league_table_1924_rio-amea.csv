@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1924,1,fluminense-football-club,14,12,1,1,54,19,25,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,2,clube-de-regatas-do-flamengo,14,10,2,2,44,21,22,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,3,sao-cristovao-rio,14,6,4,4,30,25,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,4,botafogo-football-club,14,7,1,6,24,20,15,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,5,bangu-athletic-club,14,6,1,7,38,39,13,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,6,america-football-club-rio,14,4,2,8,21,34,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,7,helenico-rio,14,4,1,9,26,37,9,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm
+1924,8,sport-club-brasil-rio,14,1,0,13,22,64,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1924.htm

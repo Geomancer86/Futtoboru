@@ -28,7 +28,21 @@ public class ClubEconomy {
     private BigDecimal subscriptions = BigDecimal.ZERO;
     private double overheads = 1.0;
     private double friendlyChance;
+    private double friendlyGuarantee;
+    /** ECO65-PH3 (placeholder, D30): a domestic visitor's guarantee as a share of what the home club pays a foreign one */
+    private double domesticGuaranteeShare = 0.1;
+    private double friendlyGateShare;
     private String confidence;
+    private List<String> sources = List.of();
+    private double[] admissionSteps = { 2, 3, 4, 6 };
+    /**
+     * CAL-GATE65b (placeholder, D30): the League crowd curve on a club's own members' money: a club with {@code m}
+     * pounds a year draws {@code leagueCrowdScale * m ^ leagueCrowdPull} at a League match, times its division's
+     * {@code leagueCrowdLevels} factor (level 1 first; 1 past the list). 0 = no curve: the ground's share stands.
+     */
+    private double leagueCrowdScale;
+    private double leagueCrowdPull;
+    private double[] leagueCrowdLevels = {};
 
     /**
      * The built-in economy of a game without game data (unit tests that build their own clubs): the figures the game
@@ -46,6 +60,38 @@ public class ClubEconomy {
         return e;
     }
 
+    /**
+     * ECO65-PH2: this economy as {@code club} runs on it: the club's own members' money a year
+     * ({@link Club#getSubscriptions()}, a squad's {@code subscriptions} in the start pack) in place of the standing's
+     * one figure; this row itself when the club has none. A copy, so the shared row is never changed.
+     */
+    public ClubEconomy forClub(Club club) {
+        if (club == null || club.getSubscriptions() == null) {
+            return this;
+        }
+        ClubEconomy e = new ClubEconomy();
+        e.standing = standing;
+        e.startingBalance = startingBalance;
+        e.leagueAdmissionPence = leagueAdmissionPence;
+        e.cupAdmissionPence = cupAdmissionPence;
+        e.friendlyAdmissionPence = friendlyAdmissionPence;
+        e.friendlyCrowd = friendlyCrowd;
+        e.friendlyCrowdMax = friendlyCrowdMax;
+        e.subscriptions = club.getSubscriptions();
+        e.overheads = overheads;
+        e.friendlyChance = friendlyChance;
+        e.friendlyGuarantee = friendlyGuarantee;
+        e.domesticGuaranteeShare = domesticGuaranteeShare;
+        e.friendlyGateShare = friendlyGateShare;
+        e.confidence = confidence;
+        e.sources = sources;
+        e.admissionSteps = admissionSteps.clone();
+        e.leagueCrowdScale = leagueCrowdScale;
+        e.leagueCrowdPull = leagueCrowdPull;
+        e.leagueCrowdLevels = leagueCrowdLevels.clone();
+        return e;
+    }
+
     /** The economy of {@code standing} in {@code economies}, else the built-in one */
     public static ClubEconomy forStanding(List<ClubEconomy> economies, String standing) {
         if (economies != null) {
@@ -54,6 +100,11 @@ public class ClubEconomy {
                     return e;
                 }
             }
+        }
+        if (ContractBand.ALLIANCE.equals(standing)) {
+            // ALL-01e: an Alliance club keeps the economy of a club outside the League (subscriptions, overheads,
+            // friendlies) until a data season gives the Alliance its own; its league gate is LeagueGate's share
+            return forStanding(economies, ContractBand.OTHER);
         }
         return defaults(standing);
     }
@@ -66,6 +117,53 @@ public class ClubEconomy {
         } else if (matchType != null && matchType == Match.CUP_MATCH) {
             pence = cupAdmissionPence;
         }
+        return BigDecimal.valueOf(pence).divide(PENCE_PER_POUND, 11, RoundingMode.HALF_UP);
+    }
+
+    /** GATE-01: the admissions, in pence, a club may choose (sourced: 2d once fenced, Bolton 3d and 6d, Burnley 4d), ascending */
+    public double[] getAdmissionSteps() {
+        return admissionSteps.clone();
+    }
+
+    public void setAdmissionSteps(double[] steps) {
+        if (steps != null && steps.length > 0) {
+            double[] sorted = steps.clone();
+            java.util.Arrays.sort(sorted);
+            this.admissionSteps = sorted;
+        }
+    }
+
+    /**
+     * CAL-GATE65b: the crowd a League match of a club with {@code members} pounds a year of members' money draws in a
+     * division of {@code level} (1 = top); 0 when this row has no crowd curve or the club no members' money.
+     */
+    public double leagueCrowd(BigDecimal members, int level) {
+        if (leagueCrowdScale <= 0 || members == null || members.signum() <= 0) {
+            return 0;
+        }
+        double factor = level >= 1 && level <= leagueCrowdLevels.length ? leagueCrowdLevels[level - 1] : 1.0;
+        return leagueCrowdScale * Math.pow(members.doubleValue(), leagueCrowdPull) * factor;
+    }
+
+    public void setLeagueCrowd(double scale, double pull, double[] levels) {
+        this.leagueCrowdScale = scale;
+        this.leagueCrowdPull = pull;
+        this.leagueCrowdLevels = levels != null ? levels.clone() : new double[0];
+    }
+
+    /** The data price for {@code matchType}, in pence */
+    public double admissionPence(Integer matchType) {
+        if (matchType != null && matchType == Match.LEAGUE_MATCH) {
+            return leagueAdmissionPence;
+        }
+        if (matchType != null && matchType == Match.CUP_MATCH) {
+            return cupAdmissionPence;
+        }
+        return friendlyAdmissionPence;
+    }
+
+    /** pence as pounds (240 pence to the pound) */
+    public static BigDecimal pounds(double pence) {
         return BigDecimal.valueOf(pence).divide(PENCE_PER_POUND, 11, RoundingMode.HALF_UP);
     }
 
@@ -157,6 +255,84 @@ public class ClubEconomy {
 
     public void setFriendlyChance(double friendlyChance) {
         this.friendlyChance = friendlyChance;
+    }
+
+    /** G-13: the guarantee in shillings this club takes when it visits for a friendly (0: none) */
+    public double getFriendlyGuarantee() {
+        return friendlyGuarantee;
+    }
+
+    public void setFriendlyGuarantee(double friendlyGuarantee) {
+        this.friendlyGuarantee = friendlyGuarantee;
+    }
+
+    /** G-13: the share (0-1) of the gate this club takes as visitors when that is more than its guarantee */
+    public double getFriendlyGateShare() {
+        return friendlyGateShare;
+    }
+
+    public void setFriendlyGateShare(double friendlyGateShare) {
+        this.friendlyGateShare = friendlyGateShare;
+    }
+
+    public double getDomesticGuaranteeShare() {
+        return domesticGuaranteeShare;
+    }
+
+    public void setDomesticGuaranteeShare(double domesticGuaranteeShare) {
+        this.domesticGuaranteeShare = domesticGuaranteeShare;
+    }
+
+    /**
+     * A side from a country of the home club's own {@code friendlyReach} group (countries.json: "british-isles" for the
+     * home nations) is not a foreign visitor (D80: the group is data; placeholder, D30).
+     */
+    private static boolean foreign(Club home, Club visitor) {
+        String h = home.getCountry() != null ? home.getCountry().getDataId() : null;
+        String v = visitor != null && visitor.getCountry() != null ? visitor.getCountry().getDataId() : null;
+        return h != null && v != null
+                && !com.rndmodgames.futtoboru.engine.temporal.FriendlyReach.countriesWithinReach(h, v);
+    }
+
+    /**
+     * ECO65-PH3 (D31, the same for AI clubs): the guarantee, in shillings, {@code visitor} takes for a friendly at
+     * {@code home}. A home club with its own figure ({@link Club#getForeignGuarantee()}, scaled by its division) pays
+     * that to a foreign side and {@code domesticGuaranteeShare} of it to a home-nations side; any other pairing keeps
+     * this row's {@code friendlyGuarantee}.
+     */
+    public double guaranteeAt(Club home, Club visitor) {
+        if (home == null || home.getForeignGuarantee() == null) {
+            return friendlyGuarantee;
+        }
+        double foreignShillings = home.getForeignGuarantee().doubleValue();
+        return foreign(home, visitor) ? foreignShillings : foreignShillings * domesticGuaranteeShare;
+    }
+
+    /** {@link #visitorsTake(BigDecimal)} with the guarantee of this pairing ({@link #guaranteeAt}) */
+    public BigDecimal visitorsTake(BigDecimal gate, Club home, Club visitor) {
+        BigDecimal guarantee = BigDecimal.valueOf(guaranteeAt(home, visitor)).divide(BigDecimal.valueOf(20), 2,
+                RoundingMode.HALF_UP);
+        BigDecimal share = (gate != null ? gate : BigDecimal.ZERO).multiply(BigDecimal.valueOf(friendlyGateShare))
+                .setScale(2, RoundingMode.HALF_UP);
+        return guarantee.max(share);
+    }
+
+    /** G-13: what the visitors take from a gate of {@code gate} pounds: the larger of guarantee and share, in pounds */
+    public BigDecimal visitorsTake(BigDecimal gate) {
+        BigDecimal guarantee = BigDecimal.valueOf(friendlyGuarantee).divide(BigDecimal.valueOf(20), 2,
+                RoundingMode.HALF_UP);
+        BigDecimal share = (gate != null ? gate : BigDecimal.ZERO).multiply(BigDecimal.valueOf(friendlyGateShare))
+                .setScale(2, RoundingMode.HALF_UP);
+        return guarantee.max(share);
+    }
+
+    /** FILLER-MARK: the record's sources (empty for none) */
+    public List<String> getSources() {
+        return sources;
+    }
+
+    public void setSources(List<String> sources) {
+        this.sources = sources == null ? List.of() : List.copyOf(sources);
     }
 
     public String getConfidence() {

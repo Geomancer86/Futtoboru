@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1936-09-13,vasco-da-gama,sao-cristovao-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm; tie-break (Vasco classified)
+1936-12-06,vasco-da-gama,madureira-esporte-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm; final
+1936-12-13,vasco-da-gama,madureira-esporte-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm; final
+1937-03-14,vasco-da-gama,madureira-esporte-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1936.htm; final

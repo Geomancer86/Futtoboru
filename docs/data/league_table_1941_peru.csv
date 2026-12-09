@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1941,1,universitario-de-deportes,14,7,6,1,26,13,34,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,2,deportivo-municipal-lima,14,7,5,2,35,15,33,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,3,alianza-lima,14,7,3,4,28,18,31,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,4,sporting-tabaco-lima,14,6,2,6,17,18,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,5,sport-boys,14,5,4,5,24,26,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,6,sucre-fbc-lima,14,3,6,5,14,22,26,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,7,atletico-chalaco,14,2,4,8,8,20,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941
+1941,8,telmo-carbajo-lima,14,2,4,8,14,34,22,"relegated to the promotion liguilla (annulled; Centro Iqueno and Santiago Barranco invited, league raised to 10 clubs)",SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1941

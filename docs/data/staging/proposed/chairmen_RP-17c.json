@@ -1,0 +1,117 @@
+{
+  "_comment": "RP-17c: presidents and missed managers at the 1965-66 start. Partial: no English or Scottish chairman row (the club articles print no 1965 chairman and no 'List of chairmen' pages were found). River Plate: es page prints entry 22, 1964-1967, with no name, so not staged. person is null everywhere (no birth dates).",
+  "rows": [
+    {
+      "club": "boca-juniors",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Alberto J. Armando",
+      "from": "1960",
+      "to": "1980",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia list; years only. The page also notes Miguel Zappino (1960-1973) beside the entry."
+    },
+    {
+      "club": "club-atletico-independiente",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Herminio Sande",
+      "from": "1964",
+      "to": "1966",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Independiente"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia list; years only."
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Santiago Saccol",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Racing_Club"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia list; years only."
+    },
+    {
+      "club": "san-lorenzo-de-almagro",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Ricardo Soriva",
+      "from": "1963",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source",
+      "note": "Printed 1963/1965; years only, so the end date inside 1965 is unknown."
+    },
+    {
+      "club": "san-lorenzo-de-almagro",
+      "season": "1966",
+      "role": "presidente",
+      "person": null,
+      "name": "Ángel Colacino",
+      "from": "1966",
+      "to": "1969",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source",
+      "note": "Printed 1966/1969; row for the 1966 season, not 1965."
+    },
+    {
+      "club": "velez-sarsfield",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "José Amalfitani",
+      "from": "1941",
+      "to": "1969",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Vélez_Sarsfield"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia list; years only."
+    },
+    {
+      "club": "colon-santa-fe",
+      "season": "1965",
+      "role": "presidente",
+      "person": null,
+      "name": "Ítalo Pedro Giménez",
+      "from": "febrero de 1964",
+      "to": "23 de junio de 1970",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Presidentes_del_Club_Atlético_Colón"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia list (entry 32)."
+    },
+    {
+      "club": "grimsby-town",
+      "season": "1965-66",
+      "role": "manager",
+      "person": null,
+      "name": "Jimmy McGuigan",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Managers table in the club article the list page redirects to; years only."
+    }
+  ]
+}

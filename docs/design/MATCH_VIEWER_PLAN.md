@@ -46,6 +46,8 @@ lerp(prev, curr, alpha) in floats. Every other pass reads `ViewTransform` only. 
 way. The draw guard proves no sim component is touched.
 
 ### 2.4 Quality knobs (port `GraphicsQuality` + `TickGate` + `VfxSwitches`, adapt)
+**Status:** the file shipped as `resources/gfx/quality.json`, and the software-renderer fallback shipped with the
+Settings Match tab (CRAM-MATCH-UI, 2ddcd182).
 `match_view_quality.json` (low/medium/high/ultra), modules: particles, crowd, weather, fog, light, shadows, marks,
 smoke, camera_fx. Software-renderer detection drops to low. Startup benchmark (DarkBlade's designed GFX-61) later.
 
@@ -65,10 +67,10 @@ or data. **Re-implement**: take the idea, write ours. **Skip**: not needed for a
 | 5 | `ActiveZones`, `ViewCulling`, `FrameCulling`, `SpriteZones` | culling crowd rows and marks outside view | **Port `ViewCulling` as-is; skip `SpriteZones`** | ~30 actors never need zone buckets; the crowd arrays need a simple view-rect cull. |
 | 6 | `RuntimeAtlas`, `ShelfPacker`, `ProceduralArt.adopt` | pack code-generated kits, players, ball, fx pieces into one page: few binds | **Port as-is** (+ adopt at load) | Lesson: adopt the atlas before any `findRegions` call (it returns copies). Per-kit colour variants packed at match start. |
 | 7 | `DrawCallDiagnostic` | find texture interleaving | **Port as-is** (debug flag) | |
-| 8 | `Particles`, `ParticleSystem`, `EmitterSpec`, `ParticleOwner`, `EmitterComponent` | mud splash on bounce/slide, dust on dry/frozen ground, breath on cold days, rain splashes, chimney smoke, goal "hat toss"/paper | **Port + adapt** | Owners become GAMEPLAY (ball/tackle feedback, reserved), SMOKE, WEATHER, AMBIENT. Specs from our own JSON. Emitters: ball, players, chimneys (view-only data). |
+| 8 | `Particles`, `ParticleSystem`, `EmitterSpec`, `ParticleOwner`, `EmitterComponent` | mud splash on bounce/slide, dust on dry/frozen ground, breath on cold days, rain splashes, chimney smoke, goal toss of hats, caps, sticks and umbrellas (no paper, FUT-03 E-01) | **Port + adapt** | Owners become GAMEPLAY (ball/tackle feedback, reserved), SMOKE, WEATHER, AMBIENT. Specs from our own JSON. Emitters: ball, players, chimneys (view-only data). |
 | 9 | `VfxEvents`, `VfxEvent`, `VfxEventSystem`, `VfxCatalog` + `vfx.json` | match events (KICK, BOUNCE, HEADER, TACKLE, GOAL, POST/BAR, APPEAL, OUT) to visuals | **Port + adapt** | Our sim already emits `MatchEvent`s (E-17). Add a view-side event queue fed per tick; a `match_vfx.json` maps event type + surface to emitters, camera kicks and crowd reactions. Keep "unknown id is an error" test. |
 | 10 | `ShadowRenderSystem` | player blobs; **ball shadow that shrinks/fades with height** | **Port + adapt** | Kinds PLAYER, OFFICIAL, BALL, POST. Ball: shadow at (x, y), sprite drawn at y + z·k (three-quarter lift), shadow scale/alpha by z. Violet 50 % shadow style fits our palette. |
-| 11 | `LightMapSystem`, `SceneTint`, `SkyColor`, `Ambient` | winter afternoon kick-offs fading to dusk; lamps on the grandstand or the pavilion | **Port `SkyColor` grade + `SceneTint` (adapt); port `LightMapSystem` later** | 1888 grounds had no floodlights: the main need is the ambient grade (match minute -> sun). The FBO only when there are lights in view (lamps, pipe glow, gas lamps outside the ground) — its "no light, no FBO" shortcut makes it free otherwise. |
+| 11 | `LightMapSystem`, `SceneTint`, `SkyColor`, `Ambient` | winter afternoon kick-offs fading to dusk; town lamps outside the ground (no pitch lamps, FUT-03 E-04) | **Port `SkyColor` grade + `SceneTint` (adapt); port `LightMapSystem` later** | 1888 grounds had no floodlights: the main need is the ambient grade (match minute -> sun). The FBO only when there are lights in view (lamps, pipe glow, gas lamps outside the ground) — its "no light, no FBO" shortcut makes it free otherwise. |
 | 12 | `LightningSystem` | storms | **Skip for now** | Matches were rarely played through lightning; keep as idea. |
 | 13 | `Sky`, `SkySystem`, `WeatherSource`, `SeedWeather`, `ClimateWeather` | the match's weather as the viewer sees it | **Port + adapt `Sky`/`SkySystem`; replace sources** | The source must be the **match input + sim state** (rain schedule from the weather fork, `PitchConditions.wetness()`, wind from input), never an independent seed: the viewer must agree with the physics. Levels fade over seconds. |
 | 14 | `PrecipitationSystem` | rain, sleet, snow, overcast grey | **Port + adapt** | Density from sim wetness/rain schedule; snow lying on the pitch is a pitch-bake variant (FROZEN surface). |
@@ -102,21 +104,23 @@ Updated a few cells per tick, drawn as one quad: constant cost.
 
 ## 4. Slices (PR-sized), in order
 
-| Slice | Content | Ports | Effort | Depends |
-|---|---|---|---|---|
-| **E-21a** | `match.ecs.view` scaffold: `ViewFrame`, extended draw priorities, `MatchViewer.installDrawPasses`, `InterpolationPass` + `ViewTransform`, time-budgeted clock, pixel-perfect camera, quality JSON + switches, `NoGl`/`ArtGuard` test helpers, draw-guard test with all passes on | `GraphicsQuality`, `TickGate`, `VfxSwitches`, `CameraZoom`, `NoGl`, `ArtGuard` | M (3-5 days) | E-10..E-12 |
-| **E-21b** | Pitch bake + era markings + goal frames; players and officials as generated sprites; `RuntimeAtlas` page; `DepthSort` for actors | `RuntimeAtlas`, `ShelfPacker`, `DepthSort`, `DrawCallDiagnostic` | M | E-21a, E-13 |
-| **E-21c** | Ball with height (three-quarter lift), contact shadows for all actors, ball-over-heads ordering | `ShadowRenderSystem` (adapt) | S (1-2 days) | E-21b, E-11 |
-| **E-21d** | View event queue from `MatchEvent`s + `match_vfx.json` + particle pool: dust, mud splash, ball skid, header puff | `Particles`, `ParticleSystem`, `EmitterSpec`, `ParticleOwner`, `VfxEvents`/`VfxEventSystem`/`VfxCatalog` (adapt) | M | E-21c, E-17 |
-| **E-21e** | Camera director: follow with lead, dynamic zoom, shot framing, goal shake (accessible) | `CameraShake` (adapt) + new | S-M | E-21a |
-| **E-21f** | Crowd sections as arrays: rows along ropes/stands, sway, goal reaction, surge on encroachment, cull by view | birds pattern (re-implement) | M | E-18 |
-| **E-21g** | Weather: `ViewSky` from match input and sim wetness; rain/sleet/snow; overcast grey; wind lean; fog with clear radius around the ball; cloud shadows | `Sky`/`SkySystem`, `PrecipitationSystem`, `FogSystem`, `CloudShadowSystem`, `WindSystem`, `GustSystem` (adapt) | M-L | E-21d |
-| **E-21h** | Pitch wear/wetness overlay; footprints in snow; puddles; slide marks | `GroundMarks`, `FootprintSystem`, `PuddleSystem`, `FootDustSystem` (adapt) | M | E-21g |
-| **E-21i** | Light: dusk grade by match clock and date; chimney smoke from the ground descriptor; optional light map for lamps | `SkyColor`, `SceneTint` (adapt), `LightMapSystem` (later), chimney smoke (new) | S-M | E-21g |
-| **E-21j** | Goal moment + replays: `ReplayBuffer` instant replays (slow motion, camera re-framing), full replay from seed with hash check | new | M | E-21e, E-22 |
-| **E-21k** | Viewer perf: `FrameProfile`, GL counters, viewer benchmark scene, draw-call ceiling test; startup quality pick later | `FrameProfile` (adapt) | S | E-21b |
-| **E-21l** | Screenshot regression: fixed seeded scenes (dry noon, rain, fog, snow dusk), stdlib pixel diff with A/A | `compare_shots.py` (re-write stdlib) | S | E-21b |
-| E-21m | Delete `MatchEngineScreen`, debug screen, Box2D and gdx-ai dependencies | — | S | E-21a..d |
+| Slice | Content | Ports | Effort | Depends | Status (2 Dec) |
+|---|---|---|---|---|---|
+| **E-21a** | `match.ecs.view` scaffold: `ViewFrame`, extended draw priorities, `MatchViewer.installDrawPasses`, `InterpolationPass` + `ViewTransform`, time-budgeted clock, pixel-perfect camera, quality JSON + switches, `NoGl`/`ArtGuard` test helpers, draw-guard test with all passes on | `GraphicsQuality`, `TickGate`, `VfxSwitches`, `CameraZoom`, `NoGl`, `ArtGuard` | M (3-5 days) | E-10..E-12 | **done** (2511ab81) |
+| **E-21b** | Pitch bake + era markings + goal frames; players and officials as generated sprites; `RuntimeAtlas` page; `DepthSort` for actors | `RuntimeAtlas`, `ShelfPacker`, `DepthSort`, `DrawCallDiagnostic` | M | E-21a, E-13 | **done** (8d36d568) |
+| **E-21c** | Ball with height (three-quarter lift), contact shadows for all actors, ball-over-heads ordering | `ShadowRenderSystem` (adapt) | S (1-2 days) | E-21b, E-11 | **done** (c0d33378) |
+| **E-21d** | View event queue from `MatchEvent`s + `match_vfx.json` + particle pool: dust, mud splash, ball skid, header puff | `Particles`, `ParticleSystem`, `EmitterSpec`, `ParticleOwner`, `VfxEvents`/`VfxEventSystem`/`VfxCatalog` (adapt) | M | E-21c, E-17 | scale done (d40c4f1e); particles done (VFX-01: `VfxCatalog` + `gfx/match_vfx.json`, `VfxEventPass` at DRAW_EVENTS, `ParticlePass` fixed pool; mud/dust/frost on bounce, header puff, breath on cold days, woodwork spray + frame shudder; off at low) |
+| **E-21e** | Camera director: follow with lead, dynamic zoom, shot framing, goal shake (accessible) | `CameraShake` (adapt) + new | S-M | E-21a | **done** (b17a67b4) |
+| **E-21f** | Crowd sections as arrays: rows along ropes/stands, sway, goal reaction, surge on encroachment, cull by view | birds pattern (re-implement) | M | E-18 | **done** (1343de73, crowd eaf44323) |
+| **E-21g** | Weather: `ViewSky` from match input and sim wetness; rain/sleet/snow; overcast grey; wind lean; fog with clear radius around the ball; cloud shadows | `Sky`/`SkySystem`, `PrecipitationSystem`, `FogSystem`, `CloudShadowSystem`, `WindSystem`, `GustSystem` (adapt) | M-L | E-21d | **done** (9d2236a4); cloud shadows done (VIEW-SURFACE: `CloudPass`, module `clouds`, seeded per match, none under fog/rain, fade at dusk) |
+| **E-21h** | Pitch wear/wetness overlay; footprints in snow; puddles; slide marks | `GroundMarks`, `FootprintSystem`, `PuddleSystem`, `FootDustSystem` (adapt) | M | E-21g | **done**: wear and studmarks (F-04, 783856ac); footprints and puddles (E-21h-b); VIEW-SURFACE: wear faster on wet/heavy ground (and the live viewer now wears at all: `update(float)` bug), prints in mud, seeded puddle cells, ball-in-puddle splash (`PUDDLE` event), `wear`/`prints`/`puddles` knobs off at low |
+| **E-21i** | Light: dusk grade by match clock and date; chimney smoke from the ground descriptor; optional light map for lamps | `SkyColor`, `SceneTint` (adapt), `LightMapSystem` (later), chimney smoke (new) | S-M | E-21g | chimney smoke done (`SkylinePass`); dusk light open |
+| **E-21j** | Goal moment + replays: `ReplayBuffer` instant replays (slow motion, camera re-framing), full replay from seed with hash check | new | M | E-21e, E-22 | **done** (7bdc2f57; re-watch F-07) |
+| **E-21k** | Viewer perf: `FrameProfile`, GL counters, viewer benchmark scene, draw-call ceiling test; startup quality pick later | `FrameProfile` (adapt) | S | E-21b | **done** (058fb17c) |
+| **E-21l** | Screenshot regression: fixed seeded scenes (dry noon, rain, fog, snow dusk), stdlib pixel diff with A/A | `compare_shots.py` (re-write stdlib) | S | E-21b | **done** (ee6015ef) |
+| E-21m | Delete `MatchEngineScreen`, debug screen, Box2D and gdx-ai dependencies | — | S | E-21a..d | done (BOOK3PRO, fe2a6bca) |
+
+E-21n (viewer bug fixes, not in the table): **done** (364b1b4c).
 
 Effort: S ≈ 1-2 days, M ≈ 3-5 days, L ≈ 1-2 weeks of one developer/agent lane. The first visible "match on screen"
 is E-21a + b + c (~2 weeks); "looks like a period match in weather" adds d, e, f, g (~3 more weeks).

@@ -1,0 +1,11 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1907-10-06,intrepido-montevideo,curcc,,,,SRC:https://1891.uy/campeonatos/1/1907/partidos;printed WO (walkover): suspended on 5 May and postponed; the row does not name the winner; no goals entered
+1907-09-01,teutonia-montevideo,curcc,0,5,,SRC:https://1891.uy/campeonatos/1/1907/partidos;the page prints the club as Montevideo (= teutonia-montevideo)
+1907-08-25,curcc,teutonia-montevideo,10,1,,"SRC:https://1891.uy/campeonatos/1/1907/partidos;the page prints the club as Montevideo (= teutonia-montevideo); suspended on 2 Jul for lack of daylight, played 25 Aug"
+1907-07-28,curcc,montevideo-wanderers-uruguay,1,1,,SRC:https://1891.uy/campeonatos/1/1907/partidos
+1907-07-07,nacional-uruguay,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1907/partidos
+1907-06-23,river-plate-fc-montevideo,curcc,2,3,,SRC:https://1891.uy/campeonatos/1/1907/partidos
+1907-06-16,montevideo-wanderers-uruguay,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1907/partidos
+1907-06-09,curcc,intrepido-montevideo,4,1,,SRC:https://1891.uy/campeonatos/1/1907/partidos
+1907-06-02,curcc,nacional-uruguay,2,1,,SRC:https://1891.uy/campeonatos/1/1907/partidos
+1907-05-19,curcc,river-plate-fc-montevideo,4,2,,SRC:https://1891.uy/campeonatos/1/1907/partidos

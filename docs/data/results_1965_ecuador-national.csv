@@ -1,0 +1,33 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,el-nacional-quito,5,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 1
+,cd-universidad-catolica-ecuador,9-de-octubre-guayaquil,1,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 1
+,aucas,emelec,0,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 1
+,patria-guayaquil,ldu-quito,1,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 1
+,9-de-octubre-guayaquil,aucas,,,,"SRC:https://www.rsssf.org/tablese/ecua65.html;round 2; award, no goals staged: printed 0-1 with the note ""Aucas lost match by player not elegible"""
+,el-nacional-quito,patria-guayaquil,2,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 2
+,emelec,cd-universidad-catolica-ecuador,3,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 2
+,ldu-quito,barcelona-sc,1,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 2
+,barcelona-sc,aucas,,,,"SRC:https://www.rsssf.org/tablese/ecua65.html;round 3; award, no goals staged: printed 0-0 with the note ""Aucas lost match by players not elegible"""
+,el-nacional-quito,9-de-octubre-guayaquil,0,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 3
+,ldu-quito,emelec,1,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 3
+,patria-guayaquil,cd-universidad-catolica-ecuador,1,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 3
+,emelec,el-nacional-quito,3,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 4
+,cd-universidad-catolica-ecuador,barcelona-sc,2,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 4
+,aucas,patria-guayaquil,,,,"SRC:https://www.rsssf.org/tablese/ecua65.html;round 4; award, no goals staged: printed 0-0 with the note ""Aucas lost match by players not elegible"""
+,9-de-octubre-guayaquil,ldu-quito,0,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 4
+,9-de-octubre-guayaquil,cd-universidad-catolica-ecuador,1,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 5
+,ldu-quito,patria-guayaquil,3,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 5
+,el-nacional-quito,barcelona-sc,2,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 5
+,emelec,aucas,3,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 5
+,barcelona-sc,ldu-quito,1,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 6
+,patria-guayaquil,el-nacional-quito,3,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 6
+,aucas,9-de-octubre-guayaquil,1,3,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 6
+,cd-universidad-catolica-ecuador,emelec,1,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 6
+,9-de-octubre-guayaquil,el-nacional-quito,1,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 7
+,emelec,ldu-quito,2,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 7
+,cd-universidad-catolica-ecuador,patria-guayaquil,0,2,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 7
+,aucas,barcelona-sc,,,,"SRC:https://www.rsssf.org/tablese/ecua65.html;round 7; award, no goals staged: printed 2-2 with the note ""Aucas lost match by players not elegible"""
+,ldu-quito,9-de-octubre-guayaquil,2,1,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 8
+,barcelona-sc,cd-universidad-catolica-ecuador,2,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 8
+,patria-guayaquil,aucas,0,0,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 8
+,el-nacional-quito,emelec,2,3,,SRC:https://www.rsssf.org/tablese/ecua65.html;round 8

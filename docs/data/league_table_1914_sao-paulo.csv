@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1914,1,sport-club-corinthians-paulista,8,8,0,0,30,7,16,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm
+1914,2,associacao-atletica-campos-eliseos-sao-paulo,7,4,0,3,12,14,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm
+1914,3,minas-gerais-sao-paulo,7,2,2,3,9,12,6,,SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm
+1914,4,internacional-sao-paulo,8,2,1,5,13,19,5,,SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm
+1914,5,luzitano-sao-paulo,8,1,1,6,6,18,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm
+1914,6,germania-sao-paulo,0,0,0,0,0,0,0,"abandoned after 19 July; its matches were cancelled (RSSSF); pt Wikipedia lists it 7th with 6 games, 5-0-1, 16-3, 10 points",SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm
+1914,7,hydecroft-jundiai,0,0,0,0,0,0,0,"abandoned after 10 October; its matches were cancelled (RSSSF); pt Wikipedia lists it 6th with 8 games, 2-1-5, 7-13, 5 points",SRC:http://www.rsssfbrasil.com/tablessz/sp1914.htm

@@ -1,0 +1,138 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1913-04-13,belgrano-athletic-club,quilmes-cricket-club,3,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-13,estudiantil-porteno,boca-juniors,2,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-13,ferro-carril-oeste,riachuelo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-13,ferrocarril-sud-buenos-aires,comercio-football-club-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-13,club-atletico-san-isidro,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-13,estudiantes-buenos-aires,river-plate-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-13,racing-club-avellaneda,banfield-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-20,belgrano-athletic-club,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-20,banfield-athletic-club,comercio-football-club-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-20,estudiantil-porteno,ferro-carril-oeste,2,0,,"SRC:https://www.rsssf.org/tablesa/arg13.html;abandoned at 2:0 at 60 min; the score stood on 28 September, Ferro Carril Oeste did not show up (RSSSF)"
+1913-04-20,platense,riachuelo-buenos-aires,7,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;La Prensa reported 11:0 (RSSSF)
+1913-04-20,estudiantes-buenos-aires,boca-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-20,quilmes-cricket-club,club-atletico-san-isidro,1,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-20,racing-club-avellaneda,olivos-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-27,belgrano-athletic-club,olivos-buenos-aires,6,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-27,banfield-athletic-club,estudiantes-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-27,ferro-carril-oeste,club-atletico-san-isidro,2,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-27,ferrocarril-sud-buenos-aires,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-27,riachuelo-buenos-aires,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-04-27,quilmes-cricket-club,estudiantil-porteno,2,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-01,belgrano-athletic-club,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-01,ferro-carril-oeste,ferrocarril-sud-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-01,platense,racing-club-avellaneda,0,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-01,club-atletico-san-isidro,boca-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-01,estudiantes-buenos-aires,estudiantil-porteno,2,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-01,quilmes-cricket-club,comercio-football-club-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-11,belgrano-athletic-club,ferrocarril-sud-buenos-aires,9,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-11,boca-juniors,banfield-athletic-club,1,1,,"SRC:https://www.rsssf.org/tablesa/arg13.html;venue Estudiantes, Palermo (RSSSF)"
+1913-05-11,estudiantil-porteno,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-11,ferro-carril-oeste,estudiantes-buenos-aires,2,6,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-11,olivos-buenos-aires,comercio-football-club-buenos-aires,1,6,,SRC:https://www.rsssf.org/tablesa/arg13.html;venue San Isidro (RSSSF)
+1913-05-11,platense,quilmes-cricket-club,5,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-11,riachuelo-buenos-aires,river-plate-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-18,estudiantil-porteno,racing-club-avellaneda,0,5,,"SRC:https://www.rsssf.org/tablesa/arg13.html;venue Racing, Avellaneda (RSSSF)"
+1913-05-18,ferrocarril-sud-buenos-aires,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-18,olivos-buenos-aires,boca-juniors,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF); not played, awarded on 21 May (RSSSF)"
+1913-05-18,club-atletico-san-isidro,belgrano-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-18,estudiantes-buenos-aires,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-18,comercio-football-club-buenos-aires,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg13.html;abandoned at 3:2 in 78 min; the remaining 12 minutes were played on 21 September (RSSSF)
+1913-05-18,quilmes-cricket-club,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-25,boca-juniors,belgrano-athletic-club,3,2,,"SRC:https://www.rsssf.org/tablesa/arg13.html;venue Estudiantes, Palermo (RSSSF)"
+1913-05-25,ferrocarril-sud-buenos-aires,riachuelo-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-25,olivos-buenos-aires,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-25,club-atletico-san-isidro,banfield-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-25,comercio-football-club-buenos-aires,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-05-25,racing-club-avellaneda,estudiantes-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-01,ferro-carril-oeste,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-01,platense,ferrocarril-sud-buenos-aires,4,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-01,riachuelo-buenos-aires,olivos-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-01,river-plate-buenos-aires,club-atletico-san-isidro,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-01,estudiantes-buenos-aires,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-01,comercio-football-club-buenos-aires,estudiantil-porteno,3,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-08,quilmes-cricket-club,riachuelo-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-22,ferro-carril-oeste,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-22,ferrocarril-sud-buenos-aires,olivos-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-22,river-plate-buenos-aires,estudiantil-porteno,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-22,comercio-football-club-buenos-aires,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg13.html;La Prensa reported 0:4 (RSSSF)
+1913-06-22,racing-club-avellaneda,belgrano-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,banfield-athletic-club,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,estudiantil-porteno,belgrano-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,ferrocarril-sud-buenos-aires,quilmes-cricket-club,2,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,platense,comercio-football-club-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,club-atletico-san-isidro,riachuelo-buenos-aires,7,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,estudiantes-buenos-aires,olivos-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-06-29,racing-club-avellaneda,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-06,banfield-athletic-club,riachuelo-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-06,boca-juniors,ferrocarril-sud-buenos-aires,6,0,,"SRC:https://www.rsssf.org/tablesa/arg13.html;La Prensa reported 4:0; venue River Plate, Darsena Sud (RSSSF)"
+1913-07-06,ferro-carril-oeste,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-06,platense,estudiantil-porteno,3,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-06,estudiantes-buenos-aires,comercio-football-club-buenos-aires,4,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-13,olivos-buenos-aires,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-13,riachuelo-buenos-aires,comercio-football-club-buenos-aires,1,5,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,banfield-athletic-club,estudiantil-porteno,4,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,ferro-carril-oeste,olivos-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,ferrocarril-sud-buenos-aires,estudiantes-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,platense,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,riachuelo-buenos-aires,belgrano-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,club-atletico-san-isidro,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-20,quilmes-cricket-club,boca-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-07-27,river-plate-buenos-aires,olivos-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-24,belgrano-athletic-club,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-24,boca-juniors,river-plate-buenos-aires,1,2,,"SRC:https://www.rsssf.org/tablesa/arg13.html;venue Racing, Avellaneda (RSSSF)"
+1913-08-24,ferrocarril-sud-buenos-aires,estudiantil-porteno,3,6,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-24,platense,banfield-athletic-club,5,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-24,estudiantes-buenos-aires,club-atletico-san-isidro,0,2,,SRC:https://www.rsssf.org/tablesa/arg13.html;played in San Isidro because the Maldonado stream overflowed (RSSSF)
+1913-08-24,quilmes-cricket-club,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-30,ferro-carril-oeste,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-30,olivos-buenos-aires,platense,1,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-30,river-plate-buenos-aires,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-30,comercio-football-club-buenos-aires,club-atletico-san-isidro,0,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-31,belgrano-athletic-club,comercio-football-club-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-31,estudiantil-porteno,olivos-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-31,platense,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-31,club-atletico-san-isidro,ferrocarril-sud-buenos-aires,5,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-31,estudiantes-buenos-aires,riachuelo-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;La Vanguardia reported 2:0 (RSSSF)
+1913-08-31,quilmes-cricket-club,banfield-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-08-31,racing-club-avellaneda,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-09-07,boca-juniors,racing-club-avellaneda,1,0,,"SRC:https://www.rsssf.org/tablesa/arg13.html;venue Estudiantes, Palermo (RSSSF)"
+1913-09-07,estudiantil-porteno,riachuelo-buenos-aires,8,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;abandoned at half time (45 min); the score stood (RSSSF)
+1913-09-07,club-atletico-san-isidro,olivos-buenos-aires,10,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-09-21,riachuelo-buenos-aires,racing-club-avellaneda,1,3,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-09-28,platense,belgrano-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-09-28,comercio-football-club-buenos-aires,racing-club-avellaneda,0,4,,SRC:https://www.rsssf.org/tablesa/arg13.html
+1913-10-05,comercio-football-club-buenos-aires,banfield-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;originally 1:1; annulled owing to the championship reorganization (council of 8 October, RSSSF)"
+1913-10-12,quilmes-cricket-club,estudiantes-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;La Vanguardia reported 1:1 (RSSSF); first-half match played after 8 October
+1913-11-02,ferrocarril-sud-buenos-aires,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to racing-club-avellaneda (wp-lp as printed), no score (RSSSF); Ferrocarril Sud did not show up; first-half match played after 8 October"
+1913-10-12,banfield-athletic-club,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;group A
+1913-10-12,river-plate-buenos-aires,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to river-plate-buenos-aires (wp-lp as printed), no score (RSSSF); group A; Belgrano gave up points on 10 October"
+1913-10-15,belgrano-athletic-club,platense,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to platense (wp-lp as printed), no score (RSSSF); group A; Belgrano withdrew from the championship"
+1913-10-15,belgrano-athletic-club,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to racing-club-avellaneda (wp-lp as printed), no score (RSSSF); group A"
+1913-10-15,banfield-athletic-club,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to banfield-athletic-club (wp-lp as printed), no score (RSSSF); group A"
+1913-10-19,banfield-athletic-club,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg13.html;group A
+1913-11-02,river-plate-buenos-aires,platense,4,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;group A
+1913-11-11,racing-club-avellaneda,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;group A
+1913-11-23,river-plate-buenos-aires,racing-club-avellaneda,0,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;group A
+1913-12-14,banfield-athletic-club,racing-club-avellaneda,0,3,,SRC:https://www.rsssf.org/tablesa/arg13.html;group A
+1913-10-12,boca-juniors,estudiantil-porteno,4,2,,"SRC:https://www.rsssf.org/tablesa/arg13.html;group B; venue Estudiantes, Palermo (RSSSF)"
+1913-10-19,boca-juniors,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF); group B; Quilmes gave up points on 17 October"
+1913-10-19,comercio-football-club-buenos-aires,estudiantes-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-10-22,estudiantil-porteno,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to estudiantil-porteno (wp-lp as printed), no score (RSSSF); group B; Quilmes withdrew from the championship"
+1913-10-22,club-atletico-san-isidro,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to club-atletico-san-isidro (wp-lp as printed), no score (RSSSF); group B"
+1913-10-22,estudiantes-buenos-aires,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to estudiantes-buenos-aires (wp-lp as printed), no score (RSSSF); group B"
+1913-10-22,comercio-football-club-buenos-aires,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to comercio-football-club-buenos-aires (wp-lp as printed), no score (RSSSF); group B"
+1913-10-26,boca-juniors,comercio-football-club-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-10-26,estudiantil-porteno,estudiantes-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-11-02,club-atletico-san-isidro,estudiantil-porteno,5,4,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-11-09,boca-juniors,club-atletico-san-isidro,0,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-11-09,estudiantil-porteno,comercio-football-club-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to comercio-football-club-buenos-aires (wp-lp as printed), no score (RSSSF); group B; Estudiantil Porteno gave up points"
+1913-11-11,club-atletico-san-isidro,comercio-football-club-buenos-aires,3,0,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-11-23,club-atletico-san-isidro,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;group B
+1913-11-30,boca-juniors,estudiantes-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to boca-juniors (wp-lp as printed), no score (RSSSF); group B; Estudiantes did not show up"
+1913-10-12,olivos-buenos-aires,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;group C
+1913-10-12,riachuelo-buenos-aires,ferrocarril-sud-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg13.html;group C
+1913-10-19,olivos-buenos-aires,ferrocarril-sud-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to ferrocarril-sud-buenos-aires (wp-lp as printed), no score (RSSSF); group C; originally 5:1, awarded on 5 February"
+1913-10-19,riachuelo-buenos-aires,ferro-carril-oeste,4,5,,SRC:https://www.rsssf.org/tablesa/arg13.html;group C
+1913-10-26,olivos-buenos-aires,riachuelo-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg13.html;group C
+1913-11-09,ferrocarril-sud-buenos-aires,ferro-carril-oeste,,,,"SRC:https://www.rsssf.org/tablesa/arg13.html;awarded to ferrocarril-sud-buenos-aires (wp-lp as printed), no score (RSSSF); group C; Ferro Carril Oeste gave up points"

@@ -40,7 +40,7 @@ public class BaseTestTools {
         saveGame.getGameScripts().addAll(dbLoader.getSeasons().get(0).getSeasonScripts());
         
         // game authority
-        saveGame.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+        saveGame.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
         
         // game owner
         saveGame.setOwner(new Person());

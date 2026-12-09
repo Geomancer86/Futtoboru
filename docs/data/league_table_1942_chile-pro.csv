@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1942,1,santiago-morning,18,13,3,2,51,18,29,champions,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,2,magallanes,18,13,2,3,48,28,28,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,3,colo-colo,18,10,5,3,42,20,25,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,4,green-cross-santiago,18,7,5,6,39,46,19,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,5,universidad-de-chile,18,5,8,5,28,25,18,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,6,audax-italiano,18,7,4,7,30,30,18,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,7,union-espanola,18,7,1,10,36,38,15,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,8,badminton-santiago,18,4,6,8,33,39,14,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,9,universidad-catolica,18,3,4,11,19,40,10,,SRC:https://www.rsssf.org/tablesc/chile42.html
+1942,10,santiago-national,18,1,2,15,23,65,4,,SRC:https://www.rsssf.org/tablesc/chile42.html

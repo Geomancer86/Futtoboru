@@ -27,6 +27,8 @@ public final class NewGameFixture {
 
     /** Builds a fresh database and a new game, made the application's current game with fresh managers. */
     public static SaveGame newGame(Futtoboru application) {
+        // FIX-FIXTURELEAK: the shipped 1888-89 data, whatever start season a class before (a loaded save) chose
+        DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         DatabaseLoader.getInstance();
         return setUp(application);
@@ -41,14 +43,25 @@ public final class NewGameFixture {
         return setUp(application);
     }
 
+    /**
+     * FIX-CUPSHARE: a new game on the data already loaded, without the rebuild of {@link #newGameInSession}: what a
+     * game writes to its competitions must not reach the loaded data, nor this second game.
+     */
+    public static SaveGame newGameOnLoadedData(Futtoboru application) {
+        return setUp(application);
+    }
+
     private static SaveGame setUp(Futtoboru application) {
         DatabaseLoader.getInstance(); // the data, loaded
         Season season = DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
 
         SaveGame game = new SaveGame();
+        // E06-FLIP: pinned to the instant result, picked (the systems these games test keep their seeded numbers,
+        // and a load does not switch them to the ECS engine as an older career)
+        pinInstant(game);
         bind(application, game);
 
-        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+        game.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
         Country england = DatabaseLoader.getInstance().getCountryByDataId("england");
         List<Country> selected = new ArrayList<>();
         selected.add(england);
@@ -77,7 +90,24 @@ public final class NewGameFixture {
 
         application.initializeJobSystem();
         application.getJobManager().initializeJobOpenings();
+        // NewCareerBuilder step 12b (FIX-RED2): every club's committee from day one, as the real new game has it; without
+        // it the first load seats them (startLoadedGame) and a save -> load -> save differs (FIX-RED5)
+        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensureAll(game, Futtoboru.randomOf(application));
+        // NewCareerBuilder step 12b1 (TAC-11): every AI club's identity, as the real new game (and every load) has it
+        com.rndmodgames.futtoboru.engine.team.AiTactics.ensureAll(game);
+        // NewCareerBuilder step 12b1a (D60 P6): every club's stature, as the real new game (and every load) has it
+        com.rndmodgames.futtoboru.engine.club.ClubStature.ensureAll(game, DatabaseLoader.getInstance().getGameData());
+        // FIX-RED460: as NewCareerBuilder, every club's wages refitted to the means its stature gives
+        com.rndmodgames.futtoboru.engine.contracts.StartingTerms.refitToMeans(game);
         return game;
+    }
+
+    /** E06-FLIP: the game plays on the instant result, as a player's pick of the legacy mode (not switched on load). */
+    public static void pinInstant(SaveGame game) {
+        game.getWorld().put(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE,
+                com.rndmodgames.futtoboru.engine.simulation.MatchEngine.INSTANT);
+        game.getWorld().put(com.rndmodgames.futtoboru.system.newgame.WorldOptions.MATCH_ENGINE_CHOICE,
+                com.rndmodgames.futtoboru.system.newgame.WorldOptions.ENGINE_PICKED);
     }
 
     /** Makes {@code game} the application's current game with fresh engine managers bound to it. */

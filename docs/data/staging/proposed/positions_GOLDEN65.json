@@ -1,0 +1,9 @@
+{
+  "_comment": "GOLDEN65-FIX-ENG: positions for golden facts Q03, Q04, Q09, Q12 from each man's own fetched en.wikipedia article (8 Dec 2026), club years covering 1965-66 (staged men, ids from the 1965-66 squads). Mapping: centre half -> centre-half; lead 'played as a forward' -> forward (line only); infobox 'Midfielder' -> half-back (the 2-3-5 half line, the game has no midfield slot; a mapping, not a printed slot); left-back -> full-back. Billy McNeill is NOT written: his article prints only 'Defender' for his career (centre-half only at school), no centre-half for Celtic.",
+  "rows": [
+    {"person": "ron-yeats-1937", "nameAsPrinted": "Ron Yeats", "club": "liverpool", "season": "1965-66", "position": "centre-half", "printedAs": "Centre half (infobox); 'played as a centre half' (lead)", "source": "https://en.wikipedia.org/wiki/Ron_Yeats", "confidence": "medium", "note": "Liverpool 1961-1971 (infobox)"},
+    {"person": "jimmy-greaves-1940", "nameAsPrinted": "Jimmy Greaves", "club": "tottenham-hotspur", "season": "1965-66", "position": "forward", "printedAs": "Striker (infobox); 'played as a forward' (lead)", "source": "https://en.wikipedia.org/wiki/Jimmy_Greaves", "confidence": "medium", "note": "Tottenham 1961-1970 (infobox)"},
+    {"person": "billy-bremner-1942", "nameAsPrinted": "Billy Bremner", "club": "leeds-united", "season": "1965-66", "position": "half-back", "printedAs": "Midfielder (infobox)", "source": "https://en.wikipedia.org/wiki/Billy_Bremner", "confidence": "medium", "note": "Leeds 1960-1976 (infobox); midfielder mapped to the half line"},
+    {"person": "ray-wilson-1934", "nameAsPrinted": "Ray Wilson", "club": "everton", "season": "1965-66", "position": "full-back", "printedAs": "Left-back (infobox); 'played as a left-back' (lead)", "source": "https://en.wikipedia.org/wiki/Ray_Wilson_(English_footballer)", "confidence": "medium", "note": "Everton 1964-1969 (infobox)"}
+  ]
+}

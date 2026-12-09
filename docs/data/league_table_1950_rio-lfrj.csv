@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1950,1,vasco-da-gama,20,17,0,3,74,21,34,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,2,america-football-club-rio,20,14,3,3,52,30,31,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,3,bangu-athletic-club,20,14,2,4,66,24,30,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,4,botafogo-football-club,20,13,2,5,41,28,28,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,5,olaria-rio,20,7,5,8,35,39,19,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,6,fluminense-football-club,20,7,4,9,41,46,18,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,7,clube-de-regatas-do-flamengo,20,7,3,10,50,45,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,8,madureira-esporte-clube,20,5,4,11,34,56,14,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,9,bonsucesso-rio,20,5,2,13,34,64,12,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,10,canto-do-rio-niteroi,20,3,4,13,22,57,10,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm
+1950,11,sao-cristovao-rio,20,2,3,15,25,64,7,,SRC:http://www.rsssfbrasil.com/tablesr/rj1950.htm

@@ -1,0 +1,202 @@
+[
+  {
+    "club": "ardwick",
+    "players": [
+      "bert-trautmann-1923",
+      "bill-leivers-1932",
+      "roy-little-1931",
+      "ken-barnes-1929",
+      "dave-ewing-1929",
+      "roy-paul-1920",
+      "bobby-johnstone-1929",
+      "joe-hayes-1936",
+      "don-revie-1927",
+      "jack-dyson-1934",
+      "roy-clarke-1925"
+    ],
+    "ground": "maine-road",
+    "notes": "R-162: the XI of the 1956 FA Cup final only (the page's XI; Les McDowall; Roy Paul captain). Winners Manchester City 3-1 Birmingham City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1956-cup-final-manchester-city-birmingham-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "small-heath",
+    "players": [
+      "gil-merrick-1922",
+      "jeff-hall-1929",
+      "ken-green-1924",
+      "johnny-newman-1933",
+      "trevor-smith-1936",
+      "len-boyd-1923",
+      "gordon-astall-1927",
+      "noel-kinsey-1925",
+      "eddy-brown-1926",
+      "peter-murphy-1922",
+      "alex-govan-1929"
+    ],
+    "ground": "st-andrews-birmingham",
+    "notes": "R-162: the XI of the 1956 FA Cup final only (the page's XI; Arthur Turner; Len Boyd captain). Winners Manchester City 3-1 Birmingham City. The headings of the page's XIs are swapped or missing where noted in the event `fa-1956-cup-final-manchester-city-birmingham-city`; assigned by scorers and managers."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "willie-duff-1935",
+      "bobby-kirk-1927",
+      "tam-mckenzie-1922",
+      "dave-mackay-1934",
+      "freddie-glidden-1927",
+      "john-cumming-1930",
+      "alex-young-1937",
+      "alfie-conn-1865",
+      "willie-bauld-1928",
+      "jimmy-wardhaugh-1929",
+      "ian-crawford-1934"
+    ],
+    "notes": "R-163: the XI of the 1956 Scottish Cup final only; winners 3-1; manager Tommy Walker; Freddie Glidden captain. A final-only list, not a squad."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "dick-beattie-1936",
+      "frank-meechan-1929",
+      "sean-fallon-1922",
+      "eric-smith-1934",
+      "bobby-evans-1927",
+      "bertie-peacock-1928",
+      "willie-craig-1865",
+      "mike-haughney-1926",
+      "neil-mochan-1927",
+      "willie-fernie-1928",
+      "charlie-tully-1924"
+    ],
+    "notes": "R-163: the XI of the 1956 Scottish Cup final only; runners-up; manager Jimmy McGrory; Sean Fallon captain. A final-only list, not a squad."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "juan-alonso-1927",
+      "angel-atienza-1931",
+      "rafael-lesmes-1926",
+      "miguel-munoz-1922",
+      "marquitos-1933",
+      "jose-maria-zarraga-1930",
+      "joseito-real-madrid-1865",
+      "ramon-marsal-1934",
+      "alfredo-di-stefano-1926",
+      "hector-rial-1928",
+      "paco-gento-1933"
+    ],
+    "notes": "R-165: the XI of the 1956 European Cup final only (winners 4-3; not the whole squad); manager José Villalonga; Miguel Muñoz captain. Source: https://en.wikipedia.org/wiki/1956_European_Cup_final R-165: Alfredo Di Stéfano, 24 goals, top scorer 1955-56. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+  },
+  {
+    "club": "stade-de-reims",
+    "players": [
+      "rene-jean-jacquet-1865",
+      "simon-zimny-1927",
+      "raoul-giraudo-1932",
+      "michel-leblond-1932",
+      "robert-jonquet-1925",
+      "robert-siatka-1934",
+      "michel-hidalgo-1933",
+      "leon-glowacki-1865",
+      "raymond-kopa-1931",
+      "rene-bliard-1932",
+      "jean-templin-1928"
+    ],
+    "notes": "R-165: the XI of the 1956 European Cup final only (runners-up; not the whole squad); manager Albert Batteux; Robert Jonquet captain. Source: https://en.wikipedia.org/wiki/1956_European_Cup_final"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "gino-pivatelli-1933"
+    ],
+    "notes": "R-165: Gino Pivatelli, 29 goals, Serie A top scorer 1955-56. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-165: Gunnar Nordahl, 23 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "giuseppe-virgili-1935"
+    ],
+    "notes": "R-165: Giuseppe Virgili, 20 goals in the scudetto season. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_Serie_A"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "adrian-escudero-1927"
+    ],
+    "notes": "R-165: Adrián Escudero, 21 goals. League top scorers only (not the whole squad). Source: https://en.wikipedia.org/wiki/1955%E2%80%9356_La_Liga"
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "heinz-kwiatkowski-1926",
+      "wilhelm-burgsmuller-1932",
+      "herbert-sandmann-1928",
+      "elwin-schlebrowski-1925",
+      "max-michallek-1922",
+      "helmut-bracht-1929",
+      "wolfgang-peters-1929",
+      "alfred-preissler-1921",
+      "alfred-kelbassa-1925",
+      "alfred-niepieklo-1927",
+      "helmut-kapitulski-1934"
+    ],
+    "notes": "R-166: the XI of the German final 1956 only (marked: not the whole squad). Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "karlsruher-sc",
+    "players": [
+      "rudi-fischer-1925",
+      "max-fischer-1927",
+      "walter-baureis-1930",
+      "heinz-ruppenstein-1930",
+      "siegfried-geesmann-1926",
+      "herbert-dannenmeier-1926",
+      "oswald-traub-1926",
+      "kurt-sommerlatt-1928",
+      "heinz-beck-1928",
+      "ernst-kunkel-1925",
+      "bernhard-termath-1928"
+    ],
+    "notes": "R-166: the XI of the German final 1956 only (marked: not the whole squad). Source: https://de.wikipedia.org/wiki/Deutsche_Fu%C3%9Fballmeisterschaft_1955/56 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "cs-sedan-ardennes",
+    "players": [
+      "pierre-vincent-1932",
+      "daniel-carpentier-1927",
+      "albert-eloy-1927",
+      "maxime-fulgenzy-1865",
+      "marcel-pascal-1924",
+      "christian-oliver-1932",
+      "claude-breny-1932",
+      "michel-lefebvre-1929",
+      "pierre-tillon-1931",
+      "celestin-oliver-1930",
+      "diego-cuenca-1927"
+    ],
+    "notes": "R-166: the XI of the Coupe de France final 1956 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "as-troyes-savinienne",
+    "players": [
+      "pierre-landi-1865",
+      "jean-thuane-1925",
+      "jacques-diebold-1934",
+      "francois-czapski-1865",
+      "jean-thomas-1929",
+      "said-ferrad-1865",
+      "erik-kuld-jensen-1925",
+      "ake-hjalmarsson-1865",
+      "fernand-devlaminck-1932",
+      "bernard-delcampe-1932",
+      "pierre-flamion-1924"
+    ],
+    "notes": "R-166: the XI of the Coupe de France final 1956 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1955-1956 ; see the final event for scorers, referee and coaches."
+  }
+]

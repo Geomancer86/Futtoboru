@@ -1,0 +1,63 @@
+[
+  {
+    "id": "st-andrews-scots-school",
+    "name": "St Andrew's Scots School",
+    "kind": "school",
+    "place": "Buenos Aires",
+    "country": "argentina",
+    "founded": 1838,
+    "origins": ["clerk", "gentleman-amateur", "schoolmaster"],
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/St._Andrew%27s_Scots_School"],
+    "notes": "ARG-POOL: the Scots community's school of Buenos Aires (1838); its boys and old boys played for the British clubs."
+  },
+  {
+    "id": "english-high-school",
+    "name": "English High School",
+    "kind": "school",
+    "place": "Buenos Aires",
+    "country": "argentina",
+    "founded": 1884,
+    "club": "buenos-aires-english-high-school",
+    "origins": ["clerk", "gentleman-amateur", "schoolmaster"],
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/Alexander_Watson_Hutton"],
+    "notes": "ARG-POOL: Alexander Watson Hutton's school (1884), where football was taught; later Alumni."
+  },
+  {
+    "id": "bags-railway",
+    "name": "Buenos Aires Great Southern Railway",
+    "kind": "works",
+    "place": "Buenos Aires",
+    "country": "argentina",
+    "founded": 1862,
+    "origins": ["railway", "clerk"],
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/Buenos_Aires_Great_Southern_Railway"],
+    "notes": "ARG-POOL: the British-owned railway south of Buenos Aires (Lomas, Temperley, Banfield); its British staff played for the suburban clubs. Founded = the company."
+  },
+  {
+    "id": "central-argentine-railway",
+    "name": "Central Argentine Railway Athletic Club",
+    "kind": "works",
+    "place": "Rosario",
+    "country": "argentina",
+    "founded": 1889,
+    "origins": ["railway", "clerk"],
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/Rosario_Central"],
+    "notes": "ARG-POOL: the British railwaymen's club of the Central Argentine Railway at Rosario (1889); later Rosario Central."
+  },
+  {
+    "id": "rosario-athletic",
+    "name": "Rosario Athletic Club",
+    "kind": "junior",
+    "place": "Rosario",
+    "country": "argentina",
+    "founded": 1867,
+    "origins": ["clerk", "gentleman-amateur"],
+    "confidence": "unverified",
+    "sources": ["https://en.wikipedia.org/wiki/Rosario_Athletic_Club"],
+    "notes": "ARG-POOL: the British community's athletic club of Rosario (1867, cricket first)."
+  }
+]

@@ -5,6 +5,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
 import com.badlogic.gdx.utils.viewport.ScreenViewport;
 import com.badlogic.gdx.utils.viewport.Viewport;
+import com.badlogic.gdx.scenes.scene2d.ui.ScrollPane;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
 
 /**
@@ -15,6 +16,10 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
  * <p>Only integer steps (1x, 2x): the skin atlas is filtered {@code Nearest}, so 1.25x or 1.5x would blur or shimmer.
  * {@link #AUTO} (the default) follows the monitor's OS content scale rounded to 1 or 2 (Windows 200% gives 2x), else
  * 2x when the window still leaves {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT} logical pixels.
+ *
+ * <p>PT1-03: whatever the setting (Auto or a fixed 2x), the scale in use never leaves fewer than the 1280x720 design
+ * pixels the screens are laid out for: a maximized 2560x1377 window (2560x1440 monitor, taskbar) or a 1280x720 window
+ * on a 200% monitor gets 1x, else the game screen ran past the bottom and right edges.
  *
  * <p>Every screen builds its stage with {@code new Stage(UiScale.newViewport())} and calls
  * {@link #updateStageViewport(Stage, int, int)} from {@code resize}. Content that may not fit at 2x goes in
@@ -33,9 +38,9 @@ public final class UiScale {
     public static final int MIN_HEIGHT = 720;
     public static final String DEFAULT_RESOLUTION = MIN_WIDTH + "x" + MIN_HEIGHT;
 
-    /** Auto picks 2x on a 100% monitor only when this logical window remains (half of 1920x1080) */
-    public static final int MIN_LOGICAL_WIDTH = 960;
-    public static final int MIN_LOGICAL_HEIGHT = 540;
+    /** PT1-03: a scale is used only when the window keeps this logical size (the 1280x720 design size, D18) */
+    public static final int MIN_LOGICAL_WIDTH = MIN_WIDTH;
+    public static final int MIN_LOGICAL_HEIGHT = MIN_HEIGHT;
 
     /** the saved setting: {@link #AUTO} or one of {@link #PRESET_SCALES} */
     private static float setting = AUTO;
@@ -76,12 +81,31 @@ public final class UiScale {
         systemScale = scale > 0f && !Float.isNaN(scale) ? scale : 1f;
     }
 
-    /** the scale in use now: the fixed step, or what Auto picks for this monitor and window */
+    /**
+     * the scale in use now: the fixed step, or what Auto picks for this monitor and window; never more than the
+     * window can hold at {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT} logical pixels (PT1-03)
+     */
     public static float currentScale() {
         if (!isAuto(setting)) {
-            return setting;
+            if (Gdx.graphics == null) {
+                return setting;
+            }
+            return fitToWindow(setting, Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         }
         return currentAutoScale();
+    }
+
+    /**
+     * PT1-03: {@code scale}, lowered to the largest integer step that still leaves the window
+     * {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT} logical pixels (never below 1x); unchanged without a
+     * window size (0 when minimized).
+     */
+    public static float fitToWindow(float scale, int width, int height) {
+        if (width <= 0 || height <= 0) {
+            return scale;
+        }
+        float fitting = Math.max(1f, Math.min(width / MIN_LOGICAL_WIDTH, height / MIN_LOGICAL_HEIGHT));
+        return Math.min(scale, fitting);
     }
 
     /** what Auto picks for this monitor and window right now (1 without a window, e.g. headless tests) */
@@ -94,9 +118,9 @@ public final class UiScale {
     }
 
     /**
-     * Auto: the monitor's OS scale rounded to 1 or 2 (a 2880x1800 laptop at Windows 200% gives 2x whatever the
-     * window); on a 100% monitor 2x when the window keeps {@value #MIN_LOGICAL_WIDTH}x{@value #MIN_LOGICAL_HEIGHT}
-     * logical pixels at 2x, else 1x.
+     * Auto: the monitor's OS scale rounded to 1 or 2 (a 2880x1800 laptop at Windows 200% gives 2x); on a 100% monitor
+     * 2x when the window is large. Either way 2x only when the window keeps {@value #MIN_LOGICAL_WIDTH}x
+     * {@value #MIN_LOGICAL_HEIGHT} logical pixels at 2x, else 1x (PT1-03: {@link #fitToWindow}).
      *
      * @param systemScale     the monitor's OS content scale (1 = 100%)
      * @param backBufferScale back-buffer pixels per window unit: 2 on macOS Retina, where the OS already scales the
@@ -107,7 +131,7 @@ public final class UiScale {
     public static float autoScale(float systemScale, float backBufferScale, int width, int height) {
         float notYetApplied = systemScale / Math.max(1f, backBufferScale);
         if (Math.round(notYetApplied) >= 2) {
-            return 2f;
+            return fitToWindow(2f, width, height);
         }
         return width / 2 >= MIN_LOGICAL_WIDTH && height / 2 >= MIN_LOGICAL_HEIGHT ? 2f : 1f;
     }
@@ -138,7 +162,7 @@ public final class UiScale {
      * the pane gives it at least its own size, so the content still fills and aligns as before when it fits.
      */
     public static VisScrollPane newOverflowScrollPane(Actor content) {
-        VisScrollPane scroll = new VisScrollPane(content);
+        VisScrollPane scroll = new OverflowScrollPane(content);
         scroll.setFadeScrollBars(false);
         scroll.setOverscroll(false, false);
         scroll.setFlickScroll(false);
@@ -146,13 +170,73 @@ public final class UiScale {
     }
 
     /**
-     * Like {@link #newOverflowScrollPane(Actor)} but only sideways: the content keeps the pane's height, so the
-     * content's own vertical scroll panes keep working.
+     * FIX-SETTINGS-960: the overflow pane's vertical bar takes its width from the viewport, so content that is exactly
+     * as wide as the pane (a fixed-width window, {@code add(x).width(960)} in a 960 stage) became 8 px wider than the
+     * viewport the moment the bar appeared and the whole screen scrolled sideways. The pane now lets a fixed top-level
+     * cell shrink ({@link UiFit#relax}) and, when the content's minimum width fits beside the bar, lays it out at the
+     * viewport width instead of scrolling sideways. Content that really is wider still scrolls.
      */
-    public static VisScrollPane newWideOverflowScrollPane(Actor content) {
-        VisScrollPane scroll = newOverflowScrollPane(content);
-        scroll.setScrollingDisabled(false, true);
-        return scroll;
+    static final class OverflowScrollPane extends VisScrollPane {
+        private boolean userDisabledX;
+        private boolean userDisabledY;
+        private boolean autoDisabledX;
+
+        OverflowScrollPane(Actor content) {
+            super(content);
+        }
+
+        @Override
+        public void setScrollingDisabled(boolean x, boolean y) {
+            userDisabledX = x;
+            userDisabledY = y;
+            super.setScrollingDisabled(x || autoDisabledX, y);
+        }
+
+        @Override
+        public void layout() {
+            Actor content = getActor();
+            if (!userDisabledX && content instanceof com.badlogic.gdx.scenes.scene2d.ui.Table table) {
+                float bg = getStyle() != null && getStyle().background != null
+                        ? getStyle().background.getLeftWidth() + getStyle().background.getRightWidth() : 0f;
+                float bar = getScrollBarWidth();
+                float usable = getWidth() - bg - bar;
+                // a fixed-width cell that fits the pane but not the pane less its bar gives up just the bar's width
+                for (com.badlogic.gdx.scenes.scene2d.ui.Cell<?> cell : table.getCells()) {
+                    com.badlogic.gdx.scenes.scene2d.ui.Value min = cell.getMinWidthValue();
+                    com.badlogic.gdx.scenes.scene2d.ui.Value pref = cell.getPrefWidthValue();
+                    if (min instanceof com.badlogic.gdx.scenes.scene2d.ui.Value.Fixed
+                            && pref instanceof com.badlogic.gdx.scenes.scene2d.ui.Value.Fixed) {
+                        float w = pref.get(null) + cell.getPadLeft() + cell.getPadRight();
+                        if (w > usable && w <= getWidth() - bg + 0.01f && min.get(null) >= pref.get(null)) {
+                            cell.minWidth(Math.max(0f, pref.get(null) - (w - usable)));
+                            table.invalidate();
+                        }
+                    }
+                }
+                boolean fits = table.getMinWidth() <= usable + 0.01f;
+                if (fits != autoDisabledX) {
+                    autoDisabledX = fits;
+                    super.setScrollingDisabled(userDisabledX || autoDisabledX, userDisabledY);
+                }
+            }
+            super.layout();
+        }
+    }
+
+    /**
+     * U-21: the game screen's content panel. The content gets exactly the panel's size, never more: nothing scrolls
+     * sideways at 1280x720 (PT-A02); a screen that is taller scrolls inside itself ({@link UiScroll}), a wide data table
+     * (the squad) scrolls sideways inside itself ({@link UiScroll#both}). What is still too wide is clipped by the pane.
+     */
+    public static VisScrollPane newFitPane(Actor content) {
+        VisScrollPane pane = newOverflowScrollPane(content);
+        fit(pane);
+        return pane;
+    }
+
+    /** makes {@code pane} a fit pane (see {@link #newFitPane(Actor)}): both directions off */
+    public static void fit(ScrollPane pane) {
+        pane.setScrollingDisabled(true, true);
     }
 
     /** the screen root: {@code content} fills the stage and scrolls when it does not fit (instead of fill-parent) */

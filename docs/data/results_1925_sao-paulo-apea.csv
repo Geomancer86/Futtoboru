@@ -1,0 +1,63 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1925-04-19,palestra-italia-sao-paulo,internacional-sao-paulo,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-04-19,athletica-das-palmeiras-sao-paulo,auto-audax-sao-paulo,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 1-2; void: AA das Palmeiras abandoned the championship and the printed table cancels its matches
+1925-04-19,portuguesa-sao-paulo,associacao-atletica-sao-bento-sao-paulo,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-04-21,esporte-clube-sirio,club-athletico-ypiranga-sao-paulo,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-04-21,santos-futebol-clube,sport-club-corinthians-paulista,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-04-26,santos-futebol-clube,portuguesa-sao-paulo,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-04-26,sport-club-corinthians-paulista,internacional-sao-paulo,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-04-26,palestra-italia-sao-paulo,associacao-atletica-sao-bento-sao-paulo,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-03,athletica-das-palmeiras-sao-paulo,germania-sao-paulo,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 0-2; void: AA das Palmeiras abandoned the championship and the printed table cancels its matches
+1925-05-03,club-athletico-ypiranga-sao-paulo,auto-audax-sao-paulo,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-10,portuguesa-sao-paulo,sport-club-corinthians-paulista,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-10,santos-futebol-clube,palestra-italia-sao-paulo,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-10,associacao-atletica-sao-bento-sao-paulo,esporte-clube-sirio,4,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-13,germania-sao-paulo,auto-audax-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-13,club-athletico-ypiranga-sao-paulo,athletica-das-palmeiras-sao-paulo,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 2-3; void: AA das Palmeiras abandoned the championship and the printed table cancels its matches
+1925-05-13,associacao-atletica-sao-bento-sao-paulo,internacional-sao-paulo,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-17,palestra-italia-sao-paulo,sport-club-corinthians-paulista,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-17,santos-futebol-clube,esporte-clube-sirio,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-24,associacao-atletica-sao-bento-sao-paulo,auto-audax-sao-paulo,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-24,clube-athletico-paulistano,germania-sao-paulo,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-24,athletica-das-palmeiras-sao-paulo,portuguesa-sao-paulo,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 2-1; void: AA das Palmeiras abandoned the championship and the printed table cancels its matches
+1925-05-31,esporte-clube-sirio,clube-athletico-paulistano,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-31,club-athletico-ypiranga-sao-paulo,santos-futebol-clube,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-05-31,athletica-das-palmeiras-sao-paulo,sport-club-corinthians-paulista,,,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 1-4; printed note: AA das Palmeiras abandoned the championship; void, the printed table cancels its matches"
+1925-05-31,internacional-sao-paulo,portuguesa-sao-paulo,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-07,sport-club-corinthians-paulista,associacao-atletica-sao-bento-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-07,palestra-italia-sao-paulo,germania-sao-paulo,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-07,auto-audax-sao-paulo,clube-athletico-paulistano,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-07,internacional-sao-paulo,santos-futebol-clube,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-14,germania-sao-paulo,club-athletico-ypiranga-sao-paulo,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-14,athletica-das-palmeiras-sao-paulo,associacao-atletica-sao-bento-sao-paulo,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 0-1; void: AA das Palmeiras abandoned the championship and the printed table cancels its matches
+1925-06-14,palestra-italia-sao-paulo,auto-audax-sao-paulo,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-14,portuguesa-sao-paulo,esporte-clube-sirio,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-21,santos-futebol-clube,clube-athletico-paulistano,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-21,esporte-clube-sirio,sport-club-corinthians-paulista,2,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-21,club-athletico-ypiranga-sao-paulo,portuguesa-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-21,internacional-sao-paulo,athletica-das-palmeiras-sao-paulo,,,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm; printed score 4-2; void: AA das Palmeiras abandoned the championship and the printed table cancels its matches
+1925-06-28,germania-sao-paulo,sport-club-corinthians-paulista,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-28,internacional-sao-paulo,auto-audax-sao-paulo,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-28,clube-athletico-paulistano,palestra-italia-sao-paulo,2,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-06-28,santos-futebol-clube,associacao-atletica-sao-bento-sao-paulo,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-09-27,internacional-sao-paulo,germania-sao-paulo,6,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-09-27,associacao-atletica-sao-bento-sao-paulo,club-athletico-ypiranga-sao-paulo,5,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-09-27,auto-audax-sao-paulo,portuguesa-sao-paulo,0,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-04,esporte-clube-sirio,palestra-italia-sao-paulo,5,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-04,portuguesa-sao-paulo,clube-athletico-paulistano,0,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-04,club-athletico-ypiranga-sao-paulo,sport-club-corinthians-paulista,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-04,santos-futebol-clube,germania-sao-paulo,4,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-11,portuguesa-sao-paulo,germania-sao-paulo,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-11,internacional-sao-paulo,esporte-clube-sirio,1,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-11,auto-audax-sao-paulo,santos-futebol-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-18,palestra-italia-sao-paulo,club-athletico-ypiranga-sao-paulo,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-18,clube-athletico-paulistano,internacional-sao-paulo,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-18,sport-club-corinthians-paulista,auto-audax-sao-paulo,2,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-18,esporte-clube-sirio,germania-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-25,germania-sao-paulo,associacao-atletica-sao-bento-sao-paulo,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-25,club-athletico-ypiranga-sao-paulo,clube-athletico-paulistano,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-25,palestra-italia-sao-paulo,portuguesa-sao-paulo,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-10-25,esporte-clube-sirio,auto-audax-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-11-01,clube-athletico-paulistano,sport-club-corinthians-paulista,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-11-08,associacao-atletica-sao-bento-sao-paulo,clube-athletico-paulistano,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm
+1925-11-22,internacional-sao-paulo,club-athletico-ypiranga-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1925.htm

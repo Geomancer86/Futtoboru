@@ -1,0 +1,43 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1912-04-07,sport-club-americano-sao-paulo,sao-paulo-athletic-club,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-04-14,clube-athletico-paulistano,club-athletico-ypiranga-sao-paulo,8,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-04-20,sport-club-americano-sao-paulo,mackenzie-college-sao-paulo,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-04-21,internacional-sao-paulo,germania-sao-paulo,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-04-28,clube-athletico-paulistano,sport-club-americano-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-05-03,mackenzie-college-sao-paulo,club-athletico-ypiranga-sao-paulo,8,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-05-05,internacional-sao-paulo,club-athletico-ypiranga-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-05-12,clube-athletico-paulistano,germania-sao-paulo,4,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-05-13,mackenzie-college-sao-paulo,internacional-sao-paulo,4,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-05-19,sport-club-americano-sao-paulo,club-athletico-ypiranga-sao-paulo,3,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-05-26,clube-athletico-paulistano,sao-paulo-athletic-club,3,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-06-02,internacional-sao-paulo,sao-paulo-athletic-club,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-06-09,sport-club-americano-sao-paulo,internacional-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-06-16,sao-paulo-athletic-club,club-athletico-ypiranga-sao-paulo,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-06-23,clube-athletico-paulistano,internacional-sao-paulo,3,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-06-29,clube-athletico-paulistano,mackenzie-college-sao-paulo,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-06-30,germania-sao-paulo,club-athletico-ypiranga-sao-paulo,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-07-07,germania-sao-paulo,sao-paulo-athletic-club,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-07-13,mackenzie-college-sao-paulo,sao-paulo-athletic-club,6,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-07-14,sport-club-americano-sao-paulo,germania-sao-paulo,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-07-20,germania-sao-paulo,mackenzie-college-sao-paulo,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-07-21,sao-paulo-athletic-club,sport-club-americano-sao-paulo,0,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-07-28,club-athletico-ypiranga-sao-paulo,clube-athletico-paulistano,1,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-08-04,germania-sao-paulo,internacional-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-08-11,sport-club-americano-sao-paulo,clube-athletico-paulistano,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-08-15,mackenzie-college-sao-paulo,germania-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-08-18,club-athletico-ypiranga-sao-paulo,internacional-sao-paulo,3,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-08-24,sao-paulo-athletic-club,mackenzie-college-sao-paulo,0,5,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-08-25,germania-sao-paulo,clube-athletico-paulistano,3,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-09-01,club-athletico-ypiranga-sao-paulo,sao-paulo-athletic-club,1,7,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-09-07,club-athletico-ypiranga-sao-paulo,mackenzie-college-sao-paulo,3,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-09-15,sao-paulo-athletic-club,internacional-sao-paulo,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-09-29,club-athletico-ypiranga-sao-paulo,sport-club-americano-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-10-06,internacional-sao-paulo,clube-athletico-paulistano,1,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-10-12,mackenzie-college-sao-paulo,sport-club-americano-sao-paulo,3,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-10-13,club-athletico-ypiranga-sao-paulo,germania-sao-paulo,0,8,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-10-20,sao-paulo-athletic-club,germania-sao-paulo,1,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912-10-27,germania-sao-paulo,sport-club-americano-sao-paulo,0,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+,internacional-sao-paulo,sport-club-americano-sao-paulo,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912;not played (pt Wikipedia: nao realizado; RSSSF: n/p), no date or score printed"
+,mackenzie-college-sao-paulo,clube-athletico-paulistano,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912;not played (pt Wikipedia: nao realizado; RSSSF: n/p), no date or score printed"
+,sao-paulo-athletic-club,clube-athletico-paulistano,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912;not played (pt Wikipedia: nao realizado; RSSSF: n/p), no date or score printed"
+,internacional-sao-paulo,mackenzie-college-sao-paulo,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912;not played (pt Wikipedia: nao realizado; RSSSF: n/p), no date or score printed"

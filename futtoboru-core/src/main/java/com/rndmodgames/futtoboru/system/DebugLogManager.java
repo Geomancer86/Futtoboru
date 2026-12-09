@@ -3,7 +3,6 @@ package com.rndmodgames.futtoboru.system;
 import java.util.HashMap;
 import java.util.Map;
 
-import com.badlogic.gdx.Gdx;
 import com.rndmodgames.PreferencesManager;
 
 /**
@@ -80,7 +79,7 @@ public class DebugLogManager {
     private DebugLogManager() {
         // Get Preferences directly - do NOT create PreferencesManager here to avoid circular dependency
         // PreferencesManager may call DebugLogManager.getInstance() during its construction
-        preferences = Gdx.app.getPreferences(PreferencesManager.PREFERENCES_NAME);
+        preferences = PreferencesManager.open();
         categoryStates = new HashMap<>();
         // Ensure Preferences object is valid
         if (preferences == null) {
@@ -257,7 +256,7 @@ public class DebugLogManager {
         
         // Ensure we have a valid Preferences instance
         if (preferences == null) {
-            preferences = Gdx.app.getPreferences(PreferencesManager.PREFERENCES_NAME);
+            preferences = PreferencesManager.open();
             Log.debug(CATEGORY_SYSTEM_CONFIG, "Re-obtained Preferences instance");
         }
         
@@ -331,7 +330,7 @@ public class DebugLogManager {
     public void reloadSettings() {
         Log.debug(CATEGORY_SYSTEM_CONFIG, "reloadSettings() called");
         // Ensure we're using the current Preferences instance (re-obtain to be safe)
-        preferences = Gdx.app.getPreferences(PreferencesManager.PREFERENCES_NAME);
+        preferences = PreferencesManager.open();
         loadSettings();
     }
 }

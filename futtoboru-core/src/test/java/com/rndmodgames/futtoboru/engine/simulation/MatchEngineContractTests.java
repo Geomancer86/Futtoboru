@@ -143,7 +143,7 @@ class MatchEngineContractTests {
     }
 
     @Test
-    void hurtMenStartTheEcsMatchWeakened() {
+    void ecsHurtMenComeFromInjuryEventsAndCarriedInMenStayOut() {
         MatchFixture plain = fixture(MatchWeather.DRY);
         TeamSheet sheet = plain.homeSheet();
         Club home = plain.home();
@@ -175,24 +175,66 @@ class MatchEngineContractTests {
                 new MatchInjury(offId, InjuryKind.CARRIED_OFF, 30, null, 10));
         MatchFixture injured = new MatchFixture(plain.matchKey(), home, plain.away(), plain.kickOff(),
                 plain.weather(), false, sheet, plain.awaySheet(), hurt, List.of(), InjuryRules.DEFAULTS);
+        // ECS-INJ2 (FUT-03): the per-match roll on the fixture is not played: nobody starts weakened by it
         EcsMatchEngineAdapter.Eleven fit = EcsMatchEngineAdapter.Eleven.of(sheet, home, plain);
-        EcsMatchEngineAdapter.Eleven weak = EcsMatchEngineAdapter.Eleven.of(sheet, home, injured);
-        AthleteInputs fitPassenger = fit.sheet.players().get(passengerSlot);
-        AthleteInputs passenger = weak.sheet.players().get(passengerSlot);
-        assertTrue(passenger.speed() < fitPassenger.speed() && passenger.strength() < fitPassenger.strength(),
-                passenger + " vs " + fitPassenger);
-        assertEquals(fitPassenger.kicking(), passenger.kicking(), "ball skills kept");
-        assertEquals(fit.sheet.players().get(knockSlot), weak.sheet.players().get(knockSlot), "a knock costs nothing");
-        AthleteInputs off = weak.sheet.players().get(offSlot);
-        assertTrue(off.speed() < fit.sheet.players().get(offSlot).speed());
-        assertTrue(off.speed() >= EcsMatchEngineAdapter.STAND_IN_RATING);
-        assertEquals(fit.sheet.players().get(0), weak.sheet.players().get(0), "the keeper was not hurt");
+        EcsMatchEngineAdapter.Eleven rolled = EcsMatchEngineAdapter.Eleven.of(sheet, home, injured);
+        for (int s = 0; s < TeamShape.SLOTS; s++) {
+            assertEquals(fit.sheet.players().get(s), rolled.sheet.players().get(s), "slot " + s + " not weakened");
+        }
 
-        double s = InjuryRules.DEFAULTS.get(InjuryKind.PASSENGER).strengthWhileHurt;
-        assertEquals((1 - s) * 89 / 90.0, EcsMatchEngineAdapter.hurtShare(hurt.get(0), InjuryRules.DEFAULTS), 1e-9);
-        assertEquals(0, EcsMatchEngineAdapter.hurtShare(hurt.get(1), InjuryRules.DEFAULTS));
-        assertEquals(60 / 90.0, EcsMatchEngineAdapter.hurtShare(hurt.get(2), InjuryRules.DEFAULTS), 1e-9);
-        assertEquals(0, EcsMatchEngineAdapter.hurtShare(null, InjuryRules.DEFAULTS));
+        // ... and the men hurt are the engine's INJURY events alone, each once, none of the rolled men unless the
+        // engine hurt him itself
+        MatchOutcome o = new EcsMatchEngineAdapter().play(injured, RandomSource.seeded(1888).fork("match:x"));
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log =
+                com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog.decode(o.eventLog());
+        for (com.rndmodgames.futtoboru.match.ecs.pitch.Team t : com.rndmodgames.futtoboru.match.ecs.pitch.Team.values()) {
+            List<MatchInjury> list = t == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME ? o.homeInjuries()
+                    : o.awayInjuries();
+            List<Long> ids = t == com.rndmodgames.futtoboru.match.ecs.pitch.Team.HOME ? fit.personIds
+                    : EcsMatchEngineAdapter.Eleven.of(injured.awaySheet(), injured.away(), injured).personIds;
+            Set<Integer> actors = new HashSet<>();
+            Set<Long> eventMen = new HashSet<>();
+            for (com.rndmodgames.futtoboru.match.ecs.events.MatchEvent e : log
+                    .of(com.rndmodgames.futtoboru.match.ecs.events.MatchEventType.INJURY)) {
+                if (e.side() == t) {
+                    actors.add(e.actor());
+                    int slot = com.rndmodgames.futtoboru.match.ecs.events.MatchEvent.refSlot(e.actor());
+                    eventMen.add(slot >= 0 && slot < ids.size() ? ids.get(slot) : null);
+                }
+            }
+            assertEquals(actors.size(), list.size(), t + ": one record per man the engine hurt");
+            for (MatchInjury i : list) {
+                assertTrue(i.isInPlay(), t + ": " + i.getPersonId() + " was hurt in play");
+                assertTrue(eventMen.contains(i.getPersonId()), t + ": " + i.getPersonId() + " has an INJURY event");
+            }
+        }
+        for (Long id : new Long[] { passengerId, knockId, offId }) {
+            assertTrue(o.homeInjuries().stream().noneMatch(i -> id.equals(i.getPersonId()) && !i.isInPlay()),
+                    id + ": a rolled man is not listed");
+        }
+
+        // A man carried in hurt from an earlier match is still out (availability), a tired man still starts weakened
+        Club carried = club(3, 300, 15);
+        Player out = carried.getPlayers().get(1);
+        out.setInjury(new com.rndmodgames.futtoboru.data.PlayerInjury(InjuryKind.CARRIED_OFF, KICK_OFF.minusDays(3),
+                20, null));
+        TeamSheet carriedSheet = sheet(carried);
+        assertTrue(!carriedSheet.isSelected(out.getId()), "out injured: not picked");
+        assertTrue(!EcsMatchEngineAdapter.Eleven.of(carriedSheet, carried, plain).personIds
+                .contains(out.getPerson().getId()), "not among the ECS side's men");
+        Player tired = null;
+        int tiredSlot = -1;
+        for (int s = 0; s < TeamShape.SLOTS && tired == null; s++) {
+            for (Player p : home.getPlayers()) {
+                if (p.getId().equals(sheet.getPlayerId(s))) {
+                    tired = p;
+                    tiredSlot = s;
+                }
+            }
+        }
+        tired.setCondition(40.0);
+        AthleteInputs weak = EcsMatchEngineAdapter.Eleven.of(sheet, home, plain).sheet.players().get(tiredSlot);
+        assertTrue(weak.condition() < fit.sheet.players().get(tiredSlot).condition(), "his own condition counts");
     }
 
     @Test
@@ -203,10 +245,14 @@ class MatchEngineContractTests {
             sheet.reshape(shape);
             sheet.setStyle(ClubStyle.COMBINATION);
             EcsMatchEngineAdapter.Eleven xi = EcsMatchEngineAdapter.Eleven.of(sheet, f.home(), f);
-            assertEquals(shape.label(), xi.sheet.shape().label());
+            // ERA-25: an 1888 fixture plays the W-M (from 1926-27) as the 2-3-5, the same men in the same places;
+            // TAC65-03/05: the 1958-70 shapes too (their ECS anchors only from their season), the men in the 2-3-5's
+            boolean early = shape == TeamShape.W_M || shape.modern();
+            TeamShape played = early ? TeamShape.TWO_THREE_FIVE : shape;
+            assertEquals(played.label(), xi.sheet.shape().label());
             assertEquals(TeamStyle.COMBINATION, xi.style);
             for (int s = 0; s < TeamShape.SLOTS; s++) {
-                assertEquals(shape.slot(s), xi.sheet.players().get(s).position(), shape + " slot " + s);
+                assertEquals(played.slot(s), xi.sheet.players().get(s).position(), shape + " slot " + s);
                 Long playerId = sheet.getPlayerId(s);
                 Long expected = null;
                 for (Player p : f.home().getPlayers()) {
@@ -217,6 +263,18 @@ class MatchEngineContractTests {
                 assertEquals(expected, xi.personIds.get(s), "slot " + s + " is the sheet's man");
             }
         }
+
+        // TAC65-06: from its era gate (1967-68 outside Italy) catenaccio plays as itself: the libero behind the line,
+        // the shape anchored (sweeper, stoppers) and an in-match order
+        MatchFixture late = new MatchFixture("contract-1967", f.home(), f.away(), LocalDateTime.of(1967, 9, 9, 15, 0),
+                MatchWeather.DRY, false, sheet(f.home()), sheet(f.away()));
+        TeamSheet bolt = sheet(late.home());
+        bolt.reshape(TeamShape.CATENACCIO);
+        EcsMatchEngineAdapter.Eleven boltXi = EcsMatchEngineAdapter.Eleven.of(bolt, late.home(), late);
+        assertEquals(TeamShape.CATENACCIO.label(), boltXi.sheet.shape().label());
+        assertEquals(com.rndmodgames.futtoboru.data.Position.SWEEPER, boltXi.sheet.players().get(1).position());
+        assertTrue(boltXi.sheet.shape().anchors() != null && boltXi.sheet.shape().anchors().hasSweeper());
+        assertTrue(boltXi.sheet.shape().inMatchOrder());
 
         // E-20: home advantage on the home ground only, none at a neutral one
         EcsMatchEngineAdapter.Eleven h = EcsMatchEngineAdapter.Eleven.of(f.homeSheet(), f.home(), f);

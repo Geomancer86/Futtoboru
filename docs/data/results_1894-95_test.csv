@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1895-04-27,bury,liverpool,1,0,5000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1895-04-27,derby-county,notts-county,2,1,8000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches
+1895-04-27,stoke,newton-heath,3,0,10000,SRC:https://en.wikipedia.org/wiki/Football_League_test_matches

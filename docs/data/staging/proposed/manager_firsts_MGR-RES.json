@@ -1,0 +1,306 @@
+{
+  "_comment": "MGR-RES: dated first posts for England, Scotland, Argentina (MANAGER_CAREER section 8, R-MGR-1/2/3/5). Wikipedia-only pass. first_status: settled = two pages agree, single-source = one page, conflict = pages disagree. person_staged_id only where a staged person matched by name (birth not verified). All unverified until a non-Wikipedia source agrees.",
+  "rows": [
+    {
+      "id": "MGR-ENG-01",
+      "country": "england",
+      "post": "secretary-manager (advert said 'manager', club settled on 'secretary')",
+      "club_or_body": "Aston Villa",
+      "person": "George Ramsay",
+      "person_staged_id": null,
+      "date_as_printed": "26 June 1886 (appointed); retired 1926",
+      "sources": [
+        "https://en.wikipedia.org/wiki/George_Ramsay_(footballer,_born_1855)"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "Wikipedia: 'described as the world's first football manager' (cites Lerwill 2009 p.198; Scottish Football Museum). Infobox 1886-1926 vs navbox 1884-1926. Advert/title sentence uncited. Team selection not stated."
+    },
+    {
+      "id": "MGR-ENG-02",
+      "country": "england",
+      "post": "secretary-manager",
+      "club_or_body": "Blackburn Rovers",
+      "person": "Thomas Mitchell",
+      "person_staged_id": null,
+      "date_as_printed": "1887 (to 1896)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Mitchell_(football_manager)"
+      ],
+      "confidence": "unverified",
+      "first_status": "conflict",
+      "note": "'became secretary-manager of Blackburn Rovers in 1887' (Kelly 2017) vs Blackburn managers list 1884-96. Staged id thomas-mitchell-1843 has country scotland; match by name only, identity not verified."
+    },
+    {
+      "id": "MGR-ENG-03",
+      "country": "england",
+      "post": "manager (secretary-manager per Soar & Tyler 2005)",
+      "club_or_body": "Woolwich Arsenal",
+      "person": "Thomas Mitchell (T.B. Mitchell)",
+      "person_staged_id": null,
+      "date_as_printed": "1897 to 10 March 1898 (resigned)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thomas_Mitchell_(football_manager)"
+      ],
+      "confidence": "unverified",
+      "first_status": "conflict",
+      "note": "Credited as Arsenal's first professional manager (Arsenal.com; Roper 2004; Joy 1952 'The first manager was T.B. Mitchell'); Arsenal's official site also credits Sam Hollis as first manager. Page states doubt first vs second."
+    },
+    {
+      "id": "MGR-ENG-04",
+      "country": "england",
+      "post": "manager (also 'general manager' / secretarial capacity at Newcastle)",
+      "club_or_body": "Sunderland",
+      "person": "Tom Watson",
+      "person_staged_id": null,
+      "date_as_printed": "August 1889 to 17 August 1896 (body, stats table); 1888 (navbox)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tom_Watson_(football_manager)"
+      ],
+      "confidence": "unverified",
+      "first_status": "conflict",
+      "note": "Start 1889 vs 1888; 'six seasons from 1889 to 1896' internally inconsistent. Page does not say he selected the team."
+    },
+    {
+      "id": "MGR-ENG-05",
+      "country": "england",
+      "post": "manager",
+      "club_or_body": "Liverpool",
+      "person": "Tom Watson",
+      "person_staged_id": null,
+      "date_as_printed": "17 August 1896 to 6 May 1915",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tom_Watson_(football_manager)"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "Body, stats table and infobox agree. Page does not call him first Liverpool manager: navbox lists Barclay 1892-95 and McKenna 1895-96 before him."
+    },
+    {
+      "id": "MGR-ENG-06",
+      "country": "england",
+      "post": "manager (claimed: took charge of the side rather than board members picking it)",
+      "club_or_body": "Huddersfield Town / Arsenal",
+      "person": "Herbert Chapman",
+      "person_staged_id": null,
+      "date_as_printed": "Huddersfield 31 March 1921 to 11 June 1925; Arsenal 11 June 1925 to 6 January 1934",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herbert_Chapman"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "'one of the first football managers in the modern sense' / full charge 'rather than letting board members pick the side': no direct citation. Huddersfield footballing control cites Page p.135; Arsenal all aspects of business cites Soar & Tyler pp.46-47. Also Northampton 1 Aug 1907 to 1 Aug 1912, Leeds City 1 Aug 1912 to 9 Dec 1918 (table dates, uncited). Not a settled first."
+    },
+    {
+      "id": "MGR-ENG-07",
+      "country": "england",
+      "post": "national team manager (unofficial, ad hoc)",
+      "club_or_body": "England",
+      "person": "Herbert Chapman",
+      "person_staged_id": null,
+      "date_as_printed": "1933 European tour",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Herbert_Chapman"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "'the first professional manager in charge of England', unofficially (cites England Football Online)."
+    },
+    {
+      "id": "MGR-ENG-08",
+      "country": "england",
+      "post": "national team manager (selection stayed with FA International Selection Committee)",
+      "club_or_body": "England",
+      "person": "Walter Winterbottom",
+      "person_staged_id": null,
+      "date_as_printed": "1946 to 1962",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_England_national_football_team_managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "Squad chosen by an FA committee; 'Winterbottom's role restricted to selecting the starting team together with the coaching and tactics' (FA Hall of Fame; BBC). Page does not support Ramsey 1963 as sole selection; it says Ramsey 'took control of the team in 1962' while table gives 1963-1974. Hand to NATIONAL_SIDES (R-MGR-3)."
+    },
+    {
+      "id": "MGR-SCO-01",
+      "country": "scotland",
+      "post": "secretary-manager ('the first manager')",
+      "club_or_body": "Celtic",
+      "person": "Willie Maley",
+      "person_staged_id": null,
+      "date_as_printed": "1897 (no day/month); retired Jan or Feb 1940",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Willie_Maley"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "'Secretary-Manager - the first manager - of Celtic', uncited. Retirement month: Feb 1940 (text) vs Jan 1940 (table, FitbaStats). 'would not even announce the team' is [citation needed]."
+    },
+    {
+      "id": "MGR-SCO-02",
+      "country": "scotland",
+      "post": "match secretary (filled the role of what would have been the manager)",
+      "club_or_body": "Rangers",
+      "person": "William Wilton",
+      "person_staged_id": null,
+      "date_as_printed": "1889 to 1899",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "Match secretaries (Ferrier & McElroy 2005): Campbell 1875-76, McNeil 1876-83, MacKay 1883-85, Gossland 1885-89, Wilton 1889-99."
+    },
+    {
+      "id": "MGR-SCO-03",
+      "country": "scotland",
+      "post": "manager",
+      "club_or_body": "Rangers",
+      "person": "William Wilton",
+      "person_staged_id": null,
+      "date_as_printed": "27 May 1899 to 20 May 1920 (died in post)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Rangers_F.C._managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "First in managers table after club incorporated June 1899; page never says 'first manager' in words; table entry uncited. Consistent with Struth page calling Struth 'the second manager'."
+    },
+    {
+      "id": "MGR-SCO-04",
+      "country": "scotland",
+      "post": "manager (assistant manager from 1914)",
+      "club_or_body": "Rangers",
+      "person": "Bill Struth",
+      "person_staged_id": null,
+      "date_as_printed": "28 May 1920 to 1954",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bill_Struth"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "'the second manager of Rangers Football Club'. No selection-power claim on page."
+    },
+    {
+      "id": "MGR-SCO-05",
+      "country": "scotland",
+      "post": "national team manager (first appointed, part-time)",
+      "club_or_body": "Scotland",
+      "person": "Andy Beattie",
+      "person_staged_id": null,
+      "date_as_printed": "May 1954; again March 1959 to November 1960",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "'The role of manager was first established in May 1954' (cites SFA profile). Part-time while at Huddersfield. SFA selection committee 1872-1953; for 1954 World Cup he could pick a party of 13 only; committee resumed until Matt Busby 1958 (BBC A Sporting Nation). First full-time: John Prentice 1966."
+    },
+    {
+      "id": "MGR-ARG-01",
+      "country": "argentina",
+      "post": "entrenador, first coach in club history",
+      "club_or_body": "Boca Juniors",
+      "person": "Mario Fortunato",
+      "person_staged_id": null,
+      "date_as_printed": "1 March 1930 to 12 December 1936",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atl%C3%A9tico_Boca_Juniors"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "'primer entrenador en la historia del club'; first to win a title (last amateur 1930, first professional 1931). Cites Historia de Boca. Nothing on who picked the side before him. Valere de Bevesconny first non-Argentine: text says 1937, table Jan-Mar 1939."
+    },
+    {
+      "id": "MGR-ARG-02",
+      "country": "argentina",
+      "post": "entrenador (earliest listed)",
+      "club_or_body": "River Plate",
+      "person": "Victor Caamano",
+      "person_staged_id": null,
+      "date_as_printed": "1 March 1931 to 6 January 1933",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Club_Atl%C3%A9tico_River_Plate_managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "Earliest entry of a list beginning 'since 1931'; page does not call him first coach. Source La Historia River."
+    },
+    {
+      "id": "MGR-ARG-03",
+      "country": "argentina",
+      "post": "entrenador (Italian)",
+      "club_or_body": "River Plate",
+      "person": "Felipe (Filippo) Pascucci",
+      "person_staged_id": null,
+      "date_as_printed": "12 March 1933 to 13 January 1934",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Club_Atl%C3%A9tico_River_Plate_managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "Second entry, nationality Italy. Source La Historia River."
+    },
+    {
+      "id": "MGR-ARG-04",
+      "country": "argentina",
+      "post": "entrenador",
+      "club_or_body": "Gimnasia La Plata",
+      "person": "Imre (Emerico) Hirschl",
+      "person_staged_id": null,
+      "date_as_printed": "1932 (text) vs 1933-1938 (infobox)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Imre_Hirschl"
+      ],
+      "confidence": "unverified",
+      "first_status": "conflict",
+      "note": "Text 'acquired the coaching job at Gimnasia La Plata in 1932', uncited; infobox 1933-1938. Article marks early-life claims as unverified."
+    },
+    {
+      "id": "MGR-ARG-05",
+      "country": "argentina",
+      "post": "entrenador",
+      "club_or_body": "River Plate",
+      "person": "Imre (Emerico) Hirschl",
+      "person_staged_id": null,
+      "date_as_printed": "17 March 1935 to 18 December 1938 (River list); Hirschl article: from beginning of 1935",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Club_Atl%C3%A9tico_River_Plate_managers",
+        "https://en.wikipedia.org/wiki/Imre_Hirschl"
+      ],
+      "confidence": "unverified",
+      "first_status": "settled",
+      "note": "Two pages agree on a 1935 start. End differs: Dec 1938 (River list, replaced by Renato Cesarini) vs infobox 'circa 1939'. Only the start is settled."
+    },
+    {
+      "id": "MGR-ARG-06",
+      "country": "argentina",
+      "post": "national team coach (earliest listed)",
+      "club_or_body": "Argentina",
+      "person": "Pedro Calomino",
+      "person_staged_id": null,
+      "date_as_printed": "1921",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "conflict",
+      "note": "Listed with the 1921 Copa America (AFA site cites him) but 'other sources do not include him as coach'. Next: Angel Vazquez 1924-25, Jose Lago Millan 1927-28, Francisco Olazar and Juan Jose Tramutola 1929-30, Pascucci 1934, Manuel Seoane 1934-37, Angel Fernandez Roca 1938-39. No selection committee described."
+    },
+    {
+      "id": "MGR-ARG-07",
+      "country": "argentina",
+      "post": "national team coach",
+      "club_or_body": "Argentina",
+      "person": "Guillermo Stabile",
+      "person_staged_id": null,
+      "date_as_printed": "1939 to 1958; returned 1960",
+      "sources": [
+        "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers"
+      ],
+      "confidence": "unverified",
+      "first_status": "single-source",
+      "note": "115 matches, six Copa America titles. Sources MDZ 2010, La Nacion, RSSSF."
+    }
+  ]
+}

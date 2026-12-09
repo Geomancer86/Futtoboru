@@ -1,0 +1,101 @@
+[
+  {
+    "id": "history-league-table-1901-02-first",
+    "kind": "other",
+    "date": "1902",
+    "clubs": [
+      "sunderland",
+      "everton",
+      "newcastle-united",
+      "blackburn-rovers",
+      "nottingham-forest",
+      "derby-county",
+      "bury",
+      "aston-villa",
+      "sheffield-wednesday",
+      "sheffield-united",
+      "liverpool",
+      "bolton-wanderers",
+      "notts-county",
+      "wolverhampton-wanderers",
+      "grimsby-town",
+      "stoke",
+      "small-heath",
+      "ardwick"
+    ],
+    "summary": "Final 1901-02 First Division table (position, club, points): 1 sunderland 44; 2 everton 41; 3 newcastle-united 37; 4 blackburn-rovers 36; 5 nottingham-forest 35; 6 derby-county 35; 7 bury 34; 8 aston-villa 34; 9 sheffield-wednesday 34; 10 sheffield-united 33; 11 liverpool 32; 12 bolton-wanderers 32; 13 notts-county 32; 14 wolverhampton-wanderers 32; 15 grimsby-town 32; 16 stoke 31; 17 small-heath 30; 18 ardwick 28. Champions: Sunderland (44; their 4th title). Relegated: Small Heath (17th, 30) and Manchester City (18th, 28). Tie-break printed on the page: points, then goal average, then goals scored (goal average used from 1894-95).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-league-table-1901-02-second",
+    "kind": "other",
+    "date": "1902",
+    "clubs": [
+      "west-bromwich-albion",
+      "middlesbrough",
+      "preston-north-end",
+      "royal-arsenal",
+      "lincoln-city",
+      "bristol-city",
+      "doncaster-rovers",
+      "glossop-north-end",
+      "burnley",
+      "burton-united",
+      "barnsley",
+      "burslem-port-vale",
+      "blackpool",
+      "leicester-fosse",
+      "newton-heath",
+      "chesterfield-town",
+      "stockport-county",
+      "gainsborough-trinity"
+    ],
+    "summary": "Final 1901-02 Second Division table (position, club, points): 1 west-bromwich-albion 55; 2 middlesbrough 51; 3 preston-north-end 42; 4 royal-arsenal 42; 5 lincoln-city 41; 6 bristol-city 40; 7 doncaster-rovers 34; 8 glossop-north-end 32; 9 burnley 30; 10 burton-united 30; 11 barnsley 30; 12 burslem-port-vale 29; 13 blackpool 29; 14 leicester-fosse 29; 15 newton-heath 28; 16 chesterfield-town 28; 17 stockport-county 23; 18 gainsborough-trinity 19. Champions: West Bromwich Albion (55), promoted with Middlesbrough (51). Bottom three: Chesterfield Town (16th, 28), Stockport County (17th, 23) and Gainsborough Trinity (18th, 19). The Wikipedia page labels only Stockport County and Gainsborough Trinity as Re-elected; the City Ground list also has Chesterfield Town Pass (first election), Stockport second election, Gainsborough Trinity first election. New clubs in the League: Bristol City and Doncaster Rovers.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-fa-cup-final-1901-02",
+    "date": "1902-04-26",
+    "clubs": [
+      "sheffield-united",
+      "southampton"
+    ],
+    "summary": "1901-02 FA Cup final: Sheffield United 1-1 Southampton, Crystal Palace, Sat 19 April 1902 (76,914; referee T. Kirkham, Burslem; Alf Common 55, Harry Wood 88); replay Sat 26 April 1902 at Crystal Palace: Sheffield United 2-1 Southampton (33,068; George Hedley 2, Billy Barnes 79; Albert Brown 70; referee T. Kirkham). Sheffield United won their second Cup. Semi-finals 15 March 1902: Southampton 3-1 Nottingham Forest (White Hart Lane); Sheffield United 1-1 Derby County (The Hawthorns), replay 1-1 (Molineux), second replay 1-0 Sheffield United (City Ground).",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1902",
+    "kind": "agm",
+    "date": "1902",
+    "clubs": [
+      "chesterfield-town",
+      "stockport-county",
+      "gainsborough-trinity",
+      "small-heath",
+      "ardwick",
+      "west-bromwich-albion",
+      "middlesbrough"
+    ],
+    "summary": "1902 annual meeting (election of the Second Division): of the bottom three of 1901-02, Chesterfield Town (16th, 28 points; first election), Stockport County (17th, 23; second election) and Gainsborough Trinity (18th, 19; first election) were all re-elected (City Ground list: Pass, no replacement). Promoted from the Second Division: West Bromwich Albion and Middlesbrough; relegated from the First: Small Heath and Manchester City (staged era event league-1902-promotion-relegation-reelection).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1901%E2%80%9302_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Day, place and vote counts NOT printed on any page read; year only. Wikipedia League page labels only Stockport County and Gainsborough Trinity as Re-elected; Chesterfield Town Pass comes from the City Ground list. Manchester City is `ardwick`."
+  }
+]

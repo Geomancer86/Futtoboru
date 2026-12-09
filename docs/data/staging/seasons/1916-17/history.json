@@ -1,0 +1,275 @@
+[
+  {
+    "id": "history-wartime-table-1916-17-lancashire-principal",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "liverpool",
+      "stockport-county",
+      "stoke",
+      "ardwick",
+      "everton",
+      "burnley",
+      "newton-heath",
+      "rochdale",
+      "southport-central",
+      "bolton-wanderers",
+      "blackburn-rovers",
+      "preston-north-end",
+      "bury",
+      "oldham-athletic",
+      "burslem-port-vale",
+      "blackpool"
+    ],
+    "summary": "Football League Lancashire Section, Principal Tournament 1916-17, final table as printed (position, club, played, points): 1 liverpool 30 46; 2 stockport-county 30 43; 3 stoke 30 39; 4 ardwick 30 37; 5 everton 30 37; 6 burnley 30 34; 7 newton-heath 30 32; 8 rochdale 30 29; 9 southport-central 30 28; 10 bolton-wanderers 30 24; 11 blackburn-rovers 30 24; 12 preston-north-end 30 23; 13 bury 30 22; 14 oldham-athletic 30 22; 15 burslem-port-vale 30 21; 16 blackpool 30 19. First liverpool.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-midland-principal",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "leeds-city",
+      "barnsley",
+      "small-heath",
+      "huddersfield-town",
+      "bradford-park-avenue",
+      "nottingham-forest",
+      "notts-county",
+      "bradford-city",
+      "rotherham-county",
+      "sheffield-united",
+      "hull-city",
+      "chesterfield-town",
+      "sheffield-wednesday",
+      "grimsby-town",
+      "leicester-fosse",
+      "lincoln-city"
+    ],
+    "summary": "Football League Midland Section, Principal Tournament 1916-17, final table as printed (position, club, played, points): 1 leeds-city 30 46; 2 barnsley 30 38; 3 small-heath 30 37; 4 huddersfield-town 30 36; 5 bradford-park-avenue 30 34; 6 nottingham-forest 30 33; 7 notts-county 30 32; 8 bradford-city 30 31; 9 rotherham-county 30 30; 10 sheffield-united 30 29; 11 hull-city 30 27; 12 chesterfield-town 30 26; 13 sheffield-wednesday 30 24; 14 grimsby-town 30 22; 15 leicester-fosse 30 19; 16 lincoln-city 30 16. First leeds-city.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-london-principal",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "west-ham-united",
+      "millwall-athletic",
+      "chelsea",
+      "tottenham-hotspur",
+      "royal-arsenal",
+      "fulham",
+      "luton-town",
+      "crystal-palace",
+      "southampton",
+      "queens-park-rangers",
+      "watford",
+      "brentford",
+      "portsmouth",
+      "clapton-orient"
+    ],
+    "summary": "London Combination, Principal Tournament 1916-17, final table as printed (position, club, played, points): 1 west-ham-united 40 65; 2 millwall-athletic 40 58; 3 chelsea 40 53; 4 tottenham-hotspur 40 53; 5 royal-arsenal 40 48; 6 fulham 40 45; 7 luton-town 39 43; 8 crystal-palace 38 35; 9 southampton 39 34; 10 queens-park-rangers 39 29; 11 watford 39 25; 12 brentford 40 25; 13 portsmouth 40 22; 14 clapton-orient 40 19. First west-ham-united.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-lancashire-subsidiary-a",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "rochdale",
+      "bolton-wanderers",
+      "oldham-athletic",
+      "bury"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group A 1916-17, final table as printed (position, club, played, points): 1 rochdale 6 11; 2 bolton-wanderers 6 6; 3 oldham-athletic 6 5; 4 bury 6 2. First rochdale.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-lancashire-subsidiary-b",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "everton",
+      "stockport-county",
+      "liverpool",
+      "southport-central"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group B 1916-17, final table as printed (position, club, played, points): 1 everton 6 9; 2 stockport-county 6 7; 3 liverpool 6 5; 4 southport-central 6 3. First everton.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-lancashire-subsidiary-c",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "burnley",
+      "preston-north-end",
+      "blackpool",
+      "blackburn-rovers"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group C 1916-17, final table as printed (position, club, played, points): 1 burnley 6 9; 2 preston-north-end 6 6; 3 blackpool 6 5; 4 blackburn-rovers 6 4. First burnley.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-lancashire-subsidiary-d",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "newton-heath",
+      "stoke",
+      "burslem-port-vale",
+      "ardwick"
+    ],
+    "summary": "Football League Lancashire Section, Subsidiary Tournament, Group D 1916-17, final table as printed (position, club, played, points): 1 newton-heath 6 8; 2 stoke 6 6; 3 burslem-port-vale 6 5; 4 ardwick 6 5. First newton-heath.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-midland-subsidiary-a",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "bradford-park-avenue",
+      "huddersfield-town",
+      "leeds-city",
+      "bradford-city"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group A 1916-17, final table as printed (position, club, played, points): 1 bradford-park-avenue 6 8; 2 huddersfield-town 6 7; 3 leeds-city 6 6; 4 bradford-city 6 3. First bradford-park-avenue.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-midland-subsidiary-b",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "sheffield-united",
+      "sheffield-wednesday",
+      "barnsley",
+      "rotherham-county"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group B 1916-17, final table as printed (position, club, played, points): 1 sheffield-united 6 8; 2 sheffield-wednesday 6 6; 3 barnsley 6 5; 4 rotherham-county 6 5. First sheffield-united.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-midland-subsidiary-c",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "small-heath",
+      "leicester-fosse",
+      "nottingham-forest",
+      "notts-county"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group C 1916-17, final table as printed (position, club, played, points): 1 small-heath 6 8; 2 leicester-fosse 6 8; 3 nottingham-forest 6 4; 4 notts-county 6 4. First small-heath.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-midland-subsidiary-d",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "chesterfield-town",
+      "grimsby-town",
+      "hull-city",
+      "lincoln-city"
+    ],
+    "summary": "Football League Midland Section, Subsidiary Tournament, Group D 1916-17, final table as printed (position, club, played, points): 1 chesterfield-town 6 8; 2 grimsby-town 6 6; 3 hull-city 6 6; 4 lincoln-city 6 4. First chesterfield-town.",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablese/eng17.html"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  },
+  {
+    "id": "history-wartime-table-1916-17-scottish-league",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "celtic",
+      "greenock-morton",
+      "rangers",
+      "airdrieonians",
+      "third-lanark",
+      "kilmarnock",
+      "st-mirren",
+      "motherwell",
+      "dumbarton",
+      "partick-thistle",
+      "hamilton-academical",
+      "clyde",
+      "falkirk",
+      "heart-of-midlothian",
+      "ayr-united",
+      "dundee",
+      "hibernian",
+      "queens-park",
+      "raith-rovers",
+      "aberdeen"
+    ],
+    "summary": "Scottish League Division One 1916-17, final table as printed (position, club, played, points): 1 celtic 38 64; 2 greenock-morton 38 54; 3 rangers 38 53; 4 airdrieonians 38 50; 5 third-lanark 38 49; 6 kilmarnock 38 43; 7 st-mirren 38 40; 8 motherwell 38 38; 9 dumbarton 38 35; 10 partick-thistle 38 35; 11 hamilton-academical 38 35; 12 clyde 38 34; 13 falkirk 38 34; 14 heart-of-midlothian 38 32; 15 ayr-united 38 31; 16 dundee 38 30; 17 hibernian 38 30; 18 queens-park 38 29; 19 raith-rovers 38 23; 20 aberdeen 38 21. First celtic.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_Scottish_Football_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day. Played and points computed from W D L (the page prints neither)."
+  },
+  {
+    "id": "history-wartime-table-1916-17-belfast-district",
+    "kind": "other",
+    "date": "1917",
+    "clubs": [
+      "glentoran",
+      "distillery",
+      "linfield",
+      "cliftonville",
+      "glenavon",
+      "belfast-united"
+    ],
+    "summary": "Belfast and District League 1916-17, final table as printed (position, club, played, points): 1 glentoran 10 17; 2 distillery 10 14; 3 linfield 10 13; 4 cliftonville 10 9; 5 glenavon 10 4; 6 belfast-united 10 3. First glentoran.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1916%E2%80%9317_Belfast_%26_District_League"
+    ],
+    "notes": "Reference only (D17). Full W D L GF GA rows in docs/data/wartime_tables_1916-17.csv. Year only: the page prints no closing day."
+  }
+]

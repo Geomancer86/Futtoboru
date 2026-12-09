@@ -1,0 +1,336 @@
+{
+  "_comment": "R-436: Irish clubs for the XIs of England v Ireland 25 Feb 1893 and Wales v Ireland 8 Feb 1890 (same rows as international_caps_1888-93.json with clubId/clubAsPrinted filled; replace those 22 rows). Ireland v Wales 27 Apr 1889 and 7 Feb 1891: no free page prints the Irish XI (see RESEARCH.md); nothing added.",
+  "matches": [],
+  "rows": [
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "john-clugston-1865",
+      "name": "John Clugston",
+      "clubId": "cliftonville",
+      "clubAsPrinted": "Cliftonville",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "william-gordon-1871",
+      "name": "Willie Gordon",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "robert-stewart-1868",
+      "name": "Robert Stewart",
+      "clubId": "cliftonville",
+      "clubAsPrinted": "Cliftonville",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "alexander-crawford-1869",
+      "name": "Alex Crawford",
+      "clubId": "cliftonville",
+      "clubAsPrinted": "Cliftonville",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "samuel-spencer-1868",
+      "name": "Sammy Spencer",
+      "clubId": "distillery",
+      "clubAsPrinted": "Distillery",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "bill-cunningham-1865",
+      "name": "Bill Cunningham",
+      "clubId": "ulster",
+      "clubAsPrinted": "Ulster",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "jimmy-small-1865",
+      "name": "Jimmy Small",
+      "clubId": "cliftonville",
+      "clubAsPrinted": "Cliftonville",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "george-gaffikin-1868",
+      "name": "George Gaffikin",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "olphie-stanfield-1869",
+      "name": "Olphie Stanfield",
+      "clubId": "distillery",
+      "clubAsPrinted": "Distillery",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "samuel-torrans-1869",
+      "name": "Sam Torrans",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1893-england-v-ireland",
+      "date": "1893-02-25",
+      "side": "ireland",
+      "personId": "jack-peden-1863",
+      "name": "John Peden",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1893-england-v-ireland (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1893/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from englandstats mid 47"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "billy-galbraith-1865",
+      "name": "Billy Galbraith",
+      "clubId": "distillery",
+      "clubAsPrinted": "Distillery",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "robert-crone-1870",
+      "name": "Bob Crone",
+      "clubId": "glentoran",
+      "clubAsPrinted": "Glentoran",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "robert-stewart-1868",
+      "name": "Robert Stewart",
+      "clubId": "st-columbs-court",
+      "clubAsPrinted": "St. Columb's Court",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "billy-crone-1863",
+      "name": "Billy Crone",
+      "clubId": "distillery",
+      "clubAsPrinted": "Distillery",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "jack-reynolds-1865",
+      "name": "Jack Reynolds",
+      "clubId": "ulster",
+      "clubAsPrinted": "Ulster",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "john-reid-1865",
+      "name": "John Reid",
+      "clubId": "ulster",
+      "clubAsPrinted": "Ulster",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "william-dalton-1864",
+      "name": "William Dalton",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "george-gaffikin-1868",
+      "name": "George Gaffikin",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "sam-johnston-1866",
+      "name": "Sam Johnston",
+      "clubId": "distillery",
+      "clubAsPrinted": "Distillery",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "samuel-torrans-1869",
+      "name": "Sam Torrans",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    },
+    {
+      "eventId": "press-1890-wales-ireland-shrewsbury",
+      "date": "1890-02-08",
+      "side": "ireland",
+      "personId": "jack-peden-1863",
+      "name": "John Peden",
+      "clubId": "linfield",
+      "clubAsPrinted": "Linfield",
+      "role": "player",
+      "source": [
+        "staged event press-1890-wales-ireland-shrewsbury (notes cite: see event sources)",
+        "https://www.national-football-teams.com/country/137/1890/Northern_Ireland.html"
+      ],
+      "note": "club from the national-football-teams.com Ireland squad page of the year (a year roster, not a match line-up; matched by name); the XI itself from the NI Statistics blog post 023"
+    }
+  ]
+}

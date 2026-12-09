@@ -1,0 +1,10 @@
+{
+  "id": "corner_against",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-04, B-13 (MATCH_AI_HYBRID 5): defending a corner: the best-placed man guards the near post and the best marker the far post, the keeper keeps goal, the rest take their built-in places; nobody nearer the ball than the season's distance (six yards until 1913).",
+  "when": {"restart": "CORNER_KICK", "side": "against"},
+  "positions": {"near-post": [0.8, 3.0], "far-post": [0.8, -3.0]},
+  "assign": {"near-post": "best:positioning", "far-post": "best:marking"},
+  "others_tree": {"act": "holdPosition"}
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "club": "buenos-aires-english-high-school",
+    "players": [
+      "jorge-gibson-brown-1865",
+      "juan-dodds-brown-1865",
+      "ernesto-brown-1865",
+      "arnoldo-pencliffe-watson-hutton-1886"
+    ],
+    "notes": "Alumni men in the Argentina XI of the Copa Lipton, 15 Aug 1910 (RSSSF club column); Jorge Brown captain. Alumni champion 1910 (en Wikipedia). No line-up read."
+  },
+  {
+    "club": "belgrano-athletic-club",
+    "players": [
+      "haroldo-mcdonald-grant-1865"
+    ],
+    "notes": "Grant, Belgrano (RSSSF club column, Copa Lipton 15 Aug 1910); only man a source places there.",
+    "ground": "belgrano-polo-ground"
+  },
+  {
+    "club": "montevideo-wanderers-uruguay",
+    "players": [
+      "cayetano-saporiti-1865",
+      "juan-carlos-bertone-1865",
+      "aphesteguy-wanderers-1865"
+    ],
+    "notes": "Same three Wanderers men (Saporiti 1903-1920, Bertone to 1911, Aphesteguy 1906?-1916?); no other 1910 Wanderers man sourced."
+  },
+  {
+    "club": "curcc",
+    "players": [
+      "john-harley-1886",
+      "carlos-scarone-1888"
+    ],
+    "notes": "CURCC 1909-1911/13 per pl Wikipedia (Harley 1909-13) and es Wikipedia (Scarone 1909-11); other CURCC men of 1910 not sourced."
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "players": [
+      "elias-fernandez-1891"
+    ],
+    "notes": "RSSSF club column in the 15 Aug 1910 Lipton XI (Fernandez, River Plate). No other 1910 River man sourced."
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "players": [
+      "maximiliano-antonio-susan-1888"
+    ],
+    "notes": "RSSSF club column, 15 Aug 1910 Lipton XI (Susan, Estudiantes)."
+  },
+  {
+    "club": "club-atletico-san-isidro",
+    "players": [
+      "carlos-tomas-wilson-1889"
+    ],
+    "notes": "RSSSF club column, 15 Aug 1910 Lipton XI (Wilson, San Isidro)."
+  },
+  {
+    "club": "nacional-uruguay",
+    "ground": "parque-central-montevideo",
+    "players": [
+      "alberto-cantury-1865",
+      "jorge-pacheco-1865"
+    ],
+    "notes": "Cantury, top scorer of the 1910 league (9 goals, es 1910 page); Jorge German Pacheco debuted for Uruguay in 1910 'while playing for Nacional' (pl Wikipedia), later Penarol. No line-up."
+  },
+  {
+    "club": "river-plate-fc-montevideo",
+    "ground": "punta-carretas-athletic",
+    "players": [
+      "jose-benincasa-1891"
+    ],
+    "notes": "Benincasa began at River Plate Montevideo and debuted for Uruguay in 1910 with that club (pl Wikipedia); no River Plate line-up found. Ground: the 1910 table gives River 'Punta Carretas', identified with the staged Punta Carretas field (unsure)."
+  },
+  {
+    "club": "sao-paulo-athletic-club",
+    "players": [
+      "herbert-boyes-1865"
+    ],
+    "notes": "R-57: Herbert Boyes, joint top scorer of the 1910 Paulista (10 goals)."
+  },
+  {
+    "club": "athletica-das-palmeiras-sao-paulo",
+    "players": [
+      "eurico-palmeiras-1865"
+    ],
+    "notes": "R-57: Eurico, joint top scorer (10) of the 1910 Paulista (champion)."
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "players": [
+      "rubens-salles-1891"
+    ],
+    "notes": "R-57: Rubens Sales, joint top scorer (10) of the 1910 Paulista."
+  },
+  {
+    "club": "club-athletico-ypiranga-sao-paulo",
+    "players": [
+      "arthur-friedenreich-1892"
+    ],
+    "notes": "R-57: Friedenreich on loan to Ypiranga in 1910."
+  },
+  {
+    "club": "botafogo-football-club",
+    "players": [
+      "abelardo-de-lamare-1892",
+      "decio-viccari-1865",
+      "mimi-sodre-1892"
+    ],
+    "notes": "R-57: Botafogo scorers named in the 25 Sep 1910 decider (6-1 v Fluminense): Abelardo de Lamare (22 goals, league top scorer), Décio Viccari, Mimi Sodré."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "luis-astorquia-1865",
+      "juan-arzuaga-1865",
+      "jose-maria-amann-1865",
+      "cameron-athletic-1865",
+      "jose-maria-belauste-1889",
+      "grapham-athletic-1865",
+      "luis-hurtado-1865",
+      "remigio-iza-1865",
+      "burns-athletic-1865",
+      "a-veitch-1865",
+      "luis-iceta-1890"
+    ],
+    "notes": "R-84: XI of the UECF decider, 20 Mar 1910 (Athletic 1-0 Vasconia) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "vasconia-sc",
+    "players": [
+      "pedro-bea-1865",
+      "domingo-arrillaga-1865",
+      "perez-vasconia-1865",
+      "bonifacio-echeverria-1865",
+      "goitisolo-vasconia-1865",
+      "irureta-vasconia-1865",
+      "manuel-prast-1865",
+      "c-f-simmons-1865",
+      "george-mcguinness-1865",
+      "mariano-lacort-1865",
+      "luis-saura-1865"
+    ],
+    "notes": "R-84: XI of the UECF decider, 20 Mar 1910 (Athletic 1-0 Vasconia) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "joan-sola-1865",
+      "paco-bru-1865",
+      "manuel-amechazurra-1865",
+      "arsenio-comamala-1865",
+      "enrique-peris-1865",
+      "joan-grau-1865",
+      "percy-wallace-1865",
+      "charles-wallace-1865",
+      "carles-comamala-1865",
+      "jose-rodriguez-1865",
+      "roma-forns-1865"
+    ],
+    "notes": "R-84: XI of the FECF decider, 26 May 1910 (Barcelona 3-2 Español) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "club-espanol-de-madrid",
+    "players": [
+      "garcia-espanol-madrid-1865",
+      "f-alvarez-1865",
+      "s-navarro-1865",
+      "patache-giralt-espanol-madrid-1865",
+      "heredia-espanol-madrid-1865",
+      "manuel-yarza-1865",
+      "gregorio-espanol-madrid-1865",
+      "alvarez-buylla-espanol-madrid-1865",
+      "antonio-neyra-1865",
+      "morales-espanol-madrid-1865",
+      "armando-giralt-1885"
+    ],
+    "notes": "R-84: XI of the FECF decider, 26 May 1910 (Barcelona 3-2 Español) as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1910); men printed by surname only have club-specific placeholder ids"
+  }
+]

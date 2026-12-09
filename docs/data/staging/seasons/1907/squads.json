@@ -1,0 +1,141 @@
+[
+  {
+    "club": "fluminense-football-club",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "oswaldo-gomes-1865",
+      "joao-leal-1865",
+      "reidy-1865",
+      "emilio-etchegaray-1865",
+      "felix-frias-1865",
+      "edwin-cox-1865",
+      "octavio-simonsen-1865",
+      "hermano-simonsen-1865"
+    ],
+    "notes": "Scorers only, 1907 Liga Metropolitana (10 played matches; 15-5, 10 points, tied with Botafogo). No line-up on the page."
+  },
+  {
+    "club": "botafogo-football-club",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "emmanuel-sodre-1865",
+      "flavio-ramos-1865",
+      "raul-rodrigues-1865",
+      "ataliba-sampaio-1865",
+      "canto-1865",
+      "gilbert-hime-1865"
+    ],
+    "notes": "Scorers only, 1907 (14-9, 10 points). Flávio Ramos top scorer 6, Emmanuel Sodré 3 on 16 Jun."
+  },
+  {
+    "club": "paysandu-cricket-club",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "noble-1865",
+      "leigh-1865",
+      "james-calvert-1865",
+      "leo-yeats-1865"
+    ],
+    "notes": "Scorers only, 1907 (7-15, 2 points)."
+  },
+  {
+    "club": "internacional-rio-de-janeiro",
+    "ground": "campo-da-rua-guanabara-laranjeiras",
+    "players": [
+      "ernesto-paranhos-1865",
+      "rocha-gomes-1865"
+    ],
+    "notes": "Scorers only, 1907 (2-9, 2 points)."
+  },
+  {
+    "club": "buenos-aires-english-high-school",
+    "players": [
+      "t-duncan-1865",
+      "juan-dodds-brown-1865",
+      "jorge-gibson-brown-1865",
+      "guillermo-r-ross-1865",
+      "carlos-arturo-lett-1865",
+      "ernesto-brown-1865",
+      "gottlob-eduardo-weiss-1865",
+      "alfredo-carrow-brown-1886",
+      "eliseo-brown-1865",
+      "james-henry-lawrie-1865"
+    ],
+    "notes": "Alumni, Alumni 5-0 San Isidro, 22 Sep 1907 (title clincher), referee W. J. Williams, RSSSF arg1907. Ten of eleven men: the printed eleventh, Juan A. Brown, is left out (possibly the cousin Juan Brown, not the staged Juan Dodds/Domingo Brown; unsure)."
+  },
+  {
+    "club": "club-atletico-san-isidro",
+    "players": [
+      "carlos-tomas-wilson-1889",
+      "js-valle-san-isidro-1865",
+      "santiago-pio-gallino-1865",
+      "ja-goodfellow-san-isidro-1865",
+      "ho-goodfellow-san-isidro-1865",
+      "luis-vernet-amadeo-1865",
+      "lucio-burgos-1865",
+      "wj-jones-san-isidro-1865",
+      "juan-olegario-gil-1865",
+      "juan-rossi-1865",
+      "ricardo-santiago-malbran-1865"
+    ],
+    "notes": "XI of 22 Sep 1907 (Alumni 5-0 San Isidro at Ferro Carril Oeste, referee W. J. Williams), RSSSF; 'Juan S. Rossi' taken as juan-rossi-1865."
+  },
+  {
+    "club": "nacional-uruguay",
+    "players": [
+      "santiago-demarchi-1865",
+      "pedro-zuazu-1865"
+    ],
+    "notes": "Goalkeeper of Nacional 1907-1918 (es Wikipedia); the only 1907 Nacional man sourced here. Jose Pedro Zuazu, joint top scorer of the 1907 league (6 goals) for Nacional (es 1907 page); no line-up on the page.",
+    "ground": "parque-central-montevideo"
+  },
+  {
+    "club": "montevideo-wanderers-uruguay",
+    "ground": "belvedere-wanderers",
+    "players": [
+      "eduardo-de-castro-1865"
+    ],
+    "notes": "Eduardo de Castro, joint top scorer of the 1907 league (6) for Wanderers (es 1907 page); no line-up on the page."
+  },
+  {
+    "club": "internacional-sao-paulo",
+    "players": [
+      "leo-internacional-1865"
+    ],
+    "notes": "R-57: Léo, top scorer of the 1907 Paulista (6 goals; Internacional champion). Scorers only; the page gives no line-ups."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "manuel-alcalde-1865",
+      "jose-angel-berraondo-1865",
+      "quincho-yarza-1865",
+      "jose-quirante-1865",
+      "enrique-normand-1865",
+      "manuel-yarza-1865",
+      "armando-giralt-1885",
+      "federico-revuelto-1865",
+      "patache-giralt-madrid-1865",
+      "manuel-prast-1865",
+      "pedro-parages-1883"
+    ],
+    "notes": "R-84: XI of the play-off, 30 Mar 1907 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "club-vizcaya-bilbao",
+    "players": [
+      "fernando-asuero-1865",
+      "alfonso-sena-1865",
+      "jose-irizar-1865",
+      "tomas-murga-1865",
+      "hermenegildo-garcia-1865",
+      "remigio-eguren-1865",
+      "benigno-larrea-1865",
+      "juan-goyoaga-1865",
+      "juan-arzuaga-1865",
+      "c-f-simmons-1865",
+      "eranueva-vizcaya-1865"
+    ],
+    "notes": "R-84: XI of the play-off, 30 Mar 1907 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1907); men printed by surname only have club-specific placeholder ids"
+  }
+]

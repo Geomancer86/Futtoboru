@@ -1,0 +1,38 @@
+{
+  "id": "1944-45",
+  "name": "1944-45 Season",
+  "description": "Staged pack for the 1944-45 season: the Mexico City Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1944-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex45.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1944-45",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1944-45 Liga Mayor (professional)",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "puebla-fc",
+        "moctezuma-orizaba",
+        "club-leon",
+        "asturias-mexico-city",
+        "atlas-guadalajara",
+        "atlante-mexico-city",
+        "cd-veracruz",
+        "club-america-mexico-city",
+        "cd-guadalajara",
+        "marte-mexico-city",
+        "ado-orizaba",
+        "cd-oro-guadalajara"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex45.html"
+      ],
+      "notes": "R-868: 13 clubs (Puebla, Leon, Oro join), 36 rounds, 156 rows, 20 Aug 1944-22 Apr 1945. Espana champions on 38. A.D.O. v Veracruz (round 2, storm) played 3 Sep and Veracruz v Asturias (round 6, storm) played 1 Oct, staged under their played dates; Marte v Asturias (round 14, postponed for the revolution parade) has no printed result and is not staged. Round-34 Oro 3-0 Atlante is the official result (an earlier award to Atlante over an improper Oro player did not count). Table equals the rows for every club. Copa Mexico (Puebla) not staged."
+    }
+  ]
+}

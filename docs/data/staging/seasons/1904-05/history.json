@@ -1,0 +1,118 @@
+[
+  {
+    "id": "history-league-table-1904-05-first",
+    "kind": "other",
+    "date": "1905",
+    "clubs": [
+      "newcastle-united",
+      "everton",
+      "ardwick",
+      "aston-villa",
+      "sunderland",
+      "sheffield-united",
+      "small-heath",
+      "preston-north-end",
+      "sheffield-wednesday",
+      "royal-arsenal",
+      "derby-county",
+      "stoke",
+      "blackburn-rovers",
+      "wolverhampton-wanderers",
+      "middlesbrough",
+      "nottingham-forest",
+      "bury",
+      "notts-county"
+    ],
+    "summary": "Final 1904-05 First Division table (position, club, points): 1 newcastle-united 48; 2 everton 47; 3 ardwick 46; 4 aston-villa 42; 5 sunderland 40; 6 sheffield-united 40; 7 small-heath 39; 8 preston-north-end 36; 9 sheffield-wednesday 33; 10 royal-arsenal 33; 11 derby-county 32; 12 stoke 30; 13 blackburn-rovers 27; 14 wolverhampton-wanderers 26; 15 middlesbrough 26; 16 nottingham-forest 25; 17 bury 24; 18 notts-county 18. Champions: Newcastle United (48; their first title). No First Division club is labelled relegated on the page; Liverpool and Bolton Wanderers came up (see the 1905 meeting). Manchester City is `ardwick`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-league-table-1904-05-second",
+    "kind": "other",
+    "date": "1905",
+    "clubs": [
+      "liverpool",
+      "bolton-wanderers",
+      "newton-heath",
+      "bristol-city",
+      "chesterfield-town",
+      "gainsborough-trinity",
+      "barnsley",
+      "bradford-city",
+      "lincoln-city",
+      "west-bromwich-albion",
+      "burnley",
+      "glossop-north-end",
+      "grimsby-town",
+      "leicester-fosse",
+      "blackpool",
+      "burslem-port-vale",
+      "burton-united",
+      "doncaster-rovers"
+    ],
+    "summary": "Final 1904-05 Second Division table (position, club, points): 1 liverpool 58; 2 bolton-wanderers 56; 3 newton-heath 53; 4 bristol-city 42; 5 chesterfield-town 39; 6 gainsborough-trinity 36; 7 barnsley 33; 8 bradford-city 32; 9 lincoln-city 31; 10 west-bromwich-albion 30; 11 burnley 30; 12 glossop-north-end 30; 13 grimsby-town 30; 14 leicester-fosse 29; 15 blackpool 28; 16 burslem-port-vale 27; 17 burton-united 20; 18 doncaster-rovers 8. Champions: Liverpool (58; their 3rd Second Division title), promoted with Bolton Wanderers (56). Bottom three: Burslem Port Vale (16th, 27; fourth election, Pass), Burton United (17th, 20; first election, Pass; \"Re-elected\" on the page) and Doncaster Rovers (18th, 8 points; second election, Fail; \"Failed re-election and demoted\" on the page). New club in the League: Doncaster Rovers. Manchester United (staged id `newton-heath`) 3rd.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (positions as printed; goals not staged here). Manchester City is `ardwick`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`, Manchester United `newton-heath`."
+  },
+  {
+    "id": "history-fa-cup-final-1904-05",
+    "date": "1905-04-15",
+    "clubs": [
+      "aston-villa",
+      "newcastle-united"
+    ],
+    "summary": "1904-05 FA Cup final: Aston Villa 2-0 Newcastle United, Crystal Palace, Sat 15 April 1905 (101,117; referee P. R. Harrower; Harry Hampton 2 and 76). Semi-finals 25 March 1905 (Aston Villa v Everton replayed 29 March); round 1 proper 4 February 1905.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-agm-1905",
+    "kind": "agm",
+    "date": "1905-05-29",
+    "clubs": [
+      "burslem-port-vale",
+      "burton-united",
+      "doncaster-rovers",
+      "chelsea",
+      "clapton-orient",
+      "hull-city",
+      "leeds-city",
+      "stockport-county",
+      "liverpool",
+      "bolton-wanderers"
+    ],
+    "summary": "Annual meeting of 29 May 1905 (the date Chelsea's candidacy was endorsed, per the Chelsea history page quoted in staged era event league-1905-annual-meeting-expansion-twenty-clubs): the League grew from 18 to 20 clubs in the Second Division (City Ground list: \"Division 2 expanded from 18 to 20 clubs\"; the staged event adds that the First Division also had 20 for 1905-06, Liverpool and Bolton Wanderers coming up and nobody relegated). Of the bottom three of 1904-05, Burslem Port Vale (16th, 27 points; fourth election) and Burton United (17th, 20; first election) were re-elected and Doncaster Rovers (18th, 8 points; second election) failed re-election. City Ground: Chelsea, Clapton Orient and Stockport County admitted in Doncaster's place; the staged event also names Hull City and Leeds City as elected (not re-read in this lane; see that event's sources).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1904%E2%80%9305_Football_League",
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "Reference only (D17). The 29 May 1905 day is single-sourced (via the staged event); no page read prints vote counts, venue or proposer. Chelsea, Clapton Orient, Hull City and Leeds City are staged club ids (`chelsea`, `clapton-orient`, `hull-city`, `leeds-city`)."
+  },
+  {
+    "id": "history-fa-1905-joins-fifa",
+    "kind": "other",
+    "date": "1905",
+    "clubs": [],
+    "summary": "1905: the Football Association first joined FIFA (Wikipedia, The Football Association: \"The Football Association first joined FIFA in 1905\"; the section is marked as lacking citations). FIFA itself was founded on 21 May 1904 in Paris (staged era event press-1904-fifa-founded). Only the year is printed.",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Football_Association",
+      "https://en.wikipedia.org/wiki/FIFA"
+    ],
+    "notes": "Reference only (D17). Year only; the page marks this sentence uncited, so confidence is low. No day, council meeting or vote printed. Era event fa-1905-joins-fifa."
+  }
+]

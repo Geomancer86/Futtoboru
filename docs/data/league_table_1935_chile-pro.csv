@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1935,1,magallanes,10,7,0,3,35,19,14,champions,SRC:https://www.rsssf.org/tablesc/chile35.html
+1935,2,audax-italiano,10,6,2,2,40,28,13,"-1 point adjustment (printed, reason unknown: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile35.html
+1935,3,badminton-santiago,10,5,1,4,28,28,12,"+1 point adjustment (printed, reason unknown: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile35.html
+1935,4,colo-colo,10,5,2,3,28,23,11,"-1 point adjustment (printed, reason unknown: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile35.html
+1935,5,union-espanola,10,2,1,7,14,29,6,"+1 point adjustment (printed, reason unknown: RSSSF)",SRC:https://www.rsssf.org/tablesc/chile35.html
+1935,6,santiago-fc-santiago,10,0,4,6,20,38,4,,SRC:https://www.rsssf.org/tablesc/chile35.html

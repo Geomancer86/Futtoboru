@@ -39,13 +39,19 @@ public class MatchScheduler {
      * G-12a: the admission a club charges, by its standing and the kind of match (economy.json; before, a fixed 1d
      * friendly, 2d League, 2.5d Cup for every club).
      */
-    private BigDecimal ticketPrice(Club seller, Match match) {
-        return economyOf(seller, match).admission(match.getMatchType());
+    BigDecimal ticketPrice(Club seller, Match match) {
+        // FIX-ECORATE: one price for the sale and the gate book's forecast (GatePrice.salePounds)
+        return com.rndmodgames.futtoboru.engine.finances.GatePrice.salePounds(seller, economyOf(seller, match), match,
+                matchDay(match));
+    }
+
+    private java.time.LocalDate matchDay(Match match) {
+        return match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
+                : game.getCurrentGame().getGameDate().toLocalDate();
     }
 
     private com.rndmodgames.futtoboru.data.ClubEconomy economyOf(Club seller, Match match) {
-        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate()
-                : game.getCurrentGame().getGameDate().toLocalDate();
+        java.time.LocalDate day = matchDay(match);
         return com.rndmodgames.futtoboru.engine.finances.ClubEconomies.of(game.getCurrentGame(), seller, day);
     }
 
@@ -123,9 +129,7 @@ public class MatchScheduler {
      */
     public void checkClubSheduledMatches(Club club) {
         
-        //
-        Log.info(Log.ENGINE_SCHEDULING, "CLUB SCHEDULED MATCHES: " + club.getScheduledMatches().size());
-        
+        // DAY-PERF: no line per club per day here (every club, every day: noise and a share of the day's cost)
         // Get current game date
         java.time.LocalDateTime currentDate = game.getCurrentGame().getGameDate();
         
@@ -146,7 +150,6 @@ public class MatchScheduler {
             
             // BUG FIX: Skip matches that have already been played
             if (scheduled.getIsPlayed() != null && scheduled.getIsPlayed()) {
-                Log.debug(Log.ENGINE_SCHEDULING, "MatchScheduler: Skipping already played match");
                 continue;
             }
             
@@ -159,6 +162,9 @@ public class MatchScheduler {
             }
             if (scheduled.getHomeClubId() == null || scheduled.getAwayClubId() == null) {
                 continue; // the opponent is not decided yet: no tickets until it is
+            }
+            if (com.rndmodgames.futtoboru.engine.cup.CupRounds.undrawn(game.getCurrentGame(), scheduled)) {
+                continue; // FIX-CUPBOT: a bye placed by the first draw is paired again at its round's draw
             }
             // U-08 / P2-12: only the home club sells tickets and books the gate, for friendlies, league and cup
             // matches alike: the visitors play at its ground. Before P2-12 the away club of a league or cup match
@@ -185,7 +191,6 @@ public class MatchScheduler {
             
             if (daysUntilMatch > 7) {
                 // Match is more than 7 days away, don't sell tickets yet
-                Log.debug(Log.ENGINE_SCHEDULING, "MatchScheduler: Match is " + daysUntilMatch + " days away, not selling tickets yet");
                 continue;
             }
             
@@ -217,7 +222,11 @@ public class MatchScheduler {
                 ground = club.getStadium();
             }
             NeutralVenues.Gate gateRule = NeutralVenues.gateOf(scheduled, game.getCurrentGame());
-            int maxTickets = ground.getCapacity() - currentAttendance;
+            // START-89: a club without a ground (or a ground without a capacity) sells to the placeholder default
+            int capacity = ground != null && ground.getCapacity() != null ? ground.getCapacity()
+                    : com.rndmodgames.futtoboru.engine.finances.FinanceRules.rules()
+                            .get(com.rndmodgames.futtoboru.engine.finances.FinanceRules.DEFAULT_GROUND_CAPACITY).intValue();
+            int maxTickets = capacity - currentAttendance;
             if (scheduled.getMatchType() != null && scheduled.getMatchType() == Match.FRIENDLY_MATCH) {
                 // G-12a: a friendly draws its local following, not a full ground (economy.json friendlyCrowdMax)
                 int most = economyOf(club, scheduled).getFriendlyCrowdMax();
@@ -238,8 +247,8 @@ public class MatchScheduler {
             }
             
             Log.info(Log.ENGINE_SCHEDULING, "MATCH            : " + homeClub.getName() + " vs " + awayClub.getName());
-            Log.info(Log.ENGINE_SCHEDULING, "STADIUM NAME     : " + ground.getName());
-            Log.info(Log.ENGINE_SCHEDULING, "STADIUM CAPACITY : " + ground.getCapacity());
+            Log.info(Log.ENGINE_SCHEDULING, "STADIUM NAME     : " + (ground != null ? ground.getName() : null));
+            Log.info(Log.ENGINE_SCHEDULING, "STADIUM CAPACITY : " + capacity);
             Log.info(Log.ENGINE_SCHEDULING, "TICKETS SOLD     : " + currentAttendance);
             Log.info(Log.ENGINE_SCHEDULING, "TICKETS AVAILABLE: " + maxTickets);
             
@@ -250,7 +259,7 @@ public class MatchScheduler {
                  * Friendly matches have drastically reduced attendance (15% of league matches)
                  * Based on historical research: 1888-89 friendlies had 500-700 vs much higher league attendance
                  */
-                int baseMaxPerDay = ground.getCapacity() / 7; // sell out on 7 days
+                int baseMaxPerDay = capacity / 7; // sell out on 7 days
                 
                 // Apply match type modifier
                 double attendanceMultiplier = 1.0;
@@ -261,8 +270,22 @@ public class MatchScheduler {
                     attendanceMultiplier = economyOf(club, scheduled).getFriendlyCrowd();
                     baseMinPerDay = 5; // Lower minimum for friendlies
                 }
-                // League and Cup matches use full multiplier (1.0)
+                // League and Cup matches use full multiplier (1.0); ALL-01e: an Alliance match its league's share
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.LeagueGate
+                        .crowdFactor(game.getCurrentGame(), scheduled);
                 
+                // GATE-01: the crowd's answer to the club's price (1.0 at the data price)
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.GatePrice.crowd(game.getCurrentGame(), club,
+                        scheduled, economyOf(club, scheduled));
+                // E-05: the curiosity of a night under the lamps (1.0 on any other match)
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.finances.ExhibitionGate
+                        .crowdFactorOf(game.getCurrentGame(), scheduled, false);
+                
+                // WEATHER-01: a ground the secretary chose to play on while frozen or sodden keeps some of the crowd away
+                attendanceMultiplier *= GroundCalls.crowdFactor(scheduled);
+                // POL-KICKOFF-LIGHT: an earlier friendly kick-off beats the dusk but the works are not out
+                attendanceMultiplier *= com.rndmodgames.futtoboru.engine.grounds.KickOffLight.crowdFactor(scheduled);
+
                 int maxPerDay = (int)(baseMaxPerDay * attendanceMultiplier);
                 
                 // Ensure maxPerDay is at least 1 for friendlies (even if capacity is small)
@@ -305,11 +328,26 @@ public class MatchScheduler {
                  * TODO: we can make the attendance go slightly over stadium capacity depending on the stadium type, original stadiums
                  *          were open and the limits aren set in stone (standing people)
                  */
+                // GATE-02: the season-ticket holders would have bought on these days; they come free on the day
+                // POL-DARKGATE: the stopped meeting's crowd come back to its replay on their pass-out checks, free
+                int holders = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.holdersAt(club, scheduled)
+                        + com.rndmodgames.futtoboru.engine.finances.DarkGates.checksAt(club, scheduled);
+                if (holders > 0) {
+                    randomTickets = com.rndmodgames.futtoboru.engine.finances.SeasonTickets.payingToday(randomTickets,
+                            holders, daysUntilMatch);
+                    if (daysUntilMatch == 0) {
+                        scheduled.setAttendance(Math.min(capacity, scheduled.getAttendance() + holders));
+                        randomTickets = Math.max(0, Math.min(randomTickets, capacity - scheduled.getAttendance()));
+                    }
+                }
                 scheduled.setAttendance(scheduled.getAttendance() + randomTickets);
                 
                 // Get ticket price based on match type (v1.0)
                 BigDecimal ticketPrice = ticketPrice(club, scheduled);
                 BigDecimal dayCash = new BigDecimal(randomTickets).multiply(ticketPrice);
+                // GRD-02: after the price, the share lost at the gate (gatemen, climbers) is never counted
+                dayCash = com.rndmodgames.futtoboru.engine.grounds.GateLeakage.count(club, scheduled, dayCash, Futtoboru.randomOf(game));
+                scheduled.setAdmissionCharged(ticketPrice); // GATE-01: the gate book shows the price charged
                 
                 Log.info(Log.ENGINE_SCHEDULING, "SOLD TICKETS: " + randomTickets);
                 Log.info(Log.ENGINE_SCHEDULING, "MATCH DAY CASH IS: " + Money.format(dayCash));
@@ -318,6 +356,16 @@ public class MatchScheduler {
                 BigDecimal currentRevenue = scheduled.getMatchRevenue();
                 scheduled.setMatchRevenue(currentRevenue.add(dayCash));
                 
+                // CHARITY-01: the takings of a charity cup tie go to its charity: no club books them
+                if (com.rndmodgames.futtoboru.engine.cup.CharityCups.takeGate(game.getCurrentGame(), scheduled, dayCash)) {
+                    Log.info(Log.ENGINE_SCHEDULING, "GATE TO THE CHARITY: " + Money.format(dayCash));
+                } else if (scheduled.isContinental()) {
+                    // CONT-14: a continental tie: home gate kept, neutral split and organiser levy, shares in each
+                    // club's money at the dated rate (every club alike, D31)
+                    BigDecimal kept = com.rndmodgames.futtoboru.engine.cup.ContinentalGate.book(game.getCurrentGame(),
+                            scheduled, club, awayClub, randomTickets, dayCash, currentDate.toLocalDate());
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, kept, currentDate); // GRD-01b
+                } else
                 // P2-14: who books the day's gate (home ground: the home club; neutral ground: the season's rule)
                 switch (gateRule) {
                 case ASSOCIATION:
@@ -327,12 +375,16 @@ public class MatchScheduler {
                 case SHARED: {
                     BigDecimal half = dayCash.divide(new BigDecimal(2), dayCash.scale(), java.math.RoundingMode.DOWN);
                     book(scheduled, club, randomTickets, half);
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, half, currentDate); // GRD-01b
                     book(scheduled, awayClub, 0, dayCash.subtract(half));
                     break;
                 }
-                default:
-                    book(scheduled, club, randomTickets, dayCash);
+                default: {
+                    BigDecimal kept = bookGateShares(scheduled, club, awayClub, dayCash);
+                    book(scheduled, club, randomTickets, kept);
+                    com.rndmodgames.futtoboru.engine.grounds.GroundWorks.repayFromGate(club, kept, currentDate); // GRD-01b
                     break;
+                }
                 }
 
             } else {
@@ -356,8 +408,50 @@ public class MatchScheduler {
         friendlies.answerProposals(club);
     }
     
+    /**
+     * ECO-12: the rule money off a League gate at the home ground (from 1946, finances/gate_shares.json): the
+     * league's levy goes to its pool (no club books it until ECO-13 pays the pool out) and the visitors' share is
+     * booked to the away club. Both are kept as ledger records on the match's gate entries, in each club's book
+     * money: the home club's {@code leagueLevy} and {@code visitorsShare} (negative, paid), the visitors'
+     * {@code visitorsShare} (positive, received, also in its gate takings). Every club alike (D31).
+     *
+     * @return what the home club keeps (the whole gate when no rule applies)
+     */
+    BigDecimal bookGateShares(Match match, Club home, Club away, BigDecimal gate) {
+        boolean league = match.getMatchType() != null && match.getMatchType() == Match.LEAGUE_MATCH;
+        boolean cup = match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH;
+        if (!(league || cup) || away == null) {
+            return gate;
+        }
+        com.rndmodgames.futtoboru.engine.finances.AdmissionTables.Share rule =
+                com.rndmodgames.futtoboru.engine.finances.AdmissionTables.shareOn(home, matchDay(match));
+        if (rule != null && cup) {
+            // GATE65-01: a cup tie at the home ground: the gate split between the clubs after expenses (cup columns)
+            rule = rule.hasCupRule() ? rule.forCup() : null;
+        }
+        if (rule == null) {
+            return gate;
+        }
+        com.rndmodgames.futtoboru.engine.finances.AdmissionTables.Split split =
+                com.rndmodgames.futtoboru.engine.finances.AdmissionTables.split(rule, gate);
+        MatchIncome homeEntry = findOrCreateMatchIncome(match, home);
+        homeEntry.setLeagueLevy(homeEntry.getLeagueLevy()
+                .add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, split.levy())));
+        homeEntry.setVisitorsShare(homeEntry.getVisitorsShare()
+                .subtract(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(home, split.visitors())));
+        if (split.visitors().signum() > 0) {
+            book(match, away, 0, split.visitors());
+            MatchIncome awayEntry = findOrCreateMatchIncome(match, away);
+            awayEntry.setVisitorsShare(awayEntry.getVisitorsShare()
+                    .add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(away, split.visitors())));
+        }
+        return split.kept();
+    }
+
     /** Books a share of a match's gate to a club: its gate entry, balance and period income (P2-12: once a day). */
-    private void book(Match match, Club club, int tickets, BigDecimal cash) {
+    private void book(Match match, Club club, int tickets, BigDecimal pounds) {
+        // ECO-06: the match keeps engine pounds; the club books its share in its own money
+        BigDecimal cash = com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pounds);
         recordMatchIncome(match, club, tickets, cash);
         club.setClubBalance(club.getClubBalance().add(cash));
         club.setSeasonIncome(club.getSeasonIncome().add(cash));

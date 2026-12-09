@@ -1,0 +1,20 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,distillery,queens-island,1,1,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1,,barn,cliftonville,1,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1,,belfast-celtic,ards,3,1,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1,,crusaders-fc,larne,3,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1,,linfield,glenavon,0,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1,,newry-town,linfield-rangers,1,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1,,portadown,glentoran,0,1,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1r,,queens-island,distillery,1,4,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1r,,glenavon,linfield,0,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1r2,,linfield,glenavon,2,2,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+R1r3,,glenavon,linfield,2,1,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+QF,,crusaders-fc,belfast-celtic,2,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup; Glenavon drew a bye
+QF,,distillery,barn,0,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+QF,,glentoran,newry-town,5,3,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+QFr,,barn,distillery,1,1,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+QFr2,,distillery,barn,1,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+SF,,distillery,glenavon,2,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+SF,,glentoran,crusaders-fc,2,0,,,https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup
+F,1925-03-21,distillery,glentoran,2,1,20000,"Solitude, Belfast","https://en.wikipedia.org/wiki/1924%E2%80%9325_Irish_Cup; page: McKenzie and Burnison (penalty) for Distillery, Burns for Glentoran, referee J.B. Stark"

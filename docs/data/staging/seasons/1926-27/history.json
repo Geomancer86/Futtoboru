@@ -1,0 +1,234 @@
+[
+  {
+    "id": "history-league-table-1926-27-first",
+    "kind": "other",
+    "date": "1927",
+    "clubs": [
+      "newcastle-united",
+      "huddersfield-town",
+      "sunderland",
+      "bolton-wanderers",
+      "burnley",
+      "west-ham-united",
+      "leicester-fosse",
+      "sheffield-united",
+      "liverpool",
+      "aston-villa",
+      "royal-arsenal",
+      "derby-county",
+      "tottenham-hotspur",
+      "cardiff-city",
+      "newton-heath",
+      "sheffield-wednesday",
+      "small-heath",
+      "blackburn-rovers",
+      "bury",
+      "everton",
+      "leeds-united",
+      "west-bromwich-albion"
+    ],
+    "summary": "Final 1926-27 First Division table (position, club, points): 1 newcastle-united 56; 2 huddersfield-town 51; 3 sunderland 49; 4 bolton-wanderers 48; 5 burnley 47; 6 west-ham-united 46; 7 leicester-fosse 46; 8 sheffield-united 44; 9 liverpool 43; 10 aston-villa 43; 11 royal-arsenal 43; 12 derby-county 41; 13 tottenham-hotspur 41; 14 cardiff-city 41; 15 newton-heath 40; 16 sheffield-wednesday 39; 17 small-heath 38; 18 blackburn-rovers 38; 19 bury 36; 20 everton 34; 21 leeds-united 30; 22 west-bromwich-albion 30.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1926-27_first.csv. The printed grid cell ARS v WHU 8-2 gives Arsenal 18-8-16 83:86 and West Ham United 19-7-16 86:76 against the printed table rows 17-9-16 77:86 and 19-8-15 86:70 (docs/data/table_exceptions.json); the dailyafc.com page prints the 16 October 1926 match as 2-2 (not dated here: it disagrees with the grid score)."
+  },
+  {
+    "id": "history-league-table-1926-27-second",
+    "kind": "other",
+    "date": "1927",
+    "clubs": [
+      "middlesbrough",
+      "portsmouth",
+      "ardwick",
+      "chelsea",
+      "nottingham-forest",
+      "preston-north-end",
+      "hull-city",
+      "burslem-port-vale",
+      "blackpool",
+      "oldham-athletic",
+      "barnsley",
+      "swansea-town",
+      "southampton",
+      "reading",
+      "wolverhampton-wanderers",
+      "notts-county",
+      "grimsby-town",
+      "fulham",
+      "south-shields",
+      "clapton-orient",
+      "darlington",
+      "bradford-city"
+    ],
+    "summary": "Final 1926-27 Second Division table (position, club, points): 1 middlesbrough 62; 2 portsmouth 54; 3 ardwick 54; 4 chelsea 52; 5 nottingham-forest 50; 6 preston-north-end 49; 7 hull-city 47; 8 burslem-port-vale 45; 9 blackpool 44; 10 oldham-athletic 44; 11 barnsley 43; 12 swansea-town 43; 13 southampton 42; 14 reading 40; 15 wolverhampton-wanderers 35; 16 notts-county 35; 17 grimsby-town 34; 18 fulham 34; 19 south-shields 33; 20 clapton-orient 31; 21 darlington 30; 22 bradford-city 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1926-27_second.csv. The printed grid cell SSH v NOT 1-0 gives South Shields 12-10-20 71:95 and Nottingham Forest 18-13-11 79:55 against the printed table rows 11-11-20 71:96 and 18-14-10 80:55 (docs/data/table_exceptions.json), kept as printed."
+  },
+  {
+    "id": "history-league-table-1926-27-third-north",
+    "kind": "other",
+    "date": "1927",
+    "clubs": [
+      "stoke",
+      "rochdale",
+      "bradford-park-avenue",
+      "halifax-town",
+      "nelson",
+      "stockport-county",
+      "chesterfield-fc",
+      "doncaster-rovers",
+      "tranmere-rovers",
+      "new-brighton",
+      "lincoln-city",
+      "southport-central",
+      "wrexham",
+      "walsall",
+      "crewe-alexandra",
+      "ashington",
+      "hartlepools-united",
+      "wigan-borough",
+      "rotherham-united",
+      "durham-city",
+      "accrington-stanley",
+      "barrow"
+    ],
+    "summary": "Final 1926-27 Third Division North table (position, club, points): 1 stoke 63; 2 rochdale 58; 3 bradford-park-avenue 55; 4 halifax-town 53; 5 nelson 51; 6 stockport-county 49; 7 chesterfield-fc 47; 8 doncaster-rovers 47; 9 tranmere-rovers 46; 10 new-brighton 46; 11 lincoln-city 42; 12 southport-central 39; 13 wrexham 38; 14 walsall 38; 15 crewe-alexandra 37; 16 ashington 36; 17 hartlepools-united 34; 18 wigan-borough 32; 19 rotherham-united 32; 20 durham-city 30; 21 accrington-stanley 27; 22 barrow 22.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1926-27_third_north.csv. The printed grid cell CHF v NWB 3-4 gives Chesterfield 20-5-17 92:71 and New Brighton 19-10-13 82:67 against the printed table rows 21-5-16 92:68 and 18-10-14 79:67 (docs/data/table_exceptions.json), kept as printed. Stockport County: 22-7-13 as printed with `adjust_points` -2 (49 points)."
+  },
+  {
+    "id": "history-league-table-1926-27-third-south",
+    "kind": "other",
+    "date": "1927",
+    "clubs": [
+      "bristol-city",
+      "plymouth-argyle",
+      "millwall-athletic",
+      "brighton-and-hove-albion",
+      "swindon-town",
+      "crystal-palace",
+      "afc-bournemouth",
+      "luton-town",
+      "newport-county",
+      "bristol-rovers",
+      "brentford",
+      "exeter-city",
+      "charlton-athletic",
+      "queens-park-rangers",
+      "coventry-city",
+      "norwich-city",
+      "merthyr-town",
+      "northampton-town",
+      "southend-united",
+      "new-brompton",
+      "watford",
+      "aberdare-athletic"
+    ],
+    "summary": "Final 1926-27 Third Division South table (position, club, points): 1 bristol-city 62; 2 plymouth-argyle 60; 3 millwall-athletic 56; 4 brighton-and-hove-albion 53; 5 swindon-town 51; 6 crystal-palace 45; 7 afc-bournemouth 44; 8 luton-town 44; 9 newport-county 44; 10 bristol-rovers 41; 11 brentford 40; 12 exeter-city 40; 13 charlton-athletic 40; 14 queens-park-rangers 39; 15 coventry-city 37; 16 norwich-city 35; 17 merthyr-town 35; 18 northampton-town 35; 19 southend-united 34; 20 new-brompton 32; 21 watford 32; 22 aberdare-athletic 25.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1926-27_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1926-27",
+    "kind": "other",
+    "date": "1927-04-23",
+    "clubs": [
+      "cardiff-city",
+      "royal-arsenal"
+    ],
+    "summary": "1926-27 FA Cup final: Cardiff City 1-0 Arsenal, Wembley Stadium, London, Sat 23 April 1927, attendance 91,206 as printed; Ferguson 74'; referee W. F. Bunnell. Semi-finals Sat 26 March 1927: Cardiff City 3-0 Reading at Molineux, Wolverhampton; Arsenal 2-1 Southampton at Stamford Bridge, London. Cardiff City, a Welsh club, took the Cup out of England for the only time (page: the only time the trophy was won by a team based outside England).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_FA_Cup",
+      "https://en.wikipedia.org/wiki/1927_FA_Cup_final"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1926-27.csv (Reading beat Manchester United in a second replay on 17 January 1927; Hull City beat Everton in a second replay on 7 February 1927). Line-ups, the goalkeeper incident and the first radio broadcast of a final are in the era event `fa-1927-cup-final-cardiff-city-arsenal`."
+  },
+  {
+    "id": "history-promotion-relegation-1927",
+    "kind": "other",
+    "date": "1927",
+    "clubs": [
+      "leeds-united",
+      "west-bromwich-albion",
+      "middlesbrough",
+      "portsmouth",
+      "darlington",
+      "bradford-city",
+      "stoke",
+      "walsall",
+      "accrington-stanley",
+      "barrow",
+      "bristol-city",
+      "watford",
+      "aberdare-athletic"
+    ],
+    "summary": "End of 1926-27 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Leeds United, West Bromwich Albion); Second Division champions Middlesbrough and second Portsmouth promoted, 21st and 22nd Darlington and Bradford City relegated to the Third Division North; Third Division North champions Stoke promoted, Walsall (14th) marked as transferred to the Third Division South, bottom two (Accrington Stanley, Barrow) re-elected; Third Division South champions Bristol City promoted, Watford (21st) re-elected and Aberdare Athletic (22nd) failed re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1927-third-north",
+    "kind": "re-election",
+    "date": "1927",
+    "clubs": [
+      "accrington-stanley",
+      "barrow"
+    ],
+    "summary": "1927 re-election, Third Division North, bottom two of 1926-27 (City Ground list): Accrington Stanley (21st, third election) and Barrow (22nd, third election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-agm-1927-third-south",
+    "kind": "re-election",
+    "date": "1927",
+    "clubs": [
+      "watford",
+      "aberdare-athletic",
+      "torquay-united"
+    ],
+    "summary": "1927 re-election, Third Division South, bottom two of 1926-27 (City Ground list): Watford (21st, first election) Pass; Aberdare Athletic (22nd, second election) Fail, replaced by Torquay United. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day."
+  },
+  {
+    "id": "history-adjustment-stockport-county-1926-27",
+    "kind": "adjustment",
+    "date": "1927",
+    "clubs": [
+      "stockport-county"
+    ],
+    "edition": "football-league-third-north-1926-27",
+    "points": -2,
+    "summary": "Stockport County had two League points deducted for fielding a player without FA permission (match date 26 March 1927 as printed on the Wikipedia League page); they ended sixth in the Third Division North on 49 points (51 won on the field: 22 wins, 7 draws).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1926%E2%80%9327_Football_League"
+    ],
+    "notes": "Reference only. The page prints `adjust_points_STP=-2` and a note naming the match date; the date of the deduction itself is not printed (year only). The 42 results give 51 points; this record reproduces the printed 49."
+  }
+]

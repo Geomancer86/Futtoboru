@@ -1,0 +1,28 @@
+{
+  "id": "free_kick_for",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-05, B-13 (MATCH_AI_HYBRID 5): the best free kicker within 25 m takes it. A direct kick in range (1903+) is a shot; an indirect kick near goal (every free kick in 1888-89) is lifted to the far man in the packed goalmouth when he is free, else the near man; from the own third it is cleared; elsewhere passed to the open mate. Near goal the best header and jumper go into the goalmouth; elsewhere the shape holds.",
+  "when": {"restart": "FREE_KICK", "side": "for"},
+  "taker": {"rating": "freeKicks", "pool": ["BACK", "HALF", "FORWARD"], "nearM": 25},
+  "positions": {"goalmouth-near": [6.0, 2.0], "goalmouth-far": [7.0, -2.5]},
+  "assign": {"goalmouth-near": "best:heading", "goalmouth-far": "best:jumping"},
+  "taker_tree": {"sel": [
+    {"seq": [{"cond": "goalDirect"}, {"act": "kick:shot"}]},
+    {"seq": [
+      {"cond": "zone:near"},
+      {"act": "goToBall"},
+      {"wait": {"until": "restartReady", "maxS": 6.0}},
+      {"sel": [
+        {"seq": [{"cond": "mateFree:goalmouth-far"}, {"act": "crossTo:goalmouth-far"}]},
+        {"act": "crossTo:goalmouth-near"}
+      ]}
+    ]},
+    {"seq": [{"cond": "zone:own"}, {"act": "kick:clear"}]},
+    {"act": "kick:pass"}
+  ]},
+  "others_tree": {"sel": [
+    {"seq": [{"cond": "zone:near"}, {"act": "holdPosition"}]},
+    {"act": "holdShape"}
+  ]}
+}

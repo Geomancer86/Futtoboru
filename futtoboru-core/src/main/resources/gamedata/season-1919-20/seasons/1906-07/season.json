@@ -1,0 +1,169 @@
+{
+  "id": "1906-07",
+  "name": "1906-07 Season",
+  "description": "The 1906-07 season, history for a career that starts in 1919-20 (PACK-92): its editions and real results are reference only (D17).",
+  "start": "1906-04-01T04:00:00",
+  "sources": [
+    "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+    "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+  ],
+  "countries": [
+    "england"
+  ],
+  "editions": [
+    {
+      "id": "football-league-1906-07",
+      "competition": "football-league",
+      "name": "1906-07 Football League First Division",
+      "participants": [
+        "newcastle-united",
+        "bristol-city",
+        "everton",
+        "sheffield-united",
+        "aston-villa",
+        "bolton-wanderers",
+        "royal-arsenal",
+        "newton-heath",
+        "small-heath",
+        "sunderland",
+        "middlesbrough",
+        "blackburn-rovers",
+        "sheffield-wednesday",
+        "preston-north-end",
+        "liverpool",
+        "bury",
+        "ardwick",
+        "notts-county",
+        "derby-county",
+        "stoke"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (positions as printed; P W D L GF GA Pts in docs/data/league_table_1906-07_first.csv, checked against the 380 results). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`, The Wednesday `sheffield-wednesday`, Woolwich Arsenal `royal-arsenal`. Who sat in the division and how: history.json."
+    },
+    {
+      "id": "football-league-second-1906-07",
+      "competition": "football-league-second",
+      "name": "1906-07 Football League Second Division",
+      "participants": [
+        "nottingham-forest",
+        "chelsea",
+        "leicester-fosse",
+        "west-bromwich-albion",
+        "bradford-city",
+        "wolverhampton-wanderers",
+        "burnley",
+        "barnsley",
+        "hull-city",
+        "leeds-city",
+        "grimsby-town",
+        "stockport-county",
+        "blackpool",
+        "gainsborough-trinity",
+        "glossop-north-end",
+        "burslem-port-vale",
+        "clapton-orient",
+        "chesterfield-town",
+        "lincoln-city",
+        "burton-united"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_Football_League",
+        "https://thecityground.com/re_election.php"
+      ],
+      "notes": "20 members from the final table on the Wikipedia League page (docs/data/league_table_1906-07_second.csv, checked against the 380 results). Glossop is `glossop-north-end`, Chesterfield Town `chesterfield-town`, Woolwich Arsenal `royal-arsenal`. Entry and re-election: history.json (AGM entries)."
+    },
+    {
+      "id": "fa-cup-1906-07",
+      "competition": "fa-cup",
+      "name": "1906-07 FA Cup",
+      "participants": [
+        "bristol-city",
+        "leeds-city",
+        "burnley",
+        "aston-villa",
+        "liverpool",
+        "small-heath",
+        "southampton",
+        "watford",
+        "notts-county",
+        "preston-north-end",
+        "nottingham-forest",
+        "barnsley",
+        "blackburn-rovers",
+        "ardwick",
+        "sheffield-wednesday",
+        "wolverhampton-wanderers",
+        "bolton-wanderers",
+        "brighton-and-hove-albion",
+        "grimsby-town",
+        "royal-arsenal",
+        "crewe-alexandra",
+        "accrington-stanley",
+        "middlesbrough",
+        "northampton-town",
+        "west-bromwich-albion",
+        "stoke",
+        "sunderland",
+        "leicester-fosse",
+        "derby-county",
+        "chesterfield-town",
+        "lincoln-city",
+        "chelsea",
+        "burslem-port-vale",
+        "irthlingborough-town",
+        "gainsborough-trinity",
+        "luton-town",
+        "everton",
+        "sheffield-united",
+        "newcastle-united",
+        "crystal-palace",
+        "tottenham-hotspur",
+        "hull-city",
+        "oxford-city",
+        "bury",
+        "fulham",
+        "stockport-county",
+        "brentford",
+        "glossop-north-end",
+        "bristol-rovers",
+        "queens-park-rangers",
+        "portsmouth",
+        "newton-heath",
+        "west-ham-united",
+        "blackpool",
+        "burton-united",
+        "new-brompton",
+        "norwich-city",
+        "hastings-and-st-leonards",
+        "bradford-city",
+        "reading",
+        "millwall-athletic",
+        "plymouth-argyle",
+        "oldham-athletic",
+        "kidderminster-harriers"
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+      ],
+      "format": {
+        "qualifyingRounds": 6,
+        "properClubs": 64,
+        "exempt": {
+          "rule": "previous-run",
+          "round": "R1",
+          "plusLeague": true,
+          "count": 52,
+          "confidence": "medium",
+          "notes": "Round 1 proper, 64 clubs: 36 League clubs, 12 qualifiers from the fifth qualifying round and 16 byes (15 Southern League First Division clubs and Oxford City, Amateur Cup holders). Exempt count 52 = 36 + 16 (derived from the printed groups); the exemption round is a placeholder (D30)."
+        },
+        "sources": [
+          "https://en.wikipedia.org/wiki/1906%E2%80%9307_FA_Cup"
+        ],
+        "notes": "1906-07: preliminary round Sat 1906-09-22, qualifying rounds 6 Oct, 20 Oct, 3 Nov, 24 Nov and 8 Dec (five; the fifth qualifying round was reintroduced this season and cut the non-League challengers in the main draw from 24 to 12), 304 entrants (six withdrew without playing). Round 1 proper Sat 1907-01-12: 36 League clubs of 40 (Burton United, Burslem Port Vale and Glossop entered at the fifth qualifying round; Clapton Orient entered the preliminary round and withdrew), the 12 qualifiers and 16 byes (15 Southern League First Division clubs plus Oxford City, Amateur Cup holders, whose bye was new this season). Replays 14, 16, 17 and 21 January; R2 02-02 (replays 6, 7, 11 Feb), R3 02-23 (replay 02-27), R4 03-09 (replay 03-13), SF 03-23, F 04-20."
+      },
+      "notes": "Participants are the 64 clubs of round 1 proper, as printed on the Wikipedia page (tie order of docs/data/facup_1906-07.csv). Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, Birmingham `small-heath`. The real entry is reference (D17)."
+    }
+  ]
+}

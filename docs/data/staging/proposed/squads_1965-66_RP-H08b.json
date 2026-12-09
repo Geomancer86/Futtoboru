@@ -1,0 +1,946 @@
+{
+  "batch": "RP-H08b",
+  "season": "1965-66",
+  "clubs": [
+    {
+      "club": "celtic",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Jim Craig",
+          "id": "jim-craig-celtic-u",
+          "club": "celtic",
+          "evidence": "named in the celtic line-up on londonhearts.com full match pages in: 1966-01-29, 1966-03-09; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia 1966_Scottish_Cup_final)",
+          "born": "1943-04-30",
+          "bornSource": "https://en.wikipedia.org/wiki/Jim_Craig_(Scottish_footballer) (infobox and lead agree; Celtic, 1965-66 league title in honours)",
+          "position": "right back",
+          "positionSource": "1966 Scottish Cup final replay line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": [
+            "jim-craig-1943"
+          ]
+        },
+        {
+          "printed": "Bertie Auld",
+          "id": "bertie-auld-celtic-u",
+          "club": "celtic",
+          "evidence": "named in the celtic line-up on londonhearts.com full match pages in: 1966-03-05; also in the Celtic XI of the 1966 Scottish Cup final replay (Wikipedia)",
+          "born": "1938-03-23",
+          "bornSource": "https://en.wikipedia.org/wiki/Bertie_Auld (infobox and lead agree; Celtic 1965-1971)",
+          "position": "inside left",
+          "positionSource": "1966 Scottish Cup final replay line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": [
+            "bertie-auld-1938"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "rangers",
+      "count": 7,
+      "players": [
+        {
+          "printed": "Dave Provan",
+          "id": "dave-provan-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13, 1966-03-12; Rangers XI of the 1965 League Cup final and the 1966 Scottish Cup final (Wikipedia); therangersarchives.co.uk season summary 1965-66 names Davie Provan (33 league apps)",
+          "born": "1941-03-11",
+          "bornSource": "https://en.wikipedia.org/wiki/David_Provan_(footballer,_born_1941) (infobox and lead agree; Rangers 1958-1970)",
+          "position": "left back",
+          "positionSource": "1966 Scottish Cup final line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Wilson Wood",
+          "id": "wilson-wood-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14; Rangers XI of the 1965 League Cup final (Wikipedia)",
+          "born": "1943-01-25",
+          "bornSource": "https://en.wikipedia.org/wiki/Wilson_Wood_(footballer) (infobox; Rangers 1963-1966)",
+          "position": "right half",
+          "positionSource": "1965 League Cup final line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": [
+            "wilson-wood-1943"
+          ]
+        },
+        {
+          "printed": "Alex Willoughby",
+          "id": "alex-willoughby-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13, 1966-03-12; Rangers XI of the 1965 League Cup final (Wikipedia); his article season table: 34 apps, 12 goals in 1965-66",
+          "born": "1944-09-17",
+          "bornSource": "https://en.wikipedia.org/wiki/Alex_Willoughby (infobox; Rangers 1963-1969)",
+          "position": "inside forward",
+          "positionSource": "1965 League Cup final line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": [
+            "alex-willoughby-1944"
+          ]
+        },
+        {
+          "printed": "Bobby Watson",
+          "id": "bobby-watson-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28, 1965-11-13; Rangers XI of the 1966 Scottish Cup final and replay (Wikipedia)",
+          "born": "1946-05-15",
+          "bornSource": "https://en.wikipedia.org/wiki/Bobby_Watson_(footballer) (Scottish defender, Rangers 1964-1969, born Airdrie)",
+          "position": "left half",
+          "positionSource": "1966 Scottish Cup final line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": [
+            "bobby-watson-1946"
+          ]
+        },
+        {
+          "printed": "Davie Wilson",
+          "id": "davie-wilson-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-28; Rangers XI of the 1965 League Cup final and the 1966 Scottish Cup final (Wikipedia)",
+          "born": null,
+          "bornSource": null,
+          "position": "left wing",
+          "positionSource": "1966 Scottish Cup final line-up, Wikipedia",
+          "overlapPack": [],
+          "overlapStaging": [
+            "davie-wilson-1939"
+          ],
+          "birth_dates_seen": [
+            "1937-01-10 (own article Davie_Wilson, infobox/lead/categories; the infobox adds that most sources give 1939, so not used)"
+          ]
+        },
+        {
+          "printed": "Thorolf Beck",
+          "id": "thorolf-beck-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "David Craig Watson",
+          "id": "david-craig-watson-rangers-u",
+          "club": "rangers",
+          "evidence": "named in the rangers line-up on londonhearts.com full match pages in: 1965-08-14 (printed 'David Craig Watson')",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ]
+    },
+    {
+      "club": "heart-of-midlothian",
+      "count": 6,
+      "players": [
+        {
+          "printed": "Roald Jensen",
+          "id": "roald-jensen-heart-u",
+          "club": "heart-of-midlothian",
+          "evidence": "named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-08-28, 1965-10-09; his article career table lists 1965-66 with 9 apps, 0 goals",
+          "born": "1943-01-11",
+          "bornSource": "https://en.wikipedia.org/wiki/Roald_Jensen (infobox; Hearts 1965-1971)",
+          "position": "winger",
+          "positionSource": "his article infobox",
+          "overlapPack": [],
+          "overlapStaging": [
+            "roald-jensen-1943"
+          ]
+        },
+        {
+          "printed": "Roy Barry",
+          "id": "roy-barry-heart-u",
+          "club": "heart-of-midlothian",
+          "evidence": "named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-08-28, 1965-09-18, 1965-10-09, 1966-03-05, 1966-03-09, 1966-03-12",
+          "born": "1942-09-19",
+          "bornSource": "https://en.wikipedia.org/wiki/Roy_Barry (infobox and lead agree; Hearts 1961-1966)",
+          "position": "defender",
+          "positionSource": "his article infobox",
+          "overlapPack": [],
+          "overlapStaging": [
+            "roy-barry-1942"
+          ]
+        },
+        {
+          "printed": "Alan Gordon",
+          "id": "alan-gordon-heart-u",
+          "club": "heart-of-midlothian",
+          "evidence": "named in the hearts line-up on londonhearts.com full match pages in: 1965-08-14, 1965-09-18, 1965-10-09",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "alan-gordon-1944"
+          ]
+        },
+        {
+          "printed": "Don Kerrigan",
+          "id": "don-kerrigan-heart-u",
+          "club": "heart-of-midlothian",
+          "evidence": "named in the hearts line-up on londonhearts.com full match pages in: 1965-11-13, 1966-01-01, 1966-01-29, 1966-02-21, 1966-03-05, 1966-03-12",
+          "born": "1941-05-07",
+          "bornSource": "https://en.wikipedia.org/wiki/Don_Kerrigan (infobox; Hearts 1965-1967)",
+          "position": "right winger",
+          "positionSource": "his article infobox",
+          "overlapPack": [],
+          "overlapStaging": [
+            "don-kerrigan-1941"
+          ]
+        },
+        {
+          "printed": "Eddie O'Donnell",
+          "id": "eddie-o-donnell-heart-u",
+          "club": "heart-of-midlothian",
+          "evidence": "named in the hearts line-up on londonhearts.com full match pages in: 1965-11-13",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Frank Sharp",
+          "id": "frank-sharp-heart-u",
+          "club": "heart-of-midlothian",
+          "evidence": "named in the hearts line-up on londonhearts.com full match pages in: 1965-12-25",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "frank-sharp-1899"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "hibernian",
+      "count": 7,
+      "players": [
+        {
+          "printed": "Thomson Allan",
+          "id": "thomson-allan-hibernian-u",
+          "club": "hibernian",
+          "evidence": "named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21",
+          "born": "1946-10-05",
+          "bornSource": "https://en.wikipedia.org/wiki/Thomson_Allan (infobox and lead agree; Hibernian 1963-1971)",
+          "position": "goalkeeper",
+          "positionSource": "his article infobox",
+          "overlapPack": [],
+          "overlapStaging": [
+            "thomson-allan-1946"
+          ]
+        },
+        {
+          "printed": "Bobby Duncan",
+          "id": "bobby-duncan-hibernian-u",
+          "club": "hibernian",
+          "evidence": "named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "bobby-duncan-u"
+          ]
+        },
+        {
+          "printed": "Colin Grant",
+          "id": "colin-grant-hibernian-u",
+          "club": "hibernian",
+          "evidence": "named in the hibernian line-up on londonhearts.com full match pages in: 1966-02-21; also a scorer on the Wikipedia 1965-66 Hibernian season page (match table, 'Grant')",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Alan Cousin",
+          "id": "alan-cousin-hibernian-u",
+          "club": "hibernian",
+          "evidence": "named in the hibernian line-up on londonhearts.com full match pages in: 1966-01-01, 1966-02-21; also a scorer on the Wikipedia 1965-66 Hibernian season page",
+          "born": "1938-03-07",
+          "bornSource": "https://en.wikipedia.org/wiki/Alan_Cousin (infobox and lead agree; Hibernian 1965-1969)",
+          "position": "striker",
+          "positionSource": "his article infobox",
+          "overlapPack": [],
+          "overlapStaging": [
+            "alan-cousin-1938"
+          ]
+        },
+        {
+          "printed": "David Hogg",
+          "id": "david-hogg-hibernian-u",
+          "club": "hibernian",
+          "evidence": "named in the hibernian line-up on londonhearts.com full match pages in: 1966-01-01 (printed 'David Hogg'); also a scorer ('Hogg') on the Wikipedia 1965-66 Hibernian season page",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Jimmy Stevenson",
+          "id": "jimmy-stevenson-hibernian-u",
+          "club": "hibernian",
+          "evidence": "scorer ('Stevenson J. / Jimmy Stevenson', linked) in the match table of the Wikipedia 1965-66 Hibernian season page; his own article not identified (James Stevenson is a disambiguation page), so no birth",
+          "born": null,
+          "bornSource": null,
+          "position": null,
+          "positionSource": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "jimmy-stevenson-1865",
+            "jimmy-stevenson-south-shields-1865",
+            "jimmy-stevenson-stockport-county-1865"
+          ]
+        },
+        {
+          "printed": "Colin Stein",
+          "id": "colin-stein-hibernian-u",
+          "club": "hibernian",
+          "evidence": "scorer (linked) in the match table of the Wikipedia 1965-66 Hibernian season page",
+          "born": "1947-05-10",
+          "bornSource": "https://en.wikipedia.org/wiki/Colin_Stein (infobox and lead agree; Hibernian 1965-1968)",
+          "position": "forward",
+          "positionSource": "his article infobox",
+          "overlapPack": [],
+          "overlapStaging": [
+            "colin-stein-1947"
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": "Celtic, Rangers, Hearts, Hibernian: men not yet in the 1965-66 pack, from londonhearts.com full match pages (Hearts meetings), Wikipedia final line-up pages and the Hibernian season page's scorer column. Births only from each man's own article (club and era match); none where the article was not fetched or conflicts. Positions only where a source printed them.",
+  "overlaps": [
+    {
+      "club": "celtic",
+      "printed": "Ronnie Simpson",
+      "pack_ids_same_club": [
+        "ronnie-simpson-1930"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1965-10-09, 1966-01-29, 1966-03-05, 1966-03-09"
+    },
+    {
+      "club": "celtic",
+      "printed": "Ian Young",
+      "pack_ids_same_club": [
+        "ian-young-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1965-10-09"
+    },
+    {
+      "club": "celtic",
+      "printed": "Tommy Gemmell",
+      "pack_ids_same_club": [
+        "tommy-gemmell-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: all four Hearts meetings"
+    },
+    {
+      "club": "celtic",
+      "printed": "Bobby Murdoch",
+      "pack_ids_same_club": [
+        "bobby-murdoch-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: all four"
+    },
+    {
+      "club": "celtic",
+      "printed": "Billy McNeill",
+      "pack_ids_same_club": [
+        "billy-mcneill-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1965-10-09, 1966-03-05, 1966-03-09"
+    },
+    {
+      "club": "celtic",
+      "printed": "John Clark",
+      "pack_ids_same_club": [
+        "john-clark-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: all four"
+    },
+    {
+      "club": "celtic",
+      "printed": "Jimmy Johnstone",
+      "pack_ids_same_club": [
+        "jimmy-johnstone-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: all four"
+    },
+    {
+      "club": "celtic",
+      "printed": "Charlie Gallagher",
+      "pack_ids_same_club": [
+        "charlie-gallagher-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1965-10-09, 1966-01-29, 1966-03-09"
+    },
+    {
+      "club": "celtic",
+      "printed": "Joe McBride",
+      "pack_ids_same_club": [
+        "joe-mcbride-1938"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: all four"
+    },
+    {
+      "club": "celtic",
+      "printed": "Bobby Lennox",
+      "pack_ids_same_club": [
+        "bobby-lennox-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1965-10-09"
+    },
+    {
+      "club": "celtic",
+      "printed": "John Hughes",
+      "pack_ids_same_club": [
+        "john-hughes-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: all four"
+    },
+    {
+      "club": "celtic",
+      "printed": "John Cushley",
+      "pack_ids_same_club": [
+        "john-cushley-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1966-01-29, 1966-03-05"
+    },
+    {
+      "club": "celtic",
+      "printed": "Steve Chalmers",
+      "pack_ids_same_club": [
+        "stevie-chalmers-1935"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the celtic line-up on londonhearts: 1966-01-29, 1966-03-05, 1966-03-09 (printed Stevie/Steve Chalmers)"
+    },
+    {
+      "club": "rangers",
+      "printed": "Norrie Martin",
+      "pack_ids_same_club": [
+        "norrie-martin-1939"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Kaj Johansen",
+      "pack_ids_same_club": [
+        "kai-johansen-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Eric Caldow",
+      "pack_ids_same_club": [
+        "eric-caldow-1934"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "John Greig",
+      "pack_ids_same_club": [
+        "john-greig-1942"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Ron McKinnon",
+      "pack_ids_same_club": [
+        "ronnie-mckinnon-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Billy Ritchie",
+      "pack_ids_same_club": [
+        "billy-ritchie-1936"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Willie Henderson",
+      "pack_ids_same_club": [
+        "willie-henderson-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Jim Forrest",
+      "pack_ids_same_club": [
+        "jim-forrest-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Willie Johnston",
+      "pack_ids_same_club": [
+        "willie-johnston-1946"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "George McLean",
+      "pack_ids_same_club": [
+        "george-mclean-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Willie Mathieson",
+      "pack_ids_same_club": [
+        "willie-mathieson-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "rangers",
+      "printed": "Jimmy Millar (printed Jimmy Miller on londonhearts 1965-08-14, 1966-03-12)",
+      "pack_ids_same_club": [
+        "jimmy-millar-1934"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the rangers line-up on londonhearts.com 1965-66 and/or the Wikipedia 1965 League Cup / 1966 Scottish Cup final line-ups; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Jim Cruickshank",
+      "pack_ids_same_club": [
+        "jim-cruickshank-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Danny Ferguson",
+      "pack_ids_same_club": [
+        "danny-ferguson-1939"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Chris Shevlane",
+      "pack_ids_same_club": [
+        "chris-shevlane-1942"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Willie Polland",
+      "pack_ids_same_club": [
+        "willie-polland-1934"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Alan Anderson",
+      "pack_ids_same_club": [
+        "alan-anderson-1939"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "John Cumming",
+      "pack_ids_same_club": [
+        "john-cumming-1930"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Willie Wallace",
+      "pack_ids_same_club": [
+        "willie-wallace-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Tommy Traynor",
+      "pack_ids_same_club": [
+        "tommy-traynor-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Billy Higgins",
+      "pack_ids_same_club": [
+        "billy-higgins-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "George Miller",
+      "pack_ids_same_club": [
+        "george-miller-1939"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Johnny Hamilton",
+      "pack_ids_same_club": [
+        "johnny-hamilton-1935"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Donald Ford",
+      "pack_ids_same_club": [
+        "donald-ford-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Davie Holt (pack: David Holt)",
+      "pack_ids_same_club": [
+        "david-holt-1936"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hearts line-up on londonhearts.com 1965-66; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Willie Wilson",
+      "pack_ids_same_club": [
+        "willie-wilson-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Billy Simpson",
+      "pack_ids_same_club": [
+        "billy-simpson-1945"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Joe Davis",
+      "pack_ids_same_club": [
+        "joe-davis-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Pat Stanton",
+      "pack_ids_same_club": [
+        "pat-stanton-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "John McNamee",
+      "pack_ids_same_club": [
+        "john-mcnamee-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "John Baxter",
+      "pack_ids_same_club": [
+        "john-baxter-1936"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Peter Cormack",
+      "pack_ids_same_club": [
+        "peter-cormack-1946"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Pat Quinn",
+      "pack_ids_same_club": [
+        "pat-quinn-1936"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Jim Scott",
+      "pack_ids_same_club": [
+        "jim-scott-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Jimmy O'Rourke",
+      "pack_ids_same_club": [
+        "jimmy-orourke-1946"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Eric Stevenson",
+      "pack_ids_same_club": [
+        "eric-stevenson-1942"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Neil Martin",
+      "pack_ids_same_club": [
+        "neil-martin-1940"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the hibernian line-up on londonhearts.com and/or as a Wikipedia 1965-66 season page scorer; already in pack, not re-added"
+    },
+    {
+      "club": "celtic",
+      "printed": "Jim Craig",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "jim-craig-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "celtic",
+      "printed": "Bertie Auld",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "bertie-auld-1938"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "rangers",
+      "printed": "Wilson Wood",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "wilson-wood-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "rangers",
+      "printed": "Alex Willoughby",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "alex-willoughby-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "rangers",
+      "printed": "Bobby Watson",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "bobby-watson-1946"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "rangers",
+      "printed": "Davie Wilson",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "davie-wilson-1939"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Roald Jensen",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "roald-jensen-1943"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Roy Barry",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "roy-barry-1942"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Alan Gordon",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "alan-gordon-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Don Kerrigan",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "don-kerrigan-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "heart-of-midlothian",
+      "printed": "Frank Sharp",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "frank-sharp-1899"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Thomson Allan",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "thomson-allan-1946"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Bobby Duncan",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "bobby-duncan-u"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Alan Cousin",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "alan-cousin-1938"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Jimmy Stevenson",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "jimmy-stevenson-1865",
+        "jimmy-stevenson-south-shields-1865",
+        "jimmy-stevenson-stockport-county-1865"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    },
+    {
+      "club": "hibernian",
+      "printed": "Colin Stein",
+      "pack_ids_same_club": [],
+      "staging_ids": [
+        "colin-stein-1947"
+      ],
+      "link": "none (name only)",
+      "evidence": "same-name staging record(s); not linked"
+    }
+  ]
+}

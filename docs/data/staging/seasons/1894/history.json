@@ -1,0 +1,42 @@
+[
+  {
+    "id": "history-1894-new-members-and-english-high-school",
+    "kind": "other",
+    "date": "1894",
+    "clubs": [
+      "rosario-athletic-club",
+      "retiro-athletic-club",
+      "lobos-athletic-club",
+      "st-andrews-athletic-ar",
+      "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"
+    ],
+    "summary": "en Wikipedia: Rosario Athletic and Retiro Athletic make their tournament debut; St. Andrew's, the first Argentine champion, returns; Lobos registers to the Association; the English High School club dissolved and did not take part, its players joining Lanus Athletic and Lobos; Buenos Aires and Rosario Railway left the tournament soon after it started (RSSSF: it withdrew and its listed matches are void or annulled).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.rsssf.org/tablesa/arg1894.html"
+    ],
+    "notes": "No dates are printed for these changes (year only). en Wikipedia says the standings lack a citation. Reference only (D17)."
+  },
+  {
+    "id": "history-league-table-1894",
+    "kind": "other",
+    "date": "1894",
+    "clubs": [
+      "lomas-athletic",
+      "rosario-athletic-club",
+      "flores-athletic",
+      "lobos-athletic-club",
+      "st-andrews-athletic-ar",
+      "retiro-athletic-club"
+    ],
+    "summary": "Final 1894 table as printed by RSSSF (position, club, played-won-drawn-lost, goals, points; ~ marks provisional figures): 1 lomas-athletic 10-8-2-0 ~38:~4 18; 2 rosario-athletic-club 10-7-2-1 ~21:~8 16; 3 flores-athletic 10-5-0-5 27:21 10; 4 lobos-athletic-club 10-4-1-5 14:22 9; 5 st-andrews-athletic-ar 10-3-0-7 ~11:~24 6; 6 retiro-athletic-club 10-0-1-9 ~1:~33 1; Buenos Aires and Rosario Railway withdrew. RSSSF names no champion in words; Lomas Athletic is first in the table. en Wikipedia: Lomas champion (second title, first team to retain the title); top scorer James Gifford (Flores).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1894.html",
+      "https://en.wikipedia.org/wiki/1894_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Sources conflict: en Wikipedia prints Rosario Athletic 6-2-2 14 pts (RSSSF 7-2-1 16), Flores 6-0-4 12 pts (RSSSF 5-0-5 10) and Lobos 3-3-4 9 pts (RSSSF 4-1-5 9, which does not add up with 2 for a win); the goal columns agree where both print them. RSSSF lists three results as missing (Retiro v Lomas, Rosario v Retiro, Rosario v St. Andrew's) and three more as not found (6 May, 29 June, 22 July). Reference only (D17)."
+  }
+]

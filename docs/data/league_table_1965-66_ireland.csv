@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,linfield,22,14,6,2,68,23,34,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,2,derry-city,22,15,2,5,61,33,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,3,glentoran,22,15,2,5,50,29,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,4,ballymena-united-fc,22,11,6,5,51,33,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,5,glenavon,22,11,3,8,62,38,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,6,coleraine,22,10,5,7,52,36,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,7,crusaders-fc,22,9,3,10,49,47,21,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,8,portadown,22,7,3,12,43,53,17,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,9,distillery,22,5,6,11,39,52,16,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,10,ards,22,4,6,12,29,54,14,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,11,bangor-ni,22,5,4,13,26,59,14,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League
+1965-66,12,cliftonville,22,1,4,17,23,96,6,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Irish_League

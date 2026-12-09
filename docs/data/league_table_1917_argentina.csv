@@ -1,0 +1,22 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1917,1,racing-club-avellaneda,20,16,3,1,58,4,35,champions,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,2,river-plate-buenos-aires,20,12,6,2,35,14,30,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,3,club-atletico-huracan,20,11,6,3,42,15,28,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,4,boca-juniors,20,10,8,2,42,23,28,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,5,sportivo-barracas,20,6,9,5,25,22,21,Riachuelo merged into Sportivo Barracas in 1914 (RSSSF),SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,6,estudiantes-la-plata,20,8,5,7,28,28,21,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,7,estudiantil-porteno,20,6,9,5,26,26,21,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,8,club-atletico-independiente,20,7,6,7,29,24,20,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,9,club-atletico-san-isidro,20,7,6,7,31,35,20,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,10,gimnasia-y-esgrima-la-plata,20,4,11,5,19,24,19,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,11,ferro-carril-oeste,20,6,7,7,18,24,19,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,12,san-lorenzo-de-almagro,20,6,6,8,29,27,18,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,13,porteno-athletic-club,20,7,4,9,20,30,18,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,14,hispano-argentino,20,8,2,10,18,35,18,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,15,platense,20,4,9,7,21,26,17,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,16,club-atletico-atlanta,20,6,4,10,29,41,16,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,17,club-atletico-tigre,20,6,4,10,23,36,16,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,18,argentino-de-quilmes,20,6,4,10,21,37,16,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,19,estudiantes-buenos-aires,20,6,3,11,25,31,15,,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,20,banfield-athletic-club,20,4,4,12,17,33,12,relegated,SRC:https://www.rsssf.org/tablesa/arg17.html
+1917,21,gimnasia-y-esgrima-buenos-aires,20,4,4,12,23,44,12,relegated,SRC:https://www.rsssf.org/tablesa/arg17.html

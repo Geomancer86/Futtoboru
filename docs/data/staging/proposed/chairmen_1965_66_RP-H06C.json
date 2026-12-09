@@ -1,0 +1,33 @@
+{
+  "_comment": "RP-H06C: third pass, chairmen in post during 1965-66. person null everywhere. Partial.",
+  "rows": [
+    {
+      "club": "aston-villa",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Norman Smith",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Aston_Villa_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Norman Smith' (fetch tool returned the field only). Term not printed; named in the 1965-66 season article."
+    },
+    {
+      "club": "small-heath",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Clifford Coombs",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season"
+      ],
+      "confidence": "single-source",
+      "note": "1965-66 season article infobox Chairman: 'Clifford Coombs' (fetch tool returned the field only). Term not printed; named in the 1965-66 season article."
+    }
+  ]
+}

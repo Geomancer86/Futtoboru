@@ -1,0 +1,45 @@
+{
+  "id": "1978-79",
+  "name": "1978-79 Season",
+  "description": "Staged pack for the 1978-79 season: the Mexico Primera Division (reference; start state stays 1888-89).",
+  "start": "1978-09-07T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex79.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1978-79",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1978-79 Primera Division",
+      "participants": [
+        "cruz-azul",
+        "tigres-uanl",
+        "pumas-unam",
+        "deportivo-toluca",
+        "atletico-potosino-mexico",
+        "club-atletico-zacatepec",
+        "puebla-fc",
+        "tecos-uag",
+        "monterrey-mexico-1956",
+        "club-america-mexico-city",
+        "leones-negros-udeg",
+        "necaxa-mexico-city",
+        "union-de-curtidores",
+        "tampico-mexico-1977",
+        "cd-guadalajara",
+        "club-leon",
+        "atlante-mexico-city",
+        "deportivo-neza-mexico",
+        "cd-jalisco-guadalajara",
+        "cd-veracruz"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex79.html"
+      ],
+      "notes": "R-924: Primera Division 1978-79: 20 clubs in four groups of five (the printed final tables), 38 rounds (380 matches, 380 rows), 2-1-0 points. Staged table = the four printed group tables as one table, ordered by points, goal difference, goals for (the order is ours; no overall table is printed). Match dates blank (month and day printed, year not; the printed day carried down within each round as listed). Round 1 Atletico Potosino v U.N.A.M. was suspended at 86' by a pitch invasion and the result stood; round 12 Atletico Potosino v America likewise at 87'. Round 3 Tampico v Deportivo Neza: Tampico won 4-1 on the field and the match was awarded to Neza 0-1 for an undue alignment (row without goals, exception filed). Round 37 as printed 'rescheduled': the round set for 17-19 May was suspended after the referees declared an indefinite strike (FMF president dismissed 14 May; agreement 18 May, ratified 21 May), played 24-27 May. Play-offs (playoff file, 24 semifinal-round matches in two groups of four plus a two-leg final, first-listed club home as printed): Cruz Azul champions over U.N.A.M. (0-0, 2-0). Veracruz relegated (no relegation play-off), Atlas promoted. All 20 computed rows equal the printed rows; the printed semifinal-round row of U. de N.L. (GF 8 GA 7) differs from its six matches (GF 7 GA 6), re-read identical. Page read through the fetch tool's summary in blocks of 5 to 7 rounds; every round checked by script (each club once per round, 10 matches)."
+    }
+  ]
+}

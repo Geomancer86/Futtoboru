@@ -43,6 +43,15 @@ public class Candidate implements Serializable {
     private Integer season;
     private LocalDateTime since;
     private String status = AVAILABLE;
+    /**
+     * RG-17: a boy of the youth list who turned 17 and came to the pools as the same man: the clubs that followed him
+     * (ids), the year he was first noted ("Followed since"), and the schoolmaster bonus of the club that wrote (optional
+     * in the save; all empty for any other man).
+     */
+    private List<Long> followedBy = new ArrayList<>();
+    private Integer followedSince;
+    private double schoolmasterBonus;
+    private Long bonusClub;
 
     public Candidate() {
     }
@@ -152,5 +161,47 @@ public class Candidate implements Serializable {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    /** @return the clubs that followed him as a boy (never null) */
+    public List<Long> getFollowedBy() {
+        if (followedBy == null) {
+            followedBy = new ArrayList<>();
+        }
+        return followedBy;
+    }
+
+    public void setFollowedBy(List<Long> followedBy) {
+        this.followedBy = followedBy;
+    }
+
+    /** @return the year he was first noted as a boy, or null when he was never on a youth list */
+    public Integer getFollowedSince() {
+        return followedSince;
+    }
+
+    public void setFollowedSince(Integer followedSince) {
+        this.followedSince = followedSince;
+    }
+
+    public double getSchoolmasterBonus() {
+        return schoolmasterBonus;
+    }
+
+    public void setSchoolmasterBonus(double schoolmasterBonus) {
+        this.schoolmasterBonus = schoolmasterBonus;
+    }
+
+    public Long getBonusClub() {
+        return bonusClub;
+    }
+
+    public void setBonusClub(Long bonusClub) {
+        this.bonusClub = bonusClub;
+    }
+
+    /** @return true when the club followed him as a boy */
+    public boolean followedBy(Long clubId) {
+        return clubId != null && followedBy != null && followedBy.contains(clubId);
     }
 }

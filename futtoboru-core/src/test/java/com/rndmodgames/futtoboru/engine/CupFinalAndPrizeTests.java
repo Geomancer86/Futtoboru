@@ -100,11 +100,11 @@ public class CupFinalAndPrizeTests extends BaseTest {
 
     @Test
     void moneyIsInPounds() {
-        assertEquals("£500.00", Money.format(new BigDecimal("500")));
-        assertEquals("£1,234.50", Money.format(new BigDecimal("1234.5")));
-        assertEquals("-£12.00", Money.format(new BigDecimal("-12")));
-        assertEquals("£0.00", Money.format((BigDecimal) null));
-        assertEquals("£2.50", Money.format(2.5d));
+        assertEquals("£500.00", Money.formatDecimal(new BigDecimal("500")));
+        assertEquals("£1,234.50", Money.formatDecimal(new BigDecimal("1234.5")));
+        assertEquals("-£12.00", Money.formatDecimal(new BigDecimal("-12")));
+        assertEquals("£0.00", Money.formatDecimal((BigDecimal) null));
+        assertEquals("£2.50", Money.formatDecimal(new BigDecimal("2.5")));
     }
 
     @Test

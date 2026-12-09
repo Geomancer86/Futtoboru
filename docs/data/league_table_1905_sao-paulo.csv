@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1905,1,clube-athletico-paulistano,10,8,2,0,20,3,18,champions,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905
+1905,2,germania-sao-paulo,10,5,3,2,30,16,13,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905
+1905,3,internacional-sao-paulo,10,4,3,3,15,19,11,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905
+1905,4,sao-paulo-athletic-club,10,4,0,6,16,26,8,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905
+1905,5,mackenzie-college-sao-paulo,10,3,1,6,27,27,7,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905
+1905,6,athletica-das-palmeiras-sao-paulo,10,1,1,8,10,27,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1905

@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1903,1,buenos-aires-english-high-school,10,9,0,1,39,4,18,"champions; es Wikipedia prints GF 40 (RSSSF and the 30 rows: 39), kept as RSSSF, see table_exceptions_R-818.json",SRC:https://www.rsssf.org/tablesa/arg1903.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)
+1903,2,belgrano-athletic-club,10,7,1,2,21,11,15,,SRC:https://www.rsssf.org/tablesa/arg1903.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)
+1903,3,barracas-athletic-club,10,5,1,4,22,13,11,,SRC:https://www.rsssf.org/tablesa/arg1903.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)
+1903,4,lomas-athletic,10,2,4,4,17,16,8,"es Wikipedia prints GA 17 (RSSSF and the 30 rows: 16), kept as RSSSF, see table_exceptions_R-818.json",SRC:https://www.rsssf.org/tablesa/arg1903.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)
+1903,5,quilmes-cricket-club,10,3,2,5,14,22,8,,SRC:https://www.rsssf.org/tablesa/arg1903.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)
+1903,6,flores-athletic,10,0,0,10,2,49,0,,SRC:https://www.rsssf.org/tablesa/arg1903.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1903_(Argentina)

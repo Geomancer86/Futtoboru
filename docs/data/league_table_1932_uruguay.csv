@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1932,1,curcc,27,17,6,4,54,26,40,champions,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,2,rampla-juniors-montevideo,27,14,7,6,66,32,35,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,3,nacional-uruguay,27,13,6,8,49,34,32,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,4,defensor-montevideo,27,12,7,8,51,41,31,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,5,montevideo-wanderers-uruguay,27,12,6,9,33,31,30,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,6,ca-river-plate-montevideo,27,12,3,12,37,42,27,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,7,central-football-club-montevideo,27,9,6,12,32,46,24,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,8,bella-vista-montevideo,27,8,7,12,30,35,23,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,9,sud-america-montevideo,27,7,6,14,28,47,20,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html
+1932,10,racing-club-montevideo,27,2,4,21,17,63,8,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://www.rsssf.org/tablesu/uru32.html

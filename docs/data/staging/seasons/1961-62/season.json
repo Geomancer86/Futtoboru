@@ -1,0 +1,39 @@
+{
+  "id": "1961-62",
+  "name": "1961-62 Season",
+  "description": "Staged pack for the 1961-62 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1961-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex62.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1961-62",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1961-62 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "club-america-mexico-city",
+        "deportivo-toluca",
+        "cd-oro-guadalajara",
+        "club-leon",
+        "deportivo-irapuato",
+        "atletico-morelia",
+        "tampico-mexico",
+        "atlante-mexico-city",
+        "nacional-guadalajara",
+        "atlas-guadalajara",
+        "necaxa-mexico-city",
+        "monterrey-mexico-1956",
+        "club-atletico-zacatepec"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex62.html"
+      ],
+      "notes": "R-890: Liga Mayor 1961-62: 14 clubs, 26 rounds, 182 matches staged (14 Jun 1961 to 7 Jan 1962); table equals the rows for every club. Guadalajara champions (printed). Zacatepec relegated, UNAM promoted (printed). Suspended from 15 Oct to 15 Nov for the World Cup qualifiers Mexico v Paraguay (printed). Round 8 Oro v Atlante postponed by rain, played the next day (one row)."
+    }
+  ]
+}

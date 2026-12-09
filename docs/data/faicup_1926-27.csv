@@ -1,0 +1,13 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1927-01-08,athlone-town,shelbourne,1,4,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup
+R1,1927-01-08,bohemians,dundalk-gnr,6,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup; printed 'Dundalk'
+R1,1927-01-08,bray-unknowns,shamrock-rovers,3,0,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup
+R1,1927-01-09,brideville,cobh-ramblers-fc,2,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup
+R1,1927-01-09,jacobs,drumcondra,0,3,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup
+R1,1927-01-09,fordsons,st-jamess-gate,2,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup
+R2,1927-01-22,shelbourne,bray-unknowns,5,1,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup; Brideville and Drumcondra drew byes
+R2,1927-01-23,fordsons,bohemians,2,3,,,https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup
+SF,1927-02-05,brideville,shelbourne,2,0,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup; page: Murtagh (2)
+SF,1927-02-19,drumcondra,bohemians,3,1,,"Shelbourne Park, Dublin","https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup; page: Swan, Coyle, Murray for Drumcondra; Matthews for Bohemians"
+F,1927-03-17,drumcondra,brideville,1,1,25000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup; page: McCarney for Drumcondra; McCarthy for Brideville; referee Jack Howcroft (Bolton)
+Fr,1927-04-09,drumcondra,brideville,1,0,10000,"Shelbourne Park, Dublin",https://en.wikipedia.org/wiki/1926%E2%80%9327_FAI_Cup; page: after extra time; Murray for Drumcondra; referee not printed

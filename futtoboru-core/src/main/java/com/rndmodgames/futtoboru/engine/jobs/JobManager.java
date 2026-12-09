@@ -25,6 +25,8 @@ import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.data.jobs.JobStatus;
 import com.rndmodgames.futtoboru.data.jobs.OfferStatus;
+import com.rndmodgames.futtoboru.engine.club.PostAdvert;
+import com.rndmodgames.futtoboru.engine.club.RoleTitles;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -48,12 +50,17 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public class JobManager {
 
+    /** BUG-10: the letter of a club that turned the player down for want of standing. */
+    public static final String MSG_REFUSED_STANDING = "JOB_REFUSED_STANDING";
+
     private Futtoboru gameInstance;
     private SaveGame currentGame;
     private ClubStaffManager clubStaffManager;
 
     /** Daily chance an AI staff member leaves his post (tests set it). */
     private double staffDeparturePerDay = JobConstants.AI_STAFF_DEPARTURE_PER_DAY;
+    /** JOB-02: most AI secretaries' moves between clubs a week (tests set it). */
+    private int secretaryMovesPerWeek = SecretaryMoves.MOVES_PER_WEEK;
 
     public JobManager(Futtoboru gameInstance, ClubStaffManager clubStaffManager) {
         this.gameInstance = gameInstance;
@@ -62,12 +69,19 @@ public class JobManager {
     }
 
     /**
-     * Ids of openings, applications, offers and messages come from the game's allocator (P2-4)
+     * Ids of openings, applications and offers come from the game's allocator (P2-4); letters from their own (POL-03)
      */
     private long nextId() {
         SaveGame game = gameInstance != null && gameInstance.getCurrentGame() != null
                 ? gameInstance.getCurrentGame() : currentGame;
         return game.getIdAllocator().nextId();
+    }
+
+    /** POL-03: a letter's id, from the letters' own counter (never moves a game id) */
+    private long nextLetterId() {
+        SaveGame game = gameInstance != null && gameInstance.getCurrentGame() != null
+                ? gameInstance.getCurrentGame() : currentGame;
+        return game.nextLetterId();
     }
 
     private RandomSource random() {
@@ -83,12 +97,25 @@ public class JobManager {
         this.staffDeparturePerDay = chance;
     }
 
+    /** JOB-02: the weekly limit of AI secretaries' moves between clubs (default {@link SecretaryMoves#MOVES_PER_WEEK}). */
+    public void setSecretaryMovesPerWeek(int limit) {
+        this.secretaryMovesPerWeek = limit;
+    }
+
+    /** JOB-02: other clubs' secretaries applying for a vacant post, with this game's streams and weekly limit */
+    SecretaryMoves secretaryMoves() {
+        SecretaryMoves moves = new SecretaryMoves(currentGame, clubStaffManager, this, random());
+        moves.setMovesPerWeek(secretaryMovesPerWeek);
+        return moves;
+    }
+
     // ========== Job Openings ==========
 
     /**
      * Get all available job openings
      *
-     * @return the openings taking applications: before their deadline, for a post that is still vacant
+     * @return the openings taking applications: before their deadline, for a post that is still vacant, at a club
+     *         the player may hold a post at (LD-05: a club of an AI-only level is never listed; its AI men still fill it)
      */
     public List<JobOpening> getAvailableJobs() {
         if (currentGame == null || currentGame.getActiveJobOpenings() == null) {
@@ -98,8 +125,22 @@ public class JobManager {
         LocalDateTime gameDate = currentGame.getGameDate();
         Map<Long, Club> clubs = clubsById();
         return currentGame.getActiveJobOpenings().stream()
-            .filter(job -> job != null && job.isAcceptingApplications(gameDate) && isPostVacant(job, clubs))
+            .filter(job -> job != null && job.isAcceptingApplications(gameDate) && isPostVacant(job, clubs)
+                    && playerMayHold(clubs.get(job.getClubId())))
             .collect(Collectors.toList());
+    }
+
+    /**
+     * LD-05 (D73): true when the player may apply to or be offered a post at this club: its level is playable in
+     * this world ({@link com.rndmodgames.futtoboru.system.newgame.LeagueDetail#playable(SaveGame, Club)}).
+     */
+    public boolean playerMayHold(Club club) {
+        return com.rndmodgames.futtoboru.system.newgame.LeagueDetail.playable(currentGame, club);
+    }
+
+    /** LD-05: true when {@code person} is the player and the club's level is AI only (no application, no offer) */
+    private boolean aiOnlyForPlayer(Person person, Club club) {
+        return person != null && currentGame != null && person == currentGame.getOwner() && !playerMayHold(club);
     }
 
     /**
@@ -161,9 +202,12 @@ public class JobManager {
             Log.error(Log.ENGINE_JOBS, "JobManager", "Cannot create job opening: missing club, profession or game");
             return null;
         }
-        if (!ClubStaffManager.isStaffPosition(profession) || !clubStaffManager.isPositionVacant(club, profession)) {
+        if (!ClubStaffManager.isBoardPost(profession) || !clubStaffManager.isPositionVacant(club, profession)) {
             Log.debug(Log.ENGINE_JOBS, "JobManager", "Post not vacant: " + profession.getName() + " at " + club.getName());
             return null;
+        }
+        if (clubStaffManager.isPlayersClub(club)) {
+            return null; // D36-9b: the player is his own club's secretary
         }
         // one opening per post: also one past its deadline (an offer still open keeps it), so no second advert
         JobOpening existing = getOpenOpening(club, profession);
@@ -205,7 +249,7 @@ public class JobManager {
             return new BigDecimal("10.00");
         }
 
-        BigDecimal baseSalary = club.getClubBalance()
+        BigDecimal baseSalary = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club)
             .multiply(new BigDecimal("0.01"))
             .divide(new BigDecimal("12"), 2, RoundingMode.HALF_UP); // Monthly
 
@@ -227,16 +271,52 @@ public class JobManager {
     }
 
     /**
-     * Calculate minimum reputation requirement (v1.0: simple)
+     * BUG-10: the minimum standing (reputation, 0-100) a club asks of a man for its posts.
      *
-     * @param club The club
-     * @param profession The profession
-     * @return Minimum reputation (0-100), or null if no requirement
+     * @return the minimum, or null if the club asks none
      */
     private Integer calculateMinReputation(Club club, Profession profession) {
-        // v1.0: Simple calculation - higher reputation clubs require higher reputation
-        // For now, return null (no requirement) - can be enhanced in v2.0
+        return minStanding(currentGame, club);
+    }
+
+    /**
+     * BUG-10: the minimum standing (reputation) a club asks of a man for its posts, the player's applications and AI
+     * appointments alike (D31): from the club's standing ({@code CommitteeManager.standingOf}), a leading club
+     * {@link JobConstants#MIN_REPUTATION_LEADING}, a middling one {@link JobConstants#MIN_REPUTATION_MIDDLING}, a
+     * small one none. Placeholders (D30).
+     *
+     * @return the minimum, or null if the club asks none
+     */
+    public static Integer minStanding(SaveGame game, Club club) {
+        if (club == null) {
+            return null;
+        }
+        String standing = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.standingOf(game, club);
+        if ("leading".equals(standing)) {
+            return JobConstants.MIN_REPUTATION_LEADING;
+        }
+        if ("middling".equals(standing)) {
+            return JobConstants.MIN_REPUTATION_MIDDLING;
+        }
         return null;
+    }
+
+    /** @return true when {@code person} has less standing than {@code min} asks */
+    public static boolean lacksStanding(Person person, Integer min) {
+        return person != null && min != null && min > 0 && person.getReputation() < min;
+    }
+
+    /**
+     * DIFF-02: the standing a club asks of {@code person}: the player's own man is asked the level's {@code
+     * fame.threshold} more or less (Easy -5, Hard +5); every other man, AI secretaries included, the club's own minimum.
+     */
+    public static Integer minStandingFor(SaveGame game, Person person, Integer min) {
+        if (min == null || game == null || person == null || person != game.getOwner()) {
+            return min;
+        }
+        int shift = (int) Math.round(com.rndmodgames.futtoboru.system.newgame.DifficultyDial.value(game,
+                com.rndmodgames.futtoboru.system.newgame.DifficultyDial.FAME, 0));
+        return Math.max(0, min + shift);
     }
 
     /**
@@ -250,13 +330,14 @@ public class JobManager {
             return;
         }
         clubStaffManager.ensureHoldsPost(currentGame.getOwner());
+        // R-09 + R-03: a new game starts with its trainers, secretaries and candidate pools (not on the first day:
+        // the same in every flow, whatever screen the player opens first). D36-9b: before the adverts, so a club
+        // that starts with its secretary advertises nothing; posts come up as staff leave.
+        com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(currentGame, currentGame.getGameDate(),
+                Futtoboru.randomOf(gameInstance));
         int created = advertiseVacancies(clubsById());
         Log.info(Log.ENGINE_JOBS, "JobManager", "Initialized " + created + " job openings for "
                 + clubsById().size() + " clubs");
-        // R-09 + R-03: a new game starts with its trainers, secretaries and candidate pools (not on the first day:
-        // the same in every flow, whatever screen the player opens first)
-        com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(currentGame, currentGame.getGameDate(),
-                Futtoboru.randomOf(gameInstance));
     }
 
     /**
@@ -276,6 +357,7 @@ public class JobManager {
         Map<Long, Club> clubs = clubsById();
         closeFilledOpenings(clubs);
         int appointed = appointAtDeadline(today, clubs);
+        appointed += fillFreshVacancies(today, clubs);
         int left = staffDepartures(today, clubs);
         int advertised = advertiseVacancies(clubs);
         if (appointed + left + advertised > 0) {
@@ -302,10 +384,21 @@ public class JobManager {
             }
         }
         int created = 0;
+        boolean playerSeeksWork = currentGame.getOwner() != null && currentGame.getCurrentClub() == null;
         for (Club club : clubs.values()) {
             for (Profession profession : clubStaffManager.getVacantPositions(club)) {
-                if (open.add(postKey(club.getId(), profession.getId())) && createJobOpening(club, profession) != null) {
+                if (!open.add(postKey(club.getId(), profession.getId()))) {
+                    continue;
+                }
+                JobOpening advert = createJobOpening(club, profession);
+                if (advert != null) {
                     created++;
+                    // INV-01 (D31, found by ALL-01e): while the player is out of work a vacancy waits for applications
+                    // to its deadline, as a departure's does; else StaffRoles refilled every dismissal at once and a
+                    // dismissed secretary could wait months with no post open to him
+                    if (playerSeeksWork) {
+                        advert.setHeldOpen(true);
+                    }
                 }
             }
         }
@@ -326,7 +419,7 @@ public class JobManager {
             if (club == null) {
                 continue;
             }
-            if (!ClubStaffManager.isStaffPosition(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
+            if (!ClubStaffManager.isBoardPost(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
                 // saves from before J-01 advertised agents, investors and owners as club posts
                 job.setStatus(JobStatus.EXPIRED);
                 continue;
@@ -353,17 +446,58 @@ public class JobManager {
             }
             Club club = clubs.get(job.getClubId());
             Profession profession = DatabaseLoader.getInstance().getProfessionById(job.getProfessionId());
-            if (club == null || !ClubStaffManager.isStaffPosition(profession) || !club.isPositionVacant(profession.getId())) {
+            if (club == null || !ClubStaffManager.isBoardPost(profession) || !club.isPositionVacant(profession.getId())) {
                 continue;
             }
-            Person candidate = clubStaffManager.appointCandidate(club, profession,
+            // JOB-02: the club's pick, unless another club's secretary who weighs more applies
+            Person pick = clubStaffManager.pickCandidate(club, profession,
                     random().fork("staff-appointment:" + job.getId()));
+            // CAREER-03: the club weighs the player's secretary too, though he did not apply
+            SecretaryMoves moves = secretaryMoves();
+            if (Approaches.approach(this, currentGame, clubStaffManager, moves, club, profession,
+                    SecretaryMoves.pickWeight(currentGame, club, pick), "opening:" + job.getId()) != null) {
+                continue; // the post waits for his answer
+            }
+            Person mover = pick != null ? moves.fill(club, profession,
+                    SecretaryMoves.pickWeight(currentGame, club, pick), "opening:" + job.getId()) : null;
+            Person candidate = mover != null ? mover : pick;
             if (candidate != null) {
                 fillOpening(job, club, profession, candidate);
                 appointed++;
             }
         }
         return appointed;
+    }
+
+    /**
+     * JOB-02: a post fallen vacant today and not advertised (a secretary dismissed: else StaffRoles appoints a new man
+     * the same day) is offered to other clubs' secretaries first. Not while the player seeks work: then the post is
+     * held open for him and filled at its deadline ({@link #appointAtDeadline}). @return how many moved
+     */
+    private int fillFreshVacancies(LocalDateTime today, Map<Long, Club> clubs) {
+        boolean playerSeeksWork = currentGame.getOwner() != null && currentGame.getCurrentClub() == null;
+        if (playerSeeksWork) {
+            return 0;
+        }
+        int moved = 0;
+        for (Club club : clubs.values()) {
+            for (Profession profession : clubStaffManager.getVacantPositions(club)) {
+                if (getOpenOpening(club, profession) != null) {
+                    continue;
+                }
+                SecretaryMoves moves = secretaryMoves();
+                String key = "vacancy:" + club.getId() + ":" + today.toLocalDate();
+                int weight = SecretaryMoves.pickWeight(currentGame, club, null);
+                // CAREER-03: the player's secretary is weighed first (the club holds the post for his answer)
+                if (Approaches.approach(this, currentGame, clubStaffManager, moves, club, profession, weight, key) != null) {
+                    continue;
+                }
+                if (moves.fill(club, profession, weight, key) != null) {
+                    moved++;
+                }
+            }
+        }
+        return moved;
     }
 
     /** AI staff leave their posts now and then (never the player). @return how many left */
@@ -375,7 +509,7 @@ public class JobManager {
         Long ownerId = owner != null ? owner.getId() : null;
         int left = 0;
         for (Club club : clubs.values()) {
-            for (Profession profession : clubStaffManager.getStaffPositions()) {
+            for (Profession profession : clubStaffManager.getBoardPositions()) {
                 Long holder = club.getStaffId(profession.getId());
                 if (holder == null || holder.equals(ownerId)) {
                     continue;
@@ -384,6 +518,10 @@ public class JobManager {
                         + today.toLocalDate());
                 if (rng.nextDouble() < staffDeparturePerDay && clubStaffManager.leavePost(club, profession) != null) {
                     left++;
+                    JobOpening advert = createJobOpening(club, profession);
+                    if (advert != null) {
+                        advert.setHeldOpen(true);
+                    }
                 }
             }
         }
@@ -422,6 +560,10 @@ public class JobManager {
                 Person applicant = getPersonById(app.getApplicantId());
                 if (applicant != null) {
                     applicant.getActiveApplicationIds().remove(app.getId());
+                    Club filled = currentGame.getClubById(opening.getClubId());
+                    if (filled != null && applicant == currentGame.getOwner()) {
+                        sendRefusal(applicant, filled, "job_refused_filled"); // WHY-AUDIT: a turned-down letter says why
+                    }
                 }
             }
         }
@@ -445,11 +587,14 @@ public class JobManager {
      * A post's opening counts while the post is vacant (a club without the opening's club id counts as vacant)
      * and it is a club post at all (saves from before J-01 advertised agents, investors and owners).
      */
-    private static boolean isPostVacant(JobOpening job, Map<Long, Club> clubs) {
-        if (!ClubStaffManager.isStaffPosition(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
+    private boolean isPostVacant(JobOpening job, Map<Long, Club> clubs) {
+        if (!ClubStaffManager.isBoardPost(DatabaseLoader.getInstance().getProfessionById(job.getProfessionId()))) {
             return false;
         }
         Club club = clubs.get(job.getClubId());
+        if (club != null && clubStaffManager != null && clubStaffManager.isPlayersClub(club)) {
+            return false; // D36-9b: the player is his own club's secretary
+        }
         return club == null || club.isPositionVacant(job.getProfessionId());
     }
 
@@ -489,6 +634,10 @@ public class JobManager {
             return null;
         }
         Map<Long, Club> clubs = clubsById();
+        if (aiOnlyForPlayer(applicant, clubs.get(jobOpening.getClubId()))) {
+            Log.info(Log.ENGINE_JOBS, "JobManager", "Application refused, AI-only level: " + jobOpening.getId()); // LD-05
+            return null;
+        }
         if (!jobOpening.isAcceptingApplications(gameDate) || !isPostVacant(jobOpening, clubs)) {
             Log.info(Log.ENGINE_JOBS, "JobManager", "Job opening not accepting applications: " + jobOpening.getId());
             return null;
@@ -499,6 +648,8 @@ public class JobManager {
             return existing.isActive() ? existing : null;
         }
 
+        // BUG-10: the club's standing today (an advert of the first days predates the League's table of sizes)
+        jobOpening.setMinReputation(minStanding(currentGame, clubs.get(jobOpening.getClubId())));
         JobApplication application = new JobApplication(applicant, jobOpening);
         application.setId(nextId());
         application.setApplicationDate(gameDate);
@@ -525,9 +676,10 @@ public class JobManager {
      * @return Match percentage (0-100)
      */
     private Integer calculateMatchPercentage(Person applicant, JobOpening jobOpening) {
-        // v1.0: Simple calculation based on reputation
-        Integer applicantRep = applicant.getReputation();
-        Integer minRep = jobOpening.getMinReputation();
+        // v1.0: Simple calculation based on reputation; MGR-11 (D73): as the club hears it, discounted by distance
+        Integer applicantRep = com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant,
+                currentGame.getClubById(jobOpening.getClubId()));
+        Integer minRep = minStandingFor(currentGame, applicant, jobOpening.getMinReputation()); // DIFF-02
 
         if (minRep == null || minRep <= 0 || applicantRep >= minRep) {
             // No requirement, or meets it - 100% match
@@ -587,19 +739,73 @@ public class JobManager {
             return;
         }
         Integer matchPercentage = application.getMatchPercentage();
+        Club club = currentGame.getClubById(jobOpening.getClubId());
         // G-05: a committee does not take back a secretary it dismissed
-        boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(
-                currentGame.getClubById(jobOpening.getClubId()), applicant.getId());
+        boolean dismissedHere = com.rndmodgames.futtoboru.engine.committee.Committee.hasDismissed(club, applicant.getId());
+        // BUG-10: a club wants a man of its standing
+        Integer askedStanding = minStandingFor(currentGame, applicant, jobOpening.getMinReputation());
+        // MGR-11 (D73): his name as the club hears it, discounted by distance; a foreign man where the era bars one
+        boolean shortOfStanding = askedStanding != null && askedStanding > 0
+                && com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club) < askedStanding;
+        boolean foreignBarred = club != null
+                && !com.rndmodgames.futtoboru.engine.career.AbroadMoves.mayAppoint(currentGame, applicant, club);
+        // MGR-08 (D73): a top post two rungs above his last one wants a name (PostAdvert.STEP_UP_STANDING)
+        Profession post = DatabaseLoader.getInstance().getProfessionById(jobOpening.getProfessionId());
+        boolean outOfReach = club != null && RoleTitles.isTopPost(post)
+                && !PostAdvert.mayApply(currentGame, applicant, club);
         // v1.0: Simple logic - make offer if match percentage >= 70%
-        if (!dismissedHere && matchPercentage != null && matchPercentage >= 70
+        if (!dismissedHere && !shortOfStanding && !outOfReach && !foreignBarred && matchPercentage != null && matchPercentage >= 70
                 && makeOffer(jobOpening, applicant) != null) {
             application.setStatus(ApplicationStatus.OFFER_RECEIVED);
         } else {
             application.setStatus(ApplicationStatus.REJECTED);
             applicant.getActiveApplicationIds().remove(application.getId());
             Log.info(Log.ENGINE_JOBS, "JobManager", "Application rejected: " + application.getId() + " (match: "
-                    + matchPercentage + "%)");
+                    + matchPercentage + "%, standing " + applicant.getReputation() + "/" + jobOpening.getMinReputation()
+                    + (dismissedHere ? ", dismissed here" : "") + ")");
+            if (club != null && applicant == currentGame.getOwner()) {
+                // WHY-AUDIT: every turning-down of the player's letter says why
+                if (foreignBarred && !dismissedHere) {
+                    sendRefusal(applicant, club, "mgr11_refused_foreign", askedStanding);
+                } else if (outOfReach && !dismissedHere && !shortOfStanding) {
+                    sendRefusal(applicant, club, "mgr08_refused_rung", PostAdvert.STEP_UP_STANDING);
+                } else {
+                    sendRefusal(applicant, club, dismissedHere ? "job_refused_dismissed"
+                            : shortOfStanding ? "job_refused_standing" : "job_refused_match", askedStanding);
+                }
+            }
         }
+    }
+
+    /** BUG-10: the club's letter turning the player down for want of standing (the reason, in his inbox). */
+    private void sendRefusal(Person applicant, Club club, String reasonKey) {
+        sendRefusal(applicant, club, reasonKey, minStanding(currentGame, club));
+    }
+
+    private void sendRefusal(Person applicant, Club club, String reasonKey, Integer asked) {
+        Message message = new Message();
+        message.setId(nextLetterId());
+        message.setRemitent(null);
+        message.setMessageTime(currentGame.getGameDate());
+        message.setCategory(MessageCategory.JOB);
+        message.setPriority(MessagePriority.NORMAL);
+        message.setMessageType(MSG_REFUSED_STANDING);
+        message.setTitle(LanguageModLoader.format("job_refused_standing_title", club.getName()));
+        String why = "job_refused_standing".equals(reasonKey)
+                ? com.rndmodgames.futtoboru.system.newgame.DifficultyDial.why(currentGame,
+                        com.rndmodgames.futtoboru.system.newgame.DifficultyDial.FAME) : ""; // DIFF-02
+        // MGR-11 (D73): a standing refusal names his name as this club hears it (discounted by distance abroad)
+        int standing = "job_refused_standing".equals(reasonKey)
+                ? com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club)
+                : applicant.getReputation();
+        message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
+                standing, asked) +(why.isEmpty() ? "" : "\n\n" + why));
+        message.setIsRead(false);
+        message.setIsDeleted(false);
+        if (currentGame.getAllMessages() == null) {
+            currentGame.setAllMessages(new ArrayList<>());
+        }
+        currentGame.getAllMessages().add(message);
     }
 
     /**
@@ -639,6 +845,9 @@ public class JobManager {
         if (jobOpening == null || candidate == null || currentGame == null) {
             return null;
         }
+        if (aiOnlyForPlayer(candidate, currentGame.getClubById(jobOpening.getClubId()))) {
+            return null; // LD-05: an AI-only level offers the player no post
+        }
         JobOffer live = liveOffer(jobOpening, candidate);
         if (live != null) {
             return live;
@@ -663,6 +872,87 @@ public class JobManager {
                    " to " + candidate.getName());
 
         return offer;
+    }
+
+    /**
+     * CAREER-03: a club writes to a man who did not apply: an offer with an approach letter in his inbox.
+     *
+     * @param whyKey language key of why they want him, {@code whyArg} its argument
+     * @return the offer (the live one if the club wrote already)
+     */
+    JobOffer makeApproach(JobOpening opening, Person candidate, String whyKey, String whyArg) {
+        if (opening == null || candidate == null || currentGame == null) {
+            return null;
+        }
+        if (aiOnlyForPlayer(candidate, currentGame.getClubById(opening.getClubId()))) {
+            return null; // LD-05: an AI-only level writes no approach to the player
+        }
+        JobOffer live = liveOffer(opening, candidate);
+        if (live != null) {
+            return live;
+        }
+        JobOffer offer = new JobOffer(opening, candidate);
+        offer.setId(nextId());
+        offer.setOfferDate(currentGame.getGameDate());
+        offer.setExpirationDate(currentGame.getGameDate().plusDays(JobConstants.OFFER_EXPIRATION_DAYS));
+        offer.setApproach(true);
+        offer.setWhyKey(whyKey);
+        offer.setWhyArg(whyArg);
+        currentGame.getPendingOffers().add(offer);
+        candidate.getPendingOfferIds().add(offer.getId());
+        sendOfferNotification(candidate, offer);
+        Club club = currentGame.getClubById(opening.getClubId());
+        approachMade(club, offer);
+        Log.info(Log.ENGINE_JOBS, "JobManager", "Approach: " + (club != null ? club.getName() : "?") + " write to "
+                + candidate.getName());
+        return offer;
+    }
+
+    /** CAREER-06: the club's letter has gone to the player: the paper may hear of it and his committee reacts */
+    void approachMade(Club club, JobOffer offer) {
+        CommitteeReaction.made(currentGame, random(), club, offer);
+    }
+
+    /**
+     * CAREER-06: "Show the committee": he shows the approach letter to his own committee (a little trust; a counter-offer
+     * may follow).
+     *
+     * @return false when it is not a live approach or was shown already
+     */
+    public boolean showToCommittee(JobOffer offer) {
+        if (offer == null || !isLive(offer)) {
+            return false;
+        }
+        JobOpening opening = getJobOpeningById(offer.getJobOpeningId());
+        Club club = opening != null ? currentGame.getClubById(opening.getClubId()) : null;
+        return club != null && CommitteeReaction.show(currentGame, club, offer);
+    }
+
+    /** @return true when {@code person} was ever offered the post of {@code opening} (any status, a counter-offer aside) */
+    boolean hasEverBeenOffered(JobOpening opening, Person person) {
+        for (JobOffer offer : currentGame.getPendingOffers()) {
+            if (offer != null && !offer.isCounterOffer() && opening.getId().equals(offer.getJobOpeningId())
+                    && person.getId() != null && person.getId().equals(offer.getRecipientId())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * CAREER-03: "Ask for time": a live approach (once) is held {@link JobConstants#OFFER_EXPIRATION_DAYS} days longer;
+     * the club waits (its post stays held while the offer is live).
+     *
+     * @return the new last day to answer, or null (not an approach, already asked, or not live)
+     */
+    public LocalDateTime askForTime(JobOffer offer) {
+        if (offer == null || !offer.isApproach() || offer.isTimeAsked() || !isLive(offer)
+                || offer.getExpirationDate() == null) {
+            return null;
+        }
+        offer.setTimeAsked(true);
+        offer.setExpirationDate(offer.getExpirationDate().plusDays(JobConstants.OFFER_EXPIRATION_DAYS));
+        return offer.getExpirationDate();
     }
 
     /** @return true for an offer still to be answered (pending or being negotiated, not lapsed) */
@@ -810,6 +1100,10 @@ public class JobManager {
             }
         }
 
+        // CAREER-03: a move mid-career: his old club is remembered (it advertises the post the next day, AI men fill it)
+        if (recipient.getCurrentClubId() != null && !recipient.getCurrentClubId().equals(club.getId())) {
+            recipient.setPreviousClubId(recipient.getCurrentClubId());
+        }
         // hired (leaving any post at his old club), the opening filled
         fillOpening(jobOpening, club, profession, recipient);
         offer.setStatus(OfferStatus.ACCEPTED);
@@ -836,6 +1130,13 @@ public class JobManager {
     }
 
     // ========== Negotiation ==========
+
+    /** WHY-AUDIT: the bundle key of why the last counter-offer was refused (salary or length), null when it was taken. */
+    public String lastCounterWhy() {
+        return counterWhy;
+    }
+
+    private String counterWhy;
 
     /**
      * Submit a counter-offer: one negotiation round. The club accepts terms within
@@ -883,6 +1184,7 @@ public class JobManager {
         BigDecimal margin = advertised.multiply(BigDecimal.valueOf(JobConstants.AI_NEGOTIATION_TOLERANCE));
         boolean salaryAcceptable = salary.compareTo(advertised.add(margin)) <= 0;
         boolean lengthAcceptable = advertisedLength == null || Math.abs(newContractLength - advertisedLength) <= 3;
+        counterWhy = salaryAcceptable ? (lengthAcceptable ? null : "jobs_counter_why_length") : "jobs_counter_why_salary";
 
         if (salaryAcceptable && lengthAcceptable) {
             originalOffer.setSalary(salary);
@@ -927,6 +1229,12 @@ public class JobManager {
             .orElse(null);
     }
 
+    /** CAREER-03: the "why" line of an approach ("Your name came up through your work for Preston"), or "" */
+    public static String approachWhy(JobOffer offer) {
+        return offer != null && offer.isApproach() && offer.getWhyKey() != null
+                ? LanguageModLoader.format(offer.getWhyKey(), offer.getWhyArg()) : "";
+    }
+
     /**
      * Send offer notification to inbox
      */
@@ -947,15 +1255,24 @@ public class JobManager {
 
         // Create message (J-01: in the JOB category, which the inbox shows a job seeker; it had none)
         Message message = new Message();
-        message.setId(nextId());
+        message.setId(nextLetterId());
         message.setRemitent(null); // System message
         message.setMessageTime(currentGame.getGameDate());
         message.setCategory(MessageCategory.JOB);
         message.setPriority(MessagePriority.NORMAL);
         message.setMessageType("JOB_OFFER");
-        message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
-        message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
-                club.getName(), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
+        if (offer.isApproach()) {
+            // CAREER-03: a plain approach letter through the committee, with why they want him and the day to answer by
+            message.setTitle(LanguageModLoader.format("approach_title", club.getName()));
+            message.setPlainTextMessage(LanguageModLoader.format("approach_letter", club.getName(),
+                    Money.format(offer.getSalary()), offer.getContractLengthMonths(), approachWhy(offer),
+                    offer.getExpirationDate().toLocalDate().format(
+                            java.time.format.DateTimeFormatter.ofPattern("d MMMM yyyy", java.util.Locale.ENGLISH))));
+        } else {
+            message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
+            message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
+                    club.getName(), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
+        }
         message.setIsRead(false);
         message.setIsDeleted(false);
 

@@ -1,0 +1,48 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1900-01-27,jarrow,millwall-athletic,0,2,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,bristol-city,stalybridge-rovers,2,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,burnley,bury,0,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,preston-north-end,tottenham-hotspur,1,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,southampton,everton,3,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,stoke,liverpool,0,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-02-01,liverpool,stoke,1,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,walsall,west-bromwich-albion,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-02-01,west-bromwich-albion,walsall,6,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,notts-county,chorley,6,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,nottingham-forest,grimsby-town,3,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,sheffield-wednesday,bolton-wanderers,1,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,derby-county,sunderland,2,2,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-01-31,sunderland,derby-county,3,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,sheffield-united,leicester-fosse,1,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,newcastle-united,reading,2,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,ardwick,aston-villa,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-01-31,aston-villa,ardwick,3,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,queens-park-rangers,wolverhampton-wanderers,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-01-31,wolverhampton-wanderers,queens-park-rangers,0,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1,1900-01-27,portsmouth,blackburn-rovers,0,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-02-01,blackburn-rovers,portsmouth,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R1R,1900-02-05,blackburn-rovers,portsmouth,5,0,,Villa Park,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-17,liverpool,west-bromwich-albion,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2R,1900-02-21,west-bromwich-albion,liverpool,2,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-17,preston-north-end,blackburn-rovers,1,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-17,southampton,newcastle-united,4,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-10,notts-county,bury,0,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2R,1900-02-14,bury,notts-county,2,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-10,nottingham-forest,sunderland,3,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-10,aston-villa,bristol-city,5,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-17,sheffield-united,sheffield-wednesday,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2R,1900-02-19,sheffield-wednesday,sheffield-united,0,2,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R2,1900-02-17,queens-park-rangers,millwall-athletic,0,2,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3,1900-02-24,preston-north-end,nottingham-forest,0,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3R,1900-02-28,nottingham-forest,preston-north-end,1,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3,1900-02-24,southampton,west-bromwich-albion,2,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3,1900-02-24,sheffield-united,bury,2,2,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3R,1900-03-01,bury,sheffield-united,2,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3,1900-02-24,millwall-athletic,aston-villa,1,1,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3R,1900-02-28,aston-villa,millwall-athletic,0,0,,,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+R3R,1900-03-05,millwall-athletic,aston-villa,2,1,,"Elm Park, Reading",SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+SF,1900-03-24,bury,nottingham-forest,1,1,,"Victoria Ground, Stoke",SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+SFR,1900-03-29,bury,nottingham-forest,3,2,,"Bramall Lane, Sheffield",SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+SF,1900-03-24,southampton,millwall-athletic,0,0,,"Crystal Palace, London",SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+SFR,1900-03-28,southampton,millwall-athletic,3,0,,"Elm Park, Reading",SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup
+F,1900-04-21,bury,southampton,4,0,68985,Crystal Palace,SRC:https://en.wikipedia.org/wiki/1899%E2%80%931900_FA_Cup

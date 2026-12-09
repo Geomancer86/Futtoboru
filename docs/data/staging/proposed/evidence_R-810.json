@@ -1,0 +1,962 @@
+[
+  {
+    "person": "harry-dowd-1938",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 38,
+    "leagueGoals": 0,
+    "cupApps": 9,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alan-ogley-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "dave-bacuzzi-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 16,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "david-connor-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 30,
+    "leagueGoals": 4,
+    "cupApps": 8,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "mike-doyle-1946",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 20,
+    "leagueGoals": 7,
+    "cupApps": 7,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-heslop-1940",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 34,
+    "leagueGoals": 0,
+    "cupApps": 9,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "glyn-pardoe-1946",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 42,
+    "leagueGoals": 9,
+    "cupApps": 10,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "cliff-sear-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 19,
+    "leagueGoals": 1,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "colin-bell-1946",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 11,
+    "leagueGoals": 4,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "roy-cheetham-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 3.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "stan-horne-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 6,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bobby-kennedy-ardwick-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 35,
+    "leagueGoals": 1,
+    "cupApps": 10,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alan-oakes-1942",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 41,
+    "leagueGoals": 1,
+    "cupApps": 10,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ralph-brand-ardwick-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 17,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "johnny-crossan-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 40,
+    "leagueGoals": 12,
+    "cupApps": 9,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "matt-gray-ardwick-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 6,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 3.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-murray-ardwick-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 11,
+    "leagueGoals": 7,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "mike-summerbee-1942",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 42,
+    "leagueGoals": 8,
+    "cupApps": 10,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alf-wood-ardwick-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "neil-young-1944",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 35,
+    "leagueGoals": 14,
+    "cupApps": 9,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "vic-gomersall-1865",
+    "season": "1965-66",
+    "club": "ardwick",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "denis-atkins-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 42,
+    "leagueGoals": 0,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "chris-cattlin-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-coddington-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 40,
+    "leagueGoals": 1,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "peter-dinsdale-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 4,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "allan-gilliver-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 27,
+    "leagueGoals": 18,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "david-joy-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-legg-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tony-leighton-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 27,
+    "leagueGoals": 11,
+    "cupApps": 4,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-lynn-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 3,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "les-massie-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 22,
+    "leagueGoals": 8,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "kevin-mchale-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 40,
+    "leagueGoals": 7,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bob-mcnab-huddersfield-town-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 42,
+    "leagueGoals": 0,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "mick-meagan-huddersfield-town-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 32,
+    "leagueGoals": 0,
+    "cupApps": 4,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-nicholson-huddersfield-town-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 41,
+    "leagueGoals": 4,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "michael-ogrady-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 12,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-oldfield-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 42,
+    "leagueGoals": 0,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "johnny-quigley-huddersfield-town-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 41,
+    "leagueGoals": 1,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "steve-smith-huddersfield-town-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 17,
+    "leagueGoals": 1,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 3.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "derek-stokes-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 0,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ray-veall-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 11,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "don-weston-1865",
+    "season": "1965-66",
+    "club": "huddersfield-town",
+    "leagueApps": 13,
+    "leagueGoals": 6,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 2.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jim-herriot-small-heath-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 35,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "johnny-schofield-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 7,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "cammie-fraser-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 34,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "colin-green-1942",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ray-martin-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 34,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "malcolm-beard-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 36,
+    "leagueGoals": 10,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "winston-foster-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 36,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "terry-hennessey-small-heath-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. Marked as having left the club during the season.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "stan-lynn-small-heath-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 5,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "malcolm-page-small-heath-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 8,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "brian-sharples-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ron-wylie-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 38,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "eric-barber-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 2,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "mickey-bullock-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 4,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "mick-darrell-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 6,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ron-fenton-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 17,
+    "leagueGoals": 5,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 2.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "trevor-hockey-small-heath-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 25,
+    "leagueGoals": 2,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alec-jackson-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 40,
+    "leagueGoals": 8,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bobby-thomson-small-heath-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 28,
+    "leagueGoals": 6,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup. League subs 1.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "denis-thwaites-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 30,
+    "leagueGoals": 8,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "johnny-vincent-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 11,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "geoff-vowden-1865",
+    "season": "1965-66",
+    "club": "small-heath",
+    "leagueApps": 38,
+    "leagueGoals": 21,
+    "cupApps": 2,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Starts + substitute apps; cupApps = FA Cup + League Cup.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Birmingham_City_F.C._season (squad statistics table)"
+    ]
+  }
+]

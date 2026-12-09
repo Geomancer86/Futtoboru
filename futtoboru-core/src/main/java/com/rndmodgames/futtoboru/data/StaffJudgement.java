@@ -77,4 +77,31 @@ public class StaffJudgement implements Serializable {
         return "StaffJudgement[" + physical + "/" + technical + "/" + mental + "/" + keeper + " " + bias + " "
                 + network + "]";
     }
+    /** CAREER-04a: the judging groups by id (the skill ids of {@code engine.career.CraftLearning}) */
+    public static final List<String> GROUPS = List.of("physical", "technical", "mental", "keeper");
+
+    /** CAREER-04a: a judging skill by group id ({@link #GROUPS}); {@link #MIN} for an unknown group */
+    public int get(String group) {
+        return switch (group) {
+        case "physical" -> getPhysical();
+        case "technical" -> getTechnical();
+        case "mental" -> getMental();
+        case "keeper" -> getKeeper();
+        default -> MIN;
+        };
+    }
+
+    /** CAREER-04a: sets a judging skill by group id, kept on the scale; an unknown group is ignored */
+    public void set(String group, int value) {
+        Integer v = Math.max(MIN, Math.min(MAX, value));
+        switch (group) {
+        case "physical" -> physical = v;
+        case "technical" -> technical = v;
+        case "mental" -> mental = v;
+        case "keeper" -> keeper = v;
+        default -> {
+            // not a judging group
+        }
+        }
+    }
 }

@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1897,1,lomas-athletic,12,9,2,1,55,9,20,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897,2,lanus-athletic-club,12,10,0,2,39,8,20,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897,3,belgrano-athletic-club,12,9,1,2,47,15,19,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897,4,flores-athletic,12,6,1,5,44,22,13,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897,5,palermo-athletic-club,12,4,0,8,11,50,8,,SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897,6,belgrano-athletic-club-b,12,1,1,10,10,56,3,"Belgrano ""B"", second team of Belgrano Athletic; no club id in season.json (see RESEARCH.md)",SRC:https://www.rsssf.org/tablesa/arg1897.html
+1897,7,banfield-athletic-club,12,0,1,11,6,52,1,,SRC:https://www.rsssf.org/tablesa/arg1897.html

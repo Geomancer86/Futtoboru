@@ -1,0 +1,164 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "bill-brown-1931",
+      "peter-baker-1931",
+      "ron-henry-1934",
+      "danny-blanchflower-1926",
+      "maurice-norman-1934",
+      "dave-mackay-1934",
+      "terry-medwin-1932",
+      "john-white-1937",
+      "bobby-smith-1933",
+      "jimmy-greaves-1940",
+      "cliff-jones-1935"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-169: the XI of the 1962 FA Cup final only (the page's XI; Bill Nicholson; Danny Blanchflower captain. Winners Tottenham 3-1 Burnley). The headings of the page's XIs are swapped or missing as noted in the event `fa-1962-cup-final-tottenham-hotspur-burnley`; assigned by scorers and managers."
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "adam-blacklaw-1937",
+      "john-angus-1938",
+      "alex-elder-1941",
+      "jimmy-adamson-1929",
+      "tommy-cummings-1928",
+      "brian-miller-1937",
+      "john-connelly-1938",
+      "jimmy-mcilroy-1931",
+      "ray-pointer-1936",
+      "jimmy-robson-1939",
+      "gordon-harris-1940"
+    ],
+    "ground": "turf-moor",
+    "notes": "R-169: the XI of the 1962 FA Cup final only (the page's XI; Harry Potts; Jimmy Adamson captain. Beaten finalists, Tottenham 3-1 Burnley). The headings of the page's XIs are swapped or missing as noted in the event `fa-1962-cup-final-tottenham-hotspur-burnley`; assigned by scorers and managers."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "billy-ritchie-1936",
+      "bobby-shearer-1931",
+      "eric-caldow-1934",
+      "harold-davis-1933",
+      "bill-paterson-1930",
+      "jim-baxter-1939",
+      "alex-scott-1936",
+      "ian-mcmillan-1931",
+      "jimmy-millar-1934",
+      "ralph-brand-1936",
+      "davie-wilson-1939",
+      "doug-baillie-1937",
+      "ronnie-mckinnon-1940",
+      "willie-henderson-1944"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1961-1028-scottish-league-cup-final-rangers-hearts, press-1961-1218-scottish-league-cup-final-replay-rangers-hearts, press-1962-0421-scottish-cup-final-rangers-st-mirren (final-only lists, not a squad)."
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "gordon-marshall-1939",
+      "bobby-kirk-1927",
+      "david-holt-1936",
+      "john-cumming-1930",
+      "willie-polland-1934",
+      "billy-higgins-1940",
+      "danny-ferguson-1939",
+      "maurice-elliott-1942",
+      "willie-wallace-1865",
+      "alan-gordon-1944",
+      "johnny-hamilton-1935",
+      "jim-cruickshank-1941",
+      "norrie-davidson-1934",
+      "willie-bauld-1928",
+      "bobby-blackwood-1934"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1961-1028-scottish-league-cup-final-rangers-hearts, press-1961-1218-scottish-league-cup-final-replay-rangers-hearts (final-only lists, not a squad)."
+  },
+  {
+    "club": "st-mirren",
+    "players": [
+      "bobby-williamson-1933",
+      "bobby-campbell-1941",
+      "john-wilson-1865-3",
+      "rab-stewart-1932",
+      "jim-clunie-1933",
+      "george-mclean-1943",
+      "tommy-henderson-1943",
+      "tommy-bryceland-1939",
+      "don-kerrigan-1941",
+      "willie-fernie-1928",
+      "thor-beck-1865"
+    ],
+    "notes": "R-171: men named in the XIs of the final(s) printed in press-1962-0421-scottish-cup-final-rangers-st-mirren (final-only lists, not a squad)."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "costa-pereira-benfica-1865",
+      "mario-joao-1935",
+      "germano-benfica-1865",
+      "angelo-martins-1930",
+      "domiciano-cavem-1932",
+      "fernando-cruz-1940",
+      "jose-augusto-1937",
+      "eusebio-1942",
+      "jose-aguas-1930",
+      "mario-coluna-1935",
+      "antonio-simoes-1943"
+    ],
+    "notes": "R-172: the XI of the 1962 European Cup final only (5-3 v Real Madrid; not the whole squad); manager Bela Guttmann; Jose Aguas captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_final"
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-araquistain-1937",
+      "pedro-casado-1937",
+      "vicente-miera-1940",
+      "felo-real-madrid-1865",
+      "jose-santamaria-1929",
+      "pachin-1938",
+      "justo-tejada-1933",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1962 European Cup final only (3-5 v Benfica; not the whole squad); manager Miguel Munoz; Paco Gento captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_final"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "edgardo-madinabeytia-1932",
+      "feliciano-rivilla-1936",
+      "isacio-calleja-1936",
+      "ramiro-atletico-madrid-1865",
+      "chuzo-atletico-madrid-1865",
+      "jesus-glaria-1942",
+      "miguel-jones-1938",
+      "adelardo-rodriguez-1939",
+      "jorge-mendonca-atletico-madrid-1865",
+      "joaquin-peiro-1936",
+      "enrique-collar-1934"
+    ],
+    "notes": "R-172: the XI of the first 1962 Cup Winners' Cup final only (1-1 a.e.t. at Hampden Park; not the whole squad; in the replay Jorge Griffa replaced Chuzo); manager Jose Villalonga; Enrique Collar captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_Winners%27_Cup_final"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "giuliano-sarti-1933",
+      "amilcare-ferretti-fiorentina-1865",
+      "sergio-castelletti-1937",
+      "piero-gonfiantini-1937",
+      "alberto-orzan-1931",
+      "claudio-rimbaldo-1932",
+      "kurt-hamrin-1934",
+      "can-bartu-1936",
+      "lucio-dellangelo-1938",
+      "aurelio-milani-1934",
+      "gianfranco-petris-1936"
+    ],
+    "notes": "R-172: the XI of the first 1962 Cup Winners' Cup final only (1-1 a.e.t.; not the whole squad); manager Ferruccio Valcareggi; Alberto Orzan captain. Source: https://en.wikipedia.org/wiki/1962_European_Cup_Winners%27_Cup_final"
+  }
+]

@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1937-38,1,tranmere-rovers,42,23,10,9,81,41,56,champions; promoted,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,2,doncaster-rovers,42,21,12,9,74,49,54,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,3,hull-city,42,20,13,9,80,43,53,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,4,oldham-athletic,42,19,13,10,67,46,51,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,5,south-shields,42,20,11,11,84,59,51,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,6,rotherham-united,42,20,10,12,68,56,50,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,7,lincoln-city,42,19,8,15,66,50,46,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,8,crewe-alexandra,42,18,9,15,71,53,45,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,9,chester,42,16,12,14,77,72,44,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,10,wrexham,42,16,11,15,58,63,43,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,11,york-city,42,16,10,16,70,68,42,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,12,carlisle-united,42,15,9,18,57,67,39,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,13,new-brighton,42,15,8,19,60,61,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,14,bradford-city,42,14,10,18,66,69,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,15,burslem-port-vale,42,12,14,16,65,73,38,transferred to Third Division South,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,16,southport-central,42,12,14,16,53,82,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,17,rochdale,42,13,11,18,67,78,37,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,18,halifax-town,42,12,12,18,44,66,36,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,19,darlington,42,11,10,21,54,79,32,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,20,hartlepools-united,42,10,12,20,53,80,32,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,21,barrow,42,11,10,21,41,71,32,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,22,accrington-stanley,42,11,7,24,45,75,29,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League

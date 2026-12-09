@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1911-09-16,reforma-athletic-club-mexico-city,cf-pachuca,6,1,,SRC:https://www.rsssf.org/tablesm/mex1912.html;half-time 4-1
+1911-10-01,british-club-mexico-city,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""British Club dns""; no score"
+1911-10-15,british-club-mexico-city,reforma-athletic-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""British Club dns""; no score"
+1911-10-29,reforma-athletic-club-mexico-city,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""result unknown, Reforma won""; no score printed"
+1911-11-02,cf-pachuca,british-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""cancelled""; not played"
+1911-11-12,reforma-athletic-club-mexico-city,british-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""cancelled""; not played"
+1911-11-26,club-mexico-city-1910,reforma-athletic-club-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex1912.html
+1911-12-08,british-club-mexico-city,cf-pachuca,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""cancelled""; not played"
+1911-12-12,cf-pachuca,club-mexico-city-1910,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""unknown result, probably Club Mexico dns, Pachuca AC won probably awarded""; no score printed"
+1911-12-24,club-mexico-city-1910,british-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""cancelled""; not played"
+1912-01-01,cf-pachuca,reforma-athletic-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1912.html;printed ""unknown result, Pachuca AC won""; no score printed"
+1912-02-02,club-mexico-city-1910,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1912.html

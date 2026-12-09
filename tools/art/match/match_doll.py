@@ -16,8 +16,10 @@ right), 4 = N (away), 6 = W; odd numbers are the diagonals.
 """
 from __future__ import annotations
 
+import json
 import math
 from array import array
+from pathlib import Path
 
 PI = 3.141592653589793
 TAU = 2.0 * PI
@@ -91,9 +93,22 @@ def rot_z(v, a):
 BODY = {"thigh": .43, "shin": .43, "ankle": .07, "torso": .5, "neck": .06, "headR": .135, "upper": .29,
         "fore": .27, "hipW": .12, "shW": .215, "foot": .21}
 
-# frames per animation
-FRAMES = {"idle": 4, "run": 8, "kick": 4, "header": 3, "charge": 8, "fall": 4, "injured": 4, "celebrate": 4,
-          "throwin": 2, "catch": 3, "punch": 3, "walk": 8}
+# Keyframed poses (D-16) live in poses.json beside this file: one entry per frame, joint angles only.
+POSES_FILE = Path(__file__).resolve().parent / "poses.json"
+
+
+def load_poses(path: Path = POSES_FILE) -> dict:
+    """{state: [frame dict, ...]} from the JSON file; lists become tuples (the rasteriser indexes joints)."""
+    raw = json.loads(path.read_text(encoding="utf-8"))["poses"]
+    return {st: [{k: (tuple(v) if isinstance(v, list) else v) for k, v in fr.items()} for fr in frames]
+            for st, frames in raw.items()}
+
+
+KEYED = load_poses()
+
+# frames per animation: cyclic states are formulas below, keyed states count their frames in poses.json
+FRAMES = {"idle": 4, "run": 8, "charge": 8, "injured": 4, "celebrate": 4, "walk": 8, "dribble": 8, "dejected": 4, "tired": 4}
+FRAMES.update({st: len(frames) for st, frames in KEYED.items()})
 
 
 def pose(state: str, t: float) -> dict:
@@ -102,9 +117,10 @@ def pose(state: str, t: float) -> dict:
     P = {"legL": (0.03, 0.06), "legR": (-0.03, 0.06), "armL": (0.05, 0.2, 0.2), "armR": (0.05, 0.2, 0.2),
          "lean": 0.0, "roll": 0.0, "pitch": 0.0, "jump": 0.0, "ground": True}
 
-    def f(n):
-        return int(math.floor(t * n + 1e-6))
-
+    if state in KEYED:
+        frames = KEYED[state]
+        P.update(frames[int(math.floor(t * len(frames) + 1e-6))])
+        return P
     if state == "idle":
         b = S(t * TAU)
         P["armL"] = (0.05 + 0.03 * b, 0.2, 0.2)
@@ -126,38 +142,11 @@ def pose(state: str, t: float) -> dict:
         P["legL"], P["legR"] = leg(ph), leg(ph + PI)
         P["armL"] = (-0.3 * S(ph), 0.3, 0.1)
         P["armR"] = (0.3 * S(ph), 0.3, 0.1)
-    elif state == "kick":
-        k = f(4)
-        if k == 0:
-            P.update(legR=(-0.85, 1.45), legL=(0.15, 0.15), armL=(0.5, 0.4, 0.7), armR=(-0.4, 0.4, 0.55))
-        elif k == 1:
-            P.update(legR=(0.4, 0.3), legL=(0.1, 0.15), armL=(-0.3, 0.4, 0.75), armR=(0.3, 0.4, 0.6), lean=-0.05)
-        else:
-            P.update(legR=(1.25, 0.1), legL=(0.0, 0.2), armL=(-0.6, 0.3, 0.85), armR=(0.5, 0.3, 0.7), lean=-0.18)
-    elif state == "header":
-        k = f(3)
-        if k == 0:
-            P.update(legL=(0.4, 0.85), legR=(0.4, 0.85), armL=(-0.5, 0.6, 0.2), armR=(-0.5, 0.6, 0.2), lean=0.3)
-        elif k == 1:
-            P.update(jump=0.36, ground=False, legL=(-0.15, 0.9), legR=(0.05, 0.7), armL=(0.4, 0.5, 0.7),
-                     armR=(0.4, 0.5, 0.7), lean=-0.12)
-        else:
-            P.update(jump=0.42, ground=False, legL=(-0.25, 0.95), legR=(0.0, 0.7), armL=(0.2, 0.5, 0.9),
-                     armR=(0.2, 0.5, 0.9), lean=0.32)
     elif state == "charge":  # shoulder charge (fair in 1888)
         ph = t * TAU
         P["legL"] = (0.6 * S(ph), 0.3 + 0.9 * max(0.0, C(ph)))
         P["legR"] = (0.6 * S(ph + PI), 0.3 + 0.9 * max(0.0, C(ph + PI)))
         P.update(armL=(-0.2, 1.6, 0.05), armR=(0.3, 1.0, 0.35), lean=0.25, roll=0.34)
-    elif state == "fall":
-        k = f(4)
-        if k == 0:
-            P.update(legL=(0.6, 0.4), legR=(-0.6, 1.0), armL=(0.7, 0.3, 0.5), armR=(0.5, 0.3, 0.6), lean=0.5)
-        elif k == 1:
-            P.update(legL=(0.2, 0.5), legR=(-0.3, 0.6), armL=(1.3, 0.2, 0.4), armR=(1.2, 0.2, 0.4), pitch=0.85)
-        else:
-            P.update(legL=(0.1, 0.3), legR=(-0.1 + 0.1 * (k - 2), 0.2), armL=(1.6, 0.1, 0.75),
-                     armR=(1.5, 0.1, 0.6 + 0.1 * (k - 2)), pitch=1.52)
     elif state == "injured":  # on his back, clutching a knee
         w = S(t * TAU) * 0.15
         P.update(pitch=-1.5, legL=(1.1 + w, 1.8 + w), legR=(0.1, 0.1), armL=(1.25 + w, 0.7, 0.12),
@@ -166,32 +155,23 @@ def pose(state: str, t: float) -> dict:
         b = abs(S(t * TAU))
         P.update(armL=(2.85, 0.1, 0.38), armR=(2.85, 0.1, 0.38), jump=0.14 * b, ground=False,
                  legL=(0.1, 0.5 * b), legR=(-0.05, 0.5 * b))
-    elif state == "throwin":  # two-handed, from behind the head (1882 law)
-        k = f(2)
-        if k == 0:
-            P.update(armL=(2.75, 0.95, 0.18), armR=(2.75, 0.95, 0.18), lean=-0.15)
-        else:
-            P.update(armL=(1.65, 0.1, 0.15), armR=(1.65, 0.1, 0.15), lean=0.15)
-        P.update(legL=(0.25, 0.1), legR=(-0.2, 0.1))
-    elif state == "catch":  # keeper: reach, take, clutch to the chest
-        k = f(3)
-        if k == 0:
-            P.update(armL=(1.9, 0.2, 0.25), armR=(1.9, 0.2, 0.25), legL=(0.2, 0.3), legR=(-0.1, 0.3), lean=0.1)
-        elif k == 1:
-            P.update(armL=(1.45, 0.6, 0.2), armR=(1.45, 0.6, 0.2), legL=(0.15, 0.25), legR=(-0.05, 0.25))
-        else:
-            P.update(armL=(0.75, 1.75, 0.22), armR=(0.75, 1.75, 0.22), legL=(0.1, 0.2), legR=(-0.05, 0.2),
-                     lean=0.18)
-    elif state == "punch":  # keeper: two-fisted punch clear (keepers could be charged, so they punched)
-        k = f(3)
-        if k == 0:
-            P.update(armL=(0.7, 1.9, 0.15), armR=(0.7, 1.9, 0.15), legL=(0.4, 0.8), legR=(0.3, 0.8), lean=0.1)
-        elif k == 1:
-            P.update(armL=(2.55, 0.05, 0.12), armR=(2.55, 0.05, 0.12), jump=0.28, ground=False,
-                     legL=(-0.1, 0.7), legR=(0.1, 0.5), lean=-0.1)
-        else:
-            P.update(armL=(2.2, 0.3, 0.3), armR=(2.2, 0.3, 0.3), jump=0.12, ground=False, legL=(0.0, 0.4),
-                     legR=(0.1, 0.3), lean=0.05)
+    elif state == "dribble":  # run with the ball at the feet: shorter stride, head down, arms out for balance
+        ph = t * TAU
+
+        def leg(p):
+            return (0.55 * S(p), 0.3 + 0.95 * max(0.0, C(p)))
+        P["legL"], P["legR"] = leg(ph), leg(ph + PI)
+        P["armL"] = (-0.45 * S(ph), 0.9, 0.38)
+        P["armR"] = (0.45 * S(ph), 0.9, 0.38)
+        P["lean"] = 0.3
+    elif state == "dejected":  # after conceding: head down, shoulders sagging, hands on the hips
+        b = S(t * TAU)
+        P.update(armL=(0.1 + 0.03 * b, 0.2, 0.14), armR=(0.1 - 0.03 * b, 0.2, 0.14), lean=0.3 + 0.02 * b,
+                 legL=(0.03, 0.06), legR=(-0.03, 0.06))
+    elif state == "tired":  # ANIM-09: worn out in a stoppage: bent over, hands on the knees, heaving
+        b = S(t * TAU)
+        P.update(armL=(0.75, 0.15, 0.12), armR=(0.75, 0.15, 0.12), lean=0.55 + 0.04 * b, pitch=0.0,
+                 legL=(0.12, 0.3), legR=(-0.1, 0.3))
     return P
 
 
@@ -215,6 +195,54 @@ class Geo:
                 x0, x1 = min(x0, x), max(x1, x)
                 y0, y1 = min(y0, y), max(y1, y)
         return x0, y0, x1, y1
+
+
+def slab(plot, c, a, b, ha, hb, nn, key, step):
+    """A flat rectangle centred on c spanned by unit axes a and b (half sizes ha, hb), normal nn."""
+    i = -ha
+    while i <= ha + 1e-9:
+        j = -hb
+        while j <= hb + 1e-9:
+            plot(add(c, add(scl(a, i), scl(b, j))), nn, key)
+            j += step
+        i += step
+
+
+def draw_tray(look, item, tc, tR, tU, tF, neck_t, height, depth, plot, capsule, sphere, step):
+    """VIEW-HAWKERS-ART: the tray (on a neck strap) or box a vendor carries at the waist, and the wares on it.
+    look['ware'] is pies, drinks, cards or programmes; the ware materials are read by match_art.people_colour."""
+    hw = 0.27
+    if item == "tray":  # the strap tips the tray towards whoever looks at him
+        tilt = 0.5
+        tF, tU = norm(add(scl(tF, cos(tilt)), scl(tU, -sin(tilt)))), norm(add(scl(tU, cos(tilt)), scl(tF, sin(tilt))))
+    top = add(tc, scl(tU, height * 0.5))
+    wood = ("tray",)
+    slab(plot, top, tR, tF, hw, depth, tU, wood, step)                                # the top
+    hh = height * 0.5
+    slab(plot, add(tc, scl(tF, depth)), tR, tU, hw, hh, tF, wood, step)               # the front
+    for side in (1, -1):
+        slab(plot, add(tc, scl(tR, side * hw)), tF, tU, depth, hh, scl(tR, side), wood, step)
+    if item == "tray":  # the neck strap runs from his shoulders to the back corners of the tray
+        for side in (1, -1):
+            a = add(neck_t, scl(tR, side * 0.1))
+            b = add(add(top, scl(tR, side * hw)), scl(tF, -depth))
+            capsule(a, b, 0.022, lambda t, nn: ("strap",))
+    ware = look.get("ware")
+    if ware == "pies":
+        for r, z in enumerate((-0.09, 0.07)):
+            for c in (-0.18, 0.0, 0.18):
+                sphere(add(add(top, add(scl(tR, c), scl(tF, z))), scl(tU, 0.06)), 0.07, lambda nn: ("pie",))
+    elif ware == "drinks":
+        for c in (-0.2, -0.1, 0.0, 0.1, 0.2):
+            a = add(add(top, scl(tR, c)), scl(tF, -0.02))
+            capsule(add(a, scl(tU, 0.03)), add(a, scl(tU, 0.34)), 0.036, lambda t, nn: ("bottle",))
+    elif ware == "cards":  # a flat stack of printed cards
+        for k in range(6):
+            slab(plot, add(add(top, scl(tU, 0.012 + 0.022 * k)), scl(tR, 0.02 * (k % 2))), tR, tF, 0.16, 0.11, tU,
+                 ("card",), step)
+    elif ware == "programmes":  # booklets standing on end in a row, faces to the front
+        for c in (-0.2, -0.1, 0.0, 0.1, 0.2):
+            slab(plot, add(add(top, scl(tU, 0.13)), scl(tR, c)), tR, tU, 0.045, 0.13, tF, ("prog",), step)
 
 
 def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
@@ -391,13 +419,25 @@ def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
             p = add(neck_t, add(scl(tR, 0.22 * rr * cx), scl(tF, 0.115 * rr * sz)))
             plot(p, tU, ("shirt", -0.22 * rr * cx, 1.0, th) if player else ("jacket",))
         rr += step / 0.19
-    if not player:  # coat skirt below the waist
+    if not player and look.get("coat") != "short":  # coat skirt below the waist
         for i in range(7):
             v = -i / 6 * 0.22
             for cx, sz, th in ring:
                 nn = norm(add(scl(tR, cx), scl(tF, sz)))
                 p = add(add(hip_t, scl(tU, v)), add(scl(tR, 0.16 * cx), scl(tF, 0.115 * sz)))
                 plot(p, nn, ("jacket",))
+
+    # a vendor's tray (VIEW-HAWKERS-ART): waist height, in front of him, his hands on its sides
+    item = look.get("item")
+    tray = item in ("tray", "box")
+    if tray:
+        tdep, thigh_ = (0.17, 0.05) if item == "tray" else (0.15, 0.17)
+        tc = add(add(hip_t, scl(tU, 0.16)), scl(tF, 0.12 + tdep))
+        for nm, side in (("L", 1), ("R", -1)):
+            A = arms[nm]
+            A["hand"] = add(tc, add(scl(tR, -side * 0.27), scl(tF, -0.04)))
+            mid = scl(add(A["sh"], A["hand"]), 0.5)
+            A["el"] = add(add(mid, scl(tR, -side * 0.07)), scl(tU, -0.04))
 
     # arms: long sleeves to the wrist
     for nm, side in (("L", 1), ("R", -1)):
@@ -419,8 +459,10 @@ def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
         cap = "cap" if u > 0.2 else ("peak" if (f > 0.55 and -0.05 < u < 0.35) else "")
         if u > 0.38 or (f < -0.25 and u > -0.55):
             base = "hair"
-        elif f > 0.8 and -0.48 < u < -0.15 and abs(s) < 0.48:
+        elif f > 0.5 and -0.8 < u < -0.05 and abs(s) < 0.5:
             base = "tache"
+        elif f > 0.2 and -1.0 < u < -0.05:
+            base = "beard"  # SPR-01: jaw and chin; kits draw it as skin, the look overlay as a full beard
         else:
             base = "skin"
         if hat == "cap":
@@ -440,7 +482,13 @@ def render(state: str, frame: int, direction: int, S: int, look: dict) -> Geo:
         capsule(add(head_t, scl(up_b, 0.09)), add(head_t, scl(up_b, 0.30)), 0.10, lambda t, nn: ("hat",))
     if hat == "helmet":  # custodian helmet
         sphere(add(head_t, scl(up_b, 0.1)), 0.12, lambda nn: ("hat",))
-    item = look.get("item")
+    if look.get("apron"):  # a white apron hung from the waist over the thighs
+        for i in range(0, 15):
+            v = 0.10 - i * 0.032
+            for j in range(-5, 6):
+                plot(add(add(hip_t, scl(tU, v)), add(scl(tR, j * 0.028), scl(tF, 0.128))), tF, ("apron",))
+    if tray:
+        draw_tray(look, item, tc, tR, tU, tF, neck_t, thigh_, tdep, plot, capsule, sphere, step)
     if item == "bucket":  # trainer: bucket in the right hand, sponge in the left
         hand = arms["R"]["hand"]
         capsule(add(hand, (0.0, -0.08, 0.0)), add(hand, (0.0, -0.26, 0.0)), 0.08, lambda t, nn: ("bucket",))

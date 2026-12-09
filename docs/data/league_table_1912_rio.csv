@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1912,1,paysandu-cricket-club,14,11,2,1,64,13,24,champions,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,2,clube-de-regatas-do-flamengo,14,10,2,2,65,16,22,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,3,america-football-club-rio,14,9,2,3,37,16,20,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,4,rio-cricket-and-athletic-association,14,7,3,4,29,19,17,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,5,fluminense-football-club,14,7,2,5,27,25,16,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,6,bangu-athletic-club,14,2,1,11,24,51,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,6,sao-cristovao-rio,14,2,1,11,10,46,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm
+1912,8,mangueira-rio,14,1,1,12,10,79,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1912.htm

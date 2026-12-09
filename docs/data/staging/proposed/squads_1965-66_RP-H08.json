@@ -1,0 +1,1705 @@
+{
+  "batch": "RP-H08",
+  "season": "1965-66",
+  "clubs": [
+    {
+      "club": "partick-thistle",
+      "players": [
+        {
+          "printed": "Jim Gray",
+          "id": "jim-gray-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "David Closs",
+          "id": "david-closs-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "George Muir",
+          "id": "george-muir-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Eric Norman",
+          "id": "eric-norman-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John Harvey",
+          "id": "john-harvey-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-harvey-1865",
+            "john-harvey-1865-2",
+            "john-harvey-1865-3"
+          ]
+        },
+        {
+          "printed": "Tommy Gibb",
+          "id": "tommy-gibb-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "tommy-gibb-1944"
+          ]
+        },
+        {
+          "printed": "Joe Hogan",
+          "id": "joe-hogan-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "joe-hogan-1865"
+          ]
+        },
+        {
+          "printed": "Thomas Rae",
+          "id": "thomas-rae-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "thomas-rae-1865"
+          ]
+        },
+        {
+          "printed": "Andy Roxburgh",
+          "id": "andy-roxburgh-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Dave McParland",
+          "id": "dave-mcparland-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Brian Gallagher",
+          "id": "brian-gallagher-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1965-10-16, 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Jack Campbell",
+          "id": "jack-campbell-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Billy Cunningham",
+          "id": "billy-cunningham-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Donnie McKinnon",
+          "id": "donnie-mckinnon-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Dan McLindon",
+          "id": "dan-mclindon-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "dan-mclindon-1865"
+          ]
+        },
+        {
+          "printed": "Billy Hainey",
+          "id": "billy-hainey-u",
+          "club": "partick-thistle",
+          "evidence": "named in the partick-thistle line-up on londonhearts in: 1966-02-12",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-10-16",
+          "url": "https://londonhearts.com/scores/games/196510161.html",
+          "match": "Division 1, Partick Thistle 3-3 Hearts"
+        },
+        {
+          "date": "1966-02-12",
+          "url": "https://londonhearts.com/scores/games/196602121.html",
+          "match": "Division 1, Hearts 3-1 Partick Thistle"
+        }
+      ],
+      "count": 16
+    },
+    {
+      "club": "st-johnstone",
+      "players": [
+        {
+          "printed": "Michael McVitie",
+          "id": "michael-mcvitie-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Charlie McFadyen",
+          "id": "charlie-mcfadyen-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "charlie-mcfadyen-1865"
+          ]
+        },
+        {
+          "printed": "Bill McCarry",
+          "id": "bill-mccarry-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "bill-mccarry-1865"
+          ]
+        },
+        {
+          "printed": "Willie Renton",
+          "id": "willie-renton-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Gordon Whitelaw",
+          "id": "gordon-whitelaw-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "gordon-whitelaw-1865"
+          ]
+        },
+        {
+          "printed": "James Kerray",
+          "id": "james-kerray-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Alastair Murray Littlejohn",
+          "id": "alastair-littlejohn-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Neil Duffy",
+          "id": "neil-duffy-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Bobby Kemp",
+          "id": "bobby-kemp-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Andrew Johnston Michie",
+          "id": "andrew-michie-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Ian Cowan",
+          "id": "ian-cowan-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Ian McPhee",
+          "id": "ian-mcphee-u",
+          "club": "st-johnstone",
+          "evidence": "named in the st-johnstone line-up on londonhearts in: 1966-01-15",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "ian-mcphee-1865"
+          ]
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-09-25",
+          "url": "https://londonhearts.com/scores/games/196509251.html",
+          "match": "Division 1, St Johnstone 3-2 Hearts"
+        },
+        {
+          "date": "1966-01-15",
+          "url": "https://londonhearts.com/scores/games/196601151.html",
+          "match": "Division 1, Hearts 0-0 St Johnstone"
+        }
+      ],
+      "count": 12
+    },
+    {
+      "club": "clyde",
+      "players": [
+        {
+          "printed": "John Wright",
+          "id": "john-wright-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-wright-1865",
+            "john-wright-1878",
+            "john-wright-1865-2",
+            "john-wright-rotherham-united-1865",
+            "john-wright-1916"
+          ]
+        },
+        {
+          "printed": "Harry Glasgow",
+          "id": "harry-glasgow-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "David G M Soutar",
+          "id": "david-soutar-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John McHugh",
+          "id": "john-mchugh-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-mchugh-1909"
+          ]
+        },
+        {
+          "printed": "James Fraser",
+          "id": "james-fraser-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "james-fraser-1865",
+            "james-fraser-1865-2"
+          ]
+        },
+        {
+          "printed": "David [1933] White",
+          "id": "david-white-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "david-white-1865"
+          ]
+        },
+        {
+          "printed": "Sam Hastings",
+          "id": "sam-hastings-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Joe Gilroy",
+          "id": "joe-gilroy-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Kenneth Knox",
+          "id": "kenneth-knox-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-02-09",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Alex Bryce",
+          "id": "alex-bryce-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "alex-bryce-1944"
+          ]
+        },
+        {
+          "printed": "Ian Duncan Stewart",
+          "id": "ian-stewart-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-12-11, 1966-04-16, 1966-02-09, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "ian-stewart-1961"
+          ]
+        },
+        {
+          "printed": "Tommy McCulloch",
+          "id": "tommy-mcculloch-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1966-04-16, 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "tommy-mcculloch-1934"
+          ]
+        },
+        {
+          "printed": "Eddie Mulheron",
+          "id": "eddie-mulheron-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1966-04-16, 1966-02-09",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Sammy Reid",
+          "id": "sammy-reid-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1966-04-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Malcolm Graham McFarlane",
+          "id": "malcolm-mcfarlane-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1966-04-16",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Richard J Staite",
+          "id": "richard-staite-u",
+          "club": "clyde",
+          "evidence": "named in the clyde line-up on londonhearts in: 1965-08-21",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-12-11",
+          "url": "https://londonhearts.com/scores/games/196512111.html",
+          "match": "Division 1, Hearts 4-1 Clyde"
+        },
+        {
+          "date": "1966-04-16",
+          "url": "https://londonhearts.com/scores/games/196604161.html",
+          "match": "Division 1, Clyde 0-1 Hearts"
+        },
+        {
+          "date": "1966-02-09",
+          "url": "https://londonhearts.com/scores/games/196602091.html",
+          "match": "Scottish Cup R1, Hearts 2-1 Clyde"
+        },
+        {
+          "date": "1965-08-21",
+          "url": "https://londonhearts.com/scores/games/196508211.html",
+          "match": "League Cup section, Hearts 1-2 Clyde"
+        }
+      ],
+      "count": 16
+    },
+    {
+      "club": "greenock-morton",
+      "players": [
+        {
+          "printed": "Erik Sorensen",
+          "id": "erik-sorensen-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John Loughlan",
+          "id": "john-loughlan-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Jim Kennedy",
+          "id": "jim-kennedy-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "jim-kennedy-1934"
+          ]
+        },
+        {
+          "printed": "Morris Stevenson",
+          "id": "morris-stevenson-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "morris-stevenson-1943"
+          ]
+        },
+        {
+          "printed": "John Madsen",
+          "id": "john-madsen-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-madsen-1937"
+          ]
+        },
+        {
+          "printed": "Hugh Mair Strachan",
+          "id": "hugh-strachan-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "hugh-strachan-1939"
+          ]
+        },
+        {
+          "printed": "David Craig Watson",
+          "id": "david-watson-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "david-watson-1865",
+            "david-watson-1865-2",
+            "david-watson-1946",
+            "david-watson-portsmouth-1865",
+            "david-watson-1896"
+          ]
+        },
+        {
+          "printed": "Preben Arentoft",
+          "id": "preben-arentoft-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "preben-arentoft-1942"
+          ]
+        },
+        {
+          "printed": "Tommy Halliday",
+          "id": "tommy-halliday-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Allan McGraw",
+          "id": "allan-mcgraw-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20, 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "allan-mcgraw-1939"
+          ]
+        },
+        {
+          "printed": "Jackie Graham",
+          "id": "jackie-graham-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1965-11-20",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John Boyd",
+          "id": "john-boyd-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-boyd-1926",
+            "john-boyd-bolton-wanderers-1865"
+          ]
+        },
+        {
+          "printed": "John Smith",
+          "id": "john-smith-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-smith-1866-2",
+            "john-smith-1865-2",
+            "john-smith-1865-3",
+            "john-smith-1865-5",
+            "john-smith-1898",
+            "john-smith-1865-6",
+            "john-smith-swindon-town-1865",
+            "john-smith-wolverhampton-wanderers-1865",
+            "john-smith-nottingham-forest-1865",
+            "john-smith-1865-hamilton-academical",
+            "john-smith-1865-rangers",
+            "john-smith-bury-1865",
+            "john-smith-rochdale-1865"
+          ]
+        },
+        {
+          "printed": "Joe Harper",
+          "id": "joe-harper-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "joe-harper-1948"
+          ]
+        },
+        {
+          "printed": "Walter Borthwick",
+          "id": "walter-borthwick-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Flemming Nielsen",
+          "id": "flemming-nielsen-u",
+          "club": "greenock-morton",
+          "evidence": "named in the greenock-morton line-up on londonhearts in: 1966-03-19",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-11-20",
+          "url": "https://londonhearts.com/scores/games/196511201.html",
+          "match": "Division 1, Hearts 2-1 Morton"
+        },
+        {
+          "date": "1966-03-19",
+          "url": "https://londonhearts.com/scores/games/196603191.html",
+          "match": "Division 1, Morton 0-3 Hearts"
+        }
+      ],
+      "count": 16
+    },
+    {
+      "club": "st-mirren",
+      "players": [
+        {
+          "printed": "James Thorburn",
+          "id": "james-thorburn-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Robert Murray",
+          "id": "robert-murray-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "robert-murray-1865",
+            "robert-murray-1865-aberdeen",
+            "robert-murray-1915"
+          ]
+        },
+        {
+          "printed": "Alex Clark",
+          "id": "alex-clark-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "David Mitchell",
+          "id": "david-mitchell-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "david-mitchell-1865"
+          ]
+        },
+        {
+          "printed": "Jim Kiernan",
+          "id": "jim-kiernan-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "jim-kiernan-1865"
+          ]
+        },
+        {
+          "printed": "Bobby Pinkerton",
+          "id": "bobby-pinkerton-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Thomas Smith Robertson",
+          "id": "thomas-robertson-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "thomas-robertson-1865",
+            "thomas-robertson-1865-2",
+            "thomas-robertson-1865-4"
+          ]
+        },
+        {
+          "printed": "Kenny Aird",
+          "id": "kenny-aird-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "kenny-aird-1947"
+          ]
+        },
+        {
+          "printed": "Gerry Queen",
+          "id": "gerry-queen-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Archie Gemmill",
+          "id": "archie-gemmill-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "archie-gemmill-1947"
+          ]
+        },
+        {
+          "printed": "Bobby Adamson",
+          "id": "bobby-adamson-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1965-12-25, 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "bobby-adamson-1865"
+          ]
+        },
+        {
+          "printed": "Jim Clunie",
+          "id": "jim-clunie-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "jim-clunie-1933"
+          ]
+        },
+        {
+          "printed": "Alec McLaughlin",
+          "id": "alec-mclaughlin-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Billy Faulds",
+          "id": "billy-faulds-u",
+          "club": "st-mirren",
+          "evidence": "named in the st-mirren line-up on londonhearts in: 1966-04-30",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-12-25",
+          "url": "https://londonhearts.com/scores/games/196512251.html",
+          "match": "Division 1, Hearts 4-0 St Mirren"
+        },
+        {
+          "date": "1966-04-30",
+          "url": "https://londonhearts.com/scores/games/196604301.html",
+          "match": "Division 1, St Mirren 1-1 Hearts"
+        }
+      ],
+      "count": 14
+    },
+    {
+      "club": "stirling-albion-fc",
+      "players": [
+        {
+          "printed": "William Donnachie Taylor",
+          "id": "william-taylor-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "william-taylor-darlington-1865",
+            "william-taylor-1898"
+          ]
+        },
+        {
+          "printed": "John McGuinness",
+          "id": "john-mcguinness-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18, 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Robert Sutherland",
+          "id": "robert-sutherland-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Willie Reid",
+          "id": "willie-reid-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "willie-reid-1865",
+            "willie-reid-1865-third-lanark"
+          ]
+        },
+        {
+          "printed": "Andrew Rogerson",
+          "id": "andrew-rogerson-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18, 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Tommy Anderson",
+          "id": "tommy-anderson-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18, 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "tommy-anderson-1865"
+          ]
+        },
+        {
+          "printed": "Donald Shaw Bowie",
+          "id": "donald-bowie-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Bobby Dickson",
+          "id": "bobby-dickson-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Jim Fleming",
+          "id": "jim-fleming-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18, 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [
+            "jim-fleming-1942"
+          ],
+          "overlapStaging": [
+            "jim-fleming-1865",
+            "jim-fleming-1942"
+          ]
+        },
+        {
+          "printed": "Les Grant Thomson",
+          "id": "les-thomson-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18, 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Henry Hall",
+          "id": "henry-hall-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1965-12-18, 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "henry-hall-1948"
+          ]
+        },
+        {
+          "printed": "Willie Murray",
+          "id": "willie-murray-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "willie-murray-1954"
+          ]
+        },
+        {
+          "printed": "Bobby Duncan",
+          "id": "bobby-duncan-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "William Livingstone Cunningham",
+          "id": "william-cunningham-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "william-cunningham-1865"
+          ]
+        },
+        {
+          "printed": "Danny McKinnon",
+          "id": "danny-mckinnon-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "James Kerray",
+          "id": "james-kerray-stirling-albion-fc-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23",
+          "born": null,
+          "position": null,
+          "sameNameAs": "same printed name at another club in this batch; not merged",
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "David Bell Grant",
+          "id": "david-grant-u",
+          "club": "stirling-albion-fc",
+          "evidence": "named in the stirling-albion-fc line-up on londonhearts in: 1966-04-23",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-12-18",
+          "url": "https://londonhearts.com/scores/games/196512181.html",
+          "match": "Division 1, Stirling Albion 2-2 Hearts"
+        },
+        {
+          "date": "1966-04-23",
+          "url": "https://londonhearts.com/scores/games/196604231.html",
+          "match": "Division 1, Hearts 1-1 Stirling Albion"
+        }
+      ],
+      "count": 17
+    },
+    {
+      "club": "hamilton-academical",
+      "players": [
+        {
+          "printed": "Billy Lamont",
+          "id": "billy-lamont-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Sam Forrest",
+          "id": "sam-forrest-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "sam-forrest-1865"
+          ]
+        },
+        {
+          "printed": "Pat Holton",
+          "id": "pat-holton-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Andrew Bowman",
+          "id": "andrew-bowman-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Jim Small",
+          "id": "jim-small-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Robert McCann",
+          "id": "robert-mccann-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "David Currie",
+          "id": "david-currie-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Stan Anderson",
+          "id": "stan-anderson-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [
+            "stan-anderson-1933"
+          ],
+          "overlapStaging": [
+            "stan-anderson-1933"
+          ]
+        },
+        {
+          "printed": "Willie Forsyth",
+          "id": "willie-forsyth-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John Gilmour",
+          "id": "john-gilmour-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John Frye",
+          "id": "john-frye-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1965-08-25, 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "William Douglas Hinshelwood",
+          "id": "william-hinshelwood-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Bobby Gaughan",
+          "id": "bobby-gaughan-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Allan King",
+          "id": "allan-king-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Robert Alexander",
+          "id": "robert-alexander-u",
+          "club": "hamilton-academical",
+          "evidence": "named in the hamilton-academical line-up on londonhearts in: 1966-01-08",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-08-25",
+          "url": "https://londonhearts.com/scores/games/196508251.html",
+          "match": "Division 1, Hearts 2-0 Hamilton"
+        },
+        {
+          "date": "1966-01-08",
+          "url": "https://londonhearts.com/scores/games/196601081.html",
+          "match": "Division 1, Hamilton 0-1 Hearts"
+        }
+      ],
+      "count": 15
+    },
+    {
+      "club": "falkirk",
+      "players": [
+        {
+          "printed": "William Murdoch Morrison Whigham",
+          "id": "william-whigham-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John (Ian) Hunter",
+          "id": "john-hunter-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-hunter-1865",
+            "john-hunter-1865-2",
+            "john-hunter-1865-6",
+            "john-hunter-1865-5",
+            "john-hunter-preston-north-end-1865",
+            "john-hunter-1865-dundee",
+            "john-hunter-reading-1865"
+          ]
+        },
+        {
+          "printed": "James Rowan",
+          "id": "james-rowan-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Billy Fulton",
+          "id": "billy-fulton-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Thomas S Lowry",
+          "id": "thomas-lowry-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "John Lambie",
+          "id": "john-lambie-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": [
+            "john-lambie-1865",
+            "john-lambie-1941"
+          ]
+        },
+        {
+          "printed": "Jim McManus",
+          "id": "jim-mcmanus-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Victor McKinney",
+          "id": "victor-mckinney-u",
+          "club": "falkirk",
+          "evidence": "named in the falkirk line-up on londonhearts in: 1966-03-26",
+          "born": null,
+          "position": null,
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ],
+      "matches": [
+        {
+          "date": "1965-11-27",
+          "url": "https://londonhearts.com/scores/games/196511271.html",
+          "match": "Division 1, Falkirk 0-1 Hearts"
+        },
+        {
+          "date": "1966-03-26",
+          "url": "https://londonhearts.com/scores/games/196603261.html",
+          "match": "Division 1, Hearts 1-2 Falkirk"
+        }
+      ],
+      "count": 8
+    },
+    {
+      "club": "dundee",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Dundee_F.C._season",
+      "players": [
+        {
+          "printed": "Carl Bertelsen",
+          "id": "carl-bertelsen-1937",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 15 league apps, 6 league goals",
+          "born": "1937-11-15",
+          "bornSource": "https://en.wikipedia.org/wiki/Carl_Bertelsen (infobox and lead agree)",
+          "position": "forward",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Kenny Cameron",
+          "id": "kenny-cameron-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 28 league apps, 12 league goals",
+          "born": null,
+          "bornSource": null,
+          "position": "forward",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "kenny-cameron-1943"
+          ],
+          "birth_dates_seen": [
+            "1943-07-15 (own article, infobox and lead)",
+            "1943-07-02 (existing staging record kenny-cameron-1943)"
+          ]
+        },
+        {
+          "printed": "Bobby Cox",
+          "id": "bobby-cox-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 27 league apps, 0 league goals",
+          "born": "1934-01-24",
+          "bornSource": "https://en.wikipedia.org/wiki/Bobby_Cox_(footballer) (infobox and lead agree)",
+          "position": "defender",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "bobby-cox-1934"
+          ]
+        },
+        {
+          "printed": "Ally Donaldson",
+          "id": "ally-donaldson-1943",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 29 league apps, 0 league goals",
+          "born": "1943-11-27",
+          "bornSource": "https://en.wikipedia.org/wiki/Ally_Donaldson (infobox and lead agree)",
+          "position": "goalkeeper",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Jim Easton",
+          "id": "jim-easton-1940",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 34 league apps, 0 league goals",
+          "born": "1940-09-03",
+          "bornSource": "https://en.wikipedia.org/wiki/Jim_Easton (infobox and lead agree)",
+          "position": "midfielder",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": []
+        },
+        {
+          "printed": "Alex Hamilton",
+          "id": "alex-hamilton-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 22 league apps, 0 league goals",
+          "born": "1936-04-05",
+          "bornSource": "https://en.wikipedia.org/wiki/Alex_Hamilton_(footballer,_born_1936) (infobox and lead agree)",
+          "position": "defender",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "alex-hamilton-1865",
+            "alex-hamilton-1936"
+          ]
+        },
+        {
+          "printed": "Jim McLean",
+          "id": "jim-mclean-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 27 league apps, 6 league goals",
+          "born": null,
+          "bornSource": null,
+          "position": "forward",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "jim-mclean-1937"
+          ],
+          "birth_dates_seen": [
+            "1937-08-02 (own article, infobox and lead)",
+            "1937-04-21 (existing staging record jim-mclean-1937)"
+          ]
+        },
+        {
+          "printed": "George Ryden",
+          "id": "george-ryden-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 4 league apps, 0 league goals",
+          "born": "1940-07-14",
+          "bornSource": "https://en.wikipedia.org/wiki/George_Ryden (infobox and lead agree)",
+          "position": "forward",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "george-ryden-1940"
+          ]
+        },
+        {
+          "printed": "Jocky Scott",
+          "id": "jocky-scott-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 7 league apps, 0 league goals",
+          "born": "1948-01-14",
+          "bornSource": "https://en.wikipedia.org/wiki/Jocky_Scott (infobox and lead agree)",
+          "position": "forward",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "jocky-scott-1948"
+          ]
+        },
+        {
+          "printed": "Sammy Wilson",
+          "id": "sammy-wilson-dundee-u",
+          "club": "dundee",
+          "evidence": "1965-66 Dundee season page table (Division One): 7 league apps, 3 league goals",
+          "born": null,
+          "bornSource": null,
+          "position": "forward",
+          "positionSource": "season page table, column Pos",
+          "overlapPack": [],
+          "overlapStaging": [
+            "sammy-wilson-1931",
+            "sammy-wilson-1865"
+          ],
+          "birth_dates_seen": [
+            "1936-11-30 (infobox and lead)",
+            "1937 (page title Sammy_Wilson_(footballer,_born_1937))"
+          ]
+        }
+      ],
+      "count": 10
+    }
+  ],
+  "notes": "Line-up evidence only (no birth dates, no positions printed) except Dundee, whose births come from each man's own Wikipedia article. overlapPack/overlapStaging = same-name records already present (name only: NOT linked, no claim they are the same man). Ids ending -u have unknown birth.",
+  "overlaps": [
+    {
+      "club": "st-johnstone",
+      "printed": "Willie Coburn",
+      "pack_ids_same_club": [
+        "willie-coburn-1941"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15"
+    },
+    {
+      "club": "st-johnstone",
+      "printed": "Ron McKinven",
+      "pack_ids_same_club": [
+        "ron-mckinven-1936"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the st-johnstone line-up on londonhearts in: 1965-09-25, 1966-01-15"
+    },
+    {
+      "club": "falkirk",
+      "printed": "John Markie",
+      "pack_ids_same_club": [
+        "john-markie-1944"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+    },
+    {
+      "club": "falkirk",
+      "printed": "Doug Baillie",
+      "pack_ids_same_club": [
+        "doug-baillie-1937"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+    },
+    {
+      "club": "falkirk",
+      "printed": "Doug Moran",
+      "pack_ids_same_club": [
+        "doug-moran-1934"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+    },
+    {
+      "club": "falkirk",
+      "printed": "Johnny Graham",
+      "pack_ids_same_club": [
+        "johnny-graham-1945"
+      ],
+      "link": "none (name only)",
+      "evidence": "named in the falkirk line-up on londonhearts in: 1965-11-27, 1966-03-26"
+    },
+    {
+      "club": "dundee",
+      "printed": "Kenny Cameron",
+      "existing_staging_id": "kenny-cameron-1943",
+      "existing_born": "1943-07-02",
+      "article_born": "1943-07-15",
+      "article": "see birth_dates_seen",
+      "link": "none: staging record shows no club; PM to decide",
+      "proposed_id": "kenny-cameron-dundee-u"
+    },
+    {
+      "club": "dundee",
+      "printed": "Bobby Cox",
+      "existing_staging_id": "bobby-cox-1934",
+      "existing_born": "1934-01-24",
+      "article_born": "1934-01-24",
+      "article": "https://en.wikipedia.org/wiki/Bobby_Cox_(footballer) (infobox and lead agree)",
+      "link": "none: staging record shows no club; PM to decide",
+      "proposed_id": "bobby-cox-dundee-u"
+    },
+    {
+      "club": "dundee",
+      "printed": "Alex Hamilton",
+      "existing_staging_id": "alex-hamilton-1936",
+      "existing_born": "1936-04-05",
+      "article_born": "1936-04-05",
+      "article": "https://en.wikipedia.org/wiki/Alex_Hamilton_(footballer,_born_1936) (infobox and lead agree)",
+      "link": "none: staging record shows no club; PM to decide",
+      "proposed_id": "alex-hamilton-dundee-u"
+    },
+    {
+      "club": "dundee",
+      "printed": "Jim McLean",
+      "existing_staging_id": "jim-mclean-1937",
+      "existing_born": "1937-04-21",
+      "article_born": "1937-08-02",
+      "article": "see birth_dates_seen",
+      "link": "none: staging record shows no club; PM to decide",
+      "proposed_id": "jim-mclean-dundee-u"
+    },
+    {
+      "club": "dundee",
+      "printed": "George Ryden",
+      "existing_staging_id": "george-ryden-1940",
+      "existing_born": "1940-07-14",
+      "article_born": "1940-07-14",
+      "article": "https://en.wikipedia.org/wiki/George_Ryden (infobox and lead agree)",
+      "link": "none: staging record shows no club; PM to decide",
+      "proposed_id": "george-ryden-dundee-u"
+    },
+    {
+      "club": "dundee",
+      "printed": "Jocky Scott",
+      "existing_staging_id": "jocky-scott-1948",
+      "existing_born": "1948-01-14",
+      "article_born": "1948-01-14",
+      "article": "https://en.wikipedia.org/wiki/Jocky_Scott (infobox and lead agree)",
+      "link": "none: staging record shows no club; PM to decide",
+      "proposed_id": "jocky-scott-dundee-u"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "range": [1, 99999],
+  "range": [1, 89999],
   "next": 7,
   "ids": {
     "club": {"preston-north-end": 1, "queens-park": 2, "renton": 3},

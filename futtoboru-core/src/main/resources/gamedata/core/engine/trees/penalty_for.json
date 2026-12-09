@@ -1,0 +1,10 @@
+{
+  "id": "penalty_for",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-06, B-13 (MATCH_AI_HYBRID 5): penalty kick (IFAB 1891; the era gate fails the tree before that). The team sheet's penalty man, else the best penalty kicker, shoots to the side away from the keeper; the rest stand six yards behind the ball.",
+  "when": {"restart": "PENALTY_KICK", "side": "for"},
+  "taker": {"rating": "penaltyKicks", "pool": ["BACK", "HALF", "FORWARD"], "nearM": 150},
+  "taker_tree": {"seq": [{"cond": "rules.penalties"}, {"act": "kick:penalty"}]},
+  "others_tree": {"seq": [{"cond": "rules.penalties"}, {"act": "holdPosition"}]}
+}

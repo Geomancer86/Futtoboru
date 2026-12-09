@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1933,1,alianza-lima,9,8,1,0,36,12,26,champions (first teams and absolute),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,2,universitario-de-deportes,9,7,2,0,28,8,25,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,3,sucre-fbc-lima,9,4,2,3,21,15,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,4,sport-boys,9,4,2,3,18,21,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,5,ciclista-lima,9,4,0,5,20,24,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,6,sportivo-tarapaca-ferrocarril-lima,9,3,1,5,17,18,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,7,sporting-tabaco-lima,9,2,3,4,18,20,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,8,circolo-sportivo-italiano-lima,9,3,1,5,11,14,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,9,sport-progreso-lima,9,3,1,5,13,21,15,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html
+1933,10,sportivo-union-lima,9,0,1,8,11,40,10,relegated,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1933;SRC:https://www.rsssf.org/tablesp/peruhist.html

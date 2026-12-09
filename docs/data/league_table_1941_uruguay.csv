@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1941,1,nacional-uruguay,20,20,0,0,79,22,40,champions,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,2,curcc,20,15,1,4,60,31,31,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,3,rampla-juniors-montevideo,20,8,6,6,37,33,22,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,4,central-football-club-montevideo,20,7,5,8,29,38,19,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,5,sud-america-montevideo,20,7,5,8,32,40,19,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,6,racing-club-montevideo,20,6,6,8,38,46,18,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,7,ca-river-plate-montevideo,20,7,3,10,35,41,17,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,8,liverpool-montevideo,20,6,5,9,26,42,17,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,9,montevideo-wanderers-uruguay,20,5,4,11,37,37,14,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,10,defensor-montevideo,20,4,6,10,25,44,14,,SRC:https://www.rsssf.org/tablesu/uru41.html
+1941,11,bella-vista-montevideo,20,3,3,14,21,45,9,relegated,SRC:https://www.rsssf.org/tablesu/uru41.html

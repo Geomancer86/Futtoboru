@@ -1,0 +1,43 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1917-10-14,club-mexico-city-1910,real-club-espana-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 1-1
+1917-10-21,junior-club-mexico-city,club-america-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-10-21,cf-pachuca,germania-fv-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 3-2
+1917-10-28,deportivo-espanol-mexico-city,club-mexico-city-1910,0,1,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-11-01,junior-club-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed ""result unknown"""
+1917-11-04,club-america-mexico-city,deportivo-espanol-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-11-04,real-club-espana-mexico-city,cf-pachuca,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 2-0
+1917-11-11,club-mexico-city-1910,germania-fv-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 0-3
+1917-11-18,junior-club-mexico-city,deportivo-espanol-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-11-18,cf-pachuca,club-america-mexico-city,3,1,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-11-25,germania-fv-mexico-city,real-club-espana-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 1-0
+1917-11-25,club-mexico-city-1910,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-12-09,junior-club-mexico-city,deportivo-espanol-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;award: printed ""awd""; ""Junior had won 1-0; awarded match to Deportivo Espanol; undue alignment of Junior""; no final score"
+1917-12-09,club-america-mexico-city,cf-pachuca,0,1,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-12-12,club-mexico-city-1910,junior-club-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-12-16,cf-pachuca,real-club-espana-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 0-0
+1917-12-16,club-america-mexico-city,deportivo-espanol-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-12-23,germania-fv-mexico-city,club-mexico-city-1910,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 0-2
+1917-12-23,junior-club-mexico-city,real-club-espana-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed ""unknown score, Espanol won"""
+1917-12-30,cf-pachuca,deportivo-espanol-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1917-12-30,junior-club-mexico-city,germania-fv-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 1-0
+1918-01-01,club-mexico-city-1910,real-club-espana-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 2-0
+1918-01-06,junior-club-mexico-city,cf-pachuca,1,4,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1918-01-13,club-america-mexico-city,real-club-espana-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 0-0
+1918-01-13,deportivo-espanol-mexico-city,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1918-01-20,real-club-espana-mexico-city,deportivo-espanol-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 1-0
+1918-01-20,cf-pachuca,club-mexico-city-1910,2,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1918-01-27,real-club-espana-mexico-city,junior-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; played as a benefit match; not a league match"
+1918-02-03,germania-fv-mexico-city,deportivo-espanol-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 0-0
+1918-02-03,club-america-mexico-city,club-mexico-city-1910,1,1,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1918-02-10,deportivo-espanol-mexico-city,real-club-espana-mexico-city,,,,SRC:https://www.rsssf.org/tablesm/mex1918.html;annulled; printed score 0-2
+1918-02-10,cf-pachuca,junior-club-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;award: printed ""awd""; ""Junior Club dns; match awarded to Pachuca AC 1-0"""
+1918-02-17,germania-fv-mexico-city,club-america-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; not played"
+1918-02-24,deportivo-espanol-mexico-city,cf-pachuca,4,2,,SRC:https://www.rsssf.org/tablesm/mex1918.html;played on the Junior Club ground
+1918-02-24,junior-club-mexico-city,club-mexico-city-1910,1,0,,SRC:https://www.rsssf.org/tablesm/mex1918.html;played on the Junior Club ground
+1918-03-03,junior-club-mexico-city,club-america-mexico-city,3,2,,SRC:https://www.rsssf.org/tablesm/mex1918.html;played on the Junior Club ground
+1918-03-03,germania-fv-mexico-city,real-club-espana-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; not played"
+1918-03-10,germania-fv-mexico-city,cf-pachuca,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; not played"
+1918-03-10,club-america-mexico-city,club-mexico-city-1910,1,4,,SRC:https://www.rsssf.org/tablesm/mex1918.html
+1918-03-17,real-club-espana-mexico-city,club-america-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; not played"
+1918-03-24,deportivo-espanol-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; not played"
+1918-03-31,club-america-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex1918.html;printed ""canceled""; not played"

@@ -1,0 +1,540 @@
+# R-597: PACK E squads 1928-29 and 1929-30
+
+Branch ws/R-R-597, 2026-12-04. Method of R-580/R-582 (RESEARCH_R_580.md, RESEARCH_R_582.md). Participants from staged `seasons/<s>/season.json` (88 League clubs each season). Fetch tool only.
+
+## Sources
+- lfchistory.net Liverpool league games 3760-3782 (25 Aug to 29 Dec 1928: Liverpool XI and the opposition of 20 First Division clubs; Cardiff City not reached) and 3802-3840 (31 Aug 1929 to 18 Apr 1930; ids anchored on printed dates; 3841-3843 not read). Where the page labels were swapped (3812) the page headings "Starting Lineup / Opposition Lineup" were quoted to confirm the side.
+- bounder.friardale.co.uk Results/1928.htm (matches 820-865) and Results/1929.htm (866-908): Chelsea in Division Two both seasons plus Division Two opponents (and Everton, Arsenal in the FA Cup). The page prints "Bradford" for Park Avenue and "Bradford City" for City in 1929-30; 1928-29 "Bradford" is read as Park Avenue (City were in the Third North).
+- wrexhamafcarchive.co.uk matchdetails.php ids 5614-5655 (1928-29 League and one FA Cup tie) and 5660-5703 (1929-30): Wrexham and the Third Division North opponents (every Third North club of both seasons except Wrexham-less ones: Ashington 1928-29 only; Southport, Lincoln, Port Vale, York, Bradford City in 1929-30).
+- Wikidata SPARQL (query.wikidata.org, fetch tool): full p:P54/ps:P54 statements with P580 and P582 both present (1928-29 needs start year <= 1928 and end year >= 1929; 1929-30 start <= 1929, end >= 1930; never extended), birth P569, for Third Division South clubs (Brentford, Brighton, Bristol Rovers, Torquay, Northampton, Exeter, Luton, Charlton, Coventry, Crystal Palace, Fulham, Watford, Swindon, Plymouth, Norwich, QPR, Southend, Newport, Merthyr, Gillingham/New Brompton, Walsall, Leyton Orient/Clapton Orient, Bournemouth). A man with two Wikidata births (Ronnie Dix, Tom Devlin, Harry Isherwood) and implausible births (William Bagley 1953) is left out; names with a second given name or a comma (Harold George Howe, Thomas Francis Pritchard, Dickie Baugh, Jr) are left out; Hubert/Herbert Butler (two Wikidata items, same birth) left out as two different first names.
+- Wikipedia "List of <club> players" spans (single printed span a-b covering the season, first 100000 characters of each page only): Norwich City, AFC Bournemouth, Brighton and Hove Albion, Coventry City, Fulham, Queens Park Rangers.
+- Dead or not used: none hit in this batch.
+
+## Rules applied
+As R-580/R-582: nickname forenames (Jock, Dixie, Dai, Sandy, Tim, Spud, Wattie, Lacky, Tug, Skilly, Tober, Os, Dally, Dougie, Dossie, Sonny, Tiny, Paddy...), initials and single words left out; a staged man reused only when exactly one staged man of that exact name is in that club's squads (any season) and a real staged birth fits 15-45; several staged men of one name, or a staged man with a related forename (Tom/Thomas, Jack/John...) at the club: listed, not added; otherwise a club-suffixed `first-last-club-1865` id (Wikidata births: `first-last-birthyear`). Liverpool men from lfchistory only, Chelsea men from friardale only, Wrexham-page men from wrexhamafcarchive only; opposition men from the page of their own club. Eric Brook (Manchester City) is printed as "Eric Fred Brook" on lfchistory: left out. Carlisle United and other participants of the FA Cup only were skipped unless a League participant.
+
+## Counts
+1084 new men in people.json. Men per club-season before>after (staged squad + this batch):
+
+### 1928-29
+merthyr-town 0>4, newport-county 0>5, charlton-athletic 0>6, exeter-city 0>6, northampton-town 0>6, southend-united 0>6, swindon-town 0>6, walsall 0>6, coventry-city 0>7, luton-town 0>8, new-brompton 0>8, blackburn-rovers 0>9, bristol-rovers 0>9, norwich-city 0>9, ardwick 0>10, aston-villa 0>10, bradford-city 0>10, crewe-alexandra 0>10, leicester-fosse 0>10, newton-heath 0>10, preston-north-end 0>10, royal-arsenal 0>10, stoke 0>10, sunderland 0>10, torquay-united 0>10, watford 0>10, west-ham-united 0>10, derby-county 0>11, leeds-united 0>11, middlesbrough 0>11, newcastle-united 0>11, notts-county 0>11, sheffield-united 0>11, sheffield-wednesday 0>11, swansea-town 0>11, afc-bournemouth 0>12, everton 0>12, grimsby-town 0>12, halifax-town 0>12, new-brighton 0>12, southampton 0>12, tranmere-rovers 0>12, bolton-wanderers 11>13, brighton-and-hove-albion 0>13, burnley 0>13, crystal-palace 0>13, doncaster-rovers 0>13, hull-city 0>13, millwall-athletic 0>13, queens-park-rangers 0>13, south-shields 0>13, tottenham-hotspur 0>13, accrington-stanley 0>14, barnsley 0>14, barrow 0>14, burslem-port-vale 0>14, carlisle-united 0>14, chesterfield-fc 0>14, reading 0>14, bradford-park-avenue 0>15, bristol-city 0>15, darlington 0>15, fulham 0>15, hartlepools-united 0>15, lincoln-city 0>15, rochdale 0>15, stockport-county 0>15, wolverhampton-wanderers 0>15, ashington 0>16, bury 0>16, nottingham-forest 0>16, oldham-athletic 0>16, portsmouth 11>16, rotherham-united 0>16, small-heath 0>16, wigan-borough 0>16, blackpool 0>17, southport-central 0>17, wrexham 0>17, nelson 0>18, clapton-orient 0>19, plymouth-argyle 0>19, west-bromwich-albion 0>19, liverpool 0>20, brentford 0>23, chelsea 0>24, huddersfield-town 26>27, cardiff-city 30>30
+
+Still short (under 11): merthyr-town 4, newport-county 5, charlton-athletic 6, exeter-city 6, northampton-town 6, southend-united 6, swindon-town 6, walsall 6, coventry-city 7, luton-town 8, new-brompton 8, blackburn-rovers 9, bristol-rovers 9, norwich-city 9, ardwick 10, aston-villa 10, bradford-city 10, crewe-alexandra 10, leicester-fosse 10, newton-heath 10, preston-north-end 10, royal-arsenal 10, stoke 10, sunderland 10, torquay-united 10, watford 10, west-ham-united 10
+
+### 1929-30
+merthyr-town 0>2, newport-county 0>4, exeter-city 0>5, norwich-city 0>5, northampton-town 0>6, swindon-town 0>6, bristol-rovers 0>7, southend-united 0>7, torquay-united 0>7, walsall 0>7, afc-bournemouth 0>8, luton-town 0>8, blackburn-rovers 0>9, coventry-city 0>9, new-brompton 0>9, portsmouth 0>9, queens-park-rangers 0>9, watford 0>9, crewe-alexandra 0>10, southport-central 0>10, sunderland 0>10, ardwick 0>11, crystal-palace 0>11, nelson 0>11, newcastle-united 0>11, rotherham-united 0>11, sheffield-united 0>11, west-ham-united 0>11, bristol-city 0>12, grimsby-town 0>12, oldham-athletic 0>12, stockport-county 0>12, wolverhampton-wanderers 0>12, blackpool 0>13, burnley 0>13, clapton-orient 0>13, doncaster-rovers 0>13, southampton 0>13, west-bromwich-albion 0>13, wigan-borough 0>13, york-city 0>13, accrington-stanley 0>14, bolton-wanderers 0>14, bradford-city 0>14, bradford-park-avenue 0>14, bury 0>14, darlington 0>14, derby-county 0>14, everton 0>14, halifax-town 0>14, leicester-fosse 0>14, lincoln-city 0>14, millwall-athletic 0>14, new-brighton 0>14, preston-north-end 0>14, reading 0>14, aston-villa 0>15, barnsley 0>15, brighton-and-hove-albion 0>15, burslem-port-vale 0>15, carlisle-united 0>15, charlton-athletic 0>15, chesterfield-fc 0>15, hartlepools-united 0>15, hull-city 0>15, middlesbrough 0>15, newton-heath 0>15, notts-county 0>15, rochdale 0>15, sheffield-wednesday 0>15, small-heath 0>15, south-shields 0>15, swansea-town 0>15, tottenham-hotspur 0>15, barrow 0>16, fulham 0>16, leeds-united 0>16, stoke 0>16, tranmere-rovers 0>16, nottingham-forest 0>18, plymouth-argyle 0>19, brentford 0>22, liverpool 0>22, chelsea 0>23, royal-arsenal 24>24, wrexham 0>24, huddersfield-town 27>27, cardiff-city 29>32
+
+Still short (under 11): merthyr-town 2, newport-county 4, exeter-city 5, norwich-city 5, northampton-town 6, swindon-town 6, bristol-rovers 7, southend-united 7, torquay-united 7, walsall 7, afc-bournemouth 8, luton-town 8, blackburn-rovers 9, coventry-city 9, new-brompton 9, portsmouth 9, queens-park-rangers 9, watford 9, crewe-alexandra 10, southport-central 10, sunderland 10
+
+## Gaps
+- Third Division South clubs (22 each season) have no free line-up page; Wikidata P54 needs both a start and end year and the Wikipedia list pages were read only to 100000 characters, so Merthyr Town, Newport County, Exeter, Northampton, Swindon, Southend, Torquay, Walsall, Luton stay below 11 in 1928-29 or 1929-30.
+- Liverpool 1928-29 pages 3783-3801 and 1929-30 3841-3843 not read (Cardiff City 1928-29 has only the staged squad of 30; Huddersfield staged 26).
+- Wrexham ids after 5655/5703 (Welsh Cup, friendlies) and 5656-5659 not read.
+
+## Listed, not merged
+- 1928-29 ashington: Jimmy Price ~ staged ['james-price-1896'] at this club (short/long form): not added
+- 1928-29 aston-villa: Thomas Smart ~ staged ['tommy-smart-1865'] at this club (short/long form): not added
+- 1928-29 barrow: 'Sandy Patton' left out (nickname/initial)
+- 1928-29 brighton-and-hove-albion: Jimmy Hopkins ~ staged ['james-hopkins-1901'] at this club (short/long form): not added
+- 1928-29 bristol-city: Ernest Glenn ~ staged ['ernie-glenn-1902'] at this club (short/long form): not added
+- 1928-29 bristol-city: John Paul ~ staged ['johnny-paul-1904'] at this club (short/long form): not added
+- 1928-29 bury: Tom Bradshaw ~ several staged ['tom-bradshaw-1904', 'tom-bradshaw-bury-1904', 'tom-bradshaw-bury-1865'] at this club: not added
+- 1928-29 bury: Norman Bullock ~ several staged ['norman-bullock-1900', 'norman-bullock-bury-1900'] at this club: not added
+- 1928-29 clapton-orient: Jack Galbraith ~ several staged ['jack-galbraith-1898', 'jack-galbraith-clapton-orient-1898', 'jack-galbraith-clapton-orient-1865'] at this club: not added
+- 1928-29 clapton-orient: Jack Galbraith ~ several staged ['jack-galbraith-1898', 'jack-galbraith-clapton-orient-1898', 'jack-galbraith-clapton-orient-1865'] at this club: not added
+- 1928-29 crewe-alexandra: Jack Jones ~ staged ['john-jones-crewe-alexandra-1865'] at this club (short/long form): not added
+- 1928-29 fulham: Albert Barrett ~ staged ['bert-barrett-fulham-1865'] at this club (short/long form): not added
+- 1928-29 halifax-town: Ernie Dixon ~ several staged ['ernie-dixon-1901', 'ernie-dixon-halifax-town-1901'] at this club: not added
+- 1928-29 huddersfield-town: Tommy Wilson ~ staged ['tom-wilson-1865-2'] at this club (short/long form): not added
+- 1928-29 leicester-fosse: Johnny Duncan ~ several staged ['johnny-duncan-1896', 'johnny-duncan-leicester-fosse-1896', 'johnny-duncan-leicester-fosse-1865'] at this club: not added
+- 1928-29 liverpool: Elisha Scott ~ several staged ['elisha-scott-1865', 'elisha-scott-liverpool-1865'] at this club: not added
+- 1928-29 liverpool: Bob Clark ~ staged ['bobby-clark-2005'] at this club (short/long form): not added
+- 1928-29 millwall-athletic: Dick Hill ~ staged ['richard-hill-1893', 'richard-hill-millwall-athletic-1893'] at this club (short/long form): not added
+- 1928-29 millwall-athletic: Billy Bryant ~ staged ['william-bryant-1899'] at this club (short/long form): not added
+- 1928-29 millwall-athletic: Len Graham ~ staged ['leonard-graham-1901'] at this club (short/long form): not added
+- 1928-29 millwall-athletic: Jack Fort ~ several staged ['jack-fort-1888', 'jack-fort-millwall-athletic-1888'] at this club: not added
+- 1928-29 newton-heath: John Silcock ~ staged ['jack-silcock-newton-heath-1865', 'jack-silcock-1898', 'jack-silcock-1865'] at this club (short/long form): not added
+- 1928-29 oldham-athletic: Harry Grundy ~ several staged ['harry-grundy-1865', 'harry-grundy-oldham-athletic-1865'] at this club: not added
+- 1928-29 portsmouth: Alex Mackie ~ staged ['alec-mackie-1903'] at this club (short/long form): not added
+- 1928-29 portsmouth: Tommy Bell ~ staged ['thomas-bell-1865'] at this club (short/long form): not added
+- 1928-29 preston-north-end: 'Jock Ewart' left out (nickname/initial)
+- 1928-29 preston-north-end: Tommy Hamilton ~ staged ['tom-hamilton-1865'] at this club (short/long form): not added
+- 1928-29 preston-north-end: 'Sandy Hair' left out (nickname/initial)
+- 1928-29 royal-arsenal: Len Thompson ~ staged ['leonard-thompson-1901'] at this club (short/long form): not added
+- 1928-29 sheffield-united: Thomas Boyle ~ staged ['tommy-boyle-1901'] at this club (short/long form): not added
+- 1928-29 southampton: Mike Keeping ~ staged ['michael-keeping-1902'] at this club (short/long form): not added
+- 1928-29 southampton: Albert Shelley ~ staged ['bert-shelley-1899'] at this club (short/long form): not added
+- 1928-29 stoke: Bob McGrory ~ several staged ['bob-mcgrory-1891', 'bob-mcgrory-stoke-1891', 'bob-mcgrory-stoke-1865'] at this club: not added
+- 1928-29 stoke: Harry Davies ~ several staged ['harry-davies-1904', 'harry-davies-stoke-1904', 'harry-davies-stoke-1865'] at this club: not added
+- 1928-29 sunderland: Ernie England ~ several staged ['ernie-england-1865', 'ernie-england-sunderland-1865'] at this club: not added
+- 1928-29 swansea-town: Harry Deacon ~ several staged ['harry-deacon-1900', 'harry-deacon-sheffield-wednesday-1900'] at this club: not added
+- 1928-29 west-ham-united: Jimmy Collins ~ staged ['james-collins-1983'] at this club (short/long form): not added
+- 1928-29 wolverhampton-wanderers: Albert Kay ~ several staged ['albert-kay-1895', 'albert-kay-wolverhampton-wanderers-1895'] at this club: not added
+- 1928-29 wrexham: Alf Jones ~ staged ['alfred-jones-1900'] at this club (short/long form): not added
+- 1929-30 aston-villa: Thomas Smart ~ staged ['tommy-smart-1865'] at this club (short/long form): not added
+- 1929-30 barrow: 'Sandy Patton' left out (nickname/initial)
+- 1929-30 blackburn-rovers: Jack Hutton ~ staged ['jock-hutton-1898'] at this club (short/long form): not added
+- 1929-30 bristol-city: Ernest Glenn ~ staged ['ernie-glenn-1902'] at this club (short/long form): not added
+- 1929-30 bury: Norman Bullock ~ several staged ['norman-bullock-1900', 'norman-bullock-bury-1900'] at this club: not added
+- 1929-30 cardiff-city: Jack Jennings ~ staged ['john-jennings-1865'] at this club (short/long form): not added
+- 1929-30 cardiff-city: Les Jones ~ staged ['leslie-jones-1911'] at this club (short/long form): not added
+- 1929-30 charlton-athletic: 'Dai Astley' left out (nickname/initial)
+- 1929-30 clapton-orient: Jack Galbraith ~ several staged ['jack-galbraith-1898', 'jack-galbraith-clapton-orient-1898', 'jack-galbraith-clapton-orient-1865'] at this club: not added
+- 1929-30 crewe-alexandra: Jack Jones ~ staged ['john-jones-crewe-alexandra-1865'] at this club (short/long form): not added
+- 1929-30 fulham: Albert Barrett ~ staged ['bert-barrett-fulham-1865'] at this club (short/long form): not added
+- 1929-30 huddersfield-town: Tommy Wilson ~ staged ['tom-wilson-1865-2'] at this club (short/long form): not added
+- 1929-30 leicester-fosse: Johnny Duncan ~ several staged ['johnny-duncan-1896', 'johnny-duncan-leicester-fosse-1896', 'johnny-duncan-leicester-fosse-1865'] at this club: not added
+- 1929-30 liverpool: Bob Clark ~ staged ['bobby-clark-2005'] at this club (short/long form): not added
+- 1929-30 liverpool: Elisha Scott ~ several staged ['elisha-scott-1865', 'elisha-scott-liverpool-1865'] at this club: not added
+- 1929-30 middlesbrough: Reginald Freeman ~ staged ['reg-freeman-middlesbrough-1865'] at this club (short/long form): not added
+- 1929-30 millwall-athletic: Dick Hill ~ staged ['richard-hill-1893', 'richard-hill-millwall-athletic-1893'] at this club (short/long form): not added
+- 1929-30 millwall-athletic: Billy Bryant ~ staged ['william-bryant-1899'] at this club (short/long form): not added
+- 1929-30 millwall-athletic: Len Graham ~ staged ['leonard-graham-1901'] at this club (short/long form): not added
+- 1929-30 new-brighton: Kenny Campbell ~ staged ['ken-campbell-new-brighton-1892'] at this club (short/long form): not added
+- 1929-30 newton-heath: John Silcock ~ staged ['jack-silcock-newton-heath-1865', 'jack-silcock-1898', 'jack-silcock-1865'] at this club (short/long form): not added
+- 1929-30 newton-heath: Clarrie Hilditch ~ several staged ['clarrie-hilditch-1865', 'clarrie-hilditch-newton-heath-1865'] at this club: not added
+- 1929-30 portsmouth: John Gilfillan ~ staged ['jock-gilfillan-1898'] at this club (short/long form): not added
+- 1929-30 portsmouth: Tommy Bell ~ staged ['thomas-bell-1865'] at this club (short/long form): not added
+- 1929-30 portsmouth: Alex Mackie ~ staged ['alec-mackie-1903'] at this club (short/long form): not added
+- 1929-30 portsmouth: Bill Smith ~ staged ['billy-smith-1865-3'] at this club (short/long form): not added
+- 1929-30 royal-arsenal: Alfred Haynes ~ staged ['alf-haynes-1907'] at this club (short/long form): not added
+- 1929-30 royal-arsenal: Len Thompson ~ staged ['leonard-thompson-1901'] at this club (short/long form): not added
+- 1929-30 royal-arsenal: Alec James ~ staged ['alex-james-1901'] at this club (short/long form): not added
+- 1929-30 southampton: Mike Keeping ~ staged ['michael-keeping-1902'] at this club (short/long form): not added
+- 1929-30 stoke: Bob McGrory ~ several staged ['bob-mcgrory-1891', 'bob-mcgrory-stoke-1891', 'bob-mcgrory-stoke-1865'] at this club: not added
+- 1929-30 sunderland: Bob Robinson ~ staged ['robbie-robinson-sunderland-1865'] at this club (short/long form): not added
+- 1929-30 swansea-town: Harry Deacon ~ several staged ['harry-deacon-1900', 'harry-deacon-sheffield-wednesday-1900'] at this club: not added
+- 1929-30 west-bromwich-albion: Billy Richardson ~ staged ['bill-richardson-1908'] at this club (short/long form): not added
+- 1929-30 west-ham-united: Jimmy Collins ~ staged ['james-collins-1983'] at this club (short/long form): not added
+- 1929-30 wolverhampton-wanderers: Albert Kay ~ several staged ['albert-kay-1895', 'albert-kay-wolverhampton-wanderers-1895'] at this club: not added
+- 1929-30 wrexham: Alf Jones ~ staged ['alfred-jones-1900'] at this club (short/long form): not added
+
+## Next
+- Wikipedia list pages from offset 100000 (Coventry, Fulham, QPR, Norwich, Bournemouth, Brighton) and lists for Swindon, Southend, Torquay, Northampton, Exeter, Walsall, Luton, Charlton.
+- CirrusSearch infobox regex (years = a-b, clubs = [[Club) for Merthyr, Newport, Exeter, Northampton.
+- Liverpool lfchistory 3783-3801 for the second-half 1928-29 First Division XIs and Cardiff.
+
+## Fold (R-597, 2026-12-04)
+- `incoming/R-597/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 672 new, 0 identical, 412 differing, 0 squads unioned
+- `seasons/1928-29/squads.json`: 84 new, 14 identical, 3 differing, 3 squads unioned
+- `seasons/1929-30/squads.json`: 85 new, 19 identical, 3 differing, 2 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - people.json: `alf-tootill-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-armstrong-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andy-curran-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pat-lee-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-parry-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-parkin-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-mclaughlan-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-barclay-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-thornton-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-dixon-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bert-gray-ardwick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `matt-barrass-ardwick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alf-horne-ardwick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-grieves-ashington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-robson-ashington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-kingdon-aston-villa-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-beresford-aston-villa-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-caddick-barnsley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `teddy-ashton-barnsley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-proudfoot-barnsley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-gore-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `elias-macdonald-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-host-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-miller-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-tilford-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-grant-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-browell-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-hampson-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `laurie-barnett-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-neal-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-oxberry-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-tremelling-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-russell-bradford-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-clough-bradford-park-avenue-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-lloyd-bradford-park-avenue-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-matthews-bradford-park-avenue-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-hawes-bradford-park-avenue-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-lawson-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-dumbrell-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stephen-dearn-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `martin-woosnam-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-hodge-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `teddy-ware-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alexander-stevenson-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dan-kirkwood-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-townley-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-foster-bristol-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `cecil-blakemore-bristol-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-rankin-bristol-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `maurice-dando-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ivor-perry-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `syd-homer-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-devine-burnley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-sommerville-burnley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-freeman-burnley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `val-rouse-burslem-port-vale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-gillespie-burslem-port-vale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-simms-burslem-port-vale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-dutton-bury-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-coulthard-carlisle-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `davie-hutchison-carlisle-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-miller-carlisle-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-whitlow-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-searle-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-cheesmur-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `roy-bethell-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-millington-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-law-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-irving-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-townrow-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sid-bishop-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-biswell-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `willie-jackson-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-russell-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-anderson-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-thompson-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `reg-weaver-chelsea-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bernard-bilcliff-chesterfield-fc-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-lee-chesterfield-fc-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-slater-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jim-spence-clapton-orient-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `barney-duffy-clapton-orient-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jesse-williams-clapton-orient-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-corkindale-clapton-orient-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alex-campbell-clapton-orient-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bert-lyons-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-barnes-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-dinsdale-1898` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-pringle-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `mike-shaw-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-owen-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-routledge-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-fletcher-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-turner-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-wilde-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-waugh-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-mckinnell-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-holdcroft-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-brown-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-wilkes-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sammy-crooks-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-stephenson-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-robson-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-maughan-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ben-underwood-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-keetley-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `eric-longden-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-atkin-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `michael-patterson-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilf-bott-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jerry-kelly-everton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tony-weldon-everton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-phoenix-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ralph-allen-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-avey-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-temple-fulham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-read-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-wilson-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-wrack-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-calderwood-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-prior-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-bestall-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `steve-coglin-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-powell-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-wright-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-hubbert-halifax-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-proctor-halifax-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-bell-halifax-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-rivers-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-errington-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-mordue-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `danny-dobell-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-mordue-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-mordue-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-harland-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `con-sullivan-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stan-dixon-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-walsh-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gordon-wilson-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-taylor-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-reed-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-white-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-mitchell-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernie-hine-leicester-fosse-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `len-barry-leicester-fosse-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alf-basnett-lincoln-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-dinsdale-lincoln-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-pegg-lincoln-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-kitching-lincoln-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-morrison-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-edmed-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-mcdougall-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-done-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `henry-kingham-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charles-fraser-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-mathieson-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sid-jarvis-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-miller-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-peacock-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-pease-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-camsell-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-suttie-nelson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-halliwell-nelson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `kenny-sharp-nelson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-warhurst-nelson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `len-carr-new-brighton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-morrison-new-brighton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-smedley-new-brighton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harold-sly-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-forsyth-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-thomson-newcastle-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-hill-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-wilson-newton-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-johnston-newton-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-weston-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-fraser-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-loasby-1911` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `percy-varco-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-ranson-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-harrison-nottingham-forest-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `cyril-stocks-nottingham-forest-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-bisby-notts-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `syd-plackett-notts-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-haden-notts-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-hacking-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-porter-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-dyson-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-taylor-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-hargreaves-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-armitage-oldham-athletic-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-bland-1898` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-cann-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `percy-richards-plymouth-argyle-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `norman-mackay-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-grozier-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jasper-kerr-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-ward-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alec-reid-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ken-cameron-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-armstrong-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `hugh-vallance-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-mustard-queens-park-rangers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-burns-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-goodwin-reading-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `murdo-mcdonald-reading-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-johnstone-reading-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-richardson-reading-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-watson-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-hall-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-barber-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-stott-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jerry-best-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-snee-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-orr-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-sellars-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-clayton-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-atter-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-parkin-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bert-chandler-sheffield-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `vince-matthews-sheffield-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alf-strange-sheffield-wednesday-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-seed-sheffield-wednesday-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-randle-small-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-shevlin-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-sinclair-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-davies-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-scott-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leo-loftus-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `robert-kennedy-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-reilly-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-stevenson-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-rowley-southampton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-bailey-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-brophy-southend-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-little-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-martin-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-beadles-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-laws-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ted-worrall-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-lowe-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-wilson-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-newton-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-jobson-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-smith-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-burgess-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `horace-fielding-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-newton-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `adam-allan-sunderland-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-robinson-sunderland-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alec-ferguson-swansea-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilf-lewis-swansea-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-johnson-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-morris-1897` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-davis-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dan-kelly-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `herbert-budd-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `cyril-spiers-tottenham-hotspur-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-lowdell-tottenham-hotspur-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilf-yates-tranmere-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-bamber-tranmere-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-jones-tranmere-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-hunter-1900` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-sheppard-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-daniels-watford-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-yates-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-brown-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-warner-1898` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `edward-fryer-west-bromwich-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sammy-short-west-bromwich-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joseph-evans-west-bromwich-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-cookson-west-bromwich-albion-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-wilson-wigan-borough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `david-robb-wigan-borough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `len-williams-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-baker-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `reg-weaver-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilf-chadwick-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-baxter-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-pritchard-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dickie-rhodes-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-bellis-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-graham-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billie-rogers-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rowland-woodhouse-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gordon-gunson-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wynne-crompton-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `danny-ferguson-accrington-stanley-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-birch-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `lewis-barber-ardwick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-tait-ardwick-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `james-gibson-aston-villa-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alec-talbot-aston-villa-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-watt-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-reid-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-davis-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-murray-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-millar-barrow-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-imrie-blackburn-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `stan-ramsay-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `syd-tuffnell-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-hall-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-upton-blackpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-mckay-bolton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-moore-bradford-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-lane-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `joe-james-1910` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `john-payne-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-weeks-1902` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-nicol-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-walsh-bristol-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-wootton-burslem-port-vale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `philip-griffiths-burslem-port-vale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-anstiss-burslem-port-vale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilson-parker-carlisle-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-white-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-dolman-chesterfield-fc-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harold-schofield-chesterfield-fc-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-thornewell-chesterfield-fc-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-cousins-chesterfield-fc-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-sanders-1901` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-plummer-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `frank-bowden-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-tilford-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gilbert-alsop-1908` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-baker-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-brown-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `val-rouse-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-harris-crewe-alexandra-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-simpson-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `reuben-vine-darlington-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `gavin-malloch-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-barclay-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-ramage-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-cooper-derby-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jim-smith-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `walter-wadsworth-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `pat-mcconnell-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `les-lievesley-doncaster-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ted-critchley-everton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `william-price-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-swaby-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `teddy-buck-grimsby-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sedley-cooper-halifax-town-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `steve-bowron-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bobby-dixon-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `percy-thornton-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harold-nobbs-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-thompson-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ralph-pedwell-hartlepools-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-gowdy-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-howieson-hull-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-roberts-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-cochrane-leeds-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-mclaren-leicester-fosse-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ted-savage-lincoln-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harold-barton-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dave-wright-liverpool-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-hutchinson-1910` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-slack-1906` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bert-watson-middlesbrough-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `peter-shevlin-nelson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-fairhurst-nelson-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-pither-new-brighton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-johnson-new-brighton-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dave-smith-1903` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jackie-cape-newcastle-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-dale-newton-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-rowley-newton-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-reid-newton-heath-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-dawes-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-dawes-1911` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `arthur-dexter-nottingham-forest-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-vidler-1905` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-fellowes-1910` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-kearney-portsmouth-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-smith-preston-north-end-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-tippett-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-lynch-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-lewis-rochdale-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `egbert-murden-rotherham-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sid-gibson-sheffield-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jimmy-dunne-sheffield-united-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bob-turnbull-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `rance-maycock-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-neilson-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-barkas-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `albert-taylor-south-shields-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `emlyn-jones-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `jack-armitage-1897` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `george-wyness-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-holmes-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ralph-hills-southport-central-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernest-helliwell-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `andy-lincoln-stockport-county-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tom-williamson-stoke-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `ernie-cull-stoke-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bill-murray-sunderland-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-morris-sunderland-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dave-wright-sunderland-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-weale-1910` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `fred-corbett-1909` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `tommy-naylor-tranmere-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `bert-cartman-tranmere-rovers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sid-helliwell-1904` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `harry-lowe-1907` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `alf-tootill-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `wilf-lowton-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `billy-barraclough-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `charlie-phillips-wolverhampton-wanderers-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `dick-finnegan-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `leslie-williams-wrexham-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - people.json: `sam-johnson-york-city-1865` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1928-29/squads.json: `bolton-wanderers` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1928-29/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1928-29/squads.json: `portsmouth` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1929-30/squads.json: `cardiff-city` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1929-30/squads.json: `huddersfield-town` differs from the top-level record (top-level kept, sources/notes merged)
+  - seasons/1929-30/squads.json: `royal-arsenal` differs from the top-level record (top-level kept, sources/notes merged)

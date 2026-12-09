@@ -1,0 +1,241 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1943-04-18,banfield-athletic-club,estudiantes-la-plata,5,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-18,chacarita-juniors,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Platense
+1943-04-18,ferro-carril-oeste,platense,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-18,gimnasia-y-esgrima-la-plata,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-18,racing-club-avellaneda,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Independiente
+1943-04-18,river-plate-buenos-aires,club-atletico-huracan,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-18,rosario-central,club-atletico-atlanta,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-18,san-lorenzo-de-almagro,club-atletico-independiente,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,club-atletico-atlanta,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,boca-juniors,rosario-central,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,gimnasia-y-esgrima-la-plata,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,club-atletico-huracan,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-04-25,club-atletico-independiente,river-plate-buenos-aires,0,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,club-atletico-lanus,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,newells-old-boys,san-lorenzo-de-almagro,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-04-25,platense,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,banfield-athletic-club,club-atletico-huracan,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,chacarita-juniors,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,estudiantes-la-plata,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,racing-club-avellaneda,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,river-plate-buenos-aires,newells-old-boys,3,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,rosario-central,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-02,san-lorenzo-de-almagro,club-atletico-atlanta,2,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,club-atletico-atlanta,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Chacarita Juniors
+1943-05-09,boca-juniors,san-lorenzo-de-almagro,2,5,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,ferro-carril-oeste,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,club-atletico-independiente,club-atletico-huracan,6,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,club-atletico-lanus,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,newells-old-boys,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-09,platense,chacarita-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at River Plate
+1943-05-16,banfield-athletic-club,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-16,chacarita-juniors,club-atletico-lanus,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-16,estudiantes-la-plata,club-atletico-atlanta,7,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-16,club-atletico-huracan,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-05-16,racing-club-avellaneda,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-16,river-plate-buenos-aires,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-16,rosario-central,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-16,san-lorenzo-de-almagro,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,club-atletico-atlanta,club-atletico-huracan,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,boca-juniors,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,ferro-carril-oeste,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,gimnasia-y-esgrima-la-plata,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,club-atletico-lanus,san-lorenzo-de-almagro,3,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,newells-old-boys,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-23,platense,river-plate-buenos-aires,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at San Lorenzo de Almagro
+1943-05-23,racing-club-avellaneda,banfield-athletic-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,banfield-athletic-club,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,chacarita-juniors,ferro-carril-oeste,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,estudiantes-la-plata,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,club-atletico-huracan,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at San Lorenzo de Almagro
+1943-05-30,club-atletico-independiente,club-atletico-atlanta,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,river-plate-buenos-aires,club-atletico-lanus,0,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,rosario-central,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-05-30,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,club-atletico-atlanta,newells-old-boys,3,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,boca-juniors,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,ferro-carril-oeste,san-lorenzo-de-almagro,0,5,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,club-atletico-lanus,estudiantes-la-plata,5,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,platense,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,racing-club-avellaneda,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-06,rosario-central,banfield-athletic-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,banfield-athletic-club,club-atletico-atlanta,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,chacarita-juniors,rosario-central,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,club-atletico-huracan,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-06-13,club-atletico-independiente,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,newells-old-boys,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,river-plate-buenos-aires,ferro-carril-oeste,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-13,san-lorenzo-de-almagro,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,boca-juniors,club-atletico-atlanta,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,chacarita-juniors,banfield-athletic-club,5,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,ferro-carril-oeste,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,gimnasia-y-esgrima-la-plata,club-atletico-huracan,0,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,club-atletico-lanus,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,platense,newells-old-boys,3,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,racing-club-avellaneda,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-20,rosario-central,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,club-atletico-atlanta,platense,0,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,banfield-athletic-club,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,estudiantes-la-plata,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,club-atletico-huracan,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at San Lorenzo de Almagro
+1943-06-27,club-atletico-independiente,gimnasia-y-esgrima-la-plata,4,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,newells-old-boys,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,river-plate-buenos-aires,rosario-central,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-06-27,san-lorenzo-de-almagro,chacarita-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,chacarita-juniors,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,ferro-carril-oeste,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,gimnasia-y-esgrima-la-plata,newells-old-boys,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,club-atletico-lanus,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,platense,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,racing-club-avellaneda,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,rosario-central,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-04,san-lorenzo-de-almagro,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-07-25,newells-old-boys,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-01,club-atletico-atlanta,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-01,banfield-athletic-club,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-01,boca-juniors,club-atletico-lanus,5,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-01,estudiantes-la-plata,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-01,club-atletico-huracan,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-08-01,club-atletico-independiente,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-01,river-plate-buenos-aires,san-lorenzo-de-almagro,5,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,chacarita-juniors,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,ferro-carril-oeste,club-atletico-atlanta,1,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,gimnasia-y-esgrima-la-plata,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,club-atletico-lanus,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,racing-club-avellaneda,newells-old-boys,4,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,river-plate-buenos-aires,banfield-athletic-club,6,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,rosario-central,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-08,san-lorenzo-de-almagro,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,club-atletico-atlanta,racing-club-avellaneda,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,banfield-athletic-club,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,boca-juniors,ferro-carril-oeste,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,estudiantes-la-plata,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,club-atletico-huracan,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-08-15,club-atletico-independiente,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,newells-old-boys,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-15,platense,gimnasia-y-esgrima-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,club-atletico-atlanta,rosario-central,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,boca-juniors,racing-club-avellaneda,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,estudiantes-la-plata,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,club-atletico-huracan,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at San Lorenzo de Almagro
+1943-08-22,club-atletico-independiente,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,club-atletico-lanus,gimnasia-y-esgrima-la-plata,4,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,newells-old-boys,chacarita-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-22,platense,ferro-carril-oeste,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,banfield-athletic-club,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,chacarita-juniors,club-atletico-atlanta,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,estudiantes-la-plata,club-atletico-huracan,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,ferro-carril-oeste,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,racing-club-avellaneda,platense,5,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,river-plate-buenos-aires,club-atletico-independiente,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,rosario-central,boca-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-08-29,san-lorenzo-de-almagro,newells-old-boys,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-05,club-atletico-atlanta,san-lorenzo-de-almagro,4,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Chacarita Juniors
+1943-09-05,boca-juniors,chacarita-juniors,10,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-05,gimnasia-y-esgrima-la-plata,ferro-carril-oeste,4,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-05,club-atletico-huracan,banfield-athletic-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-09-05,club-atletico-independiente,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-05,club-atletico-lanus,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-05,newells-old-boys,river-plate-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-05,platense,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-12,rosario-central,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-19,banfield-athletic-club,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-19,chacarita-juniors,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-19,estudiantes-la-plata,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-19,club-atletico-huracan,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-09-19,racing-club-avellaneda,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-19,river-plate-buenos-aires,club-atletico-atlanta,3,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-19,san-lorenzo-de-almagro,boca-juniors,4,6,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,club-atletico-atlanta,estudiantes-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,boca-juniors,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,ferro-carril-oeste,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,gimnasia-y-esgrima-la-plata,rosario-central,6,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,club-atletico-independiente,banfield-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,club-atletico-lanus,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,newells-old-boys,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-09-27,platense,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,banfield-athletic-club,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,chacarita-juniors,gimnasia-y-esgrima-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,estudiantes-la-plata,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,club-atletico-huracan,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-10-03,club-atletico-independiente,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,river-plate-buenos-aires,platense,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,rosario-central,ferro-carril-oeste,2,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-03,san-lorenzo-de-almagro,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,club-atletico-atlanta,club-atletico-independiente,3,7,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,boca-juniors,club-atletico-huracan,3,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,ferro-carril-oeste,chacarita-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,0,5,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,club-atletico-lanus,river-plate-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,newells-old-boys,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,platense,estudiantes-la-plata,0,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-10,racing-club-avellaneda,rosario-central,5,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,banfield-athletic-club,rosario-central,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,chacarita-juniors,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,estudiantes-la-plata,club-atletico-lanus,5,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,club-atletico-huracan,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-10-17,club-atletico-independiente,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,newells-old-boys,club-atletico-atlanta,5,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-17,san-lorenzo-de-almagro,ferro-carril-oeste,3,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,club-atletico-atlanta,banfield-athletic-club,7,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,boca-juniors,newells-old-boys,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,ferro-carril-oeste,river-plate-buenos-aires,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,gimnasia-y-esgrima-la-plata,estudiantes-la-plata,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,club-atletico-lanus,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,platense,club-atletico-independiente,5,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,racing-club-avellaneda,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-24,rosario-central,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-31,club-atletico-atlanta,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Chacarita Juniors
+1943-10-31,banfield-athletic-club,chacarita-juniors,5,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-31,estudiantes-la-plata,ferro-carril-oeste,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Quilmes
+1943-10-31,club-atletico-huracan,gimnasia-y-esgrima-la-plata,5,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-10-31,club-atletico-independiente,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-31,newells-old-boys,platense,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-31,river-plate-buenos-aires,racing-club-avellaneda,5,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-10-31,san-lorenzo-de-almagro,rosario-central,3,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,boca-juniors,banfield-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,chacarita-juniors,san-lorenzo-de-almagro,0,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,ferro-carril-oeste,club-atletico-huracan,2,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,gimnasia-y-esgrima-la-plata,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,club-atletico-lanus,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,platense,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-07,racing-club-avellaneda,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Independiente
+1943-11-07,rosario-central,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-13,estudiantes-la-plata,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Chacarita Juniors
+1943-11-14,club-atletico-atlanta,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-14,banfield-athletic-club,san-lorenzo-de-almagro,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-14,boca-juniors,platense,5,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-14,club-atletico-huracan,racing-club-avellaneda,2,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-11-14,club-atletico-independiente,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-14,river-plate-buenos-aires,chacarita-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-17,newells-old-boys,gimnasia-y-esgrima-la-plata,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-20,chacarita-juniors,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,ferro-carril-oeste,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,4,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,club-atletico-lanus,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,platense,banfield-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,racing-club-avellaneda,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,rosario-central,club-atletico-huracan,4,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-21,san-lorenzo-de-almagro,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,club-atletico-atlanta,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,banfield-athletic-club,river-plate-buenos-aires,1,6,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,boca-juniors,gimnasia-y-esgrima-la-plata,4,3,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,estudiantes-la-plata,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,club-atletico-huracan,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html;at Ferro Carril Oeste
+1943-11-28,club-atletico-independiente,rosario-central,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,newells-old-boys,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-11-28,platense,club-atletico-lanus,2,4,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-04,rosario-central,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,chacarita-juniors,club-atletico-independiente,0,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,ferro-carril-oeste,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,gimnasia-y-esgrima-la-plata,platense,1,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,club-atletico-lanus,banfield-athletic-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,racing-club-avellaneda,club-atletico-atlanta,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,river-plate-buenos-aires,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1943-12-05,san-lorenzo-de-almagro,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg43.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html

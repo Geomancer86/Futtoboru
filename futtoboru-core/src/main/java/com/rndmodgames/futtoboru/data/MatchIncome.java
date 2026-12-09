@@ -29,6 +29,21 @@ public class MatchIncome implements Serializable {
     private BigDecimal hospitalityRevenue = BigDecimal.ZERO;
     private BigDecimal merchandiseRevenue = BigDecimal.ZERO;
     
+    /** G-13: a friendly's guarantee: paid to the visitors (positive) or by the home club (negative). */
+    private BigDecimal guarantee = BigDecimal.ZERO;
+    /** ECO-12: the league's levy paid off the gate (home club, book money); see {@link #getLeagueLevy()}. */
+    private BigDecimal leagueLevy;
+    /** ECO-12: the visitors' share, paid (negative) or received (positive), book money. */
+    private BigDecimal visitorsShare;
+    /** CONT-14: the organiser's levy off a continental gate (home club, book money), a record only. */
+    private BigDecimal organiserLevy;
+    /** CONT-14: the competition the gate was taken in (a continental cup), for the ledger line; null otherwise. */
+    private String competitionName;
+    /** CONT-14: the money of the ground when a share came from a gate taken in another money, else null. */
+    private String gateCurrency;
+    /** CONT-14: that share in the ground's money ({@link #gateCurrency}), a record only. */
+    private BigDecimal gateAmount;
+
     // Constructors
     public MatchIncome() {
     }
@@ -122,6 +137,69 @@ public class MatchIncome implements Serializable {
     public BigDecimal getTotalRevenue() {
         return getTicketRevenue()
             .add(getHospitalityRevenue())
-            .add(getMerchandiseRevenue());
+            .add(getMerchandiseRevenue())
+            .add(getGuarantee());
+    }
+
+    /** G-13: received as visitors (positive) or paid as the home club (negative); zero for most matches. */
+    public BigDecimal getGuarantee() {
+        return guarantee != null ? guarantee : BigDecimal.ZERO;
+    }
+
+    public void setGuarantee(BigDecimal guarantee) {
+        this.guarantee = guarantee;
+    }
+
+    /** ECO-12: the league's levy the home club paid off this gate (book money; a record, already out of ticketRevenue). */
+    public BigDecimal getLeagueLevy() {
+        return leagueLevy != null ? leagueLevy : BigDecimal.ZERO;
+    }
+
+    public void setLeagueLevy(BigDecimal leagueLevy) {
+        this.leagueLevy = leagueLevy;
+    }
+
+    /**
+     * ECO-12: the visitors' share of this gate (book money): paid by the home club (negative, already out of its
+     * ticketRevenue) or received by the visitors (positive, already in their ticketRevenue). A record only.
+     */
+    public BigDecimal getVisitorsShare() {
+        return visitorsShare != null ? visitorsShare : BigDecimal.ZERO;
+    }
+
+    public void setVisitorsShare(BigDecimal visitorsShare) {
+        this.visitorsShare = visitorsShare;
+    }
+
+    public BigDecimal getOrganiserLevy() {
+        return organiserLevy != null ? organiserLevy : BigDecimal.ZERO;
+    }
+
+    public void setOrganiserLevy(BigDecimal organiserLevy) {
+        this.organiserLevy = organiserLevy;
+    }
+
+    public String getCompetitionName() {
+        return competitionName;
+    }
+
+    public void setCompetitionName(String competitionName) {
+        this.competitionName = competitionName;
+    }
+
+    public String getGateCurrency() {
+        return gateCurrency;
+    }
+
+    public void setGateCurrency(String gateCurrency) {
+        this.gateCurrency = gateCurrency;
+    }
+
+    public BigDecimal getGateAmount() {
+        return gateAmount != null ? gateAmount : BigDecimal.ZERO;
+    }
+
+    public void setGateAmount(BigDecimal gateAmount) {
+        this.gateAmount = gateAmount;
     }
 }

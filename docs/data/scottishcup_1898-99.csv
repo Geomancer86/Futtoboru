@@ -1,0 +1,38 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,airdrieonians,arbroath,3,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1899-01-14,ayr-parkhouse,dundee,3,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Dundee_F.C._season
+R1,,clyde,wishaw-thistle,3,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,east-stirlingshire,dumbarton,4,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,boness,st-bernards,3,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1899-01-14,hibernian,royal-albert,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Hibernian_F.C._season
+R1,,forfar-athletic,west-calder,4,5,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,greenock-morton,annbank,3,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,orion,kilmarnock,0,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,partick-thistle,irvine,5,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,port-glasgow-athletic,renton,3,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,queens-park,kilsyth-wanderers,4,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1899-01-14,rangers,heart-of-midlothian,4,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+R1,1899-01-14,6th-galloway-rv,celtic,1,8,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Celtic_F.C._season
+R1,,st-mirren,leith-athletic,7,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,arthurlie,4,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,arbroath,airdrieonians,3,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,st-bernards,boness,4,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1899-02-11,ayr-parkhouse,rangers,1,4,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+R2,1899-02-04,celtic,st-bernards,3,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Celtic_F.C._season
+R2,,clyde,arbroath,3,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,east-stirlingshire,kilmarnock,1,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,partick-thistle,greenock-morton,2,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,port-glasgow-athletic,west-calder,3,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1899-02-11,queens-park,hibernian,5,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Hibernian_F.C._season
+R2,,st-mirren,third-lanark,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,kilmarnock,east-stirlingshire,0,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,greenock-morton,partick-thistle,1,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r2,,kilmarnock,east-stirlingshire,4,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,kilmarnock,st-mirren,1,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,queens-park,celtic,2,4,,,"https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;marked ""Game Abandoned"" on the page (Celtic 4-2); replayed; tie's own date is not printed (the page prints the round's first-match date only)"
+QF,,port-glasgow-athletic,partick-thistle,7,3,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1899-02-18,rangers,clyde,4,0,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+QFr,1899-02-25,celtic,queens-park,2,1,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Celtic_F.C._season
+SF,1899-03-11,celtic,port-glasgow-athletic,4,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Celtic_F.C._season
+SF,1899-04-15,st-mirren,rangers,1,2,,,https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+F,1899-04-22,celtic,rangers,2,0,25000,Hampden Park,"https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Cup;scorers Hodge, McMahon (Celtic); the page links the ground to Cathkin Park, the second Hampden Park; date printed on the page"

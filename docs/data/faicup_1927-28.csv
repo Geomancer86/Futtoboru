@@ -1,0 +1,20 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1928-01-07,athlone-town,drumcondra,3,9,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-07,bohemians,cobh-ramblers-fc,7,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-07,jacobs,strandville,2,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-07,shelbourne,brideville,2,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-08,bray-unknowns,bendigo,6,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-08,cork-bohemians,fordsons,2,4,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-08,st-jamess-gate,cork-city-1920s,4,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R1,1928-01-08,shamrock-rovers,dundalk-gnr,3,3,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; printed 'Dundalk'
+R1r,1928-01-12,dundalk-gnr,shamrock-rovers,4,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; printed 'Dundalk'
+R2,1928-01-21,bohemians,st-jamess-gate,5,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R2,1928-01-21,shelbourne,dundalk-gnr,3,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; printed 'Dundalk'
+R2,1928-01-22,fordsons,jacobs,4,0,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R2,1928-01-25,bray-unknowns,drumcondra,2,2,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+R2r,1928-01-29,drumcondra,bray-unknowns,4,1,,,https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+SF,1928-02-04,bohemians,shelbourne,1,1,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; page: McMahon (pen); McCarthy (o.g.)
+SF,1928-02-19,fordsons,drumcondra,0,3,,"The Mardyke, Cork",https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; page: McCarney; Doyle (2)
+SFr,1928-02-19,bohemians,shelbourne,0,0,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup
+SFr2,1928-02-22,bohemians,shelbourne,4,1,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; page: Dennis; Daly (o.g.); White; C. Robinson for Bohemians; Kinsella for Shelbourne
+F,1928-03-17,bohemians,drumcondra,2,1,25000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1927%E2%80%9328_FAI_Cup; page: White, Dennis for Bohemians; Keogh for Drumcondra; referee Jean Langenus (Belgium)"

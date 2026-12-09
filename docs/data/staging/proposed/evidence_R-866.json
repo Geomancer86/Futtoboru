@@ -1,0 +1,377 @@
+[
+  {
+    "person": "dennis-hodgetts-1863",
+    "season": "1891-92",
+    "club": "aston-villa",
+    "leagueApps": 24,
+    "leagueGoals": 9,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals printed 6 (no field); total 34 apps, 15 goals.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Dennis_Hodgetts"
+    ]
+  },
+  {
+    "person": "billy-dickson-1866",
+    "season": "1891-92",
+    "club": "aston-villa",
+    "leagueApps": 20,
+    "leagueGoals": 15,
+    "cupApps": 4,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 24 apps, 15 goals. Article William Dickson (footballer, born 1866).",
+    "source": [
+      "https://en.wikipedia.org/wiki/William_Dickson_(footballer,_born_1866)"
+    ]
+  },
+  {
+    "person": "gershom-cox-1863",
+    "season": "1891-92",
+    "club": "aston-villa",
+    "leagueApps": 17,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 20 apps, 0 goals.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Gershom_Cox"
+    ]
+  },
+  {
+    "person": "harry-devey-1864",
+    "season": "1891-92",
+    "club": "aston-villa",
+    "leagueApps": 10,
+    "leagueGoals": 1,
+    "cupApps": 4,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 14 apps, 1 goal.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Harry_Devey"
+    ]
+  },
+  {
+    "person": "jimmy-warner-1865",
+    "season": "1891-92",
+    "club": "aston-villa",
+    "leagueApps": 11,
+    "leagueGoals": 0,
+    "cupApps": 5,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 16 apps, 0 goals.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Jimmy_Warner"
+    ]
+  },
+  {
+    "person": "bob-roberts-1859",
+    "season": "1891-92",
+    "club": "west-bromwich-albion",
+    "leagueApps": 9,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 9 apps. Article Bob Roberts (footballer, born 1859), WBA 1891-92 spell.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)"
+    ]
+  },
+  {
+    "person": "joe-lofthouse-1864",
+    "season": "1891-92",
+    "club": "blackburn-rovers",
+    "leagueApps": 13,
+    "leagueGoals": 3,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup cells printed '-' (no value), so cupApps left null. Staged id year 1864, article birth 14 Apr 1865: tied on exact name and club only.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Joe_Lofthouse"
+    ]
+  },
+  {
+    "person": "jack-robinson-1870",
+    "season": "1891-92",
+    "club": "derby-county",
+    "leagueApps": 25,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 26 apps, 0 goals. Article Jack Robinson (footballer, born 1870).",
+    "source": [
+      "https://en.wikipedia.org/wiki/Jack_Robinson_(footballer,_born_1870)"
+    ]
+  },
+  {
+    "person": "john-goodall-1863",
+    "season": "1891-92",
+    "club": "derby-county",
+    "leagueApps": 22,
+    "leagueGoals": 15,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Printed in the article's 'Goalscoring record in Football League' table: First Division, 15 goals, 22 matches, Derby County 1891-92. No FA Cup figures printed.",
+    "source": [
+      "https://en.wikipedia.org/wiki/John_Goodall"
+    ]
+  },
+  {
+    "person": "harry-daft-1866",
+    "season": "1891-92",
+    "club": "notts-county",
+    "leagueApps": null,
+    "leagueGoals": 13,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Article prose: scored 13 league goals in 1891-92 and missed only two league matches; no appearance count printed, so leagueApps left null.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Harry_Daft"
+    ]
+  },
+  {
+    "person": "george-haworth-1863",
+    "season": "1891-92",
+    "club": "accrington",
+    "leagueApps": 22,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals printed 1 (no field); total 25 apps, 1 goal. Staged id year 1863, article birth 17 Oct 1864: tied on exact name and club only.",
+    "source": [
+      "https://en.wikipedia.org/wiki/George_Haworth"
+    ]
+  },
+  {
+    "person": "john-mclellan-1863",
+    "season": "1891-92",
+    "club": "accrington",
+    "leagueApps": 26,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 29 apps. Staged id year 1863, article (Scottish defender, Hearts, Accrington, Bacup) born 1867: tied on exact name and club only.",
+    "source": [
+      "https://en.wikipedia.org/wiki/John_McLellan_(footballer)"
+    ]
+  },
+  {
+    "person": "james-tattersall-1864",
+    "season": "1891-92",
+    "club": "accrington",
+    "leagueApps": 25,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 26 apps, 2 goals. Staged id year 1864, article birth 3 Jun 1867: tied on exact name and club only.",
+    "source": [
+      "https://en.wikipedia.org/wiki/James_Tattersall"
+    ]
+  },
+  {
+    "person": "john-stevenson-1862",
+    "season": "1891-92",
+    "club": "accrington",
+    "leagueApps": 13,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Football League per-season table of the man's own article, as printed. FA Cup goals 0; total 16 apps. Staged id year 1862, article John Stevenson (footballer, born 1861; the 'born 1862' title redirects to it).",
+    "source": [
+      "https://en.wikipedia.org/wiki/John_Stevenson_(footballer,_born_1861)"
+    ]
+  },
+  {
+    "person": "david-jardine-1867",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 17,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 17 appearances (goal). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "duncan-mclean-1868",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 20,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 20 appearances (left back, right back and centre half). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "bob-howarth-1865",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 11,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 11 appearances (left and right back; club debut 5 Dec 1891). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "bob-kelso-1865",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 23,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 23 appearances (right half and right back). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "johnny-holt-1865",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 21,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 21 appearances (left half). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "hope-robertson-1868",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 20,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 20 appearances (centre half and right half). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "alex-latta-1867",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 25,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 25 appearances (outside right and centre forward). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "tom-wylie-1865",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 16,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 16 appearances (outside right, inside right and inside left). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "alan-maxwell-1865",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 16,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 16 appearances (inside right and centre forward; club debut 31 Oct 1891). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "edgar-chadwick-1869",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 25,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 25 appearances (inside left). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  },
+  {
+    "person": "alf-milward-1865",
+    "season": "1891-92",
+    "club": "everton",
+    "leagueApps": 26,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": null,
+    "captain": false,
+    "notes": "Season page 'regular Football League first team' list: 26 appearances (outside left; printed 'ever present'). Goals not printed per man; FA Cup not printed. Season-page prose count as printed, not summed from line-ups.",
+    "source": [
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Everton_F.C._season"
+    ]
+  }
+]

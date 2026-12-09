@@ -51,6 +51,8 @@ public class DataRecord {
         final int index;
         final String where;
         boolean dropped;
+        /** FOUND-DIV3 {@code refs?:}: an id no loaded pack holds is a warning and left out, not an error */
+        boolean soft;
 
         Ref(String field, String kind, String id, int index, String where) {
             this.field = field;
@@ -117,10 +119,16 @@ public class DataRecord {
 
     public BigDecimal decimal(String field) {
         JsonValue v = json.get(field);
-        if (v == null || v.isNull()) {
+        if (v == null || v.isNull() || v.isString() && "none".equals(v.asString())) {
             return null;
         }
         return v.isLong() ? BigDecimal.valueOf(v.asLong()) : BigDecimal.valueOf(v.asDouble());
+    }
+
+    /** WAGE-NOCAP: true when the field is the word "none" (no limit at all, a value of its own, not a number) */
+    public boolean isNone(String field) {
+        JsonValue v = json.get(field);
+        return v != null && v.isString() && "none".equals(v.asString());
     }
 
     public Boolean bool(String field, Boolean def) {

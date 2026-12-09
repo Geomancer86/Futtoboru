@@ -1,0 +1,175 @@
+[
+  {
+    "id": "history-league-table-1920-21-first",
+    "kind": "other",
+    "date": "1921",
+    "clubs": [
+      "burnley",
+      "ardwick",
+      "bolton-wanderers",
+      "liverpool",
+      "newcastle-united",
+      "tottenham-hotspur",
+      "everton",
+      "middlesbrough",
+      "royal-arsenal",
+      "aston-villa",
+      "blackburn-rovers",
+      "sunderland",
+      "newton-heath",
+      "west-bromwich-albion",
+      "bradford-city",
+      "preston-north-end",
+      "huddersfield-town",
+      "chelsea",
+      "oldham-athletic",
+      "sheffield-united",
+      "derby-county",
+      "bradford-park-avenue"
+    ],
+    "summary": "Final 1920-21 First Division table (position, club, points): 1 burnley 59; 2 ardwick 54; 3 bolton-wanderers 52; 4 liverpool 51; 5 newcastle-united 50; 6 tottenham-hotspur 47; 7 everton 47; 8 middlesbrough 46; 9 royal-arsenal 44; 10 aston-villa 43; 11 blackburn-rovers 41; 12 sunderland 41; 13 newton-heath 40; 14 west-bromwich-albion 40; 15 bradford-city 39; 16 preston-north-end 39; 17 huddersfield-town 39; 18 chelsea 39; 19 oldham-athletic 33; 20 sheffield-united 30; 21 derby-county 26; 22 bradford-park-avenue 24. Champions Burnley (59); Derby County and Bradford (Park Avenue) relegated. Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (P and Pts derived there from W D L); goals and records are in docs/data/league_table_1920-21_first.csv, rebuilt from the 462 results."
+  },
+  {
+    "id": "history-league-table-1920-21-second",
+    "kind": "other",
+    "date": "1921",
+    "clubs": [
+      "small-heath",
+      "cardiff-city",
+      "bristol-city",
+      "blackpool",
+      "west-ham-united",
+      "notts-county",
+      "clapton-orient",
+      "south-shields",
+      "fulham",
+      "sheffield-wednesday",
+      "bury",
+      "leicester-fosse",
+      "hull-city",
+      "leeds-united",
+      "wolverhampton-wanderers",
+      "barnsley",
+      "burslem-port-vale",
+      "nottingham-forest",
+      "rotherham-county",
+      "stoke",
+      "coventry-city",
+      "stockport-county"
+    ],
+    "summary": "Final 1920-21 Second Division table (position, club, points): 1 small-heath 58; 2 cardiff-city 58; 3 bristol-city 51; 4 blackpool 50; 5 west-ham-united 48; 6 notts-county 47; 7 clapton-orient 45; 8 south-shields 44; 9 fulham 42; 10 sheffield-wednesday 41; 11 bury 40; 12 leicester-fosse 40; 13 hull-city 40; 14 leeds-united 38; 15 wolverhampton-wanderers 38; 16 barnsley 36; 17 burslem-port-vale 36; 18 nottingham-forest 36; 19 rotherham-county 36; 20 stoke 35; 21 coventry-city 35; 22 stockport-county 30. Birmingham (58, champions) and Cardiff City (58) promoted; Stockport County bottom (30, marked relegated to the Third Division North). The page has no position column: order by points then goal average. Birmingham is `small-heath`, Leicester City `leicester-fosse`, Port Vale `burslem-port-vale`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (P and Pts derived there from W D L); goals and records are in docs/data/league_table_1920-21_second.csv, rebuilt from the 462 results."
+  },
+  {
+    "id": "history-league-table-1920-21-third",
+    "kind": "other",
+    "date": "1921",
+    "clubs": [
+      "crystal-palace",
+      "southampton",
+      "queens-park-rangers",
+      "swindon-town",
+      "swansea-town",
+      "watford",
+      "millwall-athletic",
+      "merthyr-town",
+      "luton-town",
+      "bristol-rovers",
+      "plymouth-argyle",
+      "portsmouth",
+      "grimsby-town",
+      "northampton-town",
+      "newport-county",
+      "norwich-city",
+      "southend-united",
+      "brighton-and-hove-albion",
+      "exeter-city",
+      "reading",
+      "brentford",
+      "new-brompton"
+    ],
+    "summary": "Final 1920-21 Third Division table (position, club, points): 1 crystal-palace 59; 2 southampton 54; 3 queens-park-rangers 53; 4 swindon-town 52; 5 swansea-town 51; 6 watford 48; 7 millwall-athletic 47; 8 merthyr-town 45; 9 luton-town 44; 10 bristol-rovers 43; 11 plymouth-argyle 43; 12 portsmouth 39; 13 grimsby-town 39; 14 northampton-town 38; 15 newport-county 37; 16 norwich-city 36; 17 southend-united 36; 18 brighton-and-hove-albion 36; 19 exeter-city 35; 20 reading 31; 21 brentford 30; 22 new-brompton 28. Champions Crystal Palace (59), promoted; Southampton 2nd (54). Grimsby Town is marked \"transferred to the Third Division North\"; Brentford (21st) and Gillingham (22nd, `new-brompton`) re-elected (City Ground). Positions by points then goal ratio as the page says.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (P and Pts derived there from W D L); goals and records are in docs/data/league_table_1920-21_third.csv, rebuilt from the 462 results."
+  },
+  {
+    "id": "history-third-division-formed-1920",
+    "kind": "other",
+    "date": "1920",
+    "clubs": [
+      "crystal-palace",
+      "southampton",
+      "queens-park-rangers",
+      "swindon-town",
+      "swansea-town",
+      "watford",
+      "millwall-athletic",
+      "merthyr-town",
+      "luton-town",
+      "bristol-rovers",
+      "plymouth-argyle",
+      "portsmouth",
+      "grimsby-town",
+      "northampton-town",
+      "newport-county",
+      "norwich-city",
+      "southend-united",
+      "brighton-and-hove-albion",
+      "exeter-city",
+      "reading",
+      "brentford",
+      "new-brompton"
+    ],
+    "summary": "The Football League's Third Division was introduced for 1920-21, \"formed by clubs of the Southern Football League Division One of the previous season\" (Wikipedia); Cardiff City, the Southern League champions, were \"invited directly into the Second Division\". Grimsby Town, relegated from the Second Division, \"took its place in the new Third Division\" (the first club relegated to the third tier). The City Ground: \"A new Division 3 was created after this season, with 21 new teams plus Grimsby\". The 22 members of 1920-21 are listed.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the day of the election of the new clubs. See the staged event league-1920-third-division-formed (the page's total of 66 member clubs). Gillingham is `new-brompton`."
+  },
+  {
+    "id": "history-fa-cup-final-1920-21",
+    "kind": "other",
+    "date": "1921-04-23",
+    "clubs": [
+      "tottenham-hotspur",
+      "wolverhampton-wanderers"
+    ],
+    "summary": "1920-21 FA Cup final: Tottenham Hotspur 1-0 Wolverhampton Wanderers, Stamford Bridge, London, Sat 23 April 1921 (72,805; Dimmock 53; referee J. Davies of Rainhill). Semi-finals Sat 19 March 1921: Tottenham Hotspur 2-1 Preston North End at Hillsborough, Sheffield; Wolves 0-0 Cardiff City at Anfield, replay Wed 23 March 1921 Wolves 3-1 at Old Trafford, Manchester. Chelsea v Reading (Round 1) and Plymouth Argyle v Chelsea (Round 3) went to second replays.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Printed on the Wikipedia 1920-21 FA Cup page; ties are in docs/data/facup_1920-21.csv. The Round 3 second replay (Chelsea 2-1 Plymouth, 28 February 1921) is said in the page prose to have been at Ashton Gate, Bristol (the table prints no venue)."
+  },
+  {
+    "id": "history-agm-1921",
+    "kind": "re-election",
+    "date": "1921",
+    "clubs": [
+      "brentford",
+      "new-brompton",
+      "stockport-county"
+    ],
+    "summary": "1921 re-election (year only; no vote counts printed). Third Division bottom two of 1920-21 (City Ground list): Brentford 21st (first election, Pass) and Gillingham 22nd (first election, Pass); the note says \"Division 3 was split into Division 3 North and South, with the addition of 22 more teams\". Stockport County, bottom of the Second Division, are marked relegated to the Third Division North on the Wikipedia League page.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. Gillingham is `new-brompton`. Wikipedia prints only Gillingham under \"Re-elected\" and no label for Brentford; the City Ground has both Pass."
+  }
+]

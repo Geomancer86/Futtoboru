@@ -1,0 +1,26 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,ldu-quito,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,barcelona-sc,patria-guayaquil,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,estibadores-navales-ecuador,barcelona-sc,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,estibadores-navales-ecuador,ldu-quito,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,ldu-quito,patria-guayaquil,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,ldu-quito,politecnico-ecuador,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,patria-guayaquil,estibadores-navales-ecuador,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,patria-guayaquil,politecnico-ecuador,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,politecnico-ecuador,barcelona-sc,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,politecnico-ecuador,estibadores-navales-ecuador,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 1; grid; no date printed
+,aucas,river-plate-m-ecuador,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,aucas,9-de-octubre-guayaquil,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,deportivo-quito,aucas,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,deportivo-quito,emelec,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,deportivo-quito,macara,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,emelec,aucas,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,emelec,river-plate-m-ecuador,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,emelec,9-de-octubre-guayaquil,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,macara,aucas,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,macara,emelec,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,macara,river-plate-m-ecuador,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,river-plate-m-ecuador,deportivo-quito,1,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,river-plate-m-ecuador,9-de-octubre-guayaquil,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,9-de-octubre-guayaquil,deportivo-quito,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed
+,9-de-octubre-guayaquil,macara,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1963;group 2; grid; no date printed

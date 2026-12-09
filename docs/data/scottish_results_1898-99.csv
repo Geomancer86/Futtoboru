@@ -1,0 +1,91 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,celtic,clyde,9,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,celtic,dundee,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,celtic,heart-of-midlothian,3,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,celtic,hibernian,1,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,celtic,partick-thistle,4,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-09-24,celtic,rangers,0,4,45000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,celtic,st-bernards,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,celtic,st-mirren,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,celtic,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,celtic,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,dundee,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,heart-of-midlothian,3,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,hibernian,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,partick-thistle,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1899-01-07,clyde,rangers,0,3,4000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,clyde,st-bernards,1,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,st-mirren,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,clyde,third-lanark,2,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,celtic,1,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,clyde,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,heart-of-midlothian,2,5,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,hibernian,2,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,partick-thistle,5,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-10-08,dundee,rangers,1,2,7500,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,dundee,st-bernards,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,st-mirren,1,7,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,dundee,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,celtic,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,clyde,4,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,dundee,6,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,hibernian,4,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,partick-thistle,5,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-09-03,heart-of-midlothian,rangers,2,3,17500,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,heart-of-midlothian,st-bernards,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,st-mirren,4,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,heart-of-midlothian,third-lanark,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,celtic,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,clyde,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,dundee,5,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,heart-of-midlothian,1,5,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,partick-thistle,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-11-19,hibernian,rangers,3,4,10000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,hibernian,st-bernards,4,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,st-mirren,4,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,hibernian,third-lanark,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,celtic,3,8,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,clyde,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,dundee,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,heart-of-midlothian,0,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,hibernian,1,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-11-05,partick-thistle,rangers,0,5,5000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,partick-thistle,st-bernards,0,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,st-mirren,1,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,partick-thistle,third-lanark,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1899-01-02,rangers,celtic,4,1,30000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+1898-11-26,rangers,clyde,8,0,4000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,rangers,dundee,7,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-10-01,rangers,heart-of-midlothian,3,1,25000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+1898-12-24,rangers,hibernian,10,0,7000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+1898-08-20,rangers,partick-thistle,6,2,7000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+1898-12-03,rangers,st-bernards,5,2,3000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+1898-12-31,rangers,st-mirren,3,2,5000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+1898-09-10,rangers,third-lanark,4,1,18000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,st-bernards,celtic,2,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-bernards,clyde,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-bernards,dundee,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-bernards,heart-of-midlothian,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-bernards,hibernian,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-bernards,partick-thistle,2,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-09-19,st-bernards,rangers,0,2,8000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,st-bernards,st-mirren,0,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-bernards,third-lanark,4,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,celtic,4,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,clyde,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,dundee,5,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,heart-of-midlothian,2,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,hibernian,2,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,partick-thistle,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-08-27,st-mirren,rangers,1,3,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,st-mirren,st-bernards,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,st-mirren,third-lanark,4,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,celtic,2,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,clyde,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,dundee,3,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,heart-of-midlothian,2,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,hibernian,1,4,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,partick-thistle,1,0,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+1898-09-26,third-lanark,rangers,2,3,14000,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One date:https://en.wikipedia.org/wiki/1898%E2%80%9399_Rangers_F.C._season
+,third-lanark,st-bernards,1,1,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One
+,third-lanark,st-mirren,2,2,,SRC:https://en.wikipedia.org/wiki/1898%E2%80%9399_Scottish_Division_One

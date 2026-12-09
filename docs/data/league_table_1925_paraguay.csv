@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1925,1,olimpia-asuncion,,,,,,,28,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,2,guarani-asuncion,,,,,,,22,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,3,nacional-asuncion,,,,,,,,"points not printed, position marked '?'; listing order",SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,4,sol-de-america-asuncion,,,,,,,20,position marked '?'; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,5,libertad-asuncion,,,,,,,16,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,6,presidente-hayes-asuncion,,,,,,,16,unnumbered; listing order,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,7,sportivo-luqueno,,,,,,,15,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,8,river-plate-asuncion,,,,,,,14,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,9,cerro-porteno,,,,,,,13,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1925,10,atlantida-sport-club-asuncion,,,,,,,11,relegated,SRC:https://www.rsssf.org/tablesp/parahist.html

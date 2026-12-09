@@ -1,0 +1,381 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,tecos-uag,leones-negros-udeg,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 19]; match dates not assigned; years not printed
+,club-america-mexico-city,atletico-potosino-mexico,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 20]; match dates not assigned; years not printed
+,cruz-azul,deportivo-toluca,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 22]; match dates not assigned; years not printed
+,monterrey-mexico-1956,cd-guadalajara,2,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 22]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,tigres-uanl,2,4,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 22]; match dates not assigned; years not printed
+,pumas-unam,union-de-curtidores,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 23]; match dates not assigned; years not printed
+,puebla-fc,atlas-guadalajara,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 23]; match dates not assigned; years not printed
+,club-leon,necaxa-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 23]; match dates not assigned; years not printed
+,tampico-mexico-1977,atlante-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 23]; match dates not assigned; years not printed
+,club-atletico-zacatepec,deportivo-neza-mexico,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 1; printed day [Sep 23]; match dates not assigned; years not printed
+,atlas-guadalajara,cd-jalisco-guadalajara,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 26]; match dates not assigned; years not printed
+,union-de-curtidores,tampico-mexico-1977,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 27]; match dates not assigned; years not printed
+,atletico-potosino-mexico,club-leon,2,4,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 28]; match dates not assigned; years not printed
+,necaxa-mexico-city,pumas-unam,2,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 29]; match dates not assigned; years not printed
+,tigres-uanl,tecos-uag,5,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 29]; match dates not assigned; years not printed
+,leones-negros-udeg,monterrey-mexico-1956,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 29]; match dates not assigned; years not printed
+,atlante-mexico-city,puebla-fc,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 30]; match dates not assigned; years not printed
+,deportivo-toluca,club-atletico-zacatepec,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 30]; match dates not assigned; years not printed
+,cd-guadalajara,cruz-azul,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 30]; match dates not assigned; years not printed
+,deportivo-neza-mexico,club-america-mexico-city,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 2; printed day [Sep 30]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,atlante-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 3]; match dates not assigned; years not printed
+,club-leon,pumas-unam,1,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 4]; match dates not assigned; years not printed
+,atletico-potosino-mexico,deportivo-neza-mexico,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 5]; match dates not assigned; years not printed
+,cruz-azul,leones-negros-udeg,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 6]; match dates not assigned; years not printed
+,monterrey-mexico-1956,tigres-uanl,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 6]; match dates not assigned; years not printed
+,tecos-uag,atlas-guadalajara,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 6]; match dates not assigned; years not printed
+,club-america-mexico-city,deportivo-toluca,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 7]; match dates not assigned; years not printed
+,puebla-fc,union-de-curtidores,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 7]; match dates not assigned; years not printed
+,tampico-mexico-1977,necaxa-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 7]; match dates not assigned; years not printed
+,club-atletico-zacatepec,cd-guadalajara,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 3; printed day [Oct 7]; match dates not assigned; years not printed
+,pumas-unam,tampico-mexico-1977,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 10]; match dates not assigned; years not printed
+,leones-negros-udeg,club-atletico-zacatepec,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 10]; match dates not assigned; years not printed
+,atlante-mexico-city,tecos-uag,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 12]; match dates not assigned; years not printed
+,necaxa-mexico-city,puebla-fc,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 13]; match dates not assigned; years not printed
+,tigres-uanl,cruz-azul,4,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 13]; match dates not assigned; years not printed
+,atlas-guadalajara,monterrey-mexico-1956,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 13]; match dates not assigned; years not printed
+,deportivo-toluca,atletico-potosino-mexico,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 14]; match dates not assigned; years not printed
+,union-de-curtidores,cd-jalisco-guadalajara,4,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 14]; match dates not assigned; years not printed
+,cd-guadalajara,club-america-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 14]; match dates not assigned; years not printed
+,deportivo-neza-mexico,club-leon,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 4; printed day [Oct 14]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,necaxa-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 17]; match dates not assigned; years not printed
+,club-leon,tampico-mexico-1977,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 18]; match dates not assigned; years not printed
+,atletico-potosino-mexico,cd-guadalajara,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 19]; match dates not assigned; years not printed
+,cruz-azul,atlas-guadalajara,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 20]; match dates not assigned; years not printed
+,monterrey-mexico-1956,atlante-mexico-city,2,4,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 20]; match dates not assigned; years not printed
+,tecos-uag,union-de-curtidores,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 20]; match dates not assigned; years not printed
+,club-america-mexico-city,leones-negros-udeg,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 21]; match dates not assigned; years not printed
+,puebla-fc,pumas-unam,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 21]; match dates not assigned; years not printed
+,deportivo-neza-mexico,deportivo-toluca,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 21]; match dates not assigned; years not printed
+,club-atletico-zacatepec,tigres-uanl,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 5; printed day [Oct 21]; match dates not assigned; years not printed
+,atlas-guadalajara,club-atletico-zacatepec,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 24]; match dates not assigned; years not printed
+,pumas-unam,cd-jalisco-guadalajara,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 25]; match dates not assigned; years not printed
+,union-de-curtidores,monterrey-mexico-1956,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 25]; match dates not assigned; years not printed
+,cd-guadalajara,deportivo-neza-mexico,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 25]; match dates not assigned; years not printed
+,necaxa-mexico-city,tecos-uag,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 27]; match dates not assigned; years not printed
+,tigres-uanl,club-america-mexico-city,1,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 27]; match dates not assigned; years not printed
+,leones-negros-udeg,atletico-potosino-mexico,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 27]; match dates not assigned; years not printed
+,atlante-mexico-city,cruz-azul,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 28]; match dates not assigned; years not printed
+,deportivo-toluca,club-leon,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 28]; match dates not assigned; years not printed
+,tampico-mexico-1977,puebla-fc,4,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 6; printed day [Oct 28]; match dates not assigned; years not printed
+,club-america-mexico-city,atlas-guadalajara,5,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Oct 30]; match dates not assigned; years not printed
+,tecos-uag,pumas-unam,4,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Oct 31]; match dates not assigned; years not printed
+,atletico-potosino-mexico,tigres-uanl,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 2]; match dates not assigned; years not printed
+,cruz-azul,union-de-curtidores,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 3]; match dates not assigned; years not printed
+,monterrey-mexico-1956,necaxa-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 3]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,tampico-mexico-1977,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 3]; match dates not assigned; years not printed
+,deportivo-toluca,cd-guadalajara,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 4]; match dates not assigned; years not printed
+,club-leon,puebla-fc,0,4,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 4]; match dates not assigned; years not printed
+,deportivo-neza-mexico,leones-negros-udeg,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 4]; match dates not assigned; years not printed
+,club-atletico-zacatepec,atlante-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 7; printed day [Nov 4]; match dates not assigned; years not printed
+,pumas-unam,monterrey-mexico-1956,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 7]; match dates not assigned; years not printed
+,atlas-guadalajara,atletico-potosino-mexico,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 7]; match dates not assigned; years not printed
+,union-de-curtidores,club-atletico-zacatepec,3,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 9]; match dates not assigned; years not printed
+,necaxa-mexico-city,cruz-azul,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 10]; match dates not assigned; years not printed
+,tigres-uanl,deportivo-neza-mexico,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 10]; match dates not assigned; years not printed
+,leones-negros-udeg,deportivo-toluca,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 10]; match dates not assigned; years not printed
+,atlante-mexico-city,club-america-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 11]; match dates not assigned; years not printed
+,puebla-fc,cd-jalisco-guadalajara,5,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 11]; match dates not assigned; years not printed
+,cd-guadalajara,club-leon,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 11]; match dates not assigned; years not printed
+,tampico-mexico-1977,tecos-uag,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 8; printed day [Nov 11]; match dates not assigned; years not printed
+,club-america-mexico-city,union-de-curtidores,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 15]; match dates not assigned; years not printed
+,atletico-potosino-mexico,atlante-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 16]; match dates not assigned; years not printed
+,cruz-azul,pumas-unam,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 17]; match dates not assigned; years not printed
+,monterrey-mexico-1956,tampico-mexico-1977,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 17]; match dates not assigned; years not printed
+,tecos-uag,puebla-fc,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 17]; match dates not assigned; years not printed
+,deportivo-toluca,tigres-uanl,3,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 18]; match dates not assigned; years not printed
+,club-leon,cd-jalisco-guadalajara,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 18]; match dates not assigned; years not printed
+,cd-guadalajara,leones-negros-udeg,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 18]; match dates not assigned; years not printed
+,deportivo-neza-mexico,atlas-guadalajara,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 18]; match dates not assigned; years not printed
+,club-atletico-zacatepec,necaxa-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 9; printed day [Nov 18]; match dates not assigned; years not printed
+,leones-negros-udeg,club-leon,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 21]; match dates not assigned; years not printed
+,pumas-unam,club-atletico-zacatepec,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 22]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,tecos-uag,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 22]; match dates not assigned; years not printed
+,union-de-curtidores,atletico-potosino-mexico,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 23]; match dates not assigned; years not printed
+,necaxa-mexico-city,club-america-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 24]; match dates not assigned; years not printed
+,tigres-uanl,cd-guadalajara,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 24]; match dates not assigned; years not printed
+,atlas-guadalajara,deportivo-toluca,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 24]; match dates not assigned; years not printed
+,atlante-mexico-city,deportivo-neza-mexico,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 25]; match dates not assigned; years not printed
+,puebla-fc,monterrey-mexico-1956,5,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 25]; match dates not assigned; years not printed
+,tampico-mexico-1977,cruz-azul,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 10; printed day [Nov 25]; match dates not assigned; years not printed
+,club-leon,tecos-uag,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Nov 29]; match dates not assigned; years not printed
+,cd-guadalajara,atlas-guadalajara,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Nov 29]; match dates not assigned; years not printed
+,atletico-potosino-mexico,necaxa-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Nov 30]; match dates not assigned; years not printed
+,cruz-azul,puebla-fc,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 1]; match dates not assigned; years not printed
+,monterrey-mexico-1956,cd-jalisco-guadalajara,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 1]; match dates not assigned; years not printed
+,leones-negros-udeg,tigres-uanl,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 1]; match dates not assigned; years not printed
+,club-america-mexico-city,pumas-unam,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 2]; match dates not assigned; years not printed
+,deportivo-toluca,atlante-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 2]; match dates not assigned; years not printed
+,deportivo-neza-mexico,union-de-curtidores,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 2]; match dates not assigned; years not printed
+,club-atletico-zacatepec,tampico-mexico-1977,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 11; printed day [Dec 2]; match dates not assigned; years not printed
+,tecos-uag,monterrey-mexico-1956,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 5]; match dates not assigned; years not printed
+,atlas-guadalajara,leones-negros-udeg,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 6]; match dates not assigned; years not printed
+,pumas-unam,atletico-potosino-mexico,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 7]; match dates not assigned; years not printed
+,union-de-curtidores,deportivo-toluca,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 7]; match dates not assigned; years not printed
+,necaxa-mexico-city,deportivo-neza-mexico,0,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 8]; match dates not assigned; years not printed
+,tigres-uanl,club-leon,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 8]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,cruz-azul,0,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 8]; match dates not assigned; years not printed
+,atlante-mexico-city,cd-guadalajara,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 9]; match dates not assigned; years not printed
+,puebla-fc,club-atletico-zacatepec,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 9]; match dates not assigned; years not printed
+,tampico-mexico-1977,club-america-mexico-city,1,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 12; printed day [Dec 9]; match dates not assigned; years not printed; remark: suspended at 88 by incidents, result stood (as printed); the result stood"
+,club-leon,monterrey-mexico-1956,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 13]; match dates not assigned; years not printed
+,atletico-potosino-mexico,tampico-mexico-1977,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 14]; match dates not assigned; years not printed
+,cruz-azul,tecos-uag,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 15]; match dates not assigned; years not printed
+,tigres-uanl,atlas-guadalajara,4,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 15]; match dates not assigned; years not printed
+,leones-negros-udeg,atlante-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 15]; match dates not assigned; years not printed
+,club-america-mexico-city,puebla-fc,4,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 16]; match dates not assigned; years not printed
+,deportivo-toluca,necaxa-mexico-city,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 16]; match dates not assigned; years not printed
+,cd-guadalajara,union-de-curtidores,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 16]; match dates not assigned; years not printed
+,deportivo-neza-mexico,pumas-unam,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 16]; match dates not assigned; years not printed
+,club-atletico-zacatepec,cd-jalisco-guadalajara,5,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 13; printed day [Dec 16]; match dates not assigned; years not printed
+,atlas-guadalajara,club-leon,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; printed day [Dec 19]; match dates not assigned; years not printed
+,tecos-uag,club-atletico-zacatepec,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; printed day [Dec 20]; match dates not assigned; years not printed
+,pumas-unam,deportivo-toluca,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; printed day [Dec 21]; match dates not assigned; years not printed
+,union-de-curtidores,leones-negros-udeg,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; no day printed on its line, listed under [Dec 21]; match dates not assigned; years not printed"
+,necaxa-mexico-city,cd-guadalajara,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; printed day [Dec 22]; match dates not assigned; years not printed
+,monterrey-mexico-1956,cruz-azul,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; no day printed on its line, listed under [Dec 22]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,club-america-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; no day printed on its line, listed under [Dec 22]; match dates not assigned; years not printed"
+,atlante-mexico-city,tigres-uanl,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; printed day [Dec 23]; match dates not assigned; years not printed
+,puebla-fc,atletico-potosino-mexico,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; no day printed on its line, listed under [Dec 23]; match dates not assigned; years not printed"
+,tampico-mexico-1977,deportivo-neza-mexico,4,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 14; no day printed on its line, listed under [Dec 23]; match dates not assigned; years not printed; remark: in Estadio Olímpico Victoria"
+,leones-negros-udeg,necaxa-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; printed day [Dec 26]; match dates not assigned; years not printed
+,atletico-potosino-mexico,cd-jalisco-guadalajara,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; printed day [Dec 28]; match dates not assigned; years not printed
+,club-leon,cruz-azul,1,6,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; printed day [Dec 29]; match dates not assigned; years not printed
+,tigres-uanl,union-de-curtidores,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; no day printed on its line, listed under [Dec 29]; match dates not assigned; years not printed"
+,atlas-guadalajara,atlante-mexico-city,0,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; no day printed on its line, listed under [Dec 29]; match dates not assigned; years not printed"
+,club-america-mexico-city,tecos-uag,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; printed day [Dec 30]; match dates not assigned; years not printed
+,deportivo-toluca,tampico-mexico-1977,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; no day printed on its line, listed under [Dec 30]; match dates not assigned; years not printed"
+,cd-guadalajara,pumas-unam,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; no day printed on its line, listed under [Dec 30]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,puebla-fc,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; no day printed on its line, listed under [Dec 30]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,monterrey-mexico-1956,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 15; no day printed on its line, listed under [Dec 30]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,deportivo-neza-mexico,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; printed day [Jan 2]; match dates not assigned; years not printed
+,necaxa-mexico-city,tigres-uanl,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; printed day [Jan 3]; match dates not assigned; years not printed
+,atlante-mexico-city,club-leon,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; printed day [Jan 4]; match dates not assigned; years not printed
+,cruz-azul,club-atletico-zacatepec,4,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; printed day [Jan 5]; match dates not assigned; years not printed
+,monterrey-mexico-1956,club-america-mexico-city,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; no day printed on its line, listed under [Jan 5]; match dates not assigned; years not printed"
+,tecos-uag,atletico-potosino-mexico,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; no day printed on its line, listed under [Jan 5]; match dates not assigned; years not printed"
+,pumas-unam,leones-negros-udeg,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; printed day [Jan 6]; match dates not assigned; years not printed
+,puebla-fc,deportivo-toluca,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; no day printed on its line, listed under [Jan 6]; match dates not assigned; years not printed"
+,union-de-curtidores,atlas-guadalajara,1,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; no day printed on its line, listed under [Jan 6]; match dates not assigned; years not printed"
+,tampico-mexico-1977,cd-guadalajara,0,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 16; no day printed on its line, listed under [Jan 6]; match dates not assigned; years not printed"
+,leones-negros-udeg,tampico-mexico-1977,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; printed day [Jan 9]; match dates not assigned; years not printed
+,club-leon,club-atletico-zacatepec,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; printed day [Jan 10]; match dates not assigned; years not printed
+,atletico-potosino-mexico,monterrey-mexico-1956,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; printed day [Jan 11]; match dates not assigned; years not printed
+,atlante-mexico-city,union-de-curtidores,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; printed day [Jan 12]; match dates not assigned; years not printed
+,tigres-uanl,pumas-unam,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; no day printed on its line, listed under [Jan 12]; match dates not assigned; years not printed"
+,atlas-guadalajara,necaxa-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; no day printed on its line, listed under [Jan 12]; match dates not assigned; years not printed"
+,club-america-mexico-city,cruz-azul,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; printed day [Jan 13]; match dates not assigned; years not printed
+,deportivo-toluca,cd-jalisco-guadalajara,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; no day printed on its line, listed under [Jan 13]; match dates not assigned; years not printed"
+,cd-guadalajara,puebla-fc,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; no day printed on its line, listed under [Jan 13]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,tecos-uag,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 17; no day printed on its line, listed under [Jan 13]; match dates not assigned; years not printed"
+,tecos-uag,deportivo-toluca,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; printed day [Jan 16]; match dates not assigned; years not printed
+,pumas-unam,atlas-guadalajara,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; printed day [Jan 17]; match dates not assigned; years not printed
+,club-leon,union-de-curtidores,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; no day printed on its line, listed under [Jan 17]; match dates not assigned; years not printed"
+,cruz-azul,atletico-potosino-mexico,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; printed day [Jan 19]; match dates not assigned; years not printed
+,monterrey-mexico-1956,deportivo-neza-mexico,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; no day printed on its line, listed under [Jan 19]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,cd-guadalajara,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; no day printed on its line, listed under [Jan 19]; match dates not assigned; years not printed"
+,necaxa-mexico-city,atlante-mexico-city,0,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; printed day [Jan 20]; match dates not assigned; years not printed
+,puebla-fc,leones-negros-udeg,1,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; no day printed on its line, listed under [Jan 20]; match dates not assigned; years not printed"
+,tampico-mexico-1977,tigres-uanl,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; no day printed on its line, listed under [Jan 20]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,club-america-mexico-city,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 18; no day printed on its line, listed under [Jan 20]; match dates not assigned; years not printed"
+,leones-negros-udeg,cd-jalisco-guadalajara,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; printed day [Jan 23]; match dates not assigned; years not printed
+,club-america-mexico-city,club-leon,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; printed day [Jan 24]; match dates not assigned; years not printed
+,atletico-potosino-mexico,club-atletico-zacatepec,2,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; printed day [Jan 25]; match dates not assigned; years not printed
+,union-de-curtidores,necaxa-mexico-city,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; printed day [Jan 26]; match dates not assigned; years not printed
+,tigres-uanl,puebla-fc,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; no day printed on its line, listed under [Jan 26]; match dates not assigned; years not printed"
+,atlas-guadalajara,tampico-mexico-1977,5,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; no day printed on its line, listed under [Jan 26]; match dates not assigned; years not printed"
+,atlante-mexico-city,pumas-unam,2,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; printed day [Jan 27]; match dates not assigned; years not printed
+,deportivo-toluca,monterrey-mexico-1956,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; no day printed on its line, listed under [Jan 27]; match dates not assigned; years not printed"
+,cd-guadalajara,tecos-uag,0,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; no day printed on its line, listed under [Jan 27]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,cruz-azul,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 19; no day printed on its line, listed under [Jan 27]; match dates not assigned; years not printed"
+,leones-negros-udeg,tecos-uag,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; printed day [Jan 30]; match dates not assigned; years not printed
+,atletico-potosino-mexico,club-america-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; printed day [Feb 1]; match dates not assigned; years not printed
+,union-de-curtidores,pumas-unam,1,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; no day printed on its line, listed under [Feb 1]; match dates not assigned; years not printed"
+,necaxa-mexico-city,club-leon,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; printed day [Feb 2]; match dates not assigned; years not printed
+,tigres-uanl,cd-jalisco-guadalajara,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; no day printed on its line, listed under [Feb 2]; match dates not assigned; years not printed"
+,atlas-guadalajara,puebla-fc,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; no day printed on its line, listed under [Feb 2]; match dates not assigned; years not printed"
+,atlante-mexico-city,tampico-mexico-1977,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; printed day [Feb 3]; match dates not assigned; years not printed
+,deportivo-toluca,cruz-azul,0,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; no day printed on its line, listed under [Feb 3]; match dates not assigned; years not printed"
+,cd-guadalajara,monterrey-mexico-1956,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; no day printed on its line, listed under [Feb 3]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,club-atletico-zacatepec,3,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 20; no day printed on its line, listed under [Feb 3]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,atlas-guadalajara,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; printed day [Feb 6]; match dates not assigned; years not printed
+,club-america-mexico-city,deportivo-neza-mexico,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; printed day [Feb 7]; match dates not assigned; years not printed
+,cruz-azul,cd-guadalajara,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; printed day [Feb 9]; match dates not assigned; years not printed
+,monterrey-mexico-1956,leones-negros-udeg,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; no day printed on its line, listed under [Feb 9]; match dates not assigned; years not printed"
+,tecos-uag,tigres-uanl,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; no day printed on its line, listed under [Feb 9]; match dates not assigned; years not printed"
+,pumas-unam,necaxa-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; printed day [Feb 10]; match dates not assigned; years not printed
+,puebla-fc,atlante-mexico-city,2,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; no day printed on its line, listed under [Feb 10]; match dates not assigned; years not printed"
+,club-leon,atletico-potosino-mexico,1,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; no day printed on its line, listed under [Feb 10]; match dates not assigned; years not printed"
+,tampico-mexico-1977,union-de-curtidores,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; no day printed on its line, listed under [Feb 10]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,deportivo-toluca,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 21; no day printed on its line, listed under [Feb 10]; match dates not assigned; years not printed"
+,atlas-guadalajara,tecos-uag,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; printed day [Feb 13]; match dates not assigned; years not printed
+,necaxa-mexico-city,tampico-mexico-1977,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; printed day [Feb 14]; match dates not assigned; years not printed
+,pumas-unam,club-leon,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; printed day [Feb 15]; match dates not assigned; years not printed
+,union-de-curtidores,puebla-fc,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; no day printed on its line, listed under [Feb 15]; match dates not assigned; years not printed"
+,atlante-mexico-city,cd-jalisco-guadalajara,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; printed day [Feb 16]; match dates not assigned; years not printed
+,tigres-uanl,monterrey-mexico-1956,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; no day printed on its line, listed under [Feb 16]; match dates not assigned; years not printed"
+,leones-negros-udeg,cruz-azul,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; no day printed on its line, listed under [Feb 16]; match dates not assigned; years not printed"
+,deportivo-toluca,club-america-mexico-city,1,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; printed day [Feb 17]; match dates not assigned; years not printed
+,cd-guadalajara,club-atletico-zacatepec,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; no day printed on its line, listed under [Feb 17]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,atletico-potosino-mexico,5,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 22; no day printed on its line, listed under [Feb 17]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,union-de-curtidores,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; printed day [Feb 20]; match dates not assigned; years not printed
+,club-leon,deportivo-neza-mexico,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; printed day [Feb 21]; match dates not assigned; years not printed
+,atletico-potosino-mexico,deportivo-toluca,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; printed day [Feb 22]; match dates not assigned; years not printed
+,cruz-azul,tigres-uanl,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; printed day [Feb 23]; match dates not assigned; years not printed
+,monterrey-mexico-1956,atlas-guadalajara,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; no day printed on its line, listed under [Feb 23]; match dates not assigned; years not printed"
+,tecos-uag,atlante-mexico-city,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; no day printed on its line, listed under [Feb 23]; match dates not assigned; years not printed"
+,club-america-mexico-city,cd-guadalajara,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; printed day [Feb 24]; match dates not assigned; years not printed
+,puebla-fc,necaxa-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; no day printed on its line, listed under [Feb 24]; match dates not assigned; years not printed"
+,tampico-mexico-1977,pumas-unam,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; no day printed on its line, listed under [Feb 24]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,leones-negros-udeg,4,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 23; no day printed on its line, listed under [Feb 24]; match dates not assigned; years not printed"
+,atlas-guadalajara,cruz-azul,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; printed day [Feb 27]; match dates not assigned; years not printed
+,pumas-unam,puebla-fc,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; printed day [Feb 28]; match dates not assigned; years not printed
+,union-de-curtidores,tecos-uag,4,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; no day printed on its line, listed under [Feb 28]; match dates not assigned; years not printed"
+,necaxa-mexico-city,cd-jalisco-guadalajara,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; printed day [Mar 1]; match dates not assigned; years not printed
+,tigres-uanl,club-atletico-zacatepec,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; no day printed on its line, listed under [Mar 1]; match dates not assigned; years not printed"
+,leones-negros-udeg,club-america-mexico-city,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; no day printed on its line, listed under [Mar 1]; match dates not assigned; years not printed"
+,atlante-mexico-city,monterrey-mexico-1956,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; printed day [Mar 2]; match dates not assigned; years not printed
+,deportivo-toluca,deportivo-neza-mexico,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; no day printed on its line, listed under [Mar 2]; match dates not assigned; years not printed"
+,cd-guadalajara,atletico-potosino-mexico,2,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; no day printed on its line, listed under [Mar 2]; match dates not assigned; years not printed"
+,tampico-mexico-1977,club-leon,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 24; no day printed on its line, listed under [Mar 2]; match dates not assigned; years not printed"
+,tecos-uag,necaxa-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; printed day [Mar 5]; match dates not assigned; years not printed
+,club-leon,deportivo-toluca,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; printed day [Mar 6]; match dates not assigned; years not printed
+,atletico-potosino-mexico,leones-negros-udeg,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; printed day [Mar 7]; match dates not assigned; years not printed
+,cruz-azul,atlante-mexico-city,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; printed day [Mar 8]; match dates not assigned; years not printed
+,monterrey-mexico-1956,union-de-curtidores,1,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; no day printed on its line, listed under [Mar 8]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,pumas-unam,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; no day printed on its line, listed under [Mar 8]; match dates not assigned; years not printed"
+,club-america-mexico-city,tigres-uanl,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; printed day [Mar 9]; match dates not assigned; years not printed
+,puebla-fc,tampico-mexico-1977,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; no day printed on its line, listed under [Mar 9]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,cd-guadalajara,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; no day printed on its line, listed under [Mar 9]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,atlas-guadalajara,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 25; no day printed on its line, listed under [Mar 9]; match dates not assigned; years not printed"
+,leones-negros-udeg,deportivo-neza-mexico,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; printed day [Mar 12]; match dates not assigned; years not printed
+,cd-guadalajara,deportivo-toluca,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; printed day [Mar 13]; match dates not assigned; years not printed
+,atlante-mexico-city,club-atletico-zacatepec,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; printed day [Mar 14]; match dates not assigned; years not printed
+,necaxa-mexico-city,monterrey-mexico-1956,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; printed day [Mar 15]; match dates not assigned; years not printed
+,tigres-uanl,atletico-potosino-mexico,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; no day printed on its line, listed under [Mar 15]; match dates not assigned; years not printed"
+,atlas-guadalajara,club-america-mexico-city,1,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; no day printed on its line, listed under [Mar 15]; match dates not assigned; years not printed"
+,pumas-unam,tecos-uag,5,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; printed day [Mar 16]; match dates not assigned; years not printed
+,puebla-fc,club-leon,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; no day printed on its line, listed under [Mar 16]; match dates not assigned; years not printed"
+,union-de-curtidores,cruz-azul,1,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; no day printed on its line, listed under [Mar 16]; match dates not assigned; years not printed"
+,tampico-mexico-1977,cd-jalisco-guadalajara,7,5,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 26; no day printed on its line, listed under [Mar 16]; match dates not assigned; years not printed"
+,tecos-uag,tampico-mexico-1977,3,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; printed day [Mar 19]; match dates not assigned; years not printed
+,club-leon,cd-guadalajara,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; printed day [Mar 20]; match dates not assigned; years not printed
+,atletico-potosino-mexico,atlas-guadalajara,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; printed day [Mar 21]; match dates not assigned; years not printed
+,cruz-azul,necaxa-mexico-city,5,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; printed day [Mar 22]; match dates not assigned; years not printed
+,monterrey-mexico-1956,pumas-unam,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; no day printed on its line, listed under [Mar 22]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,puebla-fc,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; no day printed on its line, listed under [Mar 22]; match dates not assigned; years not printed"
+,club-america-mexico-city,atlante-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; printed day [Mar 23]; match dates not assigned; years not printed
+,deportivo-toluca,leones-negros-udeg,4,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; no day printed on its line, listed under [Mar 23]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,tigres-uanl,5,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; no day printed on its line, listed under [Mar 23]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,union-de-curtidores,5,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 27; no day printed on its line, listed under [Mar 23]; match dates not assigned; years not printed"
+,pumas-unam,cruz-azul,1,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; printed day [Mar 26]; match dates not assigned; years not printed
+,cd-jalisco-guadalajara,club-leon,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; no day printed on its line, listed under [Mar 26]; match dates not assigned; years not printed"
+,atlante-mexico-city,atletico-potosino-mexico,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; printed day [Mar 28]; match dates not assigned; years not printed
+,necaxa-mexico-city,club-atletico-zacatepec,1,4,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; printed day [Mar 29]; match dates not assigned; years not printed
+,tigres-uanl,deportivo-toluca,1,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; no day printed on its line, listed under [Mar 29]; match dates not assigned; years not printed"
+,leones-negros-udeg,cd-guadalajara,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; no day printed on its line, listed under [Mar 29]; match dates not assigned; years not printed"
+,puebla-fc,tecos-uag,4,5,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; printed day [Mar 30]; match dates not assigned; years not printed
+,union-de-curtidores,club-america-mexico-city,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; no day printed on its line, listed under [Mar 30]; match dates not assigned; years not printed"
+,atlas-guadalajara,deportivo-neza-mexico,1,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; no day printed on its line, listed under [Mar 30]; match dates not assigned; years not printed"
+,tampico-mexico-1977,monterrey-mexico-1956,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 28; no day printed on its line, listed under [Mar 30]; match dates not assigned; years not printed"
+,club-leon,leones-negros-udeg,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; printed day [Apr 3]; match dates not assigned; years not printed
+,atletico-potosino-mexico,union-de-curtidores,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; printed day [Apr 4]; match dates not assigned; years not printed
+,cruz-azul,tampico-mexico-1977,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; printed day [Apr 5]; match dates not assigned; years not printed
+,monterrey-mexico-1956,puebla-fc,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; no day printed on its line, listed under [Apr 5]; match dates not assigned; years not printed"
+,tecos-uag,cd-jalisco-guadalajara,1,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; no day printed on its line, listed under [Apr 5]; match dates not assigned; years not printed"
+,club-america-mexico-city,necaxa-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; printed day [Apr 6]; match dates not assigned; years not printed
+,deportivo-toluca,atlas-guadalajara,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; no day printed on its line, listed under [Apr 6]; match dates not assigned; years not printed"
+,cd-guadalajara,tigres-uanl,4,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; no day printed on its line, listed under [Apr 6]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,atlante-mexico-city,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; no day printed on its line, listed under [Apr 6]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,pumas-unam,4,4,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 29; no day printed on its line, listed under [Apr 6]; match dates not assigned; years not printed"
+,tecos-uag,club-leon,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; printed day [Apr 9]; match dates not assigned; years not printed
+,atlante-mexico-city,deportivo-toluca,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; printed day [Apr 11]; match dates not assigned; years not printed
+,necaxa-mexico-city,atletico-potosino-mexico,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; printed day [Apr 12]; match dates not assigned; years not printed
+,tigres-uanl,leones-negros-udeg,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; no day printed on its line, listed under [Apr 12]; match dates not assigned; years not printed"
+,atlas-guadalajara,cd-guadalajara,0,4,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; no day printed on its line, listed under [Apr 12]; match dates not assigned; years not printed"
+,pumas-unam,club-america-mexico-city,2,4,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; printed day [Apr 13]; match dates not assigned; years not printed
+,puebla-fc,cruz-azul,1,4,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; no day printed on its line, listed under [Apr 13]; match dates not assigned; years not printed"
+,union-de-curtidores,deportivo-neza-mexico,0,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; no day printed on its line, listed under [Apr 13]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,monterrey-mexico-1956,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; no day printed on its line, listed under [Apr 13]; match dates not assigned; years not printed"
+,tampico-mexico-1977,club-atletico-zacatepec,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 30; no day printed on its line, listed under [Apr 13]; match dates not assigned; years not printed"
+,club-america-mexico-city,tampico-mexico-1977,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; printed day [Apr 17]; match dates not assigned; years not printed
+,atletico-potosino-mexico,pumas-unam,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; printed day [Apr 18]; match dates not assigned; years not printed
+,cruz-azul,cd-jalisco-guadalajara,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; printed day [Apr 19]; match dates not assigned; years not printed
+,monterrey-mexico-1956,tecos-uag,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; no day printed on its line, listed under [Apr 19]; match dates not assigned; years not printed"
+,leones-negros-udeg,atlas-guadalajara,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; no day printed on its line, listed under [Apr 19]; match dates not assigned; years not printed"
+,deportivo-toluca,union-de-curtidores,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; printed day [Apr 20]; match dates not assigned; years not printed
+,club-leon,tigres-uanl,3,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; no day printed on its line, listed under [Apr 20]; match dates not assigned; years not printed"
+,cd-guadalajara,atlante-mexico-city,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; no day printed on its line, listed under [Apr 20]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,necaxa-mexico-city,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; no day printed on its line, listed under [Apr 20]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,puebla-fc,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 31; no day printed on its line, listed under [Apr 20]; match dates not assigned; years not printed"
+,tecos-uag,cruz-azul,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; printed day [Apr 23]; match dates not assigned; years not printed
+,pumas-unam,deportivo-neza-mexico,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; printed day [Apr 25]; match dates not assigned; years not printed
+,union-de-curtidores,cd-guadalajara,0,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; no day printed on its line, listed under [Apr 25]; match dates not assigned; years not printed"
+,necaxa-mexico-city,deportivo-toluca,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; printed day [Apr 26]; match dates not assigned; years not printed
+,monterrey-mexico-1956,club-leon,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; no day printed on its line, listed under [Apr 26]; match dates not assigned; years not printed"
+,atlas-guadalajara,tigres-uanl,1,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; no day printed on its line, listed under [Apr 26]; match dates not assigned; years not printed"
+,atlante-mexico-city,leones-negros-udeg,0,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; printed day [Apr 27]; match dates not assigned; years not printed
+,puebla-fc,club-america-mexico-city,3,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; no day printed on its line, listed under [Apr 27]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,club-atletico-zacatepec,1,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; no day printed on its line, listed under [Apr 27]; match dates not assigned; years not printed"
+,tampico-mexico-1977,atletico-potosino-mexico,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 32; no day printed on its line, listed under [Apr 27]; match dates not assigned; years not printed"
+,club-america-mexico-city,cd-jalisco-guadalajara,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; printed day [Apr 30]; match dates not assigned; years not printed
+,atletico-potosino-mexico,puebla-fc,0,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; printed day [May 2]; match dates not assigned; years not printed
+,cruz-azul,monterrey-mexico-1956,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; printed day [May 3]; match dates not assigned; years not printed
+,tigres-uanl,atlante-mexico-city,0,7,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; no day printed on its line, listed under [May 3]; match dates not assigned; years not printed"
+,leones-negros-udeg,union-de-curtidores,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; no day printed on its line, listed under [May 3]; match dates not assigned; years not printed"
+,deportivo-toluca,pumas-unam,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; printed day [May 4]; match dates not assigned; years not printed
+,club-leon,atlas-guadalajara,3,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; no day printed on its line, listed under [May 4]; match dates not assigned; years not printed"
+,cd-guadalajara,necaxa-mexico-city,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; no day printed on its line, listed under [May 4]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,tampico-mexico-1977,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; no day printed on its line, listed under [May 4]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,tecos-uag,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 33; no day printed on its line, listed under [May 4]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,atletico-potosino-mexico,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; printed day [May 7]; match dates not assigned; years not printed
+,necaxa-mexico-city,leones-negros-udeg,4,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; printed day [May 8]; match dates not assigned; years not printed
+,atlante-mexico-city,atlas-guadalajara,2,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; printed day [May 9]; match dates not assigned; years not printed
+,cruz-azul,club-leon,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; printed day [May 10]; match dates not assigned; years not printed
+,monterrey-mexico-1956,club-atletico-zacatepec,1,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; no day printed on its line, listed under [May 10]; match dates not assigned; years not printed"
+,tecos-uag,club-america-mexico-city,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; no day printed on its line, listed under [May 10]; match dates not assigned; years not printed"
+,pumas-unam,cd-guadalajara,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; printed day [May 11]; match dates not assigned; years not printed
+,puebla-fc,deportivo-neza-mexico,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; no day printed on its line, listed under [May 11]; match dates not assigned; years not printed"
+,union-de-curtidores,tigres-uanl,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; no day printed on its line, listed under [May 11]; match dates not assigned; years not printed"
+,tampico-mexico-1977,deportivo-toluca,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 34; no day printed on its line, listed under [May 11]; match dates not assigned; years not printed"
+,atlas-guadalajara,union-de-curtidores,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; printed day [May 14]; match dates not assigned; years not printed
+,atletico-potosino-mexico,tecos-uag,1,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; printed day [May 16]; match dates not assigned; years not printed
+,club-leon,atlante-mexico-city,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; printed day [May 17]; match dates not assigned; years not printed
+,tigres-uanl,necaxa-mexico-city,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; no day printed on its line, listed under [May 17]; match dates not assigned; years not printed"
+,leones-negros-udeg,pumas-unam,2,3,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; no day printed on its line, listed under [May 17]; match dates not assigned; years not printed"
+,club-america-mexico-city,monterrey-mexico-1956,4,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; printed day [May 18]; match dates not assigned; years not printed
+,deportivo-toluca,puebla-fc,3,4,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; no day printed on its line, listed under [May 18]; match dates not assigned; years not printed"
+,cd-guadalajara,tampico-mexico-1977,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; no day printed on its line, listed under [May 18]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,cd-jalisco-guadalajara,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; no day printed on its line, listed under [May 18]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,cruz-azul,1,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 35; no day printed on its line, listed under [May 18]; match dates not assigned; years not printed"
+,tecos-uag,deportivo-neza-mexico,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; printed day [May 21]; match dates not assigned; years not printed
+,necaxa-mexico-city,atlas-guadalajara,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; printed day [May 23]; match dates not assigned; years not printed
+,cruz-azul,club-america-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; printed day [May 24]; match dates not assigned; years not printed
+,monterrey-mexico-1956,atletico-potosino-mexico,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; no day printed on its line, listed under [May 24]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,deportivo-toluca,3,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; no day printed on its line, listed under [May 24]; match dates not assigned; years not printed"
+,pumas-unam,tigres-uanl,3,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; printed day [May 25]; match dates not assigned; years not printed
+,puebla-fc,cd-guadalajara,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; no day printed on its line, listed under [May 25]; match dates not assigned; years not printed"
+,union-de-curtidores,atlante-mexico-city,1,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; no day printed on its line, listed under [May 25]; match dates not assigned; years not printed"
+,tampico-mexico-1977,leones-negros-udeg,2,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; no day printed on its line, listed under [May 25]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,club-leon,4,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 36; no day printed on its line, listed under [May 25]; match dates not assigned; years not printed"
+,leones-negros-udeg,puebla-fc,3,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; printed day [May 28]; match dates not assigned; years not printed
+,club-america-mexico-city,club-atletico-zacatepec,2,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; printed day [May 29]; match dates not assigned; years not printed
+,atletico-potosino-mexico,cruz-azul,1,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; printed day [May 30]; match dates not assigned; years not printed
+,union-de-curtidores,club-leon,1,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; printed day [May 31]; match dates not assigned; years not printed
+,tigres-uanl,tampico-mexico-1977,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; no day printed on its line, listed under [May 31]; match dates not assigned; years not printed"
+,atlas-guadalajara,pumas-unam,4,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; no day printed on its line, listed under [May 31]; match dates not assigned; years not printed"
+,atlante-mexico-city,necaxa-mexico-city,4,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; printed day [Jun 1]; match dates not assigned; years not printed
+,deportivo-toluca,tecos-uag,3,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; no day printed on its line, listed under [Jun 1]; match dates not assigned; years not printed"
+,cd-guadalajara,cd-jalisco-guadalajara,3,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; no day printed on its line, listed under [Jun 1]; match dates not assigned; years not printed"
+,deportivo-neza-mexico,monterrey-mexico-1956,0,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 37; no day printed on its line, listed under [Jun 1]; match dates not assigned; years not printed"
+,cd-jalisco-guadalajara,leones-negros-udeg,5,2,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; printed day [Jun 11]; match dates not assigned; years not printed
+,necaxa-mexico-city,union-de-curtidores,0,3,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; printed day [Jun 13]; match dates not assigned; years not printed
+,cruz-azul,deportivo-neza-mexico,0,0,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; printed day [Jun 14]; match dates not assigned; years not printed
+,monterrey-mexico-1956,deportivo-toluca,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; no day printed on its line, listed under [Jun 14]; match dates not assigned; years not printed"
+,tecos-uag,cd-guadalajara,4,1,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; no day printed on its line, listed under [Jun 14]; match dates not assigned; years not printed"
+,pumas-unam,atlante-mexico-city,4,1,,SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; printed day [Jun 15]; match dates not assigned; years not printed
+,puebla-fc,tigres-uanl,0,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; no day printed on its line, listed under [Jun 15]; match dates not assigned; years not printed"
+,club-leon,club-america-mexico-city,2,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; no day printed on its line, listed under [Jun 15]; match dates not assigned; years not printed"
+,tampico-mexico-1977,atlas-guadalajara,2,0,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; no day printed on its line, listed under [Jun 15]; match dates not assigned; years not printed"
+,club-atletico-zacatepec,atletico-potosino-mexico,4,2,,"SRC:https://www.rsssf.org/tablesm/mex80.html; round 38; no day printed on its line, listed under [Jun 15]; match dates not assigned; years not printed"

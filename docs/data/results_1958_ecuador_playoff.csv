@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,emelec,everest-guayaquil,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958;cuadrangular fecha 1; no date printed
+,patria-guayaquil,valdez-sporting-club,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958;cuadrangular fecha 1; no date printed
+,emelec,valdez-sporting-club,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958;cuadrangular fecha 2; no date printed
+,patria-guayaquil,everest-guayaquil,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958;cuadrangular fecha 2; no date printed
+,patria-guayaquil,emelec,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958;cuadrangular fecha 3; no date printed
+,valdez-sporting-club,everest-guayaquil,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1958;cuadrangular fecha 3; no date printed

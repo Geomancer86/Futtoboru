@@ -33,22 +33,27 @@ import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Profession;
-import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.jobs.JobOffer;
 import com.rndmodgames.futtoboru.data.jobs.JobOpening;
 import com.rndmodgames.futtoboru.dialogs.LoadGameDialog;
 import com.rndmodgames.futtoboru.engine.FuttoboruGameEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngine;
+import com.rndmodgames.futtoboru.engine.simulation.MatchEngines;
+import com.rndmodgames.futtoboru.match.ecs.EcsMatchEngine;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.menu.MenuEntries;
 import com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable;
 import com.rndmodgames.futtoboru.screens.MainGameScreen;
-import com.rndmodgames.futtoboru.screens.NewGameOverviewScreen;
+import com.rndmodgames.futtoboru.screens.NewCareerScreen;
+import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.SaveLoadSystem;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.shell.ShellOptions;
+import com.rndmodgames.futtoboru.ui.shell.ShellTheme;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -82,6 +87,8 @@ public final class ScreenshotTour extends Futtoboru {
     private int shotNumber;
     private int shots;
     private final List<String> problems = new ArrayList<>();
+    /** set by a step that could not reach its stop: no capture of a blank or wrong panel (a PROBLEM line says why) */
+    private boolean skipShot;
 
     private SaveGame game;
 
@@ -133,6 +140,9 @@ public final class ScreenshotTour extends Futtoboru {
             throw new IllegalStateException(e);
         }
         super.create();
+        // the default front-end theme with motion, not the saved preferences
+        ShellOptions.setThemeId(ShellTheme.DEFAULT_ID);
+        ShellOptions.setReducedMotion(false);
         // the tour's language, not the saved preference
         LanguageModLoader.setBundle(I18NBundle.createBundle(Gdx.files.internal("mods/language/BaseBundle"),
                 new Locale(locale)));
@@ -167,6 +177,7 @@ public final class ScreenshotTour extends Futtoboru {
             problems.add(passName + " step " + (step.capture != null ? step.capture : "#" + stepIndex) + ": " + t);
             t.printStackTrace();
             done = true;
+            skipShot = false;
             if (step.capture != null) {
                 stepIndex++;
                 return; // no capture of a failed stop
@@ -174,7 +185,9 @@ public final class ScreenshotTour extends Futtoboru {
         }
         if (done) {
             stepIndex++;
-            if (step.capture != null) {
+            boolean skip = skipShot;
+            skipShot = false;
+            if (step.capture != null && !skip) {
                 pendingCapture = step.capture;
                 wait = SETTLE_FRAMES;
             }
@@ -206,10 +219,44 @@ public final class ScreenshotTour extends Futtoboru {
             changeScreen(MENU_SCREEN);
         });
 
+        // U-20b: the splash, the main menu in every front-end theme, its keys, the quit question and the credits
+        once("splash", () -> changeScreen(SPLASH_SCREEN));
+        for (String theme : ShellTheme.IDS) {
+            once("menu-" + theme, () -> {
+                ShellOptions.setThemeId(theme);
+                changeScreen(MENU_SCREEN);
+            });
+        }
+        once(null, () -> {
+            ShellOptions.setThemeId(ShellTheme.DEFAULT_ID);
+            changeScreen(MENU_SCREEN);
+        });
+        waitFrames(SETTLE_FRAMES);
+        once("menu-focus-down", () -> pressKey(Keys.DOWN));
+        once("menu-quit-confirm", this::pressEscape);
+        once(null, () -> expect(UiDialogs.isOpen(), "Esc on the main menu did not ask to quit"));
+        once(null, this::pressEscape);
+        waitFrames(SETTLE_FRAMES);
+        once(null, () -> expect(!UiDialogs.isOpen(), "Esc did not cancel the quit question"));
+        once("credits", () -> changeScreen(CREDITS_SCREEN));
+        if (!twoX) {
+            // U-20b: the menu at 2560x1440 with UI scale 200%, drawn off screen (a monitor may not hold that window)
+            once(null, () -> {
+                UiScale.setSetting(2f);
+                changeScreen(MENU_SCREEN);
+            });
+            waitFrames(SETTLE_FRAMES);
+            once(null, () -> captureOffscreen("menu-pavilion-2560x1440", 2560, 1440));
+            once(null, () -> {
+                UiScale.setSetting(1f);
+                changeScreen(MENU_SCREEN);
+            });
+        }
+
         // main menu and its screens
         once("menu", () -> changeScreen(MENU_SCREEN));
         once("menu-load-dialog", () -> UiDialogs.show(stage(), new LoadGameDialog(this)));
-        once("menu-load-delete-confirm", () -> click(LanguageModLoader.getValue("delete")));
+        once("menu-load-delete-confirm", () -> click(LanguageModLoader.getValue("load_delete")));
         // U-12: Esc on "Delete save?" is Cancel (the list comes back); Esc on the list closes it
         once(null, this::pressEscape);
         waitFrames(SETTLE_FRAMES);
@@ -222,14 +269,24 @@ public final class ScreenshotTour extends Futtoboru {
             UiDialogs.closeOpen();
             changeScreen(SETTINGS_SCREEN);
         });
-        once("new-game-season", () -> {
+        // U-20d: the other tabs (a tab is built on the frame after the press)
+        for (String tab : new String[] { "look", "gameplay", "match", "accessibility", "world", "language" }) {
+            String tabKey = "settings_tab_" + tab;
+            once(null, () -> click(LanguageModLoader.getValue(tabKey)));
+            waitFrames(SETTLE_FRAMES);
+            once("settings-" + tab, () -> { });
+        }
+        // U-20f: the New career wizard, one step after the other (a step is built on the frame after the call)
+        once("new-career-season", () -> {
             prepareNewGame();
             changeScreen(NEW_GAME_SCREEN);
         });
-        once("new-manager", () -> changeScreen(NEW_MANAGER_SCREEN));
-        once("new-game-setup", () -> changeScreen(NEW_GAME_SETUP_SCREEN, season(), england()));
-        once("new-game-overview", () -> changeScreen(NEW_GAME_OVERVIEW_SCREEN, season(), england()));
-        once("match-engine-debug", () -> changeScreen(MATCH_ENGINE_DEBUG_SCREEN));
+        for (int step = 1; step < 4; step++) {
+            final int index = step;
+            once(null, () -> ((NewCareerScreen) getScreen()).showStep(index));
+            waitFrames(SETTLE_FRAMES);
+            once("new-career-" + new String[] { "season", "manager", "world", "start" }[index], () -> { });
+        }
 
         // in game, manager at Preston
         once("game-home-start", () -> startGame(true));
@@ -238,23 +295,78 @@ public final class ScreenshotTour extends Futtoboru {
             topMenu().setMainContainerButton();
             openDraw();
         });
-        once("game-league-draw-done", () -> click(LanguageModLoader.getValue("draw_all")));
+        once("game-league-draw-done", () -> clickShot(LanguageModLoader.getValue("draw_all")));
+        // QOL2-U10: an exempt club (Preston) draws with the first round proper on 7 Jan (FIX-CUPDRAW): wait for its
+        // letter (up to 300 days); no letter or no Draw All button = a PROBLEM line and no capture of a blank panel
         once("game-cup-draw", () -> {
             finishDraws();
-            if (playUntilCupDraw(120)) {
+            if (playUntilCupDraw(300)) {
                 openDraw();
+                if (getSession().navigation().current() != GameScreenId.CUP_DRAW) {
+                    problems.add(passName + ": the cup draw screen did not open");
+                    skipShot = true;
+                }
             } else {
-                problems.add(passName + ": no cup draw within 120 days");
+                problems.add(passName + ": no cup draw within 300 days");
+                skipShot = true;
             }
         });
-        once("game-cup-draw-done", () -> click(LanguageModLoader.getValue("draw_all")));
+        once("game-cup-draw-done", () -> clickShot(LanguageModLoader.getValue("draw_all")));
         once("game-match-day-top-bar", () -> {
             finishDraws();
             playUntil(FuttoboruGameEngine.MATCH_PREVIEW_ACTION, 200);
             refreshGameScreen();
         });
+        // the instant result first: pressed, then waited for until the result screen is up and nothing reads "Working..."
         once("game-match-preview", () -> topMenu().matchPreview());
-        once("game-match-result", () -> topMenu().matchResult());
+        untilShot("game-match-result", () -> topMenu().matchResult(), this::matchResultReady, 900);
+        if (!"false".equals(System.getProperty("futtoboru.tour.watch"))) {
+            // E-21f: the next match of the manager on the ECS engine (-Dfuttoboru.tour.watch=false leaves it out):
+            // preview with its Watch button, the viewer with the ticker, its replay, the result after Skip
+            once(null, () -> {
+                getGameEngine().continueGame();
+                playUntil(FuttoboruGameEngine.MATCH_PREVIEW_ACTION, 40);
+                refreshGameScreen();
+                MatchEngines.select(MatchEngine.ECS);
+            });
+            once(null, () -> topMenu().matchPreview());
+            once(null, () -> click(LanguageModLoader.getValue("follow_watch")));
+            waitFrames(60);
+            once(null, () -> {
+                if (!hasField(getScreen(), "watch")) {
+                    problems.add(passName + ": the match watch screen did not open");
+                    return;
+                }
+                playWatched(30 * 60 * 30); // the first 30 minutes, to have a ticker
+            });
+            once("game-match-watch", () -> { });
+            // E-21j: the replay of the next goal: played through the viewer (its ring records), 2 s past the goal
+            once(null, () -> {
+                Object watch = field(getScreen(), "watch");
+                EcsMatchEngine.Live match = (EcsMatchEngine.Live) field(watch, "live");
+                Object viewer = field(watch, "viewer");
+                int goals = match.homeGoals() + match.awayGoals();
+                for (int i = 0; i < 30 * 60 * 40 && !match.finished()
+                        && match.homeGoals() + match.awayGoals() == goals; i++) {
+                    invoke(viewer, "frame", 1.0 / 30);
+                }
+                for (int i = 0; i < 65 && !match.finished(); i++) {
+                    invoke(viewer, "frame", 1.0 / 30);
+                }
+            });
+            waitFrames(5);
+            once(null, () -> {
+                Object watch = field(getScreen(), "watch");
+                if (!Boolean.TRUE.equals(invoke(watch, "replaying"))) {
+                    invoke(watch, "toggleReplay");
+                }
+            });
+            waitFrames(60);
+            once("game-match-replay", () -> { });
+            untilShot("game-match-watch-result", () -> invoke(field(getScreen(), "watch"), "skip"),
+                    this::matchResultReady, 900);
+            once(null, () -> MatchEngines.reset());
+        }
         // a few weeks of play so tables, history and finances have rows
         repeat(() -> playDays(5, 40));
         once(null, this::refreshGameScreen);
@@ -297,11 +409,74 @@ public final class ScreenshotTour extends Futtoboru {
             menu().setActiveMainScreen(GameScreenId.CUP_DETAIL);
         });
         once("game-cup-playoffs", () -> menu().setActiveMainScreen(GameScreenId.CUP_PLAYOFFS));
+        // QOL2-U10: the screens no menu entry reaches (shortlist, signing proposal, tactics, authorities, country,
+        // another person, annual meeting, season page) and an opened inbox letter, then Continue
+        once("game-shortlist", () -> {
+            menu().openMenuEntry(GameScreenId.CANDIDATES);
+            menu().setActiveMainScreen(GameScreenId.SHORTLIST);
+        });
+        once("game-signing-proposal", () -> {
+            menu().openMenuEntry(GameScreenId.COMMITTEE);
+            menu().setActiveMainScreen(GameScreenId.SIGNING_PROPOSAL);
+        });
+        once("game-tactics", () -> {
+            menu().openMenuEntry(GameScreenId.MAIN_SQUAD);
+            menu().openTeamSheet();
+            menu().setActiveMainScreen(GameScreenId.TACTICS);
+        });
+        once("game-world-authorities", () -> {
+            menu().openMenuEntry(GameScreenId.AUTHORITY);
+            menu().setSelectedAuthority(null);
+            menu().setActiveMainScreen(GameScreenId.AUTHORITIES);
+        });
+        once("game-country", () -> {
+            menu().openMenuEntry(GameScreenId.HOME);
+            menu().setSelectedCountry(DatabaseLoader.getInstance().getCountryByDataId("england"));
+            menu().setActiveMainScreen(GameScreenId.COUNTRY);
+        });
+        once("game-person-other", () -> {
+            menu().openMenuEntry(GameScreenId.HOME);
+            for (com.rndmodgames.futtoboru.data.Person person : game.getAllPersons()) {
+                if (person != null && person != game.getOwner()) {
+                    menu().setSelectedPerson(person);
+                    break;
+                }
+            }
+            menu().setActiveMainScreen(GameScreenId.PERSON_DETAILS);
+        });
+        once("game-annual-meeting", () -> {
+            menu().openMenuEntry(GameScreenId.HOME);
+            menu().setActiveMainScreen(GameScreenId.ANNUAL_MEETING);
+        });
+        once("game-season-page", () -> {
+            menu().openMenuEntry(GameScreenId.HISTORY);
+            menu().openSeasonPage(null);
+        });
+        once("game-inbox-letter", () -> {
+            menu().openMenuEntry(GameScreenId.INBOX);
+            Object inbox = field(menu(), "inboxScreenTable");
+            @SuppressWarnings("unchecked")
+            List<Message> letters = (List<Message>) invoke(inbox, "shownLetters");
+            if (letters == null || letters.isEmpty()) {
+                problems.add(passName + ": no inbox letter to open");
+                skipShot = true;
+                return;
+            }
+            invoke(inbox, "openLetter", letters.get(0));
+        });
+        // Continue from the letter: the day is played, then the dialog it may stop on is closed
+        once(null, () -> clickQuiet(LanguageModLoader.getValue("continue_game")));
+        waitFrames(5);
+        waitUntil(() -> findButton(stage().getRoot(), LanguageModLoader.getValue("working"), null) == null, 900);
+        once(null, () -> {
+            UiDialogs.closeOpen();
+            refreshGameScreen();
+        });
         once("game-toast-f12", () -> {
             menu().openMenuEntry(GameScreenId.HOME);
             ((MainGameScreen) getScreen()).toastShort(LanguageModLoader.getValue("screenshot_taken"));
         });
-        once("game-save-dialog", () -> runOption(1));
+        once("game-save-dialog", () -> runOption("OPTION_SAVE"));
         once("game-save-overwrite-confirm", () -> {
             com.kotcrab.vis.ui.widget.VisTextField name = (com.kotcrab.vis.ui.widget.VisTextField) field(
                     UiDialogsCurrent.get(), "nameField");
@@ -310,7 +485,7 @@ public final class ScreenshotTour extends Futtoboru {
         });
         once("game-unsaved-progress", () -> {
             UiDialogs.closeOpen();
-            runOption(2);
+            runOption("OPTION_LOAD");
         });
         // U-12: Esc on a question is its Cancel and stops there: the screen behind (a drill-down) does not go Back
         once(null, () -> {
@@ -318,7 +493,7 @@ public final class ScreenshotTour extends Futtoboru {
             menu().openMenuEntry(GameScreenId.MAIN_SQUAD);
             menu().setSelectedPlayer(game.getCurrentClub().getPlayers().get(0));
             menu().setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
-            runOption(2);
+            runOption("OPTION_LOAD");
         });
         waitFrames(SETTLE_FRAMES);
         once(null, () -> expect(UiDialogs.isOpen(), "no unsaved-progress question to try Esc on"));
@@ -335,14 +510,18 @@ public final class ScreenshotTour extends Futtoboru {
             expect(getSession().navigation().current() == GameScreenId.MAIN_SQUAD,
                     "Esc without a dialog did not go Back to the squad");
             menu().openMenuEntry(GameScreenId.HOME);
-            runOption(2);
+            runOption("OPTION_LOAD");
         });
         waitFrames(SETTLE_FRAMES);
         once("game-load-dialog", () -> click(LanguageModLoader.getValue("discard_progress")));
+        // QOL2-U10: Settings by the name of its Options entry (the index drifted once: it opened the holiday dialog)
         once("game-settings", () -> {
             UiDialogs.closeOpen();
-            runOption(3);
+            runOption("OPTION_SETTINGS");
         });
+        waitFrames(SETTLE_FRAMES);
+        once(null, () -> expect(getScreen() instanceof com.rndmodgames.futtoboru.screens.SettingsScreen,
+                "Options > Settings did not open the Settings screen (" + getScreen().getClass().getSimpleName() + ")"));
         // in game, without a club (job seeker)
         once(null, () -> startGame(false));
         for (MenuEntries.MenuEntry entry : MenuEntries.forProfession(false)) {
@@ -354,14 +533,42 @@ public final class ScreenshotTour extends Futtoboru {
             menu().setActiveMainScreen(GameScreenId.CLUB_DETAIL);
         });
         once("jobs-my-applications-offer", () -> {
-            JobOpening opening = getJobManager().getAvailableJobs().get(0);
+            JobOpening opening = anyOpening();
             getJobManager().applyForJob(game.getOwner(), opening);
             JobOffer offer = getJobManager().makeOffer(opening, game.getOwner());
+            if (offer == null) {
+                problems.add(passName + ": no job offer could be made");
+                skipShot = true;
+                return;
+            }
             menu().setCurrentNegotiationOffer(offer);
             menu().openMenuEntry(GameScreenId.MY_APPLICATIONS);
         });
         once("jobs-job-offer", () -> menu().setActiveMainScreen(GameScreenId.JOB_OFFER));
         once("jobs-negotiation", () -> menu().setActiveMainScreen(GameScreenId.NEGOTIATION));
+    }
+
+    /** an open job opening: one that takes applications, else one created for a vacant post, else one made up */
+    private JobOpening anyOpening() {
+        com.rndmodgames.futtoboru.engine.jobs.JobManager jobs = getJobManager();
+        List<JobOpening> open = jobs.getAvailableJobs();
+        if (!open.isEmpty()) {
+            return open.get(0);
+        }
+        Profession secretary = DatabaseLoader.getInstance().getProfessionByDataId(Profession.SECRETARY);
+        for (Club club : game.getAllClubs()) {
+            JobOpening created = club == null ? null : jobs.createJobOpening(club, secretary);
+            if (created != null) {
+                return created;
+            }
+        }
+        // every post is filled: a made-up opening at the first club
+        Club club = game.getAllClubs().get(0);
+        JobOpening opening = new JobOpening(club, secretary, game.getGameDate());
+        opening.setId(900000L);
+        opening.setApplicationDeadline(game.getGameDate().plusDays(14));
+        game.getActiveJobOpenings().add(opening);
+        return opening;
     }
 
     /** a fresh new game: manager at Preston, or a retired player without a club */
@@ -373,11 +580,9 @@ public final class ScreenshotTour extends Futtoboru {
             game.getOwner().setPrimaryProfession(DatabaseLoader.getInstance().getProfessionByDataId(Profession.RETIRED_PLAYER));
             game.getOwner().setCurrentClubId(null);
         }
-        // what NewGameOverviewScreen's Start does after the fixture's part
-        NewGameOverviewScreen overview = new NewGameOverviewScreen(this, season(), england());
-        invoke(overview, "generateAttributesForAllPlayers", game);
-        invoke(overview, "createInitialAttributeSnapshots", game);
-        overview.dispose();
+        // what NewCareerBuilder.start does after the fixture's part
+        NewCareerBuilder.generateAttributesForAllPlayers(this, game);
+        NewCareerBuilder.createInitialAttributeSnapshots(game);
         Message welcome = getGameEngine().getMessageManager().createWelcomeMessage(game.getOwner(),
                 game.getOwner().getPrimaryProfession(), england().get(0), game.getCurrentClub(),
                 game.getGameStartDate());
@@ -512,6 +717,57 @@ public final class ScreenshotTour extends Futtoboru {
         steps.add(new Step(null, action));
     }
 
+    /**
+     * a stop reached by {@code trigger}, then waited for: captured once {@code ready} says so (checked every frame),
+     * else after {@code maxFrames} a PROBLEM line and no capture
+     */
+    private void untilShot(String capture, Runnable trigger, BooleanSupplier ready, int maxFrames) {
+        boolean[] started = {false};
+        int[] frames = {0};
+        steps.add(new Step(capture, () -> {
+            if (!started[0]) {
+                started[0] = true;
+                trigger.run();
+                return false;
+            }
+            if (ready.getAsBoolean()) {
+                return true;
+            }
+            if (++frames[0] > maxFrames) {
+                problems.add(passName + ": stop " + capture + " not ready after " + maxFrames + " frames");
+                skipShot = true;
+                return true;
+            }
+            return false;
+        }));
+    }
+
+    /** waits until {@code ready} (at most {@code maxFrames}; a PROBLEM line when it never is) */
+    private void waitUntil(BooleanSupplier ready, int maxFrames) {
+        int[] frames = {0};
+        steps.add(new Step(null, () -> {
+            if (ready.getAsBoolean()) {
+                return true;
+            }
+            if (++frames[0] > maxFrames) {
+                problems.add(passName + ": wait not over after " + maxFrames + " frames");
+                return true;
+            }
+            return false;
+        }));
+    }
+
+    /** the result screen is up, its minute ticker skipped, and no button reads "Working..." */
+    private boolean matchResultReady() {
+        if (getSession().navigation().current() != GameScreenId.MATCH_RESULT) {
+            return false;
+        }
+        if (findButton(stage().getRoot(), LanguageModLoader.getValue("working"), null) != null) {
+            return false;
+        }
+        return !menu().skipMatchTicker();
+    }
+
     private void waitFrames(int frames) {
         int[] left = {frames};
         steps.add(new Step(null, () -> --left[0] <= 0));
@@ -534,8 +790,32 @@ public final class ScreenshotTour extends Futtoboru {
         System.out.println("[tour] " + file.getPath());
     }
 
-    private Season season() {
-        return DatabaseLoader.getInstance().getSeasonByDataId("1888-89");
+    /** the current screen drawn at {@code w} x {@code h} into a frame buffer and written like a capture */
+    private void captureOffscreen(String name, int w, int h) {
+        com.badlogic.gdx.graphics.glutils.FrameBuffer fbo = new com.badlogic.gdx.graphics.glutils.FrameBuffer(
+                Pixmap.Format.RGBA8888, w, h, false);
+        Screen screen = getScreen();
+        try {
+            fbo.begin();
+            screen.resize(w, h);
+            screen.render(0f);
+            byte[] pixels = ScreenUtils.getFrameBufferPixels(0, 0, w, h, true);
+            fbo.end();
+            for (int i = 3; i < pixels.length; i += 4) {
+                pixels[i] = (byte) 255;
+            }
+            Pixmap pixmap = new Pixmap(w, h, Pixmap.Format.RGBA8888);
+            BufferUtils.copy(pixels, 0, pixmap.getPixels(), pixels.length);
+            shotNumber++;
+            File file = new File(new File(outDir, passName), String.format("%02d-%s.png", shotNumber, name));
+            PixmapIO.writePNG(Gdx.files.absolute(file.getAbsolutePath()), pixmap, Deflater.BEST_COMPRESSION, false);
+            pixmap.dispose();
+            shots++;
+            System.out.println("[tour] " + file.getPath());
+        } finally {
+            fbo.dispose();
+            screen.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        }
     }
 
     private List<Country> england() {
@@ -556,9 +836,30 @@ public final class ScreenshotTour extends Futtoboru {
         return menu().getTopMenu();
     }
 
-    /** the Options select box entry {@code option} (1 Save, 2 Load, 3 Settings) */
-    private void runOption(int option) {
+    /** an Options entry by the name of its constant in the top bar (OPTION_SAVE, OPTION_LOAD, OPTION_SETTINGS) */
+    private void runOption(String name) {
+        int option = (Integer) staticField(MainGameMenuTable.class, name);
         invoke(topMenu(), "runOption", option, stage());
+    }
+
+    private static boolean hasField(Object target, String name) {
+        for (Class<?> c = target.getClass(); c != null; c = c.getSuperclass()) {
+            try {
+                c.getDeclaredField(name);
+                return true;
+            } catch (NoSuchFieldException next) {
+                // superclass
+            }
+        }
+        return false;
+    }
+
+    /** E-21f: plays {@code ticks} ticks of the watched match at once (the tour's way to reach a minute) */
+    private void playWatched(int ticks) {
+        EcsMatchEngine.Live match = (EcsMatchEngine.Live) field(field(getScreen(), "watch"), "live");
+        for (int i = 0; i < ticks && !match.finished(); i++) {
+            match.tick();
+        }
     }
 
     /** the current screen's stage */
@@ -581,8 +882,13 @@ public final class ScreenshotTour extends Futtoboru {
 
     /** Esc through the screen's real input processor (stage first, then the screen's own keys) */
     private void pressEscape() {
-        Gdx.input.getInputProcessor().keyDown(Keys.ESCAPE);
-        Gdx.input.getInputProcessor().keyUp(Keys.ESCAPE);
+        pressKey(Keys.ESCAPE);
+    }
+
+    /** a key through the screen's real input processor */
+    private void pressKey(int key) {
+        Gdx.input.getInputProcessor().keyDown(key);
+        Gdx.input.getInputProcessor().keyUp(key);
     }
 
     /** a tour check: {@code problem} is reported (exit code 1) unless {@code ok} */
@@ -594,16 +900,43 @@ public final class ScreenshotTour extends Futtoboru {
 
     /** clicks the last visible button reading {@code text} (dialogs are added last, so they win) */
     private void click(String text) {
+        if (!clickQuiet(text)) {
+            problems.add(passName + ": no button \"" + text + "\" to click");
+        }
+    }
+
+    /** like {@link #click}, but a missing button also cancels the capture of this stop (a blank panel is no shot) */
+    private void clickShot(String text) {
+        if (!clickQuiet(text)) {
+            problems.add(passName + ": no button \"" + text + "\" to click");
+            skipShot = true;
+        }
+    }
+
+    /** @return false when no visible button reads {@code text} */
+    private boolean clickQuiet(String text) {
         Stage stage = stage();
         TextButton button = findButton(stage.getRoot(), text, null);
         if (button == null) {
-            problems.add(passName + ": no button \"" + text + "\" to click");
-            return;
+            return false;
+        }
+        // QOL2 after-tour: a button below the fold (the preview's follow row) is scrolled into view first; a touch at
+        // its clipped place hit nothing and the watch stops failed
+        for (com.badlogic.gdx.scenes.scene2d.Actor a = button.getParent(); a != null; a = a.getParent()) {
+            if (a instanceof com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) {
+                com.badlogic.gdx.scenes.scene2d.ui.ScrollPane pane = (com.badlogic.gdx.scenes.scene2d.ui.ScrollPane) a;
+                Vector2 in = button.localToActorCoordinates(pane.getActor(), new Vector2());
+                pane.scrollTo(in.x, in.y, button.getWidth(), button.getHeight());
+                pane.updateVisualScroll();
+                pane.invalidate();
+                pane.validate();
+            }
         }
         Vector2 at = button.localToStageCoordinates(new Vector2(button.getWidth() / 2f, button.getHeight() / 2f));
         stage.stageToScreenCoordinates(at);
         stage.touchDown((int) at.x, (int) at.y, 0, 0);
         stage.touchUp((int) at.x, (int) at.y, 0, 0);
+        return true;
     }
 
     /** moves the mouse over the last visible label reading {@code text} (shows its tooltip) */

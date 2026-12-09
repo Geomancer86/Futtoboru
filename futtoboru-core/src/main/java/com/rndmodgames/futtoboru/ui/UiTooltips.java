@@ -2,9 +2,12 @@ package com.rndmodgames.futtoboru.ui;
 
 import java.util.List;
 
+import com.badlogic.gdx.graphics.g2d.BitmapFont;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.kotcrab.vis.ui.VisUI;
 import com.kotcrab.vis.ui.widget.Tooltip;
 import com.kotcrab.vis.ui.widget.VisLabel;
+import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -32,13 +35,38 @@ public final class UiTooltips {
             "stamina", "jumping", "passing", "longShots", "heading", "tackling", "marking", "determination",
             "positioning", "teamwork");
 
+    /**
+     * QOL-06: the glossary of period terms: the label key of a heading that shows the term, and the key of its one
+     * plain sentence. {@link #term} attaches it where the heading is built.
+     */
+    public static final java.util.Map<String, String> GLOSSARY = java.util.Map.ofEntries(
+            java.util.Map.entry("contracts_retained_list_title", "term_retained_list"),
+            java.util.Map.entry("contracts_summer_short", "term_summer_pay"),
+            java.util.Map.entry("finances_guarantees_received", "term_guarantee"),
+            java.util.Map.entry("finances_guarantees_paid", "term_guarantee"),
+            java.util.Map.entry("finances_income_subscriptions", "term_subscriptions"),
+            java.util.Map.entry("match_report_heading", "term_umpire"),
+            java.util.Map.entry("league_rules", "term_reelection"),
+            java.util.Map.entry("agm_heading", "term_annual_meeting"),
+            java.util.Map.entry("committee_title", "term_committee"),
+            java.util.Map.entry("signing_kind_professional", "term_professional"),
+            java.util.Map.entry("signing_kind_amateur", "term_amateur"),
+            java.util.Map.entry("signing_kind_semi", "term_semi_professional"),
+            java.util.Map.entry("signing_form_signing_on", "term_signing_on"),
+            java.util.Map.entry("player_amateur_expenses", "term_expenses"));
+
     private UiTooltips() {
+    }
+
+    /** QOL-06: the glossary sentence of the heading {@code labelKey} on hover; nothing when it has none. */
+    public static <T extends Actor> T term(T target, String labelKey) {
+        return tip(target, GLOSSARY.get(labelKey));
     }
 
     /** Attaches the tooltip text of {@code tipKey} to {@code target}; a null key leaves it without one. */
     public static <T extends Actor> T tip(T target, String tipKey) {
         if (target != null && tipKey != null) {
-            new Tooltip.Builder(LanguageModLoader.getValue(tipKey)).target(target).build();
+            build(target, LanguageModLoader.getValue(tipKey));
         }
         return target;
     }
@@ -46,13 +74,59 @@ public final class UiTooltips {
     /** Attaches {@code text} as it is (a data value such as a ground name, not a label). */
     public static <T extends Actor> T tipText(T target, String text) {
         if (target != null && text != null && !text.isBlank()) {
-            new Tooltip.Builder(text).target(target).build();
+            build(target, text);
         }
         return target;
     }
 
+    /** POL-27c (D31): builds the tooltip on safe text; one that cannot be laid out is left off, never thrown. */
+    private static void build(Actor target, String text) {
+        try {
+            new Tooltip.Builder(safeText(text)).target(target).build();
+        } catch (RuntimeException e) {
+            Log.warn(Log.UI_MENU, "tooltip left off: " + e);
+        }
+    }
+
+    /**
+     * POL-27c (D31): {@code text} with typographic characters in plain forms and any character the skin's font has no
+     * glyph for replaced by '?', so no glyph lookup comes back empty (a bitmap font without a missing glyph).
+     */
+    public static String safeText(String text) {
+        if (text == null) {
+            return "";
+        }
+        BitmapFont.BitmapFontData data = null;
+        try {
+            if (VisUI.isLoaded()) {
+                data = VisUI.getSkin().getFont("default-font").getData();
+            }
+        } catch (RuntimeException e) {
+            data = null;
+        }
+        StringBuilder out = new StringBuilder(text.length());
+        for (int i = 0; i < text.length(); i++) {
+            char c = text.charAt(i);
+            if (c == '‘' || c == '’') {
+                c = '\'';
+            } else if (c == '“' || c == '”') {
+                c = '"';
+            } else if (c == '–' || c == '—') {
+                c = '-';
+            }
+            if (c == '…' && (data == null || !data.hasGlyph(c))) {
+                out.append("...");
+            } else if (c == '\n' || data == null || data.hasGlyph(c)) {
+                out.append(c);
+            } else {
+                out.append('?');
+            }
+        }
+        return out.toString();
+    }
+
     /** A header label from {@code labelKey} with the tooltip {@code tipKey} (may be null). */
     public static VisLabel header(String labelKey, String tipKey) {
-        return tip(new VisLabel(LanguageModLoader.getValue(labelKey)), tipKey);
+        return tip(new WrapLabel(LanguageModLoader.getValue(labelKey)), tipKey);
     }
 }

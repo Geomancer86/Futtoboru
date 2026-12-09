@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1947,1,atletico-chalaco,21,10,7,4,40,29,27,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,2,deportivo-municipal-lima,21,10,5,6,56,36,25,Campeonato Sudamericano de Campeones (label printed),SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,3,sport-boys,21,8,7,6,39,26,23,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,4,alianza-lima,21,7,6,8,41,49,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,5,ciclista-lima,21,8,4,9,39,45,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,6,sucre-fbc-lima,21,8,3,10,28,43,19,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,7,sporting-tabaco-lima,21,7,3,11,45,51,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947
+1947,8,universitario-de-deportes,21,7,3,11,30,39,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1947

@@ -1,0 +1,26 @@
+{
+  "id": "season-1893-94",
+  "name": "Season 1893-94 (start season)",
+  "version": 1,
+  "dataVersion": 1,
+  "seasons": [
+    "1893-94"
+  ],
+  "startSeasons": [
+    "1893-94"
+  ],
+  "files": [
+    "clubs.json",
+    "grounds.json",
+    "people.json",
+    "seasons/1893-94/contracts.json",
+    "seasons/1893-94/economy.json",
+    "seasons/1893-94/history.json",
+    "seasons/1893-94/results.json",
+    "seasons/1893-94/season.json",
+    "seasons/1893-94/squads.json",
+    "text/en/history.json",
+    "text/es/history.json",
+    "ids.json"
+  ]
+}

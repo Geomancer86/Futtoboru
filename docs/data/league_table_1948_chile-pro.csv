@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1948,1,audax-italiano,24,15,5,4,66,40,35,champions,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,2,union-espanola,24,12,5,7,62,37,29,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,3,colo-colo,24,11,6,7,42,34,28,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,4,santiago-morning,24,11,5,8,47,40,27,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,5,iberia-santiago,24,11,5,8,46,40,27,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,6,everton-vina-del-mar,24,12,3,9,45,41,27,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,7,universidad-de-chile,24,11,4,9,53,47,26,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,8,magallanes,24,9,7,8,59,50,25,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,9,universidad-catolica,24,10,4,10,52,47,24,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,10,santiago-wanderers,24,9,3,12,42,52,21,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,11,green-cross-santiago,24,7,4,13,41,62,18,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,12,badminton-santiago,24,8,1,15,45,69,17,,SRC:https://www.rsssf.org/tablesc/chile48.html
+1948,13,santiago-national,24,4,0,20,39,80,8,Marked relegated on aggregate points of 1946-48 (45) in a separate RSSSF table,SRC:https://www.rsssf.org/tablesc/chile48.html

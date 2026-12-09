@@ -24,7 +24,7 @@ import org.junit.jupiter.api.Test;
  * <li>In the UI packages ({@link LanguageBundleKeysTest#UI}) and the inbox letters ({@link #MESSAGES}), a
  * {@code DateTimeFormatter.ofPattern}, {@code SimpleDateFormat}, {@code DecimalFormat}, {@code NumberFormat},
  * {@code String.format} or {@code .formatted} fails, unless the same line says {@code Locale.ROOT} (text that is
- * not shown in a language: typed input, a file name). Use {@code GameFormat.mediumDate / numericDate / longDate /
+ * not shown in a language: typed input, a file name). Use {@code GameFormat.mediumDate / shortDate / longDate /
  * decimal / integer / format}.</li>
  * <li>Every bundle pattern key the code gives {@code GameFormat.formatter("...")} / {@code GameFormat.date(..,
  * "...")} exists in all four bundles.</li>
@@ -47,6 +47,13 @@ class GameFormatGuardTest {
             + "|DateTimeFormatter\\s*\\.\\s*ofLocalized\\w*\\s*\\(|new\\s+SimpleDateFormat\\s*\\(|new\\s+DecimalFormat\\s*\\("
             + "|\\bNumberFormat\\s*\\.\\s*get\\w*\\s*\\(|\\bDateFormat\\s*\\.\\s*get\\w*\\s*\\(|\\bString\\s*\\.\\s*format\\s*\\("
             + "|\\.formatted\\s*\\(");
+
+    /**
+     * QOL2-U5: dates are words in one style. A numeric day (M/d/yyyy, dd/MM/yyyy, yyyy-MM-dd) as a format pattern or
+     * the retired numeric helpers in UI code, letters and the engine's letter writers fail.
+     */
+    static final Pattern NUMERIC_DATE = Pattern.compile("\"[^\"]*(?:\\bM{1,2}/d{1,2}\\b|\\bd{1,2}/M{1,2}\\b|yyyy-MM-dd|uuuu-MM-dd)[^\"]*\""
+            + "|GameFormat\\s*\\.\\s*NUMERIC\\b|\\bnumericDate\\s*\\(|schedule_date_pattern|date_numeric_pattern");
 
     private static final Pattern PATTERN_KEY = Pattern
             .compile("GameFormat\\s*\\.\\s*(?:formatter|date)\\s*\\((?:[^\"()]*,\\s*)?\"([^\"]+)\"");
@@ -86,6 +93,37 @@ class GameFormatGuardTest {
             }
         }
         return found;
+    }
+
+    /** the lines of one file with a numeric date ("file:line: code"); Locale.ROOT lines (typed input, files) are fine */
+    static List<String> scanNumeric(String file, List<String> lines) {
+        List<String> found = new ArrayList<>();
+        for (int i = 0; i < lines.size(); i++) {
+            String code = lines.get(i).trim();
+            if (code.startsWith("//") || code.startsWith("*") || code.startsWith("/*")) {
+                continue;
+            }
+            int comment = code.indexOf("//");
+            String statement = comment >= 0 ? code.substring(0, comment) : code;
+            if (NUMERIC_DATE.matcher(statement).find() && !statement.contains("Locale.ROOT")) {
+                found.add(file + ":" + (i + 1) + ": " + code);
+            }
+        }
+        return found;
+    }
+
+    @Test
+    void noGameCodeFormatsANumericDate() throws IOException {
+        Path src = sources();
+        if (src == null) {
+            return;
+        }
+        List<String> found = new ArrayList<>();
+        for (Path file : javaFiles(src)) {
+            found.addAll(scanNumeric(rel(src, file), Files.readAllLines(file, StandardCharsets.UTF_8)));
+        }
+        assertTrue(found.isEmpty(), "numeric dates (M/d/yyyy, dd/MM/yyyy, yyyy-MM-dd) are banned: every game date is in words "
+                + "(GameFormat.mediumDate / shortDate / longDate / weekdayDate, QOL2-U5):\n  " + String.join("\n  ", found));
     }
 
     @Test
@@ -134,6 +172,21 @@ class GameFormatGuardTest {
         for (String entry : PENDING.keySet()) {
             assertTrue(Files.exists(src.resolve(entry)), "PENDING entry moved or deleted, update PENDING: " + entry);
         }
+    }
+
+    @Test
+    void theGuardCatchesNumericDates() {
+        assertTrue(scanNumeric("X.java", List.of(
+                "String p = \"MM/dd/yyyy\";",
+                "String p = \"d/M/yyyy\";",
+                "LocalDate.parse(f.getText()); String h = \"yyyy-MM-dd\";",
+                "String s = GameFormat.numericDate(d);",
+                "var f = GameFormat.formatter(GameFormat.NUMERIC);",
+                "String p = LanguageModLoader.getValue(\"schedule_date_pattern\");")).size() == 6);
+        assertTrue(scanNumeric("X.java", List.of(
+                "String s = GameFormat.mediumDate(d);",
+                "String p = \"d MMM yyyy\";",
+                "String s = \"and/or\";")).isEmpty());
     }
 
     @Test

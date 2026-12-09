@@ -32,12 +32,13 @@ public final class BodyParams {
     // ---- physique by position (D22-8 a: defaults until sourced height/weight) --------------------------------------
 
     /**
-     * Body mass in kg per {@link Position} ordinal (GK, FB, HB, RW, IR, CF, IL, LW). D: Victorian working men averaged
+     * Body mass in kg per {@link Position} ordinal (GK, FB, HB, RW, IR, CF, IL, LW, then TAC65-01 CH, SW, WH, ST as
+     * their nearest old place, placeholder). D: Victorian working men averaged
      * ~1.68 m and ~63 kg; footballers heavier, backs and keepers the big men ("burly backs").
      */
-    public double[] massByPosition = {76, 76, 71, 64, 67, 70, 67, 64};
+    public double[] massByPosition = {76, 76, 71, 64, 67, 70, 67, 64, 76, 76, 71, 70};
     /** Body circle radius in metres per {@link Position} ordinal (D, ~0.35 m in §3.3). */
-    public double[] radiusByPosition = {0.37, 0.37, 0.35, 0.33, 0.34, 0.35, 0.34, 0.33};
+    public double[] radiusByPosition = {0.37, 0.37, 0.35, 0.33, 0.34, 0.35, 0.34, 0.33, 0.37, 0.37, 0.35, 0.35};
 
     // ---- surface (grip, speed, fatigue) and boot soles -------------------------------------------------------------
 
@@ -125,6 +126,30 @@ public final class BodyParams {
 
     /** Restitution of a body-body contact (D: bodies barely bounce). */
     public double bodyRestitution = 0.10;
+    /**
+     * A-11 (FUT-03, producer option B): position-only relaxation passes after the one impulse pass, so a pile behind
+     * the dribbler does not stay overlapped (no impulses, no falls, no records: only the overlap is taken out, split
+     * by inverse mass). 0 = the pre-A-11 single pass (D).
+     */
+    public int contactIterations = 2;
+    /**
+     * B-01 keeper dive (FUT-03, D, placeholder D30): launch speed along the dive, worst / best agility ({@code
+     * dexterity}), m/s, times the surface's speed factor; flight time (committed, no control); time on the ground
+     * after it; share of the flight speed kept on landing (then he slides to a stop like a man knocked down).
+     */
+    public double diveSpeedMin = 3.5, diveSpeedMax = 5.5;
+    public double diveFlightS = 0.5, diveRecoverS = 0.9;
+    public double diveLandKeep = 0.3;
+    /**
+     * B-04 the tackle's lunge (FUT-03 "between men", D, placeholder D30): launch speed along it, worst / best agility
+     * ({@code dexterity}), m/s, times the surface's speed factor (never slower than he already runs that way). B-16: a
+     * lunge that meets an opponent instead of the ball takes his legs: down when the lunger closes at this speed or
+     * more, else a stumble.
+     */
+    public double lungeSpeedMin = 4.0, lungeSpeedMax = 6.0;
+    public double tripDownSpeedMps = 1.5;
+    /** A-11 counters: bodies closer than this beyond touching count as one pile ({@code ContactSystem#largestPile}), m (D). */
+    public double pileGapM = 0.05;
     /** Extra impulse of a deliberate shoulder charge, N·s, scaled by 0.5 + strength (D). */
     public double chargeDriveNs = 40;
     /** Speed change (m/s) that makes an average-balance player stumble / go down (D). */
@@ -138,6 +163,17 @@ public final class BodyParams {
     public double knockDownTicksPerDeltaV = 15;
     /** Speed kept per second while on the ground (sliding to a stop) (D). */
     public double groundFrictionPerS = 6.0;
+    /**
+     * E-21-PUSH (placeholder, D30): seconds a man injured off lies where he fell before he is helped off beyond the
+     * nearest touchline; until then he is an obstacle nobody pushes.
+     */
+    public double carryOffSeconds = 20;
+    /** E-21-PUSH (placeholder, D30): how far past the touchline a man helped off is laid down, m. */
+    public double carryOffBeyondTouchlineM = 2.5;
+    /** E-21-PUSH (placeholder, D30): a runner steers round a man lying within this distance ahead, m. */
+    public double avoidLyingLookaheadM = 2.5;
+    /** E-21-PUSH (placeholder, D30): extra clearance a runner keeps from a man lying on the ground, m. */
+    public double avoidLyingMarginM = 0.25;
     /** A charge is "from behind" when the contact comes within this angle of the victim's back, rad (D, 1869 law). */
     public double fromBehindHalfAngle = StrictMath.toRadians(60);
 
@@ -167,9 +203,17 @@ public final class BodyParams {
     /** Fragility = base x age factor x condition factor (D). */
     public double fragilityAgeFrom = 30, fragilityPerYear = 0.06, fragilityAtZeroCondition = 2.0;
 
+    /**
+     * B-14 real condition (placeholder, D30): a man below {@code conditionFitLevel} (0..1; 0.8 is the training rules'
+     * start, "a fit man") starts the match with less reserve, {@code 1 - conditionReserveLoss x shortfall / level}.
+     */
+    public double conditionFitLevel = 0.8, conditionReserveLoss = 0.5;
+
     /** Throws on values the engine cannot run with. Returns this. */
     public BodyParams validate() {
         req(ratingMax > ratingMin, "rating range");
+        req(conditionFitLevel > 0 && conditionFitLevel <= 1 && conditionReserveLoss >= 0
+                && conditionReserveLoss <= 1, "condition reserve");
         req(topSpeedMin > 0 && topSpeedMax >= topSpeedMin && accelMin > 0 && accelMax >= accelMin, "speed/accel");
         req(decelOverAccel > 0 && turnStandingMin > 0 && turnAtTopMin > 0, "turn/decel");
         req(massByPosition.length == Position.values().length && radiusByPosition.length == massByPosition.length,
@@ -184,7 +228,13 @@ public final class BodyParams {
         }
         req(bootReferenceKg > 0, "boot reference");
         req(aerobicPowerShare > 0 && aerobicPowerShare < 1 && sprintDrainPerS >= 0 && recoverPerS >= 0, "stamina");
+        req(carryOffSeconds >= 0 && carryOffBeyondTouchlineM >= 0 && avoidLyingLookaheadM >= 0
+                && avoidLyingMarginM >= 0, "lying men");
         req(bodyRestitution >= 0 && bodyRestitution <= 1, "restitution");
+        req(diveSpeedMax >= diveSpeedMin && diveSpeedMin > 0 && diveFlightS > 0 && diveRecoverS >= 0
+                && diveLandKeep >= 0 && diveLandKeep <= 1, "dive");
+        req(lungeSpeedMax >= lungeSpeedMin && lungeSpeedMin > 0 && tripDownSpeedMps >= 0, "lunge");
+        req(contactIterations >= 0 && contactIterations <= 8 && pileGapM >= 0, "contact iterations");
         req(knockDownDeltaV > stumbleDeltaV && stumbleDeltaV > 0 && balanceSpread >= 0 && balanceSpread < 2, "falls");
         req(injuryThresholdNs > 0 && injuryRiskAtDouble >= 0 && injuryRiskMax <= 1, "injury risk");
         req(knockShare >= 0 && passengerShare >= 0 && knockShare + passengerShare <= 1

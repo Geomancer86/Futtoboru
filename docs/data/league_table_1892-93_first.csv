@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1892-93,1,sunderland,30,22,4,4,100,36,48,champions,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,2,preston-north-end,30,17,3,10,57,39,37,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,3,everton,30,16,4,10,74,51,36,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,4,aston-villa,30,16,3,11,73,62,35,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,5,bolton-wanderers,30,13,6,11,56,55,32,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,6,burnley,30,13,4,13,51,44,30,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,7,stoke,30,12,5,13,58,48,29,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,8,west-bromwich-albion,30,12,5,13,58,69,29,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,9,blackburn-rovers,30,8,13,9,47,56,29,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,10,nottingham-forest,30,10,8,12,48,52,28,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,11,wolverhampton-wanderers,30,12,4,14,47,68,28,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,12,sheffield-wednesday,30,12,3,15,55,65,27,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,13,derby-county,30,9,9,12,52,64,27,,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,14,notts-county,30,10,4,16,53,61,24,test match lost v Darwen 2-3: to Second Division,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,15,accrington,30,6,11,13,57,81,23,test match lost v Sheffield United 0-1: resigned from the League,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League
+1892-93,16,newton-heath,30,6,6,18,50,85,18,test match won v Small Heath after a replay: stayed up,SRC:https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League

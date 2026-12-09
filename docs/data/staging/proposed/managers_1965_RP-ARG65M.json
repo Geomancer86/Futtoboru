@@ -1,0 +1,290 @@
+{
+  "_comment": "RP-ARG65M: Primera A 1965 directores técnicos whose printed span covers 1965 (a start year with no end year does not cover a later season). Wikipedia-only pass. Clubs with no row: argentinos-juniors, banfield, chacarita, atlanta, huracan, gimnasia-la-plata, platense (no list, or no printed row covers 1965; see RESEARCH.md).",
+  "rows": [
+    {
+      "club": "boca-juniors",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Aristóbulo Deambrossi",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "31 de julio de 1963",
+      "to": "5 de abril de 1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Covers 1 Jan to 5 Apr 1965; Néstor Rossi starts 18 Apr 1965 (the 13 days between are printed for nobody)."
+    },
+    {
+      "club": "boca-juniors",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Néstor Rossi",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "18 de abril de 1965",
+      "to": "2 de octubre de 1966",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Already staged in RP-17a; repeated for the per-club picture."
+    },
+    {
+      "club": "river-plate-buenos-aires",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Renato Cesarini",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '1965-1966' (3rd cycle), years only. The 1964 rows end in 1964 and do not cover 1965."
+    },
+    {
+      "club": "club-atletico-independiente",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Manuel Giudice",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1963",
+      "to": "1966",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed Desde 1963 / Hasta 1966, years only."
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "José García Pérez",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": null,
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. List prints '1965 - name' in this page order: García Pérez, Remigio Irondo (interino), Juan José Pizzuti; years only, no ends, so the order is the page order and not a dated sequence. The 1964 rows (Anido, Giménez interinos, Della Torre) do not cover 1965."
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Remigio Irondo (interino)",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": null,
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Interim as printed; see the García Pérez row for order."
+    },
+    {
+      "club": "racing-club-avellaneda",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Juan José Pizzuti",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": null,
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '1965 - Juan José Pizzuti'; no end printed (next row read: 1970 José Santiago)."
+    },
+    {
+      "club": "san-lorenzo-de-almagro",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Nicolás Palma",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed 'Nicolás Palma (1965)'. The page list order is irregular (Roberto Resquin (1963) is printed after Palma), so order within 1965 is not a dated sequence."
+    },
+    {
+      "club": "san-lorenzo-de-almagro",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Juan Carlos Lorenzo",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed 'Juan Carlos Lorenzo (1965)', a second stint after '(1961-1962)'. Order against Palma not dated."
+    },
+    {
+      "club": "velez-sarsfield",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Jorge Ismael Ruiz",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Atlético_Vélez_Sarsfield"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '(1965 – 1966)'. Juan José Ferraro (1964) does not cover 1965."
+    },
+    {
+      "club": "estudiantes-la-plata",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Osvaldo Zubeldía",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1970",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '1965-1970'. Carlos Aldabe (1964) does not cover 1965."
+    },
+    {
+      "club": "rosario-central",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "José D'Amico",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "26/04/1964",
+      "to": "20/06/1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Dated cycle in the 'Nombre por nombre' section; the chronology list prints '1964/1965'."
+    },
+    {
+      "club": "rosario-central",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Víctor Hugo Bagnulo",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "27/06/1965",
+      "to": "27/06/1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Cycle printed '27/06/1965 - 27/06/1965' (debut 27/06/1965 vs Atlanta, lost 1-2)."
+    },
+    {
+      "club": "rosario-central",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "José María Casullo",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "26/09/1965",
+      "to": "19/12/1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Second cycle printed: '(15/10/1961 - 03/12/1961) - (26/09/1965 - 19/12/1965)'. Nobody is printed for 28/06 to 25/09/1965 in the text read."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Gerónimo Diaz",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1964",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '1964-1965'."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Raúl Oscar Belén",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '1965', page order after Díaz."
+    },
+    {
+      "club": "newells-old-boys",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Adolfo Celli-Ángel Tulio Zof",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed as one joint row '1965'. Zof alone 1966-1967 (staged in RP-17a)."
+    },
+    {
+      "club": "club-atletico-lanus",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Julio Areso",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '1965-1966' (also in RP-17a)."
+    },
+    {
+      "club": "ferro-carril-oeste",
+      "season": "1965",
+      "person": null,
+      "nameAsPrinted": "Pedro Dellacha",
+      "birthDate": null,
+      "role": "director técnico",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://es.wikipedia.org/wiki/Club_Ferro_Carril_Oeste"
+      ],
+      "confidence": "single-source",
+      "note": "Single es Wikipedia page; no birth date printed, no person id matched. Printed '(1965)' in 'Cronología de los entrenadores'. Ricardo Aráuz (1964) and Antonio Faldutti (1962-1964) do not cover 1965."
+    }
+  ]
+}

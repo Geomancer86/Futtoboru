@@ -1,0 +1,36 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1894-10-27,llandudno-swifts,flint,1,0,,Llandudno,https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,rhos,wellington-town-1892,4,4,,Rhosllanerchrugog,https://www.rsssf.org/tablesw/wal1895.html;awarded to Rhos: Wellington withdrew before extra time
+R1,1894-10-27,rhostyllen-victoria,brymbo-institute,1,4,,Rhostyllen,https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,druids,mold-red-stars,5,3,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,shrewsbury-town,mold-alyn-stars,21,0,,Shrewsbury,https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,aberystwyth-town,wellington-st-georges,8,3,,Aberystwyth,https://www.rsssf.org/tablesw/wal1895.html;after extra time
+R1,1894-10-27,market-drayton,whitchurch-1892,,,,Market Drayton,https://www.rsssf.org/tablesw/wal1895.html;walkover Whitchurch scratched
+R1,1894-10-27,newtown,llanidloes,4,0,,Newtown,https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,wrockwardine-wood,ironbridge,2,1,,"Trench, Wrockwardine Wood",https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,aberdare-1889,swansea,0,2,,Aberdare,https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-10-27,barry-district,cardiff,5,1,,"Witchill Grounds, Cadoxton",https://www.rsssf.org/tablesw/wal1895.html;fixtured as a cup tie but played as a friendly (sloppy ground); refixtured 10 Nov
+R1,1894-10-27,knighton,new-tredegar,10,1,,Knighton,https://www.rsssf.org/tablesw/wal1895.html
+R1,1894-11-10,cardiff,barry-district,0,1,,"Harlequins Ground, Cardiff",https://www.rsssf.org/tablesw/wal1895.html;refixture of the 27 Oct tie with hosting rights swapped
+R2,1894-11-17,llandudno-swifts,carnarvon-ironopolis,3,2,,Llandudno,https://www.rsssf.org/tablesw/wal1895.html;after extra time
+R2,1894-11-17,portmadoc,bangor,2,4,,Portmadoc,https://www.rsssf.org/tablesw/wal1895.html
+R2,1894-11-17,brymbo-institute,rhos,4,1,,Brymbo,https://www.rsssf.org/tablesw/wal1895.html
+R2,1894-11-17,druids,shrewsbury-town,4,0,,"Wynnstay Park, Ruabon",https://www.rsssf.org/tablesw/wal1895.html
+R2,1894-11-17,aberystwyth-town,wrockwardine-wood,4,3,,"Vicarage Field, Aberystwyth",https://www.rsssf.org/tablesw/wal1895.html;after extra time
+R2,1894-11-17,newtown,market-drayton,,,,Newtown,https://www.rsssf.org/tablesw/wal1895.html;walkover Market Drayton scratched
+R2,1894-11-17,swansea,knighton,2,1,,Swansea,https://www.rsssf.org/tablesw/wal1895.html;annulled
+R2r,1894-12-01,knighton,swansea,6,1,,Knighton,https://www.rsssf.org/tablesw/wal1895.html;replay
+R3,1894-12-08,bangor,llandudno-swifts,1,1,,Bangor,https://www.rsssf.org/tablesw/wal1895.html
+R3r,1894-12-29,llandudno-swifts,bangor,0,1,,Llandudno,https://www.rsssf.org/tablesw/wal1895.html;replay
+R3,1895-01-12,brymbo-institute,druids,1,0,,Brymbo,https://www.rsssf.org/tablesw/wal1895.html
+R3,1895-01-12,newtown,aberystwyth-town,5,0,,Newtown,https://www.rsssf.org/tablesw/wal1895.html
+R3,1894-12-08,barry-district,knighton,1,2,,"Witchill Grounds, Cadoxton",https://www.rsssf.org/tablesw/wal1895.html
+R4,1895-01-12,brymbo-institute,bangor,1,0,,Brymbo,https://www.rsssf.org/tablesw/wal1895.html
+R4,1895-01-12,newtown,westminster-rovers,1,0,,Newtown,https://www.rsssf.org/tablesw/wal1895.html
+R4,1895-01-12,oswestry-united,wrexham,0,1,,Oswestry,https://www.rsssf.org/tablesw/wal1895.html;fixtured as a cup tie but played as a friendly (unfit ground)
+R4,1895-01-26,chirk,knighton,7,0,,Chirk,https://www.rsssf.org/tablesw/wal1895.html
+R4,1895-02-02,oswestry-united,wrexham,1,0,,Oswestry,https://www.rsssf.org/tablesw/wal1895.html;refixture of 12 Jan; annulled
+R4r,1895-03-02,oswestry-united,wrexham,1,2,,Oswestry,"https://www.rsssf.org/tablesw/wal1895.html;replay, after extra time"
+SF,1895-03-02,chirk,newtown,0,4,,Shrewsbury,https://www.rsssf.org/tablesw/wal1895.html
+SF,1895-03-09,wrexham,brymbo-institute,4,0,,"Stansty Park, Wrexham",https://www.rsssf.org/tablesw/wal1895.html
+F,1895-04-15,wrexham,newtown,2,3,5000,"Recreation Field, Welshpool",https://www.rsssf.org/tablesw/wal1895.html;Easter Monday; crowd from https://en.wikipedia.org/wiki/List_of_Welsh_Cup_finals

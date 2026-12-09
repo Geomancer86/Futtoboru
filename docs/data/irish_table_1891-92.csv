@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1891-92,1,linfield,17,15,1,1,106,14,31,champions,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,2,lancashire-fusiliers,16,11,2,3,56,29,24,page labels the row Withdrew; the army side had no home ground,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,3,ulster,16,12,0,4,61,34,24,printed GA 34; the results grid gives 33 (kept as printed),SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,4,glentoran,16,9,3,4,81,41,21,printed GF 81; the results grid gives 80 (kept as printed),SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,5,cliftonville,16,5,4,7,31,39,14,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,6,distillery,10,7,0,3,40,17,12,"2 points deducted for fielding an ineligible player (printed 2 February, year typo 1882)",SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,7,milltown,16,4,0,12,12,77,8,page labels the row Withdrew,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,8,ligoniel,16,3,1,12,24,72,7,,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,9,oldpark,16,2,0,14,11,73,4,resigned 20 April 1892; remaining fixtures awarded to opponents,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League
+1891-92,10,belfast-ymca,9,0,1,8,14,40,1,resigned 19 December 1891; remaining fixtures declared void,SRC:https://en.wikipedia.org/wiki/1891%E2%80%9392_Irish_League

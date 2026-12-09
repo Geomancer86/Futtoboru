@@ -1,0 +1,21 @@
+# W65-06 test league (dummy-primera of foreign-test/leagues.json): one real season, 1900; six matches in the week of Monday 11 June 1900
+n,dummy-a,Dummy Alpha
+n,dummy-b,Dummy Beta
+n,dummy-c,Dummy Gamma
+n,dummy-d,Dummy Delta
+m,1900,1900-05-06,dummy-a,dummy-b,2,1
+m,1900,1900-05-06,dummy-c,dummy-d,0,0
+m,1900,1900-05-13,dummy-a,dummy-c,1,0
+m,1900,1900-05-13,dummy-b,dummy-d,3,1
+m,1900,1900-06-12,dummy-a,dummy-d,2,2
+m,1900,1900-06-12,dummy-b,dummy-c,1,2
+m,1900,1900-06-14,dummy-b,dummy-a,0,1
+m,1900,1900-06-14,dummy-d,dummy-c,1,1
+m,1900,1900-06-16,dummy-c,dummy-a,0,3
+m,1900,1900-06-16,dummy-d,dummy-b,2,0
+m,1900,1900-07-01,dummy-d,dummy-a,0,1
+m,1900,1900-07-01,dummy-c,dummy-b,1,1
+t,1900,1,dummy-a,6,5,1,0,10,3,11
+t,1900,2,dummy-d,6,1,3,2,6,7,5
+t,1900,3,dummy-c,6,1,3,2,4,7,5
+t,1900,4,dummy-b,6,1,1,4,6,9,3

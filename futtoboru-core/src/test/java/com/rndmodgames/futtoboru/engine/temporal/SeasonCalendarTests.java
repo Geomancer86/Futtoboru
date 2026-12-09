@@ -10,8 +10,12 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
+import java.util.TreeMap;
 
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
 import com.rndmodgames.futtoboru.data.Club;
@@ -23,7 +27,26 @@ import com.rndmodgames.futtoboru.system.SaveGame;
  */
 class SeasonCalendarTests {
 
-    final SeasonCalendar season = SeasonCalendar.forSeason(1888);
+    SeasonCalendar season;
+    private Map<Integer, CalendarRules> saved;
+    private Map<String, Map<Integer, CalendarRules>> savedCountries;
+
+    /**
+     * The tests read the 1888-89 calendar and how a season without one carries it on: keep only the rules up to
+     * 1888-89, so a start pack loaded by an earlier test (season-1889-90 has its own sourced calendar) cannot leak in.
+     */
+    @BeforeEach
+    void onlyThe1888Rules() {
+        saved = CalendarRules.installed();
+        savedCountries = CalendarRules.installedCountries();
+        CalendarRules.install(new TreeMap<>(new TreeMap<>(saved).headMap(1888, true)));
+        season = SeasonCalendar.forSeason(1888);
+    }
+
+    @AfterEach
+    void restoreRules() {
+        CalendarRules.install(saved, savedCountries);
+    }
 
     @Test
     void aDateBelongsToTheSeasonFromAprilOn() {

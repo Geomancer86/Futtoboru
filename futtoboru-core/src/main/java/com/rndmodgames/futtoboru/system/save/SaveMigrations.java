@@ -9,7 +9,9 @@ import java.util.function.UnaryOperator;
 import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.language.LanguageSkill;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
@@ -34,6 +36,36 @@ public final class SaveMigrations {
     static {
         STEPS.put(1, SaveMigrations::addPositionAndDribbling);
         STEPS.put(2, SaveMigrations::addLanguages);
+        STEPS.put(3, SaveMigrations::addFootballIq);
+        // SAVE-RED: v4 -> v5 changes no field; the load switches a v4 career to the ECS engine (EngineSwitch)
+        STEPS.put(4, UnaryOperator.identity());
+        STEPS.put(5, SaveMigrations::addTactics);
+        // CAREER-02: v6 -> v7 adds the optional Person.fameLog; the fame backfill runs after the load (SaveCodec)
+        STEPS.put(6, UnaryOperator.identity());
+        STEPS.put(7, SaveMigrations::addBodies);
+        // ECO-05: v8 -> v9 tags each club with its book money and turns an Argentine club's books into pesos once
+        STEPS.put(8, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrate(root,
+                DatabaseLoader.getInstance().getGameData()));
+        // ECO-11: v9 -> v10 turns a club's committee wage band into its book money (its terms are in it now)
+        STEPS.put(9, root -> com.rndmodgames.futtoboru.engine.finances.BookMoney.migrateTerms(root,
+                DatabaseLoader.getInstance().getGameData()));
+        // MGR-03b: v10 -> v11 adds the optional Club.rung and Person.contractTitle; the legacy manager's title, the
+        // latch and the titles are given after the load (TopPost.ensure, SaveCodec)
+        STEPS.put(10, UnaryOperator.identity());
+        // RG-4: v11 -> v12 adds game.regenProfiles; an older save has none, so the load builds it from source A
+        // (RegenProfiles.ensure, SaveCodec) from the men the save holds
+        STEPS.put(11, UnaryOperator.identity());
+        // DC-02 (D80): v12 -> v13 gives every league, club and domestic competition without a country England's
+        STEPS.put(12, SaveMigrations::addCountries);
+        // SUCC-05 (D83): v13 -> v14 adds the optional Person.family; the owner's family is backfilled after the load
+        // (FamilyLife.backfill, SaveCodec)
+        STEPS.put(13, UnaryOperator.identity());
+        // NAT-08 (D88): v14 -> v15 adds the optional game.tournaments; an edition under way on the save's day keeps
+        // the seeded model, marked after the load (TournamentState.legacy, SaveCodec)
+        STEPS.put(14, UnaryOperator.identity());
+        // NAT-14a (D88): v15 -> v16 adds the optional game.nationalPost (the player's national post); an older save
+        // holds none, so nothing changes: its career goes on with its club as before
+        STEPS.put(15, UnaryOperator.identity());
     }
 
     private SaveMigrations() {
@@ -168,6 +200,95 @@ public final class SaveMigrations {
         return root;
     }
 
+    /**
+     * v3 -> v4 (FUT-03 IQ-02): every player gets {@code footballIq}, the squad's sourced value where the data has
+     * one, else derived from his saved perception, positioning, teamwork and concentration exactly as a new game
+     * derives it. No dice: the random stream and every other attribute stay as saved.
+     */
+    static JsonValue addFootballIq(JsonValue root) {
+        return addFootballIq(root, DatabaseLoader.getInstance().getGameData());
+    }
+
+    /** The v3 -> v4 step with the data given (public for tests; null data = derive every value). */
+    public static JsonValue addFootballIq(JsonValue root, GameData data) {
+        Map<Long, String> personDataId = new HashMap<>();
+        for (JsonValue p = child(root, "persons"); p != null; p = p.next) {
+            if (p.has("id") && p.has("dataId") && p.get("dataId").isString()) {
+                personDataId.put(p.getLong("id"), p.getString("dataId"));
+            }
+        }
+        Map<Long, DataRecord> squadOfPlayer = new HashMap<>();
+        if (data != null) {
+            for (JsonValue c = child(root, "clubs"); c != null; c = c.next) {
+                DataRecord squad = c.has("dataId") && c.get("dataId").isString() ? data.squadOf(c.getString("dataId")) : null;
+                for (JsonValue id = squad == null ? null : child(c, "players"); id != null; id = id.next) {
+                    if (id.isLong()) {
+                        squadOfPlayer.put(id.asLong(), squad);
+                    }
+                }
+            }
+        }
+        Map<DataRecord, Map<String, Integer>> sourcedBySquad = new HashMap<>();
+        for (JsonValue p = child(root, "players"); p != null; p = p.next) {
+            if (p.has("footballIq")) {
+                continue;
+            }
+            Long id = p.has("id") && p.get("id").isLong() ? p.getLong("id") : null;
+            Long personId = p.has("person") && p.get("person").isLong() ? p.getLong("person") : null;
+            DataRecord squad = id == null ? null : squadOfPlayer.get(id);
+            String person = data == null || personId == null ? null
+                    : data.resolve(GameData.PERSON, personDataId.get(personId));
+            Integer sourced = squad == null || person == null ? null
+                    : sourcedBySquad.computeIfAbsent(squad, data::squadFootballIq).get(person);
+            float value = sourced != null ? sourced
+                    : PlayerAttributeGenerator.deriveFootballIq(attr(p, "perception"), attr(p, "positioning"),
+                            attr(p, "teamwork"), attr(p, "concentration"));
+            p.addChild("footballIq", new JsonValue((long) value));
+        }
+        return root;
+    }
+
+    /**
+     * v5 -> v6 (TAC-01): every club with a standing team sheet gets a tactic library of one tactic, the plain tactic of
+     * that sheet ({@code Tactic.fromLegacy}: its shape, and the "dribbling" passing game for a dribbling side), id
+     * {@code default}, in force, and the sheet carries a copy of it. The sheet's shape and style stay as saved (they are
+     * what the tactic derives), so the club plays exactly as before. Frozen match sheets are left as they are (a sheet
+     * without a tactic plays the plain tactic of its shape and style). No dice.
+     */
+    static JsonValue addTactics(JsonValue root) {
+        for (JsonValue c = child(root, "clubs"); c != null; c = c.next) {
+            JsonValue sheet = c.get("teamSheet");
+            if (sheet == null || !sheet.isObject() || c.has("tactics")) {
+                continue;
+            }
+            String shape = sheet.has("shape") && sheet.get("shape").isString() ? sheet.getString("shape") : null;
+            boolean dribbling = "DRIBBLING".equals(sheet.getString("style", null));
+            JsonValue list = new JsonValue(JsonValue.ValueType.array);
+            list.addChild(legacyTactic(shape, dribbling));
+            c.addChild("tactics", list);
+            c.addChild("activeTacticId", new JsonValue(Tactic.DEFAULT_ID));
+            if (!sheet.has("tactic")) {
+                sheet.addChild("tactic", legacyTactic(shape, dribbling));
+            }
+        }
+        return root;
+    }
+
+    /** The JSON of {@code Tactic.fromLegacy(DEFAULT_ID, shape, style, null)}. */
+    private static JsonValue legacyTactic(String shape, boolean dribbling) {
+        JsonValue t = new JsonValue(JsonValue.ValueType.object);
+        t.addChild("id", new JsonValue(Tactic.DEFAULT_ID));
+        if (shape != null) {
+            t.addChild("shape", new JsonValue(shape));
+        }
+        if (dribbling) {
+            JsonValue settings = new JsonValue(JsonValue.ValueType.object);
+            settings.addChild(Tactic.PASSING, new JsonValue("dribbling"));
+            t.addChild("settings", settings);
+        }
+        return t;
+    }
+
     private static void put(JsonValue o, String field, String value) {
         if (o.has(field)) {
             o.remove(field);
@@ -175,6 +296,88 @@ public final class SaveMigrations {
         if (value != null) {
             o.addChild(field, new JsonValue(value));
         }
+    }
+
+    /**
+     * v7 -> v8 (C2-04, COMPETITIONS_V2 §4.3): the game gets {@code bodies}, its governing bodies, built from the one
+     * body an older save holds: {@code [mainAuthority]} (its runtime id), with every league it lists, in the same
+     * order, so {@code Leagues.all} sees the same leagues as before and the career plays on identically. A save without
+     * a main authority gets an empty list; a tree that already has {@code bodies} is left as it is.
+     */
+    static JsonValue addBodies(JsonValue root) {
+        JsonValue game = root == null ? null : root.get("game");
+        if (game == null || !game.isObject() || game.has("bodies")) {
+            return root;
+        }
+        JsonValue list = new JsonValue(JsonValue.ValueType.array);
+        JsonValue main = game.get("mainAuthority");
+        if (main != null && main.isLong()) {
+            list.addChild(new JsonValue(main.asLong()));
+        }
+        game.addChild("bodies", list);
+        return root;
+    }
+
+    /**
+     * v12 -> v13 (DC-02, D80): every league, club and domestic competition carries its country. A league without a
+     * {@code country} gets its calendar country ({@code countryDataId}), else {@link CountryContext#LEGACY_COUNTRY}; a
+     * club without one gets the legacy country; a competition without a {@code countryId} (and not continental) gets
+     * its data record's country, else (no record: one made in play) the legacy country; a record of no country (an
+     * international tournament) stays without. England was the only country that could be missing before. No dice.
+     */
+    static JsonValue addCountries(JsonValue root) {
+        DatabaseLoader db = DatabaseLoader.loadedOrNull();
+        GameData data = db != null ? db.getGameData() : null;
+        return addCountries(root, id -> {
+            com.rndmodgames.futtoboru.data.Country c = db != null ? db.getCountryByDataId(id) : null;
+            return c != null ? c.getId() : null;
+        }, competition -> {
+            DataRecord r = data != null && competition != null ? data.get(GameData.COMPETITION, competition) : null;
+            return r == null ? CountryContext.LEGACY_COUNTRY : r.ref("country");
+        });
+    }
+
+    /**
+     * The v12 -> v13 step with its lookups given (public for tests).
+     *
+     * @param countryRuntimeId a country data id to its runtime id (null when unknown)
+     * @param competitionCountry a competition data id (or null) to its country data id (null: a competition of no
+     *            country)
+     */
+    public static JsonValue addCountries(JsonValue root, java.util.function.Function<String, Long> countryRuntimeId,
+            java.util.function.Function<String, String> competitionCountry) {
+        for (JsonValue l = child(root, "leagues"); l != null; l = l.next) {
+            if (missing(l, "country")) {
+                String calendar = l.has("countryDataId") && l.get("countryDataId").isString()
+                        ? l.getString("countryDataId") : null;
+                put(l, "country", calendar != null ? calendar : CountryContext.LEGACY_COUNTRY);
+            }
+        }
+        for (JsonValue c = child(root, "clubs"); c != null; c = c.next) {
+            if (missing(c, "country")) {
+                put(c, "country", CountryContext.LEGACY_COUNTRY);
+            }
+        }
+        for (JsonValue c = child(root, "competitions"); c != null; c = c.next) {
+            if (!missing(c, "countryId") || "CONTINENTAL".equals(c.getString("kind", null))) {
+                continue;
+            }
+            String dataId = c.has("dataId") && c.get("dataId").isString() ? c.getString("dataId") : null;
+            String country = competitionCountry.apply(dataId);
+            Long id = country != null ? countryRuntimeId.apply(country) : null;
+            if (id != null) {
+                if (c.has("countryId")) {
+                    c.remove("countryId");
+                }
+                c.addChild("countryId", new JsonValue(id));
+            }
+        }
+        return root;
+    }
+
+    private static boolean missing(JsonValue o, String field) {
+        JsonValue v = o.get(field);
+        return v == null || v.isNull();
     }
 
     private static JsonValue child(JsonValue v, String field) {

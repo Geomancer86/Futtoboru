@@ -1,0 +1,456 @@
+{
+  "batch": "RP-37+RP-38",
+  "note": "Proposed calendar anchors for START65-10/-11 and ARG65-06/-07. Dates as printed; none inferred.",
+  "anchors": [
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_opening_day_div1_div2",
+      "date": "1965-08-21 (Sat)",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv (earliest printed date, 6 and 5 matches); https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "confidence": "medium",
+      "note": "Earliest printed date in both staged files; files are only 251/462 and 189/462 dated and Wikipedia prints no opening date, so an earlier date cannot be excluded."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_last_printed_day_div1",
+      "date": "1966-05-19 (Thu)",
+      "source": "docs/data/results_1965-66_first.csv (1 match)",
+      "confidence": "low",
+      "note": "Latest printed date, a single match; last full Saturday not printed."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_last_printed_day_div2",
+      "date": "1966-05-18 (Wed)",
+      "source": "docs/data/results_1965-66_second.csv",
+      "confidence": "low",
+      "note": "Same caveat as div1."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_last_scheduled_day",
+      "date": "",
+      "source": "none",
+      "confidence": "none",
+      "note": "Not printed by the partial staged CSVs or Wikipedia; blank by rule."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "christmas_day_25_dec",
+      "date": "no League match printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "medium",
+      "note": "25 Dec 1965 was a Saturday; zero printed matches in either division (partial files)."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "boxing_day_26_dec",
+      "date": "no League match printed (a Sunday)",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "medium",
+      "note": "No match printed on 26 Dec."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "holiday_fixtures_27_dec",
+      "date": "1965-12-27 (Mon): 6 div1 + 2 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "high",
+      "note": "Printed match dates."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "holiday_fixtures_28_dec",
+      "date": "1965-12-28 (Tue): 4 div1 + 1 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "high",
+      "note": "Printed match dates."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "new_years_day",
+      "date": "1966-01-01 (Sat): 6 div1 + 4 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv; https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League ('New Year's Day 1966')",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "good_friday_fixtures",
+      "date": "1966-04-08 (Fri): 1 div1 + 2 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "high",
+      "note": "Good Friday 1966 = 8 Apr (calendar fact)."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "easter_saturday_fixtures",
+      "date": "1966-04-09 (Sat): 5 div1 + 3 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "easter_monday_fixtures",
+      "date": "1966-04-11 (Mon): 4 div1 + 2 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "easter_tuesday_fixtures",
+      "date": "1966-04-12 (Tue): 2 div1 + 3 div2 printed",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "midweek_days_used",
+      "date": "div1 printed: Mon 22, Tue 19, Wed 28, Thu 3, Fri 3; div2: Tue 18, Wed 18, Mon 8, Fri 10, Thu 1",
+      "source": "docs/data/results_1965-66_first.csv + _second.csv",
+      "confidence": "medium",
+      "note": "Counts of printed dates only; Tue/Wed are the modal midweek days; no printed rule."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "division_sizes",
+      "date": "22/22/24/24",
+      "source": "docs/data/league_table_1965-66_*.csv; https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League",
+      "confidence": "high",
+      "note": "Wikipedia tables list 22, 22, 24, 24 clubs. Div3/Div4 results files have no dates (0/552)."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_R1_week",
+      "date": "page calendar: 1 Sep 1965; staged CSV printed ties 1965-09-06..08 (9 of 28 dated)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; docs/data/englishleaguecup_1965-66.csv",
+      "confidence": "low",
+      "note": "SOURCES DISAGREE: page calendar prints 1 Sep 1965 as main date, CSV prints 6-8 Sep. Unresolved; both readings kept."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_R2_week",
+      "date": "1965-09-21..30 (page main date 22 September 1965)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; docs/data/englishleaguecup_1965-66.csv",
+      "confidence": "medium",
+      "note": "36/36 dated: 21,22,29,30 Sep; page and CSV agree on the main date."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_R3_week",
+      "date": "1965-10-13..20 (page main date 13 October 1965)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; docs/data/englishleaguecup_1965-66.csv",
+      "confidence": "medium",
+      "note": "6/20 dated: 13,18,20 Oct; page and CSV agree on the main date."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_R4_week",
+      "date": "1965-11-03..10 (page main date 3 November 1965)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; docs/data/englishleaguecup_1965-66.csv",
+      "confidence": "medium",
+      "note": "5/11 dated: 3,8,9,10 Nov; page and CSV agree on the main date."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_R5_week",
+      "date": "1965-11-17 and 1965-12-15 (page main date 17 November 1965)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; docs/data/englishleaguecup_1965-66.csv",
+      "confidence": "medium",
+      "note": "2/5 dated: 17 Nov, 15 Dec; page and CSV agree on the main date."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_SF_legs",
+      "date": "1965-12-01 and 1965-12-20 (leg 1s); 1965-12-15 and 1966-02-02 (leg 2s)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; englishleaguecup_1965-66.csv",
+      "confidence": "high",
+      "note": "Page and CSV agree."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "league_cup_final_legs",
+      "date": "1966-03-09 and 1966-03-23",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup; englishleaguecup_1965-66.csv",
+      "confidence": "high",
+      "note": "Page and CSV agree."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_R1_saturday",
+      "date": "1965-11-13 (Sat); replays 15-18 Nov",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "47/47 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_R2_saturday",
+      "date": "1965-12-04 (Sat); replays 6-13 Dec",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "24/24 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_R3_saturday",
+      "date": "1966-01-22 (Sat); replays 24-26 Jan",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "38/38 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_R4_saturday",
+      "date": "1966-02-12 (Sat); replays 14-21 Feb",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "22/22 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_R5_saturday",
+      "date": "1966-03-05 (Sat); replay 9 Mar",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "10/10 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_R6_saturday",
+      "date": "1966-03-26 (Sat); replays 29-31 Mar, 5 Apr",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "8/8 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_SF_saturday",
+      "date": "1966-04-23 (Sat)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "2/2 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "England",
+      "season": "1965-66",
+      "anchor": "fa_cup_F_saturday",
+      "date": "1966-05-14 (Sat)",
+      "source": "https://en.wikipedia.org/wiki/1965%E2%80%9366_FA_Cup; docs/data/facup_1965-66.csv",
+      "confidence": "high",
+      "note": "1/1 dated. Q1-Q4 stay in proposed/formats_C2-18R.json."
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "league_opening_day",
+      "date": "1965-08-25 (Wed) first printed league date, 9 Div1 matches",
+      "source": "docs/data/scottish_results_1965-66.csv (londonhearts.com + en Wikipedia grid)",
+      "confidence": "medium",
+      "note": "Fully dated files (306/306 Div1, 342/342 Div2). Wikipedia Scottish Division One prints no start date. League Cup sections began 1965-08-14 (Sat) in parallel."
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "league_last_day_div1",
+      "date": "1966-05-07 (Sat), 1 match; last full Saturday 1966-04-30 (9 matches)",
+      "source": "docs/data/scottish_results_1965-66.csv (londonhearts.com + en Wikipedia grid)",
+      "confidence": "high",
+      "note": "2 matches on 4 May and 1 on 7 May are the tail."
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "league_last_day_div2",
+      "date": "1966-04-30 (Sat), 9 matches",
+      "source": "docs/data/scottish_results_1965-66_second.csv",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "christmas_day",
+      "date": "1965-12-25 (Sat): 9 Div1 + 9 Div2 printed",
+      "source": "docs/data/scottish_results_1965-66.csv (londonhearts.com + en Wikipedia grid)",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "new_year_fixtures",
+      "date": "1966-01-01 (Sat) 6 Div1 + 7 Div2; 1966-01-03 (Mon) 8 + 8",
+      "source": "docs/data/scottish_results_1965-66.csv (londonhearts.com + en Wikipedia grid)",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "easter_fixtures",
+      "date": "1966-04-09 (Sat) 9+9; 1966-04-11 (Mon) 1+1; 1966-04-13 (Wed) 4 Div1 + 7 Div2; 1966-04-12 (Tue) 1 Div2",
+      "source": "docs/data/scottish_results_1965-66.csv (londonhearts.com + en Wikipedia grid)",
+      "confidence": "high",
+      "note": "No match printed on Good Friday 8 Apr."
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "division_size",
+      "date": "18 (Div1)",
+      "source": "league_table_1965-66_scottish-first.csv; en Wikipedia Scottish Division One (18 table positions)",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "slc_section_weeks",
+      "date": "1965-08-14, 08-18, 08-21, 08-28, 09-01, 09-04 (Groups 1-9)",
+      "source": "docs/data/leaguecup_1965-66.csv (all section ties dated)",
+      "confidence": "high",
+      "note": "Saturdays plus Wednesdays 18 Aug and 1 Sep."
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "slc_knockout",
+      "date": "supplementary round 1965-09-06/08; QF 09-15 and 09-22; SF 10-04, 10-06, 10-18; F 1965-10-23",
+      "source": "docs/data/leaguecup_1965-66.csv",
+      "confidence": "high",
+      "note": ""
+    },
+    {
+      "country": "Scotland",
+      "season": "1965-66",
+      "anchor": "scottish_cup",
+      "date": "P1 1966-01-08/12; P2 01-22..31; R1 02-05..16; R2 02-21..03-01; QF 03-05/09; SF 03-26/29; F 1966-04-23 (replay 04-27)",
+      "source": "docs/data/scottishcup_1965-66.csv",
+      "confidence": "high",
+      "note": "P1 has 6/7 dated."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_opening_day",
+      "date": "1965-04-18 (Sun), 9 matches",
+      "source": "docs/data/results_1965_argentina.csv; https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n ('began on April 18'); RSSSF arg65",
+      "confidence": "high",
+      "note": "Page and CSV agree."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_closing_day",
+      "date": "1965-12-19 (Sun), 7 matches",
+      "source": "same; page: 'ended on December 19'",
+      "confidence": "high",
+      "note": "Page and CSV agree."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_winter_break",
+      "date": "no Primera match printed 1965-07-19 .. 1965-09-04",
+      "source": "docs/data/results_1965_argentina.csv (306/306 dated)",
+      "confidence": "medium",
+      "note": "Observed gap in a fully dated file (last printed 18 Jul, next 5 Sep); the page prints no winter break and no cause."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_fixtures",
+      "date": "306 matches = 18 clubs x 17, 34 per club; 53 distinct match dates",
+      "source": "results_1965_argentina.csv; https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n ('18 teams', 34 played)",
+      "confidence": "high",
+      "note": "Number of numbered rounds (fechas) is not printed; 34 follows from the double round-robin, not stated."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_size_1965",
+      "date": "18",
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "confidence": "high",
+      "note": "Page: 'no teams relegated'."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_promotion_into_1965",
+      "date": "Lanus and Platense listed as promoted",
+      "source": "https://en.wikipedia.org/wiki/1965_Argentine_Primera_Divisi%C3%B3n",
+      "confidence": "medium",
+      "note": "Page does not say from which division or season; not adopted without a second source."
+    },
+    {
+      "country": "Argentina",
+      "season": "1966",
+      "anchor": "primera_size_1966",
+      "date": "20",
+      "source": "https://en.wikipedia.org/wiki/1966_Argentine_Primera_Divisi%C3%B3n (20 table rows, 38 played each)",
+      "confidence": "medium",
+      "note": "Counted from table rows; no team count is printed."
+    },
+    {
+      "country": "Argentina",
+      "season": "1966",
+      "anchor": "primera_1966_span",
+      "date": "1966-03-06 to 1966-12-06",
+      "source": "https://en.wikipedia.org/wiki/1966_Argentine_Primera_Divisi%C3%B3n ('began on March 6 and ended on December 6')",
+      "confidence": "medium",
+      "note": "Not checked on a second source."
+    },
+    {
+      "country": "Argentina",
+      "season": "1966",
+      "anchor": "promotion_from_B_into_1966",
+      "date": "Colon (SF) and Quilmes listed as promoted",
+      "source": "https://en.wikipedia.org/wiki/1966_Argentine_Primera_Divisi%C3%B3n infobox",
+      "confidence": "medium",
+      "note": "Page does not state Primera B 1965 or a play-off; 18+2=20 is consistent. Not verified on a second source."
+    },
+    {
+      "country": "Argentina",
+      "season": "1965",
+      "anchor": "primera_b_dates",
+      "date": "1965-03-06 .. 1965-12-18 (85/506 dated)",
+      "source": "docs/data/results_1965_argentina-b.csv",
+      "confidence": "low",
+      "note": "Partial; B/C/D calendars not anchored."
+    }
+  ]
+}

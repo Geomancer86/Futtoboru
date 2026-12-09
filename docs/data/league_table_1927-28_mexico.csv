@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1927-28,1,club-america-mexico-city,14,11,2,1,40,19,24,champions,SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,2,asturias-mexico-city,14,5,8,1,44,31,18,,SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,3,real-club-espana-mexico-city,14,7,2,5,33,13,16,"printed ""Espana""; withdrew",SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,4,club-mexico-city-1910,14,6,4,4,22,22,16,,SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,5,aurrera-mexico-city,14,5,1,8,24,40,11,,SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,6,atlante-mexico-city,14,3,3,8,18,28,9,,SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,7,necaxa-mexico-city,14,2,5,7,19,30,9,,SRC:https://www.rsssf.org/tablesm/mex28.html
+1927-28,8,germania-fv-mexico-city,14,3,3,8,28,45,9,,SRC:https://www.rsssf.org/tablesm/mex28.html

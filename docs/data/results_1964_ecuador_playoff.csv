@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,9-de-octubre-guayaquil,emelec,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;cuadrangular finalfecha 1; no date printed
+,everest-guayaquil,barcelona-sc,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;cuadrangular finalfecha 1; no date printed
+,barcelona-sc,9-de-octubre-guayaquil,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;cuadrangular finalfecha 2; no date printed
+,emelec,everest-guayaquil,5,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;cuadrangular finalfecha 2; no date printed
+,barcelona-sc,emelec,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;cuadrangular finalfecha 3; no date printed
+,9-de-octubre-guayaquil,everest-guayaquil,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;cuadrangular finalfecha 3; no date printed
+1964-11-15,emelec,barcelona-sc,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;final first leg (ida); Estadio Modelo, Guayaquil"
+1964-11-22,barcelona-sc,emelec,0,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1964;final second leg (vuelta); Estadio Modelo, Guayaquil"

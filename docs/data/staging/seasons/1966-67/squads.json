@@ -1,0 +1,107 @@
+[
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "pat-jennings-1945",
+      "joe-kinnear-1946",
+      "cyril-knowles-1944",
+      "alan-mullery-1941",
+      "mike-england-1941",
+      "dave-mackay-1934",
+      "jimmy-robertson-1944",
+      "jimmy-greaves-1940",
+      "alan-gilzean-1938",
+      "terry-venables-1943",
+      "frank-saul-1943"
+    ],
+    "ground": "white-hart-lane",
+    "notes": "R-182: the XI of the 1967 FA Cup final only (Bill Nicholson; Dave Mackay captain). Winners 2-1 v Chelsea. The page prints this XI under the heading Chelsea; assigned by managers and scorers; event fa-1967-cup-final-tottenham-hotspur-chelsea."
+  },
+  {
+    "club": "chelsea",
+    "players": [
+      "peter-bonetti-1941",
+      "allan-harris-1942",
+      "eddie-mccreadie-1940",
+      "john-hollins-1946",
+      "marvin-hinton-1940",
+      "ron-harris-1944",
+      "charlie-cooke-1942",
+      "tommy-baldwin-1945",
+      "tony-hateley-1941",
+      "bobby-tambling-1941",
+      "john-boyle-1946"
+    ],
+    "ground": "stamford-bridge",
+    "notes": "R-182: the XI of the 1967 FA Cup final only (Tommy Docherty; Ron Harris captain). Lost 1-2 v Tottenham Hotspur; event fa-1967-cup-final-tottenham-hotspur-chelsea."
+  },
+  {
+    "club": "queens-park-rangers",
+    "players": [
+      "peter-springett-1946",
+      "tony-hazell-1947",
+      "jim-langley-1929",
+      "mike-keen-1940",
+      "ron-hunt-1945",
+      "frank-sibley-1947",
+      "mark-lazarus-1938",
+      "keith-sanderson-1940",
+      "les-allen-1937",
+      "rodney-marsh-1944",
+      "roger-morgan-1946"
+    ],
+    "notes": "R-182: the XI of the 1967 League Cup final only (Alec Stock; Mike Keen captain), a Third Division side. Winners 3-2 v West Bromwich Albion; event press-1967-0304-football-league-cup-final-queens-park-rangers-west-bromwich-albion. No QPR ground is staged."
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "dick-sheppard-1945",
+      "bobby-cram-1939",
+      "graham-williams-1938",
+      "ian-collard-1947",
+      "dennis-clarke-1948",
+      "doug-fraser-1941",
+      "tony-brown-1945",
+      "jeff-astle-1942",
+      "john-kaye-1940",
+      "bobby-hope-1943",
+      "clive-clark-1940"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-182: the XI of the 1967 League Cup final only (Jimmy Hagan; Graham Williams captain). Lost 2-3 v Queens Park Rangers after leading 2-0."
+  },
+  {
+    "club": "valencia-cf",
+    "players": [
+      "abelardo-valencia-1865",
+      "juan-sol-valencia-1865",
+      "manuel-mestre-valencia-1865",
+      "tatono-valencia-1865",
+      "paquito-valencia-1865",
+      "roberto-valencia-1865",
+      "poli-valencia-1865",
+      "vicente-guillot-1941",
+      "waldo-valencia-1865",
+      "jose-claramunt-1946",
+      "vicente-jara-valencia-1865"
+    ],
+    "notes": "R-185: XI of the 1967 Copa del Generalisimo final (won 2-1 v Athletic; manager Edmundo Suarez Mundo); event press-1967-0702-copa-del-generalisimo-final-valencia-athletic-bilbao. Headings swapped on the page; assigned by scorers and managers."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "jose-angel-iribar-1943",
+      "jose-maria-orue-athletic-1865",
+      "luis-maria-echeberria-1940",
+      "jesus-aranguren-1944",
+      "luis-maria-zugazaga-1944",
+      "jose-larrauri-athletic-club-1865",
+      "inaki-saez-1943",
+      "jose-argoitia-1940",
+      "anton-arieta-athletic-club-1865",
+      "fidel-uriarte-athletic-club-1865",
+      "txetxu-rojo-athletic-club-1865"
+    ],
+    "notes": "R-185: XI of the 1967 Copa del Generalisimo final (lost 1-2 to Valencia; manager Agustin Gainza); event press-1967-0702-copa-del-generalisimo-final-valencia-athletic-bilbao. Headings swapped on the page."
+  }
+]

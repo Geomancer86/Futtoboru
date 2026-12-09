@@ -1,0 +1,10 @@
+{
+  "id": "throw_in",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-03 + S2-04 (MATCH_AI_HYBRID 5): the throw-in as the engine played it before trees (the open mate, else up the line), taken by the side's best thrower within 12 m of the ball (B-13), else the nearest outfielder.",
+  "when": {"restart": "THROW_IN", "side": "for"},
+  "taker": {"rating": "throwIns", "pool": ["BACK", "HALF", "FORWARD"], "nearM": 12},
+  "taker_tree": {"act": "take:throwIn"},
+  "others_tree": {"act": "holdPosition"}
+}

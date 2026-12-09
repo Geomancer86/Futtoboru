@@ -1,0 +1,85 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,blaenau-ffestiniog,llandudno-fc,2,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,colwyn-bay-fc,penrhyn-quarry,2,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,llay-welfare,llanerch-celts,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,caergwrle-united,rhosymedre,3,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,crosville-wrexham,castle-firebrick-works,1,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,mold-alexandra,cross-street-gwersyllt,3,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,buckley-town,coedpoeth,6,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,druids,chirk-aaa,0,5,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,flint-town,gwersyllt,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,courtaulds,vron-united,4,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,tywyn,aberdovey,0,4,,,"https://www.rsssf.org/tablesw/wal1938.html;printed 'Aberdovey Town', read as aberdovey by progression"
+R1,,machynlleth,portmadoc,3,4,,,"https://www.rsssf.org/tablesw/wal1938.html;printed 'Portmedoc', read as portmadoc by progression"
+R1,,aberystwyth-town,pwllheli,4,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,welshpool,newtown,8,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,dolgellau,bala,3,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,tredomen-works,porth,5,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,blaina-town,llanelli,0,10,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,ebbw-vale,caerphilly-town,0,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R1,,caerphilly-united,penrhiwceiber,,,,,https://www.rsssf.org/tablesw/wal1938.html;printed w/o (walkover)
+R1,,rhayader,llanidloes,,,,,https://www.rsssf.org/tablesw/wal1938.html;printed o/w (walkover)
+R1r,,blaenau-ffestiniog,llandudno-fc,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1r,,llay-welfare,llanerch-celts,4,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R1r,,mold-alexandra,cross-street-gwersyllt,0,7,,,https://www.rsssf.org/tablesw/wal1938.html
+R1r,,flint-town,gwersyllt,0,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R1r,,ebbw-vale,caerphilly-town,2,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R1r2,,blaenau-ffestiniog,llandudno-fc,3,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R1r2,,ebbw-vale,caerphilly-town,4,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,blaenau-ffestiniog,penrhyn-quarry,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,courtaulds,buckley-town,3,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,chirk-aaa,gwersyllt,2,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,llay-welfare,cross-street-gwersyllt,3,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,castle-firebrick-works,caergwrle-united,,,,,"https://www.rsssf.org/tablesw/wal1938.html;printed abd (abandoned);page: abandoned at 3-5, to be replayed"
+R2,,portmadoc,dolgellau,7,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,aberystwyth-town,aberdovey,5,4,,,"https://www.rsssf.org/tablesw/wal1938.html;printed 'Aberdovey Town', read as aberdovey by progression"
+R2,,llanidloes,welshpool,7,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,haverfordwest-athletic,tredomen-works,3,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,lovells-athletic,caerphilly-united,4,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R2,,ebbw-vale,llanelli,3,8,,,https://www.rsssf.org/tablesw/wal1938.html
+R2r,,blaenau-ffestiniog,penrhyn-quarry,1,4,,,https://www.rsssf.org/tablesw/wal1938.html
+R2r,,castle-firebrick-works,caergwrle-united,0,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R2r2,,castle-firebrick-works,caergwrle-united,2,1,,,https://www.rsssf.org/tablesw/wal1938.html;page note: Caergwrle United progressed;advance=caergwrle-united
+R3,,penrhyn-quarry,portmadoc,5,4,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,macclesfield-town,bangor,3,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,kidderminster-harriers,cheltenham-town,1,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,wellington-town,hereford-united,6,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,oswestry-town,shrewsbury-town,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,caergwrle-united,llay-welfare,4,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,chirk-aaa,courtaulds,3,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,aberystwyth-town,llanidloes,0,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,aberdare-town,aberaman-athletic,0,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,cardiff-corinthians,gwynfi-welfare,2,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,lovells-athletic,milford-haven,3,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R3,,haverfordwest-athletic,troedyrhiw,4,4,,,https://www.rsssf.org/tablesw/wal1938.html
+R3r,,oswestry-town,shrewsbury-town,3,6,,,https://www.rsssf.org/tablesw/wal1938.html
+R3r,,haverfordwest-athletic,troedyrhiw,2,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R4,,wellington-town,cheltenham-town,1,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R4,,macclesfield-town,shrewsbury-town,0,7,,,https://www.rsssf.org/tablesw/wal1938.html
+R4,,llanidloes,chirk-aaa,4,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R4,,penrhyn-quarry,caergwrle-united,0,0,,,https://www.rsssf.org/tablesw/wal1938.html;page note: Penrhyn Quarry disqualified;advance=caergwrle-united
+R4,,llanelli,haverfordwest-athletic,2,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R4,,aberaman-athletic,worcester-city,1,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R4,,gwynfi-welfare,lovells-athletic,0,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R5,,llanidloes,caergwrle-united,2,1,,,"https://www.rsssf.org/tablesw/wal1938.html;printed 'Caergswrle United', read as caergwrle-united by progression"
+R5,,llanelli,lovells-athletic,3,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,newport-county,bristol-city,6,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,worcester-city,barry-town,2,2,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,swansea-town,llanelli,8,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,cardiff-city,cheltenham-town,0,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,new-brighton,chester,1,5,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,llanidloes,rhyl-1900,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,wrexham,shrewsbury-town,1,3,,,https://www.rsssf.org/tablesw/wal1938.html
+R6,,southport-fc,crewe-alexandra,2,0,,,https://www.rsssf.org/tablesw/wal1938.html
+R6r,,worcester-city,barry-town,1,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R6r,,llanidloes,rhyl-1900,0,1,,,https://www.rsssf.org/tablesw/wal1938.html
+R6r2,,worcester-city,barry-town,2,0,,,https://www.rsssf.org/tablesw/wal1938.html
+QF,,newport-county,cheltenham-town,1,0,,,https://www.rsssf.org/tablesw/wal1938.html
+QF,,swansea-town,worcester-city,1,0,,,https://www.rsssf.org/tablesw/wal1938.html
+QF,,rhyl-1900,southport-fc,3,2,,,https://www.rsssf.org/tablesw/wal1938.html
+QF,,chester,shrewsbury-town,0,0,,,https://www.rsssf.org/tablesw/wal1938.html
+QFr,,shrewsbury-town,chester,2,1,,,https://www.rsssf.org/tablesw/wal1938.html
+SF,,shrewsbury-town,newport-county,3,2,,,https://www.rsssf.org/tablesw/wal1938.html;page: at Shrewsbury
+SF,,swansea-town,rhyl-1900,7,2,,,https://www.rsssf.org/tablesw/wal1938.html;page: at Chester
+F,1938-05-04,shrewsbury-town,swansea-town,2,2,14500,"Gay Meadow, Shrewsbury",https://www.rsssf.org/tablesw/wal1938.html
+Fr,,shrewsbury-town,swansea-town,3,2,8000,"Gay Meadow, Shrewsbury","https://www.rsssf.org/tablesw/wal1938.html;page prints the replay date as Sep 19 with no year, so no date is staged"

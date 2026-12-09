@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1942-43,1,marte-mexico-city,14,8,3,3,46,28,19,champions,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,2,atlante-mexico-city,14,7,4,3,36,28,18,,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,3,necaxa-mexico-city,14,7,3,4,34,36,17,,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,4,moctezuma-orizaba,14,5,3,6,29,33,13,,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,5,seleccion-jalisco-guadalajara,14,5,2,7,34,39,12,,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,6,real-club-espana-mexico-city,14,4,4,6,33,39,12,,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,7,club-america-mexico-city,14,5,1,8,38,40,11,,SRC:https://www.rsssf.org/tablesm/mex43.html
+1942-43,8,asturias-mexico-city,14,4,2,8,28,35,10,,SRC:https://www.rsssf.org/tablesm/mex43.html

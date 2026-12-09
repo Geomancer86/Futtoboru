@@ -52,11 +52,11 @@ public class MessageManager {
     }
     
     /**
-     * Message ids come from the game's allocator (P2-4); null when there is no game yet
+     * Message ids come from the game's letter allocator (P2-4, POL-03: never a game id); null when there is no game yet
      */
     private Long nextId() {
         SaveGame game = getCurrentGame();
-        return game != null ? game.getIdAllocator().nextId() : null;
+        return game != null ? game.nextLetterId() : null;
     }
     
     /**
@@ -134,6 +134,29 @@ public class MessageManager {
         }
     }
     
+    /**
+     * F-09: on a Monday of the season, the period newspaper of the week gone ({@link WeeklyPaper}) reaches the inbox.
+     *
+     * @return the paper delivered, or null when none is due
+     */
+    public Message deliverWeeklyPaper(LocalDateTime currentDate) {
+        SaveGame current = getCurrentGame();
+        if (current == null || currentDate == null) {
+            return null;
+        }
+        // NP-04: the player's paper reaches the tray; the other papers' numbers of the week are kept as back numbers
+        List<Message> issues = WeeklyPaper.buildAll(current, currentDate.toLocalDate());
+        if (issues.isEmpty()) {
+            return null;
+        }
+        Message paper = issues.get(0);
+        deliverMessage(paper);
+        for (Message other : issues.subList(1, issues.size())) {
+            BackNumbers.archive(current, other, this::nextId);
+        }
+        return paper;
+    }
+
     /**
      * Schedule a message for future delivery
      */
@@ -267,6 +290,15 @@ public class MessageManager {
                                         com.rndmodgames.futtoboru.data.Country country,
                                         com.rndmodgames.futtoboru.data.Club startingClub,
                                         java.time.LocalDateTime gameStartDate) {
+        return createWelcomeMessage(owner, profession, country, startingClub, gameStartDate, null);
+    }
+
+    /** MGR-10: the welcome letter with the post's title on the start day ({@code post}) in place of the background. */
+    public Message createWelcomeMessage(com.rndmodgames.futtoboru.data.Person owner,
+                                        com.rndmodgames.futtoboru.data.Profession profession,
+                                        com.rndmodgames.futtoboru.data.Country country,
+                                        com.rndmodgames.futtoboru.data.Club startingClub,
+                                        java.time.LocalDateTime gameStartDate, String post) {
         if (owner == null) {
             return null;
         }
@@ -293,8 +325,9 @@ public class MessageManager {
 
         // Add profession
         if (profession != null) {
-            content.append(LanguageModLoader.format("msg_welcome_profession", profession.getName() != null
-                    ? profession.getName() : LanguageModLoader.getValue("msg_welcome_default_profession")));
+            content.append(LanguageModLoader.format("msg_welcome_profession", post != null ? post
+                    : profession.getName() != null ? profession.getName()
+                            : LanguageModLoader.getValue("msg_welcome_default_profession")));
             content.append("\n\n");
         }
 
@@ -350,15 +383,17 @@ public class MessageManager {
             return null;
         }
         
+        // MC-05: the league's own formal name ("English Football League"), not England's
+        String formal = com.rndmodgames.futtoboru.engine.season.LeagueLetters.formalName(getCurrentGame(), league);
         Message message = new Message();
         message.setCategory(MessageCategory.LEAGUE);
         message.setMessageType("LEAGUE_CREATION");
         message.setPriority(MessagePriority.NORMAL);
-        message.setTitle(LanguageModLoader.getValue("msg_league_created_title"));
+        message.setTitle(LanguageModLoader.format("msg_league_created_title", formal));
 
         // Build message content with club list
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_created_text",
+        content.append(LanguageModLoader.format("msg_league_created_text", formal,
                 league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0));
         content.append("\n\n");
         
@@ -692,6 +727,11 @@ public class MessageManager {
         content.append(" ");
         content.append(awayClub.getName());
         content.append("\n\n");
+        // ENG-DARKSTOP: stopped for bad light (the score stands), or the replay of a meeting the light voided
+        String dark = com.rndmodgames.futtoboru.engine.simulation.DarkStops.resultLine(match);
+        if (dark != null) {
+            content.append(dark).append("\n\n");
+        }
 
         if (match.getMatchDateTime() != null) {
             content.append(LanguageModLoader.format("msg_match_date", formatDate(match.getMatchDateTime())));
@@ -708,10 +748,22 @@ public class MessageManager {
             content.append(LanguageModLoader.format("msg_match_revenue", Money.format(match.getMatchRevenue())));
             content.append("\n");
         }
+        // G-13: a friendly's guarantee to the visitors
+        if (match.getGuarantee() != null && match.getGuarantee().signum() > 0) {
+            content.append(LanguageModLoader.format("msg_match_guarantee", awayClub.getName(),
+                    Money.format(match.getGuarantee())));
+            content.append("\n");
+        }
 
         // Match type
         content.append(LanguageModLoader.format("msg_match_type", matchTypeName(match)));
         content.append("\n\n");
+        // CONT-15: a continental tie names its round and leg; after the last match, the aggregate and who goes through
+        String continental = reportGame != null
+                ? com.rndmodgames.futtoboru.engine.cup.ContinentalPress.reportLine(reportGame, match) : null;
+        if (continental != null) {
+            content.append(continental).append("\n\n");
+        }
 
         // Result summary
         if (match.getHomeGoals() > match.getAwayGoals()) {
@@ -923,7 +975,10 @@ public class MessageManager {
     }
 
     /** "League Match", "Cup Match" or "Friendly" in the current language. */
-    private static String matchTypeName(com.rndmodgames.futtoboru.data.Match match) {
+    static String matchTypeName(com.rndmodgames.futtoboru.data.Match match) {
+        if (match.isTestMatch()) {
+            return LanguageModLoader.getValue("test_match_name"); // LG-1892f
+        }
         if (match.getMatchType() != null) {
             if (match.getMatchType() == com.rndmodgames.futtoboru.data.Match.LEAGUE_MATCH) {
                 return LanguageModLoader.getValue("msg_match_type_league");

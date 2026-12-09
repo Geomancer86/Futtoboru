@@ -1,0 +1,127 @@
+[
+  {
+    "club": "crystal-palace",
+    "players": [
+      "nigel-martyn-1966",
+      "john-pemberton-1964",
+      "richard-shaw-1968",
+      "andy-gray-1964",
+      "gary-o-reilly-1961",
+      "andy-thorn-1966",
+      "phil-barber-1965",
+      "geoff-thomas-1964",
+      "mark-bright-1962",
+      "john-salako-1969",
+      "alan-pardew-1961",
+      "ian-wright-1963",
+      "david-madden-1963"
+    ],
+    "ground": "selhurst-park",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1989-90 as printed on https://en.wikipedia.org/wiki/1990_FA_Cup_final."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "jim-leighton-1958",
+      "paul-ince-1967",
+      "lee-martin-1968",
+      "steve-bruce-1960",
+      "mike-phelan-1962",
+      "gary-pallister-1965",
+      "bryan-robson-1957",
+      "neil-webb-1963",
+      "brian-mcclair-1963",
+      "mark-hughes-1963",
+      "danny-wallace-1964",
+      "mark-robins-1969",
+      "clayton-blackmore-1964",
+      "les-sealey-1957"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1989-90 as printed on https://en.wikipedia.org/wiki/1990_FA_Cup_final."
+  },
+  {
+    "club": "nottingham-forest",
+    "players": [
+      "steve-sutton-1961",
+      "brian-laws-1961",
+      "stuart-pearce-1962",
+      "des-walker-1965",
+      "steve-chettle-1968",
+      "steve-hodge-1962",
+      "gary-crosby-1964",
+      "garry-parker-1965",
+      "nigel-clough-1966",
+      "nigel-jemson-1969",
+      "franz-carr-1966",
+      "terry-wilson-1969",
+      "tommy-gaynor-1963"
+    ],
+    "ground": "city-ground-nottingham",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1989-90 as printed on https://en.wikipedia.org/wiki/1990_Football_League_Cup_final."
+  },
+  {
+    "club": "oldham-athletic",
+    "players": [
+      "andy-rhodes-1964",
+      "denis-irwin-1965",
+      "andy-barlow-1965",
+      "nick-henry-1969",
+      "earl-barrett-1967",
+      "paul-warhurst-1969",
+      "neil-adams-1965",
+      "andy-ritchie-1960",
+      "frankie-bunn-1962",
+      "mike-milligan-1967",
+      "rick-holden-1964",
+      "roger-palmer-1959",
+      "gary-williams-1963"
+    ],
+    "ground": "boundary-park",
+    "notes": "R-216: the XI, substitutes and named unused substitutes of the final of 1989-90 as printed on https://en.wikipedia.org/wiki/1990_Football_League_Cup_final."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "giovanni-galli-1958",
+      "mauro-tassotti-1960",
+      "alessandro-costacurta-1966",
+      "franco-baresi-1960",
+      "paolo-maldini-1968",
+      "angelo-colombo-1961",
+      "carlo-ancelotti-1959",
+      "frank-rijkaard-1962",
+      "alberico-evani-1963",
+      "marco-van-basten-1964",
+      "ruud-gullit-1962",
+      "andrea-pazzagli-1960",
+      "filippo-galli-1963",
+      "daniele-massaro-1961",
+      "marco-simone-1969",
+      "stefano-borgonovo-1964"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1989-90 European Cup final as printed on https://en.wikipedia.org/wiki/1990_European_Cup_final (managers are not staged as men)."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "silvino-sport-lisboa-e-benfica-1865",
+      "jose-carlos-sport-lisboa-e-benfica-1865",
+      "ricardo-gomes-1964",
+      "samuel-sport-lisboa-e-benfica-1865",
+      "aldair-1965",
+      "jonas-thern-1967",
+      "vitor-paneira-1966",
+      "antonio-pacheco-1966",
+      "hernani-sport-lisboa-e-benfica-1865",
+      "valdo-1964",
+      "mats-magnusson-1963",
+      "manuel-bento-1948",
+      "fernando-mendes-1966",
+      "diamantino-sport-lisboa-e-benfica-1865",
+      "cesar-brito-1964",
+      "vata-sport-lisboa-e-benfica-1865"
+    ],
+    "notes": "R-219: the XI, substitutes and named unused substitutes of the 1989-90 European Cup final as printed on https://en.wikipedia.org/wiki/1990_European_Cup_final (managers are not staged as men)."
+  }
+]

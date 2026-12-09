@@ -52,7 +52,7 @@ class CandidatePoolsTests extends BaseTest {
     void everyRegionHasItsSizeAndOnlyMenOfSeventeenOrMore() {
         SaveGame game = build(1888L, 1888, START);
         int total = 0;
-        for (PoolRegion region : data().getPools().values()) {
+        for (PoolRegion region : CandidatePools.regions(game)) {
             List<Candidate> men = CandidatePools.inRegion(game, region.dataId());
             assertEquals(region.size(), men.size(), region.dataId());
             total += men.size();
@@ -71,6 +71,17 @@ class CandidatePoolsTests extends BaseTest {
         }
         assertEquals(total, game.getCandidates().size());
         assertEquals(Integer.valueOf(1888), game.getCandidatePoolSeason());
+    }
+
+    /** FIX-02: sheets key men by player id, scorers are recorded by person id, so a pool man must share both. */
+    @Test
+    void aCandidateSharesHisPersonsIdSoASheetAndAScorerNameTheSameMan() {
+        SaveGame game = build(1888L, 1888, START);
+        assertFalse(game.getCandidates().isEmpty());
+        for (Candidate c : game.getCandidates()) {
+            assertEquals(c.getPlayer().getPerson().getId(), c.getPlayer().getId(),
+                    c.getPlayer().getPerson().getLastname());
+        }
     }
 
     @Test
@@ -266,7 +277,7 @@ class CandidatePoolsTests extends BaseTest {
         assertTrue(CandidatePools.afterDay(game, LocalDateTime.of(1888, 10, 1, 0, 0), root), "October's arrivals");
         assertFalse(CandidatePools.afterDay(game, LocalDateTime.of(1888, 10, 1, 0, 0), root), "once a month");
         int changed = 0;
-        for (PoolRegion region : data().getPools().values()) {
+        for (PoolRegion region : CandidatePools.regions(game)) {
             List<Candidate> men = CandidatePools.inRegion(game, region.dataId());
             assertEquals(region.size(), men.size(), "as many leave as arrive: " + region.dataId());
             for (Candidate c : men) {

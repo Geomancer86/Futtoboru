@@ -1,0 +1,42 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1934-04-08,engenho-de-dentro-rio,portuguesa-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 5-1; void: a club of the match abandoned the league and the printed table drops it
+1934-04-08,confianca-rio,andarahy-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 0-3; void: a club of the match abandoned the league and the printed table drops it
+1934-04-08,cocota-rio,olaria-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 1-3; void: a club of the match abandoned the league and the printed table drops it
+1934-04-15,mavilis-rio,engenho-de-dentro-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 2-1; void: a club of the match abandoned the league and the printed table drops it
+1934-04-15,river-rio,botafogo-football-club,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 4-4; void: a club of the match abandoned the league and the printed table drops it
+1934-04-15,olaria-rio,confianca-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 6-3; void: a club of the match abandoned the league and the printed table drops it
+1934-04-15,sport-club-brasil-rio,cocota-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 0 x WO; void: a club of the match abandoned the league and the printed table drops it
+1934-04-22,andarahy-rio,sport-club-brasil-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 4-0; void: a club of the match abandoned the league and the printed table drops it
+1934-04-22,portuguesa-rio,river-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 3-3; void: a club of the match abandoned the league and the printed table drops it
+1934-04-22,botafogo-football-club,mavilis-rio,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-04-29,mavilis-rio,olaria-rio,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-04-29,engenho-de-dentro-rio,andarahy-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 2-4; void: a club of the match abandoned the league and the printed table drops it
+1934-04-29,cocota-rio,portuguesa-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 2-1; void: a club of the match abandoned the league and the printed table drops it
+1934-05-06,olaria-rio,engenho-de-dentro-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 4-1; void: a club of the match abandoned the league and the printed table drops it
+1934-05-06,cocota-rio,river-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 5-5; void: a club of the match abandoned the league and the printed table drops it
+1934-05-06,sport-club-brasil-rio,confianca-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 1-2; void: a club of the match abandoned the league and the printed table drops it
+1934-05-13,portuguesa-rio,olaria-rio,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-05-13,cocota-rio,mavilis-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 4-3; void: a club of the match abandoned the league and the printed table drops it
+1934-05-13,andarahy-rio,river-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 4-2; void: a club of the match abandoned the league and the printed table drops it
+1934-05-13,botafogo-football-club,sport-club-brasil-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 6-0; void: a club of the match abandoned the league and the printed table drops it
+1934-05-20,engenho-de-dentro-rio,botafogo-football-club,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 3-0; void: a club of the match abandoned the league and the printed table drops it
+1934-05-20,mavilis-rio,andarahy-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-05-27,olaria-rio,andarahy-rio,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-05-27,cocota-rio,engenho-de-dentro-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 1-1; void: a club of the match abandoned the league and the printed table drops it
+1934-05-27,sport-club-brasil-rio,portuguesa-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed score 3-2; void: a club of the match abandoned the league and the printed table drops it
+1934-06-03,botafogo-football-club,olaria-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-06-03,portuguesa-rio,mavilis-rio,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-06-10,botafogo-football-club,portuguesa-rio,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-06-10,mavilis-rio,river-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed: River did not attend in retaliation after the AMEA refused the registration of a player (Alfredo da Silva); no score printed; River is dropped by the valid-matches table
+1934-06-17,portuguesa-rio,andarahy-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-07-01,andarahy-rio,botafogo-football-club,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-07-22,mavilis-rio,botafogo-football-club,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-07-22,olaria-rio,portuguesa-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-07-29,olaria-rio,mavilis-rio,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; continuation: the page prints the match as interrupted on 29 Jul and concluded on 28 Oct (score 3-0 only)
+1934-08-12,mavilis-rio,portuguesa-rio,7,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-08-12,andarahy-rio,olaria-rio,3,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-08-26,olaria-rio,botafogo-football-club,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-09-09,andarahy-rio,portuguesa-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm; printed: Portuguesa withdrew; the page notes the match awarded as 1-0 (credited side not stated)
+1934-11-11,portuguesa-rio,botafogo-football-club,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1934-12-02,botafogo-football-club,andarahy-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm
+1935-01-13,andarahy-rio,mavilis-rio,5,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1934.htm

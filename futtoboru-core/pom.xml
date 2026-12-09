@@ -10,7 +10,7 @@
     <parent>
         <groupId>com.rndmodgames</groupId>
         <artifactId>futtoboru</artifactId>
-        <version>0.6.0-alpha</version>
+        <version>0.6.2-SNAPSHOT</version>
     </parent>
 
     <build>
@@ -63,6 +63,12 @@
                 <version>${maven.surefire.plugin.version}</version>
                 <configuration>
                     <redirectTestOutputToFile>true</redirectTestOutputToFile>
+                    <!-- FIX-PREFS: tests keep the game preferences in memory, never the machine's file -->
+                    <systemPropertyVariables>
+                        <futtoboru.prefs.memory>true</futtoboru.prefs.memory>
+                        <!-- FIX-NEWCAREER-LOAD: tests never read or write the player's real saves -->
+                        <futtoboru.gamefolder>${project.build.directory}/test-gamefolder</futtoboru.gamefolder>
+                    </systemPropertyVariables>
                 </configuration>
             </plugin>
             <plugin>
@@ -116,28 +122,20 @@
             <version>1.7.4</version>
         </dependency>
         
-        <!-- https://mvnrepository.com/artifact/com.badlogicgames.gdx/gdx-ai -->
+        <!-- U-20a: FreeType fonts for the front-end shell (Inter, Cinzel); the bitmap font is the fallback without natives -->
         <dependency>
             <groupId>com.badlogicgames.gdx</groupId>
-            <artifactId>gdx-ai</artifactId>
-            <version>1.8.2</version>
-        </dependency>
-        
-        <!-- https://mvnrepository.com/artifact/com.badlogicgames.gdx/gdx-box2d -->
-        <dependency>
-            <groupId>com.badlogicgames.gdx</groupId>
-            <artifactId>gdx-box2d</artifactId>
+            <artifactId>gdx-freetype</artifactId>
             <version>${libgdx.version}</version>
         </dependency>
-        
-        <!-- https://mvnrepository.com/artifact/com.badlogicgames.gdx/gdx-box2d-platform -->
+
         <dependency>
             <groupId>com.badlogicgames.gdx</groupId>
-            <artifactId>gdx-box2d-platform</artifactId>
+            <artifactId>gdx-freetype-platform</artifactId>
             <version>${libgdx.version}</version>
             <classifier>natives-desktop</classifier>
         </dependency>
-        
+
         <!-- https://mvnrepository.com/artifact/com.kotcrab.vis/vis-ui -->
         <dependency>
             <groupId>com.kotcrab.vis</groupId>

@@ -1,0 +1,31 @@
+{
+  "id": "1939-40",
+  "name": "1939-40 Season",
+  "description": "Staged pack for the 1939-40 season: the Mexico City Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1939-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex40.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1939-40",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1939-40 Liga Mayor del Distrito Federal",
+      "participants": [
+        "real-club-espana-mexico-city",
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "club-america-mexico-city",
+        "asturias-mexico-city",
+        "marte-mexico-city"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex40.html"
+      ],
+      "notes": "R-858: Six clubs, 23 rounds of 2 matches, 27 Aug 1939-24 Mar 1940 (halted 1 Jan-11 Feb 1940 for the visit of Velez Sarsfield). Espana champions on 22 points. The round-17 America v Asturias match (24 Dec 1939) was annulled (originally 4-3 America, an Asturias player ordered off by a non-football authority before the second half); the replay was never played, so America and Asturias show 14 played (staged without goals). Copa Mexico 1939-40 (Asturias 1-0 Necaxa in the final) not staged. 45 rows (44 scored; 1 annulled match without goals); the table checks the rows for all 6 clubs. Mexico is a northern-hemisphere country: YYYY-YY id, no inverted calendar. The England season file keeps its own editions."
+    }
+  ]
+}

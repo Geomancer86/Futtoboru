@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1952,1,presidente-hayes-asuncion,,,,,,,28,first in the table; no champion label printed; no played column printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,2,sol-de-america-asuncion,,,,,,,24,tied on 24 with Libertad,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,2,libertad-asuncion,,,,,,,24,tied on 24,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,4,nacional-asuncion,,,,,,,23,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,5,olimpia-asuncion,,,,,,,22,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,6,cerro-porteno,,,,,,,21,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,7,sportivo-luqueno,,,,,,,18,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,8,river-plate-asuncion,,,,,,,16,tied on 16 with Atlantida,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,8,atlantida-sport-club-asuncion,,,,,,,16,tied on 16,SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,10,guarani-asuncion,,,,,,,15,"the 15 points are not printed as a count: the page prints ""[inferred]"" and notes that the points of Guarani are not given, 15 being the number missing for a full 20-match programme",SRC:https://www.rsssf.org/tablesp/parahist.html
+1952,11,sportivo-san-lorenzo,,,,,,,13,"printed ""Relegated""; page name ""Sp. San Lorenzo""",SRC:https://www.rsssf.org/tablesp/parahist.html

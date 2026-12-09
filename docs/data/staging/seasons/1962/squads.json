@@ -1,0 +1,973 @@
+[
+  {
+    "club": "curcc",
+    "players": [
+      "luis-maidana-1934",
+      "juan-lezcano-1865-2",
+      "nuber-cano-1935",
+      "roberto-matosas-1940",
+      "edgardo-gonzalez-1936",
+      "omar-caetano-1938",
+      "angel-ruben-cabrera-1939",
+      "pedro-rocha-1942",
+      "jose-sasia-1933",
+      "alberto-spencer-1937",
+      "juan-joya-1934",
+      "moacyr-1865",
+      "carlos-carranza-1928",
+      "tito-1865",
+      "nestor-goncalves-1936",
+      "luis-cubilla-1940",
+      "william-martinez-1928"
+    ],
+    "notes": "R-170: men printed in the XIs of 1962 Copa Libertadores final (substitutes included) (not a full club squad). Calendar-year season 1962. R-173: men of the 1962 World Cup squads of Uruguay who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "santos-futebol-clube",
+    "players": [
+      "gilmar-1930",
+      "lima-1865",
+      "mauro-ramos-1930",
+      "dalmo-1865",
+      "calvet-1865-2",
+      "zito-1932",
+      "dorval-1935",
+      "mengalvio-1865",
+      "pagao-1865",
+      "coutinho-1865",
+      "pepe-1935",
+      "osvaldo-1865",
+      "pele-1940"
+    ],
+    "notes": "R-170: men printed in the XIs of 1962 Copa Libertadores final (substitutes included) (not a full club squad). Calendar-year season 1962. R-170: men printed in the XIs of 1962 Intercontinental Cup (not a full club squad). Calendar-year season 1962. R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "alberto-da-costa-pereira-1929",
+      "domiciano-cavem-1932",
+      "germano-de-figueiredo-1932",
+      "angelo-martins-1930",
+      "jose-neto-academica-1865",
+      "fernando-cruz-1940",
+      "jose-augusto-1937",
+      "joaquim-santana-1865",
+      "eusebio-1942",
+      "mario-coluna-1935",
+      "jose-aguas-1930"
+    ],
+    "notes": "R-170: men printed in the XIs of 1962 Intercontinental Cup (not a full club squad). Calendar-year season 1962."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "jose-araquistain-1937",
+      "marquitos-1933",
+      "jose-santamaria-1929",
+      "vicente-miera-1940",
+      "isidro-real-madrid-1865",
+      "pachin-1938",
+      "justo-tejada-1933",
+      "luis-del-sol-1935",
+      "alfredo-di-stefano-1926",
+      "ferenc-puskas-1927",
+      "paco-gento-1933"
+    ],
+    "notes": "R-172: the XI of the 1962 Copa del Generalisimo final only (2-1 v Sevilla; the page lists the squad without marking starters; 11 names); manager Miguel Munoz; Paco Gento captain. Source: https://en.wikipedia.org/wiki/1962_Copa_del_General%C3%ADsimo_final R-173: men of the 1962 World Cup squads of Spain who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sevilla-fc",
+    "players": [
+      "salvador-mut-1936",
+      "juan-manuel-tartilan-1938",
+      "marcelino-campanal-sevilla-1865",
+      "jose-luque-sevilla-1865",
+      "manuel-ruiz-sosa-1937",
+      "ignacio-achucarro-1936",
+      "enrique-mateos-1934",
+      "jose-manuel-moya-1939",
+      "jose-luis-areta-1933",
+      "jose-carlos-dieguez-1936",
+      "juan-bautista-aguero-1935"
+    ],
+    "notes": "R-172: the XI of the 1962 Copa del Generalisimo final only (1-2 v Real Madrid; the page lists the squad without marking starters; 11 names); manager Antonio Barrios; Salvador Mut captain. Source: https://en.wikipedia.org/wiki/1962_Copa_del_General%C3%ADsimo_final"
+  },
+  {
+    "club": "dynamo-moscow",
+    "players": [
+      "lev-yashin-1929",
+      "igor-chislenko-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "lokomotiv-moscow",
+    "players": [
+      "vladimir-maslachenko-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dinamo-tbilisi",
+    "players": [
+      "sergey-kotrikadze-1936",
+      "givi-chokheli-1937",
+      "mikheil-meskhi-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cska-moscow",
+    "players": [
+      "eduard-dubinski-1935",
+      "albert-shesternyov-1941",
+      "aleksei-mamykin-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "torpedo-moscow",
+    "players": [
+      "leonid-ostrovskiy-1936",
+      "nikolai-manoshin-1938",
+      "valery-voronin-1939",
+      "gennadi-gusarov-1937",
+      "valentin-ivanov-1934",
+      "slava-metreveli-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "spartak-moscow",
+    "players": [
+      "anatoli-maslyonkin-1930",
+      "igor-netto-1930",
+      "galimzyan-khusainov-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dynamo-kyiv",
+    "players": [
+      "yozhef-sabo-1940",
+      "viktor-kanevski-1936",
+      "viktor-serebryanikov-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Soviet Union who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "partizan-belgrade",
+    "players": [
+      "milutin-soskic-1937",
+      "fahrudin-jusufi-1939",
+      "milan-galic-1938",
+      "vladica-kovacevic-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Yugoslavia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "red-star-belgrade",
+    "players": [
+      "vladimir-durkovic-1937",
+      "vladimir-popovic-1935",
+      "dragoslav-sekularac-1937",
+      "vojislav-melic-1940",
+      "nikola-stipic-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Yugoslavia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dinamo-zagreb",
+    "players": [
+      "vlatko-markovic-1937",
+      "drazan-jerkovic-1936",
+      "zeljko-matus-1935",
+      "mirko-stojanovic-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Yugoslavia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "hajduk-split",
+    "players": [
+      "andrija-ankovic-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Yugoslavia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ofk-belgrade",
+    "players": [
+      "josip-skoblar-1941",
+      "srboljub-krivokuca-1928",
+      "vasilije-sijakovic-1929"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Yugoslavia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "nacional-uruguay",
+    "players": [
+      "roberto-sosa-1935",
+      "horacio-troche-1936",
+      "emilio-alvarez-1939",
+      "mario-mendez-1938",
+      "domingo-perez-1936",
+      "ruben-gonzalez-1939",
+      "eliseo-alvarez-1940",
+      "mario-bergara-1937",
+      "guillermo-escalada-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Uruguay who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "rampla-juniors-montevideo",
+    "players": [
+      "pedro-cubilla-1933"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Uruguay who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cerro-montevideo",
+    "players": [
+      "ruben-soria-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Uruguay who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "defensor-montevideo",
+    "players": [
+      "ronald-langon-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Uruguay who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "danubio-montevideo",
+    "players": [
+      "hector-silva-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Uruguay who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "independiente-medellin",
+    "players": [
+      "efrain-sanchez-1926",
+      "hector-echeverry-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "deportivo-pereira",
+    "players": [
+      "achito-vivas-1934",
+      "eusebio-escobar-1936",
+      "antonio-rada-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "santa-fe",
+    "players": [
+      "francisco-zuluaga-1929",
+      "carlos-aponte-1939",
+      "jaime-silva-1935",
+      "hernando-tovar-1938",
+      "hector-gonzalez-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "america-de-cali",
+    "players": [
+      "jaime-gonzalez-1938",
+      "rolando-serrano-1938",
+      "luis-paz-1942",
+      "marcos-coll-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "atletico-nacional",
+    "players": [
+      "ignacio-calle-1931",
+      "jairo-arias-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "once-caldas",
+    "players": [
+      "oscar-lopez-1939",
+      "ignacio-perez-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "deportivo-cali",
+    "players": [
+      "german-aceros-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "millonarios",
+    "players": [
+      "marino-klinger-1936",
+      "delio-gamboa-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Colombia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "1-fc-koeln",
+    "players": [
+      "karl-heinz-schnellinger-1939",
+      "leo-wilden-1936",
+      "hans-schafer-1927",
+      "hans-sturm-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-schalke-04",
+    "players": [
+      "willi-schulz-1938",
+      "willi-koslowski-1937",
+      "hans-nowak-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "uwe-seeler-1936",
+      "jurgen-kurbjuhn-1940",
+      "jurgen-werner-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-bayern-muenchen",
+    "players": [
+      "willi-giesemann-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "kickers-offenbach",
+    "players": [
+      "engelbert-kraus-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "karlsruher-sc",
+    "players": [
+      "gunther-herrmann-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "gunter-sawitzki-1932"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of West Germany who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "colo-colo",
+    "players": [
+      "misael-escuti-1926",
+      "jorge-toro-1939",
+      "mario-ortiz-1936",
+      "mario-moreno-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "universidad-de-chile",
+    "players": [
+      "luis-eyzaguirre-1939",
+      "sergio-navarro-1936",
+      "carlos-contreras-1938",
+      "jaime-ramirez-1931",
+      "leonel-sanchez-1936",
+      "braulio-musso-1930",
+      "carlos-campos-1937",
+      "manuel-astorga-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "santiago-wanderers",
+    "players": [
+      "raul-sanchez-1933"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "everton-vina-del-mar",
+    "players": [
+      "eladio-rojas-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "union-espanola",
+    "players": [
+      "honorino-landa-1942",
+      "manuel-rodriguez-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "universidad-catolica",
+    "players": [
+      "alberto-fouilloux-1940",
+      "sergio-valdes-1933",
+      "armando-tobar-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "santiago-morning",
+    "players": [
+      "adan-godoy-1936",
+      "hugo-lepe-1940",
+      "humberto-cruz-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Chile who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "lorenzo-buffon-1929",
+      "luis-suarez-1935",
+      "gerry-hitchens-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England and Italy and Spain who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "as-roma",
+    "players": [
+      "giacomo-losi-1935",
+      "giampaolo-menichelli-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Italy who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "luigi-radice-1935",
+      "sandro-salvadore-1939",
+      "cesare-maldini-1932",
+      "giovanni-trapattoni-1939",
+      "jose-altafini-1938",
+      "gianni-rivera-1943",
+      "mario-david-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Italy who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "bruno-mora-1937",
+      "omar-sivori-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Italy who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "enrico-albertosi-1939",
+      "enzo-robotti-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Italy who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "ezio-pascutti-1937",
+      "francesco-janich-1937",
+      "paride-tumburus-1939",
+      "giacomo-bulgarelli-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Italy who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "torino-fc",
+    "players": [
+      "giorgio-ferrini-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Italy who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "grasshopper-club-zurich",
+    "players": [
+      "karl-elsener-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Switzerland who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-basel",
+    "players": [
+      "kurt-stettler-1932",
+      "hans-weber-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Switzerland who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "servette-fc",
+    "players": [
+      "peter-rosch-1930",
+      "rolf-wuthrich-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Switzerland who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "young-boys-bern",
+    "players": [
+      "heinz-schneiter-1935",
+      "eugen-meier-1930"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Switzerland who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "lausanne-fcc",
+    "players": [
+      "ely-tacchella-1936",
+      "andre-grobety-1933",
+      "marcel-vonlanthen-1933",
+      "richard-durr-1938",
+      "gilbert-rey-1930",
+      "roger-vonlanthen-1930"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Switzerland who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "palestra-italia-sao-paulo",
+    "players": [
+      "djalma-santos-1929",
+      "zequinha-1934",
+      "vava-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "bangu-athletic-club",
+    "players": [
+      "zozimo-1932"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "botafogo-football-club",
+    "players": [
+      "nilton-santos-1925",
+      "garrincha-1933",
+      "didi-1928",
+      "amarildo-1939",
+      "mario-zagallo-1931"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fluminense-football-club",
+    "players": [
+      "jair-marinho-1936",
+      "altair-1938",
+      "castilho-1927"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sao-paulo-futebol-clube",
+    "players": [
+      "hilderaldo-bellini-1930",
+      "jurandir-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "portuguesa-sao-paulo",
+    "players": [
+      "jair-da-costa-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Brazil who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "slovan-bratislava",
+    "players": [
+      "viliam-schrojf-1931",
+      "jan-popluhar-1935",
+      "pavol-molnar-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Czechoslovakia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "dukla-prague",
+    "players": [
+      "ladislav-novak-1931",
+      "svatopluk-pluskal-1930",
+      "josef-masopust-1931",
+      "jozef-adamec-1942",
+      "josef-jelinek-1941",
+      "jaroslav-borovicka-1931",
+      "pavel-kouba-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Czechoslovakia who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-leon",
+    "players": [
+      "antonio-carbajal-1929"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "atlas-guadalajara",
+    "players": [
+      "jesus-del-muro-1937",
+      "ignacio-jauregui-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cd-guadalajara",
+    "players": [
+      "guillermo-sepulveda-1934",
+      "jose-villegas-1934",
+      "salvador-reyes-1936",
+      "hector-hernandez-1935",
+      "isidoro-diaz-1940",
+      "jaime-gomez-1929",
+      "arturo-chaires-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-america-mexico-city",
+    "players": [
+      "pedro-najera-1929",
+      "antonio-jasso-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "deportivo-toluca",
+    "players": [
+      "alfredo-del-aguila-1935",
+      "pedro-romero-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "necaxa-mexico-city",
+    "players": [
+      "guillermo-ortiz-camargo-1939",
+      "mario-velarde-1940",
+      "alberto-baeza-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "atlante-mexico-city",
+    "players": [
+      "salvador-farfan-1932"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Mexico who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "salvador-sadurni-1941",
+      "jesus-garay-1930",
+      "sigfrid-gracia-1932",
+      "eulogio-martinez-1935",
+      "rodri-1934",
+      "joan-segarra-1927",
+      "marti-verges-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Spain who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "carmelo-cedrun-1930",
+      "luis-maria-echeberria-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Spain who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "athletic-club-de-madrid",
+    "players": [
+      "enrique-collar-1934",
+      "feliciano-rivilla-1936",
+      "joaquin-peiro-1936",
+      "adelardo-rodriguez-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Spain who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "real-zaragoza",
+    "players": [
+      "severino-reija-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Spain who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ferencvarosi-tc",
+    "players": [
+      "sandor-matrai-1932",
+      "florian-albert-1941",
+      "mate-fenyvesi-1933",
+      "gyula-rakosi-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Hungary who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "vasas-sc",
+    "players": [
+      "kalman-meszoly-1941",
+      "laszlo-sarosi-1932",
+      "kalman-ihasz-1941",
+      "janos-farkas-1942",
+      "antal-szentmihalyi-1939"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Hungary who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "ujpest-fc",
+    "players": [
+      "erno-solymosi-1940",
+      "janos-gorocs-1939",
+      "kalman-sovari-1940",
+      "bela-kuharszki-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Hungary who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "mtk-budapest",
+    "players": [
+      "ferenc-sipos-1932",
+      "karoly-sandor-1928",
+      "istvan-nagy-1939",
+      "laszlo-bodor-1933"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Hungary who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "budapest-honved",
+    "players": [
+      "lajos-tichy-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Hungary who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "boca-juniors",
+    "players": [
+      "antonio-roma-1932",
+      "silvio-marzolini-1940",
+      "antonio-rattin-1937",
+      "alberto-gonzalez-1941"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "players": [
+      "jose-ramos-delgado-1935",
+      "alberto-sainz-1937",
+      "martin-pando-1934",
+      "marcelo-pagani-1941",
+      "rogelio-dominguez-1931",
+      "vladislao-cap-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "racing-club-avellaneda",
+    "players": [
+      "federico-sacchi-1936",
+      "raul-belen-1931",
+      "ruben-sosa-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "players": [
+      "raul-paez-1937",
+      "hector-facundo-1937",
+      "jose-sanfilippo-1935",
+      "oscar-rossi-1930",
+      "alberto-mariotti-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "ruben-navarro-1933",
+      "ramon-abeledo-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "rafael-albrecht-1941"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "argentinos-juniors",
+    "players": [
+      "juan-carlos-oleniak-1942"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Argentina who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "cska-sofia",
+    "players": [
+      "georgi-naydenov-1931",
+      "kiril-rakarov-1932",
+      "nikola-kovachev-1934",
+      "ivan-kolev-1930",
+      "dimitar-yakimov-1941",
+      "panteley-dimitrov-1940",
+      "panayot-panayotov-1930"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Bulgaria who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "slavia-sofia",
+    "players": [
+      "dimitar-kostov-1936",
+      "petar-velichkov-1940"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Bulgaria who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "levski-sofia",
+    "players": [
+      "hristo-iliev-1936",
+      "georgi-sokolov-1942",
+      "aleksandar-kostov-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of Bulgaria who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "ron-springett-1935",
+      "peter-swan-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "blackpool",
+    "players": [
+      "jimmy-armfield-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "huddersfield-town",
+    "players": [
+      "ray-wilson-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "bobby-robson-1933",
+      "derek-kevan-1935",
+      "don-howe-1935"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "ron-flowers-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "john-connelly-1938",
+      "jimmy-adamson-1929"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "tottenham-hotspur",
+    "players": [
+      "jimmy-greaves-1940",
+      "maurice-norman-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "fulham",
+    "players": [
+      "johnny-haynes-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "bobby-charlton-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "alan-hodgkinson-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "sunderland",
+    "players": [
+      "stan-anderson-1933"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "west-ham-united",
+    "players": [
+      "bobby-moore-1941"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "blackburn-rovers",
+    "players": [
+      "bryan-douglas-1934"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "roger-hunt-1938"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "middlesbrough",
+    "players": [
+      "alan-peacock-1937"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-eastham-1936"
+    ],
+    "notes": "R-173: men of the 1962 World Cup squads of England who played for this club (22-man squads as printed; not a full club squad). Calendar-year season 1962. Source: https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_squads"
+  }
+]

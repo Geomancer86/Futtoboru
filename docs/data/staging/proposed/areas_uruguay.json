@@ -1,0 +1,42 @@
+[
+  {
+    "id": "montevideo-area",
+    "name": "Montevideo",
+    "country": "uruguay",
+    "weight": 0.3,
+    "places": [
+      "Montevideo",
+      "Peñarol",
+      "Paso Molino",
+      "Punta Carretas",
+      "La Unión",
+      "El Prado",
+      "Reducto"
+    ],
+    "confidence": "estimate",
+    "sources": [
+      "https://fhce.edu.uy/wp-content/uploads/2025/12/Fasciculo4-poblacion.pdf",
+      "estimate: 309,231 people in the city in the 1908 census (Pollero and González Demuro table) against a national 1908 total near 1.04 million, about 29.7% (share quoted in a search summary of a census article; the national total itself was not read), rounded"
+    ],
+    "notes": "The only city: every club of the 1900-06 league is from it. 1889 municipal census: 215,061."
+  },
+  {
+    "id": "uruguay-interior",
+    "name": "Rest of Uruguay",
+    "country": "uruguay",
+    "weight": 0.7,
+    "places": [
+      "Canelones",
+      "Colonia",
+      "Paysandú",
+      "Salto",
+      "Rivera",
+      "Mercedes"
+    ],
+    "confidence": "estimate",
+    "sources": [
+      "estimate: the rest of the 1908 population, 1 minus the Montevideo share"
+    ],
+    "notes": "Rural and small-town interior; no football in the staged pack before 1905 outside Montevideo (a gap)."
+  }
+]

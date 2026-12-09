@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1957,1,olimpia-asuncion,14,,,,,,17,first in the table; no champion label printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,2,cerro-porteno,14,,,,,,16,"printed note: among the second-placed teams Cerro Porteno had the best goal average, but all three were credited with finishing runners-up",SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,2,sol-de-america-asuncion,14,,,,,,16,credited runner-up with Cerro Porteno and Guarani,SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,2,guarani-asuncion,14,,,,,,16,credited runner-up with Cerro Porteno and Sol de America,SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,5,sportivo-luqueno,14,,,,,,14,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,6,libertad-asuncion,14,,,,,,12,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,7,nacional-asuncion,14,,,,,,11,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1957,8,presidente-hayes-asuncion,14,,,,,,10,relegated (printed),SRC:https://www.rsssf.org/tablesp/parahist.html

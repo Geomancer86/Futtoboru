@@ -1,0 +1,61 @@
+{
+  "id": "1895",
+  "name": "1895 Season",
+  "description": "Staged pack for the 1895 Argentine season (calendar-year season): the Argentine Association Football League championship (rules and reference; start state stays 1888-89).",
+  "start": "1895-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesa/arg1895.html",
+    "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1895",
+      "competition": "argentine-primera-division",
+      "name": "1895 Argentine Association Football League",
+      "participants": [
+        "lomas-athletic",
+        "lomas-academy",
+        "flores-athletic",
+        "buenos-aires-english-high-school",
+        "retiro-athletic-club",
+        "quilmes-rovers"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg1895.html",
+        "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+      ],
+      "notes": "Six clubs as printed by RSSSF (Lomas Athletic Club, Lomas Academicals, Flores Athletic Club, English High School, Retiro Athletic Club, Quilmes Rovers) and en Wikipedia (Lomas Academy for RSSSF's Lomas Academicals; staged as lomas-academy). Format not stated; each club shows 10 matches played (en: 30 matches). Points rule not stated; 2 a win and 1 a draw implied by the printed tables, not stated. Dates 10 May (Quilmes Rovers 1-3 English High School) to 30 August (RSSSF and en Wikipedia). No cup edition printed. Season start 1 January is the calendar-year convention (DATA_MODEL MC-03), not a printed date."
+    }
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "05-10",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1895.html",
+          "notes": "First match printed 10 May 1895 (RSSSF and en Wikipedia). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "08-30",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg1895.html",
+          "notes": "Last match printed 30 August 1895 (RSSSF and en Wikipedia: three matches that day, English High School did not show up v Lomas Athletic). The weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg1895.html",
+          "https://en.wikipedia.org/wiki/1895_Argentine_Primera_Divisi%C3%B3n"
+        ],
+        "notes": "No midweek day or no-match day is printed."
+      },
+      "notes": "Calendar-year season: label 1895, every month in the start year (inverted)."
+    }
+  ]
+}

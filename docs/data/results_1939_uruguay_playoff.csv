@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1940-04-28,nacional-uruguay,curcc,3,2,43000,"SRC:https://www.rsssf.org/tablesu/uru39.html;championship playoff, Estadio Centenario, after extra time; goals Nacional Arispe 39, Volpi 98, Garcia 103, Penarol Camaiti 85, 110; printed: Nacional champions of Uruguay 1939"
+,progreso-montevideo,bella-vista-montevideo,2,1,,SRC:https://www.rsssf.org/tablesu/uru39.html;promotion/relegation first leg; no date printed
+,bella-vista-montevideo,progreso-montevideo,2,0,,SRC:https://www.rsssf.org/tablesu/uru39.html;promotion/relegation second leg; no date printed
+,bella-vista-montevideo,progreso-montevideo,3,0,,"SRC:https://www.rsssf.org/tablesu/uru39.html;promotion/relegation playoff; printed outcome: Bella Vista remained in the first division, Progreso remained in Intermedia; no date printed"

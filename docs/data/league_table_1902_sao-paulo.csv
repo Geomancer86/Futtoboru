@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1902,1,sao-paulo-athletic-club,8,5,2,1,21,5,12,champions (won the play-off 2-1 v Paulistano),SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902
+1902,2,clube-athletico-paulistano,8,5,2,1,14,8,12,lost the play-off,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902
+1902,3,mackenzie-college-sao-paulo,8,3,3,2,13,15,9,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902
+1902,4,germania-sao-paulo,8,1,2,5,5,15,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902
+1902,5,internacional-sao-paulo,8,0,3,5,4,14,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1902

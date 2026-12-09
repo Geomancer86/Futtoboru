@@ -1,0 +1,23 @@
+{
+  "_comment": "R-799c: positions for Tom=Tommy short-name matches (D61 PM) with no staged position row.",
+  "rows": [
+    {
+      "person": "tom-reid-liverpool-1865",
+      "nameAsPrinted": "Tommy Reid",
+      "club": "liverpool",
+      "season": "1925-26",
+      "position": "forward",
+      "printedAs": "FW",
+      "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    },
+    {
+      "person": "tommy-cooper-burslem-port-vale-1865",
+      "nameAsPrinted": "Tom Cooper",
+      "club": "burslem-port-vale",
+      "season": "1925-26",
+      "position": "full-back",
+      "printedAs": "FB",
+      "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    }
+  ]
+}

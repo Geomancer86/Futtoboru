@@ -1,0 +1,32 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1909-05-13,athletica-das-palmeiras-sao-paulo,sao-paulo-athletic-club,4,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-05-20,internacional-sao-paulo,sao-paulo-athletic-club,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-05-30,internacional-sao-paulo,sport-club-americano-sao-paulo,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-06-06,athletica-das-palmeiras-sao-paulo,sport-club-americano-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-06-10,germania-sao-paulo,sao-paulo-athletic-club,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-06-20,internacional-sao-paulo,germania-sao-paulo,3,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-06-24,sport-club-americano-sao-paulo,sao-paulo-athletic-club,0,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-06-27,athletica-das-palmeiras-sao-paulo,germania-sao-paulo,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-06-29,sao-paulo-athletic-club,athletica-das-palmeiras-sao-paulo,0,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-07-04,clube-athletico-paulistano,germania-sao-paulo,4,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-07-11,sport-club-americano-sao-paulo,athletica-das-palmeiras-sao-paulo,0,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-07-14,sao-paulo-athletic-club,germania-sao-paulo,4,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-07-18,germania-sao-paulo,sport-club-americano-sao-paulo,4,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-07-25,internacional-sao-paulo,athletica-das-palmeiras-sao-paulo,3,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-08-01,sport-club-americano-sao-paulo,clube-athletico-paulistano,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-08-08,clube-athletico-paulistano,athletica-das-palmeiras-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-08-22,germania-sao-paulo,clube-athletico-paulistano,0,6,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-09-12,athletica-das-palmeiras-sao-paulo,clube-athletico-paulistano,1,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-09-19,sport-club-americano-sao-paulo,germania-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-09-26,athletica-das-palmeiras-sao-paulo,internacional-sao-paulo,4,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-10-03,clube-athletico-paulistano,internacional-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-10-10,germania-sao-paulo,athletica-das-palmeiras-sao-paulo,,,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909;awarded to athletica-das-palmeiras-sao-paulo; walkover; page: Atletica ganha 2 pontos
+1909-10-17,germania-sao-paulo,internacional-sao-paulo,,,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909;awarded to internacional-sao-paulo; walkover; page: Internacional ganha 2 pontos
+1909-10-23,clube-athletico-paulistano,sao-paulo-athletic-club,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-10-31,internacional-sao-paulo,clube-athletico-paulistano,2,5,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-11-01,sao-paulo-athletic-club,sport-club-americano-sao-paulo,2,3,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-11-07,clube-athletico-paulistano,sport-club-americano-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-11-13,sao-paulo-athletic-club,clube-athletico-paulistano,2,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-11-15,sao-paulo-athletic-club,internacional-sao-paulo,0,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-11-21,sport-club-americano-sao-paulo,internacional-sao-paulo,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909-12-05,athletica-das-palmeiras-sao-paulo,clube-athletico-paulistano,2,1,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909;title play-off after the league ended level on points; title playoff, counted in the printed table"

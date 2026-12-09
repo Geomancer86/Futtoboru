@@ -1,0 +1,39 @@
+{
+  "id": "1959-60",
+  "name": "1959-60 Season",
+  "description": "Staged pack for the 1959-60 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1959-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex60.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1959-60",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1959-60 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "club-america-mexico-city",
+        "atlas-guadalajara",
+        "club-leon",
+        "deportivo-toluca",
+        "deportivo-irapuato",
+        "tampico-mexico",
+        "cd-oro-guadalajara",
+        "necaxa-mexico-city",
+        "club-atletico-zacatepec",
+        "atlante-mexico-city",
+        "celaya-fc",
+        "atletico-morelia",
+        "zamora-fc-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex60.html"
+      ],
+      "notes": "R-886: Liga Mayor 1959-60: 14 clubs, 26 rounds, 182 matches staged (round 1 Toluca v Atlas an award without goals); table equals the rows. Guadalajara champions (printed). Zamora relegated; Monterrey promoted (printed). The Mexico City clubs moved to the Ciudad Universitaria stadium after the Ciudad de los Deportes closed (printed notes)."
+    }
+  ]
+}

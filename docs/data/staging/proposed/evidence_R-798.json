@@ -1,0 +1,3696 @@
+[
+  {
+    "person": "billy-austin-1900",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 36,
+    "leagueGoals": 12,
+    "cupApps": 7,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "charlie-pringle-1894",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 36,
+    "leagueGoals": 0,
+    "cupApps": 7,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "frank-roberts-1893",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 38,
+    "leagueGoals": 21,
+    "cupApps": 7,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "george-hicks-1902",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 35,
+    "leagueGoals": 5,
+    "cupApps": 7,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "james-mitchell-ardwick-1865",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 17,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jim-goodchild-1865",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 24,
+    "leagueGoals": 0,
+    "cupApps": 7,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "jimmy-mcmullan-1895",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 10,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": true,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "philip-mccloy-1896",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 37,
+    "leagueGoals": 0,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "sam-cookson-1896",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 35,
+    "leagueGoals": 0,
+    "cupApps": 6,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "sam-cowan-1901",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 39,
+    "leagueGoals": 2,
+    "cupApps": 6,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "tommy-browell-1865",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 32,
+    "leagueGoals": 21,
+    "cupApps": 5,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "tommy-johnson-1901",
+    "season": "1925-26",
+    "club": "ardwick",
+    "leagueApps": 38,
+    "leagueGoals": 15,
+    "cupApps": 7,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-finalist",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "ardwick"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Manchester_City_F.C._season (squad statistics table)",
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "billy-butler-1900",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "bob-haworth-1897",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "david-jack-1898",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "dick-pym-1893",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "harry-greenhalgh-1900",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "harry-nuttall-1897",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "jack-smith-1895",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "jimmy-seddon-1895",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "joe-smith-1889-2",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": true,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "alan-noble-1900",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 31,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bert-young-1899",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 22,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-finlayson-1899",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 21,
+    "leagueGoals": 5,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "evan-evans-1903",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 7,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "frank-watson-1898",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 7,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-rae-1896",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 37,
+    "leagueGoals": 4,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-stanford-1899",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-allen-1903",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 11,
+    "leagueGoals": 7,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-beacham-1902",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 4,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-lane-1898",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 38,
+    "leagueGoals": 8,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-price-1900",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 12,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "james-donnelly-1899",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 39,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "james-mcclennon-1900",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 24,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-walton-1904",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 36,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-thomson-1896",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 40,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "arden-maddison-1900",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 30,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-briscoe-1896",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 26,
+    "leagueGoals": 4,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-tempest-1893",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 16,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ernest-collinge-1895",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 13,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harold-salt-burslem-port-vale-1865",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 5,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-lowe-1900",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 42,
+    "leagueGoals": 5,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-oakes-1902",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 41,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-pointon-1905",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sidney-blunt-1902",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 25,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-fern-1886",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 38,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-page-1888",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 36,
+    "leagueGoals": 9,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "wilf-kirkham-1901",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 40,
+    "leagueGoals": 35,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alfie-hagan-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-hardy-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 37,
+    "leagueGoals": 1,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "denis-lawson-1897",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 20,
+    "leagueGoals": 1,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ebor-reed-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 6,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "elvet-collins-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 6,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-keenor-1894",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 25,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-mclachlan-1902",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 19,
+    "leagueGoals": 2,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-beadles-1897",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 6,
+    "leagueGoals": 4,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-mccracken-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 0,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-wake-1901",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 15,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "herbie-evans-1894",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 3,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "hughie-ferguson-1898",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 26,
+    "leagueGoals": 19,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-page-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 3,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-blair-1888",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 16,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-gill-1894",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 11,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-nelson-1901",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 34,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-cassidy-1894",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 24,
+    "leagueGoals": 6,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-hills-1897",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 9,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-nicholson-1898",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 18,
+    "leagueGoals": 6,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-jennings-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "len-davies-1899",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 37,
+    "leagueGoals": 8,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "potter-smith-1865",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 8,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sam-smith-1904",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 2,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-farquharson-1899",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 33,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-sloan-1900",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 28,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-watson-1902",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 30,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "willie-davies-1900",
+    "season": "1925-26",
+    "club": "cardiff-city",
+    "leagueApps": 36,
+    "leagueGoals": 9,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Cardiff_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "albert-smith-1900",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 1,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alex-jackson-1905",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 39,
+    "leagueGoals": 16,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-mercer-1892",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 13,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-smith-1865-2",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 28,
+    "leagueGoals": 6,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-watson-1865-2",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 40,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bon-spence-1899",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "charlie-wilson-1895",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 4,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "clem-stephenson-1865",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 36,
+    "leagueGoals": 4,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "david-steele-1894",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 18,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-brown-1903",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 41,
+    "leagueGoals": 35,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-cook-1895",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 29,
+    "leagueGoals": 14,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-hobson-1865",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-shaw-1899",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-cawthorne-1905",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 24,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-dennis-1903",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-raw-1903",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joey-williams-1902",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 23,
+    "leagueGoals": 6,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ned-barkas-1901",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 13,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "roy-goodall-1902",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 29,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sam-wadsworth-1896",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 38,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sid-binks-1899",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 2,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ted-taylor-1887",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 29,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-wilson-1896",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 41,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "william-devlin-1899",
+    "season": "1925-26",
+    "club": "huddersfield-town",
+    "leagueApps": 4,
+    "leagueGoals": 4,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "champion",
+        "year": 1926,
+        "competition": "Football League",
+        "club": "huddersfield-town"
+      }
+    ],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Huddersfield_Town_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "archie-rawlings-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 12,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "arthur-riley-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 3,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-cockburn-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 37,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "cyril-oxley-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 31,
+    "leagueGoals": 6,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "danny-shone-1899",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 3,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "david-pratt-1896",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 15,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "dick-forshaw-1895",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 32,
+    "leagueGoals": 27,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "donald-mckinlay-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 41,
+    "leagueGoals": 2,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ephraim-longworth-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-baron-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 10,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-hopkin-1895",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 33,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "gordon-hodgson-1904",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 12,
+    "leagueGoals": 4,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-chambers-1896",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 42,
+    "leagueGoals": 17,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-walsh-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 12,
+    "leagueGoals": 3,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-bromilow-1894",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 29,
+    "leagueGoals": 1,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-scott-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 4,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tommy-lucas-1895",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 39,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "walter-wadsworth-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ambrose-harris-1902",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 22,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-bottrill-1903",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 38,
+    "leagueGoals": 16,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "edgar-chadwick-1891",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 13,
+    "leagueGoals": 8,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "edwin-earle-1905",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 37,
+    "leagueGoals": 7,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ernie-braidwood-1895",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 17,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "frank-bailey-1907",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-broadhurst-1888",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 37,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-laycock-1897",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 11,
+    "leagueGoals": 5,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-mace-1895",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-smith-1901",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-wilson-1892",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 42,
+    "leagueGoals": 5,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-abbott-1895",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 41,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-clayton-1904",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "herbert-butterworth-1902",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-newnes-1895",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 36,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "james-pearson-1905",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 8,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-broadhead-1894",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 6,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-cowen-1902",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 3,
+    "leagueGoals": 4,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-hampson-1906",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 20,
+    "leagueGoals": 13,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-eddleston-1896",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 31,
+    "leagueGoals": 20,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sid-hoad-1890",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 28,
+    "leagueGoals": 4,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "walter-chadwick-1903",
+    "season": "1925-26",
+    "club": "nelson",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Nelson_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "adam-plunkett-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 15,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alf-rowe-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 4,
+    "leagueGoals": 1,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "andy-kerr-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 2,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-field-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 4,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-pierce-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 35,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-pigg-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 19,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-whitehead-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 24,
+    "leagueGoals": 5,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-young-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 7,
+    "leagueGoals": 2,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-barr-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 2,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "charlie-brown-1898",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 27,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "charlie-campbell-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 4,
+    "leagueGoals": 1,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "dick-burgess-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 32,
+    "leagueGoals": 8,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ernie-symes-1892",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 18,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ewart-ford-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 18,
+    "leagueGoals": 1,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-harris-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 14,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-hebden-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 36,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-hirst-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 26,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "hugh-richmond-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 10,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-middleton-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 26,
+    "leagueGoals": 5,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-birch-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 15,
+    "leagueGoals": 3,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-edwards-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 3,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-spottiswood-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 22,
+    "leagueGoals": 2,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-thompson-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 13,
+    "leagueGoals": null,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "reg-john-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 26,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sid-smith-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 2,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "steve-munden-queens-park-rangers-1865",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 1,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tommy-cable-1900",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 13,
+    "leagueGoals": 2,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "albert-pearson-1892",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 7,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "albert-whitehurst-1898",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 29,
+    "leagueGoals": 18,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alex-christie-1896",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 42,
+    "leagueGoals": 4,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-bertram-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 31,
+    "leagueGoals": 11,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-fergusson-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 21,
+    "leagueGoals": 19,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-smith-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 10,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-tompkinson-1895",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 16,
+    "leagueGoals": 8,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bobby-hughes-1892",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 36,
+    "leagueGoals": 16,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bobby-willis-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "cecil-halkyard-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ernie-braidwood-1895",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 10,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-mason-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 21,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-bishop-1901",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 0,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-anstiss-1899",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 30,
+    "leagueGoals": 16,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-moody-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 38,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "henry-martin-1891",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 28,
+    "leagueGoals": 4,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-cawthra-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-campbell-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-quinn-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 0,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-robson-1899",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-hillhouse-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 31,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "levy-thorpe-1889",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "willie-brown-rochdale-1865",
+    "season": "1925-26",
+    "club": "rochdale",
+    "leagueApps": 42,
+    "leagueGoals": 0,
+    "cupApps": 3,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Rochdale_A.F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "aubrey-scriven-1904",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 15,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-hunter-1900",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 18,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "dan-tremelling-small-heath-1897",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 41,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "dickie-dale-1896",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 24,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "frank-womack-1865",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 39,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-briggs-1903",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 34,
+    "leagueGoals": 13,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-liddell-1895",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 39,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jack-jones-1891",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 40,
+    "leagueGoals": 1,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-cringan-1904",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 27,
+    "leagueGoals": 1,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "johnny-crosbie-1896",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 40,
+    "leagueGoals": 8,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "percy-barton-1893",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 21,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "arthur-bradford-1902",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 22,
+    "leagueGoals": 1,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "arthur-dominy-1893",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 27,
+    "leagueGoals": 6,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bert-shelley-1899",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 21,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bill-rawlings-1896",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 35,
+    "leagueGoals": 20,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "frank-matthews-1902",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 16,
+    "leagueGoals": 5,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "george-harkus-1898",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 28,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "jimmy-carr-1893",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 34,
+    "leagueGoals": 4,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "michael-keeping-1902",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 31,
+    "leagueGoals": 2,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "stan-woodhouse-1899",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 37,
+    "leagueGoals": 2,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "ted-hough-1899",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 13,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tommy-allen-1897",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 24,
+    "leagueGoals": 0,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "alec-milne-1889",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 25,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "arthur-watkin-1895",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "billy-spencer-stoke-1865",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 16,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bob-dixon-1904",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 34,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "bobby-archibald-stoke-1865",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 42,
+    "leagueGoals": 10,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "charlie-wilson-1895",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 11,
+    "leagueGoals": 3,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "dick-johnson-stoke-1865",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 31,
+    "leagueGoals": 9,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "harry-sellars-1902",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 13,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joe-clennell-1889",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 24,
+    "leagueGoals": 8,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "joey-williams-stoke-1865",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 11,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "len-armitage-1899",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 14,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "peter-jackson-1905",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 10,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "sam-johnson-stoke-1865",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 30,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "walter-bussey-1904",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 4,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  }
+]

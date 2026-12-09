@@ -1,0 +1,242 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-swindin-1914",
+      "laurie-scott-1917",
+      "walley-barnes-1920",
+      "alex-forbes-1925",
+      "leslie-compton-1912",
+      "joe-mercer-1914",
+      "freddie-cox-1920",
+      "jimmy-logie-1919",
+      "peter-goring-1927",
+      "reg-lewis-1920",
+      "denis-compton-1918"
+    ],
+    "ground": "highbury",
+    "notes": "R-136: Arsenal (staged under the club id royal-arsenal, as earlier seasons do). The XI of the 1950 FA Cup final only (marked); winners 2-0; manager Tom Whittaker; Joe Mercer captain; 6th in the First Division (49 points). The page's headings are swapped (this XI sat under the Liverpool heading)."
+  },
+  {
+    "club": "liverpool",
+    "players": [
+      "cyril-sidlow-1915",
+      "ray-lambert-1922",
+      "eddie-spicer-1922",
+      "phil-taylor-1917",
+      "laurie-hughes-1924",
+      "bill-jones-1921",
+      "jimmy-payne-1926",
+      "kevin-baron-1926",
+      "albert-stubbins-1919",
+      "willie-fagan-1917",
+      "billy-liddell-1922"
+    ],
+    "ground": "anfield",
+    "notes": "R-136: The XI of the 1950 FA Cup final only (marked); runners-up; manager George Kay; Phil Taylor captain; 8th in the First Division (48 points). Bob Paisley was left out."
+  },
+  {
+    "club": "internazionale-milano",
+    "players": [
+      "amedeo-amadei-1921",
+      "aldo-campatelli-1919",
+      "osvaldo-fattori-1922",
+      "attilio-giovannini-1924",
+      "benito-lorenzi-1925"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "carlo-annovazzi-1925",
+      "omero-tognon-1924"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "us-triestina",
+    "players": [
+      "ivano-blason-1923"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "giampiero-boniperti-1928",
+      "giacomo-mari-1924",
+      "ermes-muccinelli-1927",
+      "carlo-parola-1921"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "torino-fc",
+    "players": [
+      "riccardo-carapellese-1922",
+      "giuseppe-moro-1921"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "lazio",
+    "players": [
+      "zeffiro-furiassi-1923",
+      "leandro-remondini-1917",
+      "lucidio-sentimenti-1920"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "acf-fiorentina",
+    "players": [
+      "augusto-magli-1923",
+      "egisto-pandolfini-1926"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "bologna-fc-1909",
+    "players": [
+      "gino-cappello-1920"
+    ],
+    "notes": "R-140: the Italy 1950 World Cup squad men printed with this club on the en.wikipedia 1950 FIFA World Cup squads page (club as at the finals, June 1950). Not the whole squad (Atalanta's Caprile and Casari are not listed here: Atalanta has no staged club record)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bobby-brown-1923",
+      "george-young-1922",
+      "jock-shaw-1912",
+      "ian-mccoll-1927",
+      "willie-woodburn-1919",
+      "sammy-cox-1924",
+      "eddie-rutherford-1921",
+      "willie-findlay-1865",
+      "willie-thornton-1920",
+      "jimmy-duncanson-1919",
+      "willie-rae-1924"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1950 (Rangers 3-0 East Fife, winners) (manager Bill Struth). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "east-fife",
+    "players": [
+      "gordon-easson-1865",
+      "willie-laird-1865-2",
+      "sammy-stewart-1920",
+      "jimmy-philp-1865",
+      "willie-finlay-1926",
+      "george-aitken-1925",
+      "bobby-black-1927",
+      "charlie-fleming-1927",
+      "henry-morris-1919",
+      "allan-brown-1926",
+      "davie-duncan-1921",
+      "john-mcgarrity-1925"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1950 (runners-up) (manager Scot Symon) / Scottish League Cup final 1949 (October; East Fife 3-0 Dunfermline Athletic, winners) (manager Scot Symon; captain Willie Laird). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "dunfermline-athletic",
+    "players": [
+      "george-johnstone-1914",
+      "bobby-kirk-1927",
+      "adam-mclean-1865",
+      "jackie-mccall-1865",
+      "jimmy-clarkson-1865",
+      "andy-whyte-1865",
+      "gerry-mays-1921",
+      "jim-cannon-1927",
+      "george-henderson-1865-3",
+      "tom-mcgairy-1927",
+      "stirton-smith-1926"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1949 (October; runners-up) (manager Webber Lees; captain Jimmy Clarkson). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "otto-schmid-1922",
+      "erich-retter-1925",
+      "richard-steimle-1923",
+      "ernst-otterbach-1920",
+      "josef-ledl-1918",
+      "karl-barufka-1921",
+      "erwin-lapple-1925",
+      "robert-schlienz-1924",
+      "walter-buhler-1926",
+      "otto-baitinger-1926",
+      "rolf-blessing-1929"
+    ],
+    "notes": "R-143: XI of the German championship final of 1950-06-25 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1949/50). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "kickers-offenbach",
+    "players": [
+      "josef-schepper-1927",
+      "ferdinand-emberger-1922",
+      "willi-magel-1925",
+      "kurt-schreiner-1924",
+      "anton-picard-1922",
+      "willi-keim-1927",
+      "gerhard-kaufhold-1928",
+      "albert-wirsching-1920",
+      "horst-buhtz-1923",
+      "wilhelm-weber-1925",
+      "heinz-baas-1922"
+    ],
+    "notes": "R-143: XI of the German championship final of 1950-06-25 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1949/50). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-147: top scorer of 1949-50 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1949%E2%80%9350_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "deportivo-la-coruna",
+    "players": [
+      "juan-acuna-1923"
+    ],
+    "ground": "estadio-riazor-1944",
+    "notes": "R-147: Zamora Trophy of 1949-50 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1949%E2%80%9350_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "stade-de-reims",
+    "players": [
+      "paul-sinibaldi-1921",
+      "andre-jacowski-1865",
+      "robert-jonquet-1925",
+      "roger-marche-1924",
+      "armand-penverne-1926",
+      "pierre-bini-1923",
+      "pierre-flamion-1924",
+      "andre-petitfils-1920",
+      "albert-batteux-1919",
+      "abraham-appel-1865",
+      "francis-meano-1931"
+    ],
+    "notes": "R-146: the XI of the 1950 Coupe de France final only (1950 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1949-1950 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "racing-club-de-france",
+    "players": [
+      "rene-vignal-1926",
+      "andre-grillon-1921",
+      "roger-lamy-1926",
+      "marcel-salva-1922",
+      "roger-gabet-1923",
+      "frederic-nikitis-1865",
+      "henri-tessier-1918",
+      "albert-gudmundsson-1865",
+      "jean-courteaux-1926",
+      "roger-quenolle-1925",
+      "ernest-vaast-1922"
+    ],
+    "notes": "R-146: the XI of the 1950 Coupe de France final only (1950 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1949-1950 ; see the final event for scorers and the coach."
+  }
+]

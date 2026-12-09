@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1912,1,sport-club-americano-sao-paulo,11,7,4,0,25,9,18,champions,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912,2,clube-athletico-paulistano,10,7,1,2,28,15,15,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912,3,germania-sao-paulo,12,5,3,4,27,20,13,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912,4,mackenzie-college-sao-paulo,10,5,2,3,35,19,12,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912,5,internacional-sao-paulo,10,2,3,5,11,21,7,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912,6,sao-paulo-athletic-club,11,3,1,7,16,28,7,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912
+1912,7,club-athletico-ypiranga-sao-paulo,12,1,2,9,20,50,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1912

@@ -1,0 +1,37 @@
+{
+  "id": "1953-54",
+  "name": "1953-54 Season",
+  "description": "Staged pack for the 1953-54 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1953-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex54.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1953-54",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1953-54 Liga Mayor",
+      "participants": [
+        "marte-mexico-city",
+        "cd-oro-guadalajara",
+        "puebla-fc",
+        "tampico-mexico",
+        "deportivo-toluca",
+        "cd-guadalajara",
+        "necaxa-mexico-city",
+        "club-leon",
+        "club-america-mexico-city",
+        "club-atletico-zacatepec",
+        "atlante-mexico-city",
+        "atlas-guadalajara"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex54.html"
+      ],
+      "notes": "R-880: Liga Mayor 1953-54: 12 clubs, 22 rounds, 132 matches staged; table equals the rows. Marte champions (printed, 26 points, one ahead of Oro and Puebla on 25); Atlas relegated; Irapuato promoted (printed). Round 9 Atlas v Marte postponed by storm and played the next day; round 12 Marte v Tampico suspended at 56 minutes (1-3) and continued next day, staged with the printed final 3-4. The page prints a notice that the tournament was suspended from 12 Dec to 12 Jan 1954 for the visit of Independiente Santa Fe and Gremio (before round 19). Second division not staged."
+    }
+  ]
+}

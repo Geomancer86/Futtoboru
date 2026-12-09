@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1918,1,racing-club-avellaneda,19,17,2,0,49,9,36,champions,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,2,river-plate-buenos-aires,19,9,7,3,30,17,25,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,3,boca-juniors,19,9,6,4,39,21,24,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,4,club-atletico-san-isidro,19,10,4,5,35,23,24,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,5,sportivo-barracas,19,9,3,7,22,21,21,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,6,gimnasia-y-esgrima-la-plata,19,7,6,6,21,22,20,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,7,estudiantes-la-plata,19,7,6,6,19,25,20,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,8,club-atletico-huracan,19,5,9,5,25,19,19,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,9,club-atletico-independiente,19,8,2,9,30,28,18,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,10,estudiantil-porteno,19,6,6,7,23,22,18,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,11,porteno-athletic-club,19,7,4,8,21,29,18,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,12,platense,19,7,4,8,14,22,18,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,13,san-lorenzo-de-almagro,19,6,5,8,20,23,17,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,14,club-atletico-tigre,19,7,3,9,27,32,17,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,15,estudiantes-buenos-aires,19,5,7,7,26,31,17,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,16,club-atletico-defensores-de-belgrano,19,6,5,8,24,32,17,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,17,club-atletico-atlanta,19,5,6,8,25,34,16,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,18,hispano-argentino,19,5,5,9,20,27,15,,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,19,ferro-carril-oeste,19,2,9,8,9,23,13,relegated,SRC:https://www.rsssf.org/tablesa/arg18.html
+1918,20,argentino-de-quilmes,19,1,5,13,9,28,7,relegated; withdrew (last match awarded to Defensores de Belgrano),SRC:https://www.rsssf.org/tablesa/arg18.html

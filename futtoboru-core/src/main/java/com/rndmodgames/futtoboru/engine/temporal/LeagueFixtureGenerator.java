@@ -33,7 +33,22 @@ public class LeagueFixtureGenerator {
         this.gameInstance = gameInstance;
         this.currentGame = gameInstance.getCurrentGame();
     }
+
+    /** SCO-1890: a generator on one game, without the application (engine code that is handed its game). */
+    public LeagueFixtureGenerator(SaveGame game) {
+        this.gameInstance = null;
+        this.currentGame = game;
+    }
     
+    /** CONT-08: the continental round windows to read (null = the loaded game data's). */
+    private com.rndmodgames.futtoboru.system.data.ContinentalCompetitions continentalData;
+
+    /** CONT-08: reads the continental round windows from {@code data} instead of the loaded game data (tests, tools). */
+    public LeagueFixtureGenerator withContinental(com.rndmodgames.futtoboru.system.data.ContinentalCompetitions data) {
+        this.continentalData = data;
+        return this;
+    }
+
     /**
      * Match ids come from the game's allocator (P2-4), read fresh in case the game was replaced
      */
@@ -191,17 +206,27 @@ public class LeagueFixtureGenerator {
         Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "Generating fixtures for league: " + league.getName() + " with " + numClubs + " clubs");
         
         List<Match> allMatches = new ArrayList<>();
-        
+
+        // RS-01: a division in regional sections (data edition `sections`): a round robin per section, the
+        // sections' rounds on the same match days
+        List<List<Match>> sectionDays = sectionMatchDays(league, clubs, seasonStartDate);
+        if (sectionDays != null) {
+            for (List<Match> day : sectionDays) {
+                allMatches.addAll(day);
+            }
+        } else {
+
         // Generate first half fixtures with proper home/away rotation
         List<Match> firstHalfFixtures = generateRoundRobinFixtures(clubs);
-        
+
         // Generate second half fixtures by reversing home/away for each match
         // This ensures each club plays every other club once at home and once away
         List<Match> secondHalfFixtures = generateReturnFixtures(firstHalfFixtures);
-        
+
         // Combine and schedule matches
         allMatches.addAll(firstHalfFixtures);
         allMatches.addAll(secondHalfFixtures);
+        }
         
         Log.info(Log.ENGINE_SCHEDULING, "TOTAL MATCHES GENERATED: " + allMatches.size());
         if (!allMatches.isEmpty()) {
@@ -209,8 +234,22 @@ public class LeagueFixtureGenerator {
             Log.info(Log.ENGINE_SCHEDULING, "Last Match: " + allMatches.get(allMatches.size() - 1).getId());
         }
         
+        // ALL-01a: every league match carries its league's competition, so two leagues' tables never mix
+        Long competitionId = com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(game(), league);
+        for (Match match : allMatches) {
+            match.setCompetitionId(competitionId);
+        }
+
         // Schedule matches across season dates (pass actual number of clubs for correct matchday calculation)
-        scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate);
+        // SCO-1890: on the league's own country calendar (Scotland: August to May); null = England's
+        if (sectionDays != null) {
+            scheduleSectionDays(sectionDays, seasonStartDate, league.calendarKey()); // ARG67-04: a regional body's own
+        } else {
+            scheduleMatchesAcrossSeason(allMatches, numClubs, seasonStartDate, seasonEndDate, league.calendarKey());
+        }
+        // E-06: a club's first home match in the season its ground opened is an occasion (fireworks after play)
+        Occasions.stampGroundOpenings(allMatches, id -> game().getClubById(id),
+                SeasonCalendar.forDate(seasonStartDate.toLocalDate(), league.calendarKey()).getStartYear());
         
         // Add matches to clubs' scheduledMatches lists
         Log.info(Log.ENGINE_SCHEDULING, "Adding " + allMatches.size() + " matches to clubs' scheduledMatches lists...");
@@ -251,6 +290,11 @@ public class LeagueFixtureGenerator {
             matchesAddedToClubs += 2;
         }
         
+        // CONT-08: an entrant's midweek league game leaves its continental cup's reserved weeks (none in 1888)
+        ContinentalCalendar.Reservations reserved = continentalData != null
+                ? ContinentalCalendar.reservations(game(), continentalData) : ContinentalCalendar.reservations(game());
+        ContinentalCalendar.avoid(game(), allMatches, reserved, league.getCountryDataId());
+
         Log.info(Log.ENGINE_SCHEDULING, "========================================");
         Log.info(Log.ENGINE_SCHEDULING, "MATCHES ADDED TO CLUBS:");
         Log.info(Log.ENGINE_SCHEDULING, "Matches added: " + matchesAddedToClubs + " references (2 per match)");
@@ -294,6 +338,74 @@ public class LeagueFixtureGenerator {
      * @param clubs List of clubs
      * @return List of matches (first half of season)
      */
+    /**
+     * RS-01: the match days of a division in sections, or null when the season is one table. The season's edition
+     * takes the sections of its data edition ({@code LeagueSections}) unless it already holds them; each section plays
+     * its own home-and-away round robin, and round k of every section falls on match day k.
+     */
+    private List<List<Match>> sectionMatchDays(League league, List<Club> clubs, LocalDateTime seasonStart) {
+        com.rndmodgames.futtoboru.data.CompetitionEdition edition =
+                com.rndmodgames.futtoboru.engine.season.LeagueSections.editionFor(league, seasonStart);
+        if (edition == null) {
+            return null;
+        }
+        if (edition.getSections().size() < 2) {
+            com.rndmodgames.futtoboru.engine.season.LeagueSections.Plan plan;
+            try {
+                plan = com.rndmodgames.futtoboru.engine.season.LeagueSections.forSeason(
+                        com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(), league, seasonStart.toLocalDate());
+            } catch (RuntimeException e) {
+                Log.warn(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "no data sections for " + league.getName() + ": " + e);
+                return null;
+            }
+            if (!com.rndmodgames.futtoboru.engine.season.LeagueSections.attach(edition, league, plan)) {
+                return null;
+            }
+        }
+        List<List<Match>> days = new ArrayList<>();
+        for (com.rndmodgames.futtoboru.data.CupSection section : edition.getSections()) {
+            List<Club> group = com.rndmodgames.futtoboru.engine.season.LeagueSections.clubsOf(league, section);
+            group.retainAll(clubs);
+            if (group.size() < 2) {
+                continue;
+            }
+            List<Match> first = generateRoundRobinFixtures(group);
+            List<List<Match>> rounds = byRound(first, group.size());
+            rounds.addAll(byRound(generateReturnFixtures(first), group.size()));
+            for (int d = 0; d < rounds.size(); d++) {
+                if (days.size() <= d) {
+                    days.add(new ArrayList<>());
+                }
+                days.get(d).addAll(rounds.get(d));
+            }
+        }
+        Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", league.getName() + ": " + edition.getSections().size()
+                + " sections, " + days.size() + " match days");
+        return days.isEmpty() ? null : days;
+    }
+
+    /** the round-robin matches of {@code clubs} clubs cut into its rounds ({@code clubs / 2} matches each) */
+    private static List<List<Match>> byRound(List<Match> matches, int clubs) {
+        int per = Math.max(1, clubs / 2);
+        List<List<Match>> out = new ArrayList<>();
+        for (int i = 0; i < matches.size(); i += per) {
+            out.add(new ArrayList<>(matches.subList(i, Math.min(matches.size(), i + per))));
+        }
+        return out;
+    }
+
+    /** RS-01: one era-calendar league match day per entry of {@code days} (P2-11, as {@link #scheduleMatchesAcrossSeason}) */
+    private void scheduleSectionDays(List<List<Match>> days, LocalDateTime seasonStart, String country) {
+        SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart.toLocalDate(), country);
+        List<LocalDateTime> dates = calendar.leagueMatchDays(days.size(), seasonStart.toLocalDate());
+        for (int d = 0; d < days.size(); d++) {
+            for (Match match : days.get(d)) {
+                match.setMatchDateTime(dates.get(d));
+                match.setProposeDateTime(dates.get(d));
+            }
+        }
+    }
+
     private List<Match> generateRoundRobinFixtures(List<Club> clubs) {
         Log.info(Log.ENGINE_SCHEDULING, "generateRoundRobinFixtures() called with " + clubs.size() + " clubs");
         
@@ -308,8 +420,12 @@ public class LeagueFixtureGenerator {
         // Create a working copy
         List<Club> workingClubs = new ArrayList<>(clubs);
         
-        // Note: For odd number of clubs, one club gets a bye each round
-        // The algorithm handles this automatically by only pairing available clubs
+        // LG-14: an odd number of clubs (a vote that filled fewer places than the League grew by) gets a "bye" seat,
+        // so the circle has N rounds and every pair meets once; the club drawn against the bye rests that round
+        if (numClubs % 2 != 0) {
+            workingClubs.add(null);
+            numClubs++;
+        }
         
         int numRounds = numClubs - 1;
         int matchesPerRound = numClubs / 2;
@@ -342,8 +458,7 @@ public class LeagueFixtureGenerator {
                 Club club2 = workingClubs.get(club2Index);
                 
                 if (club1 == null || club2 == null) {
-                    Log.error(Log.ENGINE_SCHEDULING, "Null club at index " + club1Index + " or " + club2Index);
-                    continue;
+                    continue; // the bye seat (odd number of clubs)
                 }
                 
                 if (club1.getId() == null || club2.getId() == null) {
@@ -438,14 +553,15 @@ public class LeagueFixtureGenerator {
      * @param seasonStart Start of the season (any date of it; matches are not scheduled before it)
      * @param seasonEnd The caller's season end (informative)
      */
-    private void scheduleMatchesAcrossSeason(List<Match> matches, int numClubs, LocalDateTime seasonStart, LocalDateTime seasonEnd) {
+    private void scheduleMatchesAcrossSeason(List<Match> matches, int numClubs, LocalDateTime seasonStart,
+            LocalDateTime seasonEnd, String country) {
         if (matches.isEmpty()) {
             return;
         }
         int matchesPerMatchday = Math.max(1, numClubs / 2);
         int numMatchdays = (int) Math.ceil((double) matches.size() / matchesPerMatchday);
 
-        SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart);
+        SeasonCalendar calendar = SeasonCalendar.forDate(seasonStart.toLocalDate(), country);
         List<LocalDateTime> days = calendar.leagueMatchDays(numMatchdays, seasonStart.toLocalDate());
         Log.info(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "Season " + calendar.getStartYear() + "-"
                 + (calendar.getStartYear() + 1) % 100 + ": " + numMatchdays + " match days from " + days.get(0)
@@ -491,27 +607,16 @@ public class LeagueFixtureGenerator {
             throw new RuntimeException(error);
         }
         
-        if (club.getPlayers().isEmpty()) {
-            String error = errorPrefix + "\n  REASON: club.getPlayers() is EMPTY (0 players)\n  FIX: Club needs at least 11 players";
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, error);
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", error);
-            throw new RuntimeException(error);
-        }
-        
+        // SAVE-02 (D31): a squad short of eleven no longer stops the game. The next season's fixtures are drawn in the
+        // close season, after the engagements ended (30 April), when a club (the player's above all) may not have
+        // re-engaged its men yet; it has the summer to find them. The fixtures are the clubs' calendar, not the men's.
         int playerCount = club.getPlayers().size();
         Log.info(Log.ENGINE_SCHEDULING, "    Players: " + playerCount);
-        
         if (playerCount < 11) {
-            String error = errorPrefix + "\n  REASON: Only " + playerCount + " players (need at least 11)\n  FIX: Add more players to the club";
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, error);
-            Log.error(Log.ENGINE_SCHEDULING, "========================================");
-            Log.error(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", error);
-            throw new RuntimeException(error);
+            Log.warn(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", clubName + " (ID: " + clubId + ") has "
+                    + playerCount + " players at the fixture draw; it keeps its fixtures");
         }
-        
+
         Log.info(Log.ENGINE_SCHEDULING, "    Checking stadium...");
         // Check if club has stadium
         if (club.getStadium() == null) {

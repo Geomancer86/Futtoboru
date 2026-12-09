@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1928,1,internacional-sao-paulo,22,14,5,3,61,32,33,"champions (after the playoff of 30 Dec, see the playoff file)",SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,2,clube-athletico-paulistano,22,15,3,4,61,22,33,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,3,hespanha-sao-paulo,22,13,4,5,52,38,30,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,4,ponte-preta-campinas,22,13,4,5,60,37,30,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,5,atletico-santista-santos,22,10,6,6,57,31,26,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,6,associacao-atletica-sao-bento-sao-paulo,22,9,5,8,41,40,23,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,7,independencia-sao-paulo,22,8,2,12,50,58,18,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,8,antarctica-sao-paulo,22,6,6,10,40,54,18,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,9,paulista-jundiai,22,7,3,12,29,43,17,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,10,germania-sao-paulo,22,5,3,14,48,66,13,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,11,uniao-lapa-fc,22,5,2,15,28,86,12,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,12,athletica-das-palmeiras-sao-paulo,22,4,3,15,35,55,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm

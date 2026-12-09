@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1953,1,colo-colo,26,18,5,3,80,32,41,champions,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,2,palestino,26,13,7,6,63,47,33,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,3,audax-italiano,26,14,5,7,47,36,33,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,4,everton-vina-del-mar,26,13,4,9,47,37,30,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,5,universidad-de-chile,26,13,4,9,43,48,30,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,6,green-cross-santiago,26,11,5,10,49,49,27,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,7,club-deportivo-ferrobadminton,26,11,5,10,55,56,27,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,8,universidad-catolica,26,9,8,9,49,43,26,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,9,santiago-wanderers,26,10,5,11,52,49,25,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,10,rangers-talca,26,9,6,11,50,52,24,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,11,santiago-morning,26,9,5,12,54,67,23,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,12,union-espanola,26,7,5,14,34,54,19,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,13,magallanes,26,5,5,16,43,66,15,,SRC:https://www.rsssf.org/tablesc/chile53.html
+1953,14,iberia-santiago,26,2,7,17,31,61,11,,SRC:https://www.rsssf.org/tablesc/chile53.html

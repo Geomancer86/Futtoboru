@@ -1,0 +1,176 @@
+[
+  {
+    "id": "history-league-table-1919-20-first",
+    "kind": "other",
+    "date": "1920",
+    "clubs": [
+      "west-bromwich-albion",
+      "burnley",
+      "chelsea",
+      "liverpool",
+      "sunderland",
+      "bolton-wanderers",
+      "ardwick",
+      "newcastle-united",
+      "aston-villa",
+      "royal-arsenal",
+      "bradford-park-avenue",
+      "newton-heath",
+      "middlesbrough",
+      "sheffield-united",
+      "bradford-city",
+      "everton",
+      "oldham-athletic",
+      "derby-county",
+      "preston-north-end",
+      "blackburn-rovers",
+      "notts-county",
+      "sheffield-wednesday"
+    ],
+    "summary": "Final 1919-20 First Division table (position, club, points): 1 west-bromwich-albion 60; 2 burnley 51; 3 chelsea 49; 4 liverpool 48; 5 sunderland 48; 6 bolton-wanderers 47; 7 ardwick 45; 8 newcastle-united 43; 9 aston-villa 42; 10 royal-arsenal 42; 11 bradford-park-avenue 42; 12 newton-heath 40; 13 middlesbrough 40; 14 sheffield-united 40; 15 bradford-city 39; 16 everton 38; 17 oldham-athletic 38; 18 derby-county 38; 19 preston-north-end 38; 20 blackburn-rovers 37; 21 notts-county 36; 22 sheffield-wednesday 23. Champions West Bromwich Albion (60, their first title); Notts County and The Wednesday relegated. Manchester City is `ardwick`, Manchester United `newton-heath`, Arsenal `royal-arsenal`. The first League season after the First World War: 22 clubs.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (P and Pts derived there from W D L); goals and records are in docs/data/league_table_1919-20_first.csv, rebuilt from the 462 results."
+  },
+  {
+    "id": "history-league-table-1919-20-second",
+    "kind": "other",
+    "date": "1920",
+    "clubs": [
+      "tottenham-hotspur",
+      "huddersfield-town",
+      "small-heath",
+      "blackpool",
+      "bury",
+      "fulham",
+      "west-ham-united",
+      "bristol-city",
+      "south-shields",
+      "stoke",
+      "hull-city",
+      "barnsley",
+      "burslem-port-vale",
+      "leicester-fosse",
+      "clapton-orient",
+      "stockport-county",
+      "rotherham-county",
+      "nottingham-forest",
+      "wolverhampton-wanderers",
+      "coventry-city",
+      "lincoln-city",
+      "grimsby-town"
+    ],
+    "summary": "Final 1919-20 Second Division table (position, club, points): 1 tottenham-hotspur 70; 2 huddersfield-town 64; 3 small-heath 56; 4 blackpool 52; 5 bury 48; 6 fulham 47; 7 west-ham-united 47; 8 bristol-city 43; 9 south-shields 42; 10 stoke 42; 11 hull-city 42; 12 barnsley 40; 13 burslem-port-vale 40; 14 leicester-fosse 40; 15 clapton-orient 38; 16 stockport-county 37; 17 rotherham-county 34; 18 nottingham-forest 31; 19 wolverhampton-wanderers 30; 20 coventry-city 29; 21 lincoln-city 27; 22 grimsby-town 25. Champions Tottenham Hotspur (70) and Huddersfield Town (64) promoted; Lincoln City failed re-election (27 points) and Grimsby Town finished 22nd. Birmingham is `small-heath`, Leicester City `leicester-fosse`, Port Vale `burslem-port-vale`. The 13th row is printed \"Port Vale (Leeds City)\": 42 games including the 8 played by Leeds City.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (P and Pts derived there from W D L); goals and records are in docs/data/league_table_1919-20_second.csv, rebuilt from the 462 results."
+  },
+  {
+    "id": "history-fa-cup-final-1919-20",
+    "kind": "other",
+    "date": "1920-04-24",
+    "clubs": [
+      "aston-villa",
+      "huddersfield-town"
+    ],
+    "summary": "1919-20 FA Cup final: Aston Villa 1-0 Huddersfield Town after extra time, Stamford Bridge, London, Sat 24 April 1920 (50,018; Kirton 100 minutes; referee Jack Howcroft). Semi-finals Sat 27 March 1920: Aston Villa 3-1 Chelsea at Bramall Lane, Sheffield; Huddersfield Town 2-1 Bristol City at Stamford Bridge. The first FA Cup since 1914-15.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Printed on the Wikipedia 1919-20 FA Cup page; ties are in docs/data/facup_1919-20.csv."
+  },
+  {
+    "id": "history-league-expansion-1919-03-10",
+    "kind": "agm",
+    "date": "1919-03-10",
+    "clubs": [
+      "chelsea",
+      "royal-arsenal",
+      "derby-county",
+      "preston-north-end"
+    ],
+    "summary": "Special meeting of the Football League in Manchester, 10 March 1919 (Sky Sports: \"When the votes were cast in Manchester on March 10, 1919\"; The Scotsman headline of 11 March 1919 \"English League Extended\"): both divisions were enlarged for 1919-20, from 40 to 44 clubs (Wikipedia: \"increased from 40 to 44, initially with five new clubs\"). Chelsea's inclusion in the First Division was unanimous (Sky Sports; Wikipedia says Chelsea \"was, as expected, re-elected\"). Derby County and Preston North End, the 1914-15 Second Division top two, went up (Wikipedia: Derby and Preston promoted).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+      "https://www.skysports.com/football/news/11661/11564691/how-arsenal-were-voted-into-the-top-flight-over-tottenham-in-1919"
+    ],
+    "notes": "Reference only (D17). Detail of the meeting (vote counts for expansion, venue room, who proposed) is in the staged era event league-1919-03-10-expansion-to-22 (other sources). Discussion of how to handle the expansion began 13 January 1919 with an Athletic News article by James Catton on match-fixing (Wikipedia, printed). Wording conflict: Chelsea \"re-elected\" (Wikipedia) versus included unanimously (Sky Sports): kept as both."
+  },
+  {
+    "id": "history-arsenal-promotion-vote-1919-03-10",
+    "kind": "vote",
+    "date": "1919-03-10",
+    "clubs": [
+      "royal-arsenal",
+      "tottenham-hotspur",
+      "barnsley",
+      "wolverhampton-wanderers",
+      "nottingham-forest",
+      "small-heath",
+      "hull-city"
+    ],
+    "summary": "The second new First Division place of 1919-20 was voted on in Manchester on 10 March 1919 (Sky Sports): Arsenal 18 votes, Tottenham Hotspur 8, Barnsley 5, Wolves 4, \"a half a dozen for other assorted clubs\" (the article's table lists Nottingham Forest 3, Birmingham 2, Hull City 1). Arsenal, 6th in the Second Division in 1914-15 (later amended to 5th in 1975 after a goal-average error), were elected ahead of Tottenham, who had finished 20th in the First Division. Wikipedia: \"nine applicants\" (Arsenal, Barnsley, Birmingham City, Chelsea, Hull City, Nottingham Forest, Stockport County, Tottenham Hotspur, Wolverhampton Wanderers) and \"it has been alleged\" that chairman Sir Henry Norris \"bribed or in some way unduly influenced the voting members\".",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League",
+      "https://www.skysports.com/football/news/11661/11564691/how-arsenal-were-voted-into-the-top-flight-over-tottenham-in-1919"
+    ],
+    "notes": "Reference only (D17). Counts as printed by Sky Sports (only four sentence counts; Forest 3, Birmingham 2, Hull 1 from its table). Conflict: Wikipedia names nine applicants (including Chelsea and Stockport County), Sky/staged event seven. Arsenal is `royal-arsenal`."
+  },
+  {
+    "id": "history-leeds-city-expelled-1919-10-04",
+    "kind": "other",
+    "date": "1919-10-04",
+    "clubs": [
+      "leeds-city",
+      "burslem-port-vale"
+    ],
+    "summary": "Leeds City were expelled from the Football League after 8 games of 1919-20: \"Port Vale took over from Leeds City after 4 October 1919, when Leeds were disbanded by F.A. order following alleged irregular practices\" (Wikipedia). Port Vale inherited Leeds City's record up to that date; the Second Division table prints \"Port Vale (Leeds City)\" 13th, 42 games, 59-62, 40 points, with the 8 Leeds City games. The 8 Leeds City results (4 home, 4 away) are in docs/data/results_1919-20_second.csv under `leeds-city`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Reference only (D17). The page prints \"after 4 October 1919, when Leeds were disbanded\"; no separate expulsion day is printed (the staged event press-1919-10-leeds-city-expelled has the month only). Port Vale is `burslem-port-vale`."
+  },
+  {
+    "id": "history-leeds-united-elected-1920-05-31",
+    "kind": "election",
+    "date": "1920-05-31",
+    "clubs": [
+      "leeds-united",
+      "lincoln-city"
+    ],
+    "summary": "\"On 31 May 1920, Leeds United were elected to the Football League\" (Wikipedia Leeds United page; the division and whom they replaced are not stated there). The 1919-20 League page says \"Lincoln City was not re-elected to Second Division and Leeds United was elected to replace it\" and that \"Cardiff City were elected to take the second available place in Second Division\".",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Leeds_United_F.C.",
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Reference only (D17). Conflict: the City Ground list says Lincoln City (failed) was replaced by Cardiff City and \"left to join the Midland League\"; the staged era event says Leeds United replaced Leeds City and Lincoln's non-election formalised Port Vale's place. Kept as printed on each page. Leeds United formed 17 October 1919 (infobox)."
+  },
+  {
+    "id": "history-agm-1920",
+    "kind": "re-election",
+    "date": "1920",
+    "clubs": [
+      "coventry-city",
+      "lincoln-city",
+      "grimsby-town",
+      "cardiff-city",
+      "leeds-united"
+    ],
+    "summary": "1920 re-election (year only for the three bottom clubs; no vote counts printed). Second Division bottom three of 1919-20 (City Ground list): Coventry City 20th (first election, Pass), Lincoln City 21st (ninth election, Fail, replaced by Cardiff City, \"left to join the Midland League\"), Grimsby Town 22nd (third election, Fail, but admitted to the new Division 3). The City Ground note: \"A new Division 3 was created after this season, with 21 new teams plus Grimsby\". Wikipedia: Grimsby Town \"were relegated to the newly formed Third Division\".",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day for the re-election of the bottom three (the 31 May 1920 election of Leeds United is the separate entry history-leeds-united-elected-1920-05-31)."
+  }
+]

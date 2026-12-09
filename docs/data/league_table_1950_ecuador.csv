@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1950,1,barcelona-guayaquil-amateur,10,8,1,1,39,22,17,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950
+1950,2,emelec,10,5,3,2,27,19,13,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950
+1950,3,norteamerica-guayaquil,10,4,4,2,35,25,12,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950
+1950,4,9-de-octubre-guayaquil,10,5,0,5,25,25,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950
+1950,5,panama-guayaquil-amateur,10,4,1,5,27,33,9,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950
+1950,6,huancavilca-guayaquil,10,0,0,10,13,50,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil_1950

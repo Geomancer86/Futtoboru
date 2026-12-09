@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1913-14,1,real-club-espana-mexico-city,10,7,2,1,13,6,16,champions; goal average 2.16,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-14,2,rovers-fc-mexico-city,10,6,1,3,18,9,13,goal average 2.00,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-14,3,club-mexico-city-1910,10,4,1,5,12,12,9,goal average 1.00,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-14,4,reforma-athletic-club-mexico-city,10,3,2,5,9,14,8,goal average 0.64,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-14,5,cf-pachuca,10,3,2,5,6,10,8,goal average 0.60,SRC:https://www.rsssf.org/tablesm/mex1914.html
+1913-14,6,lamicale-francaise-mexico-city,10,1,4,5,9,16,6,"printed ""L'Amicale Francaise""; goal average 0.56",SRC:https://www.rsssf.org/tablesm/mex1914.html

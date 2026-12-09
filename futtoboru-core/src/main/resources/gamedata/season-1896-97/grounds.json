@@ -1,0 +1,64 @@
+[
+  {
+    "id": "abercorn-ground",
+    "name": "Abercorn ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Abercorn_F.C."
+    ],
+    "notes": "START-89: generated ground for abercorn 1896-97 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "fellows-park-walsall",
+    "name": "Fellows Park",
+    "description": "Walsall's ground from 1896 to 1990, on the move from West Bromwich Road; the club's home for its return to the Second Division in 1896-97.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Fellows_Park",
+      "https://en.wikipedia.org/wiki/Walsall_F.C."
+    ],
+    "notes": "R-60: opening date, capacity and rent not given; the Fellows Park page says the club moved from West Bromwich Road in 1896, the Walsall page says both 'the start of the 1895 season' and 'from 1896 until 1990': the year is unresolved (R-55 staged Walsall at the Chuckery in 1894-95). Last League game 1 May 1990, 1-1 v Rotherham United; record 25,453 v Newcastle United, 29 August 1961. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000,
+    "capacityHistory": [
+      {
+        "from": 1965,
+        "capacity": 32000,
+        "confidence": "placeholder",
+        "sources": [
+          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
+        ],
+        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
+      }
+    ]
+  },
+  {
+    "id": "northolme",
+    "name": "The Northolme",
+    "description": "Gainsborough Trinity's ground from 1884, also a cricket venue.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
+      "https://en.wikipedia.org/wiki/The_Northolme"
+    ],
+    "notes": "Capacity not given for 1896. R-60: opened in the 1850s as a cricket ground; Trinity moved there in 1884 (a small covered stand); first League match 1-1 v Manchester City, 2,000 (1896-97); League record crowd 5,600 v Chelsea (1911); overall record 9,760 v Scunthorpe United (Midland League); later capacity 4,304 (504 seated). During League years some home games moved to the Bowling Green Ground or Sincil Bank, Lincoln, when the cricket club had the Northolme. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "raikes-hall-blackpool",
+    "name": "Raikes Hall",
+    "description": "Blackpool FC's ground from 1888, a pitch inside the Raikes Hall pleasure gardens (Raikes Hall Park); the club's home for its first League season, 1896-97, and again from the middle of 1898-99.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Raikes_Hall",
+      "https://en.wikipedia.org/wiki/Blackpool_F.C."
+    ],
+    "notes": "R-60: opening date, capacity and rent not given. First League match 19 September 1896, 5-0 v Burton Wanderers, about 3,000; record League crowd 5,000 v Newton Heath in October 1896 (equalled twice in 1897); one covered seated stand on the north touchline, the rest undeveloped; also used for cricket; Blackpool's page calls it the Royal Palace Gardens' site (the Raikes Hall page does not use that name). Blackpool spent 1897-98 and the start of 1898-99 at the Athletic Grounds (Stanley Park) while it was to be upgraded (not staged: no details), were voted out of the League after 1898-99, merged with South Shore and moved to Bloomfield Road in 1899; the site became housing (Leicester and Longton Roads). The debut-season date differs between pages (Blackpool page: 5 Sep 1896 at Lincoln was the first match, away). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "tottenham-hotspur-ground",
+    "name": "Tottenham Hotspur ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C."
+    ],
+    "notes": "START-89: generated ground for tottenham-hotspur 1898-99 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  }
+]

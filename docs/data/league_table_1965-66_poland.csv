@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,gornik-zabrze,26,19,4,3,62,24,42,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,2,wisla-krakow,26,10,12,4,29,22,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,3,polonia-bytom,26,12,7,7,37,28,31,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,4,szombierki-bytom,26,13,5,8,43,35,31,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,5,zaglebie-sosnowiec,26,12,5,9,59,39,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,6,legia-warszawa,26,9,8,9,30,28,26,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,7,stal-rzeszow,26,8,10,8,29,30,26,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,8,wks-slask-wroclaw,26,9,7,10,26,35,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,9,sp-zawisza-bydgoszcz,26,10,4,12,30,35,24,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,10,gks-katowice,26,7,8,11,24,37,22,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,11,ruch-chorzow,26,8,5,13,41,44,21,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,12,lks-lodz,26,7,7,12,33,41,21,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,13,odra-opole,26,7,6,13,26,40,20,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa
+1965-66,14,gwardia-warszawa-1965,26,5,4,17,20,51,14,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Ekstraklasa

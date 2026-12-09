@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1972,1,millonarios,52,32,10,10,82,41,74,"champions (triangular final: 5 points, 3-2); Apertura 1st, Finalizacion tied on 36 with Cali and Nacional (desempate); sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed)",SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,2,deportivo-cali,52,27,12,13,88,54,66,runners-up (triangular final); Finalizacion 1st on the 36-point tie (desempate); sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,3,atletico-nacional,52,27,12,13,67,52,66,lost the Finalizacion desempate (3 clubs on 36 points); sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,4,junior-barranquilla,52,21,23,8,66,50,65,third in the triangular final (Apertura runners-up); sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,5,santa-fe,52,18,21,13,67,54,57,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,6,cucuta-deportivo,52,15,22,15,64,62,52,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,7,deportes-tolima,52,13,24,15,48,55,50,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,8,deportivo-pereira,52,12,25,15,63,66,49,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,9,deportes-quindio,52,13,21,18,60,65,47,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,10,independiente-medellin,52,13,18,21,42,50,44,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,11,america-de-cali,52,13,17,22,37,62,43,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,12,once-caldas,52,13,16,23,53,73,42,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,13,atletico-bucaramanga,52,10,19,23,47,67,39,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972
+1972,14,union-magdalena,52,8,18,26,38,71,34,sum of the two printed tournament tables (Apertura + Finalizacion; no aggregate printed),SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1972

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "history-league-table-1911-12-first",
+    "kind": "other",
+    "date": "1912",
+    "clubs": [
+      "blackburn-rovers",
+      "everton",
+      "newcastle-united",
+      "bolton-wanderers",
+      "sheffield-wednesday",
+      "aston-villa",
+      "middlesbrough",
+      "sunderland",
+      "west-bromwich-albion",
+      "royal-arsenal",
+      "bradford-city",
+      "tottenham-hotspur",
+      "newton-heath",
+      "sheffield-united",
+      "ardwick",
+      "notts-county",
+      "liverpool",
+      "oldham-athletic",
+      "preston-north-end",
+      "bury"
+    ],
+    "summary": "Final 1911-12 First Division table (position, club, points): 1 blackburn-rovers 49; 2 everton 46; 3 newcastle-united 44; 4 bolton-wanderers 43; 5 sheffield-wednesday 41; 6 aston-villa 41; 7 middlesbrough 40; 8 sunderland 39; 9 west-bromwich-albion 39; 10 royal-arsenal 38; 11 bradford-city 38; 12 tottenham-hotspur 37; 13 newton-heath 37; 14 sheffield-united 36; 15 ardwick 35; 16 notts-county 35; 17 liverpool 34; 18 oldham-athletic 34; 19 preston-north-end 33; 20 bury 21. Champions Blackburn Rovers (49); relegated Preston North End (19th) and Bury (20th). Manchester City is `ardwick`, Manchester United `newton-heath`, Birmingham `small-heath`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1911-12_first.csv. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`, The Wednesday `sheffield-wednesday`."
+  },
+  {
+    "id": "history-league-table-1911-12-second",
+    "kind": "other",
+    "date": "1912",
+    "clubs": [
+      "derby-county",
+      "chelsea",
+      "burnley",
+      "clapton-orient",
+      "wolverhampton-wanderers",
+      "barnsley",
+      "hull-city",
+      "fulham",
+      "grimsby-town",
+      "leicester-fosse",
+      "bradford-park-avenue",
+      "small-heath",
+      "bristol-city",
+      "blackpool",
+      "nottingham-forest",
+      "stockport-county",
+      "huddersfield-town",
+      "glossop-north-end",
+      "leeds-city",
+      "gainsborough-trinity"
+    ],
+    "summary": "Final 1911-12 Second Division table (position, club, points): 1 derby-county 54; 2 chelsea 54; 3 burnley 52; 4 clapton-orient 45; 5 wolverhampton-wanderers 42; 6 barnsley 42; 7 hull-city 42; 8 fulham 39; 9 grimsby-town 39; 10 leicester-fosse 37; 11 bradford-park-avenue 35; 12 small-heath 34; 13 bristol-city 34; 14 blackpool 34; 15 nottingham-forest 33; 16 stockport-county 33; 17 huddersfield-town 32; 18 glossop-north-end 28; 19 leeds-city 28; 20 gainsborough-trinity 23. Champions Derby County (54), promoted with Chelsea (also 54 points; positions 1-2 and the other tied rows follow points then goal average, as the page prints no row order for this division). Bottom three: Glossop (18th), Leeds City (19th) and Gainsborough Trinity (20th, failed re-election). Grimsby Town were the new team in the League (back after a season in the Midland League).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1911-12_second.csv. Birmingham is `small-heath`, Glossop `glossop-north-end`, Bradford Park Avenue `bradford-park-avenue`."
+  },
+  {
+    "id": "history-fa-cup-final-1911-12",
+    "date": "1912-04-24",
+    "clubs": [
+      "barnsley",
+      "west-bromwich-albion"
+    ],
+    "summary": "1911-12 FA Cup final: Barnsley 0-0 West Bromwich Albion, Crystal Palace, Sat 20 April 1912 (54,434); replay Wed 24 April 1912 at Bramall Lane, Sheffield, Barnsley 1-0 after extra time (38,555; Harry Tufnell 118 minutes; referee J. R. Schumacher). Semi-finals Sat 30 March 1912 (replays 3 April): West Bromwich Albion 0-0 Blackburn Rovers at Anfield, replay 1-0 at Hillsborough; Barnsley 0-0 Swindon Town at Stamford Bridge, replay 1-0 at Meadow Lane, Nottingham.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17). Replay date shown; the first match is in docs/data/facup_1911-12.csv."
+  },
+  {
+    "id": "history-agm-1912",
+    "kind": "agm",
+    "date": "1912",
+    "clubs": [
+      "glossop-north-end",
+      "leeds-city",
+      "gainsborough-trinity",
+      "lincoln-city"
+    ],
+    "summary": "1912 annual meeting (year only; no day, venue or proposer printed). Second Division bottom three of 1911-12 (City Ground list): Glossop 18th (second election, Pass), Leeds City 19th (first election, Pass), Gainsborough Trinity 20th (fourth election, Fail, replaced by Lincoln City; note \"Lincoln City were again re-admitted after one season away\"). The staged era event league-1912-promotion-relegation-reelection carries the vote count printed on the Gainsborough Trinity page (nine votes to the 27 of Lincoln City).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1911%E2%80%9312_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts (except the Gainsborough page figure cited in the era event), venue or proposer (marked placeholder by the year-only date)."
+  }
+]

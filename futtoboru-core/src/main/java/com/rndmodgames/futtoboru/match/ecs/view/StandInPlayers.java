@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.match.ecs.view;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.Family;
@@ -17,8 +19,8 @@ import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
  */
 public final class StandInPlayers implements PoseSource {
 
-    private static final Family FAMILY = Family.all(IdentityComponent.class)
-            .exclude(BallComponent.class, BodyComponent.class).get();
+    private static final Family FAMILY = Families.allBut(new Class[] { IdentityComponent.class },
+            new Class[] { BallComponent.class, BodyComponent.class });
     /** 2-3-5 (keeper, two backs, three half-backs, five forwards) for the side attacking +x: x, y in metres. */
     private static final double[][] SHAPE = { { -48, 0 }, { -34, -10 }, { -34, 10 }, { -18, -18 }, { -18, 0 },
             { -18, 18 }, { -3, -26 }, { -3, -12 }, { -3, 0 }, { -3, 12 }, { -3, 26 } };
@@ -115,7 +117,7 @@ public final class StandInPlayers implements PoseSource {
 
     private BallComponent ball() {
         if (ball == null) {
-            var list = world.engine().getEntitiesFor(Family.all(BallComponent.class).get());
+            var list = world.engine().getEntitiesFor(Families.all(BallComponent.class));
             if (list.size() > 0) {
                 ball = balls.get(list.first());
             }

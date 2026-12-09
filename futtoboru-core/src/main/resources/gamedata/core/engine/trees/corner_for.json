@@ -1,0 +1,19 @@
+{
+  "id": "corner_for",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-04, B-13 (MATCH_AI_HYBRID 5): the best corner kicker among forwards and halves takes it; the best header goes to the near post, the best jumper to the far post, the best long shot to the edge of the goalmouth. Two balls: to the far post when the man there is free, else to the near post. Positions: metres out from the goal line, across with + toward the corner flag's side.",
+  "when": {"restart": "CORNER_KICK", "side": "for"},
+  "taker": {"rating": "cornerKicks", "pool": ["FORWARD", "HALF"], "nearM": 150},
+  "positions": {"near-post": [5.5, 2.0], "far-post": [6.0, -3.0], "edge": [16.0, 0.0]},
+  "assign": {"near-post": "best:heading", "far-post": "best:jumping", "edge": "best:longShots"},
+  "taker_tree": {"seq": [
+    {"act": "goToBall"},
+    {"wait": {"until": "restartReady", "maxS": 6.0}},
+    {"sel": [
+      {"seq": [{"cond": "mateFree:far-post"}, {"act": "cornerTo:far-post"}]},
+      {"act": "cornerTo:near-post"}
+    ]}
+  ]},
+  "others_tree": {"act": "holdPosition"}
+}

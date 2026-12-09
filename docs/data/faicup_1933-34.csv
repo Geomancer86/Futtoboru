@@ -1,0 +1,24 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1934-01-13,drumcondra,shelbourne,1,1,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1r,1934-01-17,shelbourne,drumcondra,2,5,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1,1934-01-13,jacobs,dolphin-fc-dublin,0,5,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1,1934-01-14,bohemians,tramore-rookies,9,0,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1,1934-01-14,cork-bohemians,fordsons,1,1,,,"https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R1r,1934-01-17,fordsons,cork-bohemians,3,1,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; printed 'Cork'
+R1,1934-01-14,dundalk-gnr,sligo-rovers-fc,4,0,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; printed 'Dundalk'
+R1,1934-01-14,st-jamess-gate,shamrock-rovers,1,1,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1r,1934-01-24,shamrock-rovers,st-jamess-gate,1,2,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1,1934-01-14,waterford-fc,bray-unknowns,0,3,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1,1934-01-21,queens-park-fai,brideville,2,2,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R1r,1934-01-24,brideville,queens-park-fai,0,2,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R2,1934-01-27,dundalk-gnr,bohemians,1,0,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; printed 'Dundalk'
+R2,1934-01-27,queens-park-fai,dolphin-fc-dublin,1,1,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R2r,1934-01-31,dolphin-fc-dublin,queens-park-fai,1,0,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+R2,1934-01-28,fordsons,bray-unknowns,1,1,,,"https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R2r,1934-01-31,bray-unknowns,fordsons,0,2,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; printed 'Cork'
+R2,1934-01-28,drumcondra,st-jamess-gate,0,2,,,https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup
+SF,1934-02-10,st-jamess-gate,dolphin-fc-dublin,1,0,,"Shelbourne Park, Dublin",https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; page: Kennedy
+SF,1934-02-11,fordsons,dundalk-gnr,2,2,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; page: Haddow, O'Keeffe for Cork; Atkins, Delea for Dundalk; printed 'Cork' and 'Dundalk'"
+SFr,1934-03-04,fordsons,dundalk-gnr,1,1,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; page: Kelso for Cork; McCourt for Dundalk; printed 'Cork' and 'Dundalk'
+SFr2,1934-03-07,fordsons,dundalk-gnr,2,1,,"Glenmalure Park, Milltown, Dublin","https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; page: Paton (pen), Kelso for Cork; Carroll for Dundalk; printed 'Cork' and 'Dundalk'"
+F,1934-03-17,fordsons,st-jamess-gate,2,1,21000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1933%E2%80%9334_FAI_Cup; page: O'Keeffe 28, Kelso 49 for Cork; Comerford 19 for St James's Gate; referee not printed; printed 'Cork'"

@@ -1,0 +1,37 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberdeen,brechin-city,3,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,airdrieonians,boness,2,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,annbank,motherwell,0,5,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1911-01-28,celtic,st-mirren,2,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Celtic_F.C._season
+R1,,dundee,hibernian,2,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,east-stirlingshire,greenock-morton,1,4,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,forfar-athletic,5th-kosb,3,0,,,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);the page prints ""5th KOSB""; RSSSF ""Fifth KOSB"""
+R1,,galston,lochgelly-united,8,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1911-01-28,heart-of-midlothian,clyde,1,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Heart_of_Midlothian_F.C._season
+R1,,inverness-thistle,johnstone,0,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,leith-athletic,falkirk,2,2,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,nithsdale-wanderers,inverness-caledonian,3,1,,,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);the Wikipedia page prints ""Caledonian""; RSSSF prints ""Inverness Caledonian"" (the Highland League club)"
+R1,,partick-thistle,st-bernards,7,2,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1911-01-28,rangers,kilmarnock,2,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Rangers_F.C._season
+R1,,stanley-fc,queens-park,1,6,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,hamilton-academical,0,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,1911-02-04,clyde,heart-of-midlothian,1,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Heart_of_Midlothian_F.C._season
+R1r,,falkirk,leith-athletic,4,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,aberdeen,airdrieonians,1,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1911-02-11,celtic,galston,1,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Celtic_F.C._season
+R2,,clyde,queens-park,4,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,forfar-athletic,falkirk,2,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,hamilton-academical,johnstone,1,1,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1911-02-11,greenock-morton,rangers,0,3,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Rangers_F.C._season
+R2,,motherwell,nithsdale-wanderers,0,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,partick-thistle,dundee,0,3,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,,johnstone,hamilton-academical,1,3,,,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);https://www.rsssf.org/tabless/scotcuphistfull.html prints a date ""25 Jan"" for this replay (not usable: the round is February); not used"
+R2r,,motherwell,nithsdale-wanderers,1,0,,,https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1911-02-25,aberdeen,forfar-athletic,6,0,10000,Pittodrie Stadium,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page"
+QF,1911-02-25,celtic,clyde,1,0,50000,Celtic Park,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page; date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Celtic_F.C._season"
+QF,1911-02-25,dundee,rangers,2,1,30000,Dens Park,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page; date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Rangers_F.C._season"
+QF,1911-03-04,hamilton-academical,motherwell,2,1,18000,Douglas Park,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date 4 March 1911, venue and crowd printed on the page (the other quarter-finals were on 25 February)"
+SF,1911-03-11,celtic,aberdeen,1,0,48000,Celtic Park,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page; date:https://en.wikipedia.org/wiki/1910%E2%80%9311_Celtic_F.C._season"
+SF,1911-03-11,hamilton-academical,dundee,3,2,15000,Douglas Park,"https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page"
+F,1911-04-08,celtic,hamilton-academical,0,0,45000,Ibrox Park,"https://en.wikipedia.org/wiki/1911_Scottish_Cup_final;https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page"
+Fr,1911-04-15,celtic,hamilton-academical,2,0,25000,Ibrox Park,"https://en.wikipedia.org/wiki/1911_Scottish_Cup_final;https://en.wikipedia.org/wiki/1910%E2%80%9311_Scottish_Cup;date, venue and crowd printed on the page"

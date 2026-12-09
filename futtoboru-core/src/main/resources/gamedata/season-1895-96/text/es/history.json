@@ -1,0 +1,37 @@
+{
+  "club": {
+    "kettering": {
+      "hook": "Los Poppies de Kettering: el club de Northamptonshire desde 1872.",
+      "history": [
+        "El Kettering FC se fundó en 1872 y jugó en North Park y luego en Green Lane; el traslado a Rockingham Road llegó en 1897. Ganó la Northamptonshire Senior Cup en 1883-84 e ingresó en la Midland League a comienzos de la década de 1890, de la que fue campeón en 1895-96."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kettering_Town_F.C."
+      ]
+    },
+    "tottenham-hotspur": {
+      "hook": "Un equipo de colegiales y críquet que ganó la Southern League en 1900 y la FA Cup en 1901 sin ser de la Football League.",
+      "history": [
+        "El Hotspur F.C. se formó el 5 de septiembre de 1882 por colegiales dirigidos por Bobby Buckle, que también jugaban en el Hotspur Cricket Club; el 'Tottenham' se añadió en abril de 1884. Jugó en Tottenham Marshes y, desde 1888, en un campo alquilado en Northumberland Park, donde cobraba 3 peniques. Se hizo profesional el 20 de diciembre de 1895.",
+        "En el verano de 1896 entró en la Primera División de la Southern League y acabó cuarto. En 1899 se mudó a poca distancia, a White Hart Lane, un antiguo vivero detrás del pub, inaugurado con un 4-1 amistoso al Notts County el 4 de septiembre.",
+        "En 1899-1900 el Spurs ganó la Southern League con 20 victorias en 28 partidos, su primer trofeo. En abril de 1901 empató 2-2 con el Sheffield United en Crystal Palace y ganó la repetición 3-1 en Bolton: el único club ajeno a la Football League que ha ganado la Copa desde que existe."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tottenham_Hotspur_F.C.",
+        "https://en.wikipedia.org/wiki/White_Hart_Lane",
+        "https://en.wikipedia.org/wiki/1899%E2%80%931900_Southern_Football_League"
+      ]
+    },
+    "wolverton-lnwr": {
+      "hook": "El equipo de los talleres ferroviarios de Wolverton, que ganó la Segunda División en su primer intento y subió en 1896.",
+      "history": [
+        "El club se fundó en 1887 como Wolverton y fue Wolverton London and North Western Railway de 1890 a 1902, y luego Wolverton Town. Entró en la Southern League en 1895 y ganó la Segunda División de 1895-96.",
+        "Ganó 2-0 al Ilford en el partido de promoción de 1896 y subió, acabó último de la Primera en 1896-97 y 1897-98 y jugó en Segunda de 1898 a 1900, subcampeón de la sección de Londres en 1898-99. Dejó la liga tras cinco temporadas y el club desapareció en enero de 1992; sus apodos incluyen los Wolves y los Railwaymen."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wolverton_A.F.C.",
+        "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "_comment": "R-799: positions for rule-based short-name matches (D61 PM) with no staged position row.",
+  "rows": [
+    {
+      "person": "robert-connelly-burslem-port-vale-1865",
+      "nameAsPrinted": "Bob Connelly",
+      "club": "burslem-port-vale",
+      "season": "1925-26",
+      "position": "half-back",
+      "printedAs": "HB",
+      "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    },
+    {
+      "person": "percival-whitton-1892",
+      "nameAsPrinted": "Percival Whitton",
+      "club": "brentford",
+      "season": "1925-26",
+      "position": "forward",
+      "printedAs": "FW",
+      "source": "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad table prints Percival Whitton; appearances table prints Percy Whitton)"
+    }
+  ]
+}

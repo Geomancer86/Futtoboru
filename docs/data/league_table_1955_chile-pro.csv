@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1955,1,palestino,33,19,8,6,91,65,46,champions; aggregate of first stage and championship group,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,2,colo-colo,33,14,9,10,72,55,37,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,3,universidad-de-chile,33,14,9,10,76,59,37,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,4,everton-vina-del-mar,33,13,11,9,59,48,37,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,5,green-cross-santiago,33,12,11,10,58,53,35,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,6,magallanes,33,12,10,11,58,58,34,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,7,union-espanola,33,12,10,11,47,49,34,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,8,audax-italiano,33,9,15,9,66,70,33,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,9,cd-ohiggins,31,12,9,10,57,64,33,aggregate of first stage and relegation group,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,10,santiago-wanderers,31,8,11,12,48,56,27,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,11,rangers-talca,31,7,13,11,44,52,27,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,12,santiago-morning,31,9,8,14,37,53,26,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,13,club-deportivo-ferrobadminton,31,5,13,13,53,69,23,,SRC:https://www.rsssf.org/tablesc/chile55.html
+1955,14,universidad-catolica,31,8,5,18,49,64,21,"relegated (RSSSF ""Relegated"")",SRC:https://www.rsssf.org/tablesc/chile55.html

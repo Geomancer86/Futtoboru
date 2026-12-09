@@ -1,0 +1,74 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RQ3,,pwllheli,penmaenmawr,1,1,,,https://www.rsssf.org/tablesw/wal1926.html;Pwllheli withdrew before replay (page note); Penmaenmawr play the next round;advance=penmaenmawr
+RQ3,,caernarvon,llanfairfechan,2,4,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,llandudno-junction,courtaulds,,,,,https://www.rsssf.org/tablesw/wal1926.html;printed awd (walkover);Courtaulds withdrew (page note);advance=llandudno-junction
+RQ3,,johnstown,acrefair,6,1,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,aberystwyth-university-college,machynlleth,2,2,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,aberystwyth-town,barmouth,15,0,,,"https://www.rsssf.org/tablesw/wal1926.html;printed 'Barnmouth', read as barmouth by progression"
+RQ3,,llanfyllin,caersws-cwr,4,0,,,"https://www.rsssf.org/tablesw/wal1926.html;printed 'CWR Caersws', read as caersws-cwr by progression"
+RQ3,,llanidloes,newtown,1,1,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,builth,rhayader,1,3,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,bargoed,llanbradach,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,rhiwdesin,cardiff-camerons,2,2,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3,,port-talbot,swansea-amateurs,2,3,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3r,,aberystwyth-university-college,machynlleth,1,4,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3r,,llanidloes,newtown,5,0,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ3r,,rhiwdesin,cardiff-camerons,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ5,,rhayader,llandrindod-wells-fc,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ5,,aberystwyth-town,machynlleth,5,0,,,"https://www.rsssf.org/tablesw/wal1926.html;printed 'Abwerystwyth Town', read as aberystwyth-town by progression"
+RQ5,,llanidloes,llanfyllin,11,2,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ5,,new-tredegar,llanbradach,6,2,,,"https://www.rsssf.org/tablesw/wal1926.html;printed 'Llandbradach', read as llanbradach by progression"
+RQ5,,swansea-amateurs,cardiff-camerons,1,0,,,https://www.rsssf.org/tablesw/wal1926.html
+RQ5,,johnstown,penmaenmawr,7,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R1,,llandudno-junction,llanfairfechan,2,5,,,https://www.rsssf.org/tablesw/wal1926.html;page inconsistency kept: llanfairfechan win this tie but appear in no later printed round;page inconsistency kept: llandudno-junction lose this tie but play a later printed round
+R1,,llanidloes,rhayader,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R1,,swansea-amateurs,new-tredegar,0,6,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,welshpool,buckley-united,1,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,conway,oak-alyn-rovers,3,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,bangor,aberystwyth-town,7,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,denbigh-town,llanidloes,1,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,rhyl-1900,oswestry-town,3,3,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,colwyn-bay-fc,llandudno-fc,7,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,connahs-quay,llandudno-junction,4,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,rhos,whitchurch-1892,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,johnstown,druids,1,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,chirk,ebbw-vale,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,holyhead,holywell,1,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,penrhiwceiber,cardiff-corinthians,,,,,https://www.rsssf.org/tablesw/wal1926.html;printed awd (walkover);Penrhiwceiber withdrew (page note);advance=cardiff-corinthians
+R3,,mid-rhondda,barry,4,4,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,new-tredegar,pembroke-dock,3,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,aberaman,bridgend,0,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R3,,pontypridd,lovells-athletic,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R3r,,rhyl-1900,oswestry-town,1,2,,,https://www.rsssf.org/tablesw/wal1926.html;page inconsistency kept: oswestry-town win this tie but appear in no later printed round;page inconsistency kept: rhyl-1900 lose this tie but play a later printed round
+R3r,,johnstown,druids,2,4,,,https://www.rsssf.org/tablesw/wal1926.html
+R3r,,holyhead,holywell,1,3,,,https://www.rsssf.org/tablesw/wal1926.html
+R3r,,mid-rhondda,barry,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,connahs-quay,bangor,0,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,rhyl-1900,denbigh-town,5,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,conway,druids,2,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,rhos,welshpool,6,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,colwyn-bay-fc,holywell,7,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,barry,bridgend,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,cardiff-corinthians,new-tredegar,3,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R4,,pontypridd,ebbw-vale,2,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R4r,,connahs-quay,bangor,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R4r,,pontypridd,ebbw-vale,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,rhyl-1900,bangor,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,colwyn-bay-fc,swansea-town,1,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,mold-town,aberdare-1889,3,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,newport-county,barry,0,0,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,cardiff-city,merthyr-town,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,wrexham,flint-town,1,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,rhos,conway,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R5,,ebbw-vale,cardiff-corinthians,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+R5r,,colwyn-bay-fc,swansea-town,2,8,,,https://www.rsssf.org/tablesw/wal1926.html
+R5r,,newport-county,barry,3,2,,,https://www.rsssf.org/tablesw/wal1926.html
+R5r,,wrexham,flint-town,4,1,,,https://www.rsssf.org/tablesw/wal1926.html
+QF,,rhyl-1900,rhos,1,0,,,https://www.rsssf.org/tablesw/wal1926.html
+QF,,wrexham,swansea-town,0,1,,,https://www.rsssf.org/tablesw/wal1926.html
+QF,,ebbw-vale,mold-town,4,0,,,https://www.rsssf.org/tablesw/wal1926.html
+QF,,merthyr-town,newport-county,1,1,,,https://www.rsssf.org/tablesw/wal1926.html
+QFr,,merthyr-town,newport-county,0,2,,,https://www.rsssf.org/tablesw/wal1926.html
+SF,,rhyl-1900,swansea-town,1,2,,,https://www.rsssf.org/tablesw/wal1926.html
+SF,,ebbw-vale,newport-county,2,1,,,https://www.rsssf.org/tablesw/wal1926.html
+F,1926-04-29,ebbw-vale,swansea-town,3,2,2500,Ebbw Vale,https://www.rsssf.org/tablesw/wal1926.html;page prints the venue as Ebbw Vale (town only) and the date as Apr 29

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1949,1,universitario-de-deportes,21,12,5,4,48,29,29,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,2,sucre-fbc-lima,21,10,4,7,47,43,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,3,sporting-tabaco-lima,21,6,10,5,36,29,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,4,alianza-lima,21,9,4,8,46,42,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,5,sport-boys,21,9,4,8,45,41,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,6,deportivo-municipal-lima,21,9,4,8,49,48,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,7,atletico-chalaco,21,5,5,11,31,43,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949
+1949,8,centro-iqueno-lima,21,3,6,12,27,54,12,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1949

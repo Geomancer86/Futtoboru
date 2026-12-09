@@ -1,0 +1,7 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1909,1,athletica-das-palmeiras-sao-paulo,11,7,2,2,20,9,16,champions (won the play-off); printed table includes the play-off,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909,2,clube-athletico-paulistano,11,5,4,2,27,14,14,"lost the play-off; printed table includes the play-off; R-842: lost corrected 3 to 2 (11 games; RSSSF prints 5-4-1 in 10 games before the play-off, pt Wikipedia lists the 5 Dec loss)",SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909;http://www.rsssfbrasil.com/tablessz/sp1909.htm
+1909,3,sport-club-americano-sao-paulo,10,2,5,3,10,13,9,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909,4,germania-sao-paulo,10,2,1,7,11,22,5,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909,5,sao-paulo-athletic-club,10,1,2,7,11,25,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909
+1909,6,internacional-sao-paulo,10,6,2,2,17,13,14,"expelled from the league (page: Desclassificado da liga), listed last with 14 points",SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1909

@@ -1,0 +1,231 @@
+[
+  {
+    "club": "blackpool",
+    "players": [
+      "george-farm-1924",
+      "eddie-shimwell-1920",
+      "tommy-garrett-1926",
+      "ewan-fenton-1929",
+      "harry-johnston-1919",
+      "cyril-robinson-1929",
+      "stanley-matthews-1915",
+      "ernie-taylor-1925",
+      "stan-mortensen-1921",
+      "jackie-mudie-1930",
+      "bill-perry-1930"
+    ],
+    "ground": "bloomfield-road",
+    "notes": "R-154: the XI of the 1953 FA Cup final only (marked); winners 4-3; manager Joe Smith; Harry Johnston captain. The page's headings are swapped (Blackpool's XI sits under \"Bolton Wanderers\"): assigned by the scorers (Matthews, Mortensen, Perry v Lofthouse, Moir), Farm and the managers."
+  },
+  {
+    "club": "bolton-wanderers",
+    "players": [
+      "stan-hanson-1915",
+      "john-ball-1925",
+      "ralph-banks-1920",
+      "johnny-wheeler-1928",
+      "malcolm-barrass-1924",
+      "eric-bell-1929",
+      "doug-holden-1930",
+      "willie-moir-1922",
+      "nat-lofthouse-1925",
+      "harold-hassall-1929",
+      "bobby-langton-1918"
+    ],
+    "ground": "burnden-park",
+    "notes": "R-154: the XI of the 1953 FA Cup final only (marked); runners-up; manager Bill Ridding."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 26 goals (top scorer)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "john-hansen-1924"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (J. Hansen 22 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Zarra 24 goals (top scorer of La Liga; club printed Atlético Bilbao)); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1952%E2%80%9353_Serie_A, https://en.wikipedia.org/wiki/1952%E2%80%9353_La_Liga"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "george-niven-1929",
+      "george-young-1922",
+      "john-little-1930",
+      "ian-mccoll-1927",
+      "duncan-stanners-1865",
+      "jim-pryde-1865",
+      "willie-waddell-1865",
+      "derek-grierson-1931",
+      "willie-paton-1925",
+      "john-prentice-1926",
+      "johnny-hubbard-1930",
+      "willie-woodburn-1919",
+      "billy-simpson-1929"
+    ],
+    "notes": "R-158: the XI of the 1953 Scottish Cup final only (marked: not the whole squad; the 1953 replay changes are included). Source: https://en.wikipedia.org/wiki/1953_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "fred-martin-1929",
+      "jimmy-mitchell-1924",
+      "davie-shaw-1917",
+      "tony-harris-1923",
+      "alec-young-1925",
+      "jack-allister-1927",
+      "ian-rodger-1865",
+      "harry-yorston-1929",
+      "paddy-buckley-1925",
+      "george-hamilton-1917",
+      "jack-hather-1926"
+    ],
+    "notes": "R-158: the XI of the 1953 Scottish Cup final only (marked: not the whole squad; the 1953 replay changes are included). Source: https://en.wikipedia.org/wiki/1953_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "john-bonnar-1924",
+      "mike-haughney-1926",
+      "alex-rollo-1926",
+      "bobby-evans-1927",
+      "jock-stein-1922",
+      "john-mcphail-1923",
+      "bobby-collins-1931",
+      "jimmy-walsh-1930",
+      "neil-mochan-1927",
+      "bertie-peacock-1928",
+      "willie-fernie-1928"
+    ],
+    "notes": "R-158: the XI of the Coronation Cup final 1953 only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/Coronation_Cup_(football) ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "tommy-younger-1930",
+      "jock-govan-1923",
+      "jock-paterson-1926",
+      "archie-buchanan-1928",
+      "hugh-howie-1924",
+      "bobby-combe-1924",
+      "gordon-smith-1924",
+      "bobby-johnstone-1929",
+      "lawrie-reilly-1928",
+      "eddie-turnbull-1923",
+      "willie-ormond-1927"
+    ],
+    "notes": "R-158: the XI of the Coronation Cup final 1953 only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/Coronation_Cup_(football) ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "cesar-ruminski-1924",
+      "antoine-pazur-1931",
+      "cor-van-der-hart-1928",
+      "pierre-vuye-1865",
+      "guillaume-bieganski-1932",
+      "marceau-somerlinck-1922",
+      "andre-strappe-1928",
+      "jean-vincent-1930",
+      "erik-kuld-jensen-1925",
+      "jean-baratte-1923",
+      "bernard-lefevre-1930"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1953 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1952-1953 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "fc-nancy",
+    "players": [
+      "jacques-favre-1921",
+      "leo-cecchini-1923",
+      "roger-mindonnet-1924",
+      "herve-collot-1932",
+      "ernest-nunge-1865",
+      "christian-bottollier-1928",
+      "kurt-clemens-1925",
+      "juan-carlos-lorenzo-1922",
+      "bachir-belaid-1924",
+      "roger-piantoni-1931",
+      "leon-deladerriere-1927"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1953 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1952-1953 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "1-fc-kaiserslautern",
+    "players": [
+      "willi-holz-1929",
+      "ernst-liebrich-1923",
+      "werner-kohlmeyer-1924",
+      "horst-eckel-1932",
+      "werner-liebrich-1927",
+      "otto-render-1926",
+      "erwin-scheffler-1927",
+      "fritz-walter-1920",
+      "ottmar-walter-1924",
+      "willi-wenzel-1930",
+      "karl-wanger-1930"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1953-06-21 (1. FC Kaiserslautern 4-1 VfB Stuttgart, winners); line-up as printed in page order; coach Richard Schneider."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "karl-bogelein-1927",
+      "werner-liebschwager-1927",
+      "richard-steimle-1923",
+      "robert-schlienz-1924",
+      "erich-retter-1925",
+      "leo-kronenbitter-1921",
+      "otto-baitinger-1926",
+      "erwin-waldner-1933",
+      "roland-wehrle-1927",
+      "peter-krieger-1929",
+      "rolf-blessing-1929"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1953-06-21 (1. FC Kaiserslautern 4-1 VfB Stuttgart, beaten finalists); line-up as printed in page order; coach Georg Wurzer."
+  },
+  {
+    "club": "rot-weiss-essen",
+    "players": [
+      "fritz-herkenrath-1928",
+      "werner-gobel-1924",
+      "willi-kochling-1924",
+      "paul-jahnel-1927",
+      "heinz-wewers-1927",
+      "clemens-wientjes-1920",
+      "helmut-rahn-1929",
+      "franz-islacker-1926",
+      "august-gottschalk-1921",
+      "fritz-abromeit-1923",
+      "bernhard-termath-1928"
+    ],
+    "notes": "R-159: the XI of the DFB-Pokal final of 1953-05-01 (winners, 2-1 v Alemannia Aachen); coach Karl Hohmann; August Gottschalk captain."
+  },
+  {
+    "club": "alemannia-aachen",
+    "players": [
+      "wilfried-heinrichs-1925",
+      "herbert-metzen-1927",
+      "hans-coenen-1930",
+      "michael-pfeiffer-1925",
+      "manfred-jansen-1927",
+      "gerhard-richter-1865",
+      "robert-hartmann-1926",
+      "rainer-gawell-1924",
+      "gunther-schmidt-1924",
+      "jupp-derwall-1927",
+      "josef-schmidt-1922"
+    ],
+    "notes": "R-159: the XI of the DFB-Pokal final of 1953-05-01 (beaten finalists); coach Hermann Lindemann."
+  }
+]

@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,everton-vina-del-mar,34,22,9,3,77,44,53,"champions (printed: won the championship play-off 3-1 in the replay after 0-0, level with Union Espanola on 53)",https://www.rsssf.org/tablesc/chile76.html
+1976,2,union-espanola,34,21,11,2,69,28,53,"level with Everton on 53, lost the championship play-off",https://www.rsssf.org/tablesc/chile76.html
+1976,3,universidad-de-chile,34,17,11,6,70,41,45,Liguilla Pre-Libertadores (Universidad de Chile won it on goal difference after the play-off),https://www.rsssf.org/tablesc/chile76.html
+1976,4,colo-colo,34,16,12,6,57,36,44,Liguilla Pre-Libertadores,https://www.rsssf.org/tablesc/chile76.html
+1976,5,palestino,34,16,10,8,67,53,42,Liguilla Pre-Libertadores,https://www.rsssf.org/tablesc/chile76.html
+1976,6,green-cross-temuco,34,16,9,9,57,36,41,,https://www.rsssf.org/tablesc/chile76.html
+1976,7,universidad-catolica,34,14,10,10,48,39,38,,https://www.rsssf.org/tablesc/chile76.html
+1976,8,santiago-wanderers,34,11,11,12,53,60,33,,https://www.rsssf.org/tablesc/chile76.html
+1976,9,deportes-concepcion,34,12,7,15,61,59,31,,https://www.rsssf.org/tablesc/chile76.html
+1976,10,ovalle-chile,34,9,12,13,46,48,30,level with Antofagasta on 30 (printed order),https://www.rsssf.org/tablesc/chile76.html
+1976,11,cd-antofagasta,34,12,6,16,51,70,30,level with Ovalle on 30 (printed order),https://www.rsssf.org/tablesc/chile76.html
+1976,12,aviacion-santiago,34,9,10,15,49,70,28,,https://www.rsssf.org/tablesc/chile76.html
+1976,13,club-de-deportes-lota-schwager,34,7,13,14,46,62,27,level with Santiago Morning on 27 (printed order),https://www.rsssf.org/tablesc/chile76.html
+1976,14,santiago-morning,34,10,7,17,41,57,27,,https://www.rsssf.org/tablesc/chile76.html
+1976,15,huachipato-talcahuano,34,10,6,18,49,64,26,"relegation play-off (promotion/relegation Liguilla), remained in the First Division",https://www.rsssf.org/tablesc/chile76.html
+1976,16,rangers-talca,34,7,11,16,41,62,25,"relegation play-off (promotion/relegation Liguilla), relegated",https://www.rsssf.org/tablesc/chile76.html
+1976,17,deportes-naval,34,7,8,19,38,56,22,relegated (printed),https://www.rsssf.org/tablesc/chile76.html
+1976,18,deportes-la-serena,34,6,5,23,41,76,17,relegated (printed),https://www.rsssf.org/tablesc/chile76.html

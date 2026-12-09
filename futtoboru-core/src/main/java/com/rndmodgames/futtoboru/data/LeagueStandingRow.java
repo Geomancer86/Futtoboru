@@ -24,6 +24,22 @@ public class LeagueStandingRow implements Serializable {
         // for the save serializer
     }
 
+    /** C2-12: a row from counted figures (a cup section's table). */
+    public static LeagueStandingRow of(int position, Long clubId, int played, int won, int drawn, int lost,
+            int goalsFor, int goalsAgainst, int points) {
+        LeagueStandingRow row = new LeagueStandingRow();
+        row.position = position;
+        row.clubId = clubId;
+        row.played = played;
+        row.won = won;
+        row.drawn = drawn;
+        row.lost = lost;
+        row.goalsFor = goalsFor;
+        row.goalsAgainst = goalsAgainst;
+        row.points = points;
+        return row;
+    }
+
     /** Copy a club's current league statistics */
     public static LeagueStandingRow of(int position, Club club) {
         LeagueStandingRow row = new LeagueStandingRow();

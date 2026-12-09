@@ -1,0 +1,52 @@
+[
+  {
+    "id": "history-league-table-1900",
+    "kind": "other",
+    "date": "1900",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "lomas-athletic",
+      "belgrano-athletic-club",
+      "quilmes-cricket-club"
+    ],
+    "summary": "Final 1900 table as printed by RSSSF (position, club, played-won-drawn-lost, goals, points): 1 buenos-aires-english-high-school 6-5-1-0 18:3 11; 2 lomas-athletic 6-2-1-3 9:9 5; 3 belgrano-athletic-club 6-2-0-4 8:13 4; 4 quilmes-cricket-club 6-2-0-4 9:19 4. Champions: English High School Athletic Club (en Wikipedia: its first title; top scorer Spencer Leonard, 8 goals).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1900.html",
+      "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "en Wikipedia prints the same figures; its infobox says 11 matches although a four-team double round-robin is 12. RSSSF 'Quilmes' v en Wikipedia 'Quilmes Rovers returned as Quilmes Atletico Club': club mapping follows the staged quilmes-cricket-club note. Reference only (D17)."
+  },
+  {
+    "id": "history-1900-title-secured",
+    "kind": "other",
+    "date": "1900-08-15",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "quilmes-cricket-club"
+    ],
+    "summary": "RSSSF: English High School secured the title in the round of 15 August 1900 (5-0 v Quilmes).",
+    "confidence": "medium",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1900.html"
+    ],
+    "notes": "Reference only (D17)."
+  },
+  {
+    "id": "history-1900-members-change",
+    "kind": "other",
+    "date": "1900",
+    "clubs": [
+      "buenos-aires-english-high-school",
+      "quilmes-cricket-club",
+      "lobos-athletic-club",
+      "lanus-athletic-club"
+    ],
+    "summary": "en Wikipedia: English High School and Quilmes entered the top flight, replacing Lobos Athletic Club and Lanus Athletic; the page does not say how or why. It also says Quilmes Rovers returned as Quilmes Atletico Club and that English High School's members rejoined the club to request affiliation with the Association.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1900_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "Year only; RSSSF prints no such note. The staged lobos-athletic-club note says the league barred Lobos in 1900 (ground over 30 km from the capital). Reference only (D17)."
+  }
+]

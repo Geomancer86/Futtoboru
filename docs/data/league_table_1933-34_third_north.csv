@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1933-34,1,barnsley,42,27,8,7,118,61,62,champions; promoted,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,2,chesterfield-fc,42,27,7,8,86,43,61,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,3,stockport-county,42,24,11,7,115,52,59,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,4,walsall,42,23,7,12,97,60,53,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,5,doncaster-rovers,42,22,9,11,83,61,53,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,6,wrexham,42,23,5,14,102,73,51,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,7,tranmere-rovers,42,20,7,15,84,63,47,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,8,barrow,42,19,9,14,116,94,47,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,9,halifax-town,42,20,4,18,80,91,44,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,10,chester,42,17,6,19,89,86,40,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,11,hartlepools-united,42,16,7,19,89,93,39,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,12,york-city,42,15,8,19,71,74,38,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,13,carlisle-united,42,15,8,19,66,81,38,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,14,crewe-alexandra,42,15,6,21,81,97,36,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,15,new-brighton,42,14,8,20,62,87,36,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,16,darlington,42,13,9,20,70,101,35,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,17,mansfield-town,42,11,12,19,81,88,34,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,18,southport-central,42,8,17,17,63,90,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,19,south-shields,42,12,9,21,76,110,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,20,accrington-stanley,42,13,7,22,65,101,33,,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,21,rotherham-united,42,10,8,24,53,91,28,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League
+1933-34,22,rochdale,42,9,6,27,53,103,24,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1933%E2%80%9334_Football_League

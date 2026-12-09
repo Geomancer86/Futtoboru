@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1901,1,buenos-aires-english-high-school,6,6,0,0,10,1,12,champions,SRC:https://www.rsssf.org/tablesa/arg1901.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)
+1901,2,belgrano-athletic-club,6,3,0,3,14,9,6,,SRC:https://www.rsssf.org/tablesa/arg1901.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)
+1901,3,quilmes-cricket-club,6,2,0,4,9,15,4,,SRC:https://www.rsssf.org/tablesa/arg1901.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)
+1901,4,lomas-athletic,6,1,0,5,3,11,2,,SRC:https://www.rsssf.org/tablesa/arg1901.html SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1901_(Argentina)

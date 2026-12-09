@@ -1,0 +1,57 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1923-04-15,bangu-athletic-club,botafogo-football-club,3,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-04-15,sao-cristovao-rio,america-football-club-rio,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-04-15,vasco-da-gama,andarahy-rio,,,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm; printed score 1-1; points awarded to Vasco by the League on 23 May because Andarahy fielded Joao Martins (Joaozinho), irregular for an unpaid fine; Superior Council rejected Andarahy appeal 11 Aug"
+1923-04-22,bangu-athletic-club,america-football-club-rio,6,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-04-22,botafogo-football-club,vasco-da-gama,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-04-22,andarahy-rio,sao-cristovao-rio,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm; printed score 0-0; points awarded to Sao Cristovao on 4 May for the same reason (Joaozinho); Superior Council rejected Andarahy appeal 21 Jul
+1923-04-29,clube-de-regatas-do-flamengo,vasco-da-gama,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-04-29,bangu-athletic-club,fluminense-football-club,1,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-04-29,andarahy-rio,america-football-club-rio,0,0,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm; America was awarded the points on 17 May for the same reason, but on 21 Jul the Superior Council upheld Andarahy appeal against the removal of its point; printed score kept"
+1923-05-06,fluminense-football-club,botafogo-football-club,3,5,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-06,sao-cristovao-rio,clube-de-regatas-do-flamengo,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-13,andarahy-rio,bangu-athletic-club,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-13,america-football-club-rio,vasco-da-gama,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-13,clube-de-regatas-do-flamengo,fluminense-football-club,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-20,bangu-athletic-club,sao-cristovao-rio,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-20,vasco-da-gama,fluminense-football-club,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-20,america-football-club-rio,botafogo-football-club,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-27,america-football-club-rio,fluminense-football-club,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-05-27,clube-de-regatas-do-flamengo,botafogo-football-club,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-03,clube-de-regatas-do-flamengo,andarahy-rio,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-03,vasco-da-gama,bangu-athletic-club,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-03,sao-cristovao-rio,botafogo-football-club,6,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-10,fluminense-football-club,andarahy-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-10,sao-cristovao-rio,vasco-da-gama,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-10,america-football-club-rio,clube-de-regatas-do-flamengo,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-17,botafogo-football-club,andarahy-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-17,sao-cristovao-rio,fluminense-football-club,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-17,clube-de-regatas-do-flamengo,bangu-athletic-club,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-24,botafogo-football-club,bangu-athletic-club,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-24,andarahy-rio,vasco-da-gama,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-06-24,america-football-club-rio,sao-cristovao-rio,0,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-01,vasco-da-gama,botafogo-football-club,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-01,america-football-club-rio,bangu-athletic-club,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-08,botafogo-football-club,fluminense-football-club,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-08,sao-cristovao-rio,andarahy-rio,6,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-08,vasco-da-gama,clube-de-regatas-do-flamengo,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-14,fluminense-football-club,clube-de-regatas-do-flamengo,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-14,botafogo-football-club,sao-cristovao-rio,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-14,bangu-athletic-club,andarahy-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-22,sao-cristovao-rio,bangu-athletic-club,5,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-22,vasco-da-gama,america-football-club-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-22,andarahy-rio,fluminense-football-club,2,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm; O Imparcial reported on 26 Jul that Fluminense would be awarded the points (Andarahy fielded Franklin, transfer fee unpaid); not confirmed in period sources and the printed table keeps the draw; printed score kept"
+1923-07-29,fluminense-football-club,vasco-da-gama,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-07-29,bangu-athletic-club,clube-de-regatas-do-flamengo,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-05,fluminense-football-club,bangu-athletic-club,6,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-05,botafogo-football-club,clube-de-regatas-do-flamengo,1,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-05,america-football-club-rio,andarahy-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-12,fluminense-football-club,america-football-club-rio,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-12,andarahy-rio,clube-de-regatas-do-flamengo,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-12,vasco-da-gama,sao-cristovao-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-19,clube-de-regatas-do-flamengo,sao-cristovao-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-19,botafogo-football-club,america-football-club-rio,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-19,bangu-athletic-club,vasco-da-gama,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-26,fluminense-football-club,sao-cristovao-rio,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-26,clube-de-regatas-do-flamengo,america-football-club-rio,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm
+1923-08-26,andarahy-rio,botafogo-football-club,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1923.htm; printed 0-WO (marker on Botafogo); Botafogo did not appear

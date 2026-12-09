@@ -1,0 +1,203 @@
+{
+  "_comment": "RP-05: positions from the Wikipedia club list pages (GK/FW/FB/HB only).",
+  "rows": [
+    {
+      "person": "les-allen-1937",
+      "nameAsPrinted": "Les Allen",
+      "club": "queens-park-rangers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "mike-keen-1940",
+      "nameAsPrinted": "Mike Keen",
+      "club": "queens-park-rangers",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "stuart-leary-1933",
+      "nameAsPrinted": "Stuart Leary",
+      "club": "queens-park-rangers",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "peter-springett-1946",
+      "nameAsPrinted": "Peter Springett",
+      "club": "queens-park-rangers",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Queens_Park_Rangers_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "john-simpson-1933",
+      "nameAsPrinted": "John Simpson",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "brian-yeo-1944",
+      "nameAsPrinted": "Brian Yeo",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "brian-gibbs-1936",
+      "nameAsPrinted": "Brian Gibbs",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "john-meredith-1940",
+      "nameAsPrinted": "John Meredith",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "bill-brown-1943",
+      "nameAsPrinted": "Bill Brown",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "charlie-rackstraw-1938",
+      "nameAsPrinted": "Charlie Rackstraw",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "ron-newman-1934",
+      "nameAsPrinted": "Ron Newman",
+      "club": "new-brompton",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "dennis-brown-1944",
+      "nameAsPrinted": "Dennis Brown",
+      "club": "swindon-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "peter-downsborough-1943",
+      "nameAsPrinted": "Peter Downsborough",
+      "club": "swindon-town",
+      "season": "1965-66",
+      "position": "goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "don-rogers-1945",
+      "nameAsPrinted": "Don Rogers",
+      "club": "swindon-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Swindon_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "exact",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "graham-taylor-1944",
+      "nameAsPrinted": "Graham Taylor",
+      "club": "grimsby-town",
+      "season": "1965-66",
+      "position": "full-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "matt-tees-1939",
+      "nameAsPrinted": "Matt Tees",
+      "club": "grimsby-town",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Grimsby_Town_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "billy-houghton-1939",
+      "nameAsPrinted": "Billy Houghton",
+      "club": "watford",
+      "season": "1965-66",
+      "position": "half-back",
+      "source": "https://en.wikipedia.org/wiki/List_of_Watford_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    },
+    {
+      "person": "peter-mcnamee-1935",
+      "nameAsPrinted": "Peter McNamee",
+      "club": "peterborough-united",
+      "season": "1965-66",
+      "position": "forward",
+      "source": "https://en.wikipedia.org/wiki/List_of_Peterborough_United_F.C._players",
+      "confidence": "medium",
+      "idMatch": "new",
+      "note": "Club list page prints the position next to his club years"
+    }
+  ]
+}

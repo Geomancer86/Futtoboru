@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1937-38,1,millwall-athletic,42,23,10,9,83,37,56,champions; promoted,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,2,bristol-city,42,21,13,8,68,40,55,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,3,queens-park-rangers,42,22,9,11,80,47,53,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,4,watford,42,21,11,10,73,43,53,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,5,brighton-and-hove-albion,42,21,9,12,64,44,51,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,6,reading,42,20,11,11,71,63,51,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,7,crystal-palace,42,18,12,12,67,47,48,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,8,swindon-town,42,17,10,15,49,49,44,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,9,northampton-town,42,17,9,16,51,57,43,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,10,cardiff-city,42,15,12,15,67,54,42,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,11,notts-county,42,16,9,17,50,50,41,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,12,southend-united,42,15,10,17,70,68,40,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,13,afc-bournemouth,42,14,12,16,56,57,40,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,14,mansfield-town,42,15,9,18,62,67,39,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,15,bristol-rovers,42,13,13,16,46,61,39,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,16,newport-county,42,11,16,15,43,52,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,17,exeter-city,42,13,12,17,57,70,38,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,18,aldershot,42,15,5,22,39,59,35,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,19,clapton-orient,42,13,7,22,42,61,33,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,20,torquay-united,42,9,12,21,38,73,30,,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,21,walsall,42,11,7,24,52,88,29,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League
+1937-38,22,new-brompton,42,10,6,26,36,77,26,failed re-election; demoted,SRC:https://en.wikipedia.org/wiki/1937%E2%80%9338_Football_League

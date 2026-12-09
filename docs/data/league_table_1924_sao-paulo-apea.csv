@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1924,1,sport-club-corinthians-paulista,17,12,1,4,46,23,25,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,2,clube-athletico-paulistano,17,10,3,4,31,15,23,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,3,associacao-atletica-sao-bento-sao-paulo,17,9,4,4,30,20,22,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,4,santos-futebol-clube,17,9,3,5,44,29,21,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,5,club-athletico-ypiranga-sao-paulo,17,9,2,6,29,24,20,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,6,esporte-clube-sirio,17,6,5,6,29,26,17,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,7,bras-sao-paulo,16,3,4,9,24,41,10,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,8,portuguesa-sao-paulo,16,3,2,11,18,39,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm
+1924,9,athletica-das-palmeiras-sao-paulo,10,4,0,6,21,28,8,R-842: table recomputed to the 25 May Germania 2-1 Palmeiras result: pt Wikipedia 1924 table (first-round part) and the RSSSF match list agree; RSSSF table printed it as a Palmeiras win,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm;SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1924
+1924,10,germania-sao-paulo,10,3,1,6,17,20,7,R-842: table recomputed to the 25 May Germania 2-1 Palmeiras result: pt Wikipedia 1924 table (first-round part) and the RSSSF match list agree; RSSSF table printed it as a Palmeiras win,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm;SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1924
+1924,11,internacional-sao-paulo,10,0,3,7,8,32,3,eliminated after the first round,SRC:http://www.rsssfbrasil.com/tablessz/sp1924.htm

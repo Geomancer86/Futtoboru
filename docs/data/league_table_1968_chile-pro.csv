@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1968,1,santiago-wanderers,18,11,3,4,37,20,25,champions (Torneo Nacional),https://www.rsssf.org/tablesc/chile68.html
+1968,2,universidad-catolica,18,10,4,4,42,25,24,won the second-place play-off (score not printed),https://www.rsssf.org/tablesc/chile68.html
+1968,3,universidad-de-chile,18,9,6,3,31,17,24,,https://www.rsssf.org/tablesc/chile68.html
+1968,4,palestino,18,7,6,5,37,34,20,,https://www.rsssf.org/tablesc/chile68.html
+1968,5,huachipato-talcahuano,18,7,3,8,18,20,17,,https://www.rsssf.org/tablesc/chile68.html
+1968,6,audax-italiano,18,5,5,8,29,36,15,,https://www.rsssf.org/tablesc/chile68.html
+1968,7,green-cross-temuco,18,5,5,8,20,26,15,,https://www.rsssf.org/tablesc/chile68.html
+1968,8,deportes-concepcion,18,4,6,8,21,28,14,,https://www.rsssf.org/tablesc/chile68.html
+1968,9,santiago-morning,18,5,4,9,32,46,14,,https://www.rsssf.org/tablesc/chile68.html
+1968,10,everton-vina-del-mar,18,4,4,10,20,35,12,,https://www.rsssf.org/tablesc/chile68.html

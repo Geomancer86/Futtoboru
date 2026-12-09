@@ -1,0 +1,31 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1895-05-10,quilmes-rovers,buenos-aires-english-high-school,1,3,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-05-19,retiro-athletic-club,lomas-athletic,1,1,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-05-23,flores-athletic,quilmes-rovers,4,0,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-05-23,lomas-athletic,buenos-aires-english-high-school,8,1,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-05-25,lomas-athletic,lomas-academy,2,1,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-05-25,retiro-athletic-club,buenos-aires-english-high-school,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): Retiro (w-l) won, score not printed"
+1895-05-26,flores-athletic,lomas-athletic,0,2,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-02,retiro-athletic-club,flores-athletic,0,3,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-08,lomas-academy,buenos-aires-english-high-school,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): Lomas Academicals (w-l) won, score not printed"
+1895-06-13,flores-athletic,buenos-aires-english-high-school,3,0,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-13,lomas-athletic,quilmes-rovers,4,0,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-15,buenos-aires-english-high-school,retiro-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): English High School (w-l) won, score not printed"
+1895-06-15,quilmes-rovers,lomas-academy,1,9,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-24,lomas-academy,flores-athletic,0,3,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-24,quilmes-rovers,retiro-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-06-29,buenos-aires-english-high-school,quilmes-rovers,8,0,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-07-09,lomas-academy,lomas-athletic,2,5,,SRC:https://www.rsssf.org/tablesa/arg1895.html;at Lomas Athletic Club
+1895-07-13,retiro-athletic-club,lomas-academy,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): Lomas Academicals won (l-w), score not printed"
+1895-07-14,lomas-academy,retiro-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-07-20,buenos-aires-english-high-school,lomas-academy,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): drawn (d-d), score not printed"
+1895-07-21,lomas-athletic,flores-athletic,4,2,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-07-27,quilmes-rovers,lomas-athletic,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): drawn (d-d), score not printed"
+1895-08-04,flores-athletic,retiro-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-08-15,buenos-aires-english-high-school,flores-athletic,0,3,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-08-15,lomas-academy,quilmes-rovers,,,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;result not found (RSSSF): Lomas Academicals (w-l) won, score not printed"
+1895-08-25,lomas-athletic,retiro-athletic-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+,quilmes-rovers,flores-athletic,3,1,,"SRC:https://www.rsssf.org/tablesa/arg1895.html;date printed only as ""Jun 29 to Aug 30"" (RSSSF), no single date; es Wikipedia dates it 30 Aug; one source gives a date range, left blank"
+1895-08-30,buenos-aires-english-high-school,lomas-athletic,,,,SRC:https://www.rsssf.org/tablesa/arg1895.html;walkover to Lomas Athletic (lp-wp): English High School did not show up; no score
+1895-08-30,flores-athletic,lomas-academy,0,5,,SRC:https://www.rsssf.org/tablesa/arg1895.html
+1895-08-30,retiro-athletic-club,quilmes-rovers,0,5,,SRC:https://www.rsssf.org/tablesa/arg1895.html

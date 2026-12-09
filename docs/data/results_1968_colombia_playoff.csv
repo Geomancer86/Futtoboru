@@ -1,0 +1,5 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1968-12-12,deportivo-cali,union-magdalena,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1968;final first leg (Cali)
+1968-12-15,union-magdalena,deportivo-cali,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1968;final second leg (Santa Marta); Union Magdalena champions 3-2 on aggregate
+1968-12-12,millonarios,junior-barranquilla,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1968;third-place playoff first leg (Bogota)
+1968-12-15,junior-barranquilla,millonarios,4,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1968;third-place playoff second leg (Barranquilla); Millonarios third 6-5 on aggregate

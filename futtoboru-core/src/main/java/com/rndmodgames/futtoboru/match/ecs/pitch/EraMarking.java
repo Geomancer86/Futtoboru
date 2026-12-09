@@ -2,7 +2,7 @@ package com.rndmodgames.futtoboru.match.ecs.pitch;
 
 /**
  * Pitch markings that came after 1888-89 (docs/data/history/ERA_TIMELINE.md). None exists in 1888-89: only the
- * boundary lines, goals and corner flags (V2 §1). They switch on by season in {@link PitchParams#forSeason}.
+ * boundary lines, goals and corner flags (V2 §1). They switch on by season in {@link PitchParams#forSeason}, or by the day from the era data ({@link PitchParams#forEra}, ERA-94: {@code rules.penaltyArea}).
  */
 public enum EraMarking {
     /** June 1891 (IFAB): a line across the pitch 12 yd from each goal line; penalty for fouls inside it. */

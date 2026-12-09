@@ -1,0 +1,2747 @@
+[
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "newells-old-boys",
+    "away": "banfield-athletic-club",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Central Cordoba"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "club-atletico-lanus",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "racing-club-avellaneda",
+    "away": "chacarita-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "ferro-carril-oeste",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "argentinos-juniors",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "club-atletico-huracan",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "boca-juniors",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "platense",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at River Plate"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-18",
+    "home": "estudiantes-la-plata",
+    "away": "rosario-central",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "banfield-athletic-club",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "rosario-central",
+    "away": "platense",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "club-atletico-independiente",
+    "away": "boca-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "velez-sarsfield",
+    "away": "club-atletico-huracan",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "club-atletico-atlanta",
+    "away": "argentinos-juniors",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "san-lorenzo-de-almagro",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "river-plate-buenos-aires",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "chacarita-juniors",
+    "away": "club-atletico-lanus",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-25",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "newells-old-boys",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-28",
+    "home": "boca-juniors",
+    "away": "rosario-central",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-28",
+    "home": "platense",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "banfield-athletic-club",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "newells-old-boys",
+    "away": "chacarita-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "club-atletico-lanus",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "racing-club-avellaneda",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "ferro-carril-oeste",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "argentinos-juniors",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-04-29",
+    "home": "club-atletico-huracan",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "banfield-athletic-club",
+    "away": "platense",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "estudiantes-la-plata",
+    "away": "boca-juniors",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "rosario-central",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "club-atletico-independiente",
+    "away": "argentinos-juniors",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "velez-sarsfield",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "club-atletico-atlanta",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 3,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "san-lorenzo-de-almagro",
+    "away": "club-atletico-lanus",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "river-plate-buenos-aires",
+    "away": "newells-old-boys",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-02",
+    "home": "chacarita-juniors",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "chacarita-juniors",
+    "away": "banfield-athletic-club",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "newells-old-boys",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "club-atletico-lanus",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "racing-club-avellaneda",
+    "away": "velez-sarsfield",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "ferro-carril-oeste",
+    "away": "club-atletico-independiente",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "argentinos-juniors",
+    "away": "rosario-central",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "club-atletico-huracan",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-09",
+    "home": "boca-juniors",
+    "away": "platense",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-12",
+    "home": "velez-sarsfield",
+    "away": "club-atletico-lanus",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-12",
+    "home": "club-atletico-atlanta",
+    "away": "newells-old-boys",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-12",
+    "home": "san-lorenzo-de-almagro",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-12",
+    "home": "river-plate-buenos-aires",
+    "away": "chacarita-juniors",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-13",
+    "home": "banfield-athletic-club",
+    "away": "boca-juniors",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-13",
+    "home": "estudiantes-la-plata",
+    "away": "argentinos-juniors",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-13",
+    "home": "platense",
+    "away": "club-atletico-huracan",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-13",
+    "home": "rosario-central",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "river-plate-buenos-aires",
+    "away": "banfield-athletic-club",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "chacarita-juniors",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "newells-old-boys",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "club-atletico-lanus",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "racing-club-avellaneda",
+    "away": "rosario-central",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "ferro-carril-oeste",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "argentinos-juniors",
+    "away": "platense",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-16",
+    "home": "club-atletico-huracan",
+    "away": "boca-juniors",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "banfield-athletic-club",
+    "away": "club-atletico-huracan",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "boca-juniors",
+    "away": "argentinos-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "platense",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "estudiantes-la-plata",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "rosario-central",
+    "away": "club-atletico-lanus",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "club-atletico-independiente",
+    "away": "newells-old-boys",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "velez-sarsfield",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "club-atletico-atlanta",
+    "away": "chacarita-juniors",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-22",
+    "home": "san-lorenzo-de-almagro",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "san-lorenzo-de-almagro",
+    "away": "banfield-athletic-club",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "river-plate-buenos-aires",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "chacarita-juniors",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "newells-old-boys",
+    "away": "rosario-central",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "club-atletico-lanus",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "racing-club-avellaneda",
+    "away": "platense",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "ferro-carril-oeste",
+    "away": "boca-juniors",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-25",
+    "home": "argentinos-juniors",
+    "away": "club-atletico-huracan",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "banfield-athletic-club",
+    "away": "argentinos-juniors",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "club-atletico-huracan",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "boca-juniors",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "platense",
+    "away": "club-atletico-lanus",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "estudiantes-la-plata",
+    "away": "newells-old-boys",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "rosario-central",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "club-atletico-independiente",
+    "away": "chacarita-juniors",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "velez-sarsfield",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-05-29",
+    "home": "club-atletico-atlanta",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "club-atletico-atlanta",
+    "away": "banfield-athletic-club",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "san-lorenzo-de-almagro",
+    "away": "velez-sarsfield",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "river-plate-buenos-aires",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "chacarita-juniors",
+    "away": "rosario-central",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "newells-old-boys",
+    "away": "platense",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "club-atletico-lanus",
+    "away": "boca-juniors",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "racing-club-avellaneda",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-13",
+    "home": "ferro-carril-oeste",
+    "away": "argentinos-juniors",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "banfield-athletic-club",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "argentinos-juniors",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "club-atletico-huracan",
+    "away": "club-atletico-lanus",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "boca-juniors",
+    "away": "newells-old-boys",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "platense",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "estudiantes-la-plata",
+    "away": "chacarita-juniors",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "rosario-central",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "club-atletico-independiente",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Racing Club"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-17",
+    "home": "velez-sarsfield",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "velez-sarsfield",
+    "away": "banfield-athletic-club",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "club-atletico-atlanta",
+    "away": "club-atletico-independiente",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "san-lorenzo-de-almagro",
+    "away": "rosario-central",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "river-plate-buenos-aires",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "chacarita-juniors",
+    "away": "platense",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "boca-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "newells-old-boys",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "club-atletico-lanus",
+    "away": "argentinos-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-20",
+    "home": "racing-club-avellaneda",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "banfield-athletic-club",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "ferro-carril-oeste",
+    "away": "club-atletico-lanus",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "argentinos-juniors",
+    "away": "newells-old-boys",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "club-atletico-huracan",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "boca-juniors",
+    "away": "chacarita-juniors",
+    "homeGoals": 7,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "platense",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "estudiantes-la-plata",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "rosario-central",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-06-27",
+    "home": "club-atletico-independiente",
+    "away": "velez-sarsfield",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Racing Club"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "club-atletico-independiente",
+    "away": "banfield-athletic-club",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Racing Club"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "velez-sarsfield",
+    "away": "rosario-central",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "club-atletico-atlanta",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "san-lorenzo-de-almagro",
+    "away": "platense",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "river-plate-buenos-aires",
+    "away": "boca-juniors",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "chacarita-juniors",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "argentinos-juniors",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "newells-old-boys",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-04",
+    "home": "club-atletico-lanus",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-09",
+    "home": "banfield-athletic-club",
+    "away": "club-atletico-lanus",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-09",
+    "home": "club-atletico-huracan",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "racing-club-avellaneda",
+    "away": "newells-old-boys",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "ferro-carril-oeste",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 5,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "argentinos-juniors",
+    "away": "chacarita-juniors",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "boca-juniors",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "platense",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "estudiantes-la-plata",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-11",
+    "home": "rosario-central",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-18",
+    "home": "club-atletico-atlanta",
+    "away": "boca-juniors",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-18",
+    "home": "river-plate-buenos-aires",
+    "away": "argentinos-juniors",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-18",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-07-18",
+    "home": "newells-old-boys",
+    "away": "club-atletico-lanus",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-05",
+    "home": "chacarita-juniors",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-05",
+    "home": "club-atletico-huracan",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-05",
+    "home": "banfield-athletic-club",
+    "away": "rosario-central",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-05",
+    "home": "velez-sarsfield",
+    "away": "platense",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-20",
+    "home": "club-atletico-independiente",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "banfield-athletic-club",
+    "away": "newells-old-boys",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "club-atletico-lanus",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "chacarita-juniors",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "river-plate-buenos-aires",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "san-lorenzo-de-almagro",
+    "away": "argentinos-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Huracan"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "club-atletico-atlanta",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "velez-sarsfield",
+    "away": "boca-juniors",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-12",
+    "home": "rosario-central",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-17",
+    "home": "club-atletico-independiente",
+    "away": "platense",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "estudiantes-la-plata",
+    "away": "banfield-athletic-club",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "platense",
+    "away": "rosario-central",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "boca-juniors",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "club-atletico-huracan",
+    "away": "velez-sarsfield",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "argentinos-juniors",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "ferro-carril-oeste",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "racing-club-avellaneda",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "club-atletico-lanus",
+    "away": "chacarita-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-19",
+    "home": "newells-old-boys",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "banfield-athletic-club",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "chacarita-juniors",
+    "away": "newells-old-boys",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "river-plate-buenos-aires",
+    "away": "club-atletico-lanus",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "san-lorenzo-de-almagro",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "club-atletico-atlanta",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "velez-sarsfield",
+    "away": "argentinos-juniors",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "club-atletico-independiente",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "rosario-central",
+    "away": "boca-juniors",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-09-26",
+    "home": "estudiantes-la-plata",
+    "away": "platense",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "platense",
+    "away": "banfield-athletic-club",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "boca-juniors",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "club-atletico-huracan",
+    "away": "rosario-central",
+    "homeGoals": 0,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "argentinos-juniors",
+    "away": "club-atletico-independiente",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "ferro-carril-oeste",
+    "away": "velez-sarsfield",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "racing-club-avellaneda",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "club-atletico-lanus",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "newells-old-boys",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-03",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "chacarita-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-07",
+    "home": "club-atletico-atlanta",
+    "away": "club-atletico-lanus",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "banfield-athletic-club",
+    "away": "chacarita-juniors",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "river-plate-buenos-aires",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "san-lorenzo-de-almagro",
+    "away": "newells-old-boys",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "velez-sarsfield",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "club-atletico-independiente",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "rosario-central",
+    "away": "argentinos-juniors",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "estudiantes-la-plata",
+    "away": "club-atletico-huracan",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-10",
+    "home": "platense",
+    "away": "boca-juniors",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "boca-juniors",
+    "away": "banfield-athletic-club",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "club-atletico-huracan",
+    "away": "platense",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "argentinos-juniors",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "ferro-carril-oeste",
+    "away": "rosario-central",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "racing-club-avellaneda",
+    "away": "club-atletico-independiente",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "club-atletico-lanus",
+    "away": "velez-sarsfield",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "newells-old-boys",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-17",
+    "home": "chacarita-juniors",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "banfield-athletic-club",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "san-lorenzo-de-almagro",
+    "away": "chacarita-juniors",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "club-atletico-atlanta",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "velez-sarsfield",
+    "away": "newells-old-boys",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "club-atletico-independiente",
+    "away": "club-atletico-lanus",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "rosario-central",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "estudiantes-la-plata",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "platense",
+    "away": "argentinos-juniors",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-24",
+    "home": "boca-juniors",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-27",
+    "home": "newells-old-boys",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "club-atletico-huracan",
+    "away": "banfield-athletic-club",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "argentinos-juniors",
+    "away": "boca-juniors",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "ferro-carril-oeste",
+    "away": "platense",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "racing-club-avellaneda",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "club-atletico-lanus",
+    "away": "rosario-central",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "chacarita-juniors",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-10-31",
+    "home": "river-plate-buenos-aires",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-06",
+    "home": "estudiantes-la-plata",
+    "away": "club-atletico-lanus",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "banfield-athletic-club",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "club-atletico-atlanta",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "velez-sarsfield",
+    "away": "chacarita-juniors",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "club-atletico-independiente",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "rosario-central",
+    "away": "newells-old-boys",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "platense",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "boca-juniors",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-07",
+    "home": "club-atletico-huracan",
+    "away": "argentinos-juniors",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-10",
+    "home": "newells-old-boys",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-10",
+    "home": "chacarita-juniors",
+    "away": "club-atletico-independiente",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-10",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "rosario-central",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-11",
+    "home": "argentinos-juniors",
+    "away": "banfield-athletic-club",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-11",
+    "home": "ferro-carril-oeste",
+    "away": "club-atletico-huracan",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-11",
+    "home": "racing-club-avellaneda",
+    "away": "boca-juniors",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-11",
+    "home": "club-atletico-lanus",
+    "away": "platense",
+    "homeGoals": 1,
+    "awayGoals": 4,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-11",
+    "home": "river-plate-buenos-aires",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-11",
+    "home": "san-lorenzo-de-almagro",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-13",
+    "home": "estudiantes-la-plata",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "banfield-athletic-club",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "velez-sarsfield",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 3,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "club-atletico-independiente",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "rosario-central",
+    "away": "chacarita-juniors",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "platense",
+    "away": "newells-old-boys",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "boca-juniors",
+    "away": "club-atletico-lanus",
+    "homeGoals": 5,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "club-atletico-huracan",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-14",
+    "home": "argentinos-juniors",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 2,
+    "awayGoals": 3,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-19",
+    "home": "chacarita-juniors",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "ferro-carril-oeste",
+    "away": "banfield-athletic-club",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "racing-club-avellaneda",
+    "away": "argentinos-juniors",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "club-atletico-lanus",
+    "away": "club-atletico-huracan",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "newells-old-boys",
+    "away": "boca-juniors",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "platense",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "river-plate-buenos-aires",
+    "away": "rosario-central",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "san-lorenzo-de-almagro",
+    "away": "club-atletico-independiente",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-21",
+    "home": "club-atletico-atlanta",
+    "away": "velez-sarsfield",
+    "homeGoals": 4,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-26",
+    "home": "rosario-central",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-26",
+    "home": "club-atletico-independiente",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "banfield-athletic-club",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "estudiantes-la-plata",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "platense",
+    "away": "chacarita-juniors",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "boca-juniors",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "club-atletico-huracan",
+    "away": "newells-old-boys",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "argentinos-juniors",
+    "away": "club-atletico-lanus",
+    "homeGoals": 2,
+    "awayGoals": 5,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-11-28",
+    "home": "ferro-carril-oeste",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-02",
+    "home": "club-atletico-atlanta",
+    "away": "rosario-central",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-03",
+    "home": "newells-old-boys",
+    "away": "argentinos-juniors",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "racing-club-avellaneda",
+    "away": "banfield-athletic-club",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "club-atletico-lanus",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "club-atletico-huracan",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "chacarita-juniors",
+    "away": "boca-juniors",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "river-plate-buenos-aires",
+    "away": "platense",
+    "homeGoals": 2,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "san-lorenzo-de-almagro",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-04",
+    "home": "velez-sarsfield",
+    "away": "club-atletico-independiente",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-07",
+    "home": "estudiantes-la-plata",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "banfield-athletic-club",
+    "away": "club-atletico-independiente",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "rosario-central",
+    "away": "velez-sarsfield",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Newell's Old Boys"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "platense",
+    "away": "san-lorenzo-de-almagro",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "boca-juniors",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "club-atletico-huracan",
+    "away": "chacarita-juniors",
+    "homeGoals": 2,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "argentinos-juniors",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "ferro-carril-oeste",
+    "away": "newells-old-boys",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-08",
+    "home": "racing-club-avellaneda",
+    "away": "club-atletico-lanus",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-10",
+    "home": "club-atletico-atlanta",
+    "away": "platense",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "newells-old-boys",
+    "away": "racing-club-avellaneda",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "club-atletico-lanus",
+    "away": "banfield-athletic-club",
+    "homeGoals": 1,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "gimnasia-y-esgrima-la-plata",
+    "away": "ferro-carril-oeste",
+    "homeGoals": 1,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "chacarita-juniors",
+    "away": "argentinos-juniors",
+    "homeGoals": 0,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "river-plate-buenos-aires",
+    "away": "club-atletico-huracan",
+    "homeGoals": 4,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "san-lorenzo-de-almagro",
+    "away": "boca-juniors",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "velez-sarsfield",
+    "away": "estudiantes-la-plata",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-12",
+    "home": "club-atletico-independiente",
+    "away": "rosario-central",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-14",
+    "home": "estudiantes-la-plata",
+    "away": "club-atletico-independiente",
+    "homeGoals": 1,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-16",
+    "home": "ferro-carril-oeste",
+    "away": "chacarita-juniors",
+    "homeGoals": 2,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "rosario-central",
+    "away": "banfield-athletic-club",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "platense",
+    "away": "velez-sarsfield",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "boca-juniors",
+    "away": "club-atletico-atlanta",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "san-lorenzo-de-almagro",
+    "away": "club-atletico-huracan",
+    "homeGoals": 4,
+    "awayGoals": 2,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "argentinos-juniors",
+    "away": "river-plate-buenos-aires",
+    "homeGoals": 0,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html;at Atlanta"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "racing-club-avellaneda",
+    "away": "gimnasia-y-esgrima-la-plata",
+    "homeGoals": 3,
+    "awayGoals": 1,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  },
+  {
+    "edition": "argentine-primera-division-1965",
+    "date": "1965-12-19",
+    "home": "club-atletico-lanus",
+    "away": "newells-old-boys",
+    "homeGoals": 0,
+    "awayGoals": 0,
+    "source": "SRC:https://www.rsssf.org/tablesa/arg65.html"
+  }
+]

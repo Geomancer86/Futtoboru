@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "notes": "TB-11 (D90): how the tactics board looks. A colour is #RRGGBB or token:<theme token> (the theme stays the fallback). `eras` is the dated rule: the latest row whose `from` is on or before the game day names the skin shown until the player picks another.",
+  "skins": [
+    {
+      "id": "pitch",
+      "nameKey": "tb_skin_pitch",
+      "status": "active",
+      "source": "the board as built in TB-01 (a mown pitch), kept exactly",
+      "note": "today's look",
+      "ground": "token:pitch.grass",
+      "groundScale": 0.55,
+      "line": "token:pitch.line",
+      "lineAlpha": 0.6,
+      "lineWidth": 1.0,
+      "discRim": "token:pitch.line",
+      "discRounded": false,
+      "labelPlace": "token:text.muted",
+      "labelMan": "token:text.primary",
+      "labelRole": "token:text.secondary"
+    },
+    {
+      "id": "chalkboard",
+      "nameKey": "tb_skin_chalkboard",
+      "status": "placeholder",
+      "source": "placeholder: a dark slate with chalk lines, a look not a sourced fact",
+      "note": "dark slate, chalk lines",
+      "ground": "#26302B",
+      "groundScale": 1.0,
+      "line": "#F2F0E6",
+      "lineAlpha": 0.85,
+      "lineWidth": 1.4,
+      "discFill": "#303B35",
+      "discRim": "#F2F0E6",
+      "discRounded": false,
+      "labelPlace": "#B9BDB0",
+      "labelMan": "#F2F0E6",
+      "labelRole": "#D5D8CB"
+    },
+    {
+      "id": "magnetic",
+      "nameKey": "tb_skin_magnetic",
+      "status": "placeholder",
+      "source": "placeholder: a white tactics board with magnet discs, a look not a sourced fact",
+      "note": "pale board, dark lines, round magnets, faint stripes",
+      "ground": "#E9ECEF",
+      "groundScale": 1.0,
+      "line": "#2B2F36",
+      "lineAlpha": 0.8,
+      "lineWidth": 1.2,
+      "stripes": { "count": 8, "color": "#D6DBE0", "alpha": 0.5 },
+      "discFill": "#2F4F7F",
+      "discRim": "#14233A",
+      "discRounded": true,
+      "labelPlace": "#C9D6EA",
+      "labelMan": "#FFFFFF",
+      "labelRole": "#DDE6F4"
+    }
+  ],
+  "eras": [
+    { "id": "pitch-from-start", "from": "1888-04-01", "skin": "pitch", "source": "placeholder: every era shows the pitch (TB-11, question 4)" }
+  ]
+}

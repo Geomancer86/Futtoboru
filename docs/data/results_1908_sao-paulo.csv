@@ -1,0 +1,31 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1908-05-13,sao-paulo-athletic-club,internacional-de-santos,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-05-17,internacional-sao-paulo,germania-sao-paulo,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-05-24,clube-athletico-paulistano,internacional-de-santos,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-05-28,germania-sao-paulo,sport-club-americano-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-06-07,clube-athletico-paulistano,internacional-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-06-14,sport-club-americano-sao-paulo,internacional-de-santos,4,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-06-18,internacional-sao-paulo,sao-paulo-athletic-club,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-06-24,clube-athletico-paulistano,sao-paulo-athletic-club,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-06-28,clube-athletico-paulistano,sport-club-americano-sao-paulo,3,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-06-29,germania-sao-paulo,sao-paulo-athletic-club,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-07-12,internacional-de-santos,internacional-sao-paulo,0,5,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-07-19,germania-sao-paulo,internacional-de-santos,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-07-26,sport-club-americano-sao-paulo,sao-paulo-athletic-club,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908;awarded to sport-club-americano-sao-paulo; walkover, awarded to Americano (page prints WO-0)"
+1908-08-02,internacional-de-santos,clube-athletico-paulistano,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908;awarded to clube-athletico-paulistano; walkover, awarded to Paulistano (page prints 0-WO)"
+1908-08-09,internacional-sao-paulo,clube-athletico-paulistano,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-08-15,internacional-de-santos,sao-paulo-athletic-club,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908;awarded to sao-paulo-athletic-club; walkover, awarded to Sao Paulo Athletic (page prints 0-WO)"
+1908-08-23,sport-club-americano-sao-paulo,internacional-sao-paulo,1,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-08-30,clube-athletico-paulistano,germania-sao-paulo,2,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-09-07,sao-paulo-athletic-club,internacional-sao-paulo,1,4,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-09-08,sao-paulo-athletic-club,clube-athletico-paulistano,3,9,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-09-13,sao-paulo-athletic-club,sport-club-americano-sao-paulo,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908;awarded to sport-club-americano-sao-paulo; walkover, awarded to Americano (page prints 0-WO)"
+1908-09-20,internacional-sao-paulo,internacional-de-santos,,,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908;walkover; winner not stated here: the page prints 0-WO (which reads as a win for Internacional de Santos) but its table gives Internacional the points
+1908-09-27,germania-sao-paulo,clube-athletico-paulistano,1,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-10-04,germania-sao-paulo,internacional-sao-paulo,2,0,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-10-12,internacional-de-santos,sport-club-americano-sao-paulo,,,,"SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908;awarded to sport-club-americano-sao-paulo; walkover, awarded to Americano (page prints 0-WO)"
+1908-10-18,internacional-de-santos,germania-sao-paulo,0,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-10-25,internacional-sao-paulo,sport-club-americano-sao-paulo,2,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-11-02,sao-paulo-athletic-club,germania-sao-paulo,0,7,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-11-15,sport-club-americano-sao-paulo,clube-athletico-paulistano,4,1,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908
+1908-11-22,sport-club-americano-sao-paulo,germania-sao-paulo,0,2,,SRC:https://pt.wikipedia.org/wiki/Campeonato_Paulista_de_Futebol_de_1908

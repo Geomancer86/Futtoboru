@@ -8,8 +8,6 @@ import static org.junit.jupiter.api.Assertions.fail;
 
 import java.io.IOException;
 import java.io.InputStream;
-import java.io.InputStreamReader;
-import java.nio.charset.StandardCharsets;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -63,12 +61,11 @@ class MatchReportTests {
     @BeforeAll
     static void loadBundles() throws IOException {
         for (String name : BUNDLES) {
-            Properties p = new Properties();
             try (InputStream in = MatchReportTests.class.getResourceAsStream("/mods/language/" + name + ".properties")) {
                 assertNotNull(in, name);
-                p.load(new InputStreamReader(in, StandardCharsets.UTF_8));
             }
-            bundles.put(name, p);
+            // RULE-90: base bundle plus the language's fragments (BUILD.md BUNDLE-FRAG), as the game reads it
+            bundles.put(name, com.rndmodgames.localization.BundleFragments.builtIn(name.substring("BaseBundle_".length())));
         }
     }
 
@@ -81,6 +78,11 @@ class MatchReportTests {
         League league = new League();
         league.setId(game.getIdAllocator().nextId());
         league.setName("Football League");
+        // POL-01: a league match reads the League's laws, a friendly the era default
+        Competition leagueCompetition = new Competition();
+        leagueCompetition.setId(league.getId());
+        leagueCompetition.setDataId("football-league");
+        game.setAllLeagues(new ArrayList<>(List.of(leagueCompetition)));
         league.setLeagueClubs(new ArrayList<>(List.of(preston, burnley)));
         Authority authority = new Authority();
         authority.getLeagues().add(league);
@@ -159,7 +161,9 @@ class MatchReportTests {
     }
 
     private Match league(int[] home, int[] away) {
-        return match(Match.LEAGUE_MATCH, preston, burnley, home, away, true);
+        Match m = match(Match.LEAGUE_MATCH, preston, burnley, home, away, true);
+        m.setCompetitionId(game.getAllLeagues().get(0).getId());
+        return m;
     }
 
     private static int[] mins(int... m) {

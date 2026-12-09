@@ -1,9 +1,10 @@
 package com.rndmodgames.futtoboru.match.ecs.events;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import java.util.Arrays;
 
 import com.badlogic.ashley.core.Entity;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
@@ -14,6 +15,7 @@ import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
 import com.rndmodgames.futtoboru.match.ecs.action.PossessionComponent;
 import com.rndmodgames.futtoboru.match.ecs.ball.BallComponent;
+import com.rndmodgames.futtoboru.match.ecs.ball.BallSystem;
 import com.rndmodgames.futtoboru.match.ecs.body.AthleteComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.BodyComponent;
 import com.rndmodgames.futtoboru.match.ecs.body.ContactRecord;
@@ -41,7 +43,14 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.RestartType;
  *     SENDING_OFF [key];</li>
  * <li>INJURY from a contact: knock [extended], passenger or carried off [key]; LACE_CUT [key];</li>
  * <li>HEAVY_BALL once the wet leather has gained {@link #HEAVY_BALL_GAIN} of its dry mass [extended];</li>
- * <li>HALF_TIME and FULL_TIME with the score [key].</li>
+ * <li>HALF_TIME and FULL_TIME with the score [key];</li>
+ * <li>EV-POST ({@link ChanceDetector}): WOODWORK when the ball strikes a post or the bar in play [key], NEAR_MISS
+ *     when an untouched shot goes out close to the frame [extended], and the big-save mark of a SAVE;</li>
+ * <li>MD-02h, for the team stats of a match nobody watched ({@link StatsDetector}) [full, no reporter's line]: PASS,
+ *     CHARGE (fair, forbidden, ball won), CORNER, FREE_KICK and BALL_CONTROL;</li>
+ * <li>ECS-PEN-TAKER: PENALTY once a penalty kick (from 1891) is settled: scored, saved by the keeper, or missed (out,
+ *     the woodwork and back, any other touch first) [key]; PEN-WHISTLE: PENALTY_AWARDED on the tick the penalty is
+ *     given, appealed or the referee's own call [full].</li>
  * </ul>
  */
 public final class MatchEventDetector {
@@ -61,6 +70,7 @@ public final class MatchEventDetector {
     private final ActionSystem actions;
     private final ContactSystem contacts;
     private final LawsSystem laws;
+    private final BallSystem ballSystem;
     private final MatchEventLog log;
     private final double heavyMassKg;
     private final long saveWindowTicks;
@@ -69,12 +79,31 @@ public final class MatchEventDetector {
     private final int[] teamOf;
     private final int[] slotOf;
     private final AthleteComponent[] athleteOf;
+    /** MD-02h: the stat events. */
+    private final StatsDetector stats;
+    /** EV-POST: woodwork, near misses, big saves. */
+    private final ChanceDetector chances;
+    /** The ball was in play at the end of the last tick (the start of this one). */
+    private boolean wasInPlay;
+    /** The ball's possession once it exists ({@link #possession()}). */
+    private PossessionComponent possession;
+
+    /** E-23: notes the toss at tick 0 (call once, before the first tick). */
+    public void logToss(com.rndmodgames.futtoboru.match.ecs.pitch.Team winner,
+            com.rndmodgames.futtoboru.match.ecs.pitch.PitchEnd defends) {
+        log.add(0, MatchEventType.TOSS, winner.ordinal(), -1, -1, 0, 0, defends.ordinal());
+    }
 
     private boolean nextKickOffOpens = true;
     private boolean heavyLogged;
     private int shotTeam = -1;
     private int shotRef = -1;
     private long shotTick;
+    /** ECS-PEN-TAKER: a penalty kick taken and not settled yet: its side (-1 none), taker ref, tick, spot. */
+    private int penTeam = -1;
+    private int penRef = -1;
+    private long penTick;
+    private double penX, penY;
 
     /**
      * Call once the world is fully set up (players, ball, officials, play state, AI) and before the first tick.
@@ -92,6 +121,7 @@ public final class MatchEventDetector {
         this.actions = world.engine().getSystem(ActionSystem.class);
         this.contacts = world.engine().getSystem(ContactSystem.class);
         this.laws = world.engine().getSystem(LawsSystem.class);
+        this.ballSystem = world.engine().getSystem(BallSystem.class);
         int tickHz = (int) Math.round(1.0 / world.tickSeconds());
         Surface surface = conditions != null ? conditions.surfaceAt(0, 0) : null;
         int wet = conditions != null ? (int) Math.round(conditions.wetness() * 1000) : 0;
@@ -101,7 +131,7 @@ public final class MatchEventDetector {
         this.saveWindowTicks = Math.round(SAVE_WINDOW_SECONDS * tickHz);
 
         int n = 0;
-        ImmutableArray<Entity> all = world.engine().getEntitiesFor(Family.all(IdentityComponent.class).get());
+        ImmutableArray<Entity> all = world.engine().getEntitiesFor(Families.all(IdentityComponent.class));
         for (Entity e : all) {
             n = Math.max(n, e.getComponent(IdentityComponent.class).index + 1);
         }
@@ -110,13 +140,18 @@ public final class MatchEventDetector {
         athleteOf = new AthleteComponent[n];
         Arrays.fill(teamOf, -1);
         Arrays.fill(slotOf, -1);
-        for (Entity e : world.engine().getEntitiesFor(Family.all(BodyComponent.class, IdentityComponent.class).get())) {
+        for (Entity e : world.engine().getEntitiesFor(Families.all(BodyComponent.class, IdentityComponent.class))) {
             int index = e.getComponent(IdentityComponent.class).index;
             BodyComponent body = e.getComponent(BodyComponent.class);
             teamOf[index] = body.team.ordinal();
             slotOf[index] = body.slot;
             athleteOf[index] = e.getComponent(AthleteComponent.class);
         }
+        this.stats = new StatsDetector(teamOf, slotOf, log);
+        this.chances = new ChanceDetector(log, pitch.halfLength(), pitch.goalMouthHalfWidth(),
+                pitch.crossbarUndersideZ(), world.params().ballRadiusM,
+                team -> play.attackSign(com.rndmodgames.futtoboru.match.ecs.pitch.Team.values()[team]));
+        this.wasInPlay = play.inPlay();
     }
 
     /** The events so far. */
@@ -127,6 +162,8 @@ public final class MatchEventDetector {
     /** Reads the tick just run ({@code world.tickCount() - 1}). */
     public void afterTick() {
         long now = world.tickCount() - 1;
+        PossessionComponent poss = possession();
+        stats.ballControl(poss != null ? poss.lastTouchTeam : -1);
         if (actions != null) {
             for (int k = 0, n = actions.recordCount(); k < n; k++) {
                 ActionRecord r = actions.record(k);
@@ -143,6 +180,11 @@ public final class MatchEventDetector {
                 }
             }
         }
+        if (ballSystem != null && ballSystem.frameContactThisTick() && ballSystem.contactMember() != null) {
+            chances.woodwork(now, ballSystem.contactX(), ballSystem.contactY(), ballSystem.contactMember().ordinal(),
+                    poss != null ? poss.lastTouchTeam : -1, poss != null ? ref(poss.lastTouchIndex) : -1, shotTeam,
+                    shotRef, wasInPlay);
+        }
         if (laws != null) {
             for (int k = 0, n = laws.recordCount(); k < n; k++) {
                 LawRecord r = laws.record(k);
@@ -155,6 +197,15 @@ public final class MatchEventDetector {
             heavyLogged = true;
             log.add(now, MatchEventType.HEAVY_BALL, -1, -1, -1, ball.x, ball.y, (int) Math.round(ball.massKg * 1000));
         }
+        wasInPlay = play.inPlay();
+    }
+
+    /** The ball's possession, looked up once it exists (E-19c: no class-keyed lookup per tick). */
+    private PossessionComponent possession() {
+        if (possession == null) {
+            possession = ballEntity.getComponent(PossessionComponent.class);
+        }
+        return possession;
     }
 
     // ---- ball actions -----------------------------------------------------------------------------------------------
@@ -163,11 +214,18 @@ public final class MatchEventDetector {
         if (r.outcome == ActionRecord.RELEASED_CARRY_LIMIT || r.outcome == ActionRecord.DROPPED_KNOCKED_DOWN) {
             return;
         }
+        stats.action(r, now);
+        chances.touched();
         int ref = ref(r.actor);
+        if (penTeam >= 0 && now > penTick) {
+            AthleteComponent k = r.actor >= 0 && r.actor < athleteOf.length ? athleteOf[r.actor] : null;
+            boolean saved = r.team != penTeam && k != null && k.isKeeper();            settlePenalty(now, saved ? MatchEvent.PENALTY_SAVED : MatchEvent.PENALTY_MISSED, saved ? ref : -1);
+        }
         if (shotTeam >= 0) {
             AthleteComponent a = r.actor >= 0 && r.actor < athleteOf.length ? athleteOf[r.actor] : null;
             if (r.team != shotTeam && a != null && a.isKeeper() && now - shotTick <= saveWindowTicks) {
-                log.add(now, MatchEventType.SAVE, r.team, ref, shotRef, r.beforeX, r.beforeY, r.outcome);
+                log.add(now, MatchEventType.SAVE, r.team, ref, shotRef, r.beforeX, r.beforeY,
+                        r.outcome | (chances.bigSave(r) ? MatchEvent.BIG_SAVE : 0));
             }
             shotTeam = -1;
         }
@@ -183,6 +241,7 @@ public final class MatchEventDetector {
             shotTeam = r.team;
             shotRef = ref;
             shotTick = now;
+            chances.shot();
         }
     }
 
@@ -198,6 +257,7 @@ public final class MatchEventDetector {
     // ---- contacts ---------------------------------------------------------------------------------------------------
 
     private void contact(ContactRecord c, long now) {
+        stats.contact(c, now);
         if (c.aInjury > 0) {
             injury(c.a, c.b, c.aInjury, c, now);
         }
@@ -218,20 +278,29 @@ public final class MatchEventDetector {
     // ---- laws -------------------------------------------------------------------------------------------------------
 
     private void law(LawRecord r, long now) {
+        stats.law(r, now);
         switch (r.type) {
             case LawRecord.RESTART_TAKEN:
                 if (r.restartType == RestartType.KICK_OFF.ordinal()) {
                     log.add(now, MatchEventType.KICK_OFF, r.restartTeam, ref(r.offender), -1, r.x, r.y,
                             nextKickOffOpens ? 1 : 0);
                     nextKickOffOpens = false;
+                } else if (r.restartType == RestartType.PENALTY_KICK.ordinal()) {
+                    penTeam = r.restartTeam;
+                    penRef = ref(r.offender);
+                    penTick = now;
+                    penX = r.x;
+                    penY = r.y;
                 }
                 break;
             case LawRecord.GOAL:
                 shotTeam = -1;
+                settlePenaltyAtGoal(r, now);
                 goal(r, now, false);
                 break;
             case LawRecord.DISPUTED_GOAL: {
                 shotTeam = -1;
+                settlePenaltyAtGoal(r, now);
                 int data = votes(r, 0) | (r.scoringTeam >= 0 ? MatchEvent.GOAL_STOOD : 0);
                 log.add(now, MatchEventType.DISPUTED_GOAL, r.appealingTeam, -1, -1, r.x, r.y, data);
                 if (r.scoringTeam >= 0) {
@@ -240,6 +309,10 @@ public final class MatchEventDetector {
                 break;
             }
             case LawRecord.OUT_OF_PLAY:
+                settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
+                if (shotTeam >= 0) {
+                    chances.outOfPlay(now, r.x, r.y, r.z, shotTeam, shotRef);
+                }
                 shotTeam = -1;
                 break;
             case LawRecord.OFFSIDE:
@@ -257,17 +330,24 @@ public final class MatchEventDetector {
                     log.add(now, MatchEventType.FOUL, team(r.offender), ref(r.offender), ref(r.victim), r.x, r.y,
                             votes(r, kind));
                 }
+                // PEN-WHISTLE: the award itself, appealed or the referee's own call, on the tick it is given
+                if (r.given && r.restartType == RestartType.PENALTY_KICK.ordinal()) {
+                    log.add(now, MatchEventType.PENALTY_AWARDED, r.restartTeam, ref(r.offender), ref(r.victim), r.x,
+                            r.y, r.type);
+                }
                 break;
             case LawRecord.SENDING_OFF:
                 log.add(now, MatchEventType.SENDING_OFF, team(r.offender), ref(r.offender), -1, r.x, r.y, 0);
                 break;
             case LawRecord.HALF_TIME:
                 shotTeam = -1;
+                settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
                 nextKickOffOpens = true;
                 log.add(now, MatchEventType.HALF_TIME, -1, -1, -1, 0, 0, score());
                 break;
             case LawRecord.FULL_TIME:
                 shotTeam = -1;
+                settlePenalty(now, MatchEvent.PENALTY_MISSED, -1);
                 log.add(now, MatchEventType.FULL_TIME, -1, -1, -1, 0, 0, score());
                 break;
             default:
@@ -275,8 +355,23 @@ public final class MatchEventDetector {
         }
     }
 
+    /** ECS-PEN-TAKER: a goal (or a disputed one) settles a pending kick: scored when it counts for the kicking side. */
+    private void settlePenaltyAtGoal(LawRecord r, long now) {
+        settlePenalty(now, r.scoringTeam >= 0 && r.scoringTeam == penTeam ? MatchEvent.PENALTY_SCORED
+                : MatchEvent.PENALTY_MISSED, -1);
+    }
+
+    /** ECS-PEN-TAKER: logs the pending penalty kick (if any) with its result and clears it. */
+    private void settlePenalty(long now, int result, int keeperRef) {
+        if (penTeam < 0) {
+            return;
+        }
+        log.add(now, MatchEventType.PENALTY, penTeam, penRef, keeperRef, penX, penY, result);
+        penTeam = -1;
+    }
+
     private void goal(LawRecord r, long now, boolean disputed) {
-        PossessionComponent poss = ballEntity.getComponent(PossessionComponent.class);
+        PossessionComponent poss = possession();
         int index = poss != null ? poss.lastTouchIndex : -1;
         int team = team(index);
         boolean own = team >= 0 && team != r.scoringTeam;
@@ -286,7 +381,9 @@ public final class MatchEventDetector {
     }
 
     private static int votes(LawRecord r, int kind) {
-        return MatchEvent.appeal(r.homeUmpireVote, r.awayUmpireVote, r.refereeCalled, r.refereeVote, r.given, kind);
+        return MatchEvent.appeal(r.homeUmpireVote, r.awayUmpireVote, r.refereeCalled, r.refereeVote, r.given, kind)
+                | (r.leanDecided ? MatchEvent.LEAN_DECIDED : 0) | (r.crowdSwayed ? MatchEvent.CROWD_SWAYED : 0)
+                | (r.flagLeanDecided ? MatchEvent.FLAG_LEAN : 0);
     }
 
     private int score() {

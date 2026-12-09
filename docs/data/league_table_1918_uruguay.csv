@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1918,1,curcc,18,15,2,1,43,5,32,champions,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,2,nacional-uruguay,18,14,2,2,52,9,30,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,3,universal-montevideo,18,8,7,3,25,16,23,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,4,dublin-montevideo,18,9,3,6,31,22,21,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,5,montevideo-wanderers-uruguay,18,9,1,8,25,21,19,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,6,reformers-montevideo,18,5,6,7,9,22,16,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,7,central-football-club-montevideo,18,4,6,8,13,21,14,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,8,river-plate-fc-montevideo,18,4,6,8,16,40,14,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,9,charley-montevideo,18,2,4,12,11,37,8,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918
+1918,10,misiones-football-club-montevideo,18,0,3,15,5,37,3,,SRC:https://www.rsssf.org/tablesu/uruhist.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1918

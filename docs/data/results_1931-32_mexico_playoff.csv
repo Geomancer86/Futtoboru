@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1932-08-21,necaxa-mexico-city,atlante-mexico-city,2,3,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1932-08-28,atlante-mexico-city,necaxa-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex32.html
+1932-09-04,necaxa-mexico-city,atlante-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex32.html

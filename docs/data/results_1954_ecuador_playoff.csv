@@ -1,0 +1,10 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,barcelona-sc,patria-guayaquil,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 1; no date printed
+,9-de-octubre-guayaquil,everest-guayaquil,4,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 1; no date printed
+,patria-guayaquil,everest-guayaquil,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 2; no date printed
+,emelec,9-de-octubre-guayaquil,5,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 2; no date printed
+,emelec,barcelona-sc,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 3; no date printed
+,patria-guayaquil,9-de-octubre-guayaquil,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 3; no date printed
+,barcelona-sc,panama-sporting-guayaquil,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  torneo de consolacion 4; no date printed
+,ferroviarios-guayaquil,panama-sporting-guayaquil,6,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  promocion leg 1; no date printed; Ferroviarios stayed up, 6-1 on aggregate"
+,panama-sporting-guayaquil,ferroviarios-guayaquil,1,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_de_F%C3%BAtbol_del_Guayas_1954;Playoff  promocion leg 2; no date printed; Ferroviarios stayed up, 6-1 on aggregate"

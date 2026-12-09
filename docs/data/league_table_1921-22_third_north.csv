@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1921-22,1,stockport-county,38,24,8,6,60,21,56,champions; promoted,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,2,darlington,38,22,6,10,81,37,50,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,3,grimsby-town,38,21,8,9,72,47,50,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,4,hartlepools-united,38,17,8,13,52,39,42,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,5,accrington-stanley,38,19,3,16,73,57,41,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,6,crewe-alexandra,38,18,5,15,60,56,41,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,7,stalybridge-celtic,38,18,5,15,62,63,41,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,8,walsall,38,18,3,17,66,65,39,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,9,southport-central,38,14,10,14,55,44,38,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,10,ashington,38,17,4,17,59,66,38,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,11,durham-city,38,17,3,18,68,67,37,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,12,wrexham,38,14,9,15,51,56,37,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,13,chesterfield-fc,38,16,3,19,48,67,35,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,14,lincoln-city,38,14,6,18,48,59,34,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,15,barrow,38,14,5,19,42,54,33,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,16,nelson,38,13,7,18,48,66,33,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,17,wigan-borough,38,11,9,18,46,72,31,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,18,tranmere-rovers,38,9,11,18,51,61,29,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,19,halifax-town,38,10,9,19,56,76,29,re-election,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,20,rochdale,38,11,4,23,52,77,26,re-election,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League

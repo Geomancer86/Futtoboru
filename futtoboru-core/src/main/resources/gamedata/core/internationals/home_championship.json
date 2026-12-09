@@ -1,0 +1,1906 @@
+[
+  {
+    "id": "hc-1889-02-23-england-v-wales",
+    "date": "1889-02-23",
+    "home": "england",
+    "away": "wales",
+    "venue": "Victoria Ground, Stoke",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0035Wal1889.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=31",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-england-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-03-02-england-v-ireland",
+    "date": "1889-03-02",
+    "home": "england",
+    "away": "ireland",
+    "venue": "Anfield, Liverpool",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0036Ire1889.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-england-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-03-09-scotland-v-ireland",
+    "date": "1889-03-09",
+    "home": "scotland",
+    "away": "ireland",
+    "venue": "Ibrox Park, Glasgow",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18890309.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-scotland-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-04-13-england-v-scotland",
+    "date": "1889-04-13",
+    "home": "england",
+    "away": "scotland",
+    "venue": "Kennington Oval, London",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1888-89/M0037Sco1889.html",
+      "https://www.londonhearts.com/scotland/games/18890413.html",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-england-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-04-15-wales-v-scotland",
+    "date": "1889-04-15",
+    "home": "wales",
+    "away": "scotland",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18890415.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=32",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-wales-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1889-04-27-ireland-v-wales",
+    "date": "1889-04-27",
+    "home": "ireland",
+    "away": "wales",
+    "venue": "Ulster Cricket Ground, Belfast",
+    "competition": "British Home Championship 1888-89",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=33",
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1889-ireland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-02-08-wales-v-ireland",
+    "date": "1890-02-08",
+    "home": "wales",
+    "away": "ireland",
+    "venue": "Old Racecourse, Shrewsbury",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=34",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-wales-ireland-shrewsbury` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-15-ireland-v-england",
+    "date": "1890-03-15",
+    "home": "ireland",
+    "away": "england",
+    "venue": "Ulster Cricket Ground, Belfast",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Ire1890.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-ireland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-15-wales-v-england",
+    "date": "1890-03-15",
+    "home": "wales",
+    "away": "england",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0038Wal1890.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=35",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-wales-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-22-scotland-v-wales",
+    "date": "1890-03-22",
+    "home": "scotland",
+    "away": "wales",
+    "venue": "Underwood Park, Paisley",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18900322.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=36",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-scotland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-03-29-ireland-v-scotland",
+    "date": "1890-03-29",
+    "home": "ireland",
+    "away": "scotland",
+    "venue": "Ulster Cricket Ground, Belfast",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18900329.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-ireland-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1890-04-05-scotland-v-england",
+    "date": "1890-04-05",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Hampden Park, Glasgow",
+    "competition": "British Home Championship 1889-90",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1889-90/M0040Sco1890.html",
+      "https://www.londonhearts.com/scotland/games/18900405.html",
+      "https://en.wikipedia.org/wiki/1889%E2%80%9390_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1890-scotland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-02-07-ireland-v-wales",
+    "date": "1891-02-07",
+    "home": "ireland",
+    "away": "wales",
+    "venue": "Ulsterville, Belfast",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=37",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-ireland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-07-england-v-ireland",
+    "date": "1891-03-07",
+    "home": "england",
+    "away": "ireland",
+    "venue": "Molineux Grounds, Wolverhampton",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Ire1891.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-england-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-07-england-v-wales",
+    "date": "1891-03-07",
+    "home": "england",
+    "away": "wales",
+    "venue": "Newcastle Road, Sunderland",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0041Wal1891.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=38",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-england-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-21-wales-v-scotland",
+    "date": "1891-03-21",
+    "home": "wales",
+    "away": "scotland",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18910321.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=39",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-wales-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-03-28-scotland-v-ireland",
+    "date": "1891-03-28",
+    "home": "scotland",
+    "away": "ireland",
+    "venue": "Celtic Park, Glasgow",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18910328.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-scotland-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1891-04-06-england-v-scotland",
+    "date": "1891-04-06",
+    "home": "england",
+    "away": "scotland",
+    "venue": "Ewood Park, Blackburn",
+    "competition": "British Home Championship 1890-91",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1890-91/M0043Sco1891.html",
+      "https://www.londonhearts.com/scotland/games/18910404.html",
+      "https://en.wikipedia.org/wiki/1890%E2%80%9391_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1891-england-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-02-27-wales-v-ireland",
+    "date": "1892-02-27",
+    "home": "wales",
+    "away": "ireland",
+    "venue": "Penrhyn Park, Bangor",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=40",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1876%E2%80%931899)"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-wales-v-ireland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-05-ireland-v-england",
+    "date": "1892-03-05",
+    "home": "ireland",
+    "away": "england",
+    "venue": "Solitude, Belfast",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Ire1892.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-ireland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-05-wales-v-england",
+    "date": "1892-03-05",
+    "home": "wales",
+    "away": "england",
+    "venue": "Racecourse Ground, Wrexham",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0044Wal1892.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=41",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-wales-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-19-ireland-v-scotland",
+    "date": "1892-03-19",
+    "home": "ireland",
+    "away": "scotland",
+    "venue": "Solitude, Belfast",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18920319.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship",
+      "https://www.rsssf.org/tabless/scot-intres1890.html"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-ireland-v-scotland` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-03-26-scotland-v-wales",
+    "date": "1892-03-26",
+    "home": "scotland",
+    "away": "wales",
+    "venue": "Tynecastle Park, Edinburgh",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.londonhearts.com/scotland/games/18920326.html",
+      "https://www.welshsoccerarchive.co.uk/international_details.php?id=42",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-scotland-v-wales` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "hc-1892-04-02-scotland-v-england",
+    "date": "1892-04-02",
+    "home": "scotland",
+    "away": "england",
+    "venue": "Ibrox Park, Glasgow",
+    "competition": "British Home Championship 1891-92",
+    "confidence": "placeholder",
+    "sources": [
+      "http://www.englandfootballonline.com/Seas1872-00/1891-92/M0046Sco1892.html",
+      "https://www.londonhearts.com/scotland/games/18920402.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_British_Home_Championship"
+    ],
+    "notes": "CALL-UP (D44, D30): day, sides and ground copied from the staged R-11 record `press-1892-scotland-v-england` (docs/data/staging/era/events.json, RESEARCH_R_11.md); placeholder until the staging is promoted after 15 Dec. No result is kept here (D17)."
+  },
+  {
+    "id": "intl-arg-1965-06-03-france",
+    "date": "1965-06-03",
+    "home": "france",
+    "away": "argentina",
+    "venue": "Parc des Princes, Paris",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-06-09-brazil",
+    "date": "1965-06-09",
+    "home": "brazil",
+    "away": "argentina",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-07-14-chile",
+    "date": "1965-07-14",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-07-21-chile",
+    "date": "1965-07-21",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-01-paraguay",
+    "date": "1965-08-01",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-08-paraguay",
+    "date": "1965-08-08",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Estadio Defensores del Chaco, Asuncion",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-17-bolivia",
+    "date": "1965-08-17",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-08-29-bolivia",
+    "date": "1965-08-29",
+    "home": "bolivia",
+    "away": "argentina",
+    "venue": "Estadio Hernando Siles, La Paz",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1965-12-01-soviet",
+    "date": "1965-12-01",
+    "home": "argentina",
+    "away": "soviet-union",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1966-06-11-poland",
+    "date": "1966-06-11",
+    "home": "argentina",
+    "away": "poland",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1966-06-22-italy",
+    "date": "1966-06-22",
+    "home": "italy",
+    "away": "argentina",
+    "venue": "Stadio Comunale, Turin",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-18-paraguay",
+    "date": "1967-01-18",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-22-bolivia",
+    "date": "1967-01-22",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-25-venezuela",
+    "date": "1967-01-25",
+    "home": "argentina",
+    "away": "venezuela",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-01-28-chile",
+    "date": "1967-01-28",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-02-02-uruguay",
+    "date": "1967-02-02",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Campeonato Sudamericano 1967",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-08-15-chile",
+    "date": "1967-08-15",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Santiago",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1967-08-22-mexico",
+    "date": "1967-08-22",
+    "home": "mexico",
+    "away": "argentina",
+    "venue": "Estadio Azteca, Mexico City",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1967-10-13-paraguay",
+    "date": "1967-10-13",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date differs between reads (en 13 Oct, RSSSF 12 Oct): 13 Oct kept. Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1967-11-08-chile",
+    "date": "1967-11-08",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-05-15-paraguay",
+    "date": "1968-05-15",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1968-06-05-uruguay",
+    "date": "1968-06-05",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Lipton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-06-20-uruguay",
+    "date": "1968-06-20",
+    "home": "uruguay",
+    "away": "argentina",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Copa Newton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-08-29-peru",
+    "date": "1968-08-29",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-09-01-peru",
+    "date": "1968-09-01",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-11-27-chile",
+    "date": "1968-11-27",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Estadio Lisandro de la Torre, Rosario",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-12-04-chile",
+    "date": "1968-12-04",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1968-12-17-poland",
+    "date": "1968-12-17",
+    "home": "argentina",
+    "away": "poland",
+    "venue": "Mar del Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1968-12-22-yugoslavia",
+    "date": "1968-12-22",
+    "home": "argentina",
+    "away": "yugoslavia",
+    "venue": "Mar del Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-03-19-paraguay",
+    "date": "1969-03-19",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Rosario",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-04-09-paraguay",
+    "date": "1969-04-09",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-05-28-chile",
+    "date": "1969-05-28",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Santiago",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-06-11-chile",
+    "date": "1969-06-11",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "La Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1969-07-27-bolivia",
+    "date": "1969-07-27",
+    "home": "bolivia",
+    "away": "argentina",
+    "venue": "Estadio Hernando Siles, La Paz",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1969-08-03-peru",
+    "date": "1969-08-03",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1969-08-24-bolivia",
+    "date": "1969-08-24",
+    "home": "argentina",
+    "away": "bolivia",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1969-08-31-peru",
+    "date": "1969-08-31",
+    "home": "argentina",
+    "away": "peru",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "1970 World Cup qualifying",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-03-04-brazil",
+    "date": "1970-03-04",
+    "home": "brazil",
+    "away": "argentina",
+    "venue": "Estadio Beira-Rio, Porto Alegre",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-03-08-brazil",
+    "date": "1970-03-08",
+    "home": "brazil",
+    "away": "argentina",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-04-08-uruguay",
+    "date": "1970-04-08",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-04-15-uruguay",
+    "date": "1970-04-15",
+    "home": "uruguay",
+    "away": "argentina",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1970-10-22-paraguay",
+    "date": "1970-10-22",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Asuncion",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1971-01-08-france",
+    "date": "1971-01-08",
+    "home": "argentina",
+    "away": "france",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-01-13-france",
+    "date": "1971-01-13",
+    "home": "argentina",
+    "away": "france",
+    "venue": "Mar del Plata",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1971-07-04-paraguay",
+    "date": "1971-07-04",
+    "home": "paraguay",
+    "away": "argentina",
+    "venue": "Estadio Defensores del Chaco, Asuncion",
+    "competition": "Copa Rosa Chevallier Boutell",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-09-paraguay",
+    "date": "1971-07-09",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Estadio Lisandro de la Torre, Rosario",
+    "competition": "Copa Rosa Chevallier Boutell",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-14-uruguay",
+    "date": "1971-07-14",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Copa Lipton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-18-uruguay",
+    "date": "1971-07-18",
+    "home": "uruguay",
+    "away": "argentina",
+    "venue": "Estadio Centenario, Montevideo",
+    "competition": "Copa Lipton",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-21-chile",
+    "date": "1971-07-21",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-28-brazil",
+    "date": "1971-07-28",
+    "home": "argentina",
+    "away": "brazil",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Julio Argentino Roca",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-07-31-brazil",
+    "date": "1971-07-31",
+    "home": "argentina",
+    "away": "brazil",
+    "venue": "Estadio Monumental, Buenos Aires",
+    "competition": "Copa Julio Argentino Roca",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1971-08-04-chile",
+    "date": "1971-08-04",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Boca Juniors Stadium, Buenos Aires",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-05-25-paraguay",
+    "date": "1972-05-25",
+    "home": "argentina",
+    "away": "paraguay",
+    "venue": "Salta",
+    "competition": "Friendly",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list). Ground not printed (en printed the city only): the city stands for it."
+  },
+  {
+    "id": "intl-arg-1972-05-31-chile",
+    "date": "1972-05-31",
+    "home": "chile",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Santiago",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-06-22-colombia",
+    "date": "1972-06-22",
+    "home": "argentina",
+    "away": "colombia",
+    "venue": "Estadio Fonte Nova, Salvador",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-06-25-france",
+    "date": "1972-06-25",
+    "home": "argentina",
+    "away": "france",
+    "venue": "Estadio Fonte Nova, Salvador",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-06-29-portugal",
+    "date": "1972-06-29",
+    "home": "argentina",
+    "away": "portugal",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-07-02-soviet",
+    "date": "1972-07-02",
+    "home": "argentina",
+    "away": "soviet-union",
+    "venue": "Mineirao, Belo Horizonte",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-07-06-uruguay",
+    "date": "1972-07-06",
+    "home": "argentina",
+    "away": "uruguay",
+    "venue": "Estadio Beira-Rio, Porto Alegre",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-07-09-yugoslavia",
+    "date": "1972-07-09",
+    "home": "argentina",
+    "away": "yugoslavia",
+    "venue": "Maracana Stadium, Rio de Janeiro",
+    "competition": "Brazil Independence Cup 1972",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-09-27-chile",
+    "date": "1972-09-27",
+    "home": "argentina",
+    "away": "chile",
+    "venue": "Jose Amalfitani Stadium, Buenos Aires",
+    "competition": "Copa Carlos Dittborn",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-10-11-spain",
+    "date": "1972-10-11",
+    "home": "spain",
+    "away": "argentina",
+    "venue": "Santiago Bernabeu Stadium, Madrid",
+    "competition": "Copa Hispanidad",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-arg-1972-10-25-peru",
+    "date": "1972-10-25",
+    "home": "peru",
+    "away": "argentina",
+    "venue": "Estadio Nacional, Lima",
+    "competition": "Copa Ramon Castilla",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88): Argentina's dated international from the staged match list; no result kept here (D17). Date, city and opponent verified in two reads (en Wikipedia results page + RSSSF official list)."
+  },
+  {
+    "id": "intl-roi-1965-03-24-belgium",
+    "date": "1965-03-24",
+    "home": "republic-of-ireland",
+    "away": "belgium",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-001); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1965-05-05-spain",
+    "date": "1965-05-05",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-002); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: own goal Iribar 61'."
+  },
+  {
+    "id": "intl-roi-1965-10-27-spain",
+    "date": "1965-10-27",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Sánchez Pizjuán, Seville",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-003); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Estadio Ramón Sánchez Pizjuán."
+  },
+  {
+    "id": "intl-roi-1965-11-10-spain",
+    "date": "1965-11-10",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Stade Colombes, Paris",
+    "competition": "Jules Rimet Cup 1966 qualifying",
+    "group": "Group 9",
+    "stage": "play-off",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-004); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: VENUE DISAGREEMENT: results list prints Stade Colombes, Paris; group page prints Parc des Princes, Paris; play-off. Neutral ground in Paris (the play-off); the results list prints Stade Colombes, the group page the Parc des Princes: the list is kept."
+  },
+  {
+    "id": "intl-roi-1966-05-04-west-germany",
+    "date": "1966-05-04",
+    "home": "republic-of-ireland",
+    "away": "west-germany",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-005); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1966-05-22-austria",
+    "date": "1966-05-22",
+    "home": "austria",
+    "away": "republic-of-ireland",
+    "venue": "Praterstadion, Vienna",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-006); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1966-05-25-belgium",
+    "date": "1966-05-25",
+    "home": "belgium",
+    "away": "republic-of-ireland",
+    "venue": "Stade Maurice Dufrasne, Liège",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-007); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1966-10-23-spain",
+    "date": "1966-10-23",
+    "home": "republic-of-ireland",
+    "away": "spain",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-008); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1966-11-26-turkey",
+    "date": "1966-11-26",
+    "home": "republic-of-ireland",
+    "away": "turkey",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-009); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: DATE DISAGREEMENT: results list prints 26 Nov 1966; group page prints 16 November 1966; row keeps the results-list date."
+  },
+  {
+    "id": "intl-roi-1966-12-07-spain",
+    "date": "1966-12-07",
+    "home": "spain",
+    "away": "republic-of-ireland",
+    "venue": "Mestalla Stadium, Valencia",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-010); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Estadio Mestalla."
+  },
+  {
+    "id": "intl-roi-1967-02-22-turkey",
+    "date": "1967-02-22",
+    "home": "turkey",
+    "away": "republic-of-ireland",
+    "venue": "Ankara 19 Mayıs Stadium, Ankara",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-011); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1967-05-21-czechoslovakia",
+    "date": "1967-05-21",
+    "home": "republic-of-ireland",
+    "away": "czechoslovakia",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-012); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1967-11-22-czechoslovakia",
+    "date": "1967-11-22",
+    "home": "czechoslovakia",
+    "away": "republic-of-ireland",
+    "venue": "Stadion Eden, Prague",
+    "competition": "European Nations' Cup 1968 qualifying",
+    "group": "Group 1",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-013); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Stadión dr. Vacka Eden (Slavia)."
+  },
+  {
+    "id": "intl-roi-1968-05-15-poland",
+    "date": "1968-05-15",
+    "home": "republic-of-ireland",
+    "away": "poland",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-014); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1968-10-30-poland",
+    "date": "1968-10-30",
+    "home": "poland",
+    "away": "republic-of-ireland",
+    "venue": "Stadion Śląski, Chorzów",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-015); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1968-11-10-austria",
+    "date": "1968-11-10",
+    "home": "republic-of-ireland",
+    "away": "austria",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-016); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: single read; the results-list text began mid-row at this entry."
+  },
+  {
+    "id": "intl-roi-1969-05-04-czechoslovakia",
+    "date": "1969-05-04",
+    "home": "republic-of-ireland",
+    "away": "czechoslovakia",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-018); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1969-05-27-denmark",
+    "date": "1969-05-27",
+    "home": "denmark",
+    "away": "republic-of-ireland",
+    "venue": "Idrætsparken, Copenhagen",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-019); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list prints '2-0 (Denmark)'; group page '0-2' away."
+  },
+  {
+    "id": "intl-roi-1969-06-08-hungary",
+    "date": "1969-06-08",
+    "home": "republic-of-ireland",
+    "away": "hungary",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-020); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1969-09-21-scotland",
+    "date": "1969-09-21",
+    "home": "republic-of-ireland",
+    "away": "scotland",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-021); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page."
+  },
+  {
+    "id": "intl-roi-1969-10-07-czechoslovakia",
+    "date": "1969-10-07",
+    "home": "czechoslovakia",
+    "away": "republic-of-ireland",
+    "venue": "Stadion Letná, Prague",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-022); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list '3-0 (Czechoslovakia)'; group page '0-3' away."
+  },
+  {
+    "id": "intl-roi-1969-10-15-denmark",
+    "date": "1969-10-15",
+    "home": "republic-of-ireland",
+    "away": "denmark",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-023); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). The replay of the tie abandoned in fog on 4 Dec 1968 (not a fixture here)."
+  },
+  {
+    "id": "intl-roi-1969-11-05-hungary",
+    "date": "1969-11-05",
+    "home": "hungary",
+    "away": "republic-of-ireland",
+    "venue": "Népstadion, Budapest",
+    "competition": "1970 World Cup qualifying",
+    "group": "Group 2",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-024); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list '4-0 (Hungary)'; group page '0-4' away."
+  },
+  {
+    "id": "intl-roi-1970-05-06-poland",
+    "date": "1970-05-06",
+    "home": "poland",
+    "away": "republic-of-ireland",
+    "venue": "Warta Stadium, Poznań",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-025); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: results list '2-1 (Poland)'; single read."
+  },
+  {
+    "id": "intl-roi-1970-05-09-west-germany",
+    "date": "1970-05-09",
+    "home": "west-germany",
+    "away": "republic-of-ireland",
+    "venue": "Olympiastadion, West Berlin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-026); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: results list '2-1 (West Germany)'; single read."
+  },
+  {
+    "id": "intl-roi-1970-09-23-poland",
+    "date": "1970-09-23",
+    "home": "republic-of-ireland",
+    "away": "poland",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "Friendly",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-027); no result kept here (D17). Single read (the results list): the opponent, date and ground are not confirmed by a second page. Research note: results list '0-2 (Poland)'; single read."
+  },
+  {
+    "id": "intl-roi-1970-10-14-sweden",
+    "date": "1970-10-14",
+    "home": "republic-of-ireland",
+    "away": "sweden",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-028); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1970-10-28-sweden",
+    "date": "1970-10-28",
+    "home": "sweden",
+    "away": "republic-of-ireland",
+    "venue": "Råsunda, Solna",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-029); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Råsunda Stadion, Solna (Stockholm)."
+  },
+  {
+    "id": "intl-roi-1970-12-08-italy",
+    "date": "1970-12-08",
+    "home": "italy",
+    "away": "republic-of-ireland",
+    "venue": "Stadio Artemio Franchi, Florence",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-030); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: group page: Stadio Comunale, Florence."
+  },
+  {
+    "id": "intl-roi-1971-05-10-italy",
+    "date": "1971-05-10",
+    "home": "republic-of-ireland",
+    "away": "italy",
+    "venue": "Lansdowne Road, Dublin",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-031); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1971-05-30-austria",
+    "date": "1971-05-30",
+    "home": "republic-of-ireland",
+    "away": "austria",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-032); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1971-10-10-austria",
+    "date": "1971-10-10",
+    "home": "austria",
+    "away": "republic-of-ireland",
+    "venue": "Linzer Stadion, Linz",
+    "competition": "UEFA Euro 1972 qualifying",
+    "group": "Group 6",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-033); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: also Liam Tuohy (footballer): first game in charge, 6-0 away to Austria."
+  },
+  {
+    "id": "intl-roi-1972-06-11-iran",
+    "date": "1972-06-11",
+    "home": "republic-of-ireland",
+    "away": "iran",
+    "venue": "Santa Crux Stadium, Recife",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-035); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: VENUE DISAGREEMENT: results list 'Santa Crux Stadium, Recife'; tournament page 'Estádio do Arruda, Recife'. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-06-18-ecuador",
+    "date": "1972-06-18",
+    "home": "republic-of-ireland",
+    "away": "ecuador",
+    "venue": "New Lake Stadium, Natal",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-036); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: results list '2-3 (Ireland won)'; venue: tournament page 'Machadão, Natal'. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-06-21-chile",
+    "date": "1972-06-21",
+    "home": "republic-of-ireland",
+    "away": "chile",
+    "venue": "Isle of Retiro Stadium, Recife",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-037); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: tournament page: Estádio do Arruda, Recife. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-06-25-portugal",
+    "date": "1972-06-25",
+    "home": "republic-of-ireland",
+    "away": "portugal",
+    "venue": "Isle of Retiro Stadium, Recife",
+    "competition": "Brazil Independence Cup 1972",
+    "group": "Group B",
+    "neutral": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-038); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page). Research note: tournament page: Estádio do Arruda, Recife. Neutral ground (Brazil, 1972)."
+  },
+  {
+    "id": "intl-roi-1972-10-18-soviet-union",
+    "date": "1972-10-18",
+    "home": "republic-of-ireland",
+    "away": "soviet-union",
+    "venue": "Lansdowne Road, Dublin",
+    "competition": "1974 World Cup qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-039); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  },
+  {
+    "id": "intl-roi-1972-11-15-france",
+    "date": "1972-11-15",
+    "home": "republic-of-ireland",
+    "away": "france",
+    "venue": "Dalymount Park, Dublin",
+    "competition": "1974 World Cup qualifying",
+    "group": "Group 9",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team_results_(1960%E2%80%931979)",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88): the Republic of Ireland's dated international from the staged match list (roi-m-040); no result kept here (D17). Date, venue and opponent in two reads (results list + competition page)."
+  }
+]

@@ -1,0 +1,23 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1a,1930-01-04,bray-unknowns,bohemians,0,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; abandoned in bad weather (page note); the tie was refixed for 8 January 1930
+R1,1930-01-08,bray-unknowns,bohemians,3,7,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; re-fixture of the abandoned tie of 4 January
+R1,1930-01-04,shamrock-rovers,shelbourne,1,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1r,1930-01-08,shelbourne,shamrock-rovers,0,0,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1r2,1930-01-15,shamrock-rovers,shelbourne,3,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1,1930-01-05,brideville,waterford-celtic,1,0,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1,1930-01-05,cork-bohemians,dundalk-gnr,1,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; printed 'Dundalk'
+R1,1930-01-05,dolphin-fc-dublin,mullingar-celtic,5,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1,1930-01-05,drumcondra,fordsons,3,3,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1r,1930-01-08,fordsons,drumcondra,3,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1,1930-01-05,glasnevin,cahir-park,2,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R1,1930-01-05,jacobs,st-jamess-gate,3,4,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R2,1930-01-18,shamrock-rovers,st-jamess-gate,4,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R2,1930-01-19,brideville,dolphin-fc-dublin,1,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R2r,1930-01-22,dolphin-fc-dublin,brideville,2,2,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R2r2,1930-01-29,brideville,dolphin-fc-dublin,5,1,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+R2,1930-01-19,dundalk-gnr,glasnevin,5,0,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; printed 'Dundalk'
+R2,1930-01-19,fordsons,bohemians,1,0,,,https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup
+SF,1930-02-01,brideville,dundalk-gnr,2,1,,"Shelbourne Park, Dublin","https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; page: Gaskins, Patton (own goal) for Brideville; Patton for Dundalk; printed 'Dundalk'"
+SF,1930-02-16,fordsons,shamrock-rovers,2,2,,"The Mardyke, Cork","https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; page: T. Dickson (2) for Fordsons; Byrne, Fullam for Shamrock Rovers"
+SFr,1930-03-02,shamrock-rovers,fordsons,3,0,,"Iveagh Grounds, Crumlin, Dublin","https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; page: Flood, Golding, Sloan"
+F,1930-03-17,shamrock-rovers,brideville,1,0,17000,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1929%E2%80%9330_FAI_Cup; page: Byrne 90; referee not listed

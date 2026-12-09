@@ -1,0 +1,215 @@
+[
+  {
+    "id": "history-league-table-1921-22-first",
+    "kind": "other",
+    "date": "1922",
+    "clubs": [
+      "liverpool",
+      "tottenham-hotspur",
+      "burnley",
+      "cardiff-city",
+      "aston-villa",
+      "bolton-wanderers",
+      "newcastle-united",
+      "middlesbrough",
+      "chelsea",
+      "ardwick",
+      "sheffield-united",
+      "sunderland",
+      "west-bromwich-albion",
+      "huddersfield-town",
+      "blackburn-rovers",
+      "preston-north-end",
+      "royal-arsenal",
+      "small-heath",
+      "oldham-athletic",
+      "everton",
+      "bradford-city",
+      "newton-heath"
+    ],
+    "summary": "Final 1921-22 First Division table (position, club, points): 1 liverpool 57; 2 tottenham-hotspur 51; 3 burnley 49; 4 cardiff-city 48; 5 aston-villa 47; 6 bolton-wanderers 47; 7 newcastle-united 46; 8 middlesbrough 46; 9 chelsea 46; 10 ardwick 45; 11 sheffield-united 40; 12 sunderland 40; 13 west-bromwich-albion 40; 14 huddersfield-town 39; 15 blackburn-rovers 38; 16 preston-north-end 38; 17 royal-arsenal 37; 18 small-heath 37; 19 oldham-athletic 37; 20 everton 36; 21 bradford-city 32; 22 newton-heath 28.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1921-22_first.csv."
+  },
+  {
+    "id": "history-league-table-1921-22-second",
+    "kind": "other",
+    "date": "1922",
+    "clubs": [
+      "nottingham-forest",
+      "stoke",
+      "barnsley",
+      "west-ham-united",
+      "hull-city",
+      "south-shields",
+      "fulham",
+      "leeds-united",
+      "leicester-fosse",
+      "sheffield-wednesday",
+      "bury",
+      "derby-county",
+      "notts-county",
+      "crystal-palace",
+      "clapton-orient",
+      "rotherham-county",
+      "wolverhampton-wanderers",
+      "burslem-port-vale",
+      "blackpool",
+      "coventry-city",
+      "bradford-park-avenue",
+      "bristol-city"
+    ],
+    "summary": "Final 1921-22 Second Division table (position, club, points): 1 nottingham-forest 56; 2 stoke 52; 3 barnsley 52; 4 west-ham-united 48; 5 hull-city 48; 6 south-shields 46; 7 fulham 45; 8 leeds-united 45; 9 leicester-fosse 45; 10 sheffield-wednesday 44; 11 bury 40; 12 derby-county 39; 13 notts-county 39; 14 crystal-palace 39; 15 clapton-orient 39; 16 rotherham-county 39; 17 wolverhampton-wanderers 37; 18 burslem-port-vale 36; 19 blackpool 35; 20 coventry-city 34; 21 bradford-park-avenue 33; 22 bristol-city 33.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1921-22_second.csv."
+  },
+  {
+    "id": "history-league-table-1921-22-third-north",
+    "kind": "other",
+    "date": "1922",
+    "clubs": [
+      "stockport-county",
+      "darlington",
+      "grimsby-town",
+      "hartlepools-united",
+      "accrington-stanley",
+      "crewe-alexandra",
+      "stalybridge-celtic",
+      "walsall",
+      "southport-central",
+      "ashington",
+      "durham-city",
+      "wrexham",
+      "chesterfield-fc",
+      "lincoln-city",
+      "barrow",
+      "nelson",
+      "wigan-borough",
+      "tranmere-rovers",
+      "halifax-town",
+      "rochdale"
+    ],
+    "summary": "Final 1921-22 Third Division North table (position, club, points): 1 stockport-county 56; 2 darlington 50; 3 grimsby-town 50; 4 hartlepools-united 42; 5 accrington-stanley 41; 6 crewe-alexandra 41; 7 stalybridge-celtic 41; 8 walsall 39; 9 southport-central 38; 10 ashington 38; 11 durham-city 37; 12 wrexham 37; 13 chesterfield-fc 35; 14 lincoln-city 34; 15 barrow 33; 16 nelson 33; 17 wigan-borough 31; 18 tranmere-rovers 29; 19 halifax-town 29; 20 rochdale 26.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1921-22_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1921-22-third-south",
+    "kind": "other",
+    "date": "1922",
+    "clubs": [
+      "southampton",
+      "plymouth-argyle",
+      "portsmouth",
+      "luton-town",
+      "queens-park-rangers",
+      "swindon-town",
+      "watford",
+      "aberdare-athletic",
+      "brentford",
+      "swansea-town",
+      "merthyr-town",
+      "millwall-athletic",
+      "reading",
+      "bristol-rovers",
+      "norwich-city",
+      "charlton-athletic",
+      "northampton-town",
+      "new-brompton",
+      "brighton-and-hove-albion",
+      "newport-county",
+      "exeter-city",
+      "southend-united"
+    ],
+    "summary": "Final 1921-22 Third Division South table (position, club, points): 1 southampton 61; 2 plymouth-argyle 61; 3 portsmouth 53; 4 luton-town 52; 5 queens-park-rangers 49; 6 swindon-town 45; 7 watford 44; 8 aberdare-athletic 44; 9 brentford 43; 10 swansea-town 41; 11 merthyr-town 40; 12 millwall-athletic 38; 13 reading 38; 14 bristol-rovers 38; 15 norwich-city 37; 16 charlton-athletic 37; 17 northampton-town 37; 18 new-brompton 36; 19 brighton-and-hove-albion 35; 20 newport-county 34; 21 exeter-city 34; 22 southend-united 27.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1921-22_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1921-22",
+    "date": "1922-04-29",
+    "clubs": [
+      "huddersfield-town",
+      "preston-north-end"
+    ],
+    "summary": "1921-22 FA Cup final: Huddersfield Town 1-0 Preston North End, Stamford Bridge, London, Sat 29 April 1922 (53,000); Billy Smith 67 minutes (penalty); referee J. W. D. Fowler. Semi-finals Sat 25 March 1922: Preston North End 2-1 Tottenham Hotspur at Hillsborough, Sheffield; Huddersfield Town 3-1 Notts County at Turf Moor, Burnley.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_FA_Cup"
+    ],
+    "kind": "other",
+    "confidence": "medium",
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1921-22.csv."
+  },
+  {
+    "id": "history-third-division-north-formed-1921",
+    "kind": "agm",
+    "date": "1921",
+    "clubs": [
+      "stalybridge-celtic",
+      "nelson",
+      "crewe-alexandra",
+      "southport-central",
+      "tranmere-rovers",
+      "rochdale",
+      "ashington",
+      "durham-city",
+      "darlington",
+      "hartlepools-united",
+      "accrington-stanley",
+      "barrow",
+      "wigan-borough",
+      "walsall",
+      "wrexham",
+      "chesterfield-fc",
+      "lincoln-city",
+      "halifax-town",
+      "stockport-county",
+      "grimsby-town"
+    ],
+    "summary": "1921 formation of the Third Division North (year only; no day, venue, votes or proposer printed in the sources read). The existing Third Division became the Third Division South and 20 new clubs were admitted, 18 to the North (the staged era event league-1921-third-division-north-formed lists the clubs and the leagues they came from) and Charlton Athletic and Aberdare Athletic to the South. Stockport County (relegated from the Second Division) and Grimsby Town (moved from the South) completed the 20 of the North table. The 1921-22 North played 38 matches each, the South 42.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day, vote counts, venue or proposer. The 20 clubs are the 1921-22 table of the North; Southport is staged as `southport-central`, Chesterfield as `chesterfield-fc`."
+  },
+  {
+    "id": "history-promotion-relegation-1922",
+    "kind": "other",
+    "date": "1922",
+    "clubs": [
+      "bradford-city",
+      "newton-heath",
+      "nottingham-forest",
+      "stoke",
+      "bradford-park-avenue",
+      "bristol-city",
+      "stockport-county",
+      "southampton",
+      "halifax-town",
+      "rochdale",
+      "exeter-city",
+      "southend-united"
+    ],
+    "summary": "End of 1921-22 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Bradford City, Manchester United); Second Division champions Nottingham Forest and second Stoke promoted, 21st and 22nd Bradford Park Avenue and Bristol City relegated; Third Division North champions Stockport County and Third Division South champions Southampton promoted; the bottom two of the North (Halifax Town, Rochdale) and of the South (Exeter City, Southend United) in re-election places. Both pairs appear in the 1922-23 tables.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers and the next season's tables; the re-election meeting is not described in the sources read (year only)."
+  }
+]

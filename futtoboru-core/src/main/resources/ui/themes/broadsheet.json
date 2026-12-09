@@ -1,0 +1,19 @@
+{
+  "id": "broadsheet",
+  "frame": "FLAT",
+  "palette": {
+    "background": "#efe7d2", "backgroundEdge": "#c9b993",
+    "glow": "#fffaf0", "glowAlpha": 0.35,
+    "panel": "#f8f3e6", "panelAlpha": 0.95,
+    "border": "#2b2620", "borderAlpha": 0.30,
+    "text": "#2b2620", "textDim": "#5c5444",
+    "accent": "#8b1a1a", "onAccent": "#f8f3e6",
+    "danger": "#a3271b"
+  },
+  "fonts": {
+    "body": "fonts/inter/Inter-Variable.ttf", "bodySize": 15, "smallSize": 13,
+    "heading": "fonts/cinzel/Cinzel-Variable.ttf", "headingSize": 19, "titleSize": 28, "displaySize": 64
+  },
+  "radius": 2, "border": 1, "shadow": 4, "scrim": 0.35,
+  "motion": { "fast": 0.15, "normal": 0.28 }
+}

@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,olympiacos-fc,30,23,4,3,67,18,80,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,2,panathinaikos,30,23,3,4,85,24,79,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,3,aek-athens,30,19,5,6,58,26,71,2 points deducted (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,4,panionios-gss,30,12,7,11,38,37,60,1 point deducted (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,5,aris-thessaloniki,30,11,8,11,42,42,60,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,6,paok-thessaloniki,30,10,9,11,43,49,59,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,7,ethnikos-piraeus,30,12,4,14,43,42,58,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,8,sfk-pierikos,30,12,3,15,40,40,57,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,9,egaleo-city-fc,30,9,8,13,43,54,56,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,10,apollon-smyrnis,30,9,8,13,29,37,56,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,11,trikala-fc,30,9,8,13,38,56,56,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,12,iraklis-thessaloniki,30,10,6,14,23,43,56,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,13,proodeftiki,30,8,9,13,42,48,55,13th-15th level on 55; order by relegation play-out (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,14,panserraikos-fc,30,8,9,13,29,42,55,13th-15th level on 55; order by relegation play-out (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,15,panegialios-1965,30,10,5,15,27,44,55,relegated (printed); 13th-15th level on 55; order by relegation play-out (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki
+1965-66,16,niki-volos-fc,30,4,6,20,20,65,44,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Alpha_Ethniki

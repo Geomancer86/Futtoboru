@@ -163,7 +163,7 @@ class ContractsTests extends BaseTest {
         for (int d = 0; d < 8; d++) {
             world.engine.continueGame();
         }
-        List<ClubExpenses> weeks = mine.getExpensesHistory();
+        List<ClubExpenses> weeks = weekly(mine);
         assertEquals(2, weeks.size(), "two weeks booked in eight days, once each: " + weeks.size());
         assertEquals(7, java.time.temporal.ChronoUnit.DAYS.between(weeks.get(0).getPeriodStart(),
                 weeks.get(1).getPeriodStart()));
@@ -178,12 +178,26 @@ class ContractsTests extends BaseTest {
         }
         world.game.setGameDate(LocalDateTime.of(1888, 6, 1, 4, 0));
         world.engine.continueGame();
-        assertEquals(1, mine.getExpensesHistory().size());
-        assertEquals(0, summer.compareTo(mine.getExpensesHistory().get(0).getPlayerWages()), "summer pay only");
+        assertEquals(1, weekly(mine).size());
+        assertEquals(0, summer.compareTo(weekly(mine).get(0).getPlayerWages()), "summer pay only");
 
         // after the engagement's end nothing is due
         assertEquals(0, ContractTerms.weeklyPay(mine.getPlayerContracts().get(0), LocalDate.of(1889, 5, 1)).signum());
         assertEquals(0, ContractTerms.weeklyPay(mine.getPlayerContracts().get(0), LocalDate.of(1888, 3, 31)).signum());
+    }
+
+    /**
+     * The club's weekly wage records: one-off records (TRAVEL-01 away fares, famous friendly guarantees, fees) share the
+     * expense history but are not a week's wages.
+     */
+    private static List<ClubExpenses> weekly(Club club) {
+        List<ClubExpenses> out = new ArrayList<>();
+        for (ClubExpenses e : club.getExpensesHistory()) {
+            if (!com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())) {
+                out.add(e);
+            }
+        }
+        return out;
     }
 
     // ------------------------------------------------------------------------------------------ retained list
@@ -262,6 +276,7 @@ class ContractsTests extends BaseTest {
         assertEquals(Integer.valueOf(1888), world.game.getContractsSeason(), "30 April: still the 1888-89 engagements");
         day(1889, 5, 1);
         assertEquals(Integer.valueOf(1889), world.game.getContractsSeason());
+        contracts.answerProposal(null, false); // BUG-12: the committee's men for his club wait for his answer (re-pinned)
 
         // he accepted: a new one-season engagement on the terms offered
         PlayerContract renewed = mine.getContractForPlayer(keeper.getId());
@@ -405,11 +420,16 @@ class ContractsTests extends BaseTest {
         BigDecimal asking = ContractTerms.askingWage(p, league, day);
         assertTrue(asking.compareTo(league.getSeasonWageMin()) >= 0 && asking.compareTo(league.getSeasonWageMax()) <= 0,
                 "asks inside the band: " + asking);
-        double fair = ContractTerms.acceptChance(c, asking, BigDecimal.ZERO, asking, 24);
-        double more = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(2)), BigDecimal.ZERO, asking, 24);
-        double less = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 24);
-        double summer = ContractTerms.acceptChance(c, asking, ContractBand.ofShillings(20), asking, 24);
-        double veteran = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 32);
+        double fair = ContractTerms.acceptChance(c, asking, BigDecimal.ZERO, asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double more = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(2)), BigDecimal.ZERO, asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double less = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double summer = ContractTerms.acceptChance(c, asking, ContractBand.ofShillings(20), asking, 24,
+                ContractTerms.Standing.NEUTRAL);
+        double veteran = ContractTerms.acceptChance(c, asking.multiply(BigDecimal.valueOf(0.7)), BigDecimal.ZERO, asking, 32,
+                ContractTerms.Standing.NEUTRAL);
         assertTrue(more > fair && fair > less, more + " > " + fair + " > " + less);
         assertTrue(summer > fair, "summer pay makes an offer better");
         assertTrue(veteran > less, "an older man is more willing");

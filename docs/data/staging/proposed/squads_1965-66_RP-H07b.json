@@ -1,0 +1,152 @@
+{
+  "batch": "RP-H07b",
+  "season": "1965-66",
+  "rules": "values only from fetched en Wikipedia articles (own article career table); no Wikidata; person_id only where name + full sourced date + club match an existing record",
+  "clubs": [
+    {
+      "club": "clapton-orient",
+      "players": [
+        {
+          "printed": "Dennis Sorrell",
+          "first": "Dennis",
+          "last": "Sorrell",
+          "born": "1940-10-07",
+          "position": "LH",
+          "evidence": "career table: Leyton Orient 1964-1967, 74 apps 3 goals (second spell); infobox = lead = category",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dennis_Sorrell"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "David Metchick",
+          "first": "David",
+          "last": "Metchick",
+          "born": "1943-08-14",
+          "position": "MF",
+          "evidence": "career table: Leyton Orient 1964-1967, 75 apps 15 goals; infobox = lead = category",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Dave_Metchick"
+          ],
+          "person_id": null
+        }
+      ]
+    },
+    {
+      "club": "portsmouth",
+      "players": [
+        {
+          "printed": "Albert McCann",
+          "first": "Albert",
+          "last": "McCann",
+          "born": "1941-11-01",
+          "position": "MF",
+          "evidence": "career table: Portsmouth 1962-1974, 338 apps 85 goals; infobox = lead; category gives year 1941",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Albert_McCann"
+          ],
+          "person_id": null
+        }
+      ]
+    },
+    {
+      "club": "wolverhampton-wanderers",
+      "players": [
+        {
+          "printed": "Hugh McIlmoyle",
+          "first": "Hugh",
+          "last": "McIlmoyle",
+          "born": "1940-01-29",
+          "position": "CF",
+          "evidence": "career table: Wolverhampton Wanderers 1964-1967, 90 apps 35 goals; infobox = lead; category year 1940",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Hugh_McIlmoyle"
+          ],
+          "person_id": null,
+          "note": "overlap: staging has hughie-mcilmoyle-1940 (1940-01-29, same full date); club not shown there: NOT linked, listed for PM"
+        },
+        {
+          "printed": "Fred Davies",
+          "first": "Fred",
+          "last": "Davies",
+          "born": "1939-08-22",
+          "position": "GK",
+          "evidence": "career table: Wolverhampton Wanderers 1961-1968, 156 apps; infobox = lead; category year 1939",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Fred_Davies_(footballer,_born_1939)"
+          ],
+          "person_id": null
+        }
+      ]
+    },
+    {
+      "club": "charlton-athletic",
+      "players": [
+        {
+          "printed": "Ronald Saunders",
+          "first": "Ronald",
+          "last": "Saunders",
+          "born": "1932-11-06",
+          "position": "FW",
+          "evidence": "career table: Charlton Athletic 1965-1967, 65 apps 24 goals; infobox = lead; category not read (page cut off)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Ron_Saunders"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Victor Halom",
+          "first": "Victor",
+          "last": "Halom",
+          "born": null,
+          "position": "FW",
+          "evidence": "career table: Charlton Athletic 1965-1967, 12 apps 0 goals; infobox/lead give 1948-10-03, a birth category gives 1943: conflict, no date set",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Vic_Halom"
+          ],
+          "person_id": null,
+          "birth_dates_seen": [
+            "1948-10-03 (infobox, lead)",
+            "1943 (category)"
+          ],
+          "note": "overlap: staging has vic-halom-1943 born 1943-10-03; NOT linked"
+        }
+      ]
+    },
+    {
+      "club": "ipswich-town",
+      "players": [
+        {
+          "printed": "Robert Kellard",
+          "first": "Robert",
+          "last": "Kellard",
+          "born": "1943-03-01",
+          "position": "MF",
+          "evidence": "career table: Ipswich Town 1965-1966, 13 apps 3 goals; infobox = lead; category year 1943",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Bobby_Kellard"
+          ],
+          "person_id": null
+        }
+      ]
+    },
+    {
+      "club": "bury",
+      "players": [
+        {
+          "printed": "Colin Bell",
+          "first": "Colin",
+          "last": "Bell",
+          "born": "1946-02-26",
+          "position": "MF",
+          "evidence": "career table: Bury 1963-1966, 82 apps 25 goals (left for Manchester City in 1966); infobox = lead; category not read (page cut off)",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Colin_Bell_(footballer,_born_1946)"
+          ],
+          "person_id": null,
+          "note": "overlap: pack has colin-bell-1946 (1946-02-26, same full date) under a Manchester City-line club; Bury not his pack club: NOT linked, listed for PM"
+        }
+      ]
+    }
+  ]
+}

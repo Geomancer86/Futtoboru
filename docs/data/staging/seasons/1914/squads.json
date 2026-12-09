@@ -1,0 +1,176 @@
+[
+  {
+    "club": "porteno-athletic-club",
+    "players": [
+      "juan-jose-rithner-1890",
+      "carlos-izaguirre-1865",
+      "roberto-gonzalez-escarra-1865",
+      "antonio-piaggio-1865"
+    ],
+    "notes": "albicelestes, 30 Aug to 27 Sep 1914 (Rithner, Izaguirre, Gonzalez Escarra, Piaggio, all Porteno). R-47: men named for this club in the albicelestes Argentina XIs of 1914-08-30, 1914-09-13, 1914-09-20, 1914-09-27 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "argentino-de-quilmes",
+    "players": [
+      "geronimo-badaracco-1865",
+      "guillermo-dannaher-1865",
+      "juan-cabano-1896",
+      "pascual-polimeni-1865",
+      "pedro-bleo-calomino-1892",
+      "rodolfo-martinez-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1914-08-30 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "club-atletico-independiente",
+    "players": [
+      "carlos-muttoni-1865",
+      "ernesto-sande-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1914-08-30, 1914-09-20, 1914-09-27 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "players": [
+      "carlos-galup-lanus-1865",
+      "delfin-lazcano-1865",
+      "diomedes-bernasconi-1865",
+      "juan-jose-lamas-1865",
+      "ricardo-naon-1865",
+      "roberto-leonardi-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1914-09-13, 1914-09-20, 1914-09-27 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "gimnasia-y-esgrima-buenos-aires",
+    "players": [
+      "antonio-bruno-1865",
+      "aquiles-molfino-1865",
+      "arturo-reparaz-1865",
+      "santiago-sayanes-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1914-08-30, 1914-09-13, 1914-09-20, 1914-09-27 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "hispano-argentino",
+    "players": [
+      "mariano-aldea-1865"
+    ],
+    "notes": "R-47: men named for this club in the albicelestes Argentina XIs of 1914-09-20 (club as printed there). No line-up of the club's own matches read."
+  },
+  {
+    "club": "curcc",
+    "ground": "belvedere-wanderers",
+    "players": [
+      "jose-piendibene-1890"
+    ],
+    "notes": "Piendibene, top scorer of the 1914 league (11 goals) for Penarol (the renamed CURCC) and scorer in the January 1915 playoff (es 1914 page). The renamed club played at Belvedere in 1914 (rented from Wanderers, es 1914 note). No line-up."
+  },
+  {
+    "club": "nacional-uruguay",
+    "ground": "parque-central-montevideo",
+    "players": [
+      "abdon-porte-1892"
+    ],
+    "notes": "Porte at Nacional 1911-1918 (es Porte page). No line-up."
+  },
+  {
+    "club": "fluminense-football-club",
+    "players": [
+      "marcos-carneiro-de-mendonca-1894",
+      "oswaldo-gomes-1865",
+      "henry-welfare-1888",
+      "barto-fluminense-1865",
+      "pernambuco-fluminense-1865"
+    ],
+    "notes": "R-57: clubs as printed on the match pages: Marcos and Oswaldo Gomes in the 21 Jul 1914 Brazil XI; Bartô and Pernambuco in the 27 Sep Copa Roca XI; Welfare top scorer of the 1914 Carioca (14). Not a full squad."
+  },
+  {
+    "club": "clube-de-regatas-do-flamengo",
+    "players": [
+      "pindaro-de-carvalho-rodrigues-1892",
+      "emmanuel-augusto-nery-1892"
+    ],
+    "notes": "R-57: Píndaro and Nery, both printed as Flamengo men in the 21 Jul 1914 XI and the Copa Roca XI."
+  },
+  {
+    "club": "botafogo-football-club",
+    "players": [
+      "rolando-de-lamare-1888",
+      "abelardo-de-lamare-1892"
+    ],
+    "notes": "R-57: Rolando and Abelardo de Lamare, Botafogo men in the 21 Jul 1914 XI."
+  },
+  {
+    "club": "america-football-club-rio",
+    "players": [
+      "osman-medeiros-1865"
+    ],
+    "notes": "R-57: Osman (America FC), scorer in the 21 Jul 1914 match."
+  },
+  {
+    "club": "associacao-atletica-sao-bento-sao-paulo",
+    "players": [
+      "sylvio-lagreca-1895"
+    ],
+    "notes": "R-57: Lagreca (AA São Bento) in the 21 Jul and 27 Sep 1914 XIs."
+  },
+  {
+    "club": "clube-athletico-paulistano",
+    "players": [
+      "rubens-salles-1891",
+      "adolpho-millon-junior-1895",
+      "arnaldo-silveyra-paulistano-1865"
+    ],
+    "notes": "R-57: Rubens Salles (21 Jul and 27 Sep 1914), Millon and Arnaldo (27 Sep Copa Roca XI) as printed Paulistano on the Copa Roca page; Millon is a Santos FC founder elsewhere (conflict)."
+  },
+  {
+    "club": "club-athletico-ypiranga-sao-paulo",
+    "players": [
+      "arthur-friedenreich-1892",
+      "xavier-camargo-1895"
+    ],
+    "notes": "R-57: Friedenreich (APEA top scorer 12) and Formiga (Xavier Camargo) printed as Ypiranga in the 21 Jul 1914 XI."
+  },
+  {
+    "club": "sport-club-corinthians-paulista",
+    "players": [
+      "neco-corinthians-1865"
+    ],
+    "notes": "R-57: Neco, top scorer of the 1914 LPF (12 goals)."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "cecilio-ibarreche-1892",
+      "luis-maria-solaun-1893",
+      "luis-hurtado-1865",
+      "esteban-eguia-1890",
+      "jose-maria-belauste-1889",
+      "luis-iceta-1890",
+      "german-echebarria-1865",
+      "rafael-moreno-aranzadi-1892",
+      "severino-zuazo-1889",
+      "alfonso-gonzalez-1865",
+      "ramon-belauste-1891"
+    ],
+    "notes": "R-84: XI of the final, 10 May 1914 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914); men printed by surname only have club-specific placeholder ids"
+  },
+  {
+    "club": "fc-espanya-barcelona",
+    "players": [
+      "puig-espanya-1865",
+      "prat-espanya-1865",
+      "marine-espanya-1865",
+      "salvo-i-espanya-1865",
+      "casellas-espanya-1865",
+      "salvo-ii-espanya-1865",
+      "coletas-espanya-1865",
+      "baro-espanya-1865",
+      "bellavista-espanya-1865",
+      "passani-espanya-1865",
+      "villena-espanya-1865"
+    ],
+    "notes": "R-84: XI of the final, 10 May 1914 as printed on es.wikipedia (https://es.wikipedia.org/wiki/Copa_del_Rey_de_F%C3%BAtbol_1914); men printed by surname only have club-specific placeholder ids"
+  }
+]

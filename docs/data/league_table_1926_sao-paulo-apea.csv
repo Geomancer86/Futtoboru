@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1926,1,palestra-italia-sao-paulo,9,9,0,0,33,8,18,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,2,auto-audax-sao-paulo,9,7,0,2,25,14,14,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,3,sport-club-corinthians-paulista,9,6,1,2,26,9,13,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,4,santos-futebol-clube,9,5,1,3,24,17,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,5,silex-sao-paulo,9,3,2,4,17,26,8,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,6,esporte-clube-sirio,9,3,1,5,21,20,7,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,7,club-athletico-ypiranga-sao-paulo,9,3,1,5,16,22,7,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,8,portuguesa-sao-paulo,9,2,3,4,17,26,7,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,9,associacao-atletica-sao-bento-sao-paulo,9,2,0,7,9,31,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm
+1926,10,internacional-sao-paulo,9,0,1,8,9,24,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1926.htm

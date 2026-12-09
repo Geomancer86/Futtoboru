@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1953,1,sportivo-luqueno,20,,,,,,29,first in the table; no champion label printed; the played column is printed without a header,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,2,cerro-porteno,20,,,,,,27,tied on 27 with Libertad,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,2,libertad-asuncion,20,,,,,,27,tied on 27,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,4,presidente-hayes-asuncion,20,,,,,,25,tied on 25 with Olimpia,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,4,olimpia-asuncion,20,,,,,,25,tied on 25,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,6,nacional-asuncion,20,,,,,,22,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,7,guarani-asuncion,20,,,,,,15,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,8,atlantida-sport-club-asuncion,20,,,,,,13,tied on 13 with Sol de America and River Plate,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,8,sol-de-america-asuncion,20,,,,,,13,tied on 13,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,8,river-plate-asuncion,20,,,,,,13,tied on 13,SRC:https://www.rsssf.org/tablesp/parahist.html
+1953,11,general-genes-paraguay,20,,,,,,11,"printed ""Relegated""; page name ""General Genes""; city not printed; new club id, not merged with general-diaz or general-caballero clubs on name",SRC:https://www.rsssf.org/tablesp/parahist.html

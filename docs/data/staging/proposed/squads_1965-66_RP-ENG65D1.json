@@ -1,0 +1,915 @@
+{
+  "batch": "RP-ENG65D1",
+  "season": "1965-66",
+  "clubs": [
+    {
+      "club": "northampton-town",
+      "count": 16,
+      "players": [
+        {
+          "printed": "Bryan Harvey",
+          "id": "bryan-harvey-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 109 Goals 0 (club totals to 30 April 1966)",
+          "born": "1938-08-26",
+          "bornSource": "https://en.wikipedia.org/wiki/Bryan_Harvey_(footballer) (infobox and lead agree)",
+          "position": "GK",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "bryan-harvey-u"
+          ],
+          "overlapStaging": [
+            "bryan-harvey-1865"
+          ]
+        },
+        {
+          "printed": "Vic Cockcroft",
+          "id": "vic-cockcroft-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 47 Goals 1",
+          "born": "1941-02-25",
+          "bornSource": "https://en.wikipedia.org/wiki/Vic_Cockcroft (infobox and lead agree)",
+          "position": "LB",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "vic-cockcroft-u"
+          ],
+          "overlapStaging": [
+            "vic-cockcroft-1865"
+          ]
+        },
+        {
+          "printed": "Mike Everitt",
+          "id": "mike-everitt-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 210 Goals 17",
+          "born": "1941-01-16",
+          "bornSource": "https://en.wikipedia.org/wiki/Mike_Everitt_(footballer) (infobox and lead agree)",
+          "position": "LB",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "mike-everitt-u"
+          ],
+          "overlapStaging": [
+            "mike-everitt-1865"
+          ]
+        },
+        {
+          "printed": "Theo Foley",
+          "id": "theo-foley-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 203 Goals 10, captain",
+          "born": "1937-04-02",
+          "bornSource": "https://en.wikipedia.org/wiki/Theo_Foley (infobox and lead agree)",
+          "position": "RB",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "theo-foley-u"
+          ],
+          "overlapStaging": [
+            "theo-foley-1865"
+          ]
+        },
+        {
+          "printed": "Terry Branston",
+          "id": "terry-branston-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 229 Goals 2",
+          "born": "1938-07-25",
+          "bornSource": "https://en.wikipedia.org/wiki/Terry_Branston (infobox and lead agree)",
+          "position": "CH",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "terry-branston-u"
+          ],
+          "overlapStaging": [
+            "terry-branston-1865"
+          ]
+        },
+        {
+          "printed": "Graham Carr",
+          "id": "graham-carr-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 40 Goals 0",
+          "born": "1944-10-25",
+          "bornSource": "https://en.wikipedia.org/wiki/Graham_Carr (infobox and lead agree)",
+          "position": "HB",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "graham-carr-u"
+          ],
+          "overlapStaging": [
+            "graham-carr-1865"
+          ]
+        },
+        {
+          "printed": "Joe Kiernan",
+          "id": "joe-kiernan-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 112 Goals 4",
+          "born": "1942-10-22",
+          "bornSource": "https://en.wikipedia.org/wiki/Joe_Kiernan (infobox and lead agree)",
+          "position": "WH",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "joe-kiernan-u"
+          ],
+          "overlapStaging": [
+            "joe-kiernan-1865"
+          ]
+        },
+        {
+          "printed": "John Kurila",
+          "id": "john-kurila-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 84 Goals 3",
+          "born": "1941-04-10",
+          "bornSource": "https://en.wikipedia.org/wiki/John_Kurila (infobox and lead agree)",
+          "position": "WH",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "john-kurila-u"
+          ],
+          "overlapStaging": [
+            "john-kurila-1865"
+          ]
+        },
+        {
+          "printed": "Billy Best",
+          "id": "billy-best-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 17 Goals 3",
+          "born": "1942-09-07",
+          "bornSource": "https://en.wikipedia.org/wiki/Billy_Best (infobox and lead agree)",
+          "position": "OF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "billy-best-u"
+          ],
+          "overlapStaging": [
+            "billy-best-1865"
+          ]
+        },
+        {
+          "printed": "Joe Broadfoot",
+          "id": "joe-broadfoot-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 18 Goals 1",
+          "born": "1940-03-04",
+          "bornSource": "https://en.wikipedia.org/wiki/Joe_Broadfoot (infobox and lead agree)",
+          "position": "OF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "joe-broadfoot-u"
+          ],
+          "overlapStaging": [
+            "joe-broadfoot-1865"
+          ]
+        },
+        {
+          "printed": "Barry Lines",
+          "id": "barry-lines-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 198 Goals 45",
+          "born": "1942-05-16",
+          "bornSource": "https://en.wikipedia.org/wiki/Barry_Lines (infobox and lead agree)",
+          "position": "OF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "barry-lines-u"
+          ],
+          "overlapStaging": [
+            "barry-lines-1865"
+          ]
+        },
+        {
+          "printed": "Harry Walden",
+          "id": "harry-walden-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 64 Goals 1",
+          "born": "1940-12-22",
+          "bornSource": "https://en.wikipedia.org/wiki/Harry_Walden (infobox and lead agree)",
+          "position": "OF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "harry-walden-u"
+          ],
+          "overlapStaging": [
+            "harold-walden-1889",
+            "harold-walden-1865",
+            "harry-walden-1865"
+          ]
+        },
+        {
+          "printed": "Jim Hall",
+          "id": "jim-hall-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 28 Goals 4",
+          "born": "1945-03-21",
+          "bornSource": "https://en.wikipedia.org/wiki/Jim_Hall_(footballer,_born_1945) (infobox and lead agree)",
+          "position": "IF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "jim-hall-u",
+            "jimmy-hall-1945"
+          ],
+          "overlapStaging": [
+            "jim-hall-1914",
+            "jim-hall-1865"
+          ]
+        },
+        {
+          "printed": "Don Martin",
+          "id": "don-martin-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 82 Goals 30",
+          "born": "1944-02-15",
+          "bornSource": "https://en.wikipedia.org/wiki/Don_Martin_(footballer) (infobox and lead agree)",
+          "position": "IF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "don-martin-u"
+          ],
+          "overlapStaging": [
+            "don-martin-1865"
+          ]
+        },
+        {
+          "printed": "Graham Moore",
+          "id": "graham-moore-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 22 Goals 7",
+          "born": "1941-03-07",
+          "bornSource": "https://en.wikipedia.org/wiki/Graham_Moore_(footballer) (infobox and lead agree)",
+          "position": "IF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "graham-moore-u"
+          ],
+          "overlapStaging": [
+            "graham-moore-1941",
+            "graham-moore-1865"
+          ]
+        },
+        {
+          "printed": "Bobby Brown",
+          "id": "bobby-brown-northampton-town-u",
+          "club": "northampton-town",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Northampton Town F.C. season\" (Players table \"As of match played 30 April 1966\"; the Apps/Goals columns are as printed and look like club totals to that date, not 1965-66 alone); Apps 52 Goals 23",
+          "born": "1940-05-02",
+          "bornSource": "https://en.wikipedia.org/wiki/Bobby_Brown_(footballer,_born_1940) (infobox and lead agree)",
+          "position": "CF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Northampton_Town_F.C._season (squad table)",
+          "overlapPack": [
+            "bobby-brown-1916",
+            "bobby-brown-northampton-town-u"
+          ],
+          "overlapStaging": [
+            "bob-brown-1870",
+            "bobby-brown-1923",
+            "bob-brown-1869",
+            "bobby-brown-1865",
+            "bob-brown-1895",
+            "bobby-brown-northampton-town-1865"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "aston-villa",
+      "count": 14,
+      "players": [
+        {
+          "printed": "Colin Withers",
+          "id": "colin-withers-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1940-03-21",
+          "bornSource": "https://en.wikipedia.org/wiki/Colin_Withers (infobox and lead agree)",
+          "position": "goalkeeper",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "colin-withers-u"
+          ],
+          "overlapStaging": [
+            "colin-withers-1865"
+          ]
+        },
+        {
+          "printed": "John Sleeuwenhoek",
+          "id": "john-sleeuwenhoek-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1944-02-26",
+          "bornSource": "https://en.wikipedia.org/wiki/John_Sleeuwenhoek (infobox and lead agree)",
+          "position": "centre-back",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "john-sleeuwenhoek-u"
+          ],
+          "overlapStaging": [
+            "john-sleeuwenhoek-1865"
+          ]
+        },
+        {
+          "printed": "Mick Wright",
+          "id": "mick-wright-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1946-09-25",
+          "bornSource": "https://en.wikipedia.org/wiki/Mick_Wright_(footballer,_born_1946) (infobox and lead agree)",
+          "position": "right-back",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "mick-wright-u"
+          ],
+          "overlapStaging": [
+            "mick-wright-1865",
+            "michael-wright-1890"
+          ]
+        },
+        {
+          "printed": "Alan Deakin",
+          "id": "alan-deakin-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1941-11-27",
+          "bornSource": "https://en.wikipedia.org/wiki/Alan_Deakin (infobox and lead agree)",
+          "position": "midfielder",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "alan-deakin-u"
+          ],
+          "overlapStaging": [
+            "alan-deakin-1865"
+          ]
+        },
+        {
+          "printed": "Ray Bloomfield",
+          "id": "ray-bloomfield-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1944-10-15",
+          "bornSource": "https://en.wikipedia.org/wiki/Ray_Bloomfield (infobox and lead agree)",
+          "position": "midfielder",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "ray-bloomfield-u"
+          ],
+          "overlapStaging": [
+            "ray-bloomfield-1865"
+          ]
+        },
+        {
+          "printed": "Mike Tindall",
+          "id": "mike-tindall-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1941-04-05",
+          "bornSource": "https://en.wikipedia.org/wiki/Mike_Tindall_(footballer) (infobox and lead agree)",
+          "position": "defensive midfield",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "mike-tindall-u"
+          ],
+          "overlapStaging": [
+            "mike-tindall-1865"
+          ]
+        },
+        {
+          "printed": "Lew Chatterley",
+          "id": "lew-chatterley-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1945-02-15",
+          "bornSource": "https://en.wikipedia.org/wiki/Lew_Chatterley (infobox and lead agree)",
+          "position": "central midfield",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "lew-chatterley-u"
+          ],
+          "overlapStaging": [
+            "lew-chatterley-1865"
+          ]
+        },
+        {
+          "printed": "Johnny MacLeod",
+          "id": "johnny-macleod-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1938-11-23",
+          "bornSource": "https://en.wikipedia.org/wiki/Johnny_MacLeod (infobox and lead agree)",
+          "position": "right midfield",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "johnny-macleod-u"
+          ],
+          "overlapStaging": [
+            "johnny-macleod-1865"
+          ]
+        },
+        {
+          "printed": "Dave Pountney",
+          "id": "dave-pountney-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1939-10-12",
+          "bornSource": "https://en.wikipedia.org/wiki/Dave_Pountney (infobox and lead agree)",
+          "position": "right midfield",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "dave-pountney-u"
+          ],
+          "overlapStaging": [
+            "dave-pountney-1865"
+          ]
+        },
+        {
+          "printed": "Willie Hamilton",
+          "id": "willie-hamilton-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1938-02-16",
+          "bornSource": "https://en.wikipedia.org/wiki/Willie_Hamilton_(footballer,_born_1938) (infobox and lead agree)",
+          "position": "forward",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "willie-hamilton-u"
+          ],
+          "overlapStaging": [
+            "william-hamilton-1865",
+            "willie-hamilton-1938",
+            "william-hamilton-1903",
+            "william-hamilton-1904",
+            "willie-hamilton-1865"
+          ]
+        },
+        {
+          "printed": "Jimmy MacEwan",
+          "id": "jimmy-macewan-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1929-03-22",
+          "bornSource": "https://en.wikipedia.org/wiki/Jimmy_MacEwan (infobox and lead agree)",
+          "position": "right winger",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "jimmy-macewan-u"
+          ],
+          "overlapStaging": [
+            "jimmy-macewan-1865"
+          ]
+        },
+        {
+          "printed": "Barry Stobart",
+          "id": "barry-stobart-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1938-06-06",
+          "bornSource": "https://en.wikipedia.org/wiki/Barry_Stobart (infobox and lead agree)",
+          "position": "second striker",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "barry-stobart-u"
+          ],
+          "overlapStaging": [
+            "barry-stobart-1938",
+            "barry-stobart-1865"
+          ]
+        },
+        {
+          "printed": "Phil Woosnam",
+          "id": "phil-woosnam-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1932-12-22",
+          "bornSource": "https://en.wikipedia.org/wiki/Phil_Woosnam (infobox and lead agree)",
+          "position": "centre-forward",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "phil-woosnam-u"
+          ],
+          "overlapStaging": [
+            "phil-woosnam-1932",
+            "phil-woosnam-1865"
+          ]
+        },
+        {
+          "printed": "Tony Hateley",
+          "id": "tony-hateley-aston-villa-u",
+          "club": "aston-villa",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Aston Villa F.C. season\" (squad section (position and age printed, no apps columns))",
+          "born": "1941-06-13",
+          "bornSource": "https://en.wikipedia.org/wiki/Tony_Hateley (infobox and lead agree)",
+          "position": "centre-forward",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Aston_Villa_F.C._season (squad table)",
+          "overlapPack": [
+            "tony-hateley-u"
+          ],
+          "overlapStaging": [
+            "tony-hateley-1941",
+            "tony-hateley-1865"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "stoke",
+      "count": 10,
+      "players": [
+        {
+          "printed": "Eric Skeels",
+          "id": "eric-skeels-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 41, goals 0; total 47, goals 0",
+          "born": "1939-10-27",
+          "bornSource": "https://en.wikipedia.org/wiki/Eric_Skeels (infobox and lead agree)",
+          "position": "DF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "eric-skeels-u"
+          ],
+          "overlapStaging": [
+            "eric-skeels-1865"
+          ]
+        },
+        {
+          "printed": "Maurice Setters",
+          "id": "maurice-setters-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 39, goals 3; total 45, goals 3",
+          "born": "1936-12-16",
+          "bornSource": "https://en.wikipedia.org/wiki/Maurice_Setters (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "maurice-setters-u"
+          ],
+          "overlapStaging": [
+            "maurice-setters-1936",
+            "maurice-setters-1865"
+          ]
+        },
+        {
+          "printed": "Calvin Palmer",
+          "id": "calvin-palmer-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 38, goals 2; total 44, goals 2",
+          "born": "1940-10-21",
+          "bornSource": "https://en.wikipedia.org/wiki/Calvin_Palmer (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "calvin-palmer-u"
+          ],
+          "overlapStaging": [
+            "calvin-palmer-1865"
+          ]
+        },
+        {
+          "printed": "Harry Burrows",
+          "id": "harry-burrows-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 36, goals 9; total 42, goals 11",
+          "born": "1941-03-17",
+          "bornSource": "https://en.wikipedia.org/wiki/Harry_Burrows (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "harry-burrows-u"
+          ],
+          "overlapStaging": [
+            "harry-burrows-1865"
+          ]
+        },
+        {
+          "printed": "Dennis Viollet",
+          "id": "dennis-viollet-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 32, goals 6; total 38, goals 7",
+          "born": "1933-09-20",
+          "bornSource": "https://en.wikipedia.org/wiki/Dennis_Viollet (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "dennis-viollet-u"
+          ],
+          "overlapStaging": [
+            "dennis-viollet-1933",
+            "dennis-viollet-1865"
+          ]
+        },
+        {
+          "printed": "George Kinnell",
+          "id": "george-kinnell-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 25(2), goals 2; total 29(2), goals 2",
+          "born": "1937-12-22",
+          "bornSource": "https://en.wikipedia.org/wiki/George_Kinnell (infobox and lead agree)",
+          "position": "DF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "george-kinnell-u"
+          ],
+          "overlapStaging": [
+            "george-kinnell-1865"
+          ]
+        },
+        {
+          "printed": "Keith Bebbington",
+          "id": "keith-bebbington-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 21(1), goals 3; total 25(1), goals 3",
+          "born": "1943-08-04",
+          "bornSource": "https://en.wikipedia.org/wiki/Keith_Bebbington (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "keith-bebbington-u"
+          ],
+          "overlapStaging": [
+            "keith-bebbington-1865"
+          ]
+        },
+        {
+          "printed": "Gerry Bridgwood",
+          "id": "gerry-bridgwood-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 14(1), goals 2; total 15(1), goals 2",
+          "born": "1944-10-17",
+          "bornSource": "https://en.wikipedia.org/wiki/Gerry_Bridgwood (infobox and lead agree)",
+          "position": "MF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "gerry-bridgwood-u"
+          ],
+          "overlapStaging": [
+            "gerry-bridgwood-1865"
+          ]
+        },
+        {
+          "printed": "Lawrie Leslie",
+          "id": "lawrie-leslie-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 12, goals 0; total 14, goals 0",
+          "born": "1935-03-17",
+          "bornSource": "https://en.wikipedia.org/wiki/Lawrie_Leslie (infobox and lead agree)",
+          "position": "GK",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "lawrie-leslie-u"
+          ],
+          "overlapStaging": [
+            "lawrie-leslie-1935",
+            "lawrie-leslie-1865"
+          ]
+        },
+        {
+          "printed": "John Farmer",
+          "id": "john-farmer-stoke-u",
+          "club": "stoke",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Stoke City F.C. season\" (squad statistics table (1965-66, League/FA Cup/League Cup), cells re-read verbatim); League 17, goals 0; total 17, goals 0",
+          "born": "1947-08-31",
+          "bornSource": "https://en.wikipedia.org/wiki/John_Farmer_(footballer) (infobox and lead agree)",
+          "position": "GK",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Stoke_City_F.C._season (squad table)",
+          "overlapPack": [
+            "john-farmer-u"
+          ],
+          "overlapStaging": [
+            "john-farmer-1865"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "everton",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Fred Pickering",
+          "id": "fred-pickering-everton-u",
+          "club": "everton",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Everton F.C. season\" (page has no squad table (cites evertonresults.com)); top scorer line of the page: League 18, All 22; position from his article infobox",
+          "born": "1941-01-19",
+          "bornSource": "https://en.wikipedia.org/wiki/Fred_Pickering (infobox and lead agree)",
+          "position": "forward",
+          "positionSource": "https://en.wikipedia.org/wiki/Fred_Pickering (infobox)",
+          "overlapPack": [
+            "fred-pickering-u"
+          ],
+          "overlapStaging": [
+            "fred-pickering-1941",
+            "fred-pickering-1865"
+          ]
+        },
+        {
+          "printed": "Mike Trebilcock",
+          "id": "mike-trebilcock-everton-u",
+          "club": "everton",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Everton F.C. season\" (page has no squad table (cites evertonresults.com)); named as a scorer in the page match tables; position from his article infobox",
+          "born": "1944-11-29",
+          "bornSource": "https://en.wikipedia.org/wiki/Mike_Trebilcock (infobox and lead agree)",
+          "position": "winger",
+          "positionSource": "https://en.wikipedia.org/wiki/Mike_Trebilcock (infobox)",
+          "overlapPack": [
+            "mike-trebilcock-1944"
+          ],
+          "overlapStaging": [
+            "mike-trebilcock-1944"
+          ]
+        },
+        {
+          "printed": "Andy Rankin",
+          "id": "andy-rankin-everton-u",
+          "club": "everton",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Everton F.C. season\" (page has no squad table (cites evertonresults.com)); his article: part of the squad that won the 1966 FA Cup (Everton 1963-1971); position from infobox",
+          "born": "1944-05-11",
+          "bornSource": "https://en.wikipedia.org/wiki/Andy_Rankin (infobox and lead agree)",
+          "position": "goalkeeper",
+          "positionSource": "https://en.wikipedia.org/wiki/Andy_Rankin (infobox)",
+          "overlapPack": [
+            "andy-rankin-u"
+          ],
+          "overlapStaging": [
+            "andy-rankin-1865"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "west-ham-united",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Dennis Burnett",
+          "id": "dennis-burnett-west-ham-united-u",
+          "club": "west-ham-united",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 West Ham United F.C. season\" (squad table); squad table \"West Ham United XI 1965-1966\" (figures not mapped, cells dropped by the fetch)",
+          "born": "1944-09-27",
+          "bornSource": "https://en.wikipedia.org/wiki/Dennis_Burnett (infobox and lead agree)",
+          "position": "RB",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_West_Ham_United_F.C._season (squad table)",
+          "overlapPack": [
+            "dennis-burnett-u"
+          ],
+          "overlapStaging": [
+            "dennis-burnett-1865"
+          ]
+        },
+        {
+          "printed": "John Charles",
+          "id": "john-charles-west-ham-united-u",
+          "club": "west-ham-united",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 West Ham United F.C. season\" (squad table); squad table \"West Ham United XI 1965-1966\"; his article infobox says 20 September 1944 but the lead says 9 September 1944, so no birth is set",
+          "position": "LB",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_West_Ham_United_F.C._season (squad table)",
+          "overlapPack": [
+            "john-charles-west-ham-united-u"
+          ],
+          "overlapStaging": [
+            "john-charles-1931",
+            "john-charles-1865",
+            "john-charles-west-ham-united-1865"
+          ]
+        },
+        {
+          "printed": "Martin Britt",
+          "id": "martin-britt-west-ham-united-u",
+          "club": "west-ham-united",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 West Ham United F.C. season\" (squad table); squad table \"West Ham United XI 1965-1966\"",
+          "born": "1946-01-17",
+          "bornSource": "https://en.wikipedia.org/wiki/Martin_Britt (infobox and lead agree)",
+          "position": "CF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_West_Ham_United_F.C._season (squad table)",
+          "overlapPack": [
+            "martin-britt-u",
+            "martin-britt-1946"
+          ],
+          "overlapStaging": [
+            "martin-britt-1865",
+            "martin-britt-1946"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "royal-arsenal",
+      "count": 3,
+      "players": [
+        {
+          "printed": "Don Howe",
+          "id": "don-howe-royal-arsenal-u",
+          "club": "royal-arsenal",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Arsenal F.C. season\" (squad table (Pos./Nation/Player only, no apps))",
+          "born": "1935-10-12",
+          "bornSource": "https://en.wikipedia.org/wiki/Don_Howe (infobox and lead agree)",
+          "position": "DF",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Arsenal_F.C._season (squad table)",
+          "overlapPack": [
+            "don-howe-u"
+          ],
+          "overlapStaging": [
+            "don-howe-1935",
+            "don-howe-bolton-wanderers-1865",
+            "don-howe-1865"
+          ]
+        },
+        {
+          "printed": "Joe Baker",
+          "id": "joe-baker-royal-arsenal-u",
+          "club": "royal-arsenal",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Arsenal F.C. season\" (squad table (Pos./Nation/Player only, no apps))",
+          "born": "1940-08-17",
+          "bornSource": "https://en.wikipedia.org/wiki/Joe_Baker (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Arsenal_F.C._season (squad table)",
+          "overlapPack": [
+            "joe-baker-1940",
+            "joe-baker-royal-arsenal-u"
+          ],
+          "overlapStaging": [
+            "joe-baker-1865",
+            "joe-baker-1865-2",
+            "joe-baker-1940",
+            "joe-baker-royal-arsenal-1865",
+            "joe-baker-1892",
+            "joe-baker-1890"
+          ]
+        },
+        {
+          "printed": "Tony Burns",
+          "id": "tony-burns-royal-arsenal-u",
+          "club": "royal-arsenal",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Arsenal F.C. season\" (squad table (Pos./Nation/Player only, no apps))",
+          "born": "1944-03-27",
+          "bornSource": "https://en.wikipedia.org/wiki/Tony_Burns (infobox and lead agree)",
+          "position": "GK",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Arsenal_F.C._season (squad table)",
+          "overlapPack": [
+            "tony-burns-u"
+          ],
+          "overlapStaging": [
+            "tony-burns-1865"
+          ]
+        }
+      ]
+    },
+    {
+      "club": "newton-heath",
+      "count": 2,
+      "players": [
+        {
+          "printed": "Pat Dunne",
+          "id": "pat-dunne-newton-heath-u",
+          "club": "newton-heath",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Manchester United F.C. season\" (squad statistics table); listed with league apps in the squad statistics table (figures not re-read verbatim, not recorded)",
+          "born": "1943-02-09",
+          "bornSource": "https://en.wikipedia.org/wiki/Pat_Dunne (infobox and lead agree)",
+          "position": "GK",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Manchester_United_F.C._season (squad table)",
+          "overlapPack": [
+            "pat-dunne-u"
+          ],
+          "overlapStaging": [
+            "pat-dunne-1865"
+          ]
+        },
+        {
+          "printed": "John Aston, Jr.",
+          "id": "john-aston-jr-newton-heath-u",
+          "club": "newton-heath",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Manchester United F.C. season\" (squad statistics table); listed with league apps in the squad statistics table (figures not re-read verbatim, not recorded)",
+          "born": "1947-06-28",
+          "bornSource": "https://en.wikipedia.org/wiki/John_Aston,_Jr. (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Manchester_United_F.C._season (squad table)",
+          "overlapPack": [],
+          "overlapStaging": []
+        }
+      ]
+    },
+    {
+      "club": "liverpool",
+      "count": 1,
+      "players": [
+        {
+          "printed": "Alf Arrowsmith",
+          "id": "alf-arrowsmith-liverpool-u",
+          "club": "liverpool",
+          "evidence": "listed in the 1965-66 squad table of en Wikipedia \"1965–66 Liverpool F.C. season\" (squad statistics table); League apps \"3+2\", goals 1; total apps 6, goals 1 (re-read verbatim)",
+          "born": "1942-12-11",
+          "bornSource": "https://en.wikipedia.org/wiki/Alf_Arrowsmith (infobox and lead agree)",
+          "position": "FW",
+          "positionSource": "https://en.wikipedia.org/wiki/1965–66_Liverpool_F.C._season (squad table)",
+          "overlapPack": [
+            "alf-arrowsmith-u"
+          ],
+          "overlapStaging": [
+            "alf-arrowsmith-1865"
+          ]
+        }
+      ]
+    }
+  ]
+}

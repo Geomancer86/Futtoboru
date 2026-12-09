@@ -1,0 +1,213 @@
+[
+  {
+    "id": "history-league-table-1928-29-first",
+    "kind": "other",
+    "date": "1929",
+    "clubs": [
+      "sheffield-wednesday",
+      "leicester-fosse",
+      "aston-villa",
+      "sunderland",
+      "liverpool",
+      "derby-county",
+      "blackburn-rovers",
+      "ardwick",
+      "royal-arsenal",
+      "newcastle-united",
+      "sheffield-united",
+      "newton-heath",
+      "leeds-united",
+      "bolton-wanderers",
+      "small-heath",
+      "huddersfield-town",
+      "west-ham-united",
+      "everton",
+      "burnley",
+      "portsmouth",
+      "bury",
+      "cardiff-city"
+    ],
+    "summary": "Final 1928-29 First Division table (position, club, points): 1 sheffield-wednesday 52; 2 leicester-fosse 51; 3 aston-villa 50; 4 sunderland 47; 5 liverpool 46; 6 derby-county 46; 7 blackburn-rovers 45; 8 ardwick 45; 9 royal-arsenal 45; 10 newcastle-united 44; 11 sheffield-united 41; 12 newton-heath 41; 13 leeds-united 41; 14 bolton-wanderers 40; 15 small-heath 40; 16 huddersfield-town 39; 17 west-ham-united 39; 18 everton 38; 19 burnley 38; 20 portsmouth 36; 21 bury 31; 22 cardiff-city 29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1928-29_first.csv."
+  },
+  {
+    "id": "history-league-table-1928-29-second",
+    "kind": "other",
+    "date": "1929",
+    "clubs": [
+      "middlesbrough",
+      "grimsby-town",
+      "bradford-park-avenue",
+      "southampton",
+      "notts-county",
+      "stoke",
+      "west-bromwich-albion",
+      "blackpool",
+      "chelsea",
+      "tottenham-hotspur",
+      "nottingham-forest",
+      "hull-city",
+      "preston-north-end",
+      "millwall-athletic",
+      "reading",
+      "barnsley",
+      "wolverhampton-wanderers",
+      "oldham-athletic",
+      "swansea-town",
+      "bristol-city",
+      "burslem-port-vale",
+      "clapton-orient"
+    ],
+    "summary": "Final 1928-29 Second Division table (position, club, points): 1 middlesbrough 55; 2 grimsby-town 53; 3 bradford-park-avenue 48; 4 southampton 48; 5 notts-county 47; 6 stoke 46; 7 west-bromwich-albion 46; 8 blackpool 45; 9 chelsea 44; 10 tottenham-hotspur 43; 11 nottingham-forest 42; 12 hull-city 40; 13 preston-north-end 39; 14 millwall-athletic 39; 15 reading 39; 16 barnsley 38; 17 wolverhampton-wanderers 37; 18 oldham-athletic 37; 19 swansea-town 36; 20 bristol-city 36; 21 burslem-port-vale 34; 22 clapton-orient 32.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1928-29_second.csv."
+  },
+  {
+    "id": "history-league-table-1928-29-third-north",
+    "kind": "other",
+    "date": "1929",
+    "clubs": [
+      "bradford-city",
+      "stockport-county",
+      "wrexham",
+      "wigan-borough",
+      "doncaster-rovers",
+      "lincoln-city",
+      "tranmere-rovers",
+      "carlisle-united",
+      "crewe-alexandra",
+      "south-shields",
+      "chesterfield-fc",
+      "southport-central",
+      "halifax-town",
+      "new-brighton",
+      "nelson",
+      "rotherham-united",
+      "rochdale",
+      "accrington-stanley",
+      "darlington",
+      "barrow",
+      "hartlepools-united",
+      "ashington"
+    ],
+    "summary": "Final 1928-29 Third Division North table (position, club, points): 1 bradford-city 63; 2 stockport-county 62; 3 wrexham 52; 4 wigan-borough 51; 5 doncaster-rovers 50; 6 lincoln-city 48; 7 tranmere-rovers 47; 8 carlisle-united 46; 9 crewe-alexandra 44; 10 south-shields 44; 11 chesterfield-fc 41; 12 southport-central 40; 13 halifax-town 39; 14 new-brighton 39; 15 nelson 39; 16 rotherham-united 39; 17 rochdale 36; 18 accrington-stanley 34; 19 darlington 33; 20 barrow 28; 21 hartlepools-united 26; 22 ashington 23.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1928-29_third_north.csv."
+  },
+  {
+    "id": "history-league-table-1928-29-third-south",
+    "kind": "other",
+    "date": "1929",
+    "clubs": [
+      "charlton-athletic",
+      "crystal-palace",
+      "norwich-city",
+      "plymouth-argyle",
+      "fulham",
+      "queens-park-rangers",
+      "luton-town",
+      "watford",
+      "afc-bournemouth",
+      "swindon-town",
+      "coventry-city",
+      "southend-united",
+      "brentford",
+      "walsall",
+      "brighton-and-hove-albion",
+      "northampton-town",
+      "newport-county",
+      "torquay-united",
+      "bristol-rovers",
+      "merthyr-town",
+      "exeter-city",
+      "new-brompton"
+    ],
+    "summary": "Final 1928-29 Third Division South table (position, club, points): 1 charlton-athletic 54; 2 crystal-palace 54; 3 norwich-city 52; 4 plymouth-argyle 52; 5 fulham 52; 6 queens-park-rangers 52; 7 luton-town 49; 8 watford 48; 9 afc-bournemouth 47; 10 swindon-town 43; 11 coventry-city 42; 12 southend-united 41; 13 brentford 38; 14 walsall 38; 15 brighton-and-hove-albion 38; 16 northampton-town 35; 17 newport-county 34; 18 torquay-united 34; 19 bristol-rovers 33; 20 merthyr-town 30; 21 exeter-city 29; 22 new-brompton 29.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page (2 for a win); goals and records are in docs/data/league_table_1928-29_third_south.csv."
+  },
+  {
+    "id": "history-fa-cup-final-1928-29",
+    "kind": "other",
+    "date": "1929-04-27",
+    "clubs": [
+      "bolton-wanderers",
+      "portsmouth"
+    ],
+    "summary": "1928-29 FA Cup final: Bolton Wanderers 2-0 Portsmouth, Wembley Stadium, London, Sat 27 April 1929, attendance 92,576 as printed; Butler 79' and Blackmore 87'; referee A. Josephs. Semi-finals Sat 23 March 1929: Bolton Wanderers 3-1 Huddersfield Town at Anfield, Liverpool; Portsmouth 1-0 Aston Villa at Highbury, London. Round 1 proper had 68 clubs (34 ties).",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_FA_Cup"
+    ],
+    "notes": "Reference only (D17). Rounds and replays in docs/data/facup_1928-29.csv (replay dates as printed on the page)."
+  },
+  {
+    "id": "history-promotion-relegation-1929",
+    "kind": "other",
+    "date": "1929",
+    "clubs": [
+      "bury",
+      "cardiff-city",
+      "middlesbrough",
+      "grimsby-town",
+      "burslem-port-vale",
+      "clapton-orient",
+      "bradford-city",
+      "charlton-athletic",
+      "ashington",
+      "york-city"
+    ],
+    "summary": "End of 1928-29 (as marked on the Wikipedia tables): First Division 21st and 22nd relegated (Bury, Cardiff City); Second Division champions Middlesbrough and second Grimsby Town promoted, 21st Port Vale relegated to the Third Division North and 22nd Clapton Orient to the Third Division South; Third Division North champions Bradford City and Third Division South champions Charlton Athletic promoted; Ashington (22nd in the North) failed re-election.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Table markers; the meeting day is not in the sources read (year only)."
+  },
+  {
+    "id": "history-agm-1929-third-north",
+    "kind": "re-election",
+    "date": "1929",
+    "clubs": [
+      "hartlepools-united",
+      "ashington",
+      "york-city"
+    ],
+    "summary": "1929 re-election, Third Division North, bottom two of 1928-29 (City Ground list): Hartlepools United (21st, second election) Pass; Ashington (22nd, second election) Fail, replaced with York City. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day; the Wikipedia League page infobox also lists Ashington as failing re-election."
+  },
+  {
+    "id": "history-agm-1929-third-south",
+    "kind": "re-election",
+    "date": "1929",
+    "clubs": [
+      "exeter-city",
+      "new-brompton"
+    ],
+    "summary": "1929 re-election, Third Division South, bottom two of 1928-29 (City Ground list): Exeter City (21st, second election) and Gillingham (22nd, second election), both Pass. No vote counts printed.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1928%E2%80%9329_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no source read prints the meeting day. The Wikipedia League page infobox says \"Failed re-election\" with qualifiers None while its table marks the bottom two re-elected; the City Ground list marks both Pass (kept)."
+  }
+]

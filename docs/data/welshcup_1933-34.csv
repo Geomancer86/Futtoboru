@@ -1,0 +1,73 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,portmadoc,llanddulas,4,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,llandudno-fc,flint,1,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,rhyl-corinthians,bethesda-victoria,4,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,mold-alexandra,gwersyllt,3,2,,,https://www.rsssf.org/tablesw/wal1934.html;page note: awarded to Gwersyllt due to ineligible Mold player;advance=gwersyllt
+R1,,llanfairfechan,holyhead,1,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,cross-street-gwersyllt,llay-welfare,0,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,vron-united,llanerch-celts,1,3,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,brymbo-green,druids,5,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,welshpool,llanfyllin,9,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,newtown,caersws,6,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,aberystwyth-university-college,machynlleth,0,6,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,aberystwyth-town,llanidloes,3,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,bala,dolgellau,2,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,tywyn,aberdovey,1,3,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,builth-wells,llandrindod-wells-fc,2,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R1,,milford-haven,blaina-town,0,2,,,"https://www.rsssf.org/tablesw/wal1934.html;printed 'Milford', read as milford-haven by progression"
+R1r,,rhyl-corinthians,bethesda-victoria,4,7,,,https://www.rsssf.org/tablesw/wal1934.html
+R1r,,builth-wells,llandrindod-wells-fc,2,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,bethesda-victoria,bettisfield,1,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,llanfairfechan,flint,0,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,llanerch-celts,brymbo-green,6,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,gwersyllt,llay-welfare,1,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,bala,aberdovey,1,5,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,knighton,builth-wells,5,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,aberystwyth-town,newtown,2,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R2,,machynlleth,welshpool,2,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R2r,,bethesda-victoria,bettisfield,4,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,knighton,machynlleth,2,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,aberdovey,aberystwyth-town,0,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,bangor,portmadoc,1,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,rhyl-1900,llanerch-celts,6,3,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,llay-welfare,colwyn-bay-fc,1,5,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,oswestry-town,flint,3,5,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,llanelli,lovells-athletic,1,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,aberaman-athletic,blaina-town,9,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,troedyrhiw,cardiff-corinthians,2,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,barry-town,ebbw-vale,5,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R3,,penrhiwceiber,porth,1,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R3r,,bangor,portmadoc,6,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R3r,,llanelli,lovells-athletic,1,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R4,,bethesda-victoria,colwyn-bay-fc,0,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R4,,rhyl-1900,flint,5,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R4,,aberystwyth-town,knighton,7,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R4,,aberaman-athletic,troedyrhiw,1,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R4,,merthyr-town,lovells-athletic,4,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R5,,barry-town,troedyrhiw,1,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R5,,merthyr-town,penrhiwceiber,7,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R5,,rhyl-1900,colwyn-bay-fc,4,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R5,,aberystwyth-town,bangor,1,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R5r,,barry-town,troedyrhiw,1,4,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,chester,swansea-town,2,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,southport-fc,tranmere-rovers,1,3,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,new-brighton,troedyrhiw,3,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,rhyl-1900,burslem-port-vale,1,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,bristol-rovers,wrexham,2,0,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,cardiff-city,bristol-city,2,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,bangor,merthyr-town,3,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R6,,newport-county,crewe-alexandra,2,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R6r,,rhyl-1900,burslem-port-vale,0,2,,,https://www.rsssf.org/tablesw/wal1934.html
+R6r,,cardiff-city,bristol-city,0,1,,,https://www.rsssf.org/tablesw/wal1934.html
+R6r,,newport-county,crewe-alexandra,5,4,,,https://www.rsssf.org/tablesw/wal1934.html
+QF,,newport-county,tranmere-rovers,1,1,,,https://www.rsssf.org/tablesw/wal1934.html
+QF,,new-brighton,bristol-city,2,2,,,https://www.rsssf.org/tablesw/wal1934.html
+QF,,bangor,chester,1,0,,,https://www.rsssf.org/tablesw/wal1934.html
+QF,,bristol-rovers,burslem-port-vale,3,3,,,https://www.rsssf.org/tablesw/wal1934.html
+QFr,,newport-county,tranmere-rovers,2,5,,,https://www.rsssf.org/tablesw/wal1934.html
+QFr,,new-brighton,bristol-city,1,2,,,https://www.rsssf.org/tablesw/wal1934.html
+QFr,,bristol-rovers,burslem-port-vale,1,2,,,https://www.rsssf.org/tablesw/wal1934.html
+SF,,tranmere-rovers,bangor,6,1,,,https://www.rsssf.org/tablesw/wal1934.html;page: at Bangor
+SF,,bristol-city,burslem-port-vale,1,0,,,https://www.rsssf.org/tablesw/wal1934.html;page: at Chester
+F,1934-04-24,tranmere-rovers,bristol-city,1,1,4922,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1934.html
+Fr,1934-05-03,tranmere-rovers,bristol-city,0,3,4000,"Sealand Road, Chester",https://www.rsssf.org/tablesw/wal1934.html

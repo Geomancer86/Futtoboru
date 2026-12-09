@@ -1,0 +1,15 @@
+# R-841: Argentina 1925 AAF, 1926 AAF + Amateurs (continues R-838), PARTIAL
+
+Sources: RSSSF arg25.html, arg26.html (Ciullini), read through the summarising fetch tool (structured-extraction prompts, one request at a time). es Wikipedia was NOT read. Every table was checked against the rows club by club (P, W-D-L, GF, GA, points). Rules as R-832/R-835/R-838: awards (wp-lp / lp-wp) and matches suspended and decided on points are rows without goals; suspended then continued or played again = a row without goals plus the later row (later row note starts "continuation of"/"replay of"); suspended, not continued keeps the printed score; matches printed [annulled] are rows without goals (the printed score in the note); scores never taken from a table.
+
+## Per season
+- 1925 AAF Copa Campeonato: 23 clubs, 240 rows (234 counted matches incl. awards = the table's 468 appearances; 6 rows the table does not count: 4 suspended-then-continued, 1 annulled-and-replayed, Barracas-Boca Alumni). Table equals rows for 21 clubs; El Porvenir (GF) and Sportivo Barracas (GA) differ by the two goals of a match decided on points. Sportivo Barracas v Boca Alumni (suspended at 65, "indefinite") is a row without goals because the printed table does not count it. Play-off Huracan v Nueva Chicago 22 Aug 1926, abandoned at 83 (1-1 on the field), awarded to Huracan: one row without goals in results_1925_argentina_playoff.csv. Renames printed on the page: Villa Urquiza -> General San Martin (sportivo-villa-urquiza), Sportivo del Norte -> Colegiales (sportivo-del-norte, NOT the other Colegiales record), Platense -> Retiro -> Universal (platense-ii-buenos-aires: the AAF club of 1924 printed "Platense II"; not the Amateurs platense). Printed np/np fixtures (17) have no rows.
+- 1926 AAF Copa Campeonato: 18 clubs, 221 rows (153 counted matches incl. awards = the table's 306 appearances; 67 annulled matches of the six clubs that left the association and 1 suspended-continued row are not counted). Table equals rows for 14 clubs; Argentinos Juniors/Alvear (one goal of a match suspended then awarded), Sportsman/General San Martin (two goals of a match decided on points) differ; General San Martin 2 points deducted (printed). New club: sportivo-balcarce.
+- 1926 Amateurs: 26 clubs, 329 rows (325 counted matches incl. awards = the table's 650 appearances; 4 suspended-then-continued rows not counted). Table equals rows for 24 clubs; Tigre (GA) and Talleres RE (GF) differ by one goal of a match decided on points. Sportivo Almagro = hispano-argentino (as R-832/R-838), Talleres RE = talleres-remedios-de-escalada (the id the 1927/1929 squads use).
+- NOT DONE (time): 1927, 1928, 1929, 1930 (one league each, argentine-primera-division; RSSSF arg27.html .. arg30.html).
+- Exceptions in table_exceptions_R-841.json (3). seasons/1925 and 1926 season.json hold all existing editions plus the Argentine ones.
+
+## Fold (R-841, 2026-12-05)
+- `incoming/R-841/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `clubs.json`: 2 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

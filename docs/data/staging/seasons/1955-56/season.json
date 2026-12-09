@@ -1,0 +1,39 @@
+{
+  "id": "1955-56",
+  "name": "1955-56 Season",
+  "description": "Staged pack for the 1955-56 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1955-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex56.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1955-56",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1955-56 Liga Mayor",
+      "participants": [
+        "cd-oro-guadalajara",
+        "club-leon",
+        "atlante-mexico-city",
+        "deportivo-toluca",
+        "necaxa-mexico-city",
+        "tampico-mexico",
+        "club-atletico-zacatepec",
+        "club-america-mexico-city",
+        "deportivo-irapuato",
+        "cd-guadalajara",
+        "cuautla-mexico",
+        "atlas-guadalajara",
+        "puebla-fc",
+        "zamora-fc-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex56.html"
+      ],
+      "notes": "R-886: Liga Mayor 1955-56: 14 clubs, 26 rounds, 182 matches staged (2 awards without goals); table equals the rows. Leon and Oro tied on 37; Leon won the playoff 4-2 on 25 Mar 1956 at the Estadio Olimpico Ciudad de los Deportes (_playoff file) and was champion (printed); the playoff was scheduled after the visits of Club Lanus and FK Austria and the II Panamerican Championship (26 Feb-18 Mar 1956), printed. Zamora relegated, Monterrey promoted (printed)."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,fc-nantes,38,26,8,4,84,36,60,champions,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,2,girondins-de-bordeaux,38,22,9,7,84,36,53,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,3,us-valenciennes-anzin,38,19,14,5,58,44,52,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,4,toulouse-fc-1937,38,19,8,11,61,46,46,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,5,saint-etienne,38,19,7,12,85,62,45,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,6,stade-rennais-fc,38,18,6,14,80,70,42,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,7,sochaux,38,15,9,14,61,56,39,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,8,rc-strasbourg,38,13,12,13,59,47,38,Coupe de France winners (Cup Winners' Cup place),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,9,cs-sedan-ardennes,38,13,12,13,68,58,38,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,10,ogc-nice,38,16,4,18,66,59,36,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,11,angers-sco,38,13,10,15,68,66,36,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,12,rc-lens,38,13,10,15,55,57,36,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,13,as-monaco-fc,38,13,9,16,48,54,35,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,14,fc-rouen-1965,38,10,14,14,41,62,34,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,15,stade-francais,38,10,13,15,45,57,33,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,16,olympique-lyonnais,38,12,9,17,43,56,33,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,17,nimes-olympique,38,12,9,17,52,67,33,relegation play-off qualifier; play-off winner (O),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,18,lille-osc,38,12,6,20,51,71,30,relegation play-off qualifier; play-off winner (O),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,19,as-cannes,38,6,9,23,37,86,21,relegated,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1
+1965-66,20,red-star-fc,38,5,10,23,44,100,20,relegated,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_French_Division_1

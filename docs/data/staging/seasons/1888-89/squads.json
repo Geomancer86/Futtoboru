@@ -1,0 +1,432 @@
+[
+  {
+    "club": "st-bernards",
+    "players": [
+      "william-mcintosh-1865",
+      "william-reid-1865",
+      "william-ross-1865",
+      "james-hutton-1865",
+      "archibald-ritchie-1865",
+      "james-grant-1865",
+      "john-mcminn-1865",
+      "jimmy-methven-1868",
+      "william-corson-1865",
+      "thomas-johnstone-1865",
+      "jamie-low-1865",
+      "william-mackay-1865",
+      "james-baillie-1865",
+      "thomas-petrie-1865",
+      "john-forbes-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809271.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188809081.html, https://londonhearts.com/scores/games/188810061.html, https://londonhearts.com/scores/games/188903301.html"
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "patrick-o-brien-1865",
+      "hugh-mcphee-1865",
+      "frank-lyons-1865",
+      "james-mcghee-1865-2",
+      "george-smith-1865-2",
+      "peter-burns-1865",
+      "phillip-clarke-1865",
+      "hughie-clifford-1873",
+      "sandy-mcmahon-1870",
+      "charles-kelly-1865-2",
+      "bernard-hillon-1865",
+      "owen-coyle-1865",
+      "hugh-mcaulay-1865",
+      "charles-mcghee-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188811241.html, https://londonhearts.com/scores/games/188902091.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188905231.html"
+  },
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "tom-hay-1858",
+      "jack-powell-1860",
+      "andrew-mitchell-1865",
+      "tom-burke-1863",
+      "joe-davies-1864",
+      "jack-owen-1866",
+      "jack-doughty-1865",
+      "roger-doughty-1868",
+      "james-gotheridge-1863",
+      "william-tait-1864",
+      "john-mitchell-1861",
+      "alf-farman-1869",
+      "george-owen-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188901011.html ALL-00: men added to the 1888-89 Combination squad. William Tait (Newton Heath 1886-88 and again 1888-89, scored 4 Combination goals): https://en.wikipedia.org/wiki/William_Tait_(footballer) and https://en.wikipedia.org/wiki/1888%E2%80%9389_Newton_Heath_LYR_F.C._season. John Mitchell (left for Bolton, returned Oct 1888; Newton Heath 1888-91): https://en.wikipedia.org/wiki/John_Mitchell_(footballer,_died_1938). Alf Farman (joined early 1889, three friendlies): https://en.wikipedia.org/wiki/Alf_Farman. George Owen (\"G. Owen\", scored in the Combination and the Manchester Cup; mufcinfo lists George Owen of Wales): https://www.mufcinfo.com/manupag/results/football_alliance/squad/squad18891890.htm - core id george-owen-1865 is the Wrexham man, identity with the Newton Heath man unverified. Also named by surname only (not staged): Gale (scored 3), Walton (scored 1)."
+  },
+  {
+    "club": "leith-athletic",
+    "ground": "bank-park",
+    "players": [
+      "james-white-1865",
+      "colin-graham-1865",
+      "james-cuthbertson-1865",
+      "william-roche-1865",
+      "john-lawrie-1865",
+      "robert-laing-1865",
+      "robert-clements-1865",
+      "john-dewar-1865",
+      "hugh-mcqueen-1865",
+      "matthew-mcqueen-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188903021.html, https://londonhearts.com/scores/games/188905111.html"
+  },
+  {
+    "club": "clyde",
+    "ground": "barrowfield-park",
+    "players": [
+      "william-c-chalmers-1865",
+      "john-pollock-1865",
+      "robert-mcfarlane-1865-3",
+      "samuel-clark-1865",
+      "james-britton-1865",
+      "james-maxwell-1865",
+      "john-cherrie-1865",
+      "adam-stevenston-1865",
+      "william-sawers-1865",
+      "claude-lambie-1868"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1888-89; not a full squad. Sources: https://londonhearts.com/scores/games/188903161.html, https://londonhearts.com/scores/games/188905041.html"
+  },
+  {
+    "club": "corinthians",
+    "players": [
+      "william-moon-1868",
+      "percy-walters-1863",
+      "arthur-walters-1864",
+      "fred-dewhurst-1863",
+      "harry-daft-1866",
+      "harry-hammond-1868",
+      "tinsley-lindley-1865",
+      "charles-wreford-brown-1866"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "mossend-swifts",
+    "players": [
+      "robert-boyd-1867"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "oxford-university",
+    "players": [
+      "harry-hammond-1868",
+      "charles-wreford-brown-1866"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "queen-of-the-south-wanderers",
+    "ground": "cresswell-park",
+    "players": [
+      "david-calderhead-1864"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "thomas-robertson-1863",
+      "robert-smellie-1867",
+      "walter-arnott-1861",
+      "william-berry-1867",
+      "allan-stewart-1865"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "ulster",
+    "players": [
+      "james-watson-1855"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1888-89 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "william-paul-1866"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "east-stirlingshire",
+    "ground": "merchiston-park",
+    "players": [
+      "humphrey-jones-1862"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "kilbirnie",
+    "players": [
+      "frank-watt-1865"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "hurlford",
+    "players": [
+      "david-black-1865-2"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "arbroath",
+    "players": [
+      "ned-doig-1866"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "dumbarton-athletic",
+    "ground": "st-jamess-park-dumbarton",
+    "players": [
+      "alex-latta-1867"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "rhostyllen-victoria",
+    "players": [
+      "allen-pugh-1865"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "lancing-old-boys",
+    "players": [
+      "harry-hammond-1868"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "dublin-university",
+    "players": [
+      "manliffe-goodbody-1868"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "magherafelt",
+    "players": [
+      "arthur-gaussen-1862"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "st-columbs-court",
+    "ground": "lone-moor-road",
+    "players": [
+      "james-wilton-1868"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "wellington-park",
+    "players": [
+      "john-gibb-1865"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "boness",
+    "players": [
+      "robert-sneddon-1865",
+      "george-hunter-1865",
+      "richard-grant-1865",
+      "james-martin-1865",
+      "david-burden-1865",
+      "george-cowie-1865",
+      "archibald-ballantyne-1865",
+      "william-grant-1865",
+      "robert-lynch-1865",
+      "walter-campbell-1865"
+    ],
+    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1888-89 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/188809011.html"
+  },
+  {
+    "club": "erin-rovers",
+    "players": [
+      "james-kelly-1865-3",
+      "john-kelly-1865"
+    ],
+    "notes": "R-40: the men named with a full name in the London Hearts match page for this club's 1888-89 match against Hearts (initial-only and surname-only entries skipped); not a full squad. Source: https://londonhearts.com/scores/games/188809221.html"
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "jack-shields-1865",
+      "billy-reynolds-port-vale-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances) R-509: Billy Reynolds (span 1882-92). Source: https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php (span read as first season to the season before the last year).",
+    "ground": "athletic-ground-cobridge",
+    "moves": []
+  },
+  {
+    "club": "doncaster-rovers",
+    "players": [
+      "billy-bridgewater-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Billy Bridgewater. Sources: https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._players_(1879%E2%80%931918)"
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players",
+    "ground": "john-o-gaunts"
+  },
+  {
+    "club": "darwen",
+    "players": [
+      "billy-mcowen-1871",
+      "william-holden-1860",
+      "jonty-entwistle-1868",
+      "evan-smith-1861",
+      "gilbert-griffiths-1863",
+      "harry-harrison-1857",
+      "dennis-robinson-1860",
+      "ellis-parker-1860",
+      "joshua-wood-1866",
+      "augustus-davies-1864",
+      "isaac-jackson-1863",
+      "andrew-carter-1868",
+      "paul-harris-1866",
+      "edmund-parker-1864",
+      "caleb-hall-1866",
+      "joe-marsden-1868"
+    ],
+    "notes": "R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187 ALL-00: William Holden, goalkeeper, Darwen 1888, loaned to Blackburn Rovers late 1888 (one League game 29 Dec 1888), Darwen again 1889: https://en.wikipedia.org/wiki/William_Holden_(footballer). Jonty Entwistle, forward, Darwen 1886-89: https://en.wikipedia.org/wiki/Jonty_Entwistle. Only two Darwen men are sourced for 1888-89; no line-up found (gap). Note: staged billy-mcowen-1871 is in the top-level 1888-89 Darwen row from Wikidata, but his Wikipedia article (https://en.wikipedia.org/wiki/Billy_McOwen) has him at Blackburn Rovers 1888-89 and Darwen 1889-92: kept, flagged as probably 1889-92. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Billy McOwen (1888-1889). Items: https://www.wikidata.org/wiki/Q863187 ALL-00: William Holden, goalkeeper, Darwen 1888, loaned to Blackburn Rovers late 1888 (one League game 29 Dec 1888), Darwen again 1889: https://en.wikipedia.org/wiki/William_Holden_(footballer). Jonty Entwistle, forward, Darwen 1886-89: https://en.wikipedia.org/wiki/Jonty_Entwistle. Only two Darwen men are sourced for 1888-89; no line-up found (gap). Note: staged billy-mcowen-1871 is in the top-level 1888-89 Darwen row from Wikidata, but his Wikipedia article (https://en.wikipedia.org/wiki/Billy_McOwen) has him at Blackburn Rovers 1888-89 and Darwen 1889-92: kept, flagged as probably 1889-92. R-385b: Everton 2-0 Darwen, 18 May 1889, Anfield Road (friendly), Darwen team as printed in the Liverpool Mercury 20 May 1889, transcribed on the Blue Correspondent: Holden goal; Marsden (j) and Leach backs; Thornber, Owen and Marsden (t) half-backs; Hayes, Marsden (w), Haddow, Smith and Slater forwards. Source: https://bluecorrespondent.co.uk/1888-89/may1889.html. Added the men whose full name another page gives (William Holden and Jonty Entwistle were already staged; Joe Marsden also on https://www.national-football-teams.com/club/10802/1888/Darwen_Fc.html; John Leach, Richard Thornber, David Owen, Tim Marsden by the surname/initial matched to the full names of the Darwen XI of 7 Jan 1888 at https://playupliverpool.com/1888/01/07/darwen-v-blackburn-rovers-0-3-fa-cup-january-7-1888/, unverified). Not added (surname only, no full name printed): Hayes, W. Marsden, Haddow, Smith, Slater. Darwen lost 4-3 at Rossendale in the second qualifying round of the FA Cup on 27 Oct 1888 (https://en.wikipedia.org/wiki/1888%E2%80%9389_FA_Cup_qualifying_rounds, no players named). PM: removed Tim Marsden, Leach, Thornber and Owen from 1888-89 — the 18 May 1889 report prints only surnames/initials (\"Marsden (t)\", Leach, Thornber, Owen); their full names came from a different match (Jan 1888), which is an inferred identity. Restore only with a source that prints the full name for 1888-89.",
+    "ground": "barley-bank",
+    "positions": {
+      "william-holden-1860": {
+        "position": "goalkeeper",
+        "source": "wp-player"
+      },
+      "jonty-entwistle-1868": {
+        "position": "centre-forward",
+        "source": "wp-player-line"
+      },
+      "evan-smith-1861": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "gilbert-griffiths-1863": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "harry-harrison-1857": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "dennis-robinson-1860": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ellis-parker-1860": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joshua-wood-1866": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "augustus-davies-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "isaac-jackson-1863": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "andrew-carter-1868": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "paul-harris-1866": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "edmund-parker-1864": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "caleb-hall-1866": {
+        "position": "right-wing",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "evan-smith-1861": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gilbert-griffiths-1863": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "harry-harrison-1857": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dennis-robinson-1860": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ellis-parker-1860": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joshua-wood-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "augustus-davies-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "isaac-jackson-1863": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "andrew-carter-1868": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "paul-harris-1866": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edmund-parker-1864": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "caleb-hall-1866": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    }
+  }
+]

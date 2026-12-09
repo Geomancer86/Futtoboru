@@ -1,0 +1,167 @@
+{
+  "_comment": "R-865: 1891-92 positions from each man's own English Wikipedia article (exact name tie, career range covers the 1891-92 club). Same mapping as R-862.",
+  "rows": [
+    {
+      "person": "bob-roberts-1859",
+      "nameAsPrinted": "Bob Roberts",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1859)"
+    },
+    {
+      "person": "seth-powell-1862",
+      "nameAsPrinted": "Seth Powell",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Seth_Powell"
+    },
+    {
+      "person": "alex-lochhead-1863",
+      "nameAsPrinted": "Alex Lochhead",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Left half",
+      "source": "https://en.wikipedia.org/wiki/Alex_Lochhead"
+    },
+    {
+      "person": "joe-marsden-1868",
+      "nameAsPrinted": "Joe Marsden",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Right back",
+      "source": "https://en.wikipedia.org/wiki/Joe_Marsden"
+    },
+    {
+      "person": "arthur-lowder-1863",
+      "nameAsPrinted": "Arthur Lowder",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Left half",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Lowder"
+    },
+    {
+      "person": "john-yates-1861",
+      "nameAsPrinted": "John Yates",
+      "club": "burnley",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/John_Yates_(footballer,_born_1861)"
+    },
+    {
+      "person": "herby-arthur-1863",
+      "nameAsPrinted": "Herby Arthur",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Herby_Arthur"
+    },
+    {
+      "person": "john-barton-1866",
+      "nameAsPrinted": "John Barton",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/John_Barton_(footballer,_born_1866)"
+    },
+    {
+      "person": "willie-almond-1868",
+      "nameAsPrinted": "Willie Almond",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half-back",
+      "source": "https://en.wikipedia.org/wiki/Willie_Almond"
+    },
+    {
+      "person": "thomas-mckeown-1869",
+      "nameAsPrinted": "Thomas McKeown",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/Thomas_McKeown_(footballer)"
+    },
+    {
+      "person": "arthur-latham-1863",
+      "nameAsPrinted": "Arthur Latham",
+      "club": "derby-county",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Latham_(footballer)"
+    },
+    {
+      "person": "john-lindsay-1862",
+      "nameAsPrinted": "John Lindsay",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/John_Lindsay_(footballer,_born_1862)"
+    },
+    {
+      "person": "pat-gallocher-1865",
+      "nameAsPrinted": "Pat Gallocher",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Pat_Gallocher"
+    },
+    {
+      "person": "tom-pendergast-1870",
+      "nameAsPrinted": "Tom Pendergast",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Tom_Pendergast_(footballer)"
+    },
+    {
+      "person": "joseph-walton-1868",
+      "nameAsPrinted": "Joseph Walton",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Walton_(footballer,_born_1868)"
+    },
+    {
+      "person": "walter-evans-1867",
+      "nameAsPrinted": "Walter Evans",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Walter_Evans_(footballer,_born_1867)"
+    },
+    {
+      "person": "peter-bullough-1865",
+      "nameAsPrinted": "Peter Bullough",
+      "club": "bolton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Right-half",
+      "source": "https://en.wikipedia.org/wiki/Peter_Bullough"
+    },
+    {
+      "person": "james-brogan-1864",
+      "nameAsPrinted": "James Brogan",
+      "club": "bolton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/James_Brogan_(footballer,_born_1865)"
+    }
+  ]
+}

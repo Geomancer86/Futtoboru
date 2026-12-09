@@ -1,0 +1,463 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1935-03-09,ardwick,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-10-06,ardwick,blackburn-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-15,ardwick,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-10-20,ardwick,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-06,ardwick,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-01,ardwick,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-11-17,ardwick,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-26,ardwick,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-02-02,ardwick,leicester-fosse,6,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-08-29,ardwick,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-02-09,ardwick,middlesbrough,6,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-19,ardwick,portsmouth,2,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-20,ardwick,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-02-23,ardwick,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-09-01,ardwick,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-01-19,ardwick,small-heath,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-09-15,ardwick,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-10,ardwick,sunderland,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-11-03,ardwick,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-29,ardwick,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-05-04,ardwick,wolverhampton-wanderers,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-10-27,aston-villa,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-22,aston-villa,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-12-26,aston-villa,chelsea,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-09-01,aston-villa,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-10-13,aston-villa,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-02-16,aston-villa,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-04-19,aston-villa,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-12-08,aston-villa,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-01-19,aston-villa,leicester-fosse,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-04-13,aston-villa,liverpool,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-04-27,aston-villa,middlesbrough,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-11-26,aston-villa,portsmouth,5,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-09-29,aston-villa,preston-north-end,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-03-30,aston-villa,royal-arsenal,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-11-10,aston-villa,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-12-29,aston-villa,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-03-02,aston-villa,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-09-15,aston-villa,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-02-02,aston-villa,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-04-03,aston-villa,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-08-27,aston-villa,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1935-03-04,blackburn-rovers,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-05-04,blackburn-rovers,aston-villa,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,blackburn-rovers,chelsea,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,derby-county,2,5,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,everton,6,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,leicester-fosse,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,liverpool,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,middlesbrough,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,portsmouth,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,preston-north-end,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-17,blackburn-rovers,royal-arsenal,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,blackburn-rovers,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,tottenham-hotspur,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,blackburn-rovers,wolverhampton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-04-27,chelsea,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-25,chelsea,aston-villa,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,chelsea,blackburn-rovers,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,everton,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,grimsby-town,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,leeds-united,7,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,middlesbrough,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-11-24,chelsea,royal-arsenal,2,5,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,chelsea,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,stoke,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,tottenham-hotspur,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,west-bromwich-albion,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,chelsea,wolverhampton-wanderers,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-03-02,derby-county,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-01-05,derby-county,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,derby-county,blackburn-rovers,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,everton,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,grimsby-town,1,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,preston-north-end,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-12-22,derby-county,royal-arsenal,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,derby-county,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,stoke,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,sunderland,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,west-bromwich-albion,9,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,derby-county,wolverhampton-wanderers,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-11-24,everton,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-02-23,everton,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,everton,blackburn-rovers,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,chelsea,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,huddersfield-town,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,leeds-united,4,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,leicester-fosse,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,liverpool,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,portsmouth,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,preston-north-end,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-03-16,everton,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,everton,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,sunderland,6,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,tottenham-hotspur,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,west-bromwich-albion,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,everton,wolverhampton-wanderers,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-04-13,grimsby-town,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-10-06,grimsby-town,aston-villa,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,grimsby-town,blackburn-rovers,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,leeds-united,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,liverpool,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,portsmouth,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-11-10,grimsby-town,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,grimsby-town,sheffield-wednesday,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,small-heath,4,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,stoke,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,tottenham-hotspur,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,grimsby-town,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-03-30,huddersfield-town,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-24,huddersfield-town,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,huddersfield-town,blackburn-rovers,6,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,chelsea,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,grimsby-town,1,5,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,liverpool,8,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,portsmouth,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,preston-north-end,3,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-12-08,huddersfield-town,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,huddersfield-town,sheffield-wednesday,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,small-heath,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,stoke,1,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,tottenham-hotspur,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,huddersfield-town,wolverhampton-wanderers,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-12-25,leeds-united,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-20,leeds-united,aston-villa,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,leeds-united,blackburn-rovers,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,chelsea,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,derby-county,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,grimsby-town,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,leicester-fosse,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,liverpool,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,middlesbrough,2,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,portsmouth,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,preston-north-end,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-08,leeds-united,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,leeds-united,sheffield-wednesday,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,stoke,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,sunderland,2,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,tottenham-hotspur,4,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,west-bromwich-albion,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leeds-united,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-22,leicester-fosse,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-09-08,leicester-fosse,aston-villa,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,leicester-fosse,blackburn-rovers,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,chelsea,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,everton,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,grimsby-town,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,huddersfield-town,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,liverpool,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,portsmouth,6,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-04-27,leicester-fosse,royal-arsenal,3,5,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,leicester-fosse,sheffield-wednesday,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,stoke,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,sunderland,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,tottenham-hotspur,6,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,leicester-fosse,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-05,liverpool,ardwick,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-01,liverpool,aston-villa,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,liverpool,blackburn-rovers,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,chelsea,6,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,derby-county,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,everton,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,huddersfield-town,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,leeds-united,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,leicester-fosse,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,middlesbrough,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,portsmouth,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-01-05,liverpool,royal-arsenal,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,liverpool,sheffield-wednesday,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,small-heath,5,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,stoke,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,tottenham-hotspur,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,liverpool,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-29,middlesbrough,ardwick,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-12-15,middlesbrough,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,middlesbrough,blackburn-rovers,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,grimsby-town,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,huddersfield-town,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,leeds-united,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,leicester-fosse,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,liverpool,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,preston-north-end,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-04-22,middlesbrough,royal-arsenal,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,middlesbrough,sheffield-wednesday,5,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,tottenham-hotspur,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,west-bromwich-albion,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,middlesbrough,wolverhampton-wanderers,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-04-22,portsmouth,ardwick,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-04-06,portsmouth,aston-villa,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,portsmouth,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,chelsea,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,derby-county,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,everton,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,huddersfield-town,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,leeds-united,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,liverpool,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,middlesbrough,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,preston-north-end,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-08-25,portsmouth,royal-arsenal,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,portsmouth,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,stoke,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,sunderland,2,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,tottenham-hotspur,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,west-bromwich-albion,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,portsmouth,wolverhampton-wanderers,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-12-08,preston-north-end,ardwick,2,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-02-09,preston-north-end,aston-villa,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,preston-north-end,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,chelsea,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,everton,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,leeds-united,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,liverpool,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-12-26,preston-north-end,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,preston-north-end,sheffield-wednesday,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,small-heath,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,stoke,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,tottenham-hotspur,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,preston-north-end,wolverhampton-wanderers,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-10-13,royal-arsenal,ardwick,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-11-17,royal-arsenal,aston-villa,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+1934-09-05,royal-arsenal,blackburn-rovers,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-04-06,royal-arsenal,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-05-04,royal-arsenal,derby-county,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-11-03,royal-arsenal,everton,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-03-23,royal-arsenal,grimsby-town,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-04-20,royal-arsenal,huddersfield-town,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-01-19,royal-arsenal,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-12-15,royal-arsenal,leicester-fosse,8,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-09-01,royal-arsenal,liverpool,8,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-04-19,royal-arsenal,middlesbrough,8,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-12-29,royal-arsenal,portsmouth,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-12-25,royal-arsenal,preston-north-end,5,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-02-02,royal-arsenal,sheffield-wednesday,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-09-29,royal-arsenal,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-02-20,royal-arsenal,stoke,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-03-09,royal-arsenal,sunderland,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-10-20,royal-arsenal,tottenham-hotspur,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-09-15,royal-arsenal,west-bromwich-albion,4,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1934-12-01,royal-arsenal,wolverhampton-wanderers,7,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+1935-01-05,sheffield-wednesday,ardwick,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-03-23,sheffield-wednesday,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,sheffield-wednesday,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,chelsea,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,derby-county,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,everton,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,grimsby-town,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,huddersfield-town,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,leeds-united,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,leicester-fosse,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,liverpool,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,middlesbrough,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,portsmouth,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,preston-north-end,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-22,sheffield-wednesday,royal-arsenal,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,sheffield-wednesday,small-heath,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,tottenham-hotspur,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,west-bromwich-albion,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sheffield-wednesday,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-09-08,small-heath,ardwick,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-08-25,small-heath,aston-villa,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,small-heath,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,derby-county,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,everton,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,grimsby-town,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,huddersfield-town,0,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,leeds-united,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,leicester-fosse,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,liverpool,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,middlesbrough,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,portsmouth,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,preston-north-end,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-02-09,small-heath,royal-arsenal,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,small-heath,sheffield-wednesday,0,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,stoke,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,sunderland,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,tottenham-hotspur,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,west-bromwich-albion,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,small-heath,wolverhampton-wanderers,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-01-26,stoke,ardwick,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-10-20,stoke,aston-villa,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,stoke,blackburn-rovers,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,chelsea,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,derby-county,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,everton,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,grimsby-town,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,huddersfield-town,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,leeds-united,8,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,leicester-fosse,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,middlesbrough,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,portsmouth,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-10-06,stoke,royal-arsenal,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,stoke,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,small-heath,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,sunderland,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,tottenham-hotspur,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,west-bromwich-albion,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,stoke,wolverhampton-wanderers,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-11-10,sunderland,ardwick,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1935-02-06,sunderland,aston-villa,3,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,sunderland,blackburn-rovers,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,chelsea,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,derby-county,1,4,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,everton,7,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,grimsby-town,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,leeds-united,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,leicester-fosse,2,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,liverpool,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,middlesbrough,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,portsmouth,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,preston-north-end,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-10-27,sunderland,royal-arsenal,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,sunderland,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,small-heath,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,stoke,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,tottenham-hotspur,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,sunderland,wolverhampton-wanderers,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-03-16,tottenham-hotspur,ardwick,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-09-22,tottenham-hotspur,aston-villa,0,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,tottenham-hotspur,blackburn-rovers,1,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,chelsea,1,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,derby-county,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,everton,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,grimsby-town,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,huddersfield-town,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,leeds-united,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,leicester-fosse,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,liverpool,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,middlesbrough,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,portsmouth,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,preston-north-end,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-03-06,tottenham-hotspur,royal-arsenal,0,6,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,tottenham-hotspur,sheffield-wednesday,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,small-heath,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,stoke,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,west-bromwich-albion,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,tottenham-hotspur,wolverhampton-wanderers,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-08-25,west-bromwich-albion,ardwick,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-11-03,west-bromwich-albion,aston-villa,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,west-bromwich-albion,blackburn-rovers,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,chelsea,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,derby-county,4,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,everton,0,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,grimsby-town,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,huddersfield-town,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,leeds-united,6,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,leicester-fosse,4,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,liverpool,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,middlesbrough,6,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,portsmouth,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,preston-north-end,0,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-01-30,west-bromwich-albion,royal-arsenal,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,west-bromwich-albion,sheffield-wednesday,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,small-heath,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,stoke,3,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,sunderland,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,tottenham-hotspur,4,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,west-bromwich-albion,wolverhampton-wanderers,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-12-22,wolverhampton-wanderers,ardwick,5,0,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://en.wikipedia.org/wiki/1934%E2%80%9335_Manchester_City_F.C._season
+1934-09-03,wolverhampton-wanderers,aston-villa,5,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://thevillablog.co.uk/results/1934-35/
+,wolverhampton-wanderers,blackburn-rovers,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,chelsea,6,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,derby-county,5,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,everton,4,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,grimsby-town,0,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,huddersfield-town,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,leeds-united,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,leicester-fosse,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,liverpool,5,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,middlesbrough,5,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,portsmouth,2,3,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,preston-north-end,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1935-04-13,wolverhampton-wanderers,royal-arsenal,1,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League date:https://dailyafc.com/results/1934-35/
+,wolverhampton-wanderers,sheffield-wednesday,2,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,small-heath,3,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,stoke,2,1,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,sunderland,1,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,tottenham-hotspur,6,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+,wolverhampton-wanderers,west-bromwich-albion,3,2,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League

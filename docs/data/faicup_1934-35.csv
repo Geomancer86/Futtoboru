@@ -1,0 +1,22 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1935-01-13,distillery-fai-cup,butchers-cork,1,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; printed 'Distillery' (not linked to the Belfast club of that name)
+R1r,1935-01-16,butchers-cork,distillery-fai-cup,0,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1r2,1935-01-23,distillery-fai-cup,butchers-cork,3,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1,1935-01-19,reds-united,bohemians,3,3,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1r,1935-01-23,bohemians,reds-united,4,3,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1,1935-01-20,fordsons,b-and-i,0,0,,,"https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; printed 'Cork' (Cork F.C., the former Fordsons)"
+R1r,1935-01-23,fordsons,b-and-i,3,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; printed 'Cork'
+R1,1935-01-20,dolphin-fc-dublin,bray-unknowns,1,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1,1935-01-20,drumcondra,tramore-rookies,3,0,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1,1935-01-20,shamrock-rovers,dundalk-gnr,0,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; printed 'Dundalk'
+R1,1935-01-20,st-jamess-gate,sligo-rovers-fc,1,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1r,1935-01-23,sligo-rovers-fc,st-jamess-gate,3,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R1,1935-01-20,waterford-fc,ucd-afc,4,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R2,1935-02-09,bohemians,waterford-fc,5,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R2,1935-02-09,distillery-fai-cup,dundalk-gnr,1,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; printed 'Dundalk'
+R2,1935-02-10,drumcondra,dolphin-fc-dublin,0,2,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup
+R2,1935-02-10,sligo-rovers-fc,fordsons,5,1,,,https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; printed 'Cork'
+SF,1935-03-02,dolphin-fc-dublin,bohemians,1,1,,"Dalymount Park, Dublin",https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; page: Paterson (pen) for Dolphin; Ellis for Bohemians
+SFr,1935-03-06,bohemians,dolphin-fc-dublin,2,1,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; page: Ellis, Farrell for Bohemians; Watt for Dolphin"
+SF,1935-03-24,dundalk-gnr,sligo-rovers-fc,2,0,,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; page: Gaughran, O'Neill; printed 'Dundalk'"
+F,1935-04-14,bohemians,dundalk-gnr,4,3,22000,"Dalymount Park, Dublin","https://en.wikipedia.org/wiki/1934%E2%80%9335_FAI_Cup; page: Menton 1, Jordan 26, 27, Horlacher 35 for Bohemians; O'Neill 15, McCourt 31, T. Godwin 71 for Dundalk; referee not printed; printed 'Dundalk'"

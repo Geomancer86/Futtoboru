@@ -1,0 +1,10 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1955,1,libertad-asuncion,20,15,2,3,47,21,32,"champion (printed); Bes 96 gives 37 points, the page notes it appears to count the final-phase points twice",SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,2,olimpia-asuncion,20,10,4,6,28,19,24,Bes 96 gives 29 points,SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,3,cerro-porteno,20,10,3,7,31,27,23,Bes 96 gives 29 points,SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,4,guarani-asuncion,20,8,5,7,29,35,21,Bes 96 gives 25 points,SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,5,sol-de-america-asuncion,20,7,5,8,30,38,19,Bes 96 gives 19 points,SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,6,presidente-hayes-asuncion,16,5,4,7,32,35,14,first phase only; did not qualify for the second phase,SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,7,nacional-asuncion,16,3,6,7,27,26,12,"first phase only; level on 12 with Luqueno; printed ""Relegation Playoff"" (3 legs): Nacional bt Luqueno, no leg scores or dates printed, so no playoff rows staged",SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,8,sportivo-luqueno,16,4,4,8,23,32,12,"first phase only; level on 12 with Nacional; printed ""Relegation Playoff"" (3 legs), lost to Nacional, no scores printed (relegated per the playoff, not printed as a label in the aggregate row)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1955,9,sportivo-san-lorenzo,16,2,3,11,15,28,7,"first phase only; printed ""Relegated""; page name ""Sp. San Lorenzo""",SRC:https://www.rsssf.org/tablesp/parahist.html

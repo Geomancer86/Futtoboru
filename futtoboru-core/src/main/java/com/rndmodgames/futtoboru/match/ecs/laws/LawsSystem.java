@@ -1,18 +1,22 @@
 package com.rndmodgames.futtoboru.match.ecs.laws;
 
+import com.rndmodgames.futtoboru.match.ecs.Families;
+
 import com.badlogic.ashley.core.ComponentMapper;
 import com.badlogic.ashley.core.Engine;
 import com.badlogic.ashley.core.Entity;
 import com.badlogic.ashley.core.EntitySystem;
-import com.badlogic.ashley.core.Family;
 import com.badlogic.ashley.utils.ImmutableArray;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
-import com.rndmodgames.futtoboru.match.ecs.IdentityComponent;
+import com.rndmodgames.futtoboru.match.ecs.MatchRoster;
 import com.rndmodgames.futtoboru.match.ecs.MatchWorld;
 import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.LeadPlay;
+import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
@@ -58,10 +62,17 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.BallSegment;
  * <li><b>Fouls:</b> from this tick's {@code ContactRecord}s: a charge from behind, a charge on a protected keeper who
  * is not holding the ball (from 1892), or a fair charge that floored a man (claimed, mostly refused). Handball: a
  * player who reached for the ball with his hands where the law forbids it ({@code RESULT_ILLEGAL_HANDLING} with the
- * ball in hand reach). Carrying: a keeper forced to drop the ball at the step limit.</li>
- * <li><b>Appeals</b> are decided by the {@link Adjudicator} (club umpires, referee settles). Upheld: indirect free kick
+ * ball in hand reach). Carrying: a keeper forced to drop the ball at the step limit. B-16 (ENG-MEN1): a trip (a
+ * tackle's lunge that met the man, {@code ContactRecord#aTripped}), a push (a man upset from behind without a charge
+ * near the ball) and an outfielder's instinctive handball ({@code ActionRecord#HANDLED}); all fouls under the 1888
+ * laws, each a free kick on appeal.</li>
+ * <li><b>Appeals</b> are decided by the {@link Adjudicator} (club umpires, referee settles; from 1891 the referee
+ * rules, a linesman's flag weighed by his view: ENG-LINESMEN). Upheld: indirect free kick
  * where it happened (direct from 1903; a penalty from 1891 in the penalty zone), very rarely a sending-off after a
- * violent foul. Refused: play goes on.</li>
+ * violent foul. Refused: play goes on. RULE-EFF1: the referee also takes up a dangerous foul nobody appealed (1889),
+ * any foul or handball (1891, on the field) and everything (1895, full control), each on the appeal draw itself; a
+ * dangerous fair charge is a foul from 1892 (a free kick), a push in the zone a penalty offence from 1893, and the
+ * penalty taker's second touch an indirect free kick from 1892.</li>
  * <li><b>Clock:</b> half-time at the end of the tick that reaches {@link PlayStateComponent#halfTicks}: ends change,
  * players and officials change ends (mirrored through the centre), {@link AthleteComponent#halfTime}, kick-off by the
  * other side. Full time after two halves: the ball stays dead.</li>
@@ -77,12 +88,6 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
 
     public static final int MAX_RECORDS_PER_TICK = 16;
 
-    private final ComponentMapper<BodyComponent> bodyMap = ComponentMapper.getFor(BodyComponent.class);
-    private final ComponentMapper<AthleteComponent> athleteMap = ComponentMapper.getFor(AthleteComponent.class);
-    private final ComponentMapper<InjuryComponent> injuryMap = ComponentMapper.getFor(InjuryComponent.class);
-    private final ComponentMapper<MoveCommand> moveMap = ComponentMapper.getFor(MoveCommand.class);
-    private final ComponentMapper<ActionCommand> commandMap = ComponentMapper.getFor(ActionCommand.class);
-    private final ComponentMapper<IdentityComponent> idMap = ComponentMapper.getFor(IdentityComponent.class);
     private final ComponentMapper<BallComponent> ballMap = ComponentMapper.getFor(BallComponent.class);
     private final ComponentMapper<PossessionComponent> possessionMap = ComponentMapper.getFor(PossessionComponent.class);
     private final ComponentMapper<PlayStateComponent> stateMap = ComponentMapper.getFor(PlayStateComponent.class);
@@ -94,6 +99,11 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private final RulesProfile rules;
     private final RandomSource appealRandom;
     private final RandomSource discipline;
+    /** CAL-E: whether a zone foul is punished with a penalty kick ({@link LawsParams#penaltyAwardShare}). */
+    private final RandomSource penaltyAward;
+    /** RULE-EFF2: whether the referee plays the advantage (1903+); null before, so no fork is made or read. */
+    private final RandomSource advantageRandom;
+    private long advantagesPlayed;
     private final Adjudicator adjudicator;
     private final Adjudicator.Noise offsideNoise;
     private final Adjudicator.Noise foulNoise;
@@ -107,9 +117,14 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private ActionSystem actions;
     private ContactSystem contacts;
     private BallSystem ballSystem;
-    private ImmutableArray<Entity> players;
+    /** A-09: the movers' shared roster slice (Locomotion and Contact read the same one). */
+    private MatchRoster.Slice players;
     private ImmutableArray<Entity> balls;
     private ImmutableArray<Entity> officialEntities;
+    /** TAC66-08: the sides' tactics (the leading side's slower dead balls); empty in drills without teams. */
+    private ImmutableArray<Entity> teamEntities;
+    /** TAC66-08: whether the referee cautions a time-waster; forked on the first slowed dead ball only. */
+    private RandomSource wasteRandom;
     private int cached = -1;
     private int cachedOfficials = -1;
     private BodyComponent[] body = new BodyComponent[0];
@@ -138,7 +153,11 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         this.rules = pp.rules;
         this.appealRandom = world.random().fork("laws:appeal");
         this.discipline = world.random().fork("laws:discipline");
+        this.penaltyAward = world.random().fork("laws:penalty-award");
+        this.advantageRandom = rules.advantage() ? world.random().fork("laws:advantage") : null;
         this.adjudicator = new Adjudicator(world.random().fork("officials:noise"));
+        adjudicator.setLinesmen(lp.linesmanLeanFactor, lp.flagTrust); // ENG-LINESMEN: 1891+ flags
+        adjudicator.setFullControl(rules.refereeFullControl()); // ERA-94: 1895+ no appeal need be heard
         this.offsideNoise = new Adjudicator.Noise(lp.offsideSigmaBaseM, lp.offsideSigmaPerM, lp.offsideSigmaPerLineM,
                 lp.offsideLeanM);
         this.foulNoise = new Adjudicator.Noise(lp.foulSigmaBase, lp.foulSigmaPerM, 0, lp.foulLean);
@@ -154,9 +173,10 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     @Override
     public void addedToEngine(Engine engine) {
         this.engine = engine;
-        players = engine.getEntitiesFor(LocomotionSystem.family());
-        balls = engine.getEntitiesFor(Family.all(BallComponent.class).get());
-        officialEntities = engine.getEntitiesFor(Family.all(OfficialComponent.class).get());
+        players = world.roster().slice(LocomotionSystem.family());
+        balls = engine.getEntitiesFor(Families.all(BallComponent.class));
+        officialEntities = engine.getEntitiesFor(Families.all(OfficialComponent.class));
+        teamEntities = engine.getEntitiesFor(Families.all(TeamTacticsComponent.class));
     }
 
     /** The ground (lines, goal frames, penalty markings). Default: 110 x 70 yd, 1888-89. */
@@ -166,6 +186,15 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
         this.pitch = pitch;
         this.decider = new RestartDecider(pitch, rules.restartLaws());
+    }
+
+    /**
+     * B-19 (MATCH_VOICES section 5): appeals go through the voices: decided only if an official heard them, the home
+     * crowd's pressure in the leans ({@link Adjudicator#setVoice}).
+     */
+    public void setVoice(Adjudicator.Voice voice, double pressureGain, double refereePressureGain,
+            double maxLeanFactor) {
+        adjudicator.setVoice(voice, pressureGain, refereePressureGain, maxLeanFactor);
     }
 
     // ---- tick -------------------------------------------------------------------------------------------------------
@@ -192,7 +221,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (ballSystem == null) {
             ballSystem = engine.getSystem(BallSystem.class);
         }
-        if (players.size() != cached) {
+        if (players.refresh() != cached) {
             cache();
         }
         if (officialEntities.size() != cachedOfficials) {
@@ -227,6 +256,10 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             ActionRecord r = actions.record(k);
             if (r.outcome == ActionRecord.RELEASED_CARRY_LIMIT) {
                 carrying(r, now);
+            } else if (r.outcome == ActionRecord.HANDLED) {
+                if (!outfieldHandball(r, now)) {
+                    played(r, now);
+                }
             } else if (r.outcome != ActionRecord.DROPPED_KNOCKED_DOWN) {
                 played(r, now);
             }
@@ -268,7 +301,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         state.restartY = restart.spot().y();
         state.restartOffside = restart.offsideApplies();
         state.restartGoalDirect = restart.goalDirectAllowed();
-        state.readyTick = readyTick;
+        state.readyTick = restart.type() == RestartType.KICK_OFF ? readyTick : readyTick + leadDelay(restart.team());
         state.directFrom = -1;
         state.directTaker = -1;
         clearSnapshot();
@@ -280,6 +313,53 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
 
     private long delayTicks(double seconds) {
         return Math.round(seconds * pp.tickHz);
+    }
+
+    /**
+     * TAC66-08: the ticks a side ahead adds to its own dead ball ({@link LeadPlay}): {@code keepBall} x
+     * {@link LawsParams#keepBallDelaySeconds} plus {@code restartDelayS}, the time-wasting part cut by each caution.
+     * Where the era takes names ({@link LawsParams#timeWastingCaution}) a slowed dead ball may draw a caution first. The
+     * ticks count toward the half's wasted time (from 1898, {@link #addTime}). 0, with no draw, for every side that is
+     * not ahead or plays the default tactic.
+     */
+    private long leadDelay(Team team) {
+        if (teamEntities == null || teamEntities.size() == 0) {
+            return 0;
+        }
+        TeamTacticsComponent tc = null;
+        for (int k = 0; k < teamEntities.size(); k++) {
+            TeamTacticsComponent t = teamEntities.get(k).getComponent(TeamTacticsComponent.class);
+            if (t.team == team) {
+                tc = t;
+            }
+        }
+        if (tc == null) {
+            return 0;
+        }
+        TacticKnobs tk = tc.knobs();
+        double keep = LeadPlay.keepBall(tk, state, team);
+        double waste = LeadPlay.restartDelayS(tk, state, team);
+        if (keep <= 0 && waste <= 0) {
+            return 0;
+        }
+        int t = team.ordinal();
+        if (waste > 0 && lp.timeWastingCaution && state.wasteCautions[t] < lp.maxWasteCautions) {
+            if (wasteRandom == null) {
+                wasteRandom = world.random().fork("laws:time-wasting");
+            }
+            if (wasteRandom.nextDouble() < lp.wasteCautionChance) {
+                state.wasteCautions[t]++;
+            }
+        }
+        for (int c = 0; c < state.wasteCautions[t]; c++) {
+            waste *= lp.cautionedDelayShare;
+        }
+        long ticks = delayTicks(keep * lp.keepBallDelaySeconds + waste);
+        state.wastedTicks[t] += ticks;
+        if (rules.addedTime()) {
+            state.wastedTicksThisHalf += ticks;
+        }
+        return ticks;
     }
 
     /** At a dead ball: the index of the first action record after a valid take (play is on), or -1. */
@@ -342,6 +422,9 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     // ---- the ball played: offside -----------------------------------------------------------------------------------
 
     private void played(ActionRecord r, long now) {
+        if (secondTouch(r, now)) {
+            return;
+        }
         if (state.directTaker != r.actor) {
             state.directFrom = -1;
             state.directTaker = -1;
@@ -356,6 +439,27 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         snapshot(r.team, r.actor, r.beforeX, now);
     }
 
+    /**
+     * RULE-EFF1 (IFAB 1892, Law 14): the penalty taker plays the ball again before any other player has (off the post,
+     * the bar or the keeper's body without a play of his): an indirect free kick to the defenders where he played it.
+     * Plain to every official at the spot, so no appeal and no draw. Before 1892 he may follow up. True if play stopped.
+     */
+    private boolean secondTouch(ActionRecord r, long now) {
+        if (rules.penaltyKickerSecondTouch() || state.directFrom != RestartType.PENALTY_KICK.ordinal()
+                || state.directTaker != r.actor) {
+            return false;
+        }
+        Team defenders = TEAMS[r.team].other();
+        LawRecord rec = recordOrSpare(LawRecord.SECOND_TOUCH, now);
+        rec.offender = r.actor;
+        rec.x = r.beforeX;
+        rec.y = r.beforeY;
+        rec.given = true;
+        secondTouches++;
+        award(rec, freeKick(defenders, r.beforeX, r.beforeY, false), now);
+        return true;
+    }
+
     /** {@code q} plays the ball after a team-mate: appeal if he was (nearly) offside. True if play stopped. */
     private boolean offsideInvolvement(ActionRecord r, int q, long now) {
         double m = state.margin[q];
@@ -364,7 +468,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             return false;
         }
         double chance = m > 0 ? lp.appealOffside : lp.appealNearOffside * (1 + m / near);
-        boolean appeal = appealRandom.nextDouble() < chance;
+        boolean appeal = takenUp(chance, m);
         if (!appeal && !(m > 0)) {
             return false;
         }
@@ -454,7 +558,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             if (dx * dx + dy * dy > (b.radius + reach) * (b.radius + reach) || ball.z > pp.action.handMaxZ) {
                 continue;
             }
-            if (appealRandom.nextDouble() >= lp.appealHandball) {
+            if (!takenUpFoul(lp.appealHandball, 1, false)) {
                 continue;
             }
             Team wronged = b.team.other();
@@ -463,16 +567,41 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             rec.x = ball.x;
             rec.y = ball.y;
             state.appeals++;
-            if (adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), 1,
-                    foulNoise, ball.x, ball.y, Double.NaN)) {
+            if (judgeTaken(rec, wronged.ordinal(), 1, foulNoise, ball.x, ball.y)) {
                 state.appealsGiven++;
                 award(rec, freeKick(wronged, ball.x, ball.y, true), now);
             }
         }
     }
 
+    /**
+     * B-16: an outfielder handled the ball by instinct (ActionSystem): the wronged side appeals (clear evidence), the
+     * umpires decide; upheld, a free kick where he handled it (a penalty from 1891 in the zone). True if play stopped.
+     */
+    private boolean outfieldHandball(ActionRecord r, long now) {
+        // PACK-98: from IFAB 1898 only intentional handling is an offence: the reflex is weaker evidence
+        double evidence = rules.handballIntentOnly() ? lp.instinctiveHandballEvidence : 1;
+        if (!takenUpFoul(lp.appealHandball, evidence, false)) {
+            return false;
+        }
+        Team wronged = TEAMS[r.team].other();
+        LawRecord rec = recordOrSpare(LawRecord.HANDBALL, now);
+        rec.offender = r.actor;
+        rec.x = r.beforeX;
+        rec.y = r.beforeY;
+        state.appeals++;
+        if (!judgeTaken(rec, wronged.ordinal(), evidence, foulNoise, r.beforeX, r.beforeY)) {
+            return false;
+        }
+        state.appealsGiven++;
+        handballsGiven++;
+        award(rec, freeKick(wronged, r.beforeX, r.beforeY, true), now);
+        return true;
+    }
+
     private void carrying(ActionRecord r, long now) {
-        if (appealRandom.nextDouble() >= lp.appealCarry) {
+        double evidence = r.carrySteps - pp.action.maxCarrySteps - lp.carryToleranceSteps;
+        if (!takenUp(lp.appealCarry, evidence)) {
             return;
         }
         Team wronged = TEAMS[r.team].other();
@@ -481,7 +610,6 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = r.beforeX;
         rec.y = r.beforeY;
         state.appeals++;
-        double evidence = r.carrySteps - pp.action.maxCarrySteps - lp.carryToleranceSteps;
         if (adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), evidence,
                 carryNoise, r.beforeX, r.beforeY, Double.NaN)) {
             state.appealsGiven++;
@@ -493,11 +621,82 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (c.tick != now) {
             return;
         }
-        if (c.bCharged) {
+        if (c.aTripped) {
+            foul(c, c.a, c.b, LawRecord.FOUL_TRIP, c.aFall == ContactRecord.DOWN ? 1 : 0.3, lp.appealTrip, now);
+        }
+        if (c.bTripped && state.inPlay()) {
+            foul(c, c.b, c.a, LawRecord.FOUL_TRIP, c.bFall == ContactRecord.DOWN ? 1 : 0.3, lp.appealTrip, now);
+        }
+        if (c.bCharged && state.inPlay()) {
             charge(c, c.a, c.b, c.aHitFromBehind, c.aKeeper, c.aFall, now);
         }
         if (c.aCharged && state.inPlay()) {
             charge(c, c.b, c.a, c.bHitFromBehind, c.bKeeper, c.bFall, now);
+        }
+        if (!c.aCharged && !c.bCharged && !c.aTripped && !c.bTripped && state.inPlay()) {
+            if (c.aHitFromBehind && c.aFall != ContactRecord.NONE) {
+                push(c, c.a, c.b, c.aFall, now);
+            }
+            if (c.bHitFromBehind && c.bFall != ContactRecord.NONE && state.inPlay()) {
+                push(c, c.b, c.a, c.bFall, now);
+            }
+        }
+    }
+
+    /**
+     * B-16: {@code victim} was upset from behind by {@code offender} of the other side without a charge, in the play
+     * for the ball (within {@link LawsParams#pushBallRangeM}): a push. Evidence strong when he went down, weak when he
+     * only stumbled.
+     */
+    private void push(ContactRecord c, int victim, int offender, int fall, long now) {
+        int vs = slotOf(victim);
+        int os = slotOf(offender);
+        if (vs < 0 || os < 0 || body[vs].team == body[os].team) {
+            return;
+        }
+        double dx = ball.x - c.x;
+        double dy = ball.y - c.y;
+        if (dx * dx + dy * dy > lp.pushBallRangeM * lp.pushBallRangeM) {
+            return;
+        }
+        foul(c, victim, offender, LawRecord.FOUL_PUSH, fall == ContactRecord.DOWN ? 0.6 : 0.1, lp.appealPush, now);
+    }
+
+    /**
+     * B-16: the wronged side appeals a trip or push with chance {@code chance}; the officials judge {@code evidence};
+     * upheld, a free kick where it happened (a penalty from 1891 in the zone), very rarely a sending-off.
+     */
+    private void foul(ContactRecord c, int victim, int offender, int kind, double evidence, double chance, long now) {
+        if (!takenUpFoul(chance, evidence, c.impulseNs >= lp.dangerousImpulseNs)) {
+            return;
+        }
+        int vs = slotOf(victim);
+        if (vs < 0) {
+            return;
+        }
+        Team wronged = body[vs].team;
+        LawRecord rec = recordOrSpare(LawRecord.FOUL, now);
+        rec.foulKind = kind;
+        rec.offender = offender;
+        rec.victim = victim;
+        rec.x = c.x;
+        rec.y = c.y;
+        state.appeals++;
+        if (!judgeTaken(rec, wronged.ordinal(), evidence, foulNoise, c.x, c.y)) {
+            return;
+        }
+        state.appealsGiven++;
+        state.foulsGiven++;
+        if (kind == LawRecord.FOUL_TRIP) {
+            tripsGiven++;
+        } else {
+            pushesGiven++;
+        }
+        // RULE-EFF1: a push is a penalty offence only from IFAB 1893 (the 1891 law: tripping, holding, handling)
+        awardOrAdvantage(rec, wronged,
+                freeKick(wronged, c.x, c.y, true, kind != LawRecord.FOUL_PUSH || rules.penaltyForPushing()), now);
+        if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
+            sendOff(offender, c.x, c.y, now);
         }
     }
 
@@ -514,12 +713,14 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             evidence = 1;
         } else if (fall == ContactRecord.DOWN) {
             kind = LawRecord.FOUL_ROUGH;
-            evidence = -1;
+            // RULE-EFF1: from IFAB 1892 play likely to cause injury is a foul: a fair charge this hard is punished
+            evidence = rules.dangerousPlay() && c.impulseNs >= lp.dangerousImpulseNs ? 1 : -1;
         } else {
             return;
         }
+        boolean dangerousRough = kind == LawRecord.FOUL_ROUGH && evidence > 0;
         double chance = evidence > 0 ? lp.appealFoul : lp.appealFairChargeDown;
-        if (appealRandom.nextDouble() >= chance) {
+        if (!takenUpFoul(chance, evidence, c.impulseNs >= lp.dangerousImpulseNs)) {
             return;
         }
         int vs = slotOf(victim);
@@ -534,13 +735,16 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         rec.x = c.x;
         rec.y = c.y;
         state.appeals++;
-        if (!adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged.ordinal(), evidence,
-                foulNoise, c.x, c.y, Double.NaN)) {
+        if (!judgeTaken(rec, wronged.ordinal(), evidence, foulNoise, c.x, c.y)) {
             return;
         }
         state.appealsGiven++;
         state.foulsGiven++;
-        award(rec, freeKick(wronged, c.x, c.y, true), now);
+        if (dangerousRough) {
+            dangerousGiven++;
+        }
+        // RULE-EFF1: dangerous play (1892) is a free kick, never a penalty offence
+        awardOrAdvantage(rec, wronged, freeKick(wronged, c.x, c.y, true, !dangerousRough), now);
         if (c.impulseNs >= lp.violentImpulseNs && discipline.nextDouble() < lp.sendOffChance) {
             sendOff(offender, c.x, c.y, now);
         }
@@ -566,15 +770,27 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
     }
 
-    /** Free kick to {@code team} at (x, y), a penalty instead from 1891 for a foul in the defenders' penalty zone. */
+    /**
+     * Free kick to {@code team} at (x, y), a penalty instead from 1891 for a foul in the defenders' penalty zone that
+     * the referee judges intentional (CAL-E: {@link LawsParams#penaltyAwardShare} of them).
+     */
     private Restart freeKick(Team team, double x, double y, boolean penaltyPossible) {
+        return freeKick(team, x, y, penaltyPossible, true);
+    }
+
+    /**
+     * As {@link #freeKick(Team, double, double, boolean)}; RULE-EFF1: {@code penaltyOffence} false for a foul the laws
+     * of the day do not punish with a penalty (a push before 1893, dangerous play). The award draw is made all the same,
+     * so the penalty fork reads the same numbers whatever the offence.
+     */
+    private Restart freeKick(Team team, double x, double y, boolean penaltyPossible, boolean penaltyOffence) {
         double hl = pitch.halfLength();
         double hw = pitch.halfWidth();
         x = Math.max(-hl, Math.min(hl, x));
         y = Math.max(-hw, Math.min(hw, y));
         if (penaltyPossible && rules.penalties()) {
             PitchEnd end = ends.endDefendedBy(team.other());
-            if (pitch.inPenaltyZone(end, x, y)) {
+            if (pitch.inPenaltyZone(end, x, y) && penaltyAward.nextDouble() < lp.penaltyAwardShare && penaltyOffence) {
                 double px = end.sign() * (hl - 12 * PitchParams.YARD);
                 return new Restart(RestartType.PENALTY_KICK, team, new Vec3(px, 0, 0),
                         rules.offsideFrom(RestartType.PENALTY_KICK), true, false);
@@ -582,6 +798,58 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
         return new Restart(RestartType.FREE_KICK, team, new Vec3(x, y, 0), rules.offsideFrom(RestartType.FREE_KICK),
                 rules.restartLaws().goalDirectFrom(RestartType.FREE_KICK), false);
+    }
+
+    /**
+     * Whether an infringement is taken up: the wronged side appeals with chance {@code chance} (one draw on the appeal
+     * fork, as always); ERA-94: from the referee's full control (1895) he also stops play himself for a real one
+     * ({@code evidence > 0}) with chance {@link LawsParams#refereeOwnCallShare}, on the same draw.
+     */
+    private boolean takenUp(double chance, double evidence) {
+        double u = appealRandom.nextDouble();
+        return u < chance || rules.refereeFullControl() && evidence > 0 && u < lp.refereeOwnCallShare;
+    }
+
+    /**
+     * RULE-EFF1: as {@link #takenUp} for a foul or handball, on the same single draw: below the appeal chance the
+     * wronged side appealed; else, for a real one, the referee takes it up himself with the largest share the laws of the
+     * day give him: {@link LawsParams#refereeOwnCallShare} under full control (1895),
+     * {@link LawsParams#refereeDiscretionShare} acting without appeal (1891), {@link LawsParams#refereeDangerShare} for
+     * a dangerous foul (1889). Sets {@link #ownCall} when nobody appealed. Before 1889-90 it is {@link #takenUp}.
+     */
+    private boolean takenUpFoul(double chance, double evidence, boolean dangerous) {
+        double u = appealRandom.nextDouble();
+        ownCall = false;
+        if (u < chance) {
+            return true;
+        }
+        if (!(evidence > 0)) {
+            return false;
+        }
+        double share = rules.refereeFullControl() ? lp.refereeOwnCallShare : 0;
+        if (rules.refereeActsWithoutAppeal()) {
+            share = Math.max(share, lp.refereeDiscretionShare);
+        }
+        if (dangerous && rules.refereeFreeKickWithoutAppeal()) {
+            share = Math.max(share, lp.refereeDangerShare);
+        }
+        ownCall = u < share;
+        return ownCall;
+    }
+
+    /**
+     * The officials decide a foul or handball just taken up: an appeal must be heard (unless under full control); one
+     * the referee took up himself ({@link #ownCall}, RULE-EFF1) need not be. The same draws either way.
+     */
+    private boolean judgeTaken(LawRecord rec, int wronged, double evidence, Adjudicator.Noise noise, double x,
+            double y) {
+        if (ownCall) {
+            ownCalls++;
+            return adjudicator.judgeOwnCall(officials, cachedOfficials, rules.refereeOnField(), rec, wronged, evidence,
+                    noise, x, y, Double.NaN);
+        }
+        return adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, wronged, evidence, noise, x, y,
+                Double.NaN);
     }
 
     /** An upheld appeal: the ball is dead for {@code restart}. */
@@ -618,7 +886,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             state.appeals++;
             state.disputedGoals++;
             Vec3 c = crossing.ballCentre();
-            if (adjudicator.judge(officials, cachedOfficials, rules.refereeOnField(), rec, claimant.ordinal(),
+            if (adjudicator.judgeAtGoal(officials, cachedOfficials, rules.refereeOnField(), rec, claimant.ordinal(),
                     evidence, goalNoise, c.x(), c.y(), Double.NaN)) {
                 state.appealsGiven++;
                 fin = d.ifReversed();
@@ -627,6 +895,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             rec = recordOrSpare(fin.goal() ? LawRecord.GOAL : LawRecord.OUT_OF_PLAY, now);
             rec.x = crossing.ballCentre().x();
             rec.y = crossing.ballCentre().y();
+            rec.z = crossing.ballCentre().z();
         }
         if (fin.goal()) {
             if (fin.scoringTeam() == Team.HOME) {
@@ -689,9 +958,21 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         if (half <= 0) {
             return;
         }
-        if (state.half == 1 && now + 1 >= half) {
+        if (rules.addedTime() && state.phase != PlayStateComponent.IN_PLAY) {
+            state.deadTicksThisHalf++; // RULE-EFF2: time lost, counted only from 1898
+        }
+        if (state.half == 1 && now + 1 >= state.secondHalfFrom()) {
+            if (addTime(now, true)) {
+                return;
+            }
+            state.addedDecided = false;
+            state.deadTicksThisHalf = 0;
+            state.wastedTicksThisHalf = 0;
             halfTime(now);
-        } else if (state.half == 2 && now + 1 >= 2 * half) {
+        } else if (state.half == 2 && now + 1 >= state.fullTimeAt()) {
+            if (addTime(now, false)) {
+                return;
+            }
             state.phase = PlayStateComponent.FULL_TIME;
             clearSnapshot();
             if (poss != null && poss.held) {
@@ -704,6 +985,29 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
                 rec.y = ball.y;
             }
         }
+    }
+
+    /**
+     * RULE-EFF2: at the end of a half's 45 minutes, from IFAB 1898, the referee adds the time lost once: a share of the
+     * half's dead-ball time ({@link LawsParams#addedTimeShare}, at most {@link LawsParams#addedTimeMaxSeconds}). True
+     * while the half runs on. Before 1898 it adds nothing and the half ends on the minute, as ever.
+     */
+    private boolean addTime(long now, boolean first) {
+        if (!rules.addedTime() || state.addedDecided) {
+            return false;
+        }
+        state.addedDecided = true;
+        long cap = Math.round(lp.addedTimeMaxSeconds * pp.tickHz);
+        long wasted = Math.min(state.wastedTicksThisHalf, state.deadTicksThisHalf);
+        // TAC66-08: of the time a leading side wasted the referee adds back the larger share (none wasted: as before)
+        long added = Math.min(cap, wasted == 0 ? Math.round(state.deadTicksThisHalf * lp.addedTimeShare)
+                : Math.round((state.deadTicksThisHalf - wasted) * lp.addedTimeShare + wasted * lp.wastedTimeShare));
+        if (first) {
+            state.addedFirst = added;
+        } else {
+            state.addedSecond = added;
+        }
+        return now + 1 < (first ? state.secondHalfFrom() : state.fullTimeAt());
     }
 
     private void halfTime(long now) {
@@ -722,9 +1026,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             b.prevY = -b.prevY;
             b.vx = 0;
             b.vy = 0;
-            b.fx = -b.fx;
-            b.fy = -b.fy;
-            b.facing = b.facing >= 0 ? b.facing - StrictMath.PI : b.facing + StrictMath.PI;
+            b.turnAbout();
             athlete[i].halfTime(pp.body);
             move[i].stop();
             if (command[i] != null) {
@@ -747,23 +1049,13 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     // ---- caches, records --------------------------------------------------------------------------------------------
 
     private void cache() {
-        int n = players.size();
-        body = new BodyComponent[n];
-        athlete = new AthleteComponent[n];
-        injury = new InjuryComponent[n];
-        move = new MoveCommand[n];
-        command = new ActionCommand[n];
-        index = new int[n];
-        for (int i = 0; i < n; i++) {
-            Entity e = players.get(i);
-            body[i] = bodyMap.get(e);
-            athlete[i] = athleteMap.get(e);
-            injury[i] = injuryMap.get(e);
-            move[i] = moveMap.get(e);
-            command[i] = commandMap.get(e);
-            IdentityComponent id = idMap.get(e);
-            index[i] = id == null ? i : id.index;
-        }
+        int n = players.refresh();
+        body = players.body;
+        athlete = players.athlete;
+        injury = players.injury;
+        move = players.move;
+        command = players.action;
+        index = players.index;
         cached = n;
     }
 
@@ -823,6 +1115,70 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             throw new IndexOutOfBoundsException(k);
         }
         return records[k];
+    }
+
+    private long tripsGiven;
+    private long pushesGiven;
+    private long handballsGiven;
+    /** RULE-EFF1: the infringement being judged was taken up by the referee himself (no appeal). */
+    private boolean ownCall;
+    private long ownCalls;
+    private long dangerousGiven;
+    private long secondTouches;
+
+    /** RULE-EFF1: fouls and handballs the referee took up himself, unappealed (1889 dangerous play, 1891+). */
+    public long ownCalls() {
+        return ownCalls;
+    }
+
+    /**
+     * RULE-EFF2: from IFAB 1903 ({@link RulesProfile#advantage}) the referee lets play go on after an upheld foul when
+     * the wronged side last played the ball and it is in the offenders' half ({@link LawsParams#advantageShare}); never
+     * instead of a penalty kick. Before 1903 nothing is drawn.
+     */
+    private void awardOrAdvantage(LawRecord rec, Team wronged, Restart kick, long now) {
+        if (playsAdvantage(wronged, kick)) {
+            advantagesPlayed++; // RULE-EFF2: the foul stands in the record, with no restart (restartType -1)
+        } else {
+            award(rec, kick, now);
+        }
+    }
+
+    private boolean playsAdvantage(Team wronged, Restart kick) {
+        if (advantageRandom == null || kick.type() == RestartType.PENALTY_KICK || poss == null
+                || poss.lastTouchTeam != wronged.ordinal()) {
+            return false;
+        }
+        boolean attacking = ball.x * ends.endDefendedBy(wronged.other()).sign() > 0;
+        return attacking && advantageRandom.nextDouble() < lp.advantageShare;
+    }
+
+    /** RULE-EFF2: upheld fouls the referee let go for the advantage (1903+). */
+    public long advantagesPlayed() {
+        return advantagesPlayed;
+    }
+
+    /** RULE-EFF1: dangerous fair charges given as fouls (1892+). */
+    public long dangerousGiven() {
+        return dangerousGiven;
+    }
+
+    /** RULE-EFF1: penalty takers who played the ball a second time before anyone else (1892+). */
+    public long secondTouches() {
+        return secondTouches;
+    }
+
+    /** B-16: trips, pushes and outfield handballs given so far this match (statistics, not state). */
+    public long tripsGiven() {
+        return tripsGiven;
+    }
+
+    public long pushesGiven() {
+        return pushesGiven;
+    }
+
+    public long handballsGiven() {
+        return handballsGiven;
     }
 
     /** Records beyond {@link #MAX_RECORDS_PER_TICK} so far (not kept). */

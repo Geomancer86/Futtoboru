@@ -1,0 +1,64 @@
+[
+  {
+    "club": "curcc",
+    "ground": "villa-penarol-curcc",
+    "players": [
+      "james-buchanan-1865",
+      "william-davies-1865"
+    ],
+    "notes": "Only Buchanan (top scorer) and Davies (club's first goal, captain; 1900 role unsure) named. No full line-up found."
+  },
+  {
+    "club": "albion-uruguay",
+    "ground": "paso-molino-albion-field",
+    "players": [
+      "henry-lichtenberger-1865"
+    ],
+    "notes": "Only Albion's founder is named; unsure he played in 1900. Poole, Céspedes and Sardeson brothers are known Albion men without 1900 dates."
+  },
+  {
+    "club": "buenos-aires-english-high-school",
+    "players": [
+      "juan-mckechnie-1865",
+      "jorge-gibson-brown-1865",
+      "walter-buchanan-1865",
+      "andres-arturo-mack-1865",
+      "carlos-buchanan-1865",
+      "ernesto-brown-1865",
+      "herbert-harold-jordan-1865",
+      "eugenio-francisco-moore-1865",
+      "spencer-leonard-1865",
+      "juan-jose-moore-1865",
+      "wa-jordan-1865",
+      "tomas-brown-1884",
+      "carlos-carr-brown-1882"
+    ],
+    "notes": "Line-up of 15 Aug 1900 (5-0 v Quilmes, title clinched), RSSSF https://www.rsssf.org/tablesa/arg1900.html Tomas and Carlos Brown returned from Lanus to the school club in 1900 (es Wikipedia Alumni Athletic Club); they are not in the 15 Aug 1900 XI of the other entry, so this is a squad-membership entry only."
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "players": [
+      "ernst-cunningham-1865",
+      "william-leslie-1865",
+      "f-parry-1865",
+      "ronald-muir-1865",
+      "jh-williams-1865",
+      "w-dunne-1865",
+      "charles-proby-cautley-comber-1865",
+      "h-torre-1865",
+      "percy-hooton-1865",
+      "eo-morgan-1865",
+      "william-newton-stirling-1865"
+    ],
+    "notes": "Line-up of 15 Aug 1900 (0-5 v English High School), RSSSF https://www.rsssf.org/tablesa/arg1900.html; the club is Quilmes Athletic Club (name from 14 Oct 1901) and is entered under the staged Quilmes id."
+  },
+  {
+    "club": "banfield-athletic-club",
+    "players": [
+      "james-doods-watson-1865",
+      "charles-douglas-moffatt-1865",
+      "unknown-goode-1865"
+    ],
+    "notes": "Only the men the es Banfield article names for 1900 (captain Watson, Moffatt, goalkeeper-president Goode); the others are British-born and unnamed."
+  }
+]

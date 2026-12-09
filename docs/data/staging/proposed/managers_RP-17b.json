@@ -1,0 +1,770 @@
+{
+  "_comment": "RP-17b: manager of each club at the 1965-66 start (England Div 3/4, Clapton Orient, Stirling Albion, Argentina Primera 1966, Scotland Div 2). One page per club; person null (no per-man fetches).",
+  "rows": [
+    {
+      "club": "workington",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "George Ainsley",
+      "birthDate": null,
+      "role": "manager",
+      "from": "June 1965",
+      "to": "November 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Workington_A.F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "new-brompton",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Freddie Cox",
+      "birthDate": null,
+      "role": "manager",
+      "from": "13 June 1962",
+      "to": "17 December 1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Gillingham_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "reading",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Roy Bentley",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 January 1963",
+      "to": "1 February 1969",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Reading_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "walsall",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ray Shaw",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 Oct 1964",
+      "to": "1 Mar 1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Walsall_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "shrewsbury-town",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Arthur Rowley",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1958",
+      "to": "1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Shrewsbury_Town_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "bristol-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bert Tann",
+      "birthDate": null,
+      "role": "manager",
+      "from": "January 1950",
+      "to": "April 1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Bristol_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "swansea-town",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Glyn Davies",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 June 1965",
+      "to": "1 October 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Swansea_City_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "afc-bournemouth",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Reg Flewin",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1963",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Two rows: ranges overlap the start year 1965 (years only as printed). Freddie Cox's Gillingham row (RP-17b) ends 17 December 1965, so Flewin is likely the man at the August start."
+    },
+    {
+      "club": "afc-bournemouth",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Freddie Cox",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1970",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_AFC_Bournemouth_managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Second overlapping row; see Flewin note."
+    },
+    {
+      "club": "southend-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ted Fenton",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1961",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Two rows: ranges overlap 1965 (years only as printed)."
+    },
+    {
+      "club": "southend-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Alvan Williams",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Southend_United_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Second overlapping row."
+    },
+    {
+      "club": "exeter-city",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ellis Stuttard",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 February 1965",
+      "to": "1 June 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Exeter_City_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "brentford",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Tommy Cavanagh",
+      "birthDate": null,
+      "role": "manager",
+      "from": "January 1965",
+      "to": "18 April 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Brentford_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "york-city",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Tom Lockie",
+      "birthDate": null,
+      "role": "manager",
+      "from": "July 1960",
+      "to": "16 October 1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_York_City_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "millwall-athletic",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Billy Gray",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1963",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Millwall_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "doncaster-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bill Leivers",
+      "birthDate": null,
+      "role": "manager",
+      "from": "Aug 1964",
+      "to": "Feb 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Doncaster_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Player/manager."
+    },
+    {
+      "club": "torquay-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Frank O'Farrell",
+      "birthDate": null,
+      "role": "manager",
+      "from": "May 1965",
+      "to": "14 December 1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Torquay_United_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "colchester-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Neil Franklin",
+      "birthDate": null,
+      "role": "manager",
+      "from": "2 December 1963",
+      "to": "13 May 1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Colchester_United_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "tranmere-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Dave Russell",
+      "birthDate": null,
+      "role": "manager",
+      "from": "15 December 1961",
+      "to": "23 December 1969",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Tranmere_Rovers_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "luton-town",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "George Martin",
+      "birthDate": null,
+      "role": "manager",
+      "from": "16 February 1965",
+      "to": "3 November 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Luton_Town_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "chester",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Peter Hauser",
+      "birthDate": null,
+      "role": "manager",
+      "from": "Aug 1963",
+      "to": "Feb 1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/Chester_City_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "notts-county",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Eddie Lowe",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1963",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Two rows: ranges overlap 1965 (years only as printed; the page's sidebar gives Coleman 1965-66)."
+    },
+    {
+      "club": "notts-county",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ernie Coleman",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Notts_County_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Second overlapping row."
+    },
+    {
+      "club": "newport-county",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Billy Lucas",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 July 1962",
+      "to": "30 June 1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Newport_County_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Player-manager."
+    },
+    {
+      "club": "bradford-park-avenue",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Jack Rowley",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed; the page says its managerial list is incomplete."
+    },
+    {
+      "club": "barrow",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Don McEvoy",
+      "birthDate": null,
+      "role": "manager",
+      "from": "July 1964",
+      "to": "July 1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/Barrow_A.F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "stockport-county",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Trevor Porteous",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 September 1963",
+      "to": "1 October 1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Stockport_County_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Player-manager; Bert Trautmann follows from 1 October 1965."
+    },
+    {
+      "club": "crewe-alexandra",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ernie Tagg",
+      "birthDate": null,
+      "role": "manager",
+      "from": "November 1964",
+      "to": "October 1970",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Crewe_Alexandra_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "halifax-town",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Willie Watson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": null,
+      "source": [
+        "https://en.wikipedia.org/wiki/Halifax_Town_A.F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Printed as '1964' with no end date; next entry Vic Metcalfe 1966."
+    },
+    {
+      "club": "barnsley",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Johnny Steele",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1960",
+      "to": "1971",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Barnsley_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "hartlepools-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Geoff Twentyman",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 June 1965",
+      "to": "29 October 1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Hartlepool_United_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Brian Clough follows from 29 October 1965."
+    },
+    {
+      "club": "burslem-port-vale",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Jackie Mudie",
+      "birthDate": null,
+      "role": "manager",
+      "from": "14 March 1965",
+      "to": "31 May 1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "chesterfield-fc",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Tony McShane",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1962",
+      "to": "1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Chesterfield_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "rochdale",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Tony Collins",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 June 1960",
+      "to": "30 September 1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Rochdale_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "lincoln-city",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Roy Chapman",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 March 1965",
+      "to": "31 May 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "bradford-city",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bill Harris",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1 March 1965",
+      "to": "31 March 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Bradford_City_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "wrexham",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ken Barnes",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1961",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Two rows: ranges overlap 1965 (years only as printed)."
+    },
+    {
+      "club": "wrexham",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Billy Morris",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/List_of_Wrexham_A.F.C._managers"
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Second overlapping row; second stint, one year printed."
+    },
+    {
+      "club": "ayr-united",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Tom McCreath",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Ayr_United_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "queen-of-the-south",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bobby Shearer",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Queen_of_the_South_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Player-coach (P/C), years only. The list prints 'Board of Directors (1964-1965)' just before him, so the exact handover is not settled."
+    },
+    {
+      "club": "east-fife",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Jimmy Bonthrone",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1963",
+      "to": "1969",
+      "source": [
+        "https://en.wikipedia.org/wiki/East_Fife_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "raith-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "George Farm",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "arbroath",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bert Henderson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1962",
+      "to": "1980",
+      "source": [
+        "https://en.wikipedia.org/wiki/Arbroath_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "albion-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Willie Telfer",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1962",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Two rows: ranges overlap 1965 (years only as printed)."
+    },
+    {
+      "club": "albion-rovers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bobby Flavell",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Albion_Rovers_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Second overlapping row."
+    },
+    {
+      "club": "alloa-athletic",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Archie McPherson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1959",
+      "to": "1969",
+      "source": [
+        "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "cowdenbeath",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Archie Robertson",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1968",
+      "source": [
+        "https://en.wikipedia.org/wiki/Cowdenbeath_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Years only as printed."
+    },
+    {
+      "club": "berwick-rangers",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Ian Spence",
+      "birthDate": null,
+      "role": "manager",
+      "from": "Aug 1963",
+      "to": "Oct 1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Berwick_Rangers_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "dumbarton",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Willie Toner",
+      "birthDate": null,
+      "role": "manager",
+      "from": "October 1964",
+      "to": "September 1967",
+      "source": [
+        "https://en.wikipedia.org/wiki/Dumbarton_F.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched."
+    },
+    {
+      "club": "third-lanark",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bobby Evans",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1964",
+      "to": "1965",
+      "source": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Two rows: ranges overlap 1965 (years only as printed)."
+    },
+    {
+      "club": "third-lanark",
+      "season": "1965-66",
+      "person": null,
+      "nameAsPrinted": "Bill Hiddleston",
+      "birthDate": null,
+      "role": "manager",
+      "from": "1965",
+      "to": "1966",
+      "source": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+      ],
+      "confidence": "single-source",
+      "note": "Single page; no birth date printed there, so no person id matched. Second overlapping row."
+    }
+  ]
+}

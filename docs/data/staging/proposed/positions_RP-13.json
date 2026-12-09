@@ -1,0 +1,38 @@
+{
+  "_comment": "RP-13: positions from each man's own es.wikipedia article.",
+  "rows": [
+    {
+      "person": "luis-tremonti-1938",
+      "club": "colon-santa-fe",
+      "season": "1965",
+      "position": "goalkeeper",
+      "printedAs": "Guardameta",
+      "source": "https://es.wikipedia.org/wiki/Luis_Tremonti",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-13: position as printed on his own es.wikipedia article"
+    },
+    {
+      "person": "alfredo-obberti-1945",
+      "club": "colon-santa-fe",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Delantero",
+      "source": "https://es.wikipedia.org/wiki/Alfredo_Obberti",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-13: position as printed on his own es.wikipedia article"
+    },
+    {
+      "person": "agustin-balbuena-1945",
+      "club": "colon-santa-fe",
+      "season": "1965",
+      "position": "forward",
+      "printedAs": "Delantero",
+      "source": "https://es.wikipedia.org/wiki/Agust%C3%ADn_Balbuena",
+      "confidence": "low",
+      "idMatch": "exact",
+      "note": "RP-13: position as printed on his own es.wikipedia article"
+    }
+  ]
+}

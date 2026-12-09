@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1948,1,club-atletico-independiente,30,17,7,6,65,42,41,champions,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,2,river-plate-buenos-aires,30,12,13,5,59,48,37,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,3,estudiantes-la-plata,30,16,4,10,63,45,36,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,4,racing-club-avellaneda,30,15,6,9,68,43,32,deducted 4 points,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,5,newells-old-boys,30,12,8,10,54,37,32,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,6,san-lorenzo-de-almagro,30,12,8,10,54,54,32,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,7,velez-sarsfield,30,11,10,9,44,44,32,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,8,boca-juniors,30,10,10,10,52,47,30,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,9,platense,30,11,8,11,57,65,30,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,10,club-atletico-huracan,30,11,7,12,45,49,29,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,11,chacarita-juniors,30,9,10,11,45,48,28,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,12,rosario-central,30,12,3,15,74,73,27,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,13,banfield-athletic-club,30,9,6,15,53,67,24,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,14,club-atletico-tigre,30,8,7,15,56,81,23,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,15,club-atletico-lanus,30,5,13,12,38,57,23,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html
+1948,16,gimnasia-y-esgrima-la-plata,30,6,8,16,51,78,20,,SRC:https://www.rsssf.org/tablesa/arg48.html;SRC:https://www.rsssf.org/tablesa/arghist-pro1940s.html

@@ -38,6 +38,12 @@ public class PlayerContract implements Serializable {
     // FINANCIAL TERMS
     // ========================================
     private BigDecimal weeklyWage = BigDecimal.ZERO;
+    /** SQD-02: when his wage was last raised (better terms), or null. Optional in saves. */
+    private LocalDateTime termsRaised;
+    private LocalDateTime proApproach;
+    private LocalDateTime turnedPaid;
+    /** SQD-03: the club lists him as open to offers (the circular); null or false = not listed. Optional in saves. */
+    private Boolean openToOffers;
     private BigDecimal signingBonus = BigDecimal.ZERO;
     private BigDecimal loyaltyBonus = BigDecimal.ZERO;
     private BigDecimal agentFee = BigDecimal.ZERO;
@@ -120,6 +126,19 @@ public class PlayerContract implements Serializable {
     private BigDecimal summerWage = BigDecimal.ZERO;
     /** An amateur's weekly expenses in the playing season (fares, loss of time); amateurs take no wage */
     private BigDecimal weeklyExpenses = BigDecimal.ZERO;
+    /** R-07: the job found for him (an occupation id of {@code Signings.JOBS}), or null */
+    private String jobFound;
+    /** R-07: the weekly wage of that job (paid by his employer, not the club) */
+    private BigDecimal jobWage;
+    /**
+     * TRF-04: the last season of a multi-season engagement (1965 = 1965-66); null = {@link #season} (one season, every
+     * save made before TRF-04). {@code season} stays the season running: the rollover moves it on while seasons remain.
+     */
+    private Integer lastSeason;
+    /** TRF-04: the seasons the engagement was signed for (null = 1, older saves) */
+    private Integer termSeasons;
+    /** TRF-04: the seasons offered at the retained list (null = the era's term for him) */
+    private Integer offeredSeasons;
 
     /** The retained list: the club's decision for next season (null = not decided yet) */
     public enum Retain { RETAINED, NOT_RETAINED }
@@ -136,6 +155,32 @@ public class PlayerContract implements Serializable {
     private Answer answer;
     /** How many times terms were sent (each answer is its own seeded draw) */
     private Integer offers = 0;
+    /** RET-01: why he declined the terms ({@code ContractTerms.REFUSED_*}; null otherwise; optional in saves) */
+    private String refusalReason;
+    /** RET-02e: the shillings a week more he said he wants when he declined for money (null otherwise; optional) */
+    private Integer refusalShillings;
+    /** RET-02f: the club whose terms he has, when another club's approach was why he declined (null otherwise) */
+    private String refusalClub;
+    /**
+     * TRF-05 (Eastham 1963): put on the transfer list at the retained list: held on his present terms until sold, open
+     * to offers (null = not listed; optional in saves)
+     */
+    private Boolean transferListed;
+    /**
+     * TRF-07: while he is on loan, the club that lent him (his engagement travels with him to the borrower, who pays
+     * his wage, and comes back at the season's end); null when he is at his own club. Optional in saves.
+     */
+    private Long loanFrom;
+    /** TRF-05: the fee his club asks for a listed man, in pence (null = none) */
+    private Integer listedFeePence;
+    /** TRF-05: the day the tribunal hears his appeal against the fee (null = no appeal) */
+    private LocalDateTime appealHearing;
+    /** TRF-05: the fee the tribunal fixed, in pence (null = not heard yet); a rival's fee for him is this one */
+    private Integer tribunalFeePence;
+    /** GP-01a: his club's "will not sell" holds until this day (null = none). Optional in saves. */
+    private LocalDateTime notForSaleUntil;
+    /** GP-01a: the reason of the held answer (AskingPrice.Refusal name). Optional in saves. */
+    private String notForSaleWhy;
 
     // ========================================
     // CONSTRUCTORS
@@ -622,6 +667,44 @@ public class PlayerContract implements Serializable {
         this.season = season;
     }
 
+    /** @return TRF-04: the last season of the engagement (its {@link #getSeason()} for a one-season one) */
+    public Integer getLastSeason() {
+        return lastSeason != null ? lastSeason : season;
+    }
+
+    public void setLastSeason(Integer lastSeason) {
+        this.lastSeason = lastSeason;
+    }
+
+    /** @return TRF-04: the seasons he signed for (1 for a one-season engagement and for saves before TRF-04) */
+    public int getTermSeasons() {
+        return termSeasons != null && termSeasons > 0 ? termSeasons : 1;
+    }
+
+    public void setTermSeasons(Integer termSeasons) {
+        this.termSeasons = termSeasons;
+    }
+
+    public Integer getOfferedSeasons() {
+        return offeredSeasons;
+    }
+
+    public void setOfferedSeasons(Integer offeredSeasons) {
+        this.offeredSeasons = offeredSeasons;
+    }
+
+    /** @return TRF-04: the seasons left counting {@code running} (1 in the last; 1 without a season) */
+    public int seasonsLeft(int running) {
+        Integer last = getLastSeason();
+        return last == null ? 1 : Math.max(1, last - running + 1);
+    }
+
+    /** @return TRF-04: true when the engagement ends with {@code season} (its last season, or earlier) */
+    public boolean endsWith(int season) {
+        Integer last = getLastSeason();
+        return last == null || last <= season;
+    }
+
     public BigDecimal getSummerWage() {
         return summerWage != null ? summerWage : BigDecimal.ZERO;
     }
@@ -641,6 +724,22 @@ public class PlayerContract implements Serializable {
 
     public void setWeeklyExpenses(BigDecimal weeklyExpenses) {
         this.weeklyExpenses = weeklyExpenses;
+    }
+
+    public String getJobFound() {
+        return jobFound;
+    }
+
+    public void setJobFound(String jobFound) {
+        this.jobFound = jobFound;
+    }
+
+    public BigDecimal getJobWage() {
+        return jobWage != null ? jobWage : BigDecimal.ZERO;
+    }
+
+    public void setJobWage(BigDecimal jobWage) {
+        this.jobWage = jobWage;
     }
 
     /** @return true for an amateur (no wage, expenses only) */
@@ -688,6 +787,32 @@ public class PlayerContract implements Serializable {
         this.answer = answer;
     }
 
+    public String getRefusalReason() {
+        return refusalReason;
+    }
+
+    public void setRefusalReason(String refusalReason) {
+        this.refusalReason = refusalReason;
+    }
+
+    /** @return RET-02e: the shillings a week more he wants (a money refusal), or null */
+    public Integer getRefusalShillings() {
+        return refusalShillings;
+    }
+
+    public void setRefusalShillings(Integer refusalShillings) {
+        this.refusalShillings = refusalShillings;
+    }
+
+    /** @return RET-02f: the name of the club whose terms he has (an approach was why he declined), or null */
+    public String getRefusalClub() {
+        return refusalClub;
+    }
+
+    public void setRefusalClub(String refusalClub) {
+        this.refusalClub = refusalClub;
+    }
+
     public int getOffers() {
         return offers != null ? offers : 0;
     }
@@ -699,10 +824,111 @@ public class PlayerContract implements Serializable {
     /** Clears the retained-list marks (a new engagement starts without them) */
     public void clearRetainedList() {
         retain = null;
+        transferListed = null; // TRF-05
         offeredWage = null;
         offeredSummerWage = null;
         offerSentDate = null;
         answer = null;
         offers = 0;
+        refusalReason = null;
+        refusalShillings = null;
+        refusalClub = null;
+        offeredSeasons = null;
+    }
+
+    /** TRF-07: the club that lent him, or null when he is not on loan. */
+    public Long getLoanFrom() {
+        return loanFrom;
+    }
+
+    public void setLoanFrom(Long loanFrom) {
+        this.loanFrom = loanFrom;
+    }
+
+    /** TRF-07: true while he is on loan from another club. */
+    public boolean isOnLoan() {
+        return loanFrom != null;
+    }
+
+    public boolean isTransferListed() {
+        return Boolean.TRUE.equals(transferListed);
+    }
+
+    public void setTransferListed(boolean listed) {
+        this.transferListed = listed ? Boolean.TRUE : null;
+    }
+
+    public Integer getListedFeePence() {
+        return listedFeePence;
+    }
+
+    public void setListedFeePence(Integer listedFeePence) {
+        this.listedFeePence = listedFeePence;
+    }
+
+    public LocalDateTime getAppealHearing() {
+        return appealHearing;
+    }
+
+    public void setAppealHearing(LocalDateTime appealHearing) {
+        this.appealHearing = appealHearing;
+    }
+
+    public Integer getTribunalFeePence() {
+        return tribunalFeePence;
+    }
+
+    public void setTribunalFeePence(Integer tribunalFeePence) {
+        this.tribunalFeePence = tribunalFeePence;
+    }
+
+    /** GP-01a: until this day his club's "will not sell" stands, whatever changes (null = no answer held) */
+    public LocalDateTime getNotForSaleUntil() {
+        return notForSaleUntil;
+    }
+
+    /** GP-01a: the reason of the held "will not sell" (an AskingPrice reason name), or null */
+    public String getNotForSaleWhy() {
+        return notForSaleWhy;
+    }
+
+    /** GP-01a: holds his club's "will not sell" until {@code until} for {@code why}; null clears it */
+    public void holdNotForSale(LocalDateTime until, String why) {
+        this.notForSaleUntil = until;
+        this.notForSaleWhy = until == null ? null : why;
+    }
+
+    public boolean isOpenToOffers() {
+        return Boolean.TRUE.equals(openToOffers);
+    }
+
+    public void setOpenToOffers(boolean openToOffers) {
+        this.openToOffers = openToOffers ? Boolean.TRUE : null;
+    }
+
+    /** AMATEUR-PRO: when paid terms were last put to this amateur, or null. Optional in saves. */
+    public LocalDateTime getProApproach() {
+        return proApproach;
+    }
+
+    public void setProApproach(LocalDateTime proApproach) {
+        this.proApproach = proApproach;
+    }
+
+    /** AMATEUR-PRO: when he turned from amateur to paid terms, or null. Optional in saves. */
+    public LocalDateTime getTurnedPaid() {
+        return turnedPaid;
+    }
+
+    public void setTurnedPaid(LocalDateTime turnedPaid) {
+        this.turnedPaid = turnedPaid;
+    }
+
+    public LocalDateTime getTermsRaised() {
+        return termsRaised;
+    }
+
+    public void setTermsRaised(LocalDateTime termsRaised) {
+        this.termsRaised = termsRaised;
     }
 }

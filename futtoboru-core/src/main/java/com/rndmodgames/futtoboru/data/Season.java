@@ -51,6 +51,8 @@ public class Season implements Serializable {
     private List<Country> countries;
     private List<League> leagues;
     private List<Club> clubs;
+    /** START-89b: the men free on the start day (data {@code freeAgents}); the new game lists them */
+    private List<Player> freeAgents = new java.util.ArrayList<>();
     
     // Scripts
     private List<BasicScript> seasonScripts;
@@ -117,6 +119,10 @@ public class Season implements Serializable {
 
     public void setClubs(List<Club> clubs) {
         this.clubs = clubs;
+    }
+
+    public List<Player> getFreeAgents() {
+        return freeAgents;
     }
 
     public List<BasicScript> getSeasonScripts() {

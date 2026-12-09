@@ -1,0 +1,9 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1896-05-14,national-valparaiso,mackay-and-sutherland,0,1,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;First round, 11:00, Valparaíso Sporting Club, Viña del Mar; home/away order as printed"
+1896-05-31,victoria-rangers-valparaiso,valparaiso-wanderers,8,0,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;First round, 14:30, Población Vergara, Viña del Mar"
+,chilian-fc,santiago-club-fc,,,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;First round; walkover (w/o), no date, venue or score printed; the winner is not named in the row (Chilian is in the semi-final list)"
+,valparaiso-fc,santiago-athletic-club,,,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;First round; walkover (w/o), no date, venue or score printed; the winner is not named in the row (Valparaíso is in the semi-final list)"
+1896-06-21,victoria-rangers-valparaiso,valparaiso-fc,1,1,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;Semi-final, 11:00, Población Vergara, Viña del Mar; half-time 1-0"
+1896-06-29,chilian-fc,mackay-and-sutherland,0,5,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;Semi-final, 11:00, Valparaíso Sporting Club, Viña del Mar"
+1896-06-29,valparaiso-fc,victoria-rangers-valparaiso,3,1,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;Semi-final replay, 14:30, Valparaíso Sporting Club, Viña del Mar; half-time 1-1"
+1896-08-15,valparaiso-fc,mackay-and-sutherland,3,1,,"SRC:https://es.wikipedia.org/wiki/Challenge_Cup_1896;Final, 11:50, Valparaíso Sporting Club, Viña del Mar; half-time 1-1; Valparaíso champion"

@@ -1,0 +1,43 @@
+[
+  {"id": "tiers", "textKey": "league_detail_preset_tiers", "default": true,
+   "rules": [
+     {"scope": "T1", "levels": "all", "detail": "full", "playable": true},
+     {"scope": "T1", "levels": "feeders", "detail": "names", "playable": false},
+     {"scope": "T2", "levels": "top", "detail": "full", "playable": true},
+     {"scope": "T2", "levels": "lower", "detail": "squads", "playable": false},
+     {"scope": "T3", "levels": "top", "detail": "squads", "playable": false},
+     {"scope": "T3", "levels": "lower", "detail": "names", "playable": false},
+     {"scope": "T4", "levels": "all", "detail": "off", "playable": false, "notes": "national sides only (NATIONAL_SIDES)"}
+   ],
+   "countries": [
+     {"country": "england", "detail": "full", "playable": true, "notes": "today's career: the Football League and its later divisions"},
+     {"country": "scotland", "detail": "full", "playable": true, "notes": "today's Scottish League from 1890: full detail; FIX-LDSTART: playable, as before LD-05 (English careers see Scottish posts on the job board; the start list stays by ticked countries)"},
+     {"country": "argentina", "detail": "scores", "playable": false, "notes": "today's ForeignLeagues digest outside an Argentine career"},
+     {"country": "ireland", "detail": "full", "playable": true, "notes": "LD-05: today's careers offer Irish posts (Linfield, the Irish League from 1890) on the job board"},
+     {"country": "wales", "detail": "full", "playable": true, "notes": "LD-05: today's careers offer Welsh posts (Wrexham) on the job board"}
+   ],
+   "confidence": "placeholder", "sources": [],
+   "notes": "D72/D73 Historical world (LEAGUE_DETAIL 3.2), the default. The countries rows reproduce today's careers (England and Scotland Full playable, Argentina Scores; LD-05: Ireland and Wales playable, their posts stay on the job board) and win over the tier rules; a career's own start country plays Full and playable (LD-03). Game design, not a historical fact."},
+  {"id": "home", "textKey": "league_detail_preset_home",
+   "rules": [
+     {"scope": "start", "levels": "all", "detail": "full", "playable": true},
+     {"scope": "start", "levels": "feeders", "detail": "names", "playable": false},
+     {"scope": "T1", "levels": "all", "detail": "squads", "playable": false},
+     {"scope": "T2", "levels": "all", "detail": "scores", "playable": false},
+     {"scope": "T3", "levels": "all", "detail": "scores", "playable": false},
+     {"scope": "T4", "levels": "all", "detail": "off", "playable": false}
+   ],
+   "confidence": "placeholder", "sources": [],
+   "notes": "LEAGUE_DETAIL 3.2 Home only: the start country in full, the other T1 countries as AI squads, the rest as scores; continental opponents materialise on entry. Game design."},
+  {"id": "deep", "textKey": "league_detail_preset_deep",
+   "rules": [
+     {"scope": "T1", "levels": "all", "detail": "full", "playable": true},
+     {"scope": "T1", "levels": "feeders", "detail": "names", "playable": false},
+     {"scope": "T2", "levels": "top", "detail": "full", "playable": true},
+     {"scope": "T2", "levels": "lower", "detail": "quick", "playable": true},
+     {"scope": "T3", "levels": "all", "detail": "quick", "playable": false},
+     {"scope": "T4", "levels": "all", "detail": "off", "playable": false}
+   ],
+   "confidence": "placeholder", "sources": [],
+   "notes": "LEAGUE_DETAIL 3.2 Deep world: every researched level a job market. Game design."}
+]

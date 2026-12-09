@@ -1,0 +1,44 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1916-05-03,fluminense-football-club,sao-cristovao-rio,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-07,bangu-athletic-club,america-football-club-rio,2,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-07,andarahy-rio,clube-de-regatas-do-flamengo,0,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-13,clube-de-regatas-do-flamengo,fluminense-football-club,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-14,botafogo-football-club,sao-cristovao-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-14,america-football-club-rio,andarahy-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-28,bangu-athletic-club,clube-de-regatas-do-flamengo,4,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-05-28,america-football-club-rio,botafogo-football-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-06-25,bangu-athletic-club,andarahy-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-06-25,botafogo-football-club,fluminense-football-club,2,7,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-07-16,sao-cristovao-rio,bangu-athletic-club,2,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-07-23,america-football-club-rio,sao-cristovao-rio,2,4,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-06,andarahy-rio,fluminense-football-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-06,bangu-athletic-club,botafogo-football-club,1,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-06,sao-cristovao-rio,clube-de-regatas-do-flamengo,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-20,andarahy-rio,sao-cristovao-rio,2,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-20,fluminense-football-club,america-football-club-rio,0,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-27,clube-de-regatas-do-flamengo,america-football-club-rio,1,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-08-27,andarahy-rio,botafogo-football-club,3,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm; annulled by the Metropolitana commission because Andarahy wore the Carioca selection shirt; the commission reversed the decision on 13 Sep, so the score stood"
+1916-09-03,botafogo-football-club,clube-de-regatas-do-flamengo,1,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-09-03,fluminense-football-club,bangu-athletic-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-09-10,botafogo-football-club,bangu-athletic-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-09-10,sao-cristovao-rio,fluminense-football-club,1,2,,"SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm; annulled on 20 Sep over an ineligible player; on 27 Sep the Council revalidated the match and restored Fluminense's points, so the score stood"
+1916-09-20,botafogo-football-club,america-football-club-rio,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-01,bangu-athletic-club,sao-cristovao-rio,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-01,america-football-club-rio,clube-de-regatas-do-flamengo,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-08,clube-de-regatas-do-flamengo,sao-cristovao-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-08,andarahy-rio,america-football-club-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-22,sao-cristovao-rio,botafogo-football-club,3,8,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-22,fluminense-football-club,clube-de-regatas-do-flamengo,,,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm; printed score 2-3; annulled after a pitch invasion; replayed on 8 Dec (void)
+1916-10-29,clube-de-regatas-do-flamengo,botafogo-football-club,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-10-29,andarahy-rio,bangu-athletic-club,5,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-01,america-football-club-rio,fluminense-football-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-05,clube-de-regatas-do-flamengo,bangu-athletic-club,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-05,sao-cristovao-rio,andarahy-rio,1,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-12,sao-cristovao-rio,america-football-club-rio,0,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-12,botafogo-football-club,andarahy-rio,3,2,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-19,clube-de-regatas-do-flamengo,andarahy-rio,0,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-19,bangu-athletic-club,fluminense-football-club,4,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-26,fluminense-football-club,botafogo-football-club,3,3,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-11-26,america-football-club-rio,bangu-athletic-club,2,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-12-03,fluminense-football-club,andarahy-rio,0,0,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm
+1916-12-08,fluminense-football-club,clube-de-regatas-do-flamengo,3,1,,SRC:http://www.rsssfbrasil.com/tablesr/rj1916.htm; replay of the 22 Oct match annulled for a pitch invasion

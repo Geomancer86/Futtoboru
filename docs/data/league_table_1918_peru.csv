@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1918,1,alianza-lima,26,19,3,4,54,20,41,"champions (first title); printed ""Sport Alianza""; figures from es Wikipedia",SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,2,jorge-chavez-no-2-lima,26,,,,,,,"RSSSF ""Jorge Chávez No. 2""; es Wikipedia ""Sportivo Jorge Chávez""",SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,3,sportivo-tarapaca-ferrocarril-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,4,alianza-chorrillos-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,5,fraternal-barranco-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,6,sport-progreso-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,7,sport-inca-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,8,atletico-peruano-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,9,sportivo-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,10,union-peru-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,11,sport-vitarte-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,12,jorge-chavez-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,13,association-alianza-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918
+1918,14,sport-juan-bielovucic-lima,26,,,,,,,,SRC:https://www.rsssf.org/tablesp/peru1918.html;SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1918

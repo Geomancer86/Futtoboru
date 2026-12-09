@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.main;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import java.math.BigDecimal;
 
@@ -15,6 +16,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.system.GameOptions;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -24,8 +27,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  *
  * A dashboard of what needs attention: next fixture, unread messages, league position, balance and the last result
  * (a job seeker sees job applications instead of the club cards). Each card has a button to the screen with the
- * details. The data comes from {@link HomeDashboard}; this class only lays it out. Two columns of
- * {@code dashboard.card.w} fit the content area at the 1280x720 minimum (D18).
+ * details. The data comes from {@link HomeDashboard}; this class only lays it out. Two equal columns that share the
+ * content panel's width (U-20 polish), so they fit at the 1280x720 minimum (D18) and grow with the window.
  *
  * @author Geomancer86
  */
@@ -33,6 +36,8 @@ public class HomeScreenTable extends VisTable {
 
     private final Game game;
     private MainMenuManager menuManager;
+    /** U-20 polish: the theme the cards are drawn in (null: plain VisUI) */
+    private com.rndmodgames.futtoboru.ui.shell.ShellSkin skin;
 
     /**
      *
@@ -47,6 +52,11 @@ public class HomeScreenTable extends VisTable {
         this.menuManager = menuManager;
     }
 
+    /** U-20 polish: the cards on the theme's card panels */
+    public void setSkin(com.rndmodgames.futtoboru.ui.shell.ShellSkin skin) {
+        this.skin = skin;
+    }
+
     /** Reads the current game again and rebuilds the cards (called each time Home is shown). */
     public void updateDynamicComponents() {
 
@@ -54,47 +64,236 @@ public class HomeScreenTable extends VisTable {
         HomeDashboard dashboard = HomeDashboard.of(((Futtoboru) game).getSession().getGame());
 
         // header: manager, club, date
-        VisLabel title = new VisLabel(dashboard.hasClub() ? dashboard.getClubName() : LanguageModLoader.getValue("dashboard_unemployed"));
+        // NAT-14a: a man with only a national post is its manager, not out of work
+        String side = com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(
+                ((Futtoboru) game).getSession().getGame());
+        VisLabel title = new WrapLabel(dashboard.hasClub() ? dashboard.getClubName()
+                : side != null ? LanguageModLoader.format("dashboard_national",
+                        com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(side))
+                        : LanguageModLoader.getValue("dashboard_unemployed"));
         title.setFontScale(UiTheme.fontScale("title"));
         add(title).left().colspan(2).padBottom(UiTheme.space("xxs"));
         row();
-        StringBuilder subtitle = new StringBuilder();
+        // QOL2-U7: the date is in the top bar already; the subheader is the manager's name only
         if (dashboard.getManagerName() != null) {
-            subtitle.append(dashboard.getManagerName());
+            VisLabel subtitleLabel = new WrapLabel(dashboard.getManagerName());
+            subtitleLabel.setColor(UiTheme.color("text.secondary"));
+            add(subtitleLabel).left().colspan(2).padBottom(UiTheme.space("sm"));
+            row();
         }
-        if (dashboard.getDate() != null) {
-            subtitle.append(subtitle.length() > 0 ? "  -  " : "").append(GameFormat.longDate(dashboard.getDate()));
-        }
-        VisLabel subtitleLabel = new VisLabel(subtitle.toString());
-        subtitleLabel.setColor(UiTheme.color("text.secondary"));
-        add(subtitleLabel).left().colspan(2).padBottom(UiTheme.space("md"));
-        row();
 
-        // cards: two columns packed to the left, whatever the window width
-        VisTable cards = new VisTable(true);
+        // U-20 polish: cards in a two-column grid that fills the panel's width (two equal columns, the cards of a row
+        // as tall as each other), so it never overflows into a sideways scroll bar
+        VisTable cards = new VisTable();
+        cards.defaults().uniformX().growX().fillY().top().pad(UiTheme.space("xs"));
         if (dashboard.hasClub()) {
-            addCard(cards, fixtureCard(dashboard));
-            addCard(cards, leagueCard(dashboard));
+            // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
+            cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
             cards.row();
-            addCard(cards, messagesCard(dashboard));
-            addCard(cards, balanceCard(dashboard));
+            VisTable week = managerWeekCard(dashboard); // GP-06: the manager rung only; 1888 keeps its layout
+            if (week != null) {
+                cards.add(week).colspan(3);
+                cards.row();
+            }
+            cards.add(fixtureCard(dashboard));
+            cards.add(leagueCard(dashboard));
+            cards.add(lastResultCard(dashboard));
             cards.row();
-            addCard(cards, lastResultCard(dashboard));
+            cards.add(messagesCard(dashboard));
+            cards.add(balanceCard(dashboard));
+            cards.add();
         } else {
-            addCard(cards, messagesCard(dashboard));
-            addCard(cards, jobsCard(dashboard));
+            cards.add(messagesCard(dashboard)).colspan(2);
+            cards.add(jobsCard(dashboard));
         }
-        add(cards).left().top().colspan(2);
+        add(cards).growX().top().colspan(2);
         row();
         add().colspan(2).grow();
         top().left();
     }
 
-    private static void addCard(VisTable cards, VisTable card) {
-        cards.add(card).width(UiTheme.size("dashboard.card.w")).top().left().pad(UiTheme.space("xs"));
+    // ------------------------------------------------------------------ cards
+
+    /** QOL-01: "Today's business": what awaits a decision, the item due first on top, one button each. */
+    private VisTable businessCard(HomeDashboard dashboard) {
+        VisTable card = card("desk_title");
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        java.time.LocalDate today = dashboard.getDate() != null ? dashboard.getDate().toLocalDate() : null;
+        java.util.List<DeskData.Item> items = DeskData.of(save, today, retainedCloses(save),
+                DeskData.dayOf(dashboard.getNextFixture()));
+        if (items.isEmpty()) {
+            line(card, text("desk_nothing_now"), "text.muted");
+            return card;
+        }
+        int height = com.badlogic.gdx.Gdx.graphics != null ? com.badlogic.gdx.Gdx.graphics.getHeight() : 720;
+        DeskData.Plan plan = DeskData.plan(items, today, DeskData.maxLinesFor(height));
+        VisTable rows = new VisTable();
+        rows.defaults().left().padBottom(UiTheme.space("xxs"));
+        for (DeskData.Line line : plan.lines()) {
+            String color = line.urgency() == DeskData.Urgency.RED ? "state.negative"
+                    : line.urgency() == DeskData.Urgency.AMBER ? "state.warning" : "text.primary";
+            VisLabel what = new WrapLabel(line.isGroup() ? groupLine(line) : deskLine(line.item()));
+            what.setWrap(true);
+            what.setColor(UiTheme.color(color));
+            rows.add(what).growX().left();
+            VisLabel due = new WrapLabel(dueText(line.due(), today));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(due, "tip_ux_desk_due");
+            due.setColor(UiTheme.color(line.urgency() == DeskData.Urgency.NORMAL ? "text.secondary" : color));
+            rows.add(due).right().padLeft(UiTheme.space("md"));
+            VisTextButton open = new VisTextButton(openLabel(line));
+            open.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (line.isGroup()) {
+                        if (menuManager != null) {
+                            menuManager.openMenuEntry(GameScreenId.INBOX);
+                        }
+                    } else {
+                        openItem(line.item());
+                    }
+                }
+            });
+            rows.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_ux_desk_open")).right().padLeft(UiTheme.space("sm"));
+            rows.row();
+        }
+        if (plan.hidden() > 0) {
+            VisLabel more = new WrapLabel(format("desk_more", plan.hidden()));
+            more.setColor(UiTheme.color("text.muted"));
+            rows.add(more).left().colspan(3);
+            rows.row();
+        }
+        card.add(rows).growX().left();
+        card.row();
+        return card;
     }
 
-    // ------------------------------------------------------------------ cards
+    /** GP-06: "This week" for a club on the manager's rung (by the rung, no era literal, D80); null on any other */
+    private VisTable managerWeekCard(HomeDashboard dashboard) {
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        if (club == null || dashboard.getDate() == null || !com.rndmodgames.futtoboru.engine.club.ClubRoles
+                .isManager(com.rndmodgames.futtoboru.engine.club.TopPost.rungToday(save, club))) {
+            return null;
+        }
+        HomeDashboard.Fixture next = dashboard.getNextFixture();
+        return new ManagerWeekCard(ManagerWeek.of(save, club, dashboard.getDate().toLocalDate(),
+                next != null ? next.opponent() : null, next != null ? next.daysUntil() : 0), screen -> {
+                    if (menuManager != null) {
+                        menuManager.openMenuEntry(screen);
+                    }
+                });
+    }
+
+    private static String openLabel(DeskData.Line line) {
+        if (line.isGroup()) {
+            return text("desk_open_inbox");
+        }
+        return text("desk_open");
+    }
+
+    private static String kindLabel(String kind) {
+        switch (kind) {
+        case "trial":
+            return text("desk_kind_trial");
+        case "release":
+            return text("desk_kind_release");
+        case "approach":
+            return text("desk_kind_approach");
+        case "offer":
+            return text("desk_kind_offer");
+        case "candidates":
+            return text("desk_kind_candidates");
+        case "invitation":
+            return text("desk_kind_invitation");
+        case "discipline":
+            return text("desk_kind_discipline");
+        case "injury":
+            return text("desk_kind_injury");
+        case "committee":
+            return text("desk_kind_committee");
+        case "club":
+            return text("desk_kind_club");
+        default:
+            return text("desk_kind_other");
+        }
+    }
+
+    /** QOL2-U7: "6 letters to answer (trial day 2, offers 1)" */
+    private static String groupLine(DeskData.Line line) {
+        StringBuilder kinds = new StringBuilder();
+        line.kinds().forEach((kind, n) -> {
+            kinds.append(kinds.length() > 0 ? ", " : "").append(kindLabel(kind)).append(' ').append(n);
+        });
+        return format(line.count() == 1 ? "desk_group_one" : "desk_group_many", line.count(), kinds);
+    }
+
+    /** the last day of the retained list while it is open, else null */
+    private java.time.LocalDate retainedCloses(com.rndmodgames.futtoboru.system.SaveGame save) {
+        com.rndmodgames.futtoboru.engine.FuttoboruGameEngine engine = ((Futtoboru) game).getGameEngine();
+        com.rndmodgames.futtoboru.engine.contracts.ContractManager contracts = engine != null ? engine.getContractManager() : null;
+        if (save == null || contracts == null || !contracts.isRetainedListOpen()) {
+            return null;
+        }
+        return com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonEnd(
+                save.getCurrentClub(), contracts.runningSeason(save, save.getCurrentClub())).toLocalDate();
+    }
+
+    private static String deskLine(DeskData.Item item) {
+        switch (item.kind()) {
+        case LETTER:
+            return format("desk_letter", item.subject() != null ? item.subject() : "");
+        case SHEET_UNAVAILABLE:
+            return format("desk_sheet_unavailable", item.subject(), text(item.reason()));
+        case SHEET_EMPTY:
+            return format("desk_sheet_empty", item.subject());
+        case RETAINED_LIST:
+            return "0".equals(item.subject()) ? text("desk_retained_list_done")
+                    : format("desk_retained_list_count", item.subject());
+        default:
+            return item.subject() != null ? format("desk_offer", item.subject()) : text("desk_offer_unknown");
+        }
+    }
+
+    private static String dueText(java.time.LocalDate due, java.time.LocalDate today) {
+        if (due == null) {
+            return text("desk_no_date");
+        }
+        if (due.equals(today)) {
+            return text("desk_due_today");
+        }
+        return format("desk_due", GameFormat.mediumDate(due));
+    }
+
+    /** the screen of an item: the letter in the Inbox, the Squad's sheet, the retained list, the Shortlist */
+    private void openItem(DeskData.Item item) {
+        if (menuManager == null) {
+            return;
+        }
+        switch (item.kind()) {
+        case LETTER:
+            menuManager.openMenuEntry(GameScreenId.INBOX);
+            com.badlogic.gdx.utils.Timer.schedule(new com.badlogic.gdx.utils.Timer.Task() { // once the inbox shows
+                @Override
+                public void run() {
+                    com.rndmodgames.futtoboru.tables.inbox.InboxScreenTable inbox = menuManager.getInboxScreenTable();
+                    if (inbox != null) {
+                        inbox.selectMessage(item.letter());
+                    }
+                }
+            }, 0.1f);
+            break;
+        case SHEET_UNAVAILABLE:
+        case SHEET_EMPTY:
+            menuManager.openMenuEntry(GameScreenId.MAIN_SQUAD);
+            break;
+        case RETAINED_LIST:
+            menuManager.setActiveMainScreen(GameScreenId.RETAINED_LIST);
+            break;
+        default:
+            menuManager.setActiveMainScreen(GameScreenId.SHORTLIST);
+            break;
+        }
+    }
 
     private VisTable fixtureCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_next_fixture");
@@ -105,29 +304,84 @@ public class HomeScreenTable extends VisTable {
             String opponent = fixture.opponent() != null ? fixture.opponent() : text("dashboard_opponent_tbd");
             line(card, format("dashboard_fixture_line", opponent, text(fixture.home() ? "dashboard_home" : "dashboard_away")),
                     "text.primary");
+            // SCHED-TAGS: the big-match marks (Derby, Cup) under the fixture line, so the player spots it at a glance
+            if (fixture.tags() != null && !fixture.tags().isEmpty()) {
+                card.add(com.rndmodgames.futtoboru.ui.FixtureTagBadge.badges(fixture.tags(), fixture.rivalry())).left().growX()
+                        .minWidth(UiTheme.space("none")).padBottom(UiTheme.space("xxs"));
+                card.row();
+            }
             String competition = fixture.competition() != null ? fixture.competition() : matchType(fixture.matchType());
             line(card, competition + ", " + GameFormat.weekdayDate(fixture.date()), "text.secondary");
             String when = fixture.daysUntil() <= 0 ? text("dashboard_today")
                     : fixture.daysUntil() == 1 ? text("dashboard_tomorrow")
                     : format("dashboard_in_days", fixture.daysUntil());
             line(card, when, fixture.daysUntil() <= 1 ? "state.warning" : "text.secondary");
+            // HOME-WIDGETS: our club's view of the opponent, in words and stars (STARS-02, as the Match Preview)
+            Futtoboru app = (Futtoboru) game;
+            com.rndmodgames.futtoboru.system.SaveGame save = app.getSession().getGame();
+            HomeDashboard.OpponentView view = HomeDashboard.opponentView(save, Futtoboru.randomOf(app),
+                    save.getCurrentClub(), dashboard.getDate());
+            if (view != null) {
+                VisLabel lead = new WrapLabel(text("dashboard_opponent_label"));
+                lead.setColor(UiTheme.color("text.secondary"));
+                lead.setWrap(true); // FIX-FITPANE: one line pinned the card (and the three columns) 250 wide
+                card.add(lead).left().growX().padBottom(UiTheme.space("xxs"));
+                card.row();
+                card.add(PerceptionCard.verdict(text(view.wordKey()), view.rating(), null, false)).left()
+                        .padBottom(UiTheme.space("xxs"));
+                card.row();
+            }
         }
-        link(card, "schedule", GameScreenId.SCHEDULE);
+        link(card, "fixtures_menu", GameScreenId.SCHEDULE);
         return card;
     }
 
     private VisTable leagueCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_league_position");
         HomeDashboard.LeaguePosition league = dashboard.getLeaguePosition();
-        if (league == null) {
+        HomeDashboard.LeagueSlice slice = dashboard.getLeagueSlice();
+        if (league == null || slice == null) {
             line(card, text("dashboard_no_league"), "text.muted");
         } else {
             line(card, league.league(), "text.primary");
-            line(card, format("dashboard_position", league.position(), league.clubs()),
-                    league.position() == 1 ? "state.winner" : "text.primary");
-            line(card, format("dashboard_played_points", league.played(), league.points()), "text.secondary");
+            boolean started = false;
+            for (HomeDashboard.TableRow r : slice.rows()) {
+                started |= r.played() > 0;
+            }
+            if (!started) {
+                line(card, text("dashboard_season_not_started"), "text.muted"); // QOL2-U7: no "9 of 12" before a match
+            } else {
+                line(card, format("dashboard_position", league.position(), league.clubs()),
+                        league.position() == 1 ? "state.winner" : "text.primary");
+            }
+            // HOME-WIDGETS: a slice of the table a few rows either side of us, our own row picked out
+            VisTable rows = new VisTable();
+            rows.defaults().left().padBottom(UiTheme.space("xxs"));
+            for (HomeDashboard.TableRow row : slice.rows()) {
+                VisLabel rank = new WrapLabel(format("dashboard_table_rank", row.position(), row.club()));
+                rank.setColor(UiTheme.color(row.mine() ? (row.position() == 1 ? "state.winner" : "text.primary")
+                        : "text.secondary"));
+                rank.setEllipsis(true); // FIX-FITPANE: a long club name gives way, the card narrows with the panel
+                rows.add(rank).growX().left().minWidth(UiTheme.size("col.long"));
+                VisLabel pts = new WrapLabel(format("dashboard_table_pts", row.points()));
+                pts.setColor(UiTheme.color(row.mine() ? "text.primary" : "text.secondary"));
+                rows.add(pts).right().padLeft(UiTheme.space("md"));
+                rows.row();
+            }
+            card.add(rows).growX().left().padBottom(UiTheme.space("xxs"));
+            card.row();
+            if (slice.truncated()) {
+                line(card, format("dashboard_table_more", slice.totalClubs()), "text.muted");
+            }
         }
-        link(card, "competitions", GameScreenId.COMPETITIONS);
+        // the expand control: the table of the league the widget shows (FIX-HOME-TABLE), not the list of divisions
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.League own = HomeDashboard.ownLeague(save, save.getCurrentClub());
+        if (own == null) {
+            link(card, "dashboard_view_table", GameScreenId.COMPETITIONS);
+        } else {
+            link(card, "dashboard_view_table", () -> openLeagueTable(menuManager, own));
+        }
         return card;
     }
 
@@ -137,6 +391,8 @@ public class HomeScreenTable extends VisTable {
                 dashboard.getUnreadMessages() > 0 ? "text.primary" : "text.muted");
         if (dashboard.getUnreadNeedingAction() > 0) {
             line(card, format("dashboard_action_needed", dashboard.getUnreadNeedingAction()), "state.warning");
+        } else if (dashboard.getUnreadMessages() > 0) {
+            line(card, text("dashboard_unread_none_answer"), "text.secondary"); // QOL2-U7: agrees with the desk's "nothing"
         }
         link(card, "inbox", GameScreenId.INBOX);
         return card;
@@ -145,7 +401,23 @@ public class HomeScreenTable extends VisTable {
     private VisTable balanceCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_balance");
         BigDecimal balance = dashboard.getBalance();
-        line(card, Money.format(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
+        line(card, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(balance), balance != null && balance.signum() < 0 ? "state.negative" : "text.primary");
+        // HOME-WIDGETS: two reading cues - the week's direction and wages against income (figures only on the dial)
+        HomeDashboard.BalanceCue cue = dashboard.getBalanceCue();
+        if (cue != null) {
+            String trend = cue.trendSign() != 0 && GameOptions.showFigures() && cue.periodNet() != null
+                    ? format("stars_word_figure", text(cue.trendKey()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(cue.periodNet()))
+                    : text(cue.trendKey());
+            line(card, trend, cue.trendSign() > 0 ? "state.positive"
+                    : cue.trendSign() < 0 ? "state.negative" : "text.secondary");
+            if (cue.wageBill() != null && cue.wageBill().signum() > 0 && GameOptions.showFigures()) {
+                line(card, format("dashboard_wage_bill", com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(cue.wageBill())), "text.secondary");
+            }
+            if (cue.wageKey() != null) {
+                line(card, text(cue.wageKey()),
+                        "dashboard_wages_over".equals(cue.wageKey()) ? "state.warning" : "text.secondary");
+            }
+        }
         link(card, "finances", GameScreenId.FINANCES);
         return card;
     }
@@ -170,8 +442,16 @@ public class HomeScreenTable extends VisTable {
             }
             String opponent = result.opponent() != null ? result.opponent() : "?";
             line(card, format("dashboard_result_line", outcome, result.goalsFor(), result.goalsAgainst(), opponent), color);
-            line(card, text(result.home() ? "dashboard_home" : "dashboard_away") + ", " + GameFormat.weekdayDate(result.date()),
-                    "text.secondary");
+            // HOME-WIDGETS: scoreline context - competition, home/away and the date
+            String competition = result.competition() != null ? result.competition() : matchType(result.matchType());
+            line(card, competition + ", " + text(result.home() ? "dashboard_home" : "dashboard_away") + ", "
+                    + GameFormat.weekdayDate(result.date()), "text.secondary");
+            if (result.scorers() != null) {
+                line(card, format("dashboard_scorers", result.scorers()), "text.secondary");
+            }
+            if (result.attendance() > 0) {
+                line(card, format("dashboard_attendance", result.attendance()), "text.secondary");
+            }
         }
         link(card, "match_history", GameScreenId.MATCH_HISTORY);
         return card;
@@ -188,38 +468,65 @@ public class HomeScreenTable extends VisTable {
 
     // ------------------------------------------------------------------ helpers
 
-    private static VisTable card(String titleKey) {
-        VisTable card = new VisTable(true);
-        VisLabel title = new VisLabel(text(titleKey));
+    /** a card: the theme's card panel, the heading and a hairline under it, then the value lines and the button */
+    private VisTable card(String titleKey) {
+        VisTable card = new VisTable();
+        if (skin != null && !skin.isStock()) {
+            card.setBackground(skin.card);
+        }
+        card.pad(UiTheme.space("md"));
+        card.top().left();
+        card.defaults().left();
+        VisLabel title = new WrapLabel(text(titleKey));
         title.setFontScale(UiTheme.fontScale("heading"));
         title.setColor(UiTheme.color("text.heading"));
         card.add(title).left().growX();
         card.row();
-        card.addSeparator();
+        if (skin != null && !skin.isStock()) {
+            card.add(skin.divider()).growX().height(skin.hairline).padTop(UiTheme.space("xs"))
+                    .padBottom(UiTheme.space("sm"));
+            card.row();
+        } else {
+            card.addSeparator();
+        }
         return card;
     }
 
     private static void line(VisTable card, String text, String colorToken) {
-        VisLabel label = new VisLabel(text);
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color(colorToken));
         label.setWrap(true);
         label.setAlignment(Align.left);
-        card.add(label).left().growX();
+        card.add(label).left().growX().padBottom(UiTheme.space("xxs"));
         card.row();
+    }
+
+    /** FIX-HOME-TABLE: "Full Table" opens this league's own detail screen (Back returns to Home). */
+    static void openLeagueTable(MainMenuManager menu, com.rndmodgames.futtoboru.data.League league) {
+        com.rndmodgames.futtoboru.tables.widgets.EntityLink.openLeague(menu, league);
     }
 
     /** A button to the screen with the details; it opens that menu entry (so its button lights up). */
     private void link(VisTable card, String labelKey, final GameScreenId screen) {
+        link(card, labelKey, () -> {
+            if (menuManager != null) {
+                menuManager.openMenuEntry(screen);
+            }
+        });
+    }
+
+    private void link(VisTable card, String labelKey, final Runnable action) {
         VisTextButton button = new VisTextButton(text(labelKey));
         button.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
-                if (menuManager != null) {
-                    menuManager.openMenuEntry(screen);
-                }
+                action.run();
             }
         });
-        card.add(button).left().padTop(UiTheme.space("xs"));
+        // the button at the bottom left, under a spacer, so the buttons of a row of cards line up
+        card.add().expandY();
+        card.row();
+        card.add(button).left().bottom().padTop(UiTheme.space("sm"));
         card.row();
     }
 

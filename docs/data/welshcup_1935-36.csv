@@ -1,0 +1,76 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,portmadoc,holyhead,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,llanfairfechan,bethesda-penrhyn-quarry,4,2,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,llandudno-fc,ruthin,,,,,https://www.rsssf.org/tablesw/wal1936.html;printed w/o (walkover)
+R1,,mold-alexandra,flint,2,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,caergwrle,vron-united,0,2,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Caewrgwrle', read as caergwrle by progression"
+R1,,coedpoeth,cross-street-gwersyllt,2,2,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,wynnstay,llay-welfare,3,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,gwersyllt,druids,1,2,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,llay-united,brymbo-green,2,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,bala,dolgelley-albion,3,2,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,llanidloes,caersws,4,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,welshpool,newtown,0,4,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,aberystwyth-town,tywyn,4,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,machynlleth,aberdovey,3,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,builth-wells,brecon,,,,,https://www.rsssf.org/tablesw/wal1936.html;printed w/o (walkover)
+R1,,llandrindod-wells-fc,rhayader,1,4,,,https://www.rsssf.org/tablesw/wal1936.html
+R1,,blaina-town,pontymister-united,0,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R1r,,coedpoeth,cross-street-gwersyllt,0,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R1r,,wynnstay,llay-welfare,2,6,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,llanidloes,newtown,7,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,aberystwyth-town,machynlleth,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,bala,blaenau-ffestiniog,4,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,flint,portmadoc,3,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,llandudno-fc,llanfairfechan,4,4,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,llanerch-celts,llay-welfare,2,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,llay-united,cross-street-gwersyllt,0,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,druids,vron-united,5,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R2,,rhayader,builth-wells,,,,,https://www.rsssf.org/tablesw/wal1936.html;printed w/o (walkover)
+R2,,pontymister-united,milford-united,1,3,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Milford Haven', read as milford-united by progression"
+R2r,,llandudno-fc,llanfairfechan,6,4,,,https://www.rsssf.org/tablesw/wal1936.html;page inconsistency kept: llandudno-fc win this tie but appear in no later printed round
+R2r,,llay-united,cross-street-gwersyllt,1,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,rhayader,aberystwyth-town,0,1,,,https://www.rsssf.org/tablesw/wal1936.html;page inconsistency kept: aberystwyth-town win this tie but appear in no later printed round
+R3,,flint,macclesfield-town,0,3,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Macclesfield', read as macclesfield-town by progression"
+R3,,rhyl-1900,colwyn-bay-fc,5,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,cross-street-gwersyllt,bangor,2,9,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,llanerch-celts,druids,1,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,llanidloes,hereford-united,2,1,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Lalnidloes Town', read as llanidloes by progression"
+R3,,aberdare-town,penrhiwceiber,5,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,lovells-athletic,gelli-colliery,4,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,barry-town,porth-united,8,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,cardiff-corinthians,aberaman-athletic,1,2,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,milford-united,caerau,3,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R3,,troedyrhiw,llanelli,1,3,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Troedrhiw', read as troedyrhiw by progression"
+R3,,bala,kidderminster-harriers,,,,,https://www.rsssf.org/tablesw/wal1936.html;printed w/o (walkover)
+R3r,,milford-united,caerau,1,3,,,https://www.rsssf.org/tablesw/wal1936.html
+R4,,llanidloes,newport-county,1,0,,,https://www.rsssf.org/tablesw/wal1936.html;page inconsistency kept: newport-county lose this tie but play a later printed round
+R4,,aberdare-town,aberaman-athletic,2,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R4,,lovells-athletic,barry-town,1,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R4,,caerau,llanelli,1,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R4,,rhyl-1900,macclesfield-town,5,1,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Macclesfield', read as macclesfield-town by progression"
+R4,,bala,druids,1,2,,,https://www.rsssf.org/tablesw/wal1936.html
+R4,,bangor,oswestry-town,1,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R4r,,lovells-athletic,barry-town,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R4r,,bangor,oswestry-town,1,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R5,,aberdare-town,caerau,9,1,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Aberdare', read as aberdare-town by progression"
+R5,,llanidloes,druids,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,swansea-town,newport-county,1,0,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,cardiff-city,bristol-city,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,lovells-athletic,aberdare-town,1,4,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Aberdare', read as aberdare-town by progression"
+R6,,new-brighton,shrewsbury-town,1,8,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,llanidloes,bangor,3,4,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,chester,southport-fc,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,wrexham,rhyl-1900,1,1,,,https://www.rsssf.org/tablesw/wal1936.html
+R6,,tranmere-rovers,crewe-alexandra,,,,,https://www.rsssf.org/tablesw/wal1936.html;printed o/w (walkover)
+R6r,,wrexham,rhyl-1900,1,2,,,https://www.rsssf.org/tablesw/wal1936.html
+QF,,rhyl-1900,cardiff-city,2,1,,,https://www.rsssf.org/tablesw/wal1936.html
+QF,,aberdare-town,shrewsbury-town,3,1,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Aberdare', read as aberdare-town by progression;page: replay ordered after Shrewsbury appeal"
+QF,,chester,swansea-town,4,1,,,https://www.rsssf.org/tablesw/wal1936.html
+QF,,bangor,crewe-alexandra,1,1,,,https://www.rsssf.org/tablesw/wal1936.html
+QFr,,aberdare-town,shrewsbury-town,1,4,,,"https://www.rsssf.org/tablesw/wal1936.html;printed 'Aberdare', read as aberdare-town by progression;page: at Shrewsbury"
+QFr,,bangor,crewe-alexandra,0,2,,,https://www.rsssf.org/tablesw/wal1936.html
+SF,,rhyl-1900,chester,0,3,,,https://www.rsssf.org/tablesw/wal1936.html
+SF,,shrewsbury-town,crewe-alexandra,0,0,,,https://www.rsssf.org/tablesw/wal1936.html;page: at Bangor
+SFr,,shrewsbury-town,crewe-alexandra,0,4,,,https://www.rsssf.org/tablesw/wal1936.html;page: at Rhyl
+F,1936-04-30,crewe-alexandra,chester,2,0,6807,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1936.html

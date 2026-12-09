@@ -1,0 +1,154 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1936-04-05,club-atletico-atlanta,platense,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,boca-juniors,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,estudiantes-la-plata,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,ferro-carril-oeste,argentinos-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,club-atletico-huracan,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,club-atletico-independiente,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,club-atletico-lanus,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,quilmes-cricket-club,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-05,club-atletico-tigre,chacarita-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-04-12,argentinos-juniors,chacarita-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,club-atletico-atlanta,club-atletico-tigre,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,gimnasia-y-esgrima-la-plata,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,platense,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,racing-club-avellaneda,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,river-plate-buenos-aires,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,san-lorenzo-de-almagro,estudiantes-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,talleres-remedios-de-escalada,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-12,velez-sarsfield,club-atletico-independiente,5,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,boca-juniors,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,chacarita-juniors,racing-club-avellaneda,4,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,estudiantes-la-plata,velez-sarsfield,1,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,ferro-carril-oeste,gimnasia-y-esgrima-la-plata,7,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,club-atletico-huracan,talleres-remedios-de-escalada,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,club-atletico-independiente,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,club-atletico-lanus,san-lorenzo-de-almagro,3,4,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,quilmes-cricket-club,club-atletico-atlanta,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-19,club-atletico-tigre,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-04-26,club-atletico-atlanta,club-atletico-independiente,2,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,gimnasia-y-esgrima-la-plata,chacarita-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,platense,estudiantes-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,quilmes-cricket-club,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,racing-club-avellaneda,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,river-plate-buenos-aires,club-atletico-huracan,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,san-lorenzo-de-almagro,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,talleres-remedios-de-escalada,ferro-carril-oeste,4,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-04-26,velez-sarsfield,club-atletico-lanus,4,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,argentinos-juniors,gimnasia-y-esgrima-la-plata,2,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,boca-juniors,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,chacarita-juniors,talleres-remedios-de-escalada,2,4,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,estudiantes-la-plata,club-atletico-atlanta,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,ferro-carril-oeste,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,club-atletico-huracan,san-lorenzo-de-almagro,1,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,club-atletico-independiente,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,club-atletico-lanus,platense,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-03,club-atletico-tigre,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-05-10,club-atletico-atlanta,club-atletico-lanus,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,club-atletico-independiente,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,platense,boca-juniors,0,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,quilmes-cricket-club,estudiantes-la-plata,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,river-plate-buenos-aires,chacarita-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,san-lorenzo-de-almagro,ferro-carril-oeste,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,talleres-remedios-de-escalada,argentinos-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-10,velez-sarsfield,club-atletico-huracan,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,argentinos-juniors,river-plate-buenos-aires,0,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,boca-juniors,club-atletico-atlanta,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,chacarita-juniors,san-lorenzo-de-almagro,2,6,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,estudiantes-la-plata,club-atletico-independiente,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,ferro-carril-oeste,velez-sarsfield,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,club-atletico-huracan,platense,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,club-atletico-lanus,quilmes-cricket-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,racing-club-avellaneda,talleres-remedios-de-escalada,4,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-17,club-atletico-tigre,gimnasia-y-esgrima-la-plata,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-05-24,club-atletico-atlanta,club-atletico-huracan,2,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,estudiantes-la-plata,club-atletico-tigre,7,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,club-atletico-independiente,club-atletico-lanus,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,platense,ferro-carril-oeste,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,quilmes-cricket-club,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,river-plate-buenos-aires,racing-club-avellaneda,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,san-lorenzo-de-almagro,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,talleres-remedios-de-escalada,gimnasia-y-esgrima-la-plata,5,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-24,velez-sarsfield,chacarita-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,argentinos-juniors,velez-sarsfield,1,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at River Plate
+1936-05-31,boca-juniors,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,chacarita-juniors,platense,0,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,ferro-carril-oeste,club-atletico-atlanta,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,gimnasia-y-esgrima-la-plata,river-plate-buenos-aires,5,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,club-atletico-huracan,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,club-atletico-lanus,estudiantes-la-plata,5,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,racing-club-avellaneda,san-lorenzo-de-almagro,1,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-05-31,club-atletico-tigre,talleres-remedios-de-escalada,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-06-07,club-atletico-atlanta,chacarita-juniors,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,estudiantes-la-plata,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,club-atletico-independiente,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,club-atletico-lanus,club-atletico-tigre,3,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,platense,argentinos-juniors,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,quilmes-cricket-club,ferro-carril-oeste,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,river-plate-buenos-aires,talleres-remedios-de-escalada,4,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,san-lorenzo-de-almagro,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-07,velez-sarsfield,racing-club-avellaneda,0,4,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-12,chacarita-juniors,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-14,argentinos-juniors,club-atletico-atlanta,4,6,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at River Plate
+1936-06-14,boca-juniors,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-14,ferro-carril-oeste,club-atletico-independiente,2,6,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-14,gimnasia-y-esgrima-la-plata,velez-sarsfield,2,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-14,club-atletico-huracan,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-14,racing-club-avellaneda,platense,0,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Independiente
+1936-06-14,talleres-remedios-de-escalada,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;Talleres suspended for a month on 23 Jun (printed)
+1936-06-14,club-atletico-tigre,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-06-21,club-atletico-atlanta,racing-club-avellaneda,2,4,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,boca-juniors,club-atletico-tigre,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,estudiantes-la-plata,ferro-carril-oeste,5,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,club-atletico-independiente,chacarita-juniors,4,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,club-atletico-lanus,club-atletico-huracan,3,4,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,platense,gimnasia-y-esgrima-la-plata,4,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,quilmes-cricket-club,argentinos-juniors,6,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,san-lorenzo-de-almagro,river-plate-buenos-aires,4,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-21,velez-sarsfield,talleres-remedios-de-escalada,6,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-23,talleres-remedios-de-escalada,platense,,,,"SRC:https://www.rsssf.org/tablesa/arg-hon36.html;awarded to platense (lp-wp as printed), no score; awarded on 23 Jun (round 13)"
+1936-06-23,club-atletico-atlanta,talleres-remedios-de-escalada,,,,"SRC:https://www.rsssf.org/tablesa/arg-hon36.html;awarded to club-atletico-atlanta (wp-lp as printed), no score; awarded on 23 Jun (round 14)"
+1936-06-23,talleres-remedios-de-escalada,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg-hon36.html;awarded to quilmes-cricket-club (lp-wp as printed), no score; awarded on 23 Jun (round 15)"
+1936-06-23,club-atletico-independiente,talleres-remedios-de-escalada,,,,"SRC:https://www.rsssf.org/tablesa/arg-hon36.html;awarded to club-atletico-independiente (wp-lp as printed), no score; awarded on 23 Jun (round 16)"
+1936-06-28,argentinos-juniors,club-atletico-independiente,0,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Boca Juniors
+1936-06-28,chacarita-juniors,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-28,ferro-carril-oeste,club-atletico-lanus,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-28,gimnasia-y-esgrima-la-plata,club-atletico-atlanta,2,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-28,club-atletico-huracan,boca-juniors,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-28,racing-club-avellaneda,quilmes-cricket-club,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-28,river-plate-buenos-aires,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-06-28,club-atletico-tigre,san-lorenzo-de-almagro,0,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-07-05,boca-juniors,ferro-carril-oeste,5,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-05,estudiantes-la-plata,argentinos-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-05,club-atletico-huracan,club-atletico-tigre,2,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-05,club-atletico-independiente,racing-club-avellaneda,,,,"SRC:https://www.rsssf.org/tablesa/arg-hon36.html;abandoned at 1:1 in 62 minutes, awarded to club-atletico-independiente on 14 Jul (wp-lp as printed), no goals counted"
+1936-07-05,club-atletico-lanus,chacarita-juniors,4,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-05,platense,river-plate-buenos-aires,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-05,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-05,velez-sarsfield,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,argentinos-juniors,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Boca Juniors
+1936-07-12,chacarita-juniors,boca-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,ferro-carril-oeste,club-atletico-huracan,3,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,gimnasia-y-esgrima-la-plata,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,racing-club-avellaneda,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,river-plate-buenos-aires,club-atletico-atlanta,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,san-lorenzo-de-almagro,platense,2,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-12,club-atletico-tigre,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Platense
+1936-07-19,club-atletico-atlanta,san-lorenzo-de-almagro,2,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,boca-juniors,argentinos-juniors,5,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,ferro-carril-oeste,club-atletico-tigre,3,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,club-atletico-huracan,chacarita-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,club-atletico-lanus,racing-club-avellaneda,1,5,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,platense,velez-sarsfield,2,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-19,quilmes-cricket-club,river-plate-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,argentinos-juniors,club-atletico-huracan,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Boca Juniors
+1936-07-26,chacarita-juniors,ferro-carril-oeste,4,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,gimnasia-y-esgrima-la-plata,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,platense,club-atletico-tigre,1,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,racing-club-avellaneda,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html;at Ferro Carril Oeste
+1936-07-26,river-plate-buenos-aires,club-atletico-independiente,1,2,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,san-lorenzo-de-almagro,quilmes-cricket-club,5,1,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,talleres-remedios-de-escalada,estudiantes-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html
+1936-07-26,velez-sarsfield,club-atletico-atlanta,1,0,,SRC:https://www.rsssf.org/tablesa/arg-hon36.html

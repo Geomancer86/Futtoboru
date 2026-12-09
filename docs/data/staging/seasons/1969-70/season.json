@@ -1,0 +1,41 @@
+{
+  "id": "1969-70",
+  "name": "1969-70 Season",
+  "description": "Staged pack for the 1969-70 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1969-06-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex6970.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1969-70",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1969-70 Liga Mayor",
+      "participants": [
+        "atlante-mexico-city",
+        "cd-oro-guadalajara",
+        "monterrey-mexico-1956",
+        "club-leon",
+        "atlas-guadalajara",
+        "deportivo-toluca",
+        "necaxa-mexico-city",
+        "cd-guadalajara",
+        "cd-laguna-torreon",
+        "cd-torreon-mexico",
+        "club-america-mexico-city",
+        "deportivo-irapuato",
+        "cruz-azul",
+        "pumas-unam",
+        "cd-veracruz",
+        "cf-pachuca"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex6970.html"
+      ],
+      "notes": "R-903: Liga Mayor 1969-70: 16 clubs (Torreon promoted in), 30 rounds, 240 matches staged (printed 5 Jun to 28 Dec 1969, year not printed so dates blank; source page mex6970.html, not mex70.html which is the Torneo Mexico 70). Guadalajara champions; Cruz Azul beat Veracruz in a play-off for second place (playoff file); Zacatepec promoted; relegation suspended (Laguna was to meet the worst club of Mexico 70, series cancelled). Pumas UNAM had 4 points deducted (irregular registration of Juan Armenta): matches v Cruz Azul (1-1), Irapuato (2-1), Leon (3-3) printed as awarded to the opponent; staged without goals, the printed table still counts their goals (exception). Torneo Mexico 70 not staged."
+    }
+  ]
+}

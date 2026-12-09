@@ -1,0 +1,200 @@
+[
+  {
+    "club": "west-bromwich-albion",
+    "players": [
+      "john-osborne-1940",
+      "doug-fraser-1941",
+      "graham-williams-1938",
+      "tony-brown-1945",
+      "john-talbut-1940",
+      "john-kaye-1940",
+      "graham-lovett-1947",
+      "ian-collard-1947",
+      "jeff-astle-1942",
+      "bobby-hope-1943",
+      "clive-clark-1940",
+      "dennis-clarke-1948"
+    ],
+    "ground": "the-hawthorns",
+    "notes": "R-182: the XI of the 1968 FA Cup final plus Dennis Clarke, the substitute who came on for John Kaye (Alan Ashman; Graham Williams captain). Winners 1-0 after extra time v Everton (Astle 93'). The page prints this XI under the heading Everton; assigned by managers and captains; event fa-1968-cup-final-west-bromwich-albion-everton."
+  },
+  {
+    "club": "everton",
+    "players": [
+      "gordon-west-1943",
+      "tommy-wright-1944",
+      "ray-wilson-1934",
+      "howard-kendall-1946",
+      "brian-labone-1940",
+      "colin-harvey-1944",
+      "jimmy-husband-1947",
+      "alan-ball-1945",
+      "joe-royle-1949",
+      "john-hurst-1947",
+      "johnny-morrissey-1940"
+    ],
+    "ground": "goodison-park",
+    "notes": "R-182: the XI of the 1968 FA Cup final only (Harry Catterick; Brian Labone captain). Lost 0-1 after extra time v West Bromwich Albion; event fa-1968-cup-final-west-bromwich-albion-everton."
+  },
+  {
+    "club": "leeds-united",
+    "players": [
+      "gary-sprake-1945",
+      "paul-reaney-1944",
+      "terry-cooper-1944",
+      "billy-bremner-1942",
+      "jack-charlton-1935",
+      "norman-hunter-1943",
+      "jimmy-greenhoff-1946",
+      "peter-lorimer-1946",
+      "paul-madeley-1944",
+      "johnny-giles-1940",
+      "eddie-gray-1948",
+      "rod-belfitt-1945"
+    ],
+    "ground": "elland-road",
+    "notes": "R-182: the XI of the 1968 League Cup final plus Rod Belfitt, the substitute who came on (Don Revie; Billy Bremner captain). Winners 1-0 v Arsenal (Cooper 20'); event press-1968-0302-football-league-cup-final-leeds-united-arsenal."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "jim-furnell-1937",
+      "peter-storey-1945",
+      "bob-mcnab-1943",
+      "frank-mclintock-1939",
+      "ian-ure-1939",
+      "peter-simpson-1945",
+      "john-radford-1947",
+      "david-jenkins-1946",
+      "george-graham-1944",
+      "jon-sammels-1945",
+      "george-armstrong-1944",
+      "terry-neill-1942"
+    ],
+    "ground": "highbury",
+    "notes": "R-182: the XI of the 1968 League Cup final plus Terry Neill, the substitute who came on (Bertie Mee; Frank McLintock captain). Lost 0-1 v Leeds United; event press-1968-0302-football-league-cup-final-leeds-united-arsenal. Staged club id royal-arsenal = Arsenal."
+  },
+  {
+    "club": "newton-heath",
+    "players": [
+      "alex-stepney-1942",
+      "shay-brennan-1937",
+      "tony-dunne-1941",
+      "paddy-crerand-1939",
+      "bill-foulkes-1932",
+      "nobby-stiles-1942",
+      "george-best-1946",
+      "brian-kidd-1949",
+      "bobby-charlton-1937",
+      "david-sadler-1946",
+      "john-aston-manchester-united-1865"
+    ],
+    "ground": "old-trafford",
+    "notes": "R-182: the XI of the 1968 European Cup final only (Matt Busby; Bobby Charlton captain). Winners 4-1 after extra time v Benfica at Wembley, 29 May 1968; event press-1968-0529-european-cup-final-benfica-manchester-united. Staged club id newton-heath = Manchester United."
+  },
+  {
+    "club": "sport-lisboa-e-benfica",
+    "players": [
+      "jose-henrique-1943",
+      "adolfo-calisto-1944",
+      "humberto-fernandes-1940",
+      "jacinto-santos-1941",
+      "fernando-cruz-1940",
+      "jaime-graca-1942",
+      "mario-coluna-1935",
+      "jose-augusto-1937",
+      "jose-torres-1938",
+      "eusebio-1942-2",
+      "antonio-simoes-1943"
+    ],
+    "notes": "R-182: the XI of the 1968 European Cup final only (Otto Gloria; Mario Coluna captain). Lost 1-4 after extra time v Manchester United; event press-1968-0529-european-cup-final-benfica-manchester-united."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "ronnie-simpson-1930",
+      "jim-craig-1943",
+      "tommy-gemmell-1930",
+      "bobby-murdoch-1944",
+      "billy-mcneill-1940",
+      "john-clark-1865",
+      "jimmy-johnstone-1944",
+      "bobby-lennox-1943",
+      "willie-wallace-1865",
+      "bertie-auld-1938",
+      "john-hughes-1943",
+      "john-fallon-1940",
+      "stevie-chalmers-1935",
+      "willie-oneill-1940"
+    ],
+    "notes": "R-184: men printed in the XI of Intercontinental Cup 1967, first leg (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1967, play-off (not a full club squad). R-184: men printed in the XI of Intercontinental Cup 1967, second leg (not a full club squad)."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "fabio-cudicini-1935",
+      "angelo-anquilletti-1943",
+      "karl-heinz-schnellinger-1939",
+      "roberto-rosato-1943",
+      "nevio-scala-1947",
+      "giovanni-trapattoni-1939",
+      "giovanni-lodetti-1942",
+      "kurt-hamrin-1934",
+      "angelo-sormani-1939",
+      "gianni-rivera-1943",
+      "pierino-prati-1946"
+    ],
+    "notes": "R-185: XI of the 1968 Cup Winners' Cup final (Milan 2-0 Hamburg, Rotterdam); event press-1968-0523-cup-winners-cup-final-milan-hamburg."
+  },
+  {
+    "club": "hamburger-sv",
+    "players": [
+      "ozcan-arkoc-1939",
+      "helmut-sandmann-1944",
+      "willi-schulz-1938",
+      "egon-horst-1938",
+      "jurgen-kurbjuhn-1940",
+      "holger-dieckmann-1943",
+      "werner-kramer-1940",
+      "bernd-dorfel-1944",
+      "uwe-seeler-1936",
+      "franz-josef-honig-1942",
+      "charly-dorfel-hamburg-1865"
+    ],
+    "notes": "R-185: XI of the 1968 Cup Winners' Cup final (lost 0-2 to Milan; manager Kurt Koch, captain Uwe Seeler); event press-1968-0523-cup-winners-cup-final-milan-hamburg."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "salvador-sadurni-1941",
+      "antonio-torres-barcelona-1865",
+      "gallego-1944",
+      "eladio-silvestre-1940",
+      "pedro-zabalza-barcelona-1865",
+      "josep-maria-fuste-1941",
+      "joaquim-rife-1942",
+      "jose-antonio-zaldua-1941",
+      "jorge-alberto-mendonca-1938",
+      "chus-pereda-real-madrid-1865",
+      "carles-rexach-1947"
+    ],
+    "notes": "R-185: XI of the 1968 Copa del Generalisimo final (won 1-0 v Real Madrid, the bottle final; manager Salvador Artigas); event press-1968-0711-copa-del-generalisimo-final-barcelona-real-madrid. Headings swapped on the page; assigned by the own goal."
+  },
+  {
+    "club": "madrid-fc",
+    "players": [
+      "antonio-betancort-1938",
+      "vicente-miera-1940",
+      "fernando-zunzunegui-1943",
+      "manuel-sanchis-1938",
+      "pirri-madrid-fc-1865",
+      "ignacio-zoco-1939",
+      "fernando-serena-1941",
+      "jose-luis-real-madrid-1865",
+      "amancio-amaro-1939",
+      "ramon-grosso-1943",
+      "miguel-perez-real-madrid-1865"
+    ],
+    "notes": "R-185: XI of the 1968 Copa del Generalisimo final (lost 0-1 to Barcelona; manager Miguel Munoz); event press-1968-0711-copa-del-generalisimo-final-barcelona-real-madrid. Headings swapped on the page."
+  }
+]

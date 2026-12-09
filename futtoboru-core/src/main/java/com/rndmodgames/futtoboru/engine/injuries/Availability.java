@@ -12,7 +12,8 @@ import com.rndmodgames.futtoboru.data.PlayerInjury;
 /**
  * G-02: whether a man can be picked on a day, and why not. The one availability API: the instant result, the AI and
  * the player's team sheet (G-01 {@code TeamSheets.isAvailable}) all ask here, for every club alike. Today the only
- * reason is an injury; a later reason (suspension, unregistered, away at work...) is one more {@link Reason}.
+ * reasons are an injury and (R-07) a registration not yet approved; a later reason (suspension, away at work...) is
+ * one more {@link Reason}.
  */
 public final class Availability {
 
@@ -21,7 +22,31 @@ public final class Availability {
 
     public enum Reason {
         AVAILABLE("availability_available"),
-        INJURED("availability_injured");
+        INJURED("availability_injured"),
+        /** R-07: signed, his registration not yet approved */
+        UNREGISTERED("availability_unregistered"),
+        /** DIS-01: left out by the club (a discipline case) */
+        SUSPENDED("availability_suspended"),
+        /** DIS-02: suspended by the FA commission (a letter with dates) */
+        FA_SUSPENDED("availability_fa_suspended"),
+        /** MOR-02: gone home, unhappy */
+        AWAY("availability_away"),
+        /** VH-5a: in a retreat for the drink */
+        IN_RETREAT("availability_retreat"),
+        /** TRF-15: barred by FIFA for leaving his body without its leave (a defector), until the bar runs out */
+        DEFECTOR_BAR("availability_defector_bar"),
+        /** CALL-UP (D44): away with his country for an international on that day */
+        CALLED_UP("availability_called_up"),
+        /**
+         * TRF-06: signed after the competition's transfer deadline: may not play in it this season. Match-scoped
+         * ({@code TransferDeadline}): {@link Availability#of} never returns it; the team sheet asks per match.
+         */
+        DEADLINE("availability_deadline"),
+        /**
+         * TRF-12: a foreign man the rules keep out of the match (residency not yet run, or the sheet already holds the
+         * foreigners its body allows). Match-scoped ({@code ForeignSheet}): {@link Availability#of} never returns it.
+         */
+        FOREIGN("availability_foreign");
 
         private final String labelKey;
 
@@ -78,6 +103,50 @@ public final class Availability {
     /** @return the man's availability on that day (by date: the time of day does not matter) */
     public static Status of(Player player, LocalDateTime date) {
         PlayerInjury injury = player != null ? player.getInjury() : null;
+        if (player != null && player.getRegistrationDue() != null && (date == null
+                || date.toLocalDate().isBefore(player.getRegistrationDue().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getRegistrationDue().toLocalDate());
+            return new Status(Reason.UNREGISTERED, null, (int) Math.max(1, left));
+        }
+        if (player != null && player.getSuspendedUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getSuspendedUntil().toLocalDate()))) {
+            return new Status(Reason.SUSPENDED, null, 1);
+        }
+        if (player != null && player.getFaBanUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getFaBanUntil().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getFaBanUntil().toLocalDate()) + 1;
+            return new Status(Reason.FA_SUSPENDED, null, (int) Math.max(1, left));
+        }
+        if (player != null && player.getAwayUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getAwayUntil().toLocalDate()))) {
+            return new Status(Reason.AWAY, null, 1);
+        }
+        if (player != null && player.getRetreatUntil() != null && (date == null
+                || !date.toLocalDate().isAfter(player.getRetreatUntil().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getRetreatUntil().toLocalDate()) + 1;
+            return new Status(Reason.IN_RETREAT, null, (int) Math.max(1, left));
+        }
+        if (player != null && player.getDefectorBarUntil() != null && (date == null
+                || date.toLocalDate().isBefore(player.getDefectorBarUntil().toLocalDate()))) {
+            long left = date == null ? 1 : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(),
+                    player.getDefectorBarUntil().toLocalDate());
+            return new Status(Reason.DEFECTOR_BAR, null, (int) Math.max(1, left));
+        }
+        // NAT-05 (D88): away with his country from the assemble day to the release day (the match day alone when
+        // his call-up has no window)
+        if (player != null && player.getCallUpDate() != null) {
+            java.time.LocalDate from = player.callUpAwayFrom();
+            java.time.LocalDate until = player.callUpAwayUntil();
+            if (date == null ? player.isCallUpActive()
+                    : !date.toLocalDate().isBefore(from) && !date.toLocalDate().isAfter(until)) {
+                long left = date == null ? 1
+                        : java.time.temporal.ChronoUnit.DAYS.between(date.toLocalDate(), until) + 1;
+                return new Status(Reason.CALLED_UP, null, (int) Math.max(1, left));
+            }
+        }
         if (injury == null || injury.getUntil() == null || date == null) {
             return AVAILABLE;
         }
@@ -91,10 +160,15 @@ public final class Availability {
 
     /**
      * Today's availability without a date: he is out while he has an injury record (the daily recovery clears it on
-     * the day he is fit, before that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
+     * the day he is fit, before that day's matches), he is suspended by the club (DIS-01, cleared the day after the
+     * match he is left out of), he is away with his country (CALL-UP; NAT-05: from the assemble to the release day) or his registration is pending (R-07: approved on the day, before
+     * that day's matches). Used by G-01 {@code TeamSheets.isAvailable}.
      */
     public static boolean isAvailable(Player player) {
-        return player != null && player.getInjury() == null;
+        return player != null && player.getInjury() == null && player.getRegistrationDue() == null
+                && player.getSuspendedUntil() == null && player.getFaBanUntil() == null && player.getAwayUntil() == null
+                && player.getDefectorBarUntil() == null // TRF-15
+                && !player.isCallUpActive();
     }
 
     /** @return the club's men available on that day, in squad order */

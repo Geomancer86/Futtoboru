@@ -1,0 +1,44 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1905-05-07,estudiantes-buenos-aires,lomas-athletic,3,0,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-07,quilmes-cricket-club,reformer-athletic-club,12,0,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-14,estudiantes-buenos-aires,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-14,belgrano-athletic-club,barracas-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-14,lomas-athletic,buenos-aires-english-high-school,1,7,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-21,buenos-aires-english-high-school,reformer-athletic-club,14,0,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-21,estudiantes-buenos-aires,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-25,estudiantes-buenos-aires,barracas-athletic-club,7,3,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-25,lomas-athletic,belgrano-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-25,quilmes-cricket-club,buenos-aires-english-high-school,0,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-28,belgrano-athletic-club,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;abandoned at 3-0 in the 85th minute (RSSSF); no result printed, not a league result; no goals entered"
+1905-05-28,lomas-athletic,barracas-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-05-28,reformer-athletic-club,estudiantes-buenos-aires,0,8,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-01,estudiantes-buenos-aires,buenos-aires-english-high-school,0,3,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-01,belgrano-athletic-club,reformer-athletic-club,6,2,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-01,quilmes-cricket-club,barracas-athletic-club,5,2,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-11,barracas-athletic-club,reformer-athletic-club,1,12,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-11,belgrano-athletic-club,buenos-aires-english-high-school,0,2,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-11,quilmes-cricket-club,lomas-athletic,8,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-18,estudiantes-buenos-aires,reformer-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-06-24,belgrano-athletic-club,estudiantes-buenos-aires,2,4,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+,belgrano-athletic-club,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to quilmes-cricket-club (lp-wp as printed), no score (RSSSF); printed date ""Jun 28?"" with a question mark, no date entered"
+1905-07-09,reformer-athletic-club,belgrano-athletic-club,2,8,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-07-16,lomas-athletic,estudiantes-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-07-30,barracas-athletic-club,lomas-athletic,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to lomas-athletic (lp-wp as printed), no score (RSSSF)"
+1905-07-30,quilmes-cricket-club,belgrano-athletic-club,0,3,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-07-30,reformer-athletic-club,buenos-aires-english-high-school,0,3,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-08-06,buenos-aires-english-high-school,belgrano-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-08-06,barracas-athletic-club,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to quilmes-cricket-club (lp-wp as printed), no score (RSSSF)"
+1905-08-06,lomas-athletic,reformer-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-08-13,lomas-athletic,quilmes-cricket-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-09-03,buenos-aires-english-high-school,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to buenos-aires-english-high-school (wp-lp as printed), no score (RSSSF)"
+1905-09-03,reformer-athletic-club,lomas-athletic,2,3,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+,barracas-athletic-club,buenos-aires-english-high-school,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to buenos-aires-english-high-school (lp-wp as printed), no score (RSSSF); printed date ""Sep 6?"" with a question mark, no date entered"
+,barracas-athletic-club,estudiantes-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to estudiantes-buenos-aires (lp-wp as printed), no score (RSSSF); printed date ""Sep 6?"" with a question mark, no date entered"
+,barracas-athletic-club,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to belgrano-athletic-club (lp-wp as printed), no score (RSSSF); printed date ""Sep 6?"" with a question mark, no date entered"
+,reformer-athletic-club,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to reformer-athletic-club (wp-lp as printed), no score (RSSSF); printed date ""Sep 6?"" with a question mark, no date entered"
+1905-09-08,buenos-aires-english-high-school,lomas-athletic,11,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-09-08,quilmes-cricket-club,estudiantes-buenos-aires,3,4,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-09-17,buenos-aires-english-high-school,estudiantes-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-09-17,belgrano-athletic-club,lomas-athletic,2,1,,SRC:https://www.rsssf.org/tablesa/arg1905.html
+1905-09-17,reformer-athletic-club,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to reformer-athletic-club (wp-lp as printed), no score (RSSSF)"
+1905-09-24,buenos-aires-english-high-school,quilmes-cricket-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1905.html;awarded to buenos-aires-english-high-school (wp-lp as printed), no score (RSSSF)"

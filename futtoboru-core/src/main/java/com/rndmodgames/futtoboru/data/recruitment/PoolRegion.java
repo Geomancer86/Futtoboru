@@ -20,12 +20,72 @@ import java.util.Map;
  * @param foreignBorn country data id -> share of the region's men born there (D28 Q13)
  * @param upbringing  the football culture a man raised here learned (D28 Q14)
  * @param people      real sourced men who enter this pool first (D28 Q2)
+ * @param community   ARG-POOL: the country a man born here takes his names and home language from (a British
+ *                    community abroad), or null (his birth country's)
+ * @param careerCountries ARG-POOL: the region is built only in a career whose countries include one of these; empty =
+ *                    every career
+ * @param from        FIX-ARG65-POOLS: the first season (start year) the region is built, or null (always)
+ * @param until       FIX-ARG65-POOLS: the last season (start year) the region is built, or null (open)
+ * @param communities ENG65-POOLS: country data id -> share of the men born here who take that country's names and
+ *                    home language (an Irish, Scots or West Indian family in England); drawn only for a native-born man
+ *                    of a region with no single {@code community}; empty = none
  */
 public record PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
         List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
-        List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people) {
+        List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
+        String community, List<String> careerCountries, Integer from, Integer until, Map<String, Double> communities) {
+
+    /** The region without the ENG65-POOLS communities. */
+    public PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
+            List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
+            List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
+            String community, List<String> careerCountries, Integer from, Integer until) {
+        this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
+                foreignBorn, upbringing, people, community, careerCountries, from, until, Map.of());
+    }
+
+    /** The region without the FIX-ARG65-POOLS era: built in every season. */
+    public PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
+            List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
+            List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people,
+            String community, List<String> careerCountries) {
+        this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
+                foreignBorn, upbringing, people, community, careerCountries, null, null, Map.of());
+    }
+
+    /** The region without the ARG-POOL fields: no community, built in every career. */
+    public PoolRegion(String dataId, long runtimeId, String name, String country, String area, List<String> places,
+            List<String> clubs, int size, int monthly, List<String> sourceKinds, List<String> originClubs,
+            List<String> localClubs, Map<String, Double> foreignBorn, Upbringing upbringing, List<PoolPerson> people) {
+        this(dataId, runtimeId, name, country, area, places, clubs, size, monthly, sourceKinds, originClubs, localClubs,
+                foreignBorn, upbringing, people, null, List.of(), null, null, Map.of());
+    }
+
+    /** @return true when the region is built in the season starting in {@code season} (FIX-ARG65-POOLS; no era = always) */
+    public boolean inSeason(int season) {
+        return (from == null || season >= from) && (until == null || season <= until);
+    }
+
+    /** @return true when a career of these countries builds this region in that season (careerCountries and era) */
+    public boolean builtFor(java.util.Collection<String> countries, int season) {
+        return inSeason(season) && builtFor(countries);
+    }
+
+    /** @return true when a career of these country data ids builds this region (ARG-POOL; no list = every career) */
+    public boolean builtFor(java.util.Collection<String> countries) {
+        if (careerCountries.isEmpty()) {
+            return true;
+        }
+        for (String c : careerCountries) {
+            if (countries != null && countries.contains(c)) {
+                return true;
+            }
+        }
+        return false;
+    }
 
     public PoolRegion {
+        careerCountries = careerCountries == null ? List.of() : List.copyOf(careerCountries);
         places = List.copyOf(places);
         clubs = List.copyOf(clubs);
         sourceKinds = List.copyOf(sourceKinds);
@@ -33,6 +93,8 @@ public record PoolRegion(String dataId, long runtimeId, String name, String coun
         localClubs = List.copyOf(localClubs);
         foreignBorn = java.util.Collections.unmodifiableMap(new java.util.LinkedHashMap<>(foreignBorn));
         people = List.copyOf(people);
+        communities = communities == null ? Map.of()
+                : java.util.Collections.unmodifiableMap(new java.util.LinkedHashMap<>(communities));
     }
 
     /**

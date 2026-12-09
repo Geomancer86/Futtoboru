@@ -1,0 +1,3 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,olimpia-asuncion,libertad-asuncion,1,0,,"SRC:https://www.rsssf.org/tablesp/parahist.html;championship playoff, first leg; no date or venue printed"
+,olimpia-asuncion,libertad-asuncion,5,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html;championship playoff, second leg; no date or venue printed; the page prints ""Olimpia 5-1 Libertad"" for the second leg too (Olimpia first on both lines), kept as printed"

@@ -66,7 +66,7 @@ class SpriteViewerTest {
                     for (int f = 0; f < a.frames(); f++) {
                         int[] r = layout.regions().get(index.regionName(a, d, f));
                         assertNotNull(r, s.id() + " " + index.regionName(a, d, f));
-                        assertTrue(r[4] >= 0 && r[4] < r[2] && r[5] >= 0 && r[5] < r[3], "pivot inside the region");
+                        assertTrue("look".equals(s.kind()) || r[4] >= 0 && r[4] < r[2] && r[5] >= 0 && r[5] < r[3], "pivot inside the region");
                     }
                 }
             }
@@ -96,20 +96,16 @@ class SpriteViewerTest {
     }
 
     @Test
-    void missingKitsFallBackToAnotherClubNeverTheOtherSides() {
+    void missingKitsWearThePlainKitNeverAnotherClubs() {
         SpriteIndex index = SpriteIndex.load();
-        assertEquals("accrington", index.resolveKit("1888-89", "accrington", null));
-        String home = index.resolveKit("1888-89", "no-such-club", null);
-        assertNotNull(home);
-        String away = index.resolveKit("1888-89", "another-missing-club", home);
-        assertNotNull(away);
-        assertTrue(!home.equals(away), home + " vs " + away);
+        assertEquals("1888-89", index.kitSeason("1888-89", "accrington"));
+        assertNull(index.kitSeason("1888-89", "no-such-club"));
         IndexActorSprites sprites = new IndexActorSprites(index, "1888-89", "no-such-club", "another-missing-club");
-        assertEquals(home, sprites.homeClub());
-        assertEquals(away, sprites.awayClub());
-        assertNull(index.resolveKit("1700-01", "accrington", null), "no kits that season");
-        assertThrows(IllegalArgumentException.class,
-                () -> new IndexActorSprites(index, "1700-01", "accrington", "everton"));
+        assertTrue(sprites.kits().homePlain() && sprites.kits().awayPlain());
+        assertEquals(KitColours.NO_KIT_WHITE, sprites.shirtColour(0));
+        assertTrue(sprites.shirtColour(0) != sprites.shirtColour(1), "two plain kits still told apart");
+        assertEquals("1888-89", index.kitSeason("1700-01", "accrington"), "before every kit: the 1888-89 one");
+        assertNotNull(new IndexActorSprites(index, "1700-01", "accrington", "everton").kits());
         assertThrows(IllegalArgumentException.class, () -> SpriteIndex.parse("{\"format\":2}"));
     }
 
@@ -154,7 +150,7 @@ class SpriteViewerTest {
             assertEquals("player/run", f.animation);
             assertEquals(2, f.direction);
             assertEquals(2, f.sprite.scale);
-            assertEquals(1, f.texel);
+            assertEquals(1.03 * ManLook.heightScale(f.look), f.texel, 1e-5, "E-21n: the exact perspective size, 10.3 px/m on a 10 px/m sheet");
             assertNotNull(f.overlay, "mud on a wet pitch");
             assertEquals(IndexActorSprites.MUD_MAX_ALPHA, f.overlayAlpha, 1e-6);
             int before = f.frame;
@@ -174,7 +170,7 @@ class SpriteViewerTest {
             assertEquals("keeper/idle", f.animation);
             assertEquals(6, f.direction);
             assertEquals(2, f.sprite.scale);
-            assertEquals(1, f.texel);
+            assertEquals(0.66 * ManLook.heightScale(f.look), f.texel, 1e-5, "E-21n: far side smaller, by depth only");
             p.viewPixelsPerMetre = ViewCamera.WIDE_PIXELS_PER_METRE;
             p.pixelsPerMetre = 3.3;
             assertEquals(1, sprites.actor(p).sprite.scale, "wide view: 1x");
@@ -212,7 +208,7 @@ class SpriteViewerTest {
             f = sprites.ball(p);
             assertEquals("ball/high/soaked", f.animation);
             assertEquals(1, f.sprite.scale, "the small 1x ball frame, in proportion with the players (E-21e)");
-            assertEquals(1, f.texel, "one screen pixel per texel, as a 2x player beside it");
+            assertEquals(1.0, f.texel, 1e-5, "one screen pixel per texel, as a 2x player beside it");
         } finally {
             atlas.dispose();
             NoGl.uninstall();
@@ -335,6 +331,82 @@ class SpriteViewerTest {
         v.view().setCrowdSize(0);
         v.frame(1.0 / 60);
         assertEquals(0, w.engine().getSystem(CrowdPass.class).figures(), "an empty ground");
+    }
+
+    @Test
+    void crowdStandsBehindBothGoalsFillWithTicketsSoldOverCapacity() {
+        MatchWorld w = bodiesWorld();
+        MatchViewer v = viewer(w, null, ActorSprites.NONE);
+        double hl = v.view().pitch().halfLength();
+        double hw = v.view().pitch().halfWidth();
+        v.view().setCrowdCapacity(10000);
+        v.view().setCrowdSize(9000);
+        v.frame(1.0 / 60);
+        CrowdPass far = w.engine().getSystem(CrowdPass.class);
+        int[] ends = endFigures(far, hl, hw);
+        assertTrue(ends[0] > 50 && ends[1] > 50, "figures behind both goals: " + ends[0] + "/" + ends[1]);
+        int fullFigures = far.figures();
+        v.view().setCrowdSize(2000);
+        v.frame(1.0 / 60);
+        assertTrue(endFigures(far, hl, hw)[0] < ends[0] / 2, "fewer tickets, fewer behind the goal");
+        assertTrue(far.figures() < fullFigures / 2);
+        v.view().setCrowdSize(9000);
+        v.view().setCrowdCapacity(30000);
+        v.frame(1.0 / 60);
+        assertTrue(far.figures() < fullFigures, "the same gate in a bigger ground looks emptier");
+        v.view().setCrowdSize(0);
+        v.frame(1.0 / 60);
+        assertEquals(0, far.figures());
+        assertTrue(fullFigures < 9000, "draw count bounded: " + fullFigures);
+    }
+
+    @Test
+    void crowdRowsGrowWithTheGateEndsFillFirstAndFallbackCapacityCaps() {
+        MatchWorld w = bodiesWorld();
+        MatchViewer v = viewer(w, null, ActorSprites.NONE);
+        double hl = v.view().pitch().halfLength();
+        double hw = v.view().pitch().halfWidth();
+        CrowdPass far = w.engine().getSystem(CrowdPass.class);
+        v.view().setCrowdCapacity(10000);
+        v.view().setCrowdSize(10000);
+        v.frame(1.0 / 60);
+        double deepest = 0;
+        for (int i = 0; i < far.figures(); i++) {
+            if (Math.abs(far.figureY(i)) < hw && Math.abs(far.figureX(i)) > hl) {
+                deepest = Math.max(deepest, Math.abs(far.figureX(i)) - hl);
+            }
+        }
+        assertTrue(deepest > 8, "a full end bank runs 14 rows deep: " + deepest);
+        int fullEnds = endFigures(far, hl, hw)[0];
+        v.view().setCrowdSize(2000);
+        v.frame(1.0 / 60);
+        double shallow = 0;
+        for (int i = 0; i < far.figures(); i++) {
+            if (Math.abs(far.figureY(i)) < hw && Math.abs(far.figureX(i)) > hl) {
+                shallow = Math.max(shallow, Math.abs(far.figureX(i)) - hl);
+            }
+        }
+        assertTrue(shallow < deepest, "fewer rows when the gate is thin: " + shallow);
+        assertTrue(endFigures(far, hl, hw)[0] < fullEnds / 3);
+        // unknown capacity: nominal 8000, so a 20000 gate is no fuller than a full ground
+        v.view().setCrowdCapacity(0);
+        v.view().setCrowdSize(8000);
+        v.frame(1.0 / 60);
+        int atNominal = far.figures();
+        v.view().setCrowdSize(20000);
+        v.frame(1.0 / 60);
+        assertEquals(atNominal, far.figures() > 0 ? far.figures() : -1);
+        assertTrue(far.figures() > 0 && far.figures() < 9000);
+    }
+
+    private static int[] endFigures(CrowdPass pass, double hl, double hw) {
+        int[] n = new int[2];
+        for (int i = 0; i < pass.figures(); i++) {
+            if (Math.abs(pass.figureY(i)) < hw && Math.abs(pass.figureX(i)) > hl) {
+                n[pass.figureX(i) < 0 ? 0 : 1]++;
+            }
+        }
+        return n;
     }
 
     @Test

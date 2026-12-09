@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1916,1,olimpia-asuncion,12,11,0,1,,,22,champions; only Olimpia's P-W-D-L printed,SRC:https://www.rsssf.org/tablesp/parahist.html
+1916,2,guarani-asuncion,,,,,,,15,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1916,3,nacional-asuncion,,,,,,,13,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1916,4,cerro-porteno,,,,,,,12,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1916,5,river-plate-asuncion,,,,,,,12,"unnumbered, level with Cerro Porteno (RSSSF; total computed by the source)",SRC:https://www.rsssf.org/tablesp/parahist.html
+1916,6,sol-de-america-asuncion,,,,,,,7,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1916,7,mariscal-lopez-asuncion,,,,,,,3,,SRC:https://www.rsssf.org/tablesp/parahist.html

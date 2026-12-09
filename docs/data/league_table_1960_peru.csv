@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1960,1,universitario-de-deportes,18,11,3,4,39,26,25,champions,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,2,sport-boys,18,9,6,3,29,23,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,3,sporting-cristal,18,9,4,5,37,26,22,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,4,deportivo-municipal-lima,18,9,3,6,47,33,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,5,centro-iqueno-lima,18,7,6,5,35,30,20,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,6,alianza-lima,18,6,4,8,27,33,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,7,atletico-chalaco,18,4,7,7,29,31,15,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,8,mariscal-sucre-fc,18,5,4,9,36,40,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,9,ciclista-lima,18,5,4,9,24,40,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960
+1960,10,mariscal-castilla,18,4,1,13,30,54,9,relegated to the Segunda Division,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1960

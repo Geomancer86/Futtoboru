@@ -1,0 +1,14 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1963,1,millonarios,48,27,9,12,102,61,63,champions; Copa de Campeones de America 1964,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,2,santa-fe,48,24,13,11,112,81,61,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,3,deportivo-cali,48,23,14,11,77,59,60,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,4,cucuta-deportivo,48,21,13,14,95,68,55,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,5,once-caldas,48,21,12,15,95,96,54,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,6,deportivo-pereira,48,19,12,17,96,77,50,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,7,independiente-medellin,48,18,14,16,73,66,50,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,8,america-de-cali,48,14,20,14,73,68,48,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,9,deportes-quindio,48,16,14,18,63,75,46,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,10,atletico-bucaramanga,48,14,13,21,68,80,41,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,11,atletico-nacional,48,15,10,23,79,101,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,12,union-magdalena,48,10,8,30,68,121,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963
+1963,13,deportes-tolima,48,8,12,28,61,109,28,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1963

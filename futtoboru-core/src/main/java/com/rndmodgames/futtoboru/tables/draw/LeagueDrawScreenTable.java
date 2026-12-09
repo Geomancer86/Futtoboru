@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.tables.draw;
 
-import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -22,8 +23,8 @@ import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.ui.UiTheme;
-import com.rndmodgames.futtoboru.system.Log;
 
 /**
  * League Draw Screen Table v1.0
@@ -33,7 +34,7 @@ import com.rndmodgames.futtoboru.system.Log;
  * - Shows teams being drawn one by one (step-by-step reveal)
  * - "Next" button to reveal next fixture
  * - "Draw All" button to reveal all fixtures at once
- * - "Continue" button appears only after all fixtures are revealed
+ * - PT1-08: once all fixtures are revealed the draw is made and the top bar's one main button is Continue again
  * 
  * @author Geomancer86
  */
@@ -53,9 +54,10 @@ public class LeagueDrawScreenTable extends VisTable {
     private VisScrollPane contentScrollPane;
     private VisTable contentTable;
     private VisTable fixturesTable;
+    /** PT-B02: the actions sit in a fixed bar above the list, visible at 1280x720 without scrolling */
+    private final VisTable actionBar = new VisTable();
     private VisTextButton nextButton;
     private VisTextButton drawAllButton;
-    private VisTextButton continueButton;
     
     private DateTimeFormatter dateFormatter = GameFormat.formatter(GameFormat.MEDIUM); // U-12: the game language
     
@@ -68,10 +70,12 @@ public class LeagueDrawScreenTable extends VisTable {
         // Create scrollable content table
         contentTable = new VisTable(true);
         contentTable.top(); // V-01: the draw starts under the top bar, not mid-screen
-        contentScrollPane = new VisScrollPane(contentTable);
+        contentScrollPane = UiScroll.vertical(contentTable);
         contentScrollPane.setFadeScrollBars(false);
+        contentScrollPane.setScrollingDisabled(true, false); // U-20 lane C: no sideways scroll, the list is narrow
         
         // Add scroll pane to main table
+        this.add(actionBar).growX().left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
         this.add(contentScrollPane).grow().fill();
     }
     
@@ -113,7 +117,7 @@ public class LeagueDrawScreenTable extends VisTable {
                 
                 if (messageType != null && 
                     (messageType.equals("LEAGUE_DRAW") || messageType.equals("FIXTURE_DRAW")) &&
-                    !isMandatory && isRead) {
+                    !isMandatory && isRead && isForSelectedLeague(message)) {
                     // Draw has been completed
                     return true;
                 }
@@ -123,6 +127,18 @@ public class LeagueDrawScreenTable extends VisTable {
         return false;
     }
     
+    /**
+     * ARG-PLAYTEST: a draw letter belongs to this league when its action data names it (letters without a league id
+     * keep the old any-draw meaning); another country's read draw (the Scottish League's in an Argentine career) must
+     * not mark this league's draw as made
+     */
+    private boolean isForSelectedLeague(com.rndmodgames.futtoboru.data.Message message) {
+        if (!(message.getActionData() instanceof Long) || selectedLeague == null || selectedLeague.getId() == null) {
+            return true;
+        }
+        return selectedLeague.getId().equals(message.getActionData());
+    }
+
     /**
      * Collect all fixtures for the league
      */
@@ -167,72 +183,54 @@ public class LeagueDrawScreenTable extends VisTable {
         });
     }
     
+    /**
+     * PT1-08: the bar's one main button ("Make the draw") pressed on this screen: every fixture at once.
+     *
+     * @return true when the screen showed the whole draw; false when there is nothing to reveal here
+     */
+    public boolean drawAll() {
+        if (selectedLeague == null || allRevealed || allFixtures == null) {
+            return false;
+        }
+        allRevealed = true;
+        currentRevealedIndex = allFixtures.size();
+        updateDynamicComponents();
+        return true;
+    }
+
     public void updateDynamicComponents() {
+        actionBar.clear();
         contentTable.clear();
-        
+        contentTable.top().left();
+        contentTable.defaults().left();
+        float pad = UiTheme.space("sm");
+
         if (selectedLeague == null) {
-            contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_no_league_selected"))).pad(UiTheme.space("lg")).row();
+            contentTable.add(new WrapLabel(LanguageModLoader.getValue("draw_no_league_selected"))).pad(UiTheme.space("lg")).row();
             return;
         }
-        
-        // Title
-        VisLabel titleLabel = new VisLabel(selectedLeague.getName() != null ? LanguageModLoader.format("draw_league_title", selectedLeague.getName()) : LanguageModLoader.getValue("draw_fixture_draw"));
-        titleLabel.setFontScale(UiTheme.fontScale("title"));
-        contentTable.add(titleLabel).pad(UiTheme.space("sm")).row();
-        
-        contentTable.addSeparator().pad(UiTheme.space("xs")).row();
-        
-        // Instructions
-        contentTable.add(new VisLabel(LanguageModLoader.format("draw_league_revealing", selectedLeague.getName()))).pad(UiTheme.space("xs")).row();
-        contentTable.add(new VisLabel(LanguageModLoader.getValue("draw_league_hint"))).pad(UiTheme.space("xs")).row();
-        
-        contentTable.add().height(UiTheme.space("sm")).row();
-        
-        // Fixtures table
-        fixturesTable = new VisTable(true);
-        fixturesTable.add(new VisLabel(LanguageModLoader.getValue("history_date"))).width(UiTheme.size("col.long"));
-        fixturesTable.add(new VisLabel(LanguageModLoader.getValue("history_home"))).width(UiTheme.size("col.wide"));
-        fixturesTable.add(new VisLabel(LanguageModLoader.getValue("history_away"))).width(UiTheme.size("col.wide")).row();
-        fixturesTable.addSeparator().colspan(3).row();
-        
-        // Show revealed fixtures
-        int revealedCount = allRevealed ? allFixtures.size() : currentRevealedIndex;
-        for (int i = 0; i < revealedCount && i < allFixtures.size(); i++) {
-            Match match = allFixtures.get(i);
-            Club homeClub = currentGame.getClubById(match.getHomeClubId());
-            Club awayClub = currentGame.getClubById(match.getAwayClubId());
-            
-            if (homeClub != null && awayClub != null) {
-                String dateStr = match.getMatchDateTime() != null ? 
-                    dateFormatter.format(match.getMatchDateTime()) : LanguageModLoader.getValue("draw_tba");
-                fixturesTable.add(new VisLabel(dateStr)).width(UiTheme.size("col.long"));
-                fixturesTable.add(new VisLabel(homeClub.getName())).width(UiTheme.size("col.wide"));
-                fixturesTable.add(new VisLabel(awayClub.getName())).width(UiTheme.size("col.wide")).row();
-            }
+
+        // Title, the hint, then the actions (U-20 lane C: above the list, so they never sit off screen)
+        contentTable.add(CompetitionUi.title(selectedLeague.getName() != null ? LanguageModLoader.format("draw_league_title", selectedLeague.getName()) : LanguageModLoader.getValue("draw_fixture_draw")))
+            .padLeft(pad).padTop(pad).row();
+        contentTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_league_revealing", selectedLeague.getName()))).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+        if (!allRevealed) {
+            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_league_hint"))).padLeft(pad).row();
         }
-        
-        // Show "..." for unrevealed fixtures
-        if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
-            fixturesTable.add(new VisLabel("...")).colspan(3).pad(UiTheme.space("xs")).row();
-            fixturesTable.add(new VisLabel(LanguageModLoader.format("draw_more_fixtures", allFixtures.size() - currentRevealedIndex))).colspan(3).pad(UiTheme.space("xs")).row();
-        }
-        
-        contentTable.add(fixturesTable).growX().pad(UiTheme.space("sm")).row();
-        
-        contentTable.add().height(UiTheme.space("lg")).row();
-        
+
         // Buttons
-        VisTable buttonTable = new VisTable(true);
-        
+        VisTable buttonTable = new VisTable();
+
         // Next button (only show if not all revealed)
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
             nextButton = new VisTextButton(LanguageModLoader.getValue("draw_next"));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(nextButton, "tip_ux_draw_next");
             nextButton.addListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
                     return true;
                 }
-                
+
                 @Override
                 public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
                     // Reveal next fixture (or next 5 for faster progression)
@@ -243,18 +241,19 @@ public class LeagueDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(nextButton).pad(UiTheme.space("xs"));
+            buttonTable.add(nextButton).padRight(UiTheme.space("xs"));
         }
-        
-        // Draw All button (only show if not all revealed)
+
+        // Draw All button (only show if not all revealed): the primary action
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
-            drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"));
+            drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(drawAllButton, "tip_ux_draw_all");
             drawAllButton.addListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
                     return true;
                 }
-                
+
                 @Override
                 public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
                     // Reveal all fixtures
@@ -263,39 +262,49 @@ public class LeagueDrawScreenTable extends VisTable {
                     updateDynamicComponents();
                 }
             });
-            buttonTable.add(drawAllButton).pad(UiTheme.space("xs"));
+            buttonTable.add(drawAllButton).padRight(UiTheme.space("xs"));
         }
-        
-        // Continue button (only show when all fixtures are revealed)
+
+        // PT1-08: the whole draw shown = the draw is made: the bar's one main button turns back into Continue (no
+        // second Continue here beside a Draw button)
         if (allRevealed) {
-            continueButton = new VisTextButton(LanguageModLoader.getValue("continue_game"));
-            continueButton.addListener(new InputListener() {
-                @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-                
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                        // Mark draw message as read and non-mandatory
-                    markDrawMessageAsComplete();
-                    
-                    // Return to inbox or home screen
-                    if (menuManager != null) {
-                        menuManager.setActiveMainScreen(GameScreenId.INBOX);
-                    }
-                    
-                    // Update button state via game engine
-                    if (game != null && game.getGameEngine() != null) {
-                        // Trigger button update by calling getNextGameAction
-                        game.getGameEngine().getNextGameAction();
-                    }
-                }
-            });
-            buttonTable.add(continueButton).pad(UiTheme.space("xs"));
+            markDrawMessageAsComplete();
         }
-        
-        contentTable.add(buttonTable).pad(UiTheme.space("sm")).row();
+        actionBar.add(buttonTable).left();
+
+        // The fixtures: two columns (home - away) under a heading per match day, the player's club in the accent
+        contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("draw_fixture_draw"))).growX()
+            .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+        fixturesTable = new VisTable();
+        fixturesTable.top().left();
+        Club own = currentGame.getCurrentClub();
+        int revealedCount = allRevealed ? allFixtures.size() : currentRevealedIndex;
+        String lastDate = null;
+        for (int i = 0; i < revealedCount && i < allFixtures.size(); i++) {
+            Match match = allFixtures.get(i);
+            Club homeClub = currentGame.getClubById(match.getHomeClubId());
+            Club awayClub = currentGame.getClubById(match.getAwayClubId());
+            if (homeClub == null || awayClub == null) {
+                continue;
+            }
+            String dateStr = match.getMatchDateTime() != null ?
+                dateFormatter.format(match.getMatchDateTime()) : LanguageModLoader.getValue("draw_tba");
+            if (!dateStr.equals(lastDate)) {
+                lastDate = dateStr;
+                VisLabel date = new WrapLabel(dateStr);
+                date.setColor(UiTheme.color("text.heading"));
+                fixturesTable.add(date).colspan(3).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xxs")).row();
+            }
+            CompetitionUi.fixture(fixturesTable, homeClub, awayClub, "–", own);
+        }
+
+        // Show how many are still to come
+        if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
+            fixturesTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_more_fixtures", allFixtures.size() - currentRevealedIndex)))
+                .colspan(3).left().padTop(UiTheme.space("sm")).row();
+        }
+        contentTable.add(fixturesTable).padLeft(pad).row();
+        contentTable.add().height(UiTheme.space("lg")).row();
     }
     
     /**
@@ -304,48 +313,30 @@ public class LeagueDrawScreenTable extends VisTable {
      */
     private void markDrawMessageAsComplete() {
         if (currentGame == null || currentGame.getAllMessages() == null) {
-            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: ERROR - currentGame or getAllMessages is null");
             return;
         }
-        
-        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Searching for draw message to mark as complete...");
-        Log.info(Log.UI_DRAW, "Total messages: " + currentGame.getAllMessages().size());
-        
+
         // Find the draw message and mark it as read and non-mandatory
-        boolean found = false;
         for (com.rndmodgames.futtoboru.data.Message message : currentGame.getAllMessages()) {
             if (message != null) {
                 String messageType = message.getMessageType();
                 boolean isMandatory = message.getIsMandatory() != null && message.getIsMandatory();
-                
-                Log.info(Log.UI_DRAW, "Checking message: Type=" + messageType + ", Mandatory=" + isMandatory + 
-                                 ", Read=" + message.getIsRead() + ", Title=" + message.getTitle());
-                
-                if (messageType != null && 
+
+                if (messageType != null &&
                     (messageType.equals("LEAGUE_DRAW") || 
                      messageType.equals("FIXTURE_DRAW")) &&
                     isMandatory) {
                     
                     message.setIsRead(true);
                     message.setIsMandatory(false);  // No longer blocks time advancement
-                    found = true;
-                    
-                    Log.info(Log.UI_DRAW, "========================================");
-                    Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Marked draw message as complete!");
-                    Log.info(Log.UI_DRAW, "Message ID: " + message.getId());
-                    Log.info(Log.UI_DRAW, "Message Title: " + message.getTitle());
-                    Log.info(Log.UI_DRAW, "IsRead: " + message.getIsRead());
-                    Log.info(Log.UI_DRAW, "IsMandatory: " + message.getIsMandatory());
-                    Log.info(Log.UI_DRAW, "========================================");
-                    
+
                     // Create post-draw message with league info
                     createPostDrawMessage(selectedLeague);
                     
                     // Update UI button state by triggering getNextGameAction check
                     if (game != null && game.getGameEngine() != null) {
                         // Force refresh of button state
-                        int nextAction = game.getGameEngine().getNextGameAction();
-                        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Next game action after marking complete: " + nextAction);
+                        game.getGameEngine().getNextGameAction();
                     }
                     
                     // Update top menu button immediately
@@ -354,22 +345,13 @@ public class LeagueDrawScreenTable extends VisTable {
                         com.rndmodgames.futtoboru.menu.topmenu.MainGameMenuTable topMenu = 
                             menuManager.getTopMenu();
                         if (topMenu != null) {
-                            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Refreshing top menu button state");
                             topMenu.setMainContainerButton();
-                        } else {
-                            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: WARNING - topMenu is null, button state may not refresh");
                         }
-                    } else {
-                        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: WARNING - menuManager is null, button state may not refresh");
                     }
                     
                     break;
                 }
             }
-        }
-        
-        if (!found) {
-            Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: WARNING - No mandatory draw message found to mark as complete!");
         }
     }
     
@@ -426,8 +408,6 @@ public class LeagueDrawScreenTable extends VisTable {
         
         // Deliver immediately
         messageManager.deliverMessage(postDrawMessage);
-        
-        Log.info(Log.UI_DRAW, "LeagueDrawScreenTable: Created post-draw message with " + totalFixtures + " fixtures");
     }
 }
 

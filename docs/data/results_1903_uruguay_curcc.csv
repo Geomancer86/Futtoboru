@@ -1,0 +1,13 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1903-10-25,curcc,montevideo-wanderers-uruguay,8,0,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-09-27,curcc,nacional-uruguay,1,1,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-09-06,uruguay-athletic-club,curcc,0,3,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-08-30,montevideo-wanderers-uruguay,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-08-23,deutscher-fussball-klub-montevideo,curcc,0,1,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-08-09,curcc,albion-uruguay,,,,SRC:https://1891.uy/campeonatos/1/1903/partidos;printed WO (walkover); the row does not name the winner; no goals entered
+1903-07-26,curcc,uruguay-athletic-club,6,0,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-07-19,nacional-uruguay,curcc,0,0,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-06-28,triunfo-uruguay,curcc,1,6,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-06-07,albion-uruguay,curcc,0,8,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-05-31,curcc,deutscher-fussball-klub-montevideo,6,1,,SRC:https://1891.uy/campeonatos/1/1903/partidos
+1903-05-24,curcc,triunfo-uruguay,12,0,,SRC:https://1891.uy/campeonatos/1/1903/partidos

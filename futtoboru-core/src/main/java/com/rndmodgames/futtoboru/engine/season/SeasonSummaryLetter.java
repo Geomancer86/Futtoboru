@@ -91,7 +91,7 @@ public final class SeasonSummaryLetter {
                 : LanguageModLoader.format("msg_season_summary_gates", GameFormat.integer(total), games,
                         GameFormat.integer(total / games))).append("\n"); // U-12: "48,000" in the game language
         text.append(LanguageModLoader.format("msg_season_summary_balance",
-                Money.format(club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO)));
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO)));
 
         Message m = new Message();
         m.setCategory(MessageCategory.LEAGUE);

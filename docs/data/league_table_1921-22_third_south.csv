@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1921-22,1,southampton,42,23,15,4,68,21,61,champions; promoted,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,2,plymouth-argyle,42,25,11,6,63,24,61,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,3,portsmouth,42,18,17,7,62,39,53,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,4,luton-town,42,22,8,12,64,35,52,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,5,queens-park-rangers,42,18,13,11,53,44,49,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,6,swindon-town,42,16,13,13,72,60,45,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,7,watford,42,13,18,11,54,48,44,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,8,aberdare-athletic,42,17,10,15,57,51,44,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,9,brentford,42,16,11,15,52,43,43,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,10,swansea-town,42,13,15,14,50,47,41,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,11,merthyr-town,42,17,6,19,45,56,40,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,12,millwall-athletic,42,10,18,14,38,42,38,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,13,reading,42,14,10,18,40,47,38,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,14,bristol-rovers,42,14,10,18,52,67,38,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,15,norwich-city,42,12,13,17,50,62,37,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,16,charlton-athletic,42,13,11,18,43,56,37,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,17,northampton-town,42,13,11,18,47,71,37,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,18,new-brompton,42,14,8,20,47,60,36,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,19,brighton-and-hove-albion,42,13,9,20,45,51,35,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,20,newport-county,42,11,12,19,44,61,34,,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,21,exeter-city,42,11,12,19,38,59,34,re-election,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League
+1921-22,22,southend-united,42,8,11,23,34,74,27,re-election,SRC:https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League

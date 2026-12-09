@@ -1,0 +1,20 @@
+{
+  "_comment": "RP-31c: 1965 ground capacities. capacity only where a 1960s figure is printed with its year (capacityYear); same shape as RP-30.",
+  "rows": [
+    {
+      "club": "everton",
+      "ground": "goodison-park",
+      "capacity": null,
+      "capacityYear": 1966,
+      "recordAttendance": "not printed on the pages read; 1960s crowds printed: 62537 Everton v Liverpool 19 March 1966",
+      "sources": [
+        "https://bluecorrespondent.co.uk/1965-66/january1966.html",
+        "https://bluecorrespondent.co.uk/1965-66/march1966.html",
+        "https://bluecorrespondent.co.uk/1965-66/december1965.html"
+      ],
+      "note": "Four printed figures, all in the 1966 World Cup rebuild (Stanley Park stand): 'Ground capacity has been fixed at about 62,000' (Liverpool Daily Post, 12 Jan 1966); 'maximum capacity is around the 64,000 mark' (Daily Post, 7 Jan 1966); 'a capacity crowd of 64,000' (Daily Post, 22 Mar 1966); '60,000 crowd, the permitted capacity while alterations are being made for the World Cup' (Coventry Evening Telegraph, 2 Mar 1966). Sources disagree (60,000 to 64,000): 62,000 is the middle printed value, flagged. About 16,000 seats once the Stanley Park stand is done (Echo 8 Dec 1965). Floodlights first used 9 October 1957 (en.wikipedia Goodison Park). PM at fold (2026-12-07): no value chosen; the lane's 62,000 'middle' pick was an inference. Kept as read; decide when two independent sources agree.",
+      "floodlightsFrom": 1957,
+      "conflict": true
+    }
+  ]
+}

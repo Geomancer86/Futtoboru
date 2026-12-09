@@ -1,0 +1,680 @@
+{
+  "_comment": "R-862: 1891-92 positions from each man's own English Wikipedia article (exact name tie, career range covers the 1891-92 club). Mapping: goalkeeper GK; full-back/back FB; half-back/centre-half/wing half HB; forward/winger/inside/centre-forward FW. Bare Defender/Midfielder, utility, two printed positions of different kinds, or unclear years are skipped (see RESEARCH.md).",
+  "rows": [
+    {
+      "person": "donald-gow-1868",
+      "nameAsPrinted": "Donald Gow",
+      "club": "sunderland",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Donald_Gow"
+    },
+    {
+      "person": "john-auld-1862",
+      "nameAsPrinted": "John Auld",
+      "club": "sunderland",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre-half",
+      "source": "https://en.wikipedia.org/wiki/John_Auld_(footballer)"
+    },
+    {
+      "person": "duncan-mclean-1868",
+      "nameAsPrinted": "Duncan McLean",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Left-back",
+      "source": "https://en.wikipedia.org/wiki/Duncan_McLean_(footballer,_born_1868)"
+    },
+    {
+      "person": "alex-latta-1867",
+      "nameAsPrinted": "Alex Latta",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Alex_Latta"
+    },
+    {
+      "person": "edgar-chadwick-1869",
+      "nameAsPrinted": "Edgar Chadwick",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside left",
+      "source": "https://en.wikipedia.org/wiki/Edgar_Chadwick"
+    },
+    {
+      "person": "fred-geary-1868",
+      "nameAsPrinted": "Fred Geary",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre forward",
+      "source": "https://en.wikipedia.org/wiki/Fred_Geary"
+    },
+    {
+      "person": "jack-eccles-1865",
+      "nameAsPrinted": "Jack Eccles",
+      "club": "stoke",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Jack_Eccles_(footballer)"
+    },
+    {
+      "person": "john-devey-1866",
+      "nameAsPrinted": "John Devey",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Striker",
+      "source": "https://en.wikipedia.org/wiki/Jack_Devey"
+    },
+    {
+      "person": "percy-hislop-1865",
+      "nameAsPrinted": "Percy Hislop",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Percy_Hislop"
+    },
+    {
+      "person": "billy-bassett-1869",
+      "nameAsPrinted": "Billy Bassett",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside right",
+      "source": "https://en.wikipedia.org/wiki/Billy_Bassett"
+    },
+    {
+      "person": "sammy-nicholls-1865",
+      "nameAsPrinted": "Sammy Nicholls",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Sammy_Nicholls"
+    },
+    {
+      "person": "roddy-mcleod-1865",
+      "nameAsPrinted": "Roddy McLeod",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Roddy_McLeod"
+    },
+    {
+      "person": "alfred-geddes-1865",
+      "nameAsPrinted": "Alfred Geddes",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside left",
+      "source": "https://en.wikipedia.org/wiki/Alfred_Geddes"
+    },
+    {
+      "person": "joe-reader-1866",
+      "nameAsPrinted": "Joe Reader",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Joe_Reader"
+    },
+    {
+      "person": "mark-nicholson-1871",
+      "nameAsPrinted": "Mark Nicholson",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full-back",
+      "source": "https://en.wikipedia.org/wiki/Mark_Nicholson_(footballer)"
+    },
+    {
+      "person": "jack-southworth-1866",
+      "nameAsPrinted": "Jack Southworth",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre-forward",
+      "source": "https://en.wikipedia.org/wiki/Jack_Southworth"
+    },
+    {
+      "person": "handel-bentley-1865",
+      "nameAsPrinted": "Handel Bentley",
+      "club": "bolton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Winger",
+      "source": "https://en.wikipedia.org/wiki/Handel_Bentley"
+    },
+    {
+      "person": "harry-wood-1868",
+      "nameAsPrinted": "Harry Wood",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Harry_Wood_(footballer,_born_1868)"
+    },
+    {
+      "person": "joe-davies-1864",
+      "nameAsPrinted": "Joe Davies",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half-back",
+      "source": "https://en.wikipedia.org/wiki/Joe_Davies_(footballer_born_1864)"
+    },
+    {
+      "person": "billy-heath-1865-2",
+      "nameAsPrinted": "Billy Heath",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Billy_Heath"
+    },
+    {
+      "person": "charles-baker-1870",
+      "nameAsPrinted": "Charles Baker",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Charles_Baker_(footballer)"
+    },
+    {
+      "person": "david-calderhead-1864",
+      "nameAsPrinted": "David Calderhead",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/David_Calderhead"
+    },
+    {
+      "person": "archie-osborne-1869",
+      "nameAsPrinted": "Archie Osborne",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Wing half",
+      "source": "https://en.wikipedia.org/wiki/Archie_Osborne"
+    },
+    {
+      "person": "fred-spiksley-1870",
+      "nameAsPrinted": "Fred Spiksley",
+      "club": "sheffield-wednesday",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside left",
+      "source": "https://en.wikipedia.org/wiki/Fred_Spiksley"
+    },
+    {
+      "person": "jimmy-methven-1868",
+      "nameAsPrinted": "Jimmy Methven",
+      "club": "derby-county",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Methven"
+    },
+    {
+      "person": "jonathan-staley-1868",
+      "nameAsPrinted": "Jonathan Staley",
+      "club": "derby-county",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "full-back (body text; infobox Defender)",
+      "source": "https://en.wikipedia.org/wiki/Jonathan_Staley"
+    },
+    {
+      "person": "charles-bunyan-1869",
+      "nameAsPrinted": "Charles Bunyan",
+      "club": "derby-county",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Charles_Bunyan_Sr."
+    },
+    {
+      "person": "arthur-hardy-1865",
+      "nameAsPrinted": "Arthur Hardy",
+      "club": "derby-county",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Arthur_Hardy_(footballer)"
+    },
+    {
+      "person": "george-ekins-1871",
+      "nameAsPrinted": "George Ekins",
+      "club": "derby-county",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Winger",
+      "source": "https://en.wikipedia.org/wiki/George_Ekins"
+    },
+    {
+      "person": "george-haworth-1863",
+      "nameAsPrinted": "George Haworth",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Right half / centre half",
+      "source": "https://en.wikipedia.org/wiki/George_Haworth"
+    },
+    {
+      "person": "john-stevenson-1862",
+      "nameAsPrinted": "John Stevenson",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/John_Stevenson_(footballer,_born_1862)"
+    },
+    {
+      "person": "joe-clegg-1869",
+      "nameAsPrinted": "Joe Clegg",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Joe_Clegg"
+    },
+    {
+      "person": "joseph-irvine-1865",
+      "nameAsPrinted": "Joseph Irvine",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Joseph_Irvine"
+    },
+    {
+      "person": "william-shuttleworth-1865",
+      "nameAsPrinted": "William Shuttleworth",
+      "club": "accrington",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Wing half",
+      "source": "https://en.wikipedia.org/wiki/William_Shuttleworth_(footballer)"
+    },
+    {
+      "person": "bob-donaldson-1868",
+      "nameAsPrinted": "Bob Donaldson",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Bob_Donaldson"
+    },
+    {
+      "person": "billy-hood-1873",
+      "nameAsPrinted": "Billy Hood",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside right",
+      "source": "https://en.wikipedia.org/wiki/Billy_Hood"
+    },
+    {
+      "person": "john-sneddon-1865",
+      "nameAsPrinted": "John Sneddon",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/John_Sneddon"
+    },
+    {
+      "person": "jack-doughty-1865",
+      "nameAsPrinted": "Jack Doughty",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Jack_Doughty"
+    },
+    {
+      "person": "alf-farman-1869",
+      "nameAsPrinted": "Alf Farman",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside right / inside right",
+      "source": "https://en.wikipedia.org/wiki/Alf_Farman"
+    },
+    {
+      "person": "jack-owen-1866",
+      "nameAsPrinted": "Jack Owen",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Left half",
+      "source": "https://en.wikipedia.org/wiki/Jack_Owen_(footballer_born_1866)"
+    },
+    {
+      "person": "willie-stewart-1870",
+      "nameAsPrinted": "Willie Stewart",
+      "club": "newton-heath",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half back",
+      "source": "https://en.wikipedia.org/wiki/Willie_Stewart"
+    },
+    {
+      "person": "harry-withington-1868",
+      "nameAsPrinted": "Harry Withington",
+      "club": "walsall",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/Harry_Withington"
+    },
+    {
+      "person": "andrew-watson-1856",
+      "nameAsPrinted": "Andrew Watson",
+      "club": "bootle",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/Andrew_Watson_(footballer,_born_1856)"
+    },
+    {
+      "person": "billy-siddons-1864",
+      "nameAsPrinted": "Billy Siddons",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Full back",
+      "source": "https://en.wikipedia.org/wiki/William_Siddons"
+    },
+    {
+      "person": "james-haddow-1872",
+      "nameAsPrinted": "James Haddow",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half back",
+      "source": "https://en.wikipedia.org/wiki/James_Haddow"
+    },
+    {
+      "person": "richard-thornber-1867",
+      "nameAsPrinted": "Richard Thornber",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half back",
+      "source": "https://en.wikipedia.org/wiki/Richard_Thornber"
+    },
+    {
+      "person": "timothy-marsden-1865",
+      "nameAsPrinted": "Timothy Marsden",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Timothy_Marsden"
+    },
+    {
+      "person": "william-marsden-1871",
+      "nameAsPrinted": "William Marsden",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/William_Marsden_(footballer,_born_1871)"
+    },
+    {
+      "person": "james-nightingale-1865",
+      "nameAsPrinted": "James Nightingale",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/James_Nightingale_(English_footballer)"
+    },
+    {
+      "person": "david-owen-1865",
+      "nameAsPrinted": "David Owen",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half back",
+      "source": "https://en.wikipedia.org/wiki/David_Owen_(footballer)"
+    },
+    {
+      "person": "robert-smith-1865-2",
+      "nameAsPrinted": "Robert Smith",
+      "club": "darwen",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Robert_Smith_(Darwen_footballer)"
+    },
+    {
+      "person": "bob-holmes-1867",
+      "nameAsPrinted": "Bob Holmes",
+      "club": "preston-north-end",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Left back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Holmes_(footballer)"
+    },
+    {
+      "person": "ned-mettam-1868",
+      "nameAsPrinted": "Ned Mettam",
+      "club": "lincoln-city",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Right half",
+      "source": "https://en.wikipedia.org/wiki/Ned_Mettam"
+    },
+    {
+      "person": "johnny-holt-1865",
+      "nameAsPrinted": "Johnny Holt",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half-back / centre-half",
+      "source": "https://en.wikipedia.org/wiki/Johnny_Holt"
+    },
+    {
+      "person": "alf-milward-1865",
+      "nameAsPrinted": "Alf Milward",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Left winger",
+      "source": "https://en.wikipedia.org/wiki/Alf_Milward"
+    },
+    {
+      "person": "bob-kelso-1865",
+      "nameAsPrinted": "Bob Kelso",
+      "club": "everton",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half back",
+      "source": "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+    },
+    {
+      "person": "gershom-cox-1863",
+      "nameAsPrinted": "Gershom Cox",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "full-back (body text; infobox Defender)",
+      "source": "https://en.wikipedia.org/wiki/Gershom_Cox"
+    },
+    {
+      "person": "jimmy-warner-1865",
+      "nameAsPrinted": "Jimmy Warner",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Warner"
+    },
+    {
+      "person": "harry-devey-1864",
+      "nameAsPrinted": "Harry Devey",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Harry_Devey"
+    },
+    {
+      "person": "dennis-hodgetts-1863",
+      "nameAsPrinted": "Dennis Hodgetts",
+      "club": "aston-villa",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Dennis_Hodgetts"
+    },
+    {
+      "person": "jimmy-forrest-1864",
+      "nameAsPrinted": "Jimmy Forrest",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Half-back",
+      "source": "https://en.wikipedia.org/wiki/Jimmy_Forrest_(footballer)"
+    },
+    {
+      "person": "nat-walton-1867",
+      "nameAsPrinted": "Nat Walton",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward",
+      "source": "https://en.wikipedia.org/wiki/Nat_Walton"
+    },
+    {
+      "person": "harry-campbell-1867",
+      "nameAsPrinted": "Harry Campbell",
+      "club": "blackburn-rovers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside right",
+      "source": "https://en.wikipedia.org/wiki/Harry_Campbell_(footballer,_born_1867)"
+    },
+    {
+      "person": "charlie-perry-1864",
+      "nameAsPrinted": "Charlie Perry",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre-half",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Perry_(footballer,_born_1866)"
+    },
+    {
+      "person": "george-woodhall-1864",
+      "nameAsPrinted": "George Woodhall",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Centre forward / outside right",
+      "source": "https://en.wikipedia.org/wiki/George_Woodhall"
+    },
+    {
+      "person": "willie-groves-1865",
+      "nameAsPrinted": "Willie Groves",
+      "club": "west-bromwich-albion",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Striker",
+      "source": "https://en.wikipedia.org/wiki/Willie_Groves"
+    },
+    {
+      "person": "dickie-baugh-1864",
+      "nameAsPrinted": "Dickie Baugh",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Right back",
+      "source": "https://en.wikipedia.org/wiki/Dickie_Baugh"
+    },
+    {
+      "person": "charlie-mason-1863",
+      "nameAsPrinted": "Charlie Mason",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "full-back",
+      "printedAs": "Left back",
+      "source": "https://en.wikipedia.org/wiki/Charlie_Mason_(footballer,_born_1863)"
+    },
+    {
+      "person": "harry-allen-1866",
+      "nameAsPrinted": "Harry Allen",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Centre half",
+      "source": "https://en.wikipedia.org/wiki/Harry_Allen_(footballer,_born_1866)"
+    },
+    {
+      "person": "albert-fletcher-1867",
+      "nameAsPrinted": "Albert Fletcher",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Right half",
+      "source": "https://en.wikipedia.org/wiki/Albert_Fletcher_(footballer,_born_1867)"
+    },
+    {
+      "person": "david-wykes-1867",
+      "nameAsPrinted": "David Wykes",
+      "club": "wolverhampton-wanderers",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Inside forward / winger",
+      "source": "https://en.wikipedia.org/wiki/David_Wykes"
+    },
+    {
+      "person": "alf-shelton-1865",
+      "nameAsPrinted": "Alf Shelton",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "half-back",
+      "printedAs": "Left half",
+      "source": "https://en.wikipedia.org/wiki/Alf_Shelton"
+    },
+    {
+      "person": "harry-daft-1866",
+      "nameAsPrinted": "Harry Daft",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Outside left",
+      "source": "https://en.wikipedia.org/wiki/Harry_Daft"
+    },
+    {
+      "person": "tom-mcinnes-1869",
+      "nameAsPrinted": "Tom McInnes",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "forward",
+      "printedAs": "Forward",
+      "source": "https://en.wikipedia.org/wiki/Tom_McInnes_(footballer,_born_1869)"
+    },
+    {
+      "person": "george-toone-1868",
+      "nameAsPrinted": "George Toone",
+      "club": "notts-county",
+      "season": "1891-92",
+      "position": "goalkeeper",
+      "printedAs": "Goalkeeper",
+      "source": "https://en.wikipedia.org/wiki/George_Toone_(footballer,_born_1868)"
+    }
+  ]
+}

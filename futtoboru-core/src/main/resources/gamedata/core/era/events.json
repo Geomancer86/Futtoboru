@@ -12,11 +12,97 @@
       "newsOnly": true
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1874-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Shin_guard",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ],
     "notes": "Before the 1888-89 start: already folded into the baseline (kit.shinPadShare 0.6); kept for history screens."
+  },
+  {
+    "id": "league-1888-points-system",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1888-11-21",
+    "effective": "1888-11-21",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1888-points-system"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1888%E2%80%9389_Football_League"
+    ],
+    "notes": "Decided during the first season (ERA_TIMELINE: late Nov 1888). The game already counts 2-1-0 and goal average from the start (baseline league.*), so the message changes no parameter."
+  },
+  {
+    "id": "trial-1889-gate",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1889-01-01",
+    "effective": "1889-01-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.trialGate",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.trial-1889-gate",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/RECRUITMENT_AND_TRIALS.md"
+    ],
+    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from the 1889-90 season a trial match draws a gate (1888 played it behind no turnstile, TS-02b); placeholder (D30) date, moved here from TrialMatches. Unscoped."
+  },
+  {
+    "id": "league-1889-abandoned-score-stands",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1889-06-01",
+    "effective": "1889-06-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.abandonedStandsFromMinute",
+        "op": "set",
+        "value": 70
+      }
+    ],
+    "message": {
+      "key": "era.league-1889-abandoned-score-stands",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/data/history/ERA_TIMELINE.md",
+      "https://www.footballsite.co.uk/DYK/DYK01-AbandonedMatches.htm",
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_in_English_football"
+    ],
+    "notes": "ENG-DARKSTOP placeholder (D30): from the IFAB law of June 1889 the referee may stop a match for darkness (atmosphere row darkness-cue). The usual rule for an abandoned match is a replay (baseline rules.abandonedStandsFromMinute 0; every cup tie); the League's Management Committee could let the score stand when most of the time had been played. RES-DARKNESS (2026-12-08) found only case evidence, no written League rule: Walsall Town Swifts v Newcastle United, 29 Dec 1894 (Second Division), stopped in the 78th minute for fading light and the League let the score stand (footballsite.co.uk/DYK/DYK01-AbandonedMatches.htm, and the Football Programme Forum abandoned-games thread); Sheffield Wednesday v Aston Villa, 26 Nov 1898, stopped after 79 minutes at 3-1 for bad light and NOT left standing: the last 11 minutes were played at Hillsborough on 13 Mar 1899 (4-1; Wikipedia 1898-99 in English football credits the FA, footballsite credits the League). So a late stop was decided case by case, never a fixed minute, and 70 is a game-design midpoint between these, not a sourced number; 1892-93 FA Cup Gainsborough Trinity v Chesterfield was stopped for light after 115 minutes (cup ties are replayed). Still missing: the Management Committee minutes (Football League archive, Preston) for the per-case rule. Silent: never sent as news."
   },
   {
     "id": "ifab-1889-ball-weight",
@@ -41,6 +127,9 @@
       "key": "era.ifab-1889-ball-weight"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://en.wikisource.org/wiki/Laws_of_the_Game_(1890)"
@@ -65,10 +154,34 @@
       "key": "era.ifab-1889-referee-free-kick"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "press-1889-brodie-goal-nets",
+    "kind": "equipment",
+    "authority": "press",
+    "announced": "1889-11-01",
+    "effective": "1889-11-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1889-brodie-goal-nets",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Alexander_Brodie"
+    ],
+    "notes": "Patent year only in the sources; the day is a plausible placeholder."
   },
   {
     "id": "ifab-1890-no-goal-from-goal-kick",
@@ -88,9 +201,120 @@
       "key": "era.ifab-1890-no-goal-from-goal-kick"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "ifab-1890-mccrum-penalty-deferred",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1890-06-02",
+    "effective": "1890-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyKickProposed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1890-mccrum-penalty-deferred",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "pressure": "scoring",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "William McCrum's penalty-kick idea (Milford, Co. Armagh, 1890) was put to the 1890 IFAB meeting by the Irish FA and deferred to 1891. The penalty itself is NOT in force in 1890-91: adopted 2 June 1891, effective 1891-92 (core ifab-1891-penalty-kick). The 1890 meeting day is not given by the page (2 June is the date core uses for the 1890 IFAB meeting); month certainty. RULE-90 (D68 promotion): effective is the first season played with the proposal on the table (1890-91, as ifab-1890-no-goal-from-goal-kick), not the 1891 meeting; rules.penaltyKickProposed makes close matches' reports carry the cry for the kick (MatchReport, EraRules.penaltyKickDebated) until rules.penaltyKick holds."
+  },
+  {
+    "id": "press-1891-first-goal-nets",
+    "kind": "equipment",
+    "authority": "press",
+    "announced": "1891-01-12",
+    "effective": "1891-01-12",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1891-first-goal-nets",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/John_Alexander_Brodie",
+      "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
+    ],
+    "notes": "First official use: North v South at Nottingham, January 1891. League-wide nets: league-1891-goal-nets."
+  },
+  {
+    "id": "ifab-1891-penalty-vote-letter",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-03-02",
+    "effective": "1891-03-02",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1891-penalty-vote-letter",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "DC-04a: the spring letter of the VOTE-91 penalty-kick vote (Living History); the day is a placeholder (D30), moved here from PenaltyVote. International body: no country scope."
+  },
+  {
+    "id": "ifab-1891-penalty-vote-reply-by",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-03-31",
+    "effective": "1891-03-31",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1891-penalty-vote-reply-by",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "DC-04a: the last day to answer the VOTE-91 letter (placeholder, D30)."
+  },
+  {
+    "id": "ifab-1891-penalty-vote-special",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-04-01",
+    "effective": "1891-04-01",
+    "dateCertainty": "day",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1891-penalty-vote-special",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "DC-04a: the Living History special meeting of the VOTE-91 vote (placeholder, D30)."
   },
   {
     "id": "league-1891-fourteen-clubs",
@@ -115,6 +339,9 @@
       "key": "era.league-1891-fourteen-clubs"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -130,6 +357,16 @@
         "param": "rules.penaltyKick",
         "op": "set",
         "value": true
+      },
+      {
+        "param": "rules.penaltyAwardShare",
+        "op": "set",
+        "value": 0.2
+      },
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "LINE_1891"
       }
     ],
     "message": {
@@ -138,10 +375,14 @@
       "mandatory": true
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ]
+    ],
+    "notes": "CAL-E: the 1891 law gave the kick only for intentional tripping, holding or handling within 12 yards, on appeal; rules.penaltyAwardShare (the share of zone fouls the referee punishes with a kick) is a D30 placeholder value tuned to the instant result's rate (about 0.24 kicks a match) until research gives a band. ERA-94: rules.penaltyArea LINE_1891 = the 12-yard lines across the pitch, the 6-yard semicircles from each post and the 10-yard centre circle (Law 1, 1891-1901); the kick from any point on the line (the engine takes it level with the goal)."
   },
   {
     "id": "ifab-1891-referee-linesmen",
@@ -167,10 +408,39 @@
       "mandatory": true
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/",
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "ifab-1891-penalty-area-markings",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1891-06-02",
+    "effective": "1891-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "LINE_1891"
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1891-penalty-area-markings",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "1891 amendments also introduced the pitch markings (goal area, penalty area, centre spot and circle). Announced at the same IFAB meeting as the penalty (2 June 1891, per the Penalty kick page); effective 1891-92. Outside the Jun 1890-May 1891 window but listed so nothing is announced early.",
+    "coded": true,
+    "activation": "Q"
   },
   {
     "id": "league-1891-goal-nets",
@@ -181,7 +451,15 @@
     "dateCertainty": "season",
     "scope": {
       "competitions": [
-        "football-league"
+        "football-league",
+        "fa-cup",
+        "scottish-league",
+        "scottish-cup",
+        "european-cup",
+        "cup-winners-cup",
+        "fairs-cup",
+        "mitropa-cup",
+        "copa-libertadores"
       ]
     },
     "effects": [
@@ -195,9 +473,113 @@
       "key": "era.league-1891-goal-nets"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/John_Alexander_Brodie"
-    ]
+      "https://en.wikipedia.org/wiki/John_Alexander_Brodie",
+      "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
+    ],
+    "notes": "ER65-01b: the scope is the League (its family: the Second and Third Divisions) and the FA Cup, since by the start of 1891-92 \"every major team were using them\" (Metcalf, after first official use at North v South, 12 January 1891). The Scottish League and Cup keep nets from the same day as before the scope (placeholder, D30: no source yet for Scotland's first season with nets); the Irish League and the Argentine leagues (season-pack records, which a core event cannot name) get theirs from press-1891-goal-nets-ireland-argentina. A friendly (no competition) is not filtered. ENG-PITCH65: the countryless continental cups are named here too; every other English, Scottish or Welsh competition (League Cup, Charity Shield, Southern League, the Football Alliance by its league's country...) and every friendly of those countries gets nets from the country event below."
+  },
+  {
+    "id": "press-1891-goal-nets-ireland-argentina",
+    "kind": "equipment",
+    "authority": "press",
+    "announced": "1891-08-01",
+    "effective": "1891-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "ireland",
+        "argentina",
+        "england",
+        "scotland",
+        "wales"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.goalNets",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.press-1891-goal-nets-ireland-argentina",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "T",
+    "earliest": "1889-01-01",
+    "coded": true,
+    "sources": [
+      "https://markmetcalfwfb.blogspot.com/2023/01/goal-nets-were-first-officially-used-on.html"
+    ],
+    "notes": "no source; keeps pre-ER65-01b behaviour. ER65-01b scoped league-1891-goal-nets to named competitions; the Irish League and the Argentine leagues live in season packs, so this country-scoped placeholder (D30) keeps their nets from 1891-92 until a source dates them. ENG-PITCH65: England, Scotland and Wales are listed too, so a competition of those countries not named in league-1891-goal-nets, and a friendly with a home club there, has nets from the same day (placeholder, D30). The listed page dates the English adoption only, not the Irish or Argentine."
+  },
+  {
+    "id": "press-1891-league-meeting-nets-levy-blackburn-fine",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1891-09-19",
+    "effective": "1891-09-19",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.memberLevyPence",
+        "op": "set",
+        "value": 1260
+      }
+    ],
+    "message": {
+      "key": "era.press-1891-league-meeting-nets-levy-blackburn-fine",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "pressure": "solvency",
+    "coded": true,
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/september1891.html"
+    ],
+    "notes": "Football League meeting reported 19 Sep 1891 (Liverpool Football Echo, Liverpool Mercury): Blackburn Rovers fined two guineas for playing Southworth and Barton without proper registration; nets to be used in all League matches from 1 November ('Brodie's nets'); each club levied five guineas towards League expenses. Separately the Mercury of 19 Sep says Southworth was not eligible for Blackburn's match at Everton and the League gave permission to play him as Everton raised no objection. RULE-91 (D68 promotion): league.memberLevyPence 1260 (five guineas = 105s) is charged once to every Football League club on the day it is set (EraRules.leagueLevyDuePence, era LeagueLevy). The nets order is core league-1891-goal-nets (not duplicated); the Blackburn fine needs no rule of its own: an unregistered man cannot play in the game (Registrations, Availability)."
+  },
+  {
+    "id": "press-1892-league-manchester-meeting-majority-ruling-accrington-moved",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1892-02-26",
+    "effective": "1892-02-26",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.clubMajorityRule",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.press-1892-league-manchester-meeting-majority-ruling-accrington-moved",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://bluecorrespondent.co.uk/1891-92/february1892.html"
+    ],
+    "notes": "Football League meeting at Manchester reported 27 Feb 1892: resolved 'That the League only recognise the action of a majority of the members of any club at a duly-constituted meeting' (the Everton dispute), and Everton's Accrington fixture moved from 30 April to 19 March because of the landlord's notice to quit. Unverified. RULE-91 (D68 promotion): league.clubMajorityRule; a club's annual meeting that votes a limited-company motion records that the League recognises only the vote of the members' majority at a duly-constituted meeting (EraRules.clubMajorityRule, AnnualMeeting). The Accrington fixture move is Everton's own and not coded."
   },
   {
     "id": "league-1892-second-division",
@@ -227,9 +609,45 @@
       "key": "era.league-1892-second-division"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
+  },
+  {
+    "id": "league-1892-first-division-sixteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1892-05-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.topDivisionClubs",
+        "op": "set",
+        "value": 16
+      }
+    ],
+    "message": {
+      "key": "era.league-1892-first-division-sixteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_Alliance",
+      "https://www.stevesfootballstats.uk/football_league_history.html",
+      "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_League"
+    ],
+    "notes": "The 1892 annual meeting enlarged the League (from 1892-93 the First Division) from 14 to 16 clubs and formed a Second Division of 12 (Steve's Football Stats: 'it was agreed to have a 16-club First Division and a 12-strong Second Division'). Day: the meeting was reported by the Sheffield Independent of Saturday 14 May 1892 p. 7 'The Football League' (cited by Wikipedia Football_Alliance, not read) and playupliverpool files its Field Sports item under 13 May 1892, so Friday 13 May 1892 is inferred, certainty month. Place not found. The Second Division size (12) and test matches need baseline params that core lacks (league.secondDivisionClubs, league.testMatchPairs: see proposed/league_1892_reference.json); core league-1892-second-division already sets league.divisions 2 and league.promotion TEST_MATCHES.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
   },
   {
     "id": "ifab-1892-keeper-charge",
@@ -249,11 +667,119 @@
       "key": "era.ifab-1892-keeper-charge"
     },
     "confidence": "disputed",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en",
       "https://spartacus-educational.com/Fgoalkeeper.htm"
     ],
     "notes": "IFAB 1892 or FA 1894: sources disagree; 1892 used (same as RulesProfile)."
+  },
+  {
+    "id": "ifab-1892-penalty-kicker-no-second-touch",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1892-06-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyKickerSecondTouch",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1892-penalty-kicker-no-second-touch"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/",
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+    ],
+    "notes": "Law 14: the kicker may not touch the ball again until another player has played it (proposal by the SFA). Wikipedia adds that time may be extended so a penalty can be taken. IFAB annual meeting in June (day per core/R-05 where known); effective 1 Sep is the season convention.",
+    "coded": true,
+    "activation": "Q"
+  },
+  {
+    "id": "ifab-1892-dangerous-play-defined",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1892-06-13",
+    "effective": "1892-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.dangerousPlay",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1892-dangerous-play-defined"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/"
+    ],
+    "notes": "Playing in a dangerous manner is defined (any play likely to cause injury is a foul) and deliberately turning an opponent's back is prohibited. IFAB annual meeting in June (day per core/R-05 where known); effective 1 Sep is the season convention.",
+    "coded": true,
+    "activation": "Q"
+  },
+  {
+    "id": "press-1893-sfa-professionalism-legalised",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1893-05-02",
+    "effective": "1893-05-02",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1893-sfa-professionalism-legalised",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/History_of_Scottish_football",
+      "https://en.wikipedia.org/wiki/Scotch_Professors",
+      "https://electricscotland.com/history/sport/football/chapter27.htm"
+    ],
+    "notes": "SCOT-PRO: promoted from docs/data/staging/era/events.json. The SFA legalised professionalism in May 1893 (560 men registered as professionals, History of Scottish football); the day (the SFA's May meeting) is a month-level placeholder. Ends the Scotch professors lever: the sfa-professional-ban rule of recruitment/rules.json runs until 1893-05."
+  },
+  {
+    "id": "league-1893-second-division-fifteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1893-05-31",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 15
+      }
+    ],
+    "message": {
+      "key": "era.league-1893-second-division-fifteen"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1893%E2%80%9394_Football_League",
+      "https://blog.woolwicharsenal.co.uk/?p=1158"
+    ],
+    "notes": "The Second Division grew from 12 to 15 clubs for 1893-94 (Liverpool, Middlesbrough Ironopolis, Newcastle United, Rotherham Town and Woolwich Arsenal elected; the 31 May 1893 day is Woolwich Arsenal's election, the others assumed the same meeting, month certain). Staged as league-1893-second-division-expanded-to-15 (news only) and PROMO-01's league-1893-second-division-fifteen; PACK-92b moves both effects to core. The 1892 size of 12 is the baseline league.secondDivisionClubs."
   },
   {
     "id": "ifab-1893-referee-decision-final",
@@ -273,6 +799,9 @@
       "key": "era.ifab-1893-referee-decision-final"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
@@ -300,10 +829,161 @@
       "key": "era.league-1893-retain-and-transfer"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://spartacus-educational.com/Ftransfer.htm"
     ]
+  },
+  {
+    "id": "ifab-1893-penalty-for-pushing",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1893-06-01",
+    "effective": "1893-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.penaltyForPushing",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1893-penalty-for-pushing"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
+    ],
+    "notes": "Pushing an opponent inside the penalty area is added to the offences punished by a penalty kick (proposal by the FA). Day of the 1893 meeting not found; 1 June follows core's convention.",
+    "coded": true,
+    "activation": "Q"
+  },
+  {
+    "id": "press-1894-trainer-at-dead-ball",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1894-09-01",
+    "effective": "1894-09-01",
+    "dateCertainty": "season",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 1
+      }
+    ],
+    "message": {
+      "key": "era.press-1894-trainer-at-dead-ball",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Manager_(association_football)"
+    ],
+    "notes": "VOICE-ERA (D30 placeholder): no source dates when clubs began passing word through the captain at stoppages; the secretary-manager and trainer on the touchline grew through the 1890s. Value 1 = orders through the captain at any dead ball (VoiceParams.benchOrders)."
+  },
+  {
+    "id": "league-1894-second-division-sixteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1894-05-01",
+    "effective": "1894-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 16
+      }
+    ],
+    "message": {
+      "key": "era.league-1894-second-division-sixteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1894%E2%80%9395_Football_League"
+    ],
+    "notes": "PACK-92b. The Second Division of 1894-95 has 16 members (Bury, Burton Wanderers and Leicester Fosse elected; see league-1894-agm-elections). Announced day is the month placeholder of that event. The 1892 size (12, baseline) and the 1893 size (15) are in core. PACK-98 moves it to core for the 1898-99 start.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
+  },
+  {
+    "id": "ifab-1895-referee-full-control",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1895-06-17",
+    "effective": "1895-09-01",
+    "effects": [
+      {
+        "param": "rules.refereeFullControl",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1895-referee-full-control",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "officiating-disputes",
+    "coded": true,
+    "sources": [
+      "https://en.wikisource.org/wiki/Laws_of_the_Game_(1895)",
+      "https://en.wikisource.org/wiki/Laws_of_the_Game_(1896)"
+    ],
+    "notes": "ERA-94: the referee's full control, no appeal needed. The IFAB meeting at Glasgow on 17 June 1895 struck 'without any appeal' from Law 12 and replaced 'an appeal for any supposed infringement' with 'a supposed infringement' in Law 14 (in force from 1895-96); 'on appeal' went from the penalty law in June 1896. The lane brief said 1894; the Law texts date it 1895. Engine: the referee whistles a clear infringement nobody appealed (LawsParams.refereeOwnCallShare) and needs no shout to be heard."
+  },
+  {
+    "id": "ifab-1897-eleven-players",
+    "kind": "authority",
+    "authority": "ifab",
+    "announced": "1897-06-01",
+    "effective": "1897-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1897-eleven-players"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "Writes down what was already practice: rules.minutes is 90 and maxSubstitutes 0 in the baseline."
+  },
+  {
+    "id": "press-1898-players-union",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1898-02-01",
+    "effective": "1898-02-01",
+    "dateCertainty": "month",
+    "effects": [],
+    "message": {
+      "key": "era.press-1898-players-union",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://spartacus-educational.com/Ftransfer.htm"
+    ],
+    "notes": "One secondary source (Spartacus); about 250 members."
   },
   {
     "id": "league-1898-automatic-promotion",
@@ -332,6 +1012,9 @@
       "key": "era.league-1898-automatic-promotion"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -354,9 +1037,88 @@
       "key": "era.ifab-1898-added-time"
     },
     "confidence": "verified",
+    "activation": "Q",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-5-the-referee-en/"
     ]
+  },
+  {
+    "id": "ifab-1898-intentional-handling-pushing",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1898-06-01",
+    "effective": "1898-09-01",
+    "dateCertainty": "month",
+    "effects": [
+      {
+        "param": "rules.handballIntentOnly",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1898-intentional-handling-pushing"
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://nachspielzeiten.de/law-12-fouls-and-misconduct-en/",
+      "https://nachspielzeiten.de/law-14-the-penalty-kick-en/"
+    ],
+    "notes": "Only intentional handball is punished (a penalty only inside the penalty area); pushing or any action likely to cause injury is always forbidden (proposals by the FA). PACK-98: coded as rules.handballIntentOnly (the ECS judges an outfielder's instinctive handball on weaker evidence from this date, LawsParams.instinctiveHandballEvidence, placeholder D30); pushing and dangerous play were already offences (rules.penaltyForPushing 1893, rules.dangerousPlay 1892). Core ifab-1898-added-time covers the added-time clause. PACK-98 moves it to core.",
+    "coded": true
+  },
+  {
+    "id": "league-1898-second-division-eighteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1898-06-01",
+    "effective": "1898-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 18
+      }
+    ],
+    "message": {
+      "key": "era.league-1898-second-division-eighteen"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1898%E2%80%9399_Football_League"
+    ],
+    "notes": "PACK-92b. Both divisions grew from sixteen to eighteen clubs at the 1898 annual meeting (see league-1898-eighteen-clubs-blackburn-newcastle-elected, announced 1 June, certainty year). PACK-98 moves it to core for the 1898-99 start.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
+  },
+  {
+    "id": "press-1900-combination-play",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1900-01-01",
+    "effective": "1900-01-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.press-1900-combination-play",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "T",
+    "earliest": "1888-01-01",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Combination_game"
+    ],
+    "notes": "DC-06w2 (D80, D30 placeholder): the end of the dribbling game's era, read by the match stats' pass line (MatchStatsTable.passWhyLine, PASS-WHY: seasons before this year get the dribbling line). Combination play had spread by 1900; no single sourced date. Changes no parameter; silent: never sent as news."
   },
   {
     "id": "press-1900-shin-pads-common",
@@ -372,7 +1134,7 @@
         "value": 0.9,
         "adoption": {
           "seasons": 15,
-          "from": 0.6
+          "from": 0.65
         }
       }
     ],
@@ -381,6 +1143,9 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1874-01-01",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Shin_guard",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
@@ -411,6 +1176,9 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system",
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
@@ -434,9 +1202,41 @@
       "key": "era.ifab-1901-keeper-handling-any"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "ifab-1902-penalty-area",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1902-06-01",
+    "effective": "1902-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.penaltyArea",
+        "op": "set",
+        "value": "BOX_1902"
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1902-penalty-area",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "T",
+    "earliest": "1891-01-01",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)",
+      "https://en.wikipedia.org/wiki/Penalty_area"
+    ],
+    "notes": "ERA-94: the goal area (6 yd) and penalty area (18 yd deep, 44 yd wide) as rectangles and the penalty spot 12 yd out replace the 12-yard lines and the 6-yard semicircles. Penalty_area on Wikipedia gives 1901 for the reduction; Laws of the Game and Penalty kick give 1902 (used). The keeper still handles anywhere in his own half until 1912 (ifab-1912-keeper-penalty-area)."
   },
   {
     "id": "ifab-1903-direct-free-kicks",
@@ -461,9 +1261,38 @@
       "key": "era.ifab-1903-direct-free-kicks"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "fifa-1904-founded",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1904-05-21",
+    "effective": "1904-05-21",
+    "dateCertainty": "day",
+    "effects": [
+      {
+        "param": "league.fifaMembers",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fifa-1904-founded",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/FIFA"
+    ],
+    "notes": "DC-04a: FIFA founded in Paris on 21 May 1904; from it international clearance and outside-FIFA bodies exist (TransferGates, OutlawLeagues). Unscoped: an international body, read for the buying club's country."
   },
   {
     "id": "fa-1904-knees-uncovered",
@@ -483,6 +1312,9 @@
       "key": "era.fa-1904-knees-uncovered"
     },
     "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1900-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ],
@@ -501,6 +1333,8 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ]
@@ -528,9 +1362,43 @@
       "key": "era.league-1905-twenty-clubs"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
+  },
+  {
+    "id": "league-1905-second-division-twenty",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1905-06-01",
+    "effective": "1905-09-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 20
+      }
+    ],
+    "message": {
+      "key": "era.league-1905-second-division-twenty"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1905%E2%80%9306_Football_League"
+    ],
+    "notes": "PACK-92b. The Second Division has 20 members from 1905-06 (the season page final table); the day of the enlargement is a month placeholder. Needed by the staged-season size check now that core has league.secondDivisionClubs. PACK-05 moves it to core for the 1905-06 start.",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true
   },
   {
     "id": "ifab-1907-offside-own-half",
@@ -550,6 +1418,9 @@
       "key": "era.ifab-1907-offside-own-half"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://en.wikipedia.org/wiki/Offside_(association_football)"
@@ -578,6 +1449,9 @@
       "key": "era.league-1908-transfer-fee-cap"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": true,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -609,6 +1483,9 @@
       "league-1908-transfer-fee-cap"
     ],
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": true,
     "sources": [
       "https://spartacus-educational.com/Ftransfer.htm"
     ],
@@ -627,6 +1504,8 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://doi.org/10.1007/s12283-025-00521-8"
     ],
@@ -650,6 +1529,9 @@
       "key": "era.ifab-1909-keeper-colour"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1900-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ]
@@ -677,6 +1559,9 @@
       "key": "era.league-1910-maximum-wage-five"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://en.wikipedia.org/wiki/Retain_and_transfer_system"
@@ -702,10 +1587,41 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
       "https://spartacus-educational.com/Fgoalkeeper.htm"
-    ]
+    ],
+    "notes": "ERA-25: the ECS engine reads rules.keeperHandling from the day's era data (ActionSystem.handsAllowed): anywhere in his own half until 31 August 1912, only inside his own penalty area from 1 September 1912."
+  },
+  {
+    "id": "ifab-1913-ten-yards",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1913-06-01",
+    "effective": "1913-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.restartDistanceYd",
+        "op": "set",
+        "value": 10
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1913-ten-yards",
+      "priority": "NORMAL"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "discipline",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Free_kick_(association_football)"
+    ],
+    "notes": "ERA-25: the distance opponents must retreat from a free kick rose from six yards (1873) to ten yards in 1913 (Free kick, History). The ECS engine reads it for free kicks and corners (RulesProfile.restartDistanceYd); the Laws extended ten yards to the corner kick in 1914 (not split here)."
   },
   {
     "id": "league-1915-war-suspension",
@@ -731,9 +1647,40 @@
       "priority": "HIGH"
     },
     "confidence": "verified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
+  },
+  {
+    "id": "league-1919-second-division-twentytwo",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1919-06-01",
+    "effective": "1919-08-01",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.secondDivisionClubs",
+        "op": "set",
+        "value": 22
+      }
+    ],
+    "message": {
+      "key": "era.league-1919-second-division-twentytwo"
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919%E2%80%9320_Football_League"
+    ],
+    "coded": true,
+    "notes": "PACK-92b. Both divisions grew to 22 clubs for 1919-20 (the season page final table); the day is a month placeholder. Needed by the staged-season size check."
   },
   {
     "id": "league-1919-resumption",
@@ -766,6 +1713,8 @@
       "league-1915-war-suspension"
     ],
     "confidence": "verified",
+    "activation": "E",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League"
     ]
@@ -775,8 +1724,8 @@
     "kind": "rule",
     "authority": "ifab",
     "announced": "1920-06-01",
-    "effective": "1920-09-01",
-    "dateCertainty": "year",
+    "effective": "1920-08-28",
+    "dateCertainty": "day",
     "effects": [
       {
         "param": "rules.offsideFromThrowIn",
@@ -788,17 +1737,22 @@
       "key": "era.ifab-1920-no-offside-throw-in"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ]
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Manchester_City_F.C._season"
+    ],
+    "notes": "FIX-DIV3: in force from the first League Saturday of 1920-21, 28 August 1920 (the club season pages date the first League matches that day, e.g. Liverpool v Manchester City); it was 1 September, so the opening day ran the old law."
   },
   {
     "id": "league-1920-third-division",
     "kind": "authority",
     "authority": "football-league",
     "announced": "1920-06-01",
-    "effective": "1920-09-01",
-    "dateCertainty": "year",
+    "effective": "1920-08-28",
+    "dateCertainty": "day",
     "scope": {
       "competitions": [
         "football-league"
@@ -809,15 +1763,26 @@
         "param": "league.divisions",
         "op": "set",
         "value": 3
+      },
+      {
+        "param": "league.secondDivisionReElection",
+        "op": "set",
+        "value": 0
       }
     ],
     "message": {
       "key": "era.league-1920-third-division"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "league-size",
+    "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/English_Football_League"
-    ]
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1920%E2%80%9321_Football_League",
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League"
+    ],
+    "notes": "FIX-DIV3: from the first League Saturday of 1920-21 (28 August 1920). From then the Second Division's bottom clubs no longer seek re-election (secondDivisionReElection 0): its bottom club went down to the Third Division after 1920-21 (Stockport County) and its bottom two to the Third Division North or South from 1921-22, while each Third section's champion went up and its bottom two sought re-election (the season pages' tables); the moves are coded in ThirdDivision (one down per section's champion up)."
   },
   {
     "id": "league-1920-maximum-wage-nine",
@@ -842,9 +1807,39 @@
       "key": "era.league-1920-maximum-wage-nine"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
     ]
+  },
+  {
+    "id": "league-1921-third-division-north-formed",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1921-08-01",
+    "effective": "1921-08-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1921-third-division-north-formed",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1921%E2%80%9322_Football_League",
+      "https://en.wikipedia.org/wiki/Football_League_Third_Division"
+    ],
+    "notes": "For 1921-22 the Third Division became Third Division South and a Third Division North was formed from northern clubs, taking the League from 66 to 86 clubs. Twenty newcomers joined: 18 to the North and 2 to the South (Charlton Athletic and Aberdare Athletic, both from the Southern League). The 18 northern newcomers, with the leagues the page names: Stalybridge Celtic, Nelson, Crewe Alexandra, Southport, Tranmere Rovers and Rochdale (Central League); Ashington, Durham City, Darlington and Hartlepools United (North Eastern League); Accrington Stanley, Barrow and Wigan Borough (Lancashire Combination); Walsall and Wrexham (Birmingham & District League); Chesterfield, Lincoln City and Halifax Town (Midland League). Stockport County (relegated from the Second Division) and Grimsby Town (from the 1920-21 South) completed the 20 of the North table. The page gives no vote counts or meeting date: season certainty. The 1921-22 North played 38 matches each (the South 42). PACK-25 (D68): moved from staging into core (news only; the Third Division's own record, level 3, is core football-league-third-north)."
   },
   {
     "id": "league-1922-maximum-wage-eight",
@@ -869,6 +1864,9 @@
       "key": "era.league-1922-maximum-wage-eight"
     },
     "confidence": "unverified",
+    "activation": "V",
+    "pressure": "solvency",
+    "coded": true,
     "sources": [
       "https://the1888letter.com/a-short-history-of-wages-in-english-football/",
       "https://markmetcalfwfb.blogspot.com/2023/03/1947-when-football-stars-then-being.html"
@@ -880,8 +1878,8 @@
     "kind": "rule",
     "authority": "ifab",
     "announced": "1924-06-01",
-    "effective": "1924-09-01",
-    "dateCertainty": "year",
+    "effective": "1924-08-30",
+    "dateCertainty": "day",
     "effects": [
       {
         "param": "rules.goalFromCorner",
@@ -893,9 +1891,14 @@
       "key": "era.ifab-1924-goal-from-corner"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
-      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
-    ]
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
+      "https://en.wikipedia.org/wiki/1924%E2%80%9325_Manchester_City_F.C._season"
+    ],
+    "notes": "FIX-DIV3: in force from the first League Saturday of 1924-25, 30 August 1924 (the club season pages date the first League matches that day, e.g. Bury v Manchester City); it was 1 September, so the opening day ran the old law."
   },
   {
     "id": "press-1925-dassler-studs",
@@ -910,6 +1913,9 @@
       "newsOnly": true
     },
     "confidence": "unverified",
+    "activation": "T",
+    "earliest": "1925-01-01",
+    "coded": false,
     "sources": [
       "https://satra.com/bulletin/article.php?id=2311"
     ]
@@ -919,8 +1925,8 @@
     "kind": "rule",
     "authority": "ifab",
     "announced": "1925-06-01",
-    "effective": "1925-09-01",
-    "dateCertainty": "month",
+    "effective": "1925-08-29",
+    "dateCertainty": "day",
     "effects": [
       {
         "param": "rules.offsideOpponents",
@@ -934,10 +1940,72 @@
       "mandatory": true
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "scoring",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)",
-      "https://en.wikipedia.org/wiki/Offside_(association_football)"
-    ]
+      "https://en.wikipedia.org/wiki/Offside_(association_football)",
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Football_League"
+    ],
+    "notes": "PACK-25: in force from the first League Saturday of 1925-26, 29 August 1925 (the 1925-26 calendar: club season pages show the first matches that day); it was 1 September, so a 1925-26 career played its opening day under the old law."
+  },
+  {
+    "id": "league-1931-afa-professional",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1931-01-01",
+    "effective": "1931-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.professionalLeague",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1931-afa-professional",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "DC-04a: the AFA's professional league (Liga Argentina de Football, 1931) starts; Argentine clubs follow the League contract band from the season (FIX-ARG-LONG, placeholder day 1 January)."
+  },
+  {
+    "id": "afa-1931-professional-league",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1931-05-19",
+    "effective": "1931-05-31",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1931-professional-league",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Liga_Argentina_de_Football"
+    ],
+    "notes": "ER65-04 (D73, ERA_RULES_1946_1966 5): the Liga Argentina de Football, founded 19 May 1931 by the clubs that broke with the amateur association, plays the first professional championship from 31 May 1931 (eighteen clubs, double round robin); the two bodies unite as the AFA on 3 November 1934. TRF-13 (D73): the news of the day the transfer market row market-argentina-1931 (transfers/markets.json) switches amateur.status off and brings in the pase for the top division (engine/era/Amateurism reads the row); the merger is afa-1934-merger. The staging rows press-1931-0519-liga-argentina-de-football-founded / press-1931-0531-liga-argentina-first-professional-matchday tell the same story: drop them when staging is promoted."
   },
   {
     "id": "press-1931-laceless-ball",
@@ -952,6 +2020,9 @@
       "newsOnly": true
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1931-01-01",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Ball_(association_football)"
     ],
@@ -975,9 +2046,63 @@
       "key": "era.ifab-1931-keeper-four-steps"
     },
     "confidence": "verified",
+    "activation": "V",
+    "pressure": "time-wasting",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "press-1934-dugout-touchline-voice",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1934-06-01",
+    "effective": "1934-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.press-1934-dugout-touchline-voice",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Donald_Colman"
+    ],
+    "notes": "VOICE-ERA (D30 placeholder): Donald Colman's dugout at Pittodrie (summer 1934) marks the bench sitting at the touchline; the date of the first dugout is sourced, the step to 2 (the touchline voice, orders in play) is gameplay."
+  },
+  {
+    "id": "afa-1934-merger",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1934-11-03",
+    "effective": "1934-11-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1934-merger",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "TRF-13 (D73, TRANSFERS_ABROAD 6.1): the amateur association and the professional Liga Argentina de Football unite on 3 November 1934 as the Asociacion del Futbol Argentino (the era body aafl's nameHistory has the same day). The news of the day the transfer market row market-argentina-1934 makes every level professional under the pase, with a foreigners' quota (placeholder)."
   },
   {
     "id": "ifab-1937-ball-weight",
@@ -1002,6 +2127,9 @@
       "key": "era.ifab-1937-ball-weight"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1937-01-01",
+    "coded": true,
     "sources": [
       "https://nachspielzeiten.de/law-2-the-ball-en/",
       "https://doi.org/10.1007/s12283-025-00521-8"
@@ -1020,9 +2148,37 @@
       "priority": "LOW"
     },
     "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
     ]
+  },
+  {
+    "id": "ifab-1938-caution-time-wasting",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1938-06-01",
+    "effective": "1938-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.timeWastingCaution",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1938-caution-time-wasting",
+      "silent": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+    ],
+    "notes": "TAC66-08 (D84 Q-5): placeholder (D30): from the 1938 rewrite of the Laws the referee takes the name of a player who wastes time (a caution for ungentlemanly conduct, spoken: no cards before 1970); the date is the rewrite's, not researched for time-wasting. Read by the ECS engine (PhysicsParams.withEra, LawsSystem): a leading side that slows its dead balls may be cautioned, and a cautioned side wastes less. Unscoped (IFAB)."
   },
   {
     "id": "league-1939-numbered-shirts",
@@ -1047,9 +2203,2180 @@
       "key": "era.league-1939-numbered-shirts"
     },
     "confidence": "verified",
+    "activation": "T",
+    "earliest": "1928-01-01",
+    "coded": true,
     "sources": [
       "https://en.wikipedia.org/wiki/English_Football_League",
       "https://en.wikipedia.org/wiki/Kit_(association_football)"
     ]
+  },
+  {
+    "id": "league-1939-war-suspension",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1939-09-03",
+    "effective": "1939-09-03",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.suspended",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1939-war-suspension",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
+    ],
+    "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
+    "id": "league-1946-members-ballot",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england",
+        "scotland",
+        "wales",
+        "ireland",
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.membersBallot",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-members-ballot",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Re-election"
+    ],
+    "notes": "DC-04a: from the post-war seasons a member club's secretary has a ballot letter for the annual re-election meeting (ER66-07). Placeholder (D30): the five countries that had it in the game before DC-04a."
+  },
+  {
+    "id": "fee-1946-instalments",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1946-01-01",
+    "effective": "1946-01-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "league.feeInstalments",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fee-1946-instalments",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://github.com/Geomancer86/Futtoboru/blob/develop/docs/design/ECONOMY_1965.md"
+    ],
+    "notes": "placeholder (D30): game-design rule moved from code, not researched; authority unresearched (DC-AUTH-UNKNOWN: authority is `unknown`). DC-06r2: from 1946 a large cross-border fee is paid in two halves (CrossBorderFees); the year is a placeholder (D30), moved here from code. Unscoped: read for the move, not a country."
+  },
+  {
+    "id": "afa-1946-title-playoff",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1946-04-21",
+    "effective": "1946-04-21",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.titleTie",
+        "op": "set",
+        "value": "PLAYOFF"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1946-title-playoff"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1946_(Argentina)"
+    ],
+    "notes": "ER65-04 placeholder (D30): an Argentine tie on points for the title (and, in 1959, for the last relegation place) is settled by a deciding match or a desempate table, not by goal average: the 1968 Nacional's three-way tie went to a triangular at El Gasometro (19-29 December), the 1959 relegation tie to an ad hoc table. When the rule started is not sourced; it is anchored on the opening day of the first post-war season (21 April 1946) so 1888-1939 reads stay as they were."
+  },
+  {
+    "id": "sfl-1946-league-resumes",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1946-08-10",
+    "effective": "1946-08-10",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.sfl-1946-league-resumes",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1946%E2%80%9347_Scottish_Division_A"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): the Scottish League resumes for 1946-47 after the wartime regional leagues, as Divisions A and B (One and Two from 1956-57; COMPETITIONS_V2 owns the shape). News only: no core event suspends the Scottish League in 1939, so there is nothing to undo (staging press-1946-scottish-league-resumes-1946-47 is the same fact). Opening day (verify)."
+  },
+  {
+    "id": "league-1946-resumption",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1946-08-01",
+    "effective": "1946-08-31",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.suspended",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-resumption"
+    },
+    "requires": [
+      "league-1939-war-suspension"
+    ],
+    "confidence": "verified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/English_Football_League",
+      "https://en.wikipedia.org/wiki/1939%E2%80%9340_in_English_football"
+    ],
+    "notes": "W-08: the Second World War. The League season 1939-40 was abandoned after three matches when war was declared on 3 September 1939; regional wartime leagues replaced it until the League resumed for 1946-47 on 31 August 1946 (the Football League's own history). E class: it happens on its day in every world setting."
+  },
+  {
+    "id": "league-1946-maximum-wage-ten",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1946-06-01",
+    "effective": "1946-08-31",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 10
+      }
+    ],
+    "message": {
+      "key": "era.league-1946-maximum-wage-ten"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "figc-1946-title-playoff",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1946-09-22",
+    "effective": "1946-09-22",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.titleTie",
+        "op": "set",
+        "value": "PLAYOFF"
+      }
+    ],
+    "message": {
+      "key": "era.figc-1946-title-playoff"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1963%E2%80%9364_Serie_A"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): placeholder (D30): Italian leagues settle a tie for the title (and the relegation places) with a deciding match, the spareggio (Bologna v Inter, 7 June 1964); the rule's start and its extent to relegation (verify). Scoped by country until COMPETITIONS_V2 adds serie-a, serie-b and coppa-italia: a country-scoped event never reaches a competition read with no country (UEFA cups, the World Cup)."
+  },
+  {
+    "id": "league-1947-maximum-wage-twelve",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1947-06-01",
+    "effective": "1947-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1947-maximum-wage-twelve"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "afa-1948-players-strike",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1948-11-01",
+    "effective": "1948-11-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.afa-1948-players-strike",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Futbolistas_Argentinos_Agremiados"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.1-6.2) placeholder (D30, verify the days): the union Futbolistas Argentinos Agremiados strikes for a minimum wage, freedom of contract and recognition; the clubs finish the 1948 season with juniors. The press line of engine/recruitment/OutlawLeagues: while the strike runs (STRIKE_FROM 1948-11-01 to STRIKE_TO 1949-06-01, placeholders) a man of an Argentine club weighs an approach from abroad as more welcome (ForeignAnswer)."
+  },
+  {
+    "id": "dimayor-1949-el-dorado",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1949-01-01",
+    "effective": "1949-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.dimayor-1949-el-dorado",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 2.2 and 6.2) placeholder (D30, verify the day): the DiMayor league plays outside FIFA (El Dorado); the day follows the market row market-colombia-1949 (outsideFifa, transfers/markets.json). OutlawLeagues: a Colombian club signs a man from a FIFA body with no fee (no clearance), and the man is barred by FIFA as an outlaw (a person bar read by TransferGates' clearance gate); AI clubs alike (D31)."
+  },
+  {
+    "id": "afa-1950-floodlit-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1950-01-01",
+    "effective": "1950-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.afa-1950-floodlit-matches"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "FU-FLOODLIT placeholder (D30): Argentine clubs play under lights well before 1965 (no source gives the first AFA night match; the year is a stand-in until research finds it), so a ground whose data says its lights are up (grounds.json floodlights) is lit for the viewer and evening matches there."
+  },
+  {
+    "id": "league-1950-ninety-two-clubs",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1950-08-19",
+    "effective": "1950-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1950-ninety-two-clubs"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1950%E2%80%9351_Football_League"
+    ],
+    "notes": "ER65-03 (D73, ERA_RULES_1946_1966 3): the Third Divisions North and South grow to 24 clubs each, 92 in the League. News only: COMPETITIONS_V2 owns the divisions' shape (no era parameter sizes the Third Divisions). The opening day is the season's first Saturday (verify)."
+  },
+  {
+    "id": "league-1951-maximum-wage-fourteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1951-06-01",
+    "effective": "1951-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 14
+      }
+    ],
+    "message": {
+      "key": "era.league-1951-maximum-wage-fourteen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "fa-1951-white-ball",
+    "kind": "ball",
+    "authority": "fa",
+    "announced": "1951-09-01",
+    "effective": "1951-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "ball.white",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fa-1951-white-ball",
+      "priority": "LOW"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the white ball allowed in English football from 1951 (gap analysis; the cited page does not give the year, verify). Words only: reports and the match view's ball colour."
+  },
+  {
+    "id": "fifa-1951-pact-of-lima",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1951-10-01",
+    "effective": "1951-10-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fifa-1951-pact-of-lima",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.2) placeholder (D30, verify the day): the Pact of Lima lets the Colombian clubs keep their foreign men until an amnesty returns them by the end of 1954 (fifa-1954-lima-amnesty). News only."
+  },
+  {
+    "id": "league-1953-maximum-wage-fifteen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1953-06-01",
+    "effective": "1953-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 15
+      }
+    ],
+    "message": {
+      "key": "era.league-1953-maximum-wage-fifteen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "fifa-1954-lima-amnesty",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1954-10-15",
+    "effective": "1954-10-15",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "colombia",
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.fifa-1954-lima-amnesty",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Dorado_(Colombian_football)"
+    ],
+    "notes": "TRF-14 (D73, TRANSFERS_ABROAD 6.2) placeholder (D30, verify the day): the Pact of Lima amnesty; OutlawLeagues.AMNESTY lifts every outlaw bar on this day (Bars.standing treats them as lifted from it). Colombia's market row returns inside FIFA on 1955-01-01 (market-colombia-1955)."
+  },
+  {
+    "id": "press-1955-valve-ball",
+    "kind": "ball",
+    "authority": "press",
+    "announced": "1955-08-20",
+    "effective": "1955-08-20",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "ball.laced",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.press-1955-valve-ball",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ball_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): the laceless valve ball (patented in Argentina in 1931, news era.press-1931-laceless-ball) is in general use in English football by the mid-1950s; the year is a stand-in until research dates it. ball.laced false drops the lace strike in the ECS physics (PhysicsParams)."
+  },
+  {
+    "id": "fa-1955-floodlit-cup-ties",
+    "kind": "authority",
+    "authority": "fa",
+    "announced": "1955-09-14",
+    "effective": "1955-09-14",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.fa-1955-floodlit-cup-ties"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "ER65-03 placeholder (D30): FA Cup ties may be played under lights from 1955-56; the first is usually given as Kidderminster Harriers v Brierley Hill Alliance, a preliminary-round replay of 14 September 1955 (not in the cited page, verify)."
+  },
+  {
+    "id": "sfl-1956-floodlit-matches",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1956-01-01",
+    "effective": "1956-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1956-floodlit-matches",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight"
+    ],
+    "notes": "FIX-ERA-FLOODLIT placeholder (D30): the English floodlit events are scoped to england (Argentina's 1950 row pre-set the flag in an unscoped read); Scotland kept the flag from 1956 when they were unscoped, so this row keeps it. The year is a stand-in until research dates the Scottish League's first night match."
+  },
+  {
+    "id": "league-1956-floodlit-matches",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1956-02-22",
+    "effective": "1956-02-22",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.floodlitMatches",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.league-1956-floodlit-matches"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Floodlight",
+      "https://en.wikipedia.org/wiki/Fratton_Park"
+    ],
+    "notes": "ER65-03 (D73): the Football League, which had refused to sanction floodlit play since the 1930s, sees its first match under lights at Fratton Park, Portsmouth v Newcastle United, 22 February 1956 (Floodlight page). The day the League's permission was given is not sourced; the first match is used."
+  },
+  {
+    "id": "afa-1957-relegation-averages",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1957-05-05",
+    "effective": "1957-05-05",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "AVERAGES"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.afa-1957-relegation-averages"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1957_(Argentina)"
+    ],
+    "notes": "ER65-04: the 1957 Primera introduces the tabla de promedios for relegation: the points of the previous and the current championship, divided by the seasons played (es Wikipedia 1957: 'la implementacion de la tabla de promedios para establecer el descenso'; Ferro Carril Oeste last on 22.0, relegated). Effective on the opening day, 5 May 1957. Country scope: the Primera B takes the word too until COMPETITIONS_V2 gives the Argentine divisions core ids a scope can name (the 1893 id lives in a season pack). The league code reading AVERAGES is COMPETITIONS_V2's."
+  },
+  {
+    "id": "league-1957-maximum-wage-seventeen",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1957-06-01",
+    "effective": "1957-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 17
+      }
+    ],
+    "message": {
+      "key": "era.league-1957-maximum-wage-seventeen"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "afa-1958-relegation-averages-three-seasons",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1958-03-23",
+    "effective": "1958-03-23",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.afa-1958-relegation-averages-three-seasons"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1958_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1959_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1962_(Argentina)"
+    ],
+    "notes": "ER65-04: from 1958 the relegation average spans three seasons (1958 table: 1956-58, Tigre last on 19.00; 1959: 1957-59; 1962: 1960-62, the last average taken per season). From 1963 the average is points per match played rather than per season (es Wikipedia 1963), a detail for the COMPETITIONS_V2 reader, not a parameter. Opening day 23 March 1958."
+  },
+  {
+    "id": "league-1958-fourth-division",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-08-23",
+    "effective": "1958-08-23",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.divisions",
+        "op": "set",
+        "value": 4
+      }
+    ],
+    "message": {
+      "key": "era.league-1958-fourth-division"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League_Fourth_Division"
+    ],
+    "notes": "ER65-03 (D73): the regional Third Divisions North and South become the national Third and Fourth Divisions from 1958-59 (staging news). league.divisions 4 only says how many; COMPETITIONS_V2 owns the shape and the four up/four down between them. Opening day (verify)."
+  },
+  {
+    "id": "league-1958-maximum-wage-twenty",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1958-06-01",
+    "effective": "1958-09-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 20
+      }
+    ],
+    "message": {
+      "key": "era.league-1958-maximum-wage-twenty"
+    },
+    "confidence": "placeholder",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): a post-war maximum-wage step labelled placeholder until research verifies the figure and date (TRANSFERS_ABROAD section 13). The secondary source dates 12 pounds to 1947 and a 20 pound season / 17 pound summer figure to the June 1957 AGM; the commonly repeated series (10 in 1946, 12 in 1947, 14 in 1951, 15 in 1953, 17 in 1957, 20 in 1958) is used here. Only the season figure is modelled."
+  },
+  {
+    "id": "ifab-1958-substitutes-permitted",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1958-06-01",
+    "effective": "1958-09-01",
+    "dateCertainty": "year",
+    "effects": [],
+    "message": {
+      "key": "era.ifab-1958-substitutes-permitted",
+      "priority": "LOW"
+    },
+    "confidence": "verified",
+    "activation": "Q",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): the Board first adds substitution to the Laws in 1958 (Substitute page). News only: the Laws allow a substitute where a competition's own rules do; no competition in the game allows one until its own event (Football League 1965)."
+  },
+  {
+    "id": "afa-1959-injured-keeper-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1959-05-03",
+    "effective": "1959-05-03",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "GOALKEEPER_INJURY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1959-injured-keeper-substitute",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1959_Argentine_Primera_Divisi%C3%B3n",
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/"
+    ],
+    "notes": "ER65-04: from the 1959 season (opening day 3 May 1959) the AFA allows a substitute for the first time, only for an injured goalkeeper, and the referee checks the injury before he allows it (en Wikipedia 1959, citing Infocielo 15 May 2020). LaFerropedia: Ferro named a reserve keeper (Esteban Allende) on 3 May 1959; Infocielo/El Grafico date the first substitution to 24 May 1959, Floreal Rodriguez for Roque Marrapodi in Velez Sarsfield v San Lorenzo. Before 1959 a hurt keeper was replaced in goal by an outfield man."
+  },
+  {
+    "id": "league-1961-maximum-wage-abolished",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1961-01-18",
+    "effective": "1961-01-18",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.maxWagePerWeek",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.league-1961-maximum-wage-abolished",
+      "priority": "HIGH"
+    },
+    "confidence": "verified",
+    "activation": "V",
+    "pressure": "wages",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Jimmy_Hill",
+      "https://en.wikipedia.org/wiki/Professional_Footballers%27_Association",
+      "https://the1888letter.com/a-short-history-of-wages-in-english-football/"
+    ],
+    "notes": "TRF-01 (D73 Q1): the PFA campaign under its chairman Jimmy Hill, with a players' strike threatened, ends the Football League's 20 pound maximum wage in January 1961 (Jimmy Hill and PFA pages: January 1961, no day; 18 January is the commonly given day of the League's agreement, hence month certainty). The secondary source has the League's June 1961 AGM confirming the PFA's demands. 0 = no cap (WageCap reads it as uncapped); a season's cap is read on 1 September, so the first season without one is 1961-62."
+  },
+  {
+    "id": "rfef-1962-foreign-ban",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1962-07-01",
+    "effective": "1962-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.rfef-1962-foreign-ban"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): the RFEF registered no new foreign players from 1962 to 1973. The market row market-spain-1962 closes the same day."
+  },
+  {
+    "id": "afa-1963-relegation-suspended",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1963-11-24",
+    "effective": "1963-11-24",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "NONE"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.afa-1963-relegation-suspended"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1963_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1964_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)"
+    ],
+    "notes": "ER65-04: relegation is suspended four seasons running while the averages system stays formally in force: the 1963 drop of Estudiantes (LP), last on the 1961-63 average, is cancelled before the 1964 season; 1964 'no hubo descensos'; 1965 suspended 'por tercer ano consecutivo, a pesar de estar en vigencia el sistema de promedios'; 1966 suspended again after the penultimate round. Modelled as one NONE spell from the last day of the 1963 championship (24 November; the cancellation's own day is not given, hence unverified) to the 1967 Reclasificatorio."
+  },
+  {
+    "id": "league-1965-transfer-deadline",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.transferDeadline",
+        "op": "set",
+        "value": "03-17"
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-transfer-deadline"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Transfer_window"
+    ],
+    "notes": "ER65-03 placeholder (D30): a man signed after the March deadline may not play in the League that season; the deadline is given as the third Thursday of March (17 March in 1966), held here as a fixed 03-17. The year the deadline was introduced is not sourced: it is set on the first day of 1965-66, the first season a modern career starts in. TRF-06 builds the rule."
+  },
+  {
+    "id": "league-1965-one-substitute-injury",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-one-substitute-injury",
+      "priority": "HIGH"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Keith_Peacock",
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "ER65-03 (D73): from 1965-66 a Football League side names one substitute, who may replace an injured man. The first came on on the opening day, 21 August 1965: Keith Peacock of Charlton Athletic for the injured goalkeeper Mick Rose at Bolton (Keith Peacock page). The injury-only wording is from the gap analysis (verify). Scoped to the League family (the Third Divisions and later the Fourth); the FA Cup, the European cups and the World Cup keep 0."
+  },
+  {
+    "id": "league-1965-cup-one-substitute-injury",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1965-08-21",
+    "effective": "1965-08-21",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.league-1965-cup-one-substitute-injury"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://en.wikipedia.org/wiki/1965%E2%80%9366_Football_League_Cup"
+    ],
+    "notes": "RUL-01 (Council FUT-05, D30 placeholder): the League Cup follows the League's one injury substitute from the League's own first day, 21 August 1965 (league-1965-one-substitute-injury); no source found that dates the Cup's own first substitute. Number 12 as the League."
+  },
+  {
+    "id": "figc-1965-injured-keeper",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1965-09-05",
+    "effective": "1965-09-05",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "GOALKEEPER_INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.figc-1965-injured-keeper"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://it.wikipedia.org/wiki/Sostituzione_(calcio)",
+      "https://it.wikipedia.org/wiki/Serie_A_1965-1966"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): from 1965-66 an Italian side may replace an injured goalkeeper (Sostituzione page: substitutions possible from 1965-66; an extra outfield man on the bench only from 1968-69). The keeper-only reason is from the gap analysis (verify); the number 12 is a stand-in (placeholder). Effective on the Serie A opening day, 5 September 1965 (Serie A 1965-66 page). Scoped by country until COMPETITIONS_V2 adds the Italian competition ids; the European Cup and the World Cup keep 0."
+  },
+  {
+    "id": "press-1965-1201-concacaf-champions-cup-1965-void",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-12-01",
+    "effective": "1965-12-01",
+    "dateCertainty": "month",
+    "scope": {
+      "countries": [
+        "mexico",
+        "guatemala",
+        "costa-rica",
+        "haiti"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-1201-concacaf-champions-cup-1965-void",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1965_CONCACAF_Champions%27_Cup"
+    ],
+    "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6) placeholder (D30, verify the day and the clubs): the CONCACAF Champions' Cup 1965 was not completed and was declared void; a news-only line (`kind: news` competition, nothing plays it). Scope = the region's countries in the core pack (placeholder list)."
+  },
+  {
+    "id": "figc-1966-foreign-ban",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-07-01",
+    "effective": "1966-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": false
+      }
+    ],
+    "message": {
+      "key": "era.figc-1966-foreign-ban"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified: the Wikipedia fetch did not confirm it): the FIGC registered no new foreign players from summer 1966, after the World Cup, to 1980. Men already registered stay; oriundi are local by registered nationality (Q-ER66-4). The market row market-italy-1966 closes the same day."
+  },
+  {
+    "id": "sfl-1966-one-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league",
+        "scottish-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-one-substitute",
+      "priority": "HIGH"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "ER65-05 (D73, ERA_RULES_1946_1966 4): Scottish football names one substitute from 1966-67: Archie Gemmill (St Mirren) came on for Jim Clunie on 13 August 1966 in a League Cup tie at Shawfield, 'the first tactical substitute in Scottish football history' (Archie Gemmill page). 1965-66 had none (Q3). The reason ANY follows 'tactical' (verify whether injury-only came first); the Scottish Cup taking it the same season and the number 12 are placeholders. The Scottish League Cup has no competition id yet: add it here when COMPETITIONS_V2 does."
+  },
+  {
+    "id": "sfl-1966-league-cup-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-league-cup-substitute"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "RUL-01 (Council FUT-05): the Scottish League Cup names one substitute from 13 August 1966, the day of the first one: Archie Gemmill for Jim Clunie in a League Cup tie at Shawfield (Archie Gemmill page). The date is sourced; the reason ANY and number 12 follow sfl-1966-one-substitute (placeholders)."
+  },
+  {
+    "id": "sfl-1966-second-division-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1966-08-13",
+    "effective": "1966-08-13",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league-second"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1966-second-division-substitute"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Archie_Gemmill"
+    ],
+    "notes": "RUL-01 (D30 placeholder): the Second Division takes the one substitute with the First Division and the League Cup from 1966-67 (sfl-1966-one-substitute); no source dates a Second Division one separately."
+  },
+  {
+    "id": "league-1966-loans",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1966-08-20",
+    "effective": "1966-08-20",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.loansPerSeason",
+        "op": "set",
+        "value": 2
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-loans"
+    },
+    "confidence": "placeholder",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Loan_(association_football)"
+    ],
+    "notes": "ER65-03 placeholder (D30): from 1966-67 a League club may take in up to two men a season on loan, no fee (gap analysis; TRANSFERS_ABROAD 5, verify). TRF-07 builds loans."
+  },
+  {
+    "id": "league-1966-cup-fairs-place",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1966-08-20",
+    "effective": "1966-08-20",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "football-league-cup",
+        "fairs-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1966-cup-fairs-place",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup"
+    ],
+    "notes": "ER66-03 (Q-ER66-1): the League Cup winner of 1966-67 gets a place in the next Fairs Cup. No era parameter: the reader is qualification.json (fairs-cup from 1967-68, a CUP_WINNER edge with `league` football-league). A winner outside Division 1 (QPR, Third Division, 1967) passes the place to the best other free Division 1 club and the entry letter says so. Wikipedia (EFL Cup): the Fairs place began in 1966-67; QPR did not play in Europe."
+  },
+  {
+    "id": "fa-1966-cup-substitute",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1966-09-01",
+    "effective": "1966-09-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 1
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "kit.substituteNumber",
+        "op": "set",
+        "value": 12
+      }
+    ],
+    "message": {
+      "key": "era.fa-1966-cup-substitute"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://en.wikipedia.org/wiki/1966%E2%80%9367_FA_Cup"
+    ],
+    "notes": "ER66-01 (D31): the FA Cup follows the League: one named substitute for an injured man in 1966-67, any reason from 1967-68 (fa-1967-cup-substitute-any-reason). Before this fix the record set ANY from 1966-09-01. The 1965-66 Cup had none."
+  },
+  {
+    "id": "press-1966-1225-african-champions-cup-1966-final",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-12-25",
+    "effective": "1966-12-25",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "ivory-coast",
+        "mali"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-1225-african-champions-cup-1966-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_African_Cup_of_Champions_Clubs"
+    ],
+    "notes": "CONT-15 (CONTINENTAL_CUPS 6.3, CONT-R6, verify): African Cup of Champions Clubs 1966 final: Real Bamako 3-1 Stade d'Abidjan (first leg, Bamako), Stade d'Abidjan 4-1 Real Bamako (second leg, Abidjan, 25 December 1966); Stade d'Abidjan win 5-4 on aggregate. A news-only line (`kind: news`, nothing plays it)."
+  },
+  {
+    "id": "afa-1967-reclasificatorio",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1967-03-03",
+    "effective": "1967-03-03",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.relegation",
+        "op": "set",
+        "value": "PLACES"
+      },
+      {
+        "param": "league.averageSeasons",
+        "op": "set",
+        "value": 0
+      }
+    ],
+    "message": {
+      "key": "era.afa-1967-reclasificatorio"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+    ],
+    "notes": "ER65-04: the 1967 Metropolitano (from 3 March 1967, two zones) abandons the tabla de promedios: the bottom six of the zones and the top four of the Primera B play a Reclasificatorio (ended 23 December), whose places decide who stays up (Union and Deportivo Espanol down, Tigre and Los Andes up). PLACES = the table places decide; the Reclasificatorio's shape and the Nacional are COMPETITIONS_V2's."
+  },
+  {
+    "id": "league-1966-cup-single-final",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1967-03-04",
+    "effective": "1967-03-04",
+    "dateCertainty": "day",
+    "scope": {
+      "competitions": [
+        "football-league-cup"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1966-cup-single-final",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/EFL_Cup",
+      "https://en.wikipedia.org/wiki/1967_Football_League_Cup_Final"
+    ],
+    "notes": "ER66-03: from the 1967 final (QPR v West Bromwich Albion, Wembley) the League Cup final is one match at Wembley, not two legs. No era parameter: the reader is the cup's `ties` rows in competitions.json (TieRules: `until` 1965-66 two legs, `from` 1966-67 one match). Wikipedia: since 1967 a single match at Wembley; the 4 March date is from the design page, not re-fetched."
+  },
+  {
+    "id": "scotland-1967-third-lanark",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-06-07",
+    "effective": "1967-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [],
+    "clubOps": [
+      {
+        "op": "club.dissolved",
+        "club": "third-lanark",
+        "rescue": {
+          "letter": "1967-04-03",
+          "cost": 40000
+        }
+      }
+    ],
+    "message": {
+      "key": "era.scotland-1967-third-lanark"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Third_Lanark_A.C.",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_Scottish_Division_Two"
+    ],
+    "notes": "ER66-08 (Q-ER66-3): winding-up order 7 June 1967 (Lord Fraser, Court of Session; a builder's petition of over 2,000 pounds, liabilities 40,000 pounds over liquid assets); the Scottish League announced on 26 June that the club's membership had ceased. Third Lanark finished 11th of 20 in Division Two 1966-67 (34 points), so the fold is between seasons, not mid-season (the ERA_RULES page's 'Division 1 mid-season' was wrong); no replacement: 1967-68 Division Two had 19 clubs. New op `clubOps[].op = club.dissolved` (ends a club on its effective day; any club id). PLACEHOLDER (D30): the rescue letter day (3 April 1967) and cost (40,000 pounds, the sourced liabilities over assets; never less than the books' debt plus 1,000) are game numbers, not history: Wikipedia names only a later purchase of the company name."
+  },
+  {
+    "id": "league-1967-cup-substitute-any-reason",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.league-1967-cup-substitute-any-reason"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+    ],
+    "notes": "RUL-01 (D30 placeholder): the League Cup's substitute may replace a man for any reason from the day the League's does (league-1966-substitute-any-reason)."
+  },
+  {
+    "id": "league-1966-substitute-any-reason",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.league-1966-substitute-any-reason"
+    },
+    "confidence": "unverified",
+    "activation": "V",
+    "pressure": "injuries",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://www.soccerhistory.co.uk/"
+    ],
+    "notes": "ER65-03 (D73): the League's one substitute may replace a man for any reason, not only injury. RP-18 (6 Dec): two sources put tactical substitutes in 1967-68 and none in 1966-67, so the rule takes effect on 1967-68's first Saturday (19 Aug 1967); 1966-67 keeps injury-only. The id keeps its 1966 (ids never change)."
+  },
+  {
+    "id": "fa-1967-cup-substitute-any-reason",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1967-08-19",
+    "effective": "1967-08-19",
+    "dateCertainty": "month",
+    "scope": {
+      "competitions": [
+        "fa-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.fa-1967-cup-substitute-any-reason"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Substitute_(association_football)",
+      "https://en.wikipedia.org/wiki/1967%E2%80%9368_FA_Cup"
+    ],
+    "notes": "ER66-01 (D31): the Cup's substitute may replace a man for any reason from 1967-68, the day the League's does (league-1966-substitute-any-reason)."
+  },
+  {
+    "id": "afa-1968-field-player-substitute",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1968-09-06",
+    "effective": "1968-09-06",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "INJURY"
+      },
+      {
+        "param": "rules.substituteBefore",
+        "op": "set",
+        "value": "INTERVAL"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1968-field-player-substitute"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=105",
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "notes": "ER65-04: for the 1968 Nacional (from 6 September 1968) the one substitute may replace a field player as well as the keeper. Verbatim, AFA Crónicas y Estadísticas 1968 PDF p.105 (Promocional 1968, 1st date, Chacarita Juniors v Central Córdoba): 'N.D.R.: Hasta entonces solamente se autorizaba el reemplazo de un jugador de campo durante el primer tiempo. Días después la AFA emitió una aclaratoria, indicando que estaba permitido realizar modificaciones en el entretiempo.' ERA-SUBWIN: rules.substituteBefore INTERVAL (no change in the second half) follows the clarification: first half and the interval; the first-half-only wording of the first days is not modelled. Also sourced: LaFerropedia 'la AFA admitio que el reemplazo permitido fuera tanto el arquero como un jugador de campo'; the Primera B took it in 1969 (Turco Weber of Ferro on 8 March 1969 at half-time). Reason kept INJURY (the 1959 check widened): whether a fit man could be changed is not sourced. The country scope reaches the Primera B a season early."
+  },
+  {
+    "id": "afa-1970-two-substitutes",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1970-03-20",
+    "effective": "1970-03-20",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "rules.maxSubstitutes",
+        "op": "set",
+        "value": 2
+      },
+      {
+        "param": "rules.substitutesNamed",
+        "op": "set",
+        "value": 2
+      },
+      {
+        "param": "rules.substituteReason",
+        "op": "set",
+        "value": "ANY"
+      },
+      {
+        "param": "rules.substituteBefore",
+        "op": "set",
+        "value": "ANY"
+      }
+    ],
+    "message": {
+      "key": "era.afa-1970-two-substitutes"
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)"
+    ],
+    "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match (ERA-SUBWIN: the 1968 interval window is lifted again), a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
+  },
+  {
+    "id": "league-1970-reelection-cambridge",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1970-06-01",
+    "effective": "1970-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1970-reelection-cambridge",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bradford_Park_Avenue_A.F.C.",
+      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+    ],
+    "notes": "ER66-03: Bradford Park Avenue fail re-election to the Football League in 1970 and Cambridge United take their place (Wikipedia, Bradford Park Avenue). Year sourced, the vote day is not (June, the League's annual meeting): the 1st is a placeholder day. The vote itself is ER66-07."
+  },
+  {
+    "id": "uefa-1970-penalty-shootout",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1970-06-27",
+    "effective": "1970-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "competitions": [
+        "european-cup",
+        "cup-winners-cup"
+      ]
+    },
+    "effects": [
+      {
+        "param": "tie.decider",
+        "op": "set",
+        "value": "SHOOTOUT"
+      }
+    ],
+    "message": {
+      "key": "era.uefa-1970-penalty-shootout"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_shoot-out_(association_football)"
+    ],
+    "notes": "ER66-09: IFAB adopted kicks from the penalty mark at its meeting of 27 June 1970; the European Cup and the Cup Winners' Cup used them from 1970-71 (first: Honved beat Aberdeen 5-4 on 30 September 1970, Cup Winners' Cup first round). The coin toss after a level play-off becomes a shoot-out. The first English shoot-out was the Watney Cup semi-final, Hull City v Manchester United, 5 August 1970 (no Watney Cup in the data yet). The FA Cup and League Cup kept replays: no event. The Fairs Cup is not named by the source: left out until verified."
+  },
+  {
+    "id": "ifab-1970-cards-in-laws",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1970-07-01",
+    "effective": "1970-07-01",
+    "dateCertainty": "day",
+    "effects": [
+      {
+        "param": "rules.cardsInLaws",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1970-cards-in-laws",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Penalty_card"
+    ],
+    "notes": "DC-04a: yellow and red cards enter the Laws (IFAB, 1970); before it the laws page says there were none. Unscoped (IFAB)."
+  },
+  {
+    "id": "decimal-day-1971",
+    "kind": "rule",
+    "authority": "fa",
+    "announced": "1971-02-15",
+    "effective": "1971-02-15",
+    "dateCertainty": "day",
+    "effects": [
+      {
+        "param": "league.decimalPounds",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.decimal-day-1971",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Decimal_Day"
+    ],
+    "notes": "DC-04a: the pound's Decimal Day (15 February 1971): the pound shows decimal when no currency data is loaded (Money). Currency row, unscoped; currencies.json holds the real switch."
+  },
+  {
+    "id": "league-1972-reelection-hereford",
+    "kind": "authority",
+    "authority": "football-league",
+    "announced": "1972-06-01",
+    "effective": "1972-06-01",
+    "dateCertainty": "year",
+    "scope": {
+      "competitions": [
+        "football-league"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.league-1972-reelection-hereford",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "activation": "E",
+    "coded": false,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hereford_United_F.C.",
+      "https://en.wikipedia.org/wiki/Re-election_(Football_League)"
+    ],
+    "notes": "ER66-03: Hereford United are elected to the Football League in 1972 in place of Barrow (Wikipedia, Hereford United). Year sourced, the vote day is not: the 1st of June is a placeholder day. The vote itself is ER66-07."
+  },
+  {
+    "id": "rfef-1973-reopen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1973-07-01",
+    "effective": "1973-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "spain"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.rfef-1973-reopen"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): Spain reopens in 1973-74 (market-spain-1973)."
+  },
+  {
+    "id": "sfl-1971-goal-difference",
+    "kind": "rule",
+    "authority": "press",
+    "announced": "1976-08-14",
+    "effective": "1976-08-14",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "scotland"
+      ],
+      "competitions": [
+        "scottish-league",
+        "scottish-league-second"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.tieBreak",
+        "op": "set",
+        "value": "GOAL_DIFFERENCE"
+      }
+    ],
+    "message": {
+      "key": "era.sfl-1971-goal-difference"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://londonhearts.com/scores/ltab/1972.html",
+      "https://en.wikipedia.org/wiki/1970%E2%80%9371_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1971%E2%80%9372_Scottish_Division_One",
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Scottish_Premier_Division",
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Scottish_First_Division"
+    ],
+    "notes": "RUL-02: goal average through 1975-76 (1973-74 D2 Berwick/Raith; 1975-76 First Division Falkirk/Airdrie, Wikipedia + RSSSF agree); 1976-77 is the first goal-difference season (Wikipedia 1976-77 Premier Division and First Division: 'Rules for classification: points; goal difference; goals scored'); the id keeps its 1971 spelling"
+  },
+  {
+    "id": "fl-1976-goal-difference",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1976-08-14",
+    "effective": "1976-08-14",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "england"
+      ],
+      "competitions": [
+        "football-league",
+        "football-league-second",
+        "football-league-third",
+        "football-league-fourth"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.tieBreak",
+        "op": "set",
+        "value": "GOAL_DIFFERENCE"
+      }
+    ],
+    "message": {
+      "key": "era.fl-1976-goal-difference"
+    },
+    "confidence": "verified",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975%E2%80%9376_Football_League_First_Division",
+      "https://en.wikipedia.org/wiki/1976%E2%80%9377_Football_League_First_Division"
+    ],
+    "notes": "RUL-02: 1975-76 First Division 'Rules for classification: points; goal average; goals scored' (GAv column); 1976-77 'points; goal difference; goals scored' (GD column). Season-certain date: start of the 1976-77 season."
+  },
+  {
+    "id": "figc-1980-reopen",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1980-07-01",
+    "effective": "1980-07-01",
+    "dateCertainty": "season",
+    "scope": {
+      "countries": [
+        "italy"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.foreignSigningsAllowed",
+        "op": "set",
+        "value": true
+      }
+    ],
+    "message": {
+      "key": "era.figc-1980-reopen"
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Foreign_players_in_association_football"
+    ],
+    "notes": "ER66-05 placeholder (D30, unverified): Italy reopens in 1980-81 with one foreigner a club (market-italy-1980 QUOTA 1)."
+  },
+  {
+    "id": "league-1981-modern-points",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1981-01-01",
+    "effective": "1981-01-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "wales",
+        "ireland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-1981-modern-points",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "DC-04a / FIX-ARG-BODIES-PTS: Wales and Ireland keep the 1981 day as a placeholder (D30) until their dates are sourced; England, Scotland and Argentina have their own rows (league-england-points-3, league-scotland-points-3, league-argentina-points-3)."
+  },
+  {
+    "id": "league-england-points-3",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1981-07-01",
+    "effective": "1981-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "england"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-england-points-3",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31, D80): three points for a win from 1981-82 in England (sourced season; the day is the placeholder start of the summer). A league whose country has pointsWin 3 takes the modern defaults 3-1-0 with goal difference (TableRules.modern). Replaces the one league-1981-modern-points row that gave every country 1981."
+  },
+  {
+    "id": "ifab-1993-technical-area",
+    "kind": "rule",
+    "authority": "ifab",
+    "announced": "1993-06-01",
+    "effective": "1993-09-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.benchOrders",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.ifab-1993-technical-area"
+    },
+    "confidence": "unverified",
+    "activation": "Q",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Technical_area"
+    ],
+    "notes": "VOICE-ERA: the technical area enters the notes to the Laws in 1993 (one secondary source); value 3 = full instructions and signals from the bench."
+  },
+  {
+    "id": "league-scotland-points-3",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1994-07-01",
+    "effective": "1994-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "scotland"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-scotland-points-3",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS: three points for a win from 1994-95 in Scotland (RES-GOVBODY-PTS: the list and the 1994-95 Premier Division page agree; the day is a placeholder before the season)."
+  },
+  {
+    "id": "league-argentina-points-3",
+    "kind": "rule",
+    "authority": "football-league",
+    "announced": "1994-07-01",
+    "effective": "1994-07-01",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [
+      {
+        "param": "league.pointsWin",
+        "op": "set",
+        "value": 3
+      }
+    ],
+    "message": {
+      "key": "era.league-argentina-points-3",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Three_points_for_a_win"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS: three points for a win from the 1994 Apertura in Argentina (RES-GOVBODY-PTS: the 1995-96 Primera Division page says 'The 1994 Apertura was the first season in which the league implemented a system awarding 3 points per match won'; the en list 'Three points for a win' prints 1995 and the 1994-95 page prints no rule: both kept, the league page used). The day is a placeholder (1 July before the season); before it the 2-1-0 historical rule holds."
   }
 ]

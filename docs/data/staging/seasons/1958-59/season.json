@@ -1,0 +1,39 @@
+{
+  "id": "1958-59",
+  "name": "1958-59 Season",
+  "description": "Staged pack for the 1958-59 season: the Mexico Liga Mayor (reference; start state stays 1888-89).",
+  "start": "1958-04-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesm/mex59.html"
+  ],
+  "countries": [
+    "mexico"
+  ],
+  "editions": [
+    {
+      "id": "campeonato-de-primera-fuerza-mexico-1958-59",
+      "competition": "campeonato-de-primera-fuerza-mexico",
+      "name": "1958-59 Liga Mayor",
+      "participants": [
+        "cd-guadalajara",
+        "club-leon",
+        "club-atletico-zacatepec",
+        "club-america-mexico-city",
+        "atlas-guadalajara",
+        "deportivo-toluca",
+        "deportivo-irapuato",
+        "cd-oro-guadalajara",
+        "zamora-fc-mexico",
+        "atletico-morelia",
+        "necaxa-mexico-city",
+        "atlante-mexico-city",
+        "celaya-fc",
+        "cuautla-mexico"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesm/mex59.html"
+      ],
+      "notes": "R-886: Liga Mayor 1958-59: 14 clubs, 26 rounds, 182 matches staged; table equals the rows (the page also prints a goal average column). Guadalajara champions (printed). Cuautla relegated; Tampico promoted (printed). The three Mexico City clubs played the rest of the season at the Estadio de la Ciudad de los Deportes (printed note)."
+    }
+  ]
+}

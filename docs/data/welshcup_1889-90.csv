@@ -1,0 +1,27 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,1889-10-19,colwyn-bay-fc,st-asaph-wanderers,15,0,,Colwyn Bay,https://www.rsssf.org/tablesw/wal1890.html;also reported 10-0
+R1,1889-10-19,gloddaeth-rovers,st-asaph,11,0,,Llandudno,https://www.rsssf.org/tablesw/wal1890.html;also reported 10-0
+R1,1889-10-19,rhyl,bangor,4,6,,Rhyl,https://www.rsssf.org/tablesw/wal1890.html
+R1,1889-10-19,newtown,builth,1,0,,Newtown,https://www.rsssf.org/tablesw/wal1890.html
+R1,1889-10-19,shrewsbury-town,aberdare-1889,15,0,,Shrewsbury,https://www.rsssf.org/tablesw/wal1890.html
+R1,1889-10-19,chirk,oswestry,1,0,,Chirk,https://www.rsssf.org/tablesw/wal1890.html
+R1,1889-10-19,rhos,overton,1,2,,Johnstown,https://www.rsssf.org/tablesw/wal1890.html
+R1,1889-10-19,rhostyllen-victoria,vale-of-llangollen,8,2,,Rhostyllen,https://www.rsssf.org/tablesw/wal1890.html;also reported 8-1
+R1,1889-10-19,druids,wynnstay,4,0,,Ruabon,https://www.rsssf.org/tablesw/wal1890.html
+R1,1889-10-19,hartford-davenham-united,northwich-victoria,2,1,,Davenham,https://www.rsssf.org/tablesw/wal1890.html;also reported 2-0
+R1,1889-10-19,winsford-united,westminster-rovers,4,3,,Winsford,"https://www.rsssf.org/tablesw/wal1890.html;annulled, upon which Over Wanderers withdrew"
+R1,1889-10-19,wrexham,nantwich-town,,,,Wrexham,https://www.rsssf.org/tablesw/wal1890.html;walkover Nantwich scratched
+R2,1889-11-16,portmadoc,colwyn-bay-fc,1,0,,Portmadoc,https://www.rsssf.org/tablesw/wal1890.html
+R2,1889-11-23,bangor,gloddaeth-rovers,4,0,,Bangor,https://www.rsssf.org/tablesw/wal1890.html
+R2,1889-11-09,rhostyllen-victoria,overton,3,0,,Rhostyllen,https://www.rsssf.org/tablesw/wal1890.html
+R2,1889-11-23,druids,chirk,1,3,,Ruabon,https://www.rsssf.org/tablesw/wal1890.html
+R2,1889-11-23,crewe-alexandra-hornets,hartford-davenham-united,5,1,,Crewe,https://www.rsssf.org/tablesw/wal1890.html;annulled: Crewe had not registered any players and were disqualified from the competition
+R2,1889-11-23,westminster-rovers,wrexham,1,1,,"Stansty Park, Wrexham",https://www.rsssf.org/tablesw/wal1890.html
+R2r,1889-12-07,wrexham,westminster-rovers,1,0,,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1890.html
+R3,1890-01-11,bangor,portmadoc,9,0,,Bangor,https://www.rsssf.org/tablesw/wal1890.html
+R3,1890-01-11,newtown,shrewsbury-town,4,0,,Newtown,https://www.rsssf.org/tablesw/wal1890.html
+R3,1889-12-26,rhostyllen-victoria,chirk,0,7,,Rhostyllen,https://www.rsssf.org/tablesw/wal1890.html;also reported 1-7
+R3,1890-01-11,wrexham,hartford-davenham-united,2,1,,Wrexham,https://www.rsssf.org/tablesw/wal1890.html
+SF,1890-02-22,wrexham,bangor,3,1,,Chester,https://www.rsssf.org/tablesw/wal1890.html
+SF,1890-03-08,chirk,newtown,3,2,,Oswestry,https://www.rsssf.org/tablesw/wal1890.html
+F,1890-04-19,wrexham,chirk,0,1,3500,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1890.html;crowd from List of Welsh Cup finals (RSSSF prints none); Chirk winners

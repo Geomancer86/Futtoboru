@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1951,1,sportivo-luqueno,20,,,,,,29,first in the table; no champion label printed; the played column is printed without a header,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,2,cerro-porteno,20,,,,,,25,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,3,nacional-asuncion,20,,,,,,24,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,4,libertad-asuncion,20,,,,,,23,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,5,guarani-asuncion,20,,,,,,22,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,6,olimpia-asuncion,20,,,,,,20,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,7,presidente-hayes-asuncion,20,,,,,,19,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,8,sol-de-america-asuncion,20,,,,,,17,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,9,river-plate-asuncion,20,,,,,,16,,SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,10,sportivo-san-lorenzo,20,,,,,,14,"page name ""Sp. San Lorenzo""",SRC:https://www.rsssf.org/tablesp/parahist.html
+1951,11,sport-colombia-fernando-de-la-mora,20,,,,,,11,"printed ""Relegated""; page name ""Sport Colombia""; id reused from the Fernando de la Mora club (promoted from the Segunda 1950 per its record; same country and league)",SRC:https://www.rsssf.org/tablesp/parahist.html

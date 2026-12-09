@@ -1,0 +1,164 @@
+[
+  {
+    "club": "newcastle-united",
+    "players": [
+      "ronnie-simpson-1930",
+      "bobby-cowell-1922",
+      "alf-mcmichael-1927",
+      "joe-harvey-1918",
+      "frank-brennan-1924",
+      "ted-robledo-1928",
+      "tommy-walker-1923",
+      "billy-foulkes-1926",
+      "jackie-milburn-1924",
+      "george-robledo-1926",
+      "bobby-mitchell-1924"
+    ],
+    "ground": "st-james-park-newcastle",
+    "notes": "R-154: the XI of the 1952 FA Cup final only (marked); winners 1-0; manager Stan Seymour; Joe Harvey captain. The page prints the heading \"Arsenal\" above Newcastle's XI and no heading above Arsenal's: assigned by the managers, captains and the scorer."
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "george-swindin-1914",
+      "walley-barnes-1920",
+      "lionel-smith-1920",
+      "alex-forbes-1925",
+      "ray-daniel-1928",
+      "joe-mercer-1914",
+      "freddie-cox-1920",
+      "jimmy-logie-1919",
+      "cliff-holton-1929",
+      "doug-lishman-1923",
+      "don-roper-1922"
+    ],
+    "ground": "highbury",
+    "notes": "R-154: the XI of the 1952 FA Cup final only (marked); runners-up; manager Tom Whittaker."
+  },
+  {
+    "club": "juventus",
+    "players": [
+      "john-hansen-1924",
+      "giampiero-boniperti-1928",
+      "ermes-muccinelli-1927"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (J. Hansen 30 (top scorer), Boniperti 19, Muccinelli 17 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "gunnar-nordahl-1921"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Nordahl 27 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "laszlo-kubala-1927",
+      "cesar-rodriguez-alvarez-1920"
+    ],
+    "notes": "R-157: men a fetched page places at this club as league scorers (Kubala 26, César Rodríguez 23 goals); NOT a squad list. Sources: https://en.wikipedia.org/wiki/1951%E2%80%9352_Serie_A, https://en.wikipedia.org/wiki/1951%E2%80%9352_La_Liga"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "john-johnston-1921",
+      "willie-kilmarnock-1922",
+      "archie-shaw-1922",
+      "charlie-cox-1926",
+      "andy-paton-1923",
+      "willie-redpath-1922",
+      "tommy-sloan-1925",
+      "wilson-humphries-1928",
+      "archie-kelly-1921",
+      "jimmy-watson-1924",
+      "johnny-aitkenhead-1923"
+    ],
+    "notes": "R-158: the XI of the 1952 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1952_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "dundee",
+    "players": [
+      "bobby-henderson-1917",
+      "gerry-follon-1919",
+      "jack-cowan-1927",
+      "tommy-gallacher-1922",
+      "doug-cowie-1926",
+      "alfie-boyd-1865",
+      "george-hill-1921",
+      "johnny-pattillo-1923",
+      "bobby-flavell-1921",
+      "billy-steel-1923",
+      "george-christie-1865"
+    ],
+    "notes": "R-158: the XI of the 1952 Scottish Cup final only (marked: not the whole squad). Source: https://en.wikipedia.org/wiki/1952_Scottish_Cup_final ; see the final event for scorers and the manager."
+  },
+  {
+    "club": "ogc-nice",
+    "players": [
+      "marcel-domingo-1924",
+      "mohamed-firoud-1921",
+      "guy-poitevin-1927",
+      "hector-cesar-gonzales-1865",
+      "antoine-bonifaci-1931",
+      "jean-belver-1921",
+      "victor-nurenberg-1930",
+      "luis-carniglia-1917",
+      "jean-courteaux-1926",
+      "georges-cesari-1928",
+      "abdelaziz-ben-tifour-1927"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1952 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "girondins-de-bordeaux",
+    "players": [
+      "christian-villenave-1927",
+      "guy-meynieu-1922",
+      "manuel-garriga-1926",
+      "jean-swiatek-1921",
+      "rene-gallice-1919",
+      "jan-de-kubber-1865",
+      "rene-persillon-1919",
+      "andre-doye-1924",
+      "henri-baillot-1924",
+      "edouard-kargu-1925",
+      "lambertus-de-harder-1920"
+    ],
+    "notes": "R-160: the XI of the Coupe de France final 1952 only (marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1951-1952 ; see the final event for scorers, referee and coaches."
+  },
+  {
+    "club": "vfb-stuttgart",
+    "players": [
+      "karl-bogelein-1927",
+      "rolf-krauss-1930",
+      "richard-steimle-1923",
+      "robert-schlienz-1924",
+      "erich-retter-1925",
+      "karl-barufka-1921",
+      "otto-baitinger-1926",
+      "leo-kronenbitter-1921",
+      "roland-wehrle-1927",
+      "peter-krieger-1929",
+      "rolf-blessing-1929"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1952-06-22 (VfB Stuttgart 3-2 1. FC Saarbrücken, winners); line-up as printed in page order; coach Georg Wurzer."
+  },
+  {
+    "club": "fv-saarbruecken",
+    "players": [
+      "erwin-strempel-1924",
+      "waldemar-philippi-1923",
+      "theodor-puff-1927",
+      "karl-berg-1921",
+      "nikolaus-biewer-1922",
+      "jakob-balzert-1918",
+      "werner-otto-1929",
+      "herbert-martin-1925",
+      "herbert-binkert-1923",
+      "peter-momber-1921",
+      "konrad-schreiner-1921"
+    ],
+    "notes": "R-159: the XI of the German championship final of 1952-06-22 (VfB Stuttgart 3-2 1. FC Saarbrücken, beaten finalists); line-up as printed in page order; coach Auguste Jordan."
+  }
+]

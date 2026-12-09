@@ -23,9 +23,13 @@ public final class SpriteIndex {
     public static final String PATH = "art/match/index.json";
     public static final int FORMAT = 1;
 
-    /** One sheet (a PNG with one layout). */
+    /**
+     * One sheet (a PNG with one layout). Kit sheets carry their shirt {@code colours} (0xRRGGBB, pattern order; empty
+     * for other kinds) and {@code change} when the sheet is a club's change kit ({@code "variant": "change"}, MD-02b).
+     * {@code cap} (SPR-01) is the cap colour (0xRRGGBB) the whole outfield side wears, -1 when it wears none.
+     */
     public record Sheet(String id, String file, String kind, String layout, int scale, double pixelsPerMetre,
-            String club, String season) {
+            String club, String season, List<Integer> colours, String pattern, boolean change, int cap) {
     }
 
     /** One animation of a layout: {@code dirs} 8 for directional animations, else 0. */
@@ -98,7 +102,9 @@ public final class SpriteIndex {
         for (JsonValue s = root.get("sheets").child; s != null; s = s.next) {
             sheets.add(new Sheet(s.getString("id"), s.getString("file"), s.getString("kind"), s.getString("layout"),
                     s.getInt("scale", 1), s.getDouble("pixelsPerMetre", 5), s.getString("club", null),
-                    s.getString("season", null)));
+                    s.getString("season", null), colours(s.get("colours")),
+                    s.getString("pattern", null), "change".equals(s.getString("variant", null)),
+                    s.getBoolean("caps", false) ? KitColours.parse(s.getString("cap", "#000000")) : -1));
         }
         Map<String, Layout> layouts = new LinkedHashMap<>();
         for (JsonValue l = root.get("layouts").child; l != null; l = l.next) {
@@ -119,6 +125,18 @@ public final class SpriteIndex {
                     Collections.unmodifiableMap(regions)));
         }
         return new SpriteIndex(root.getInt("pixelsPerMetre", 5), directions, sheets, layouts);
+    }
+
+    private static List<Integer> colours(JsonValue list) {
+        List<Integer> out = new ArrayList<>();
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            int rgb = KitColours.parse(c.asString());
+            if (rgb < 0) {
+                throw new IllegalArgumentException(PATH + ": colour " + c.asString());
+            }
+            out.add(rgb);
+        }
+        return Collections.unmodifiableList(out);
     }
 
     /** Region name of one frame: {@code <anim>/<dir>/<frame>} or {@code <anim>/<frame>}. */
@@ -149,8 +167,17 @@ public final class SpriteIndex {
 
     /** The kit sheet of a club in a season at a scale, or null. */
     public Sheet kit(String season, String club, int scale) {
+        return kit(season, club, scale, false);
+    }
+
+    /** The change kit sheet of a club in a season at a scale, or null (MD-02b). */
+    public Sheet changeKit(String season, String club, int scale) {
+        return kit(season, club, scale, true);
+    }
+
+    private Sheet kit(String season, String club, int scale, boolean change) {
         for (Sheet s : sheets) {
-            if ("kit".equals(s.kind()) && s.scale() == scale && club != null && club.equals(s.club())
+            if ("kit".equals(s.kind()) && s.change() == change && s.scale() == scale && club != null && club.equals(s.club())
                     && (season == null || season.equals(s.season()))) {
                 return s;
             }
@@ -169,25 +196,67 @@ public final class SpriteIndex {
     }
 
     /**
-     * The club whose kit is drawn for {@code club}: itself when the season has its kit, otherwise the first club of
-     * the season (index order) that is not {@code avoid} (the other side's resolved kit), so two missing kits never
-     * draw both teams alike. Null when the season has no kit at all.
+     * ERA-KIT: the season whose kit sheet {@code club} wears in a match of {@code season}: the season itself when the
+     * index has the club's kit for it, else the nearest earlier season that has it, else
+     * {@link IndexActorSprites#DEFAULT_SEASON} when the club has a kit there. Null when the club has no kit at all (it
+     * then wears the plain neutral kit, never another club's). A null season takes the latest kit the club has.
      */
-    public String resolveKit(String season, String club, String avoid) {
-        if (kit(season, club, 1) != null) {
-            return club;
+    public String kitSeason(String season, String club) {
+        if (club == null) {
+            return null;
         }
-        String first = null;
+        if (season != null && kit(season, club, 1) != null) {
+            return season;
+        }
+        int wanted = season == null ? Integer.MAX_VALUE : startYear(season);
+        String best = null;
+        int bestYear = Integer.MIN_VALUE;
         for (Sheet s : sheets) {
-            if ("kit".equals(s.kind()) && s.scale() == 1 && (season == null || season.equals(s.season()))) {
-                if (first == null) {
-                    first = s.club();
+            if ("kit".equals(s.kind()) && !s.change() && s.scale() == 1 && club.equals(s.club()) && s.season() != null) {
+                int year = startYear(s.season());
+                if (year != Integer.MIN_VALUE && year <= wanted && year > bestYear) {
+                    best = s.season();
+                    bestYear = year;
                 }
-                if (!s.club().equals(avoid)) {
-                    return s.club();
+            }
+        }
+        if (best != null) {
+            return best;
+        }
+        return kit(IndexActorSprites.DEFAULT_SEASON, club, 1) != null ? IndexActorSprites.DEFAULT_SEASON : null;
+    }
+
+    /** The first year of a "1888-89" season label, {@link Integer#MIN_VALUE} when it does not parse. */
+    static int startYear(String season) {
+        int dash = season == null ? -1 : season.indexOf('-');
+        try {
+            return Integer.parseInt(dash < 0 ? season : season.substring(0, dash));
+        } catch (NumberFormatException e) {
+            return Integer.MIN_VALUE;
+        }
+    }
+
+    /**
+     * ERA-KIT: the plain kit sheet (scale 1) the neutral kit is drawn from, its shirt recoloured at load: the
+     * {@link #NEUTRAL_TEMPLATE_CLUB}'s plain sheet (white shirt, dark knickers and stockings) when the index has one,
+     * else the first plain kit. Null when the index has no plain kit.
+     */
+    public Sheet neutralTemplate() {
+        Sheet first = null;
+        for (Sheet s : sheets) {
+            if ("kit".equals(s.kind()) && !s.change() && s.scale() == 1 && "plain".equals(s.pattern())
+                    && s.colours().size() == 1) {
+                if (NEUTRAL_TEMPLATE_CLUB.equals(s.club())) {
+                    return s;
+                }
+                if (first == null) {
+                    first = s;
                 }
             }
         }
         return first;
     }
+
+    /** The club whose plain sheet carries the neutral kit: a one-colour shirt with dark knickers (kits.json). */
+    public static final String NEUTRAL_TEMPLATE_CLUB = "preston-north-end";
 }

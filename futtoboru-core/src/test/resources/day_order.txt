@@ -1,0 +1,118 @@
+# ORD-01: the order of one day of FuttoboruGameEngine (startDay -> matches.compute -> finishDay), one step(...)
+# name per line. DayOrderTest records a real continueGame() on saves/v0.6.1_1888-89_autumn.json.gz and fails when
+# the order differs. Move a step here and in docs/CODE_GUIDE.md "The day loop" in the same commit.
+#
+# AI clubs: there is no separate AI day. Each step runs every club (the player's and the AI clubs) through the same
+# call; the ".ai" steps are the AI side of a choice the player makes on a screen (friendlies, words, motions, gate).
+# Steps that act only on some days (Mondays, the 8th, Wednesdays) still run every day and decide inside.
+# Not day steps: the committee ensure (CommitteeManager.ensureAll, new game and load only) and playToInterval
+# (the player's own match, before the day, from the Match Result screen).
+#
+# A line ending in "?" is a step that runs only when its condition holds:
+#   matches.compute   ECS engine, a day with matches (DayAdvance.needsCompute; the instant engine plays them in
+#                     matches.simulate)
+#   jobs.openings     when the JobManager exists
+#   money.monthReset  on the 1st of a month
+#   money.members     on the 1st of a month (ECO-15)
+#   ui.refresh        when a MainMenuManager exists (null in tests)
+
+# startDay (today)
+matches.settleInterval
+messages.deliver
+matches.simulate
+matches.compute?
+# finishDay: today's outcomes, then date + 1 and every daily system on the new date
+matches.apply
+reserves.play
+era.meetings
+era.hazards
+era.delegate
+era.committee
+era.council
+era.penaltyVote
+era.expansion
+era.minutes
+era.announce
+era.clubFolds
+era.levy
+era.offices
+injuries.recover
+injuries.influenza
+internationals.callups
+internationals.worldcup
+internationals.tournament
+internationals.play
+internationals.matchday
+internationals.clubLevers
+internationals.offers
+internationals.aims
+scripts
+authority.schedule
+continental.cups
+matches.postpone
+cups.scratch
+alliance.founding
+leagues.founding
+clubs.arrivals
+detail.pending
+committee
+preseason
+money.redenominate
+money.events
+jobs.openings?
+money.monthReset?
+money.members?
+loans
+contracts
+recruitment
+recruitment.sources
+recruitment.signings
+recruitment.trialmatch
+matchday.watch
+matchday.scout
+training
+clubs.renames
+trainer.hiring
+spirits
+words
+words.ai
+regen.hype
+regen.boys?
+motions.ai
+motions.tabled
+press.ai
+press.letters
+board.asks
+family
+ground-works
+ground-extension
+ground-lease
+turf
+gatemen
+discipline
+drink.habits
+constitution
+drink.rumours
+fa-commission
+unrest
+wage.rush
+supporters.petitions
+darkgate.lapse
+messages.deliver
+messages.paper
+messages.replyMarks
+inbox.delegation
+inbox.trust
+secretary.craft
+inbox.budget
+attributes.daily
+attributes.snapshots
+expenses.weekly
+friendlies.ai
+reserves.friendlies.ai
+tours
+gate.ai
+gate.committee
+clubs.matches
+ui.refresh?
+autosave

@@ -23,17 +23,18 @@ class MenuEntriesTests {
 
     @Test
     void managerMenu() {
-        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
+        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.MAIN_SQUAD, GameScreenId.TACTICS,
                 GameScreenId.SCHEDULE, GameScreenId.MATCH_HISTORY, GameScreenId.COMPETITIONS,
-                GameScreenId.HISTORY, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
-                GameScreenId.COMMITTEE, GameScreenId.CANDIDATES,
+                GameScreenId.HISTORY, GameScreenId.LAWS, GameScreenId.CLUB_INFO, GameScreenId.FINANCES,
+                GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.STAFF, GameScreenId.CANDIDATES,
+                GameScreenId.REGISTRATIONS,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
                 screens(MenuEntries.forProfession(true)));
     }
 
     @Test
     void jobSeekerMenuHasNoClubScreens() {
-        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.HISTORY,
+        assertEquals(List.of(GameScreenId.HOME, GameScreenId.INBOX, GameScreenId.HISTORY, GameScreenId.LAWS,
                 GameScreenId.CLUB_BROWSER, GameScreenId.JOB_BOARD, GameScreenId.MY_APPLICATIONS,
                 GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY),
                 screens(MenuEntries.forProfession(false)));
@@ -73,7 +74,13 @@ class MenuEntriesTests {
             assertTrue(entryScreens.contains(entry), "drill-down " + drillDown + " maps to a non-entry " + entry);
         });
         assertEquals(GameScreenId.COMPETITIONS, MenuEntries.entryScreenFor(GameScreenId.CUP_PLAYOFFS));
+        // QOL2-U4: the Calendar is merged into Fixtures; the old id highlights it
+        assertEquals(GameScreenId.SCHEDULE, MenuEntries.entryScreenFor(GameScreenId.CALENDAR));
         assertEquals(GameScreenId.INBOX, MenuEntries.entryScreenFor(GameScreenId.INBOX));
+        // UI-LINKS-A (LINK-03): the country page highlights the Personal details entry (its usual source)
+        assertEquals(GameScreenId.PERSON_DETAILS, MenuEntries.entryScreenFor(GameScreenId.COUNTRY));
+        // MC-05: the governing bodies (tree and one body's page) highlight the Authority entry
+        assertEquals(GameScreenId.AUTHORITY, MenuEntries.entryScreenFor(GameScreenId.AUTHORITIES));
     }
 
     @Test

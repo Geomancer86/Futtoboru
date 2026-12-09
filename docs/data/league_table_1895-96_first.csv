@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1895-96,1,aston-villa,30,20,5,5,78,45,45,champions,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,2,derby-county,30,17,7,6,68,35,41,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,3,everton,30,16,7,7,66,43,39,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,4,bolton-wanderers,30,16,5,9,49,37,37,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,5,sunderland,30,15,7,8,52,41,37,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,6,stoke,30,15,0,15,56,47,30,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,7,sheffield-wednesday,30,12,5,13,44,53,29,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,8,blackburn-rovers,30,12,5,13,40,50,29,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,9,preston-north-end,30,11,6,13,44,48,28,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,10,burnley,30,10,7,13,48,44,27,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,11,bury,30,12,3,15,50,54,27,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,12,sheffield-united,30,10,6,14,40,50,26,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,13,nottingham-forest,30,11,3,16,42,57,25,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,14,wolverhampton-wanderers,30,10,1,19,61,65,21,,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,15,small-heath,30,8,4,18,39,79,20,test matches: stayed in the Second Division,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League
+1895-96,16,west-bromwich-albion,30,6,7,17,30,59,19,test matches: elected to First Division,SRC:https://en.wikipedia.org/wiki/1895%E2%80%9396_Football_League

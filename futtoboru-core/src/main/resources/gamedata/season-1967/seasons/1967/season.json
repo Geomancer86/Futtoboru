@@ -1,0 +1,297 @@
+{
+  "id": "1967",
+  "name": "1967 (Argentina)",
+  "description": "The 1967 season in Argentina, January to December: a career may start here (PACK-AR93). Its league members, squads and money are the start state.",
+  "start": "1967-01-01T04:00:00",
+  "sources": [
+    "https://www.rsssf.org/tablesc/chile67.html"
+  ],
+  "countries": [
+    "argentina"
+  ],
+  "countryCalendars": [
+    {
+      "country": "argentina",
+      "inverted": true,
+      "league": {
+        "opens": {
+          "onOrAfter": "03-03",
+          "weekday": "friday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg67.html",
+          "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "closes": {
+          "onOrBefore": "12-17",
+          "weekday": "sunday",
+          "confidence": "unverified",
+          "source": "https://www.rsssf.org/tablesa/arg67.html",
+          "notes": "The Nacional's last day, 17 December 1967 (RSSSF arg67). Weekday is the calendar day of that date, not a printed rule."
+        },
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg67.html"
+        ],
+        "notes": "Metropolitano 3 Mar to 6 Aug 1967, Nacional 8 Sep to 17 Dec 1967 (RP-ARG67); matches mostly on Sundays. The split year's own days are in the competitions' format blocks."
+      },
+      "notes": "Calendar-year season: label 1967, every month in the start year (inverted). ARG67-08: the 1967 start pack's calendar; the cups block rides along from 1966.",
+      "rollover": "01-01",
+      "cups": [
+        {
+          "competition": "copa-argentina",
+          "opens": {
+            "onOrAfter": "01-02",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "ARG67-19: the entry day is not printed; a placeholder Monday at the year's turn, before the first draw."
+          },
+          "firstDraw": {
+            "onOrAfter": "01-20",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "ARG67-19: the draw day is not printed; a placeholder Monday before the first round (5 February 1969)."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "properFrom": "02-05",
+          "daysBetweenRounds": 14,
+          "maxEarlyRounds": 0,
+          "roundDays": [
+            "02-05",
+            "02-12",
+            "07-09",
+            "07-16",
+            "07-23"
+          ],
+          "legPairs": [
+            "02-05",
+            "02-10",
+            "02-12",
+            "02-19",
+            "07-09",
+            "07-13",
+            "07-16",
+            "07-20",
+            "07-23",
+            "07-27"
+          ],
+          "final": {
+            "onOrBefore": "07-27",
+            "weekday": "sunday",
+            "confidence": "unverified",
+            "source": "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+            "notes": "1969: the final's two legs on 23 and 27 July at El Gasometro (es Copa_Argentina_1969)."
+          },
+          "sources": [
+            "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+            "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+          ],
+          "notes": "ARG67-19 (es Copa_Argentina_1969): dieciseisavos 5-10 Feb, octavos 12-20 Feb, cuartos 9-13 Jul, semifinales 16-20 Jul, final 23 and 27 Jul 1969 (first-leg days and the days of the second legs are the first and last printed day of each window: placeholder, D30). The 1970 edition reuses these days: the real 1970 cup ran 4 March 1970 to March 1971 (es Copa_Argentina_1970), which a calendar-year season cannot hold (placeholder). The game's dates come from these rules, never from the real fixture list (D17)."
+        }
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "id": "argentine-primera-division-1967",
+      "competition": "argentine-primera-division",
+      "name": "1967 Argentine Primera Division (Asociacion del Futbol Argentino)",
+      "participants": [
+        "racing-club-avellaneda",
+        "estudiantes-la-plata",
+        "velez-sarsfield",
+        "boca-juniors",
+        "club-atletico-lanus",
+        "quilmes-cricket-club",
+        "club-atletico-huracan",
+        "colon-santa-fe",
+        "newells-old-boys",
+        "argentinos-juniors",
+        "club-atletico-atlanta",
+        "platense",
+        "club-atletico-independiente",
+        "rosario-central",
+        "san-lorenzo-de-almagro",
+        "ferro-carril-oeste",
+        "river-plate-buenos-aires",
+        "gimnasia-y-esgrima-la-plata",
+        "banfield-athletic-club",
+        "club-atletico-union-santa-fe",
+        "deportivo-espanol-buenos-aires",
+        "chacarita-juniors"
+      ],
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html",
+        "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+      ],
+      "notes": "ARG67-08 (RB3-ARG67R): the 22 clubs of the 1967 Metropolitano, two zones of 11; the Primera's year is the Metropolitano (3 Mar to 6 Aug, Estudiantes 3-0 Racing) and the Nacional (8 Sep to 17 Dec, Independiente)."
+    },
+    {
+      "id": "argentine-primera-b-1967",
+      "competition": "argentine-primera-b",
+      "name": "1967 Argentine Primera B (Asociacion del Futbol Argentino)",
+      "participants": [
+        "club-atletico-tigre",
+        "club-atletico-los-andes",
+        "deportivo-italiano-buenos-aires",
+        "arsenal-de-sarandi",
+        "villa-dalmine",
+        "club-atletico-sarmiento-junin",
+        "excursionistas-buenos-aires",
+        "club-atletico-san-telmo",
+        "talleres-remedios-de-escalada",
+        "all-boys",
+        "club-atletico-defensores-de-belgrano",
+        "club-almagro",
+        "club-deportivo-moron",
+        "club-almirante-brown",
+        "argentino-de-quilmes",
+        "estudiantes-buenos-aires",
+        "club-atletico-temperley",
+        "sportivo-dock-sud",
+        "nueva-chicago",
+        "central-cordoba-rosario",
+        "club-el-porvenir"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1967_(Argentina)"
+      ],
+      "notes": "ARG67-08 (RB3-ARG66B): two zones, A 10 clubs and B 11; Defensores de Belgrano champions over Tigre."
+    },
+    {
+      "id": "argentine-primera-c-1967",
+      "competition": "argentine-primera-c",
+      "name": "1967 Argentine Primera C (Asociacion del Futbol Argentino)",
+      "participants": [
+        "arsenal-de-llavallol-1965",
+        "barracas-central",
+        "brown-de-adrogue-1965",
+        "club-atletico-colegiales-argentina",
+        "comunicaciones-buenos-aires-1965",
+        "defensores-de-cambaceres-1965",
+        "deportivo-riestra",
+        "fenix-buenos-aires-1965",
+        "flandria-1965",
+        "jj-urquiza-1965",
+        "leandro-n-alem-1965",
+        "liniers-1965",
+        "lujan-1965",
+        "luz-y-fuerza-villa-udaondo-1965",
+        "porteno-ac-1965",
+        "sacachispas-1965",
+        "sportivo-palermo-villa-lynch-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1967_(Argentina)"
+      ],
+      "notes": "ARG67-08 (RB3-ARG67CD): the 17 clubs of the participants list; Liniers promoted."
+    },
+    {
+      "id": "argentine-primera-d-1967",
+      "competition": "argentine-primera-d",
+      "name": "1967 Argentine Primera D / Primera Aficionados (Asociacion del Futbol Argentino)",
+      "participants": [
+        "9-de-julio-merlo-1965",
+        "club-atletico-acassuso",
+        "atlas-buenos-aires-1965",
+        "central-argentino-san-martin-1965",
+        "centro-espanol-villa-sarmiento-1965",
+        "defensores-de-almagro-1965",
+        "defensores-de-corrientes-1965",
+        "club-atletico-defensores-unidos",
+        "deportivo-paraguayo-1965",
+        "club-atletico-ferrocarril-midland",
+        "general-lamadrid-1965",
+        "general-san-martin-avellaneda-1965",
+        "ituzaingo-1965",
+        "juventud-de-bernal-1965",
+        "juventud-unida-san-miguel-1965",
+        "la-paternal-1965",
+        "macabi-buenos-aires-1965",
+        "pilar-1965",
+        "pirana-buenos-aires-1965",
+        "sportivo-barracas",
+        "club-tristan-suarez",
+        "victoriano-arenas-1965"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1967"
+      ],
+      "notes": "ARG67-08 (RB3-ARG67CD): the clubs of the participants list; Villa San Carlos is left out (no identity yet: `villa-san-carlos-ar-unresolved`)."
+    },
+    {
+      "id": "liga-cordobesa-primera-1967",
+      "competition": "liga-cordobesa-primera",
+      "name": "1967 Liga Cordobesa (Córdoba), names only",
+      "participants": [
+        "racing-cordoba-1965",
+        "instituto-atletico-central-cordoba",
+        "club-atletico-general-paz-juniors",
+        "talleres-cordoba",
+        "club-atletico-belgrano"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Racing (3 reads)."
+    },
+    {
+      "id": "federacion-tucumana-primera-1967",
+      "competition": "federacion-tucumana-primera",
+      "name": "1967 Federación Tucumana (Tucumán), names only",
+      "participants": [
+        "club-atletico-tucuman",
+        "sportivo-guzman-1965",
+        "club-atletico-san-martin-tucuman"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Tucumana_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); the 1967 champion is not read for this league."
+    },
+    {
+      "id": "liga-del-sur-primera-1967",
+      "competition": "liga-del-sur-primera",
+      "name": "1967 Liga del Sur (Bahía Blanca), names only",
+      "participants": [
+        "club-atletico-olimpo",
+        "sporting-bahia-blanca-1965",
+        "club-huracan-ingeniero-white"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_del_Sur_(Bah%C3%ADa_Blanca)"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Huracan of Ingeniero White (the club notes of the 1966 edition)."
+    },
+    {
+      "id": "liga-saltena-primera-1967",
+      "competition": "liga-saltena-primera",
+      "name": "1967 Liga Salteña (Salta), names only",
+      "participants": [
+        "club-atletico-central-norte-salta",
+        "argentinos-del-norte-salta-1965",
+        "juventud-antoniana-salta"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Salte%C3%B1a_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Juventud Antoniana (the club notes of the 1966 edition)."
+    },
+    {
+      "id": "liga-sanjuanina-primera-1967",
+      "competition": "liga-sanjuanina-primera",
+      "name": "1967 Liga Sanjuanina (San Juan), names only",
+      "participants": [
+        "penarol-san-juan-1965",
+        "club-sportivo-desamparados",
+        "club-atletico-san-martin-san-juan"
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); the 1967 champion is not read for this league."
+    }
+  ],
+  "countryTiers": {
+    "argentina": "T1"
+  }
+}

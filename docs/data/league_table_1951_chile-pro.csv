@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1951,1,union-espanola,27,15,6,6,72,54,36,champions (won the playoff 1-0 v Audax Italiano on 13 Dec); aggregate of first stage and championship group,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,2,audax-italiano,27,16,4,7,55,42,36,Level on 36 points with Union Espanola: playoff,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,3,colo-colo,27,13,6,8,52,42,32,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,4,everton-vina-del-mar,27,13,5,9,63,50,31,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,5,santiago-morning,27,13,4,10,61,42,30,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,6,universidad-de-chile,27,10,10,7,38,38,30,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,7,universidad-catolica,27,10,6,11,59,52,26,aggregate of first stage and relegation group,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,8,santiago-wanderers,27,8,8,11,42,46,24,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,9,iberia-santiago,27,10,3,14,56,57,23,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,10,magallanes,27,8,6,13,48,65,22,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,11,green-cross-santiago,27,8,3,16,43,67,19,,SRC:https://www.rsssf.org/tablesc/chile51.html
+1951,12,club-deportivo-ferrobadminton,27,6,3,18,44,78,15,"Not relegated, apparently due to an unconfirmed rule that no club of the first championship (1933) could be relegated (RSSSF)",SRC:https://www.rsssf.org/tablesc/chile51.html

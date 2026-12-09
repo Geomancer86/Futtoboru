@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1962,1,millonarios,44,25,11,8,96,44,61,champions; Copa de Campeones de America 1963,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,2,deportivo-cali,44,25,7,12,104,61,57,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,3,deportivo-pereira,44,21,11,12,77,71,53,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,4,once-caldas,44,22,8,14,84,59,52,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,5,america-de-cali,44,20,12,12,72,54,52,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,6,independiente-medellin,44,18,11,15,80,81,47,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,7,atletico-bucaramanga,44,16,10,18,65,66,42,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,8,cucuta-deportivo,44,16,9,19,92,92,41,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,9,santa-fe,44,15,9,20,69,84,39,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,10,atletico-nacional,44,10,9,25,56,96,29,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,11,deportes-tolima,44,9,11,24,47,83,29,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962
+1962,12,deportes-quindio,44,6,12,26,51,102,24,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1962

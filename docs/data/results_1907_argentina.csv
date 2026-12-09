@@ -1,0 +1,112 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1907-04-21,san-martin-athletic-club,club-atletico-san-isidro,0,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-04-28,estudiantes-buenos-aires,club-atletico-san-isidro,3,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-04-28,san-martin-athletic-club,porteno-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-05,buenos-aires-english-high-school,argentino-de-quilmes,5,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Sportiva Argentina
+1907-05-05,reformer-athletic-club,lomas-athletic,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to reformer-athletic-club (wp-lp as printed), no score (RSSSF); Lomas Athletic withdrew"
+1907-05-05,club-atletico-san-isidro,porteno-athletic-club,3,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-09,barracas-athletic-club,san-martin-athletic-club,9,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-05-09,reformer-athletic-club,porteno-athletic-club,5,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-09,club-atletico-san-isidro,quilmes-cricket-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-12,argentino-de-quilmes,reformer-athletic-club,4,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-12,estudiantes-buenos-aires,quilmes-cricket-club,6,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-12,barracas-athletic-club,club-atletico-san-isidro,0,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-05-12,belgrano-athletic-club,san-martin-athletic-club,8,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-12,lomas-athletic,buenos-aires-english-high-school,0,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-19,barracas-athletic-club,lomas-athletic,3,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-05-19,belgrano-athletic-club,argentino-de-quilmes,5,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-19,porteno-athletic-club,estudiantes-buenos-aires,0,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-19,reformer-athletic-club,buenos-aires-english-high-school,0,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-19,san-martin-athletic-club,quilmes-cricket-club,0,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-25,buenos-aires-english-high-school,san-martin-athletic-club,7,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at San Martín Athletic
+1907-05-25,argentino-de-quilmes,quilmes-cricket-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-25,porteno-athletic-club,belgrano-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-25,reformer-athletic-club,barracas-athletic-club,4,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-25,club-atletico-san-isidro,estudiantes-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-26,estudiantes-buenos-aires,reformer-athletic-club,5,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-30,buenos-aires-english-high-school,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Sportiva Argentina
+1907-05-30,argentino-de-quilmes,barracas-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-05-30,estudiantes-buenos-aires,san-martin-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to estudiantes-buenos-aires (wp-lp as printed), no score (RSSSF); San Martín Athletic withdrew"
+1907-05-30,reformer-athletic-club,belgrano-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-02,estudiantes-buenos-aires,belgrano-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-02,barracas-athletic-club,buenos-aires-english-high-school,0,5,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-06-02,porteno-athletic-club,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-02,san-martin-athletic-club,reformer-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-09,estudiantes-buenos-aires,buenos-aires-english-high-school,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-09,barracas-athletic-club,quilmes-cricket-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-06-09,lomas-athletic,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;annulled, printed 0:2 (RSSSF: see Nov 11); no result entered"
+1907-06-09,porteno-athletic-club,argentino-de-quilmes,2,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-09,reformer-athletic-club,club-atletico-san-isidro,1,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-23,argentino-de-quilmes,club-atletico-san-isidro,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-23,lomas-athletic,reformer-athletic-club,1,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-23,porteno-athletic-club,buenos-aires-english-high-school,0,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-24,belgrano-athletic-club,estudiantes-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-24,lomas-athletic,san-martin-athletic-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-29,estudiantes-buenos-aires,argentino-de-quilmes,4,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-29,belgrano-athletic-club,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to belgrano-athletic-club (wp-lp as printed), no score (RSSSF); Barracas Athletic withdrew"
+1907-06-29,lomas-athletic,quilmes-cricket-club,0,5,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-29,club-atletico-san-isidro,san-martin-athletic-club,6,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-30,buenos-aires-english-high-school,lomas-athletic,5,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Sportiva Argentina
+1907-06-30,belgrano-athletic-club,reformer-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-06-30,porteno-athletic-club,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to porteno-athletic-club (wp-lp as printed), no score (RSSSF); Barracas Athletic withdrew"
+1907-06-30,quilmes-cricket-club,san-martin-athletic-club,7,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-07,buenos-aires-english-high-school,belgrano-athletic-club,4,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Sportiva Argentina
+1907-07-07,lomas-athletic,porteno-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-09,lomas-athletic,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to lomas-athletic (wp-lp as printed), no score (RSSSF); Barracas Athletic withdrew"
+1907-07-09,quilmes-cricket-club,argentino-de-quilmes,3,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-09,club-atletico-san-isidro,buenos-aires-english-high-school,1,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-09,san-martin-athletic-club,belgrano-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-14,buenos-aires-english-high-school,reformer-athletic-club,7,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Sportiva Argentina
+1907-07-14,argentino-de-quilmes,san-martin-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-14,belgrano-athletic-club,quilmes-cricket-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-14,lomas-athletic,club-atletico-san-isidro,2,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-07-21,argentino-de-quilmes,estudiantes-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Atlético Estudiantes
+1907-08-04,belgrano-athletic-club,buenos-aires-english-high-school,0,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-04,porteno-athletic-club,san-martin-athletic-club,2,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-04,reformer-athletic-club,argentino-de-quilmes,4,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-04,club-atletico-san-isidro,lomas-athletic,4,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-11,lomas-athletic,estudiantes-buenos-aires,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-11,quilmes-cricket-club,porteno-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-11,reformer-athletic-club,san-martin-athletic-club,3,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-18,quilmes-cricket-club,club-atletico-san-isidro,3,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-25,buenos-aires-english-high-school,estudiantes-buenos-aires,3,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-08-25,argentino-de-quilmes,porteno-athletic-club,1,5,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-25,reformer-athletic-club,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-25,san-martin-athletic-club,lomas-athletic,3,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-30,estudiantes-buenos-aires,porteno-athletic-club,6,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-30,belgrano-athletic-club,club-atletico-san-isidro,0,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-08-30,quilmes-cricket-club,lomas-athletic,4,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html;abandoned at 70 minutes (printed 4-1)
+1907-08-30,san-martin-athletic-club,buenos-aires-english-high-school,1,4,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-01,porteno-athletic-club,lomas-athletic,5,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-08,estudiantes-buenos-aires,lomas-athletic,1,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-08,club-atletico-san-isidro,reformer-athletic-club,4,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-15,argentino-de-quilmes,buenos-aires-english-high-school,1,5,,SRC:https://www.rsssf.org/tablesa/arg1907.html;abandoned at 70 minutes (printed 1-5)
+1907-09-15,porteno-athletic-club,reformer-athletic-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-22,buenos-aires-english-high-school,club-atletico-san-isidro,5,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-09-22,belgrano-athletic-club,porteno-athletic-club,0,2,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-22,quilmes-cricket-club,reformer-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to quilmes-cricket-club (wp-lp as printed), no score (RSSSF); Reformer withdrew"
+1907-09-22,san-martin-athletic-club,estudiantes-buenos-aires,2,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-29,reformer-athletic-club,estudiantes-buenos-aires,3,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-09-29,club-atletico-san-isidro,argentino-de-quilmes,0,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-10-06,san-martin-athletic-club,argentino-de-quilmes,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to argentino-de-quilmes (lp-wp as printed), no score (RSSSF); printed n/p: not played, awarded lp-wp"
+1907-10-13,argentino-de-quilmes,lomas-athletic,3,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-10-20,porteno-athletic-club,club-atletico-san-isidro,1,5,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907-10-20,quilmes-cricket-club,buenos-aires-english-high-school,2,7,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-10-27,buenos-aires-english-high-school,porteno-athletic-club,3,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Ferro Carril Oeste
+1907-10-27,lomas-athletic,argentino-de-quilmes,5,3,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Banfield
+1907-11-01,belgrano-athletic-club,lomas-athletic,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to belgrano-athletic-club (wp-lp as printed), no score (RSSSF); Lomas Athletic withdrew"
+1907-11-03,argentino-de-quilmes,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to argentino-de-quilmes (wp-lp as printed), no score (RSSSF); Belgrano Athletic withdrew"
+1907-11-10,club-atletico-san-isidro,belgrano-athletic-club,8,0,,SRC:https://www.rsssf.org/tablesa/arg1907.html;played at Atlético Estudiantes
+1907-11-11,lomas-athletic,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to belgrano-athletic-club (lp-wp as printed), no score (RSSSF); Lomas Athletic withdrew; RSSSF: see Jun 9"
+,buenos-aires-english-high-school,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to buenos-aires-english-high-school (wp-lp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,estudiantes-buenos-aires,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to estudiantes-buenos-aires (wp-lp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,barracas-athletic-club,estudiantes-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to estudiantes-buenos-aires (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,barracas-athletic-club,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to belgrano-athletic-club (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,barracas-athletic-club,porteno-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to porteno-athletic-club (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,barracas-athletic-club,reformer-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to reformer-athletic-club (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,barracas-athletic-club,argentino-de-quilmes,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to argentino-de-quilmes (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,quilmes-cricket-club,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to quilmes-cricket-club (wp-lp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,club-atletico-san-isidro,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to club-atletico-san-isidro (wp-lp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,san-martin-athletic-club,barracas-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to san-martin-athletic-club (wp-lp as printed), no score (RSSSF); undated; printed in the list of results computed after Barracas forfeited the championship"
+,quilmes-cricket-club,belgrano-athletic-club,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to belgrano-athletic-club (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Quilmes forfeited the championship"
+,quilmes-cricket-club,estudiantes-buenos-aires,,,,"SRC:https://www.rsssf.org/tablesa/arg1907.html;awarded to estudiantes-buenos-aires (lp-wp as printed), no score (RSSSF); undated; printed in the list of results computed after Quilmes forfeited the championship"

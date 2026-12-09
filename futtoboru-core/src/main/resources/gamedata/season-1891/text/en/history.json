@@ -1,0 +1,24 @@
+{
+  "club": {
+    "old-caledonians": {
+      "hook": "Scottish builders of a waterworks palace who shared the first title.",
+      "history": [
+        "Old Caledonians were founded in 1890 in Barracas by Scots working for Batman, Parsons and Bateman on the Palacio de Aguas Corrientes. They finished level with St. Andrew's in 1891 and lost the playoff. They dissolved in 1894 when the works ended and the men left."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Old_Caledonians_Football_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
+    "st-andrews-athletic-ar": {
+      "hook": "The Scottish school side that took the first Argentine title in 1891.",
+      "history": [
+        "St. Andrew's grew out of St Andrew's Scots School in Barracas and was formed in 1890 with railwaymen. In 1891 it tied on 13 points with Old Caledonians and won the playoff 3-1 after extra time at the Flores Old Ground on 13 September, Charles Moffatt scoring three. The club faded about 1894."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/St._Andrew%27s_Athletic_Club",
+        "https://en.wikipedia.org/wiki/1891_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    }
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "batch": "RP-ARG65S7",
+  "season": "1965",
+  "source_batch": "RP-ARG65S",
+  "source": "national-football-teams.com club-season squad pages (/club/<id>/1965_2/...), one request per club; values as printed on the page; per-man pages not fetched",
+  "identities": [
+    {
+      "printed": "José Diez",
+      "club": "argentinos-juniors",
+      "article_url": "https://national-football-teams.com/player/45499/Jose_Diez.html",
+      "full_name": "José Díez",
+      "birth_date": "1942-04-21",
+      "birthplace": null,
+      "position": "Right Back",
+      "club_span_quoted": "national-football-teams.com squad page /club/73/1965_2/Argentinos_Juniors_Buenos_Aires.html lists \"Díez, José\" for 1965 (position Right Back, born 21 Apr 1942)"
+    },
+    {
+      "printed": "Marcelo Etchegaray",
+      "club": "argentinos-juniors",
+      "article_url": "https://national-football-teams.com/player/48037/Marcelo_Etchegaray.html",
+      "full_name": "Marcelo Etchegaray",
+      "birth_date": "1935-02-11",
+      "birthplace": null,
+      "position": "Defender",
+      "club_span_quoted": "national-football-teams.com squad page /club/73/1965_2/Argentinos_Juniors_Buenos_Aires.html lists \"Etchegaray, Marcelo\" for 1965 (position Defender, born 11 Feb 1935)"
+    },
+    {
+      "printed": "Alberto Mariotti",
+      "club": "argentinos-juniors",
+      "article_url": "https://national-football-teams.com/player/48011/Alberto_Mariotti.html",
+      "full_name": "Alberto Mariotti",
+      "birth_date": "1935-08-23",
+      "birthplace": null,
+      "position": "Defender",
+      "club_span_quoted": "national-football-teams.com squad page /club/73/1965_2/Argentinos_Juniors_Buenos_Aires.html lists \"Mariotti, Alberto\" for 1965 (position Defender, born 23 Aug 1935)"
+    },
+    {
+      "printed": "Ivo Diogo",
+      "club": "san-lorenzo-de-almagro",
+      "article_url": "https://national-football-teams.com/player/42555/Ivo_Diogo.html",
+      "full_name": "Ivo Diogo",
+      "birth_date": "1935-01-12",
+      "birthplace": null,
+      "position": "ST",
+      "club_span_quoted": "national-football-teams.com squad page /club/69/1965_2/San_Lorenzo_Almagro.html lists \"Diogo, Ivo\" for 1965 (position ST, born 12 Jan 1935)"
+    },
+    {
+      "printed": "Raúl A. Pérez",
+      "club": "boca-juniors",
+      "article_url": "https://national-football-teams.com/player/48057/Raul_Adolfo_Perez.html",
+      "full_name": "Raúl Adolfo Pérez",
+      "birth_date": "1939-11-11",
+      "birthplace": null,
+      "position": "M",
+      "club_span_quoted": "national-football-teams.com squad page /club/56/1965_2/Ca_Boca_Juniors.html lists \"Pérez, Raúl Adolfo\" for 1965 (position M, born 11 Nov 1939)"
+    },
+    {
+      "printed": "Julio Dalmao",
+      "club": "velez-sarsfield",
+      "article_url": "https://national-football-teams.com/player/67122/Julio_Dalmao.html",
+      "full_name": "Julio Dalmao",
+      "birth_date": "1940-05-05",
+      "birthplace": null,
+      "position": "Centre Back",
+      "club_span_quoted": "national-football-teams.com squad page /club/71/1965_2/Ca_Velez_Sarsfield.html lists \"Dalmao, Julio\" for 1965 (position Centre Back, born 5 May 1940)"
+    },
+    {
+      "printed": "Domingo Lejona",
+      "club": "velez-sarsfield",
+      "article_url": "https://national-football-teams.com/player/48040/Domingo_Lejona.html",
+      "full_name": "Domingo Lejona",
+      "birth_date": "1938-02-02",
+      "birthplace": null,
+      "position": "Midfielder",
+      "club_span_quoted": "national-football-teams.com squad page /club/71/1965_2/Ca_Velez_Sarsfield.html lists \"Lejona, Domingo\" for 1965 (position Midfielder, born 2 Feb 1938)"
+    },
+    {
+      "printed": "José Sasía",
+      "club": "rosario-central",
+      "article_url": "https://national-football-teams.com/player/33627/Jose_Sasia.html",
+      "full_name": "José Sasía",
+      "birth_date": "1933-12-27",
+      "birthplace": null,
+      "position": "Centre Forward",
+      "club_span_quoted": "national-football-teams.com squad page /club/68/1965_2/Rosario_Central.html lists \"Sasía, José\" for 1965 (position Centre Forward, born 27 Dec 1933)"
+    },
+    {
+      "printed": "Julio Cortés",
+      "club": "rosario-central",
+      "article_url": "https://national-football-teams.com/player/33689/Julio_Cesar_Cortes.html",
+      "full_name": "Julio César Cortés",
+      "birth_date": "1941-03-29",
+      "birthplace": null,
+      "position": "Attacking Midfielder",
+      "club_span_quoted": "national-football-teams.com squad page /club/68/1965_2/Rosario_Central.html lists \"Cortés, Julio César\" for 1965 (position Attacking Midfielder, born 29 Mar 1941)"
+    },
+    {
+      "printed": "Mario Bonczuk",
+      "club": "river-plate-buenos-aires",
+      "article_url": "https://national-football-teams.com/player/45516/Mario_Bonczuk.html",
+      "full_name": "Mario Bonczuk",
+      "birth_date": "1939-10-22",
+      "birthplace": null,
+      "position": "D",
+      "club_span_quoted": "national-football-teams.com squad page /club/67/1965_2/River_Plate_Buenos_Aires.html lists \"Bonczuk, Mario\" for 1965 (position D, born 22 Oct 1939)"
+    },
+    {
+      "printed": "Roberto Brookes",
+      "club": "club-atletico-huracan",
+      "article_url": "https://national-football-teams.com/player/48004/Roberto_Brookes.html",
+      "full_name": "Roberto Brookes",
+      "birth_date": null,
+      "birthplace": null,
+      "position": "Midfielder",
+      "club_span_quoted": "national-football-teams.com squad page /club/5611/1965_2/Huracan_Buenos_Aires.html lists \"Brookes, Roberto\" for 1965 (position Midfielder, born 1938)",
+      "note": "squad page prints only the birth year 1938; no full date"
+    },
+    {
+      "printed": "Hugo Tedesco",
+      "club": "club-atletico-huracan",
+      "article_url": "https://national-football-teams.com/player/45491/Hugo_Tedesco.html",
+      "full_name": "Hugo Tedesco",
+      "birth_date": "1947-02-20",
+      "birthplace": null,
+      "position": "Right Winger",
+      "club_span_quoted": "national-football-teams.com squad page /club/5611/1965_2/Huracan_Buenos_Aires.html lists \"Tedesco, Hugo\" for 1965 (position Right Winger, born 20 Feb 1947)"
+    },
+    {
+      "printed": "José Luna",
+      "club": "club-atletico-atlanta",
+      "article_url": "https://national-football-teams.com/player/45502/Jose_Luis_Luna.html",
+      "full_name": "José Luis Luna",
+      "birth_date": "1940-10-31",
+      "birthplace": null,
+      "position": "Right Winger",
+      "club_span_quoted": "national-football-teams.com squad page /club/6962/1965_2/Atlanta_Buenos_Aires.html lists \"Luna, José Luis\" for 1965 (position Right Winger, born 31 Oct 1940)"
+    },
+    {
+      "printed": "Jorge Fernández",
+      "club": "club-atletico-atlanta",
+      "article_url": "https://national-football-teams.com/player/45478/Jorge_Hugo_Fernandez.html",
+      "full_name": "Jorge Hugo Fernández",
+      "birth_date": "1942-02-24",
+      "birthplace": null,
+      "position": "Attacking Midfielder",
+      "club_span_quoted": "national-football-teams.com squad page /club/6962/1965_2/Atlanta_Buenos_Aires.html lists \"Fernández, Jorge Hugo\" for 1965 (position Attacking Midfielder, born 24 Feb 1942)"
+    },
+    {
+      "printed": "Hugo Zarich",
+      "club": "club-atletico-atlanta",
+      "article_url": "https://national-football-teams.com/player/48062/Hugo_Zarich.html",
+      "full_name": "Hugo Zarich",
+      "birth_date": "1940-03-17",
+      "birthplace": null,
+      "position": "Midfielder",
+      "club_span_quoted": "national-football-teams.com squad page /club/6962/1965_2/Atlanta_Buenos_Aires.html lists \"Zarich, Hugo\" for 1965 (position Midfielder, born 17 Mar 1940)"
+    },
+    {
+      "printed": "Antonio Cabrera",
+      "club": "club-atletico-atlanta",
+      "article_url": "https://national-football-teams.com/player/45447/Antonio_Cabrera.html",
+      "full_name": "Antonio Cabrera",
+      "birth_date": "1943-10-17",
+      "birthplace": null,
+      "position": "Right Winger",
+      "club_span_quoted": "national-football-teams.com squad page /club/6962/1965_2/Atlanta_Buenos_Aires.html lists \"Cabrera, Antonio\" for 1965 (position Right Winger, born 17 Oct 1943)"
+    },
+    {
+      "printed": "Rolando Irusta",
+      "club": "club-atletico-lanus",
+      "article_url": "https://national-football-teams.com/player/45510/Rolando_Irusta.html",
+      "full_name": "Rolando Irusta",
+      "birth_date": "1938-03-27",
+      "birthplace": null,
+      "position": "Goalkeeper",
+      "club_span_quoted": "national-football-teams.com squad page /club/54/1965_2/Ca_Lanus.html lists \"Irusta, Rolando\" for 1965 (position Goalkeeper, born 27 Mar 1938)"
+    },
+    {
+      "printed": "Mario Pardo",
+      "club": "gimnasia-y-esgrima-la-plata",
+      "article_url": "https://national-football-teams.com/player/45465/Mario_Pardo.html",
+      "full_name": "Mario Pardo",
+      "birth_date": "1943-06-01",
+      "birthplace": null,
+      "position": "Right Winger",
+      "club_span_quoted": "national-football-teams.com squad page /club/61/1965_2/Gimnasia_Y_Esgrima_La_Plata.html lists \"Pardo, Mario\" for 1965 (position Right Winger, born 1 Jun 1943)"
+    },
+    {
+      "printed": "Ediberto Righi",
+      "club": "banfield-athletic-club",
+      "article_url": "https://national-football-teams.com/player/20669/Ediberto_Righi.html",
+      "full_name": "Ediberto Righi",
+      "birth_date": "1936-07-04",
+      "birthplace": null,
+      "position": "GK",
+      "club_span_quoted": "national-football-teams.com squad page /club/57/1965_2/Ca_Banfield.html lists \"Righi, Ediberto\" for 1965 (position GK, born 4 Jul 1936)"
+    },
+    {
+      "printed": "Adolfo Vázquez",
+      "club": "banfield-athletic-club",
+      "article_url": "https://national-football-teams.com/player/76611/Adolfo_Vazquez.html",
+      "full_name": "Adolfo Vázquez",
+      "birth_date": "1936-08-06",
+      "birthplace": null,
+      "position": "RB",
+      "club_span_quoted": "national-football-teams.com squad page /club/57/1965_2/Ca_Banfield.html lists \"Vázquez, Adolfo\" for 1965 (position RB, born 6 Aug 1936)"
+    },
+    {
+      "printed": "Julio San Lorenzo",
+      "club": "banfield-athletic-club",
+      "article_url": "https://national-football-teams.com/player/48001/Julio_San_Lorenzo.html",
+      "full_name": "Julio San Lorenzo",
+      "birth_date": "1934-12-20",
+      "birthplace": null,
+      "position": "ST",
+      "club_span_quoted": "national-football-teams.com squad page /club/57/1965_2/Ca_Banfield.html lists \"San Lorenzo, Julio\" for 1965 (position ST, born 20 Dec 1934)"
+    },
+    {
+      "printed": "Jorge Masalis",
+      "club": "banfield-athletic-club",
+      "article_url": "https://national-football-teams.com/player/45485/Jorge_Masalis.html",
+      "full_name": "Jorge Masalis",
+      "birth_date": "1945-03-10",
+      "birthplace": null,
+      "position": "CB",
+      "club_span_quoted": "national-football-teams.com squad page /club/57/1965_2/Ca_Banfield.html lists \"Masalis, Jorge\" for 1965 (position CB, born 10 Mar 1945)"
+    },
+    {
+      "printed": "Juan Schneider",
+      "club": "platense",
+      "article_url": "https://national-football-teams.com/player/48061/Juan_Carlos_Schneider.html",
+      "full_name": "Juan Carlos Schneider",
+      "birth_date": "1939-06-21",
+      "birthplace": null,
+      "position": "Defender",
+      "club_span_quoted": "national-football-teams.com squad page /club/81/1965_2/Platense_Vicente_Lopez.html lists \"Schneider, Juan Carlos\" for 1965 (position Defender, born 21 Jun 1939)"
+    },
+    {
+      "printed": "Juan J. Rodríguez",
+      "club": "racing-club-avellaneda",
+      "article_url": "https://national-football-teams.com/player/48075/Juan_Jose_Rodriguez.html",
+      "full_name": "Juan José Rodríguez",
+      "birth_date": "1937-01-11",
+      "birthplace": null,
+      "position": "ST",
+      "club_span_quoted": "national-football-teams.com squad page /club/66/1965_2/Racing_Club_Avellaneda.html lists \"Rodríguez, Juan José\" for 1965 (position ST, born 11 Jan 1937)"
+    },
+    {
+      "printed": "Benicio Ferreira",
+      "club": "racing-club-avellaneda",
+      "article_url": "https://national-football-teams.com/player/50922/Benicio_Ferreira.html",
+      "full_name": "Benicio Ferreira",
+      "birth_date": "1941-08-23",
+      "birthplace": null,
+      "position": "ST",
+      "club_span_quoted": "national-football-teams.com squad page /club/66/1965_2/Racing_Club_Avellaneda.html lists \"Ferreira, Benicio\" for 1965 (position ST, born 23 Aug 1941)"
+    },
+    {
+      "printed": "José Vázquez",
+      "club": "racing-club-avellaneda",
+      "article_url": "https://national-football-teams.com/player/45513/Jose_Vazquez.html",
+      "full_name": "José Vázquez",
+      "birth_date": "1940-12-07",
+      "birthplace": null,
+      "position": "CB",
+      "club_span_quoted": "national-football-teams.com squad page /club/66/1965_2/Racing_Club_Avellaneda.html lists \"Vázquez, José\" for 1965 (position CB, born 7 Dec 1940)"
+    },
+    {
+      "printed": "Juan Mesías",
+      "club": "racing-club-avellaneda",
+      "article_url": "https://national-football-teams.com/player/67180/Juan_Carlos_Mesias.html",
+      "full_name": "Juan Carlos Mesías",
+      "birth_date": "1933-07-06",
+      "birthplace": null,
+      "position": "CB",
+      "club_span_quoted": "national-football-teams.com squad page /club/66/1965_2/Racing_Club_Avellaneda.html lists \"Mesías, Juan Carlos\" for 1965 (position CB, born 6 Jul 1933)"
+    },
+    {
+      "printed": "Antonio Laginestra",
+      "club": "chacarita-juniors",
+      "article_url": "https://national-football-teams.com/player/45481/Antonio_Laginestra.html",
+      "full_name": "Antonio Laginestra",
+      "birth_date": "1943-08-25",
+      "birthplace": null,
+      "position": "Left Back",
+      "club_span_quoted": "national-football-teams.com squad page /club/58/1965_2/Chacarita_Juniors.html lists \"Laginestra, Antonio\" for 1965 (position Left Back, born 25 Aug 1943)"
+    },
+    {
+      "printed": "Roberto Blanco",
+      "club": "chacarita-juniors",
+      "article_url": "https://national-football-teams.com/player/48018/Roberto_Blanco.html",
+      "full_name": "Roberto Blanco",
+      "birth_date": "1938-11-26",
+      "birthplace": null,
+      "position": "Defender",
+      "club_span_quoted": "national-football-teams.com squad page /club/58/1965_2/Chacarita_Juniors.html lists \"Blanco, Roberto\" for 1965 (position Defender, born 26 Nov 1938)"
+    },
+    {
+      "printed": "Andrés Bertolotti",
+      "club": "chacarita-juniors",
+      "article_url": "https://national-football-teams.com/player/45473/Andres_Bertolotti.html",
+      "full_name": "Andrés Bertolotti",
+      "birth_date": "1943-09-01",
+      "birthplace": null,
+      "position": "Centre Back",
+      "club_span_quoted": "national-football-teams.com squad page /club/58/1965_2/Chacarita_Juniors.html lists \"Bertolotti, Andrés\" for 1965 (position Centre Back, born 1 Sep 1943)"
+    },
+    {
+      "printed": "Roberto Aguirre",
+      "club": "newells-old-boys",
+      "article_url": "https://national-football-teams.com/player/45443/Roberto_Aguirre.html",
+      "full_name": "Roberto Aguirre",
+      "birth_date": "1942-02-10",
+      "birthplace": null,
+      "position": "Centre Midfielder",
+      "club_span_quoted": "national-football-teams.com squad page /club/63/1965_2/Newell_S_Old_Boys_Rosario.html lists \"Aguirre, Roberto\" for 1965 (position Centre Midfielder, born 10 Feb 1942)"
+    },
+    {
+      "printed": "Angel Cabrera",
+      "club": "newells-old-boys",
+      "article_url": "https://national-football-teams.com/player/63775/Angel_Cabrera.html",
+      "full_name": "Ángel Cabrera",
+      "birth_date": "1939-10-09",
+      "birthplace": null,
+      "position": "Striker",
+      "club_span_quoted": "national-football-teams.com squad page /club/63/1965_2/Newell_S_Old_Boys_Rosario.html lists \"Cabrera, Ángel\" for 1965 (position Striker, born 9 Oct 1939)"
+    }
+  ]
+}

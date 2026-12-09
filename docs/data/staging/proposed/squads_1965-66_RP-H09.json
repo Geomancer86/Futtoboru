@@ -1,0 +1,282 @@
+{
+  "batch": "RP-H09",
+  "season": "1965-66",
+  "rules": "values only from fetched pages; no Wikidata; birth only where the club season article's squad table prints the full date; squad list is the identity source; person_id null (not matched)",
+  "clubs": [
+    {
+      "club": "hull-city",
+      "players": [
+        {
+          "printed": "Maurice Swan",
+          "first": "Maurice",
+          "last": "Swan",
+          "born": "1938-09-27",
+          "position": "GK",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Maurice_Swan"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Mike Williams",
+          "first": "Mike",
+          "last": "Williams",
+          "born": "1944-10-23",
+          "position": "GK",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Mick Brown",
+          "first": "Mick",
+          "last": "Brown",
+          "born": "1939-07-11",
+          "position": "FB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Mick_Brown_(footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Dennis Butler",
+          "first": "Dennis",
+          "last": "Butler",
+          "born": "1943-03-07",
+          "position": "FB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Dennis_Butler_(footballer,_born_1943)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Les Collinson",
+          "first": "Les",
+          "last": "Collinson",
+          "born": "1935-12-02",
+          "position": "HB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Andy Davidson",
+          "first": "Andy",
+          "last": "Davidson",
+          "born": "1932-07-13",
+          "position": "FB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Andy_Davidson_(footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Paddy Greenwood",
+          "first": "Paddy",
+          "last": "Greenwood",
+          "born": "1946-10-17",
+          "position": "FB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Paddy_Greenwood"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Alan Jarvis",
+          "first": "Alan",
+          "last": "Jarvis",
+          "born": "1943-08-04",
+          "position": "HB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Alan_Jarvis"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Mike Milner",
+          "first": "Mike",
+          "last": "Milner",
+          "born": "1939-09-21",
+          "position": "HB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Mike_Milner"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Len Sharpe",
+          "first": "Len",
+          "last": "Sharpe",
+          "born": "1932-11-29",
+          "position": "FB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Chris Simpkin",
+          "first": "Chris",
+          "last": "Simpkin",
+          "born": "1944-04-24",
+          "position": "HB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Chris_Simpkin"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Gerry Summers",
+          "first": "Gerry",
+          "last": "Summers",
+          "born": "1933-10-04",
+          "position": "HB",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Gerry_Summers"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Ian Butler",
+          "first": "Ian",
+          "last": "Butler",
+          "born": "1944-02-01",
+          "position": "OF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Ian_Butler_(footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Chris Chilton",
+          "first": "Chris",
+          "last": "Chilton",
+          "born": "1943-06-25",
+          "position": "CF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Chris_Chilton"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Norman Corner",
+          "first": "Norman",
+          "last": "Corner",
+          "born": "1943-02-16",
+          "position": "CF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Norman_Corner"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Terry Heath",
+          "first": "Terry",
+          "last": "Heath",
+          "born": "1943-11-17",
+          "position": "IF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Terry_Heath"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Ray Henderson",
+          "first": "Ray",
+          "last": "Henderson",
+          "born": "1937-03-31",
+          "position": "OF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Ray_Henderson_(footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Ken Houghton",
+          "first": "Ken",
+          "last": "Houghton",
+          "born": "1939-10-18",
+          "position": "IF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Ken_Houghton"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Ken Wagstaff",
+          "first": "Ken",
+          "last": "Wagstaff",
+          "born": "1942-11-24",
+          "position": "IF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Ken_Wagstaff"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Billy Wilkinson",
+          "first": "Billy",
+          "last": "Wilkinson",
+          "born": "1943-03-24",
+          "position": "IF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Billy_Wilkinson_(English_footballer)"
+          ],
+          "person_id": null
+        },
+        {
+          "printed": "Ron Young",
+          "first": "Ron",
+          "last": "Young",
+          "born": "1945-08-31",
+          "position": "OF",
+          "evidence": "named in the 1965-66 Squad table of the club season article with a full Date of birth cell (ages as at 1 July 1965); two reads agree",
+          "sources": [
+            "https://en.wikipedia.org/wiki/1965%E2%80%9366_Hull_City_A.F.C._season",
+            "https://en.wikipedia.org/wiki/Ron_Young_(footballer,_born_1945)"
+          ],
+          "person_id": null
+        }
+      ]
+    }
+  ]
+}

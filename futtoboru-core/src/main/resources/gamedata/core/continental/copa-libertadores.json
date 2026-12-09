@@ -1,0 +1,1163 @@
+{
+  "id": "copa-libertadores",
+  "name": "Copa Libertadores de America",
+  "organiser": "conmebol",
+  "scope": {
+    "continents": [
+      "south-america"
+    ]
+  },
+  "kind": "playable",
+  "from": "1960",
+  "seasonKey": "calendar",
+  "confidence": "unverified",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Copa_Libertadores"
+  ],
+  "notes": "CONT-03 (CONTINENTAL_CUPS 2.1, D75): the organiser link (CONMEBOL, era/bodies.json); a calendar-year competition (`1966` follows the 1965 domestic season, CONTINENTAL_CUPS 3.2). CONT-16a: the 1965 final (the holders of 1966) and the 1966 entrants promoted from the staged RP-26a/RP-26b rows (docs/data/staging/seasons/1965 and 1966, docs/data/copalibertadores_1965/1966.csv); the Argentine champions and runners-up and the holders come from the qualification graph (qualification.json), the other 14 from `entries`. The 1960-64 winners wait for CONT-R3. ARGD-09 (D87): the 1967-72 editions list the printed foreign entrants (names only); the Argentine places are the qualification graph's (Nacional champions and runners-up; 1969 none).",
+  "gate": {
+    "levy": 0.05,
+    "neutral": "shared",
+    "confidence": "placeholder",
+    "notes": "CONT-14 (CONTINENTAL_CUPS 6.2, D30): the home club keeps its home gate; a play-off on a neutral ground is split half each after the organiser's levy (5 per cent off every gate). Placeholder until CONT-R5 sources CONMEBOL's rule."
+  },
+  "calendar": {
+    "weekday": "wednesday",
+    "confidence": "placeholder",
+    "notes": "CONT-08 (CONTINENTAL_CUPS 4, D30), CONT-16a: placeholder round windows for a calendar-year edition, one week per match day: the first-round groups (up to ten match days, a group of six double round-robin) February to mid-April, the semi-final groups with the holders (six match days) April to May, the two-legged final in June. The 1966 edition itself ran 30 January to 20 May (copalibertadores_1966.csv). An Argentine league reads them as reserved midweeks for its entrants. Replace with the edition's record (CONT-R3).",
+    "rounds": [
+      {
+        "round": "group",
+        "weeks": [
+          "02-09",
+          "02-16",
+          "02-23",
+          "03-02",
+          "03-09",
+          "03-16",
+          "03-23",
+          "03-30",
+          "04-06",
+          "04-13"
+        ]
+      },
+      {
+        "round": "semi-final-group",
+        "weeks": [
+          "04-20",
+          "04-27",
+          "05-04",
+          "05-11",
+          "05-18",
+          "05-25"
+        ]
+      },
+      {
+        "round": "final",
+        "weeks": [
+          "06-01",
+          "06-08"
+        ]
+      }
+    ]
+  },
+  "ties": [
+    {
+      "from": "1966",
+      "legs": 2,
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the final over two legs on points (the stages block orders it by POINTS: a win each is level whatever the goals); level, a play-off on a neutral ground with extra time (1966: Penarol 2-0, River 3-2, then Penarol 4-2 a.e.t. in Santiago). The coin after a drawn play-off is a placeholder (D30)."
+    }
+  ],
+  "stages": [
+    {
+      "from": "1966",
+      "kind": "groups",
+      "rounds": "1",
+      "groups": 3,
+      "groupSize": 6,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 2,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: three first-round groups, double round-robin, 2-1-0, the first two of each through; compatriots in one group (1966: Argentina, Peru, Venezuela / Uruguay, Ecuador, Bolivia / Chile, Paraguay; the game draws the country pairs, placeholder D30). Level on points at the second place, a play-off (Guarani v Olimpia, G2-PO, 23 March 1966); goal difference not used. ARGD-09: 1967 keeps this format (19 clubs, groups of 6, 6 and 7 in en Wikipedia; the pool is split evenly)."
+    },
+    {
+      "from": "1966",
+      "kind": "groups",
+      "rounds": "2",
+      "groups": 2,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "holders": true,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the six qualifiers and the holders (1966: Independiente) in two semi-final groups of four and three, double round-robin, the winners to the final; level at the top, a play-off (River v Independiente, SF-A-PO, 10 May 1966)."
+    },
+    {
+      "from": "1966",
+      "kind": "knockout",
+      "rounds": "F",
+      "legs": 2,
+      "order": [
+        "POINTS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the two group winners, two legs on points, then the `ties` play-off."
+    },
+    {
+      "from": "1968",
+      "kind": "groups",
+      "rounds": "1",
+      "groups": 5,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 2,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): five first-round groups of four, two countries each, the top two through (en Wikipedia 1968)."
+    },
+    {
+      "from": "1968",
+      "kind": "groups",
+      "rounds": "2",
+      "groups": 2,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "holders": true,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D30): the later rounds of 1968 simplified to two semi-final groups with the holders, the winners to the final (the printed second round is not read in full)."
+    },
+    {
+      "from": "1968",
+      "kind": "knockout",
+      "rounds": "F",
+      "legs": 2,
+      "order": [
+        "POINTS"
+      ],
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09: the final over two legs on points, a neutral play-off if level, as 1966 (the later years differed in detail: placeholder, D30)."
+    },
+    {
+      "from": "1969",
+      "kind": "groups",
+      "rounds": "1",
+      "groups": 4,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 2,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1969_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): four first-round groups of four (en Wikipedia 1969; Group 3 needed a play-off, Olimpia 2-1 Bolívar), the top two through."
+    },
+    {
+      "from": "1969",
+      "kind": "groups",
+      "rounds": "2",
+      "groups": 2,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "holders": true,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1969_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D30): the later rounds of 1969-70 (three zones, semi-finals A and B as printed) simplified to two semi-final groups with the holders, the winners to the final."
+    },
+    {
+      "from": "1969",
+      "kind": "knockout",
+      "rounds": "F",
+      "legs": 2,
+      "order": [
+        "POINTS"
+      ],
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1969_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09: the final over two legs on points, a neutral play-off if level, as 1966 (the later years differed in detail: placeholder, D30)."
+    },
+    {
+      "from": "1971",
+      "kind": "groups",
+      "rounds": "1",
+      "groups": 5,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 2,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1971_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): five first-round groups of four (en Wikipedia 1971), the top two through."
+    },
+    {
+      "from": "1971",
+      "kind": "groups",
+      "rounds": "2",
+      "groups": 2,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "holders": true,
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1971_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D30): the semi-final groups of 3 simplified to two groups with the holders, the winners to the final (placeholder)."
+    },
+    {
+      "from": "1971",
+      "kind": "knockout",
+      "rounds": "F",
+      "legs": 2,
+      "order": [
+        "POINTS"
+      ],
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1971_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09: the final over two legs on points, a neutral play-off if level, as 1966 (the later years differed in detail: placeholder, D30)."
+    },
+    {
+      "from": "1972",
+      "kind": "groups",
+      "rounds": "1",
+      "groups": 5,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1972_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): five first-round groups (4, 4, 4, 4, 3), two countries each, the winners only through (en Wikipedia 1972)."
+    },
+    {
+      "from": "1972",
+      "kind": "groups",
+      "rounds": "2",
+      "groups": 2,
+      "groupSize": 4,
+      "legs": 2,
+      "draw": "regional",
+      "qualify": 1,
+      "points": [
+        2,
+        1,
+        0
+      ],
+      "order": [
+        "POINTS"
+      ],
+      "tie": [
+        "PLAYOFF_NEUTRAL",
+        "EXTRA_TIME",
+        "COIN_TOSS"
+      ],
+      "holders": true,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1972_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09: the five winners and the holders Nacional in two groups of three, the winners to the final (Independiente v Universitario, en Wikipedia 1972)."
+    },
+    {
+      "from": "1972",
+      "kind": "knockout",
+      "rounds": "F",
+      "legs": 2,
+      "order": [
+        "POINTS"
+      ],
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1972_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09: the final over two legs on points, a neutral play-off if level, as 1966 (the later years differed in detail: placeholder, D30)."
+    }
+  ],
+  "field": [
+    {
+      "from": "1967",
+      "confidence": "placeholder",
+      "placeholderName": "Champions of {0}",
+      "rating": 1480,
+      "notes": "CONT-16a (D30), as CONT-11 for UEFA: from 1967, until an edition's entrants are staged, one placeholder entrant per country slot that neither the qualification graph nor the edition's `entries` fill. Ratings guessed per country.",
+      "slots": [
+        {
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "season": "1965",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1965_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa65.html"
+      ],
+      "notes": "CONT-16a: the final from the staged RP-26a rows (copalibertadores_1965.csv F, F-PO): Independiente 1-0 and 1-3 against Penarol, then 4-1 in the play-off in Santiago; the holders of 1966.",
+      "final": {
+        "date": "1965-04-15",
+        "winner": "Independiente",
+        "runnerUp": "Peñarol",
+        "score": "4-1",
+        "extraTime": false,
+        "venue": "Estadio Nacional",
+        "city": "Santiago"
+      }
+    },
+    {
+      "season": "1966",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1966_Copa_Libertadores",
+        "https://www.rsssf.org/sacups/copa66.html"
+      ],
+      "notes": "CONT-16a: the 14 entrants beside Argentina's (champions Boca Juniors and runners-up River Plate, from the qualification graph) and the holders (Independiente), from the staged RP-26b participants; Brazil stayed out. Names as printed; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country.",
+      "entries": [
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1640
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1610
+        },
+        {
+          "club": "Universidad Católica",
+          "country": "chile",
+          "rating": 1540
+        },
+        {
+          "club": "Universidad de Chile",
+          "country": "chile",
+          "rating": 1540
+        },
+        {
+          "club": "Guaraní",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Olimpia",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Alianza Lima",
+          "country": "peru",
+          "rating": 1490
+        },
+        {
+          "club": "Emelec",
+          "country": "ecuador",
+          "rating": 1460
+        },
+        {
+          "club": "9 de Octubre",
+          "country": "ecuador",
+          "rating": 1440
+        },
+        {
+          "club": "Jorge Wilstermann",
+          "country": "bolivia",
+          "rating": 1430
+        },
+        {
+          "club": "Municipal",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Deportivo Italia",
+          "country": "venezuela",
+          "rating": 1380
+        },
+        {
+          "club": "Lara",
+          "country": "venezuela",
+          "rating": 1360
+        }
+      ],
+      "final": {
+        "date": "1966-05-20",
+        "winner": "Peñarol",
+        "runnerUp": "River Plate",
+        "score": "4-2",
+        "extraTime": true,
+        "venue": "Estadio Nacional",
+        "city": "Santiago"
+      }
+    },
+    {
+      "season": "1967",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1967_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): the foreign entrants as en Wikipedia prints them (each association's champion and runner-up of 1966), names only; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country. Argentina: Racing Club (1966 champion) and River Plate (1966 runner-up), from the qualification graph, with the holders Peñarol. Santos declined to play and is left out.",
+      "entries": [
+        {
+          "club": "Bolívar",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "31 de Octubre",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Cruzeiro",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "Universidad Católica",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Colo-Colo",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Santa Fe",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Independiente Medellín",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Barcelona",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Emelec",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Cerro Porteño",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Guaraní",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Sport Boys",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Deportivo Italia",
+          "country": "venezuela",
+          "rating": 1370
+        },
+        {
+          "club": "Deportivo Galicia",
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    },
+    {
+      "season": "1968",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1968_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): the foreign entrants as en Wikipedia prints them (each association's champion and runner-up of 1967), names only; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country. Argentina: Independiente (1967 Nacional champion) and Estudiantes (La Plata) (1967 Nacional runner-up), from the qualification graph, with the holders Racing Club.",
+      "entries": [
+        {
+          "club": "Jorge Wilstermann",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Always Ready",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Palmeiras",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "Náutico",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "Universidad de Chile",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Universidad Católica",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Deportivo Cali",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Millonarios",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "El Nacional",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Emelec",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Guaraní",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Libertad",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Sporting Cristal",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Deportivo Portugués",
+          "country": "venezuela",
+          "rating": 1370
+        },
+        {
+          "club": "Deportivo Galicia",
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    },
+    {
+      "season": "1969",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1969_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): the foreign entrants as en Wikipedia prints them (each association's champion and runner-up of 1968), names only; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country. Argentina: no Argentine league place: en Wikipedia prints the second berth as None and Estudiantes (La Plata) enter only as the holders; no reason is printed in the sources read; 1968 was the Metropolitano of San Lorenzo and the Nacional of Vélez Sarsfield. Brazil sent no club (CBD format dispute).",
+      "entries": [
+        {
+          "club": "Bolívar",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Litoral",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Santiago Wanderers",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Universidad Católica",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Unión Magdalena",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Deportivo Cali",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Deportivo Quito",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Barcelona",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Olimpia",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Cerro Porteño",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Sporting Cristal",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Juan Aurich",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Unión Deportiva Canarias",
+          "country": "venezuela",
+          "rating": 1370
+        },
+        {
+          "club": "Deportivo Italia",
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    },
+    {
+      "season": "1970",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1970_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): the foreign entrants as en Wikipedia prints them (each association's champion and runner-up of 1969), names only; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country. Argentina: Boca Juniors (1969 Nacional champion) and River Plate (1969 Nacional runner-up, second-place play-off v San Lorenzo, RSSSF arg69), with the holders Estudiantes (La Plata). Brazil sent no club (CBF still disagreed with the format).",
+      "entries": [
+        {
+          "club": "Universitario de La Paz",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Bolívar",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Universidad de Chile",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Rangers",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Deportivo Cali",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "América de Cali",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "LDU Quito",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "América de Quito",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Guaraní",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Olimpia",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Defensor Arica",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Deportivo Galicia",
+          "country": "venezuela",
+          "rating": 1370
+        },
+        {
+          "club": "Valencia",
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    },
+    {
+      "season": "1971",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1971_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): the foreign entrants as en Wikipedia prints them (each association's champion and runner-up of 1970), names only; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country. Argentina: Boca Juniors (1970 Nacional champion; removed after an abandoned match in Group 1) and Rosario Central (1970 Nacional runner-up), with the holders Estudiantes (La Plata).",
+      "entries": [
+        {
+          "club": "Chaco Petrolero",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "The Strongest",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Fluminense",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "Palmeiras",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "Colo-Colo",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Unión Española",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Deportivo Cali",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Junior",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Barcelona",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Emelec",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Cerro Porteño",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Guaraní",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Sporting Cristal",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Nacional",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Deportivo Galicia",
+          "country": "venezuela",
+          "rating": 1370
+        },
+        {
+          "club": "Deportivo Italia",
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    },
+    {
+      "season": "1972",
+      "confidence": "unverified",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1972_Copa_Libertadores"
+      ],
+      "notes": "ARGD-09 (D87): the foreign entrants as en Wikipedia prints them (each association's champion and runner-up of 1971), names only; ratings are placeholder Elo-style points for the background tie model (D30), guessed per country. Argentina: Independiente (1971 Metropolitano winner) and Rosario Central (1971 Nacional winner), with the holders Nacional (Uruguay).",
+      "entries": [
+        {
+          "club": "Oriente Petrolero",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Chaco Petrolero",
+          "country": "bolivia",
+          "rating": 1420
+        },
+        {
+          "club": "Atlético Mineiro",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "São Paulo",
+          "country": "brazil",
+          "rating": 1620
+        },
+        {
+          "club": "Unión San Felipe",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Universidad de Chile",
+          "country": "chile",
+          "rating": 1530
+        },
+        {
+          "club": "Santa Fe",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Atlético Nacional",
+          "country": "colombia",
+          "rating": 1480
+        },
+        {
+          "club": "Barcelona",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "América de Quito",
+          "country": "ecuador",
+          "rating": 1450
+        },
+        {
+          "club": "Cerro Porteño",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Olimpia",
+          "country": "paraguay",
+          "rating": 1500
+        },
+        {
+          "club": "Universitario",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Alianza Lima",
+          "country": "peru",
+          "rating": 1500
+        },
+        {
+          "club": "Peñarol",
+          "country": "uruguay",
+          "rating": 1600
+        },
+        {
+          "club": "Valencia",
+          "country": "venezuela",
+          "rating": 1370
+        },
+        {
+          "club": "Deportivo Italia",
+          "country": "venezuela",
+          "rating": 1370
+        }
+      ]
+    }
+  ]
+}

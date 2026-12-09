@@ -1,0 +1,362 @@
+[
+  {
+    "id": "irish-league",
+    "country": "ireland",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_irish-league_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "league-of-ireland",
+    "country": "republic-of-ireland",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_league-of-ireland_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "belgian-first-division",
+    "country": "belgium",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_belgian-first-division_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "austrian-nationalliga",
+    "country": "austria",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_austrian-nationalliga_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "swiss-nationalliga-a",
+    "country": "switzerland",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_swiss-nationalliga-a_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "swedish-allsvenskan",
+    "country": "sweden",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_swedish-allsvenskan_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "norwegian-first-division",
+    "country": "norway",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_norwegian-first-division_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "danish-first-division",
+    "country": "denmark",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_danish-first-division_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "finnish-mestaruussarja",
+    "country": "finland",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_finnish-mestaruussarja_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "icelandic-first-division",
+    "country": "iceland",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_icelandic-first-division_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "soviet-class-a",
+    "country": "soviet-union",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_soviet-class-a_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "polish-i-liga",
+    "country": "poland",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_polish-i-liga_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "czechoslovak-first-league",
+    "country": "czechoslovakia",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_czechoslovak-first-league_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "hungarian-nb-i",
+    "country": "hungary",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "CY",
+    "firstYear": 1965,
+    "textKey": "foreign_hungarian-nb-i_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "romanian-divizia-a",
+    "country": "romania",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_romanian-divizia-a_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "bulgarian-a-group",
+    "country": "bulgaria",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_bulgarian-a-group_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "east-german-oberliga",
+    "country": "east-germany",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_east-german-oberliga_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "albanian-kategoria-e-pare",
+    "country": "albania",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_albanian-kategoria-e-pare_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "yugoslav-prva-liga",
+    "country": "yugoslavia",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "AM",
+    "firstYear": 1965,
+    "textKey": "foreign_yugoslav-prva-liga_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "greek-alpha-ethniki",
+    "country": "greece",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "SJ",
+    "firstYear": 1965,
+    "textKey": "foreign_greek-alpha-ethniki_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "turkish-first-league",
+    "country": "turkey",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "SJ",
+    "firstYear": 1965,
+    "textKey": "foreign_turkish-first-league_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "cypriot-first-division",
+    "country": "cyprus",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "SJ",
+    "firstYear": 1965,
+    "textKey": "foreign_cypriot-first-division_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "maltese-premier-league",
+    "country": "malta",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "SJ",
+    "firstYear": 1965,
+    "textKey": "foreign_maltese-premier-league_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  },
+  {
+    "id": "luxembourg-nationaldivision",
+    "country": "luxembourg",
+    "tier": "T3",
+    "level": 0,
+    "detail": "scores",
+    "calendar": "SJ",
+    "firstYear": 1965,
+    "textKey": "foreign_luxembourg-nationaldivision_name",
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/WORLD_1965.md"
+    ],
+    "notes": "W65-11 shell: an L0 (scores) entry until researched; no CSV yet, so the runtime manifest foreign/leagues.json does not list it (W65-07 adds the resource when its tables land)."
+  }
+]

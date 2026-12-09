@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,fk-vojvodina,30,17,9,4,53,28,43,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,2,dinamo-zagreb,30,13,9,8,49,35,35,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,3,fk-velez-mostar,30,14,7,9,48,37,35,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,4,hnk-rijeka,30,14,5,11,46,40,33,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,5,red-star-belgrade,30,12,7,11,54,54,31,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,6,ofk-belgrade,30,10,10,10,58,50,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,7,fk-radnicki-nis,30,10,9,11,44,35,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,8,nk-olimpija-ljubljana,30,11,7,12,43,47,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,9,fk-sarajevo,30,10,9,11,40,44,29,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,10,fk-vardar,30,12,4,14,47,44,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,11,partizan-belgrade,30,10,8,12,45,47,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,12,fk-zeljeznicar-sarajevo,30,12,8,10,35,36,26,"6 points deducted (Planinić affair, printed footnote)",SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,13,hajduk-split,30,11,8,11,45,37,25,"5 points deducted (Planinić affair, printed)",SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,14,nk-zagreb,30,9,7,14,39,58,25,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,15,radnicki-beograd-1965,30,7,11,12,32,53,25,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League
+1965-66,16,nk-tresnjevka-1965,30,6,6,18,41,74,13,"relegated (printed); 5 points deducted (Planinić affair, printed)",SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Yugoslav_First_League

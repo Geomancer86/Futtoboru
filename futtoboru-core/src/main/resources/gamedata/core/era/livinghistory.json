@@ -1,0 +1,44 @@
+{
+  "description": "W-05 (WORLD_SETTINGS 4.4): the constants of Living History meetings. Levels are 0..1 with 0.5 = the era baseline (PressureLedger). All placeholder (D30): no tuning until playtesters complain.",
+  "formation": 0.60,
+  "urgent": 0.80,
+  "streakMonths": 3,
+  "streakWindow": 12,
+  "streakWindowMonths": 10,
+  "boundSeasons": 8,
+  "lawsPerBodyYear": 3,
+  "returnBonus": 0.05,
+  "voteBand": 0.25,
+  "ownState": 0.10,
+  "conservatism": 0.05,
+  "narrowly": 0.05,
+  "purchaseLagMonths": 24,
+  "roughPlayEase": 0.5,
+  "outlook": {
+    "fa": {"injuries": 0.05, "crowd-safety": 0.05, "scoring": 0.0, "competitiveness": -0.05},
+    "sfa": {"injuries": 0.0, "crowd-safety": 0.05, "scoring": 0.05, "competitiveness": 0.05},
+    "faw": {"injuries": 0.05, "crowd-safety": 0.0, "scoring": 0.0, "competitiveness": 0.0},
+    "ifa": {"injuries": 0.0, "crowd-safety": 0.0, "scoring": -0.05, "competitiveness": 0.0}
+  },
+  "outlookNote": "W-07 placeholders (D30): each association's era lean per pressure word, added to the support; + favours a law on that word, - resists it.",
+  "hazards": {
+    "crowd-collapse": {"base": 0.002, "gateDays": 60, "fullFrom": 0.8, "ageYears": 40, "deadMax": 6, "injuredPerDead": 8,
+      "lossShare": 0.2, "fine": 50, "followUpDays": 30, "pressure": "crowd-safety", "bump": 0.15, "windowMonths": 12},
+    "club-collapse": {"base": 0.01, "minDebtLevel": 2, "foldBalance": 300, "followUpDays": 30, "pressure": "solvency,league-size",
+      "bump": 0.15, "windowMonths": 12},
+    "bribery-scandal": {"base": 0.004, "minDebtLevel": 1, "pointsOff": 2, "banDays": 90, "officialBanDays": 180, "followUpDays": 30,
+      "pressure": "discipline,solvency", "bump": 0.12, "windowMonths": 12},
+    "fatal-accident": {"base": 0.004, "injuryDays": 90, "minMatches": 4, "baseline": 40, "minRatio": 1.0,
+      "postponeDays": 7, "followUpDays": 30, "pressure": "injuries", "bump": 0.15, "windowMonths": 12},
+    "pitch-riot": {"base": 0.01, "gateDays": 60, "fullFrom": 0.8, "lossShare": 0.1, "fine": 30, "abandonMinute": 60,
+      "followUpDays": 30, "pressure": "officiating-disputes,crowd-safety", "bump": 0.12, "windowMonths": 12},
+    "official-fraud": {"base": 0.004, "moneyFrom": 100, "lossShare": 0.4, "followUpDays": 30, "pressure": "solvency",
+      "bump": 0.12, "windowMonths": 12}
+  },
+  "hazardsNote": "W-09/W-10/W-10b placeholders (D30): monthly base chance x cause per club; cause measures in engine/era/Hazards.",
+  "confidence": "placeholder",
+  "sources": [
+    "docs/design/WORLD_SETTINGS.md section 4.4",
+    "docs/ROADMAP.md D63 Q3 (8 seasons, 3 laws per body per year)"
+  ]
+}

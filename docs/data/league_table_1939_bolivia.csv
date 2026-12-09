@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1939,1,atletico-alianza-la-paz,6,4,1,1,21,8,13,first on points with Bolivar (printed 1); lost the playoff 1-3 to Bolivar,SRC:https://www.rsssf.org/tablesb/bol39.html
+1939,1,bolivar-la-paz,6,4,1,1,13,5,13,first on points with Alianza (printed 1); won the playoff 3-1; champions,SRC:https://www.rsssf.org/tablesb/bol39.html
+1939,3,the-strongest,6,3,2,1,16,9,8,,SRC:https://www.rsssf.org/tablesb/bol39.html
+1939,4,ferroviario-la-paz,6,3,2,1,18,14,8,"printed ""Ferroviario"" (first stage ""Ferrroviario"")",SRC:https://www.rsssf.org/tablesb/bol39.html
+1939,5,atletico-la-paz,6,2,0,4,11,12,4,,SRC:https://www.rsssf.org/tablesb/bol39.html
+1939,6,atletico-ayacucho-la-paz,6,1,1,4,6,14,3,,SRC:https://www.rsssf.org/tablesb/bol39.html
+1939,7,san-calixto-la-paz,6,0,1,5,9,32,1,,SRC:https://www.rsssf.org/tablesb/bol39.html

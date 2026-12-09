@@ -200,14 +200,19 @@ class FullSeasonTests extends BaseTest {
     void everyCupEntrantIsKnockedOutOnceExceptTheWinner() {
         CompetitionEdition cup = first.cupEdition;
         int entrants = cup.getParticipantClubsIds().size();
-        assertEquals(32, entrants, "1888-89 FA Cup proper: 32 clubs");
+        // FIX-CUPBOT: the 32 of the real first round proper and the three League clubs out of the real qualifying
+        // rounds (Bolton, Everton, Stoke), who play one qualifying round here instead (D17)
+        assertEquals(35, entrants, "1888-89 FA Cup: 32 clubs and three League clubs in a qualifying round");
         // every decided tie (a won match: the first match or its replay) knocks one club out
         Map<Long, Integer> losses = new HashMap<>();
         for (Match m : first.cupMatches) {
             if (!Boolean.TRUE.equals(m.getIsPlayed())) {
                 fail("unplayed cup tie left: " + m.getBracketPath());
             }
-            if (m.getHomeGoals().intValue() != m.getAwayGoals().intValue()) {
+            if (m.getWalkoverClubId() != null) { // FIX-LINDEBT3: a scratched tie knocks the club that scratched out
+                losses.merge(m.getWalkoverClubId().equals(m.getHomeClubId()) ? m.getAwayClubId() : m.getHomeClubId(), 1,
+                        Integer::sum);
+            } else if (m.getHomeGoals().intValue() != m.getAwayGoals().intValue()) {
                 Long loser = m.getHomeGoals() > m.getAwayGoals() ? m.getAwayClubId() : m.getHomeClubId();
                 losses.merge(loser, 1, Integer::sum);
             }
@@ -242,8 +247,8 @@ class FullSeasonTests extends BaseTest {
         Set<Long> clubsWithSheets = new HashSet<>();
         int played = 0;
         for (Match m : all) {
-            if (m.getIsPlayed() == null || !m.getIsPlayed()) {
-                continue;
+            if (m.getIsPlayed() == null || !m.getIsPlayed() || m.getWalkoverClubId() != null) {
+                continue; // FIX-LINDEBT3: a walkover is settled without a match, so without team sheets
             }
             played++;
             for (boolean home : new boolean[] { true, false }) {
@@ -259,8 +264,28 @@ class FullSeasonTests extends BaseTest {
                     assertFalse(out.contains(id), club.getName() + ": man " + id + " played while injured, match "
                             + m.getId());
                 }
-                assertEquals(Math.min(11, squad.size() - out.size()), sheet.selectedCount(),
-                        club.getName() + " in match " + m.getId() + " (" + out.size() + " injured)");
+                // FIX-RED7: the men in the squad on the match day (a man released in mid-season, SQD-01, or signed
+                // later is in the season's men but could not play that day); injured men among them are out
+                Set<Long> thatDay = first.squadOn.getOrDefault(clubId, Map.of())
+                        .getOrDefault(m.getMatchDateTime().toLocalDate(), squad);
+                // FIX-AIMONEY: the men out by Availability that morning when it was recorded (an injury from a friendly
+                // or training, which no League or Cup match records, a registration pending, discipline, gone home);
+                // else those still out from injuries in its earlier matches
+                Map<Long, String> otherwise = first.otherwiseOutOn.getOrDefault(clubId, Map.of())
+                        .get(m.getMatchDateTime().toLocalDate());
+                int outThatDay = 0;
+                if (otherwise != null) {
+                    for (Long id : otherwise.keySet()) {
+                        outThatDay += thatDay.contains(id) ? 1 : 0;
+                    }
+                } else {
+                    for (Long id : out) {
+                        outThatDay += id < 0 || thatDay.contains(id) ? 1 : 0; // id < 0: gone at the rollover since
+                    }
+                }
+                assertEquals(Math.min(11, thatDay.size() - outThatDay), sheet.selectedCount(),
+                        club.getName() + " in match " + m.getId() + " (" + out.size() + " injured, out that morning "
+                                + otherwise + ")");
                 assertTrue(squad.containsAll(sheet.selectedIds()), club.getName() + ": squad men only");
                 assertTrue(sheet.isSelected(sheet.getCaptainId()), club.getName() + ": the captain plays");
                 for (Long scorer : home ? m.getHomeScorerIds() : m.getAwayScorerIds()) {
@@ -346,8 +371,15 @@ class FullSeasonTests extends BaseTest {
                 .CommitteeManager.MSG_EXPECTATIONS.equals(m.getMessageType())).count();
         long reviews = first.save.getAllMessages().stream().filter(m -> com.rndmodgames.futtoboru.engine.committee
                 .CommitteeManager.MSG_REVIEW.equals(m.getMessageType())).count();
-        if (first.save.getCurrentClub() != null) {
-            assertEquals(2, expectations, "1888-89 and 1889-90");
+        Club own = first.save.getCurrentClub();
+        if (own != null) {
+            // FIX-FULLSEASON: re-pinned from 2 on purpose. CLUB-ARRIVALS (b2024ee5b @ 9ff6d361) brings Darwen and
+            // Sunderland Albion in at the 1 April 1889 handover; seed 1888 elects them on 28 April over Preston (bottom
+            // four) and Derby. A club outside the League sets its expectations on 1 August (readyForExpectations), after
+            // this run ends on 1 May: one letter then, two while the player's club stays in the League.
+            boolean stays = first.league.getLeagueClubs().contains(own);
+            assertEquals(stays ? 2 : 1, expectations, stays ? "1888-89 and 1889-90" : "1888-89 (voted out: 1 August next)");
+            assertEquals(stays ? 1889 : 1888, own.getCommittee().getSeasonYear().intValue());
         }
         assertEquals(1, reviews, "the 1888-89 review");
         assertEquals(committees(first), committees(second));
@@ -397,7 +429,9 @@ class FullSeasonTests extends BaseTest {
             for (CompetitionEdition e : c.getEditions()) {
                 editions += e.getName() != null && e.getName().contains("1888-89") ? 1 : 0;
             }
-            assertEquals(1, editions, c.getName() + " has one 1888-89 edition");
+            // FIX-REDDEV: a cup listed before its first season (C2-18a openFrom: the League Cup from 1965) has none
+            int expected = com.rndmodgames.futtoboru.engine.cup.NationalCups.opens(c, 1888) ? 1 : 0;
+            assertEquals(expected, editions, c.getName() + " has " + expected + " 1888-89 edition");
         }
         // P2-9: the league too; the season's edition is the one from season.json, the next season comes once
         for (String season : new String[] { "1888-89", "1889-90" }) {
@@ -409,7 +443,9 @@ class FullSeasonTests extends BaseTest {
         }
         assertEquals("football-league-1888-89", first.leagueEdition.getDataId());
         for (Competition c : first.save.getAllLeagues()) {
-            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType())) {
+            // FIX-DEVREDS2: a league the pyramid holds before it is founded (the Second Division of 1892, in the world
+            // since C2-03's pyramid data) has no edition yet: nothing to count twice
+            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && !c.getEditions().isEmpty()) {
                 int editions = 0;
                 for (CompetitionEdition e : c.getEditions()) {
                     editions += e.getName() != null && e.getName().contains("1888-89") ? 1 : 0;
@@ -482,7 +518,10 @@ class FullSeasonTests extends BaseTest {
             LocalDate d = m.getMatchDateTime().toLocalDate();
             leagueFirst = leagueFirst == null || d.isBefore(leagueFirst) ? d : leagueFirst;
             leagueLast = leagueLast == null || d.isAfter(leagueLast) ? d : leagueLast;
-            assertEquals(DayOfWeek.SATURDAY, d.getDayOfWeek(), "league match " + m.getId() + " on " + d);
+            // POST-01: a match put off by frost was fixed for a Saturday and rearranged for a weekday (not Fri/Sun)
+            LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d;
+            assertEquals(DayOfWeek.SATURDAY, fixed.getDayOfWeek(), "league match " + m.getId() + " on " + fixed);
+            assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + m.getId());
             assertTrue(!d.isBefore(LocalDate.of(1888, 9, 1)) && !d.isAfter(LocalDate.of(1889, 4, 30)),
                     "league match " + m.getId() + " within September 1888 - April 1889: " + d);
         }
@@ -503,11 +542,20 @@ class FullSeasonTests extends BaseTest {
             if (path.endsWith("R")) {
                 LocalDate tie = tieDays.get(path.substring(0, path.length() - 1));
                 assertNotNull(tie, "replay " + path + " of a tie");
-                long after = java.time.temporal.ChronoUnit.DAYS.between(tie, d);
-                assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + d);
+                // POST-01: a replay put off by frost is judged on the day it was fixed (FIX-SCRATCHPRO: Derby now
+                // travel, and their replay with Wrexham, fixed for 25 Feb 1889, was called off twice to the 27th)
+                LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d;
+                long after = java.time.temporal.ChronoUnit.DAYS.between(tie, fixed);
+                assertTrue(after >= 2 && after <= 7, "replay " + path + " in the week after the tie: " + tie + " -> " + fixed);
                 assertNotEquals(DayOfWeek.SUNDAY, d.getDayOfWeek(), "no football on Sunday: " + path);
+            } else if (m.getRound() <= first.cupEdition.getQualifyingRounds()) {
+                // FIX-CUPBOT: the qualifying round is played midweek before the first round proper; FIX-CUPDRAW: in
+                // the autumn, drawn when the cup opens, before the first round proper's draw
+                assertEquals(DayOfWeek.WEDNESDAY, d.getDayOfWeek(), "qualifying tie " + path + " on " + d);
+                assertTrue(d.isBefore(SeasonCalendar.forSeason(1888).cupFirstDraw()), "before the first draw: " + d);
             } else {
-                assertEquals(DayOfWeek.SATURDAY, d.getDayOfWeek(), "cup tie " + path + " on " + d);
+                LocalDate fixed = m.getPostponedFrom() != null ? m.getPostponedFrom().toLocalDate() : d; // POST-01
+                assertEquals(DayOfWeek.SATURDAY, fixed.getDayOfWeek(), "cup tie " + path + " on " + fixed);
                 Month month = d.getMonth();
                 assertTrue(month == Month.FEBRUARY || month == Month.MARCH, "32-club proper round in Feb-Mar: " + path + " " + d);
                 finalDay = finalDay == null || d.isAfter(finalDay) ? d : finalDay; // the last tie is the final
@@ -551,7 +599,11 @@ class FullSeasonTests extends BaseTest {
     void theFaCupOpensInOctoberIsDrawnRoundByRoundAndEndsAtNeutralGrounds() {
         assertEquals(LocalDate.of(1888, 10, 6), first.cupOpenedOn, "opened with the qualifying rounds");
         assertEquals(LocalDate.of(1888, 10, 6), first.cupEdition.getStartDate().toLocalDate());
-        assertEquals(LocalDate.of(1889, 1, 7), first.roundDrawnOn.get(1), "first round drawn in January");
+        // FIX-CUPDRAW: the qualifying round is drawn when the cup opens (the day its entry is known)
+        LocalDate qualifyingDrawn = first.roundDrawnOn.get(1);
+        assertNotNull(qualifyingDrawn, "qualifying round drawn");
+        assertTrue(!qualifyingDrawn.isBefore(LocalDate.of(1888, 10, 6)) && qualifyingDrawn.isBefore(LocalDate.of(1888, 10, 9)),
+                "qualifying round drawn when the cup opens: " + qualifyingDrawn);
 
         Map<Integer, LocalDate> roundDay = new HashMap<>();
         int lastRound = 0;
@@ -561,8 +613,10 @@ class FullSeasonTests extends BaseTest {
                 lastRound = Math.max(lastRound, m.getRound());
             }
         }
-        assertEquals(5, lastRound, "32 clubs: five rounds");
-        for (int r = 2; r <= lastRound; r++) {
+        assertEquals(6, lastRound, "a qualifying round and the five rounds of 32 clubs (FIX-CUPBOT)");
+        // FIX-CUPDRAW: the first round proper (the exempt clubs and the qualifiers) is drawn on the January draw day
+        assertEquals(LocalDate.of(1889, 1, 7), first.roundDrawnOn.get(2), "first round proper drawn in January");
+        for (int r = 3; r <= lastRound; r++) {
             LocalDate drawn = first.roundDrawnOn.get(r);
             assertNotNull(drawn, "round " + r + " drawn");
             assertTrue(!drawn.isBefore(roundDay.get(r - 1).plusDays(2)), "round " + r + " drawn on " + drawn
@@ -641,7 +695,11 @@ class FullSeasonTests extends BaseTest {
             }
         }
         assertTrue(clubs > 20, "clubs " + clubs);
-        assertTrue(renewed > 300, "most men were re-engaged: " + renewed);
+        // FIX-RED7: re-pinned from > 300 on purpose. FIX-DEBT (06b4132f) ties the 1 May offers to the club's last year
+        // of books (ClubBooks): a club that lost money or owes offers less and its men refuse the cut, so it signs
+        // cheaper men. Seed 1888: 260 of 594 re-engaged with the books, 365 without them (the old rule), so ~105 fewer
+        // is the books' doing, not a broken rollover; the floor still catches one (every club renewing almost no one).
+        assertTrue(renewed > 200, "many men were re-engaged: " + renewed);
         assertTrue(!first.save.getFreeAgents().isEmpty(), "men let go are free agents");
         for (com.rndmodgames.futtoboru.data.Player p : first.save.getFreeAgents()) {
             assertTrue(seen.add(p), "a free agent is in no squad");
@@ -723,8 +781,16 @@ class FullSeasonTests extends BaseTest {
         assertTrue(clubs.size() >= first.clubsAtStart, "clubs at the start " + first.clubsAtStart + ", now " + clubs.size());
         int weeks = -1;
         for (Club c : clubs) {
+            if (!first.clubIdsAtStart.contains(c.getId())) {
+                // FIX-DEVREDS2: CLUB-ARRIVALS (9ff6d361) brings a club founded during the year into the running game
+                // (Sheffield United, March 1889): it pays from the week it arrives, not the whole season
+                continue;
+            }
             Set<LocalDateTime> periods = new HashSet<>();
             for (com.rndmodgames.futtoboru.data.ClubExpenses e : c.getExpensesHistory()) {
+                if (com.rndmodgames.futtoboru.engine.recruitment.Shortlists.ONE_OFF.equals(e.getPeriodType())) {
+                    continue; // a one-off cost (advert, week away) is booked on the day it happens, not a weekly entry
+                }
                 assertTrue(periods.add(e.getPeriodStart()), c.getName() + ": one expense entry for the week of "
                         + e.getPeriodStart());
             }
@@ -753,6 +819,42 @@ class FullSeasonTests extends BaseTest {
         }
     }
 
+    /**
+     * POST-01: over the seeded 1888-89 season frost and flood put off a few League and Cup matches (plausible, few:
+     * placeholder odds); each one was still played, a League match by the closing, and both seeds put off the same.
+     */
+    @Test
+    void frostPutsOffAFewMatchesAndEachIsStillPlayed() {
+        List<Match> all = new ArrayList<>(first.leagueMatches);
+        all.addAll(first.cupMatches);
+        int putOff = 0;
+        LocalDate closing = com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.forSeason(1888).leagueClosing();
+        StringBuilder which = new StringBuilder();
+        for (Match m : all) {
+            if (m.getPostponedFrom() == null) {
+                continue;
+            }
+            putOff++;
+            which.append(m.getPostponedFrom().toLocalDate()).append("->").append(m.getMatchDateTime().toLocalDate())
+                    .append(' ');
+            assertTrue(Boolean.TRUE.equals(m.getIsPlayed()), "a postponed match is played: " + m.getId());
+            assertTrue(m.getMatchDateTime().isAfter(m.getPostponedFrom()), "rearranged later");
+            if (m.getMatchType() == Match.LEAGUE_MATCH) {
+                assertFalse(m.getMatchDateTime().toLocalDate().isAfter(closing), "by the closing: " + which);
+            }
+        }
+        int again = 0;
+        for (Match m : second.leagueMatches) {
+            again += m.getPostponedFrom() != null ? 1 : 0;
+        }
+        for (Match m : second.cupMatches) {
+            again += m.getPostponedFrom() != null ? 1 : 0;
+        }
+        System.out.println("POST-01 season postponements: " + putOff + " " + which);
+        assertEquals(putOff, again, "the same seed puts off the same matches");
+        assertTrue(putOff <= 12, "few postponements: " + putOff + " " + which);
+    }
+
     @Test
     void theSameSeedPlaysTheSameSeason() {
         assertEquals(first.tableFingerprint(), second.tableFingerprint(), "same final table");
@@ -779,6 +881,8 @@ class FullSeasonTests extends BaseTest {
         int drawsRead;
         /** P2-13: clubs the new game lists (each once). */
         int clubsAtStart;
+        /** FIX-DEVREDS2: the ids of those clubs (a club arriving later, CLUB-ARRIVALS, is not among them) */
+        Set<Long> clubIdsAtStart = new HashSet<>();
         int days;
         long millis;
         List<String> errors = new ArrayList<>();
@@ -789,12 +893,47 @@ class FullSeasonTests extends BaseTest {
         List<String> shortAfterRollover;
         /** G-04: every man of each club's squad (player ids by club id) before the 1 May contract rollover */
         Map<Long, Set<Long>> seasonMen = new HashMap<>();
+        /** FIX-RED7: each club's squad (player ids) at the start of each day, before the 1 May rollover */
+        Map<Long, Map<LocalDate, Set<Long>>> squadOn = new HashMap<>();
+        /**
+         * FIX-AIMONEY: the squad men out at the start of each day by {@code Availability} (an injury from a friendly or
+         * training, which no League or Cup match records, a registration pending, discipline, gone home), with why
+         */
+        Map<Long, Map<LocalDate, Map<Long, String>>> otherwiseOutOn = new HashMap<>();
         /** P2-14: the day the 1888-89 FA Cup opened, and the day each of its rounds was drawn */
         LocalDate cupOpenedOn;
         Map<Integer, LocalDate> roundDrawnOn = new HashMap<>();
+        /** LOAD-02: the game data the run's database is built from */
+        java.util.function.Supplier<GameData> data = GameData::loadDefault;
+        /** E19-SOAK: stop after this many game days (0: the whole season); {@link #cutShort} when it did. */
+        int dayLimit;
+        boolean cutShort;
+        /** DAY-PERF: wall time of the presses made on each game day (the day's matches are played on that date). */
+        Map<LocalDate, Long> dayNanos = new HashMap<>();
 
         static SeasonRun play(long seed) {
+            return play(seed, GameData::loadDefault);
+        }
+
+        /** LOAD-02: the same run on other game data (a test season pack, SeasonPackRolloverTests) */
+        static SeasonRun play(long seed, java.util.function.Supplier<GameData> data) {
+            return play(seed, data, 0);
+        }
+
+        /**
+         * E19-SOAK: {@code dayLimit} > 0 stops after that many game days (a cut-down run: no rollover, no
+         * {@link #collect()}, {@link #cutShort} true); 0 plays the whole season.
+         */
+        static SeasonRun play(long seed, java.util.function.Supplier<GameData> data, int dayLimit) {
+            return play(seed, data, dayLimit, null);
+        }
+
+        /** DAY-PERF: as above, with {@code stepClock} told each day step's name and cost (null: none). */
+        static SeasonRun play(long seed, java.util.function.Supplier<GameData> data, int dayLimit,
+                java.util.function.ObjLongConsumer<String> stepClock) {
             SeasonRun run = new SeasonRun();
+            run.data = data;
+            run.dayLimit = dayLimit;
             // Every error in main code goes through Log (LoggingStyleGuardTest keeps it that way).
             Log.ErrorListener recorder = (category, tag, message, error) ->
                     run.errors.add(category + (tag != null ? "/" + tag : "") + ": " + message
@@ -803,10 +942,13 @@ class FullSeasonTests extends BaseTest {
             long start = System.currentTimeMillis();
             try {
                 run.newGame(seed);
+                run.engine.setStepClock(stepClock);
                 run.shortAtStart = run.shortSquads();
                 run.playUntilRolledOver();
                 run.shortAfterRollover = run.shortSquads();
-                run.collect();
+                if (!run.cutShort) {
+                    run.collect();
+                }
             } finally {
                 Log.removeErrorListener(recorder);
             }
@@ -816,7 +958,7 @@ class FullSeasonTests extends BaseTest {
 
         /** What NewGameOverviewScreen's start button does, for a manager of Preston North End. */
         void newGame(long seed) {
-            DatabaseLoader.load(GameData.loadDefault(), RandomSource.seeded(seed));
+            DatabaseLoader.load(data.get(), RandomSource.seeded(seed));
             game = new Futtoboru(seed);
             save = new SaveGame();
             game.setCurrentGame(save);
@@ -838,7 +980,7 @@ class FullSeasonTests extends BaseTest {
             owner.setLastname("Manager");
             owner.setBirthDate(LocalDateTime.of(1850, 1, 1, 0, 0));
             save.setOwner(owner);
-            save.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority());
+            save.setMainAuthority(DatabaseLoader.getInstance().getMainAuthority().copyForGame());
             save.setSelectedCountries(new ArrayList<>(season.getCountries()));
             save.assignId(owner);
             save.getAllPersons().add(owner);
@@ -852,6 +994,9 @@ class FullSeasonTests extends BaseTest {
             com.rndmodgames.futtoboru.system.NewGameClubs.addTo(save, DatabaseLoader.getInstance().getCompetitions(),
                     save.getSelectedCountries());
             clubsAtStart = save.getAllClubs().size();
+            for (Club c : save.getAllClubs()) {
+                clubIdsAtStart.add(c.getId());
+            }
             owner.setCurrentClubId(startingClub.getId());
             save.getGameScripts().addAll(season.getSeasonScripts());
 
@@ -890,18 +1035,25 @@ class FullSeasonTests extends BaseTest {
                 if (days > DAY_BUDGET) {
                     break;
                 }
+                if (dayLimit > 0 && days >= dayLimit) {
+                    cutShort = true;
+                    return;
+                }
+                LocalDate pressedOn = save.getGameDate().toLocalDate();
+                long pressStart = System.nanoTime();
                 switch (engine.getNextGameAction()) {
                 case FuttoboruGameEngine.DRAW_ACTION:
                     readDrawMessages();
                     break;
                 case FuttoboruGameEngine.MATCH_PREVIEW_ACTION:
-                    engine.getMatchResult(); // the Match Result button, then Continue
-                    engine.continueGame();
+                    // the Match Result button, then Continue (PERF-2: the player's match computed with the day's)
+                    engine.playMatchAndContinue();
                     break;
                 default:
                     engine.continueGame();
                     break;
                 }
+                dayNanos.merge(pressedOn, System.nanoTime() - pressStart, Long::sum);
                 // a draw message delivered today: the player opens it before pressing Continue again
                 if (engine.getNextGameAction() == FuttoboruGameEngine.DRAW_ACTION) {
                     readDrawMessages();
@@ -910,12 +1062,27 @@ class FullSeasonTests extends BaseTest {
                 if (save.getContractsSeason() == null || save.getContractsSeason() < 1889) {
                     for (Club c : save.getAllClubs()) {
                         Set<Long> men = seasonMen.computeIfAbsent(c.getId(), k -> new HashSet<>());
+                        Set<Long> today = new HashSet<>();
                         for (com.rndmodgames.futtoboru.data.Player p : c.getPlayers()) {
                             men.add(p.getId());
+                            today.add(p.getId());
                         }
+                        squadOn.computeIfAbsent(c.getId(), k -> new HashMap<>())
+                                .put(save.getGameDate().toLocalDate(), today);
+                        Map<Long, String> otherwise = new HashMap<>();
+                        for (com.rndmodgames.futtoboru.data.Player p : c.getPlayers()) {
+                            com.rndmodgames.futtoboru.engine.injuries.Availability.Reason r =
+                                    com.rndmodgames.futtoboru.engine.injuries.Availability.of(p, save.getGameDate()).getReason();
+                            if (r != com.rndmodgames.futtoboru.engine.injuries.Availability.Reason.AVAILABLE) {
+                                otherwise.put(p.getId(), r.name());
+                            }
+                        }
+                        otherwiseOutOn.computeIfAbsent(c.getId(), k -> new HashMap<>())
+                                .put(save.getGameDate().toLocalDate(), otherwise);
                     }
                 }
                 if (isRolledOver()) {
+                    engine.getContractManager().answerProposal(null, false); // BUG-12: the manager signs the men proposed (re-pinned)
                     days = (int) java.time.temporal.ChronoUnit.DAYS.between(start, save.getGameDate());
                     return;
                 }
@@ -940,6 +1107,7 @@ class FullSeasonTests extends BaseTest {
                 for (Match m : c.getScheduledMatches()) {
                     if (e.getId().equals(m.getCompetitionEditionId()) && m.getRound() != null
                             && m.getHomeClubId() != null && m.getAwayClubId() != null
+                            && !com.rndmodgames.futtoboru.engine.cup.CupRounds.undrawn(save, m) // FIX-CUPBOT: a bye
                             && (m.getBracketPath() == null || !m.getBracketPath().endsWith("R"))) {
                         roundDrawnOn.putIfAbsent(m.getRound(), today);
                     }

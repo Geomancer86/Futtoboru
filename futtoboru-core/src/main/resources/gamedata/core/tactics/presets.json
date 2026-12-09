@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "confidence": "medium",
+  "notes": "TAC-09 (Tactics Core §10): sourced period presets. Each names steps of tactics/options.json (a setting left out plays the catalogue default) and cites where the way of playing is described. A preset loads into a club's library as a copy. TAC-05: the one-back offside trap (risky) uses the one-back 1-3-6 shape; it 'never took firm root' (Shearman p.348). Preston's defence is left independent: no source found for agreed man-for-man marking at Deepdale in 1888-89 (open flag).",
+  "presets": [
+    {
+      "id": "preston-passing",
+      "nameKey": "tac_preset_preston",
+      "descKey": "tac_preset_preston_desc",
+      "shape": "twoThreeFive",
+      "steps": {
+        "passing": "combination",
+        "height": "ground",
+        "centreHalf": "feeder",
+        "defence": "independent"
+      },
+      "notes": {},
+      "sources": [
+        {"tag": "H", "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field), Preston North End's combination"},
+        {"tag": "H", "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.342 (passing along the ground)"}
+      ]
+    },
+    {
+      "id": "olympic-long-passing",
+      "nameKey": "tac_preset_olympic",
+      "descKey": "tac_preset_olympic_desc",
+      "shape": "twoThreeFive",
+      "steps": {
+        "passing": "longRushes",
+        "height": "lofted",
+        "forwards": "hustle"
+      },
+      "notes": {},
+      "sources": [
+        {"tag": "H", "ref": "Blackburn Olympic, FA Cup final 1883; Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357"},
+        {"tag": "H", "ref": "Alcock, Football: The Association Game (1890; 1906 text read)"}
+      ]
+    },
+    {
+      "id": "old-dribbling",
+      "nameKey": "tac_preset_dribbling",
+      "descKey": "tac_preset_dribbling_desc",
+      "shape": "twoThreeFive",
+      "steps": {
+        "passing": "dribbling",
+        "forwards": "holdPlaces"
+      },
+      "notes": {},
+      "sources": [
+        {"tag": "H", "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 (the dribbling game and backing up)"},
+        {"tag": "H", "ref": "1888-89 match reports (Liverpool Mercury, Cricket and Football Field) (1888: 'that system has been exploded')"}
+      ]
+    },
+    {
+      "id": "sheffield-passing-on",
+      "nameKey": "tac_preset_sheffield",
+      "descKey": "tac_preset_sheffield_desc",
+      "shape": "twoThreeFive",
+      "steps": {
+        "passing": "longShort",
+        "wings": "toWings"
+      },
+      "notes": {},
+      "sources": [
+        {"tag": "H", "ref": "Alcock, Football: The Association Game (1890; 1906 text read), Cobbold on attack (long and short, the wings)"},
+        {"tag": "M", "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 (passing on in the north)"}
+      ]
+    },
+    {
+      "id": "one-back-offside-trap",
+      "nameKey": "tac_preset_one_back",
+      "descKey": "tac_preset_one_back_desc",
+      "shape": "oneThreeSix",
+      "steps": {
+        "backs": "playUp"
+      },
+      "notes": {},
+      "sources": [
+        {"tag": "H", "ref": "Shearman, Athletics and Football (Badminton Library, 1887/88), Association pp.336-357 p.348 (one back to put the forwards offside 'never took firm root')"}
+      ]
+    }
+  ]
+}

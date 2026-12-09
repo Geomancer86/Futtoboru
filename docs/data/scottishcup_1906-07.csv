@@ -1,0 +1,52 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,aberdeen,johnstone,0,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,arbroath,queens-park,1,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,arthurlie,st-mirren,1,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,ayr,cowdenbeath,2,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1907-02-02,celtic,clyde,2,1,,Celtic Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season;Celtic page prints 2 February 1907; the page round date is 26 January
+R1,,dumfries,port-glasgow-athletic,2,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only) NOTE PM: id dumfries (existing placeholder for this printed name; dumfries-fc had no record)
+R1,1907-01-26,falkirk,rangers,1,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Rangers_F.C._season
+R1,,galston,motherwell,2,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,1907-01-26,heart-of-midlothian,airdrieonians,0,0,,Tynecastle Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season
+R1,,hibernian,forfar-athletic,5,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,kilmarnock,clachnacuddin,1,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,maxwelltown-volunteers,greenock-morton,1,3,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,partick-thistle,dundee,0,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,raith-rovers,aberdeen-university,5,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,renton,st-bernards,0,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1,,third-lanark,st-johnstone,4,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,galston,motherwell,2,1,,,"https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);printed in the page section ""First round repeat"": the earlier game of the tie is listed in the first-round table"
+R1r,,kilmarnock,clachnacuddin,4,0,,,"https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);printed in the page section ""First round repeat"": the earlier game of the tie is listed in the first-round table"
+R1r,,partick-thistle,dundee,2,2,,,"https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only);printed in the page section ""First round repeat"": the earlier game of the tie is listed in the first-round table"
+R1r,,airdrieonians,heart-of-midlothian,1,2,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r2,,dundee,partick-thistle,5,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,johnstone,aberdeen,2,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,port-glasgow-athletic,dumfries,2,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only) NOTE PM: id dumfries (existing placeholder for this printed name; dumfries-fc had no record)
+R1r,,queens-park,arbroath,4,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r,,st-bernards,renton,1,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R1r2,1907-02-09,airdrieonians,heart-of-midlothian,0,2,,Broomfield Park,"https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season;Hearts page labels it ""R1 Replay""; the main page prints it as ""repeat replay"""
+R1r2,,renton,st-bernards,2,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1907-02-16,galston,rangers,0,4,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Rangers_F.C._season;Rangers page prints 16 February 1907; the page round date is 9 February
+R2,,hibernian,johnstone,1,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,1907-02-16,kilmarnock,heart-of-midlothian,0,0,,Rugby Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season
+R2,1907-02-09,greenock-morton,celtic,0,0,,Cappielow Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season
+R2,,queens-park,third-lanark,3,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,raith-rovers,ayr,4,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,renton,dundee,1,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2,,st-mirren,port-glasgow-athletic,4,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r,1907-02-16,celtic,greenock-morton,1,1,,Celtic Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season
+R2r,1907-02-23,heart-of-midlothian,kilmarnock,2,1,,Tynecastle Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season
+R2r,,johnstone,hibernian,0,5,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+R2r2,1907-02-23,celtic,greenock-morton,2,1,,Celtic Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season
+QF,1907-03-09,heart-of-midlothian,raith-rovers,2,2,,Tynecastle Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season
+QF,,hibernian,st-mirren,1,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,,queens-park,renton,4,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QF,1907-03-09,rangers,celtic,0,3,,Ibrox Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season https://en.wikipedia.org/wiki/1906%E2%80%9307_Rangers_F.C._season
+QFr,1907-03-23,raith-rovers,heart-of-midlothian,0,1,,Stark's Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season
+QFr,,st-mirren,hibernian,1,1,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+QFr2,,hibernian,st-mirren,2,0,,,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;tie's own date is not printed (the page prints the round's first-match date only)
+SF,1907-03-30,celtic,hibernian,0,0,,Celtic Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season
+SF,1907-03-30,heart-of-midlothian,queens-park,1,0,,Tynecastle Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season;venue from the Hearts page
+SFr,1907-04-06,hibernian,celtic,0,0,,Easter Road,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season
+SFr2,1907-04-13,celtic,hibernian,3,0,,Celtic Park,https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season
+F,1907-04-20,celtic,heart-of-midlothian,3,0,50000,Hampden Park,"https://en.wikipedia.org/wiki/1906%E2%80%9307_Scottish_Cup;date:https://en.wikipedia.org/wiki/1906%E2%80%9307_Celtic_F.C._season https://en.wikipedia.org/wiki/1906%E2%80%9307_Heart_of_Midlothian_F.C._season;goals Orr (pen), Somers (two goal markers printed); referee D. Philip"

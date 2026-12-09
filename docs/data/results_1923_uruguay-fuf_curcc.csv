@@ -1,0 +1,32 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1924-02-03,river-plate-fc-montevideo,curcc,0,5,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-27,curcc,uruguay-bequelo-montevideo,4,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos;played 65 min because the loser withdrew; page prints Uruguay Bequelo
+1924-01-24,curcc,miguelete-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-20,curcc,oriental-pocitos-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-16,curcc,penarol-del-plata-montevideo,0,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-13,curcc,san-carlos-taurino,6,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-10,curcc,roberto-chery-montevideo,4,2,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-06,curcc,triumph-juniors-montevideo,3,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1924-01-03,curcc,sportivo-miramar-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-12-30,curcc,sportivo-aguada-montevideo,9,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-12-27,curcc,solferino-montevideo,3,2,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-12-23,curcc,atletico-charley-montevideo,0,0,,"SRC:https://1891.uy/campeonatos/1/1923/partidos;suspended at 83 min after a protested goal and incidents; the page prints 0-0 and a note that a final 7 minutes without goals were played at Parque Colombo (the note reads 16/03/2024, text cut off); the printed table counts a Penarol win, so the result is not decided here"
+1923-12-16,sayago-montevideo,curcc,1,2,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-12-02,curcc,uruguayo-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-10-21,curcc,treinta-y-tres-uruguay-club,3,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-09-23,curcc,central-football-club-montevideo,1,2,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-09-20,curcc,misiones-football-club-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-09-16,curcc,sud-america-montevideo,7,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-08-19,curcc,livingstone-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-08-12,curcc,uruguay-for-ever-montevideo,6,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-08-05,curcc,defensor-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-07-29,curcc,reformers-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-07-22,curcc,roland-moor-montevideo,8,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-07-15,curcc,rosarino-central-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-07-08,curcc,las-piedras-futbol-club,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-07-01,curcc,firestone-montevideo,5,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-06-24,curcc,atletico-wanderers-montevideo,1,2,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-06-03,curcc,olimpia-montevideo,3,1,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-05-18,belvedere-montevideo,curcc,0,5,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-05-13,curcc,atletico-lito-montevideo,1,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos
+1923-05-06,curcc,colon-montevideo,2,0,,SRC:https://1891.uy/campeonatos/1/1923/partidos

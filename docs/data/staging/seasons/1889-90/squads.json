@@ -1,0 +1,1170 @@
+[
+  {
+    "club": "preston-north-end",
+    "ground": "deepdale",
+    "players": [
+      "james-trainer-1863",
+      "george-drummond-1865",
+      "bob-holmes-1867",
+      "bob-howarth-1865",
+      "johnny-graham-1857",
+      "bob-kelso-1865",
+      "fred-dewhurst-1863",
+      "jack-gordon-1861",
+      "jimmy-ross-1866",
+      "nick-ross-1863",
+      "sam-thomson-1862",
+      "jock-inglis-1859",
+      "billy-hendry-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Preston_North_End_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md). R-437: Kelso (May 1889) and Hendry (January 1890) added to the squad: their Wikipedia pages place them at Preston from those dates.",
+    "moves": [
+      {
+        "person": "bob-kelso-1865",
+        "from": "everton",
+        "to": "preston-north-end",
+        "date": "1889-05",
+        "source": "https://en.wikipedia.org/wiki/Bob_Kelso_(footballer)"
+      },
+      {
+        "person": "billy-hendry-1865",
+        "from": "stoke",
+        "to": "preston-north-end",
+        "date": "1890-01",
+        "source": "https://en.wikipedia.org/wiki/Billy_Hendry"
+      }
+    ]
+  },
+  {
+    "club": "everton",
+    "ground": "anfield",
+    "players": [
+      "robert-smalley-1865",
+      "andrew-hannah-1864",
+      "dan-doyle-1864",
+      "johnny-holt-1865",
+      "george-farmer-1865",
+      "alex-latta-1867",
+      "alec-brady-1865",
+      "fred-geary-1868",
+      "edgar-chadwick-1869",
+      "alf-milward-1865",
+      "charles-jolliffe-1865",
+      "robert-jones-1864",
+      "frank-sugg-1862",
+      "charlie-parry-1869",
+      "bob-cain-1866",
+      "harry-hammond-1868",
+      "jimmy-jamieson-1865",
+      "daniel-kirkwood-1865",
+      "willie-orr-1865",
+      "john-weir-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Everton_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md).",
+    "moves": [
+      {
+        "person": "alex-latta-1867",
+        "from": "dumbarton-athletic",
+        "to": "everton",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Alex_Latta"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Andrew_Hannah"
+      },
+      {
+        "person": "dan-doyle-1864",
+        "from": "bolton-wanderers",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "andrew-hannah-1864",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "alec-brady-1865",
+        "from": "renton",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      },
+      {
+        "person": "fred-geary-1868",
+        "from": "notts-rangers",
+        "to": "everton",
+        "date": "1889-07",
+        "source": "https://www.bluecorrespondent.co.uk/1889-90/july1889.html"
+      }
+    ]
+  },
+  {
+    "club": "west-bromwich-albion",
+    "ground": "stoney-lane",
+    "players": [
+      "billy-bassett-1869",
+      "jem-bayliss-1865",
+      "harry-green-1865",
+      "george-haynes-1866",
+      "ezra-horton-1864",
+      "jack-horton-1863",
+      "albert-millard-1866",
+      "tom-pearson-1866",
+      "charlie-perry-1864",
+      "joe-wilson-1865",
+      "george-woodhall-1864",
+      "bob-roberts-1859",
+      "luther-walker-1862",
+      "joe-reader-1866",
+      "george-timmins-1863",
+      "seth-powell-1862",
+      "james-pittaway-1865",
+      "sammy-nicholls-1865",
+      "charles-donnachie-1865",
+      "george-evans-1865-2"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_West_Bromwich_Albion_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+  },
+  {
+    "club": "burnley",
+    "ground": "turf-moor",
+    "players": [
+      "william-bury-1865",
+      "walter-cox-1865",
+      "jimmy-crabtree-1871",
+      "robert-duckworth-1865",
+      "dan-friel-1860",
+      "robert-haresnape-1866",
+      "jack-keenan-1865",
+      "sandy-lang-1865",
+      "bill-mcfettridge-1865",
+      "william-smith-1865",
+      "john-yates-1861",
+      "john-ashworth-1865",
+      "jimmy-hill-1865",
+      "archibald-kaye-1865",
+      "claude-lambie-1868",
+      "william-mccoll-1865",
+      "james-mcconnell-1865",
+      "alexander-mclardie-1865",
+      "daniel-spiers-1865",
+      "alec-stewart-1865",
+      "thomas-white-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Burnley_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+  },
+  {
+    "club": "notts-county",
+    "ground": "trent-bridge",
+    "players": [
+      "tom-widdowson-1863",
+      "jack-holland-1861",
+      "john-clements-1864",
+      "frank-guttridge-1863",
+      "henry-cursham-1863",
+      "alf-shelton-1865",
+      "charlie-shelton-1864",
+      "george-brown-1863",
+      "david-calderhead-1864",
+      "harry-daft-1866",
+      "albert-moore-1865",
+      "bill-hodder-1864",
+      "harry-jackson-1865",
+      "fred-weightman-1865",
+      "jimmy-oswald-1868",
+      "arthur-locker-1865",
+      "james-logan-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Notts_County_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md).",
+    "moves": [
+      {
+        "person": "david-calderhead-1864",
+        "from": "queen-of-the-south-wanderers",
+        "to": "notts-county",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/David_Calderhead"
+      }
+    ]
+  },
+  {
+    "club": "stoke",
+    "ground": "victoria-ground",
+    "players": [
+      "wilf-merritt-1865",
+      "bill-rowley-1863",
+      "tommy-clare-1865",
+      "edgar-montford-1864",
+      "alf-underwood-1869",
+      "davy-brodie-1863",
+      "davy-christie-1867",
+      "arthur-dixon-1867",
+      "albert-farmer-1864",
+      "billy-hendry-1865",
+      "bob-ramsay-1865",
+      "elijah-smith-1863",
+      "charlie-baker-1865",
+      "peter-coupar-1866",
+      "alf-edge-1865",
+      "freddie-gee-1865",
+      "wally-mcreddie-1871",
+      "jimmy-sayer-1865",
+      "harry-simpson-1869",
+      "bob-mccormick-1864",
+      "jack-eccles-1865",
+      "billy-dunn-1865",
+      "william-locker-1865",
+      "len-mudie-1865",
+      "jimmy-owen-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Stoke_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+  },
+  {
+    "club": "aston-villa",
+    "ground": "wellington-road",
+    "players": [
+      "jimmy-warner-1865",
+      "albert-aldridge-1863",
+      "jack-graham-1868",
+      "jimmy-cowan-1868",
+      "billy-dickson-1866",
+      "dennis-hodgetts-1863",
+      "albert-allen-1867",
+      "lewis-campbell-1864",
+      "archie-hunter-1859",
+      "tom-clarkson-1865",
+      "james-connor-1867",
+      "ike-moore-1867",
+      "arthur-hickton-1865",
+      "george-davis-1865",
+      "bill-dickie-1865",
+      "sammy-gray-1865",
+      "jim-paton-1865",
+      "tom-mcknight-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Aston_Villa_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+  },
+  {
+    "club": "small-heath",
+    "ground": "muntz-street",
+    "players": [
+      "chris-charsley-1864",
+      "walter-gittins-1865",
+      "fred-speller-1863",
+      "ted-devey-1871",
+      "caesar-jenkyns-1866",
+      "harry-morris-1866",
+      "charlie-simms-1865",
+      "will-devey-1866",
+      "george-short-1866",
+      "eddy-stanley-1866",
+      "fred-wheldon-1869",
+      "frederick-heath-1865",
+      "francis-banks-1865",
+      "archibald-barton-1865",
+      "edward-clarke-1865",
+      "thomas-davenport-1865",
+      "jack-hallam-1865",
+      "wilton-lines-1865",
+      "billy-pratt-1865",
+      "billy-walton-1865",
+      "ernie-watts-1865",
+      "dick-wilcock-1865"
+    ],
+    "notes": "Players named on the cited season page only (https://en.wikipedia.org/wiki/1889%E2%80%9390_Small_Heath_F.C._season); a man whose birth year no source gave is left out (see RESEARCH_1889-90.md)."
+  },
+  {
+    "club": "wolverhampton-wanderers",
+    "ground": "molineux",
+    "players": [
+      "william-rose-1861",
+      "dickie-baugh-1864",
+      "charlie-mason-1863",
+      "harry-allen-1866",
+      "albert-fletcher-1867",
+      "arthur-lowder-1863",
+      "harry-wood-1868",
+      "john-brodie-1862",
+      "david-wykes-1867",
+      "charles-booth-1865",
+      "arthur-worrall-1869",
+      "joe-cooper-1865",
+      "walter-perry-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): david-wykes-1867; charles-booth-1865; arthur-worrall-1865-2; joe-cooper-1865; walter-perry-1865. Sources: https://en.wikipedia.org/wiki/David_Wykes ; https://www.wikidata.org/wiki/Q5241326 ; https://en.wikipedia.org/wiki/Charles_Booth_(footballer) ; https://www.wikidata.org/wiki/Q5075679 ; https://en.wikipedia.org/wiki/Arthur_Worrall ; https://www.wikidata.org/wiki/Q4800751 ; https://en.wikipedia.org/wiki/Joe_Cooper_(footballer,_born_1865) ; https://www.wikidata.org/wiki/Q6209233 ; https://en.wikipedia.org/wiki/Walter_Perry_(footballer) ; https://www.wikidata.org/wiki/Q7965824 PM (R-451): ground dudley-road → molineux: Wikipedia (Dudley Road): last match there 2 March 1889, 'Wolves moved to Molineux Stadium for the start of the 1889-90 season'; the staged molineux note has the first League match there 7 September 1889. Sources: https://en.wikipedia.org/wiki/Dudley_Road https://en.wikipedia.org/wiki/Molineux_Stadium"
+  },
+  {
+    "club": "blackburn-rovers",
+    "ground": "leamington-road",
+    "players": [
+      "johnny-horne-1862",
+      "james-southworth-1864",
+      "john-forbes-1862",
+      "john-barton-1866",
+      "geordie-dewar-1867",
+      "jimmy-forrest-1864",
+      "joe-lofthouse-1864",
+      "harry-campbell-1867",
+      "jack-southworth-1866",
+      "nat-walton-1867",
+      "william-townley-1866",
+      "herby-arthur-1863",
+      "ned-doig-1866",
+      "tom-brandon-1867",
+      "jimmy-douglas-1859"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only.",
+    "moves": [
+      {
+        "person": "ned-doig-1866",
+        "from": "arbroath",
+        "to": "blackburn-rovers",
+        "date": "1889-11",
+        "source": "https://en.wikipedia.org/wiki/Ned_Doig"
+      }
+    ]
+  },
+  {
+    "club": "bolton-wanderers",
+    "ground": "pikes-lane",
+    "players": [
+      "john-sutcliffe-1868",
+      "di-jones-1867",
+      "david-weir-1863",
+      "bob-roberts-1864",
+      "jimmy-turner-1865-2",
+      "kenny-davenport-1862",
+      "alexander-barbour-1862",
+      "james-parkinson-1862",
+      "james-mcnee-1865",
+      "jim-cassidy-1865",
+      "peter-bullough-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): James McNee; James Parkinson; Jim Cassidy. Sources: https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players ; https://en.wikipedia.org/wiki/List_of_Bolton_Wanderers_F.C._players_(25%E2%80%9399_appearances) | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Peter Bullough (1888-1892). Items: https://www.wikidata.org/wiki/Q7173053"
+  },
+  {
+    "club": "accrington",
+    "ground": "thorneyholme-road",
+    "players": [
+      "john-lindsay-1862",
+      "george-haworth-1863",
+      "henry-chippendale-1870",
+      "billy-barbour-1865",
+      "arthur-wilkinson-1865",
+      "john-kirkham-1869",
+      "pat-gallocher-1865",
+      "thomas-pendergast-1870",
+      "john-mclellan-1863",
+      "john-stevenson-1862",
+      "james-tattersall-1864",
+      "bob-brand-1865",
+      "jonathan-wilkinson-1864",
+      "john-b-kirkham-1869",
+      "jonathan-wilkinson-1859",
+      "jonty-entwistle-1868",
+      "luther-pemberton-1864",
+      "tom-pendergast-1870"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: 1889-90 men from Wikipedia player pages (Billy_Barbour, Arthur_Wilkinson_(footballer), John_B._Kirkham, Pat_Gallocher, Tom_Pendergast_(footballer), John_McLellan_(footballer), John_Stevenson_(footballer,_born_1861), James_Tattersall, Bob_Brand (2 League games, mostly Sunderland Albion), Jonathan_Wilkinson_(footballer) (1 game)); goalkeeper John Lindsay was already here. Core birth years differ from Wikipedia for Arthur Wilkinson (1865 vs 1868) and Jonathan Wilkinson (1864 vs Q2 1859): not changed. Still partial (full squad needs Football League Players Records). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Alexander Barbour (1888-1890); John B. Kirkham (1888-1893); John McLellan (1888-1893); John Stevenson (1888-1892); Jonathan Wilkinson (1888-1890); Jonty Entwistle (1889-1890); Luther Pemberton (1888-1890); Pat Gallocher (1889-1892). Items: https://www.wikidata.org/wiki/Q4718306 https://www.wikidata.org/wiki/Q6220001 https://www.wikidata.org/wiki/Q6248086 https://www.wikidata.org/wiki/Q6259113 https://www.wikidata.org/wiki/Q6274781 https://www.wikidata.org/wiki/Q6275929 https://www.wikidata.org/wiki/Q6705615 https://www.wikidata.org/wiki/Q7143475 RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Tom Pendergast (1889-1892). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Tom_Pendergast_(footballer). | PREP-DEDUPE3: removed alexander-barbour-1862 (wrong listing for 1889-90: Wikipedia infobox: Bolton Wanderers 1888-91, no Accrington spell; the Accrington Wikidata span does not match (Billy Barbour is the Accrington man)). Source: https://en.wikipedia.org/wiki/Alexander_Barbour"
+  },
+  {
+    "club": "derby-county",
+    "ground": "racecourse-ground",
+    "players": [
+      "archie-goodall-1865",
+      "alex-higgins-1863",
+      "john-goodall-1863",
+      "lewis-cooper-1864",
+      "john-lees-1865",
+      "walter-roulstone-1864",
+      "george-bakewell-1865",
+      "albert-williamson-1864",
+      "archibald-ferguson-1863",
+      "bob-milarvie-1864",
+      "charles-bunyan-1869",
+      "arthur-latham-1863",
+      "enos-bromage-1864",
+      "ernest-hickinbottom-1864",
+      "reuben-pitman-1864"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-89: Lewis Cooper, Walter Roulstone (both retained for 1889-90 beside the new signings, no apps given) and John Lees (5 matches in 1889-90) per Wikipedia Lewis_Cooper, Walter_Roulstone, John_Lees_(footballer). Archie and John Goodall and Alex Higgins were here already. Still partial. R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Walter Roulstone. Sources: https://en.wikipedia.org/wiki/List_of_Derby_County_F.C._players RS-90b, unverified (club-career years on the men's Wikipedia pages; the season is inferred from the span): Bakewell (Derby 1884-91), Williamson (Derby c.1884-91), Ferguson (Derby 1888-91), Morley (4 Derby league games in 1889, The Wednesday 1890). Sources: https://en.wikipedia.org/wiki/Bakewell,_George , /Albert_Williamson , /Archibald_Ferguson , /Haydn_Morley . RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: Bob Milarvie (1889-1890); Charles Bunyan (1889-1892); Arthur Latham (1888-1892); Enos Bromage (1888-1890); Ernest Hickinbottom (1888-1893); Reuben Pitman (1888-1890). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Bob_Milarvie https://en.wikipedia.org/wiki/Charles_Bunyan_Sr. https://en.wikipedia.org/wiki/Arthur_Latham_(footballer) https://en.wikipedia.org/wiki/Enos_Bromage_(footballer,_born_1864) https://en.wikipedia.org/wiki/Ernest_Hickinbottom https://en.wikipedia.org/wiki/Reuben_Pitman. | PREP-DEDUPE3: removed haydn-morley-1864 (wrong listing for 1889-90: his 4 Derby League games were in Jan-Mar 1889 (1888-89); infobox: The Wednesday from 1889). Source: https://en.wikipedia.org/wiki/Haydn_Morley R-462: moves only (no squad list).",
+    "moves": [
+      {
+        "person": "archie-goodall-1865",
+        "from": "aston-villa",
+        "to": "derby-county",
+        "date": "1889-05",
+        "source": "https://en.wikipedia.org/wiki/Archie_Goodall"
+      },
+      {
+        "person": "john-goodall-1863",
+        "from": "preston-north-end",
+        "to": "derby-county",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/John_Goodall"
+      }
+    ]
+  },
+  {
+    "club": "sheffield-wednesday",
+    "ground": "olive-grove",
+    "players": [
+      "jim-smith-1863",
+      "haydn-morley-1864",
+      "teddy-brayshaw-1864",
+      "jack-dungworth-1866",
+      "billy-betts-1864",
+      "george-waller-1864",
+      "william-ingram-1867-2",
+      "harry-woolhouse-1867",
+      "micky-bennett-1862",
+      "albert-mumford-1865",
+      "tom-cawley-1866",
+      "billy-ingram-1866"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. RS-SQ90: Wikidata P54 start/end years (query.wikidata.org SPARQL read 2026-12-03; first year to the year before the end year) with Wikipedia article: John Charles Clegg; Billy Ingram (1887-1891). Year span only, unverified. Sources: https://en.wikipedia.org/wiki/Charles_Clegg_(footballer) https://en.wikipedia.org/wiki/Billy_Ingram."
+  },
+  {
+    "club": "bootle",
+    "ground": "hawthorne-road",
+    "players": [
+      "bob-mcfarlane-1866",
+      "walter-evans-1867",
+      "andrew-watson-1856",
+      "hugh-galbraith-1866",
+      "jack-l-jones-1869",
+      "bob-mcfarlane-1850"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Bob McFarlane: Bootle 1888-90 (Wikipedia Bob_McFarlane_(footballer,_died_1898)). Thin: source ceiling. R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Andrew Watson (1887-1892); Hugh Galbraith (1889-1890); Jack L. Jones (1886-1890); Bob McFarlane (1888-1890). Items: https://www.wikidata.org/wiki/Q2846767 https://www.wikidata.org/wiki/Q4933344 https://www.wikidata.org/wiki/Q5930872 https://www.wikidata.org/wiki/Q6113547"
+  },
+  {
+    "club": "crewe-alexandra",
+    "ground": "alexandra-recreation-ground",
+    "players": [
+      "william-bell-1860",
+      "alfred-davies-1863",
+      "edwin-williams-1868",
+      "richard-jones-1867",
+      "billy-lewis-1864",
+      "john-pearson-1868"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+  },
+  {
+    "club": "darwen",
+    "ground": "barley-bank",
+    "players": [
+      "bethell-robinson-1861",
+      "william-holden-1860",
+      "billy-mcowen-1871"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Bethell Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q4897928 ALL-00: William Holden (Darwen 1889, https://en.wikipedia.org/wiki/William_Holden_(footballer)); Billy McOwen, goalkeeper, Darwen 1889-92 (https://en.wikipedia.org/wiki/Billy_McOwen)."
+  },
+  {
+    "club": "grimsby-town",
+    "ground": "abbey-park",
+    "players": [
+      "jimmy-lundie-1861",
+      "david-black-1865-2",
+      "william-hopewell-1864"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. William Turtle Hopewell, half back, Grimsby 1889-90 (Wikipedia). Core id william-hopewell-1864 (Derby 1888-89) is the same man. Sources: https://en.wikipedia.org/wiki/William_Hopewell"
+  },
+  {
+    "club": "newton-heath",
+    "ground": "north-road",
+    "players": [
+      "tom-hay-1858",
+      "jack-powell-1860",
+      "tom-burke-1863",
+      "joe-davies-1864",
+      "jack-owen-1866",
+      "jack-doughty-1865",
+      "roger-doughty-1868",
+      "alf-farman-1869",
+      "james-gotheridge-1863",
+      "george-owen-1865",
+      "willie-stewart-1870",
+      "william-tait-1864",
+      "james-pedley-1865",
+      "charlie-harrison-1865",
+      "edgar-wilson-1865",
+      "tom-craig-1865",
+      "charles-felton-1865",
+      "george-alfred-owen-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. mufcinfo 1889/90 squad page (Craig; Felton printed as George, Wikipedia list gives Charles). Other men already staged. R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189001011.html"
+  },
+  {
+    "club": "nottingham-forest",
+    "ground": "gregory-ground",
+    "players": [
+      "albert-smith-1869",
+      "tinsley-lindley-1865",
+      "frank-burton-1865",
+      "harry-plackett-1866",
+      "bill-hodder-1864"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. R-462: only the two men Wikipedia places at Forest after a printed move (Plackett 'moved to Nottingham Forest' in April 1889 after Derby did not retain him; Hodder 'in September 1889 he went across town to join Nottingham Forest', article unclear whether he played). Not a squad list.",
+    "moves": [
+      {
+        "person": "harry-plackett-1866",
+        "from": "derby-county",
+        "to": "nottingham-forest",
+        "date": "1889-04",
+        "source": "https://en.wikipedia.org/wiki/Harry_Plackett"
+      },
+      {
+        "person": "bill-hodder-1864",
+        "from": "notts-county",
+        "to": "nottingham-forest",
+        "date": "1889-09",
+        "source": "https://en.wikipedia.org/wiki/Bill_Hodder"
+      }
+    ]
+  },
+  {
+    "club": "sunderland-albion",
+    "ground": "blue-house-field",
+    "players": [
+      "jimmy-hannah-1868",
+      "bob-brand-1865",
+      "john-angus-1867"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Jimmy Hannah: Sunderland Albion 1889-91 (Wikipedia Jimmy_Hannah). Thin: source ceiling. RS-89: Bob Brand played most of 1889-90 here (Wikipedia Bob_Brand). Named but not staged (initial or surname only, no birth data): Sawers and McKechnie (ruled ineligible in the FA Cup, https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.), Bob Roberts (goalkeeper, debut May 1890; identity with a core Bob Roberts not established). ALL-00: John Angus, goalkeeper, Albion 1887-90 (https://en.wikipedia.org/wiki/John_Angus_(footballer,_born_1867)); Alec Brady, Albion 1889 (https://en.wikipedia.org/wiki/Alec_Brady; infobox year only, he moved to Everton/Sunderland later). | PREP-DEDUPE2: removed alec-brady-1865 (wrong listing for 1889-90: Sunderland Albion spell ended April 1889; joined Everton August 1889). Source: https://en.wikipedia.org/wiki/Alec_Brady",
+    "moves": [
+      {
+        "person": "bob-brand-1865",
+        "from": "accrington",
+        "to": "sunderland-albion",
+        "source": "https://en.wikipedia.org/wiki/Bob_Brand"
+      }
+    ]
+  },
+  {
+    "club": "walsall",
+    "ground": "chuckery-ground",
+    "players": [
+      "alf-jones-1861",
+      "tom-bayley-1868",
+      "sammy-holmes-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only."
+  },
+  {
+    "club": "long-eaton-rangers",
+    "ground": "recreation-ground",
+    "players": [
+      "billy-hutchinson-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Only man found: William Hutchinson, right winger, joined at the end of 1889-90 (Wikipedia). Core id billy-hutchinson-1865 is taken as him (Stoke 1888-89 appearance matches); unverified. Sources: https://en.wikipedia.org/wiki/Billy_Hutchinson_(footballer,_born_1870)"
+  },
+  {
+    "club": "birmingham-st-georges",
+    "ground": "cape-hill",
+    "players": [
+      "john-devey-1866",
+      "billy-siddons-1864",
+      "wilbert-harrison-1865"
+    ],
+    "notes": "No 1889-90 squad page found (no Wikipedia season article); players not guessed from 1888-89. Ground only. Birmingham St George's (Alliance 7th 1889-90, 4th 1890-91, bottom 1891-92; disbanded 1892). Partial: only men a club-history page places in the season (Devey top scorer with 17; Siddons 1889-91 per infobox). Squad otherwise unknown. Sources: https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C., https://en.wikipedia.org/wiki/William_Siddons ALL-00: Wilbert Harrison, Birmingham St George's 1886-91 per Wikidata Q8000103 (https://en.wikipedia.org/wiki/Wilbert_Harrison_(footballer))."
+  },
+  {
+    "club": "wrexham",
+    "ground": "racecourse-ground-wrexham",
+    "players": [
+      "sam-gillam-1865",
+      "abel-hayes-1865",
+      "oswald-davies-1865",
+      "william-turner-1866",
+      "bob-roberts-1859-2",
+      "robert-davies-1861"
+    ],
+    "notes": "Partial: Wrexham men named in the three Wales line-ups of 1890 (Welsh Soccer Archive ids 34-36). Runners-up in the 1889-90 Welsh Cup (lost 1-0 to Chirk, 19 April 1890). William H. Turner taken as william-turner-1866; Gillam and Turner are also Wrexham in the 1889 line-ups. Not a full squad. R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): bob-roberts-1859-2; robert-davies-1861. Sources: https://en.wikipedia.org/wiki/Bob_Roberts_(footballer,_born_1863) ; https://www.wikidata.org/wiki/Q4933800 ; https://en.wikipedia.org/wiki/Robert_Davies_(footballer,_born_1861) ; https://www.wikidata.org/wiki/Q7343424"
+  },
+  {
+    "club": "chirk",
+    "players": [
+      "billy-owen-1865",
+      "peter-griffiths-1862"
+    ],
+    "notes": "Partial: Chirk men in the 1890 Wales line-ups (archive ids 34-36). Welsh Cup winners 1889-90 (final 1-0 v Wrexham, 19 April 1890, 3,500). Not a full squad; no Chirk ground is sourced."
+  },
+  {
+    "club": "bangor",
+    "players": [
+      "david-lewis-1865",
+      "richard-o-jones-1865"
+    ],
+    "notes": "Partial: Bangor men in the 1890 Wales line-ups (archive ids 34-36). Not a full squad."
+  },
+  {
+    "club": "druids",
+    "ground": "wynnstay-park",
+    "players": [
+      "william-p-jones-1865"
+    ],
+    "notes": "Partial: William P. Jones in the 8 February 1890 Wales line-up (listed as Wynnstay on 22 March)."
+  },
+  {
+    "club": "shrewsbury-town",
+    "ground": "amblers-field-shrewsbury",
+    "players": [
+      "jack-bowdler-1869"
+    ],
+    "notes": "Partial: Bowdler scored 8 in the 18-0 v Wellington Town on 22 February 1890 (Wikipedia club page) and played for Wales on 8 February 1890 (archive id 34). Other scorers Phasey, Rowlands, Gosson, Aston, Murphy: no men staged."
+  },
+  {
+    "club": "belfast-ymca",
+    "players": [
+      "samuel-cooke-1865",
+      "william-dalton-1864"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "cambuslang",
+    "players": [
+      "john-russell-1865",
+      "robert-brown-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "celtic",
+    "players": [
+      "james-kelly-1865",
+      "james-mclaren-1865",
+      "mick-mckeown-1865",
+      "willie-groves-1865",
+      "james-mclaughlan-1865",
+      "jerry-reynolds-1867",
+      "patrick-gallacher-1865",
+      "peter-dowds-1871",
+      "willie-naughton-1870",
+      "michael-dunbar-1865",
+      "john-coleman-1865",
+      "michael-murray-1865",
+      "willie-maley-1868",
+      "john-madden-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189001041.html, https://londonhearts.com/scores/games/189002081.html, https://londonhearts.com/scores/games/189005031.html",
+    "ground": "celtic-park-1888"
+  },
+  {
+    "club": "cliftonville",
+    "players": [
+      "allan-elleman-1866",
+      "james-williamson-1869",
+      "robert-stewart-1868",
+      "samuel-cooke-1865",
+      "william-clugston-1869"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "cowlairs",
+    "players": [
+      "john-mcpherson-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "distillery",
+    "players": [
+      "j-mcilvenny-1865",
+      "jack-reynolds-1865",
+      "olphie-stanfield-1869",
+      "robert-crone-1870",
+      "samuel-spencer-1868"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "dumbarton",
+    "players": [
+      "jack-bell-1868",
+      "john-mcleod-1866",
+      "hugh-mair-1865",
+      "ralph-aitken-1863",
+      "duncan-stewart-1860",
+      "dickie-boyle-1869",
+      "jack-taylor-1872"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909211.html R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): ralph-aitken-1863; duncan-stewart-1860; dickie-boyle-1869; jack-taylor-1872. Sources: https://en.wikipedia.org/wiki/Ralph_Aitken ; https://www.wikidata.org/wiki/Q1611999 ; https://en.wikipedia.org/wiki/Duncan_Stewart_(footballer,_born_1860) ; https://www.wikidata.org/wiki/Q20713208 ; https://en.wikipedia.org/wiki/Dickie_Boyle ; https://www.wikidata.org/wiki/Q10555064 ; https://en.wikipedia.org/wiki/Jack_Taylor_(footballer,_born_1872) ; https://www.wikidata.org/wiki/Q6115444",
+    "ground": "boghead-park"
+  },
+  {
+    "club": "heart-of-midlothian",
+    "players": [
+      "davie-baird-1869",
+      "isaac-begbie-1868",
+      "john-mcpherson-1863",
+      "hugh-mackay-1865",
+      "jimmy-adams-1864",
+      "james-cairns-1865",
+      "johnny-hill-1860",
+      "george-scott-1865",
+      "bob-bryce-1865",
+      "tommy-jenkinson-1865",
+      "willie-taylor-1869",
+      "george-goodfellow-1865",
+      "william-young-1865",
+      "caury-lumsden-1865",
+      "william-grierson-1865",
+      "john-mcleod-1866",
+      "ady-tait-1865",
+      "rab-henderson-1865",
+      "willie-mackay-1865",
+      "willie-gibson-1865",
+      "david-ellis-1865",
+      "willie-mason-1865",
+      "robert-boyd-1867",
+      "james-rae-1865",
+      "jack-bell-1868",
+      "james-fraser-1868",
+      "james-beaumont-1865",
+      "joe-ross-1865",
+      "andrew-foyers-1865",
+      "john-stirling-1865",
+      "jock-fairbairn-1871",
+      "john-bell-1865",
+      "thomas-lamb-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909141.html, https://londonhearts.com/scores/games/188909211.html, https://londonhearts.com/scores/games/188910121.html, https://londonhearts.com/scores/games/188911231.html, https://londonhearts.com/scores/games/188911301.html, https://londonhearts.com/scores/games/189001011.html, https://londonhearts.com/scores/games/189001021.html, https://londonhearts.com/scores/games/189001041.html, https://londonhearts.com/scores/games/189002081.html, https://londonhearts.com/scores/games/189002151.html, https://londonhearts.com/scores/games/189003011.html, https://londonhearts.com/scores/games/189003081.html, https://londonhearts.com/scores/games/189004191.html, https://londonhearts.com/scores/games/189005031.html, https://londonhearts.com/scores/games/189005101.html, https://londonhearts.com/scores/games/189005171.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for Hearts' own matches in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188908201.html, https://londonhearts.com/scores/games/188908241.html, https://londonhearts.com/scores/games/188908311.html, https://londonhearts.com/scores/games/188909071.html, https://londonhearts.com/scores/games/188909261.html, https://londonhearts.com/scores/games/188909281.html, https://londonhearts.com/scores/games/188910051.html, https://londonhearts.com/scores/games/188910191.html, https://londonhearts.com/scores/games/188910261.html, https://londonhearts.com/scores/games/188911021.html, https://londonhearts.com/scores/games/188911091.html, https://londonhearts.com/scores/games/188911161.html, https://londonhearts.com/scores/games/188912071.html, https://londonhearts.com/scores/games/188912141.html, https://londonhearts.com/scores/games/188912211.html, https://londonhearts.com/scores/games/188912281.html, https://londonhearts.com/scores/games/189001111.html, https://londonhearts.com/scores/games/189001181.html, https://londonhearts.com/scores/games/189001251.html, https://londonhearts.com/scores/games/189002011.html, https://londonhearts.com/scores/games/189003151.html, https://londonhearts.com/scores/games/189003221.html, https://londonhearts.com/scores/games/189003291.html, https://londonhearts.com/scores/games/189004051.html, https://londonhearts.com/scores/games/189004121.html, https://londonhearts.com/scores/games/189004211.html, https://londonhearts.com/scores/games/189004261.html, https://londonhearts.com/scores/games/189005011.html",
+    "ground": "tynecastle-park"
+  },
+  {
+    "club": "leith-athletic",
+    "players": [
+      "matthew-mcqueen-1865",
+      "william-forrest-1865",
+      "james-white-1865",
+      "peter-stevenson-1865",
+      "george-anderson-1865",
+      "john-dewar-1865",
+      "alex-mcleod-1865",
+      "robert-clements-1865",
+      "alex-mclachlan-1865",
+      "robert-laing-1865",
+      "hugh-mcqueen-1865",
+      "george-mcmillan-1865",
+      "james-cuthbertson-1865",
+      "john-mcinroy-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189003081.html, https://londonhearts.com/scores/games/189005101.html R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189002011.html",
+    "ground": "bank-park"
+  },
+  {
+    "club": "linfield",
+    "players": [
+      "george-gaffikin-1868",
+      "jack-peden-1863",
+      "samuel-torrans-1869"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "old-carthusians",
+    "players": [
+      "arthur-walters-1864",
+      "edmund-currey-1868",
+      "percy-walters-1863"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source).",
+    "amateurDual": true
+  },
+  {
+    "club": "old-westminsters",
+    "players": [
+      "william-moon-1868"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source).",
+    "amateurDual": true
+  },
+  {
+    "club": "oswestry",
+    "players": [
+      "dick-wilcock-1865",
+      "jack-hallam-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): jack-hallam-1865. Sources: https://en.wikipedia.org/wiki/Jack_Hallam_(footballer) ; https://www.wikidata.org/wiki/Q6112886"
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "david-mitchell-1866",
+      "george-gillespie-1858",
+      "thomas-wyllie-1865",
+      "andrew-mccreadie-1863"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): andrew-mccreadie-1863. Sources: https://en.wikipedia.org/wiki/Andrew_McCreadie ; https://www.wikidata.org/wiki/Q4757929"
+  },
+  {
+    "club": "renton",
+    "players": [
+      "james-mccall-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "ruthin",
+    "players": [
+      "richard-jarrett-1870"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "st-mirren",
+    "players": [
+      "andrew-campbell-brown-1865",
+      "james-dunlop-1865",
+      "richard-hunter-1865",
+      "james-cameron-1865",
+      "alexander-mcbain-1865",
+      "daniel-landless-1865",
+      "james-morton-1865",
+      "william-mcbain-1865",
+      "james-hill-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188910121.html",
+    "ground": "west-march"
+  },
+  {
+    "club": "third-lanark",
+    "players": [
+      "john-rae-1862",
+      "william-johnstone-1864",
+      "robert-downie-1867",
+      "james-clarkson-rae-1865",
+      "peter-mccracken-1869",
+      "robert-mcfarlane-1865",
+      "alex-lochhead-1863",
+      "william-johnston-1865",
+      "james-burke-1865",
+      "william-love-1865",
+      "william-thomson-1865-2",
+      "john-morrison-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188911231.html",
+    "ground": "cathkin-park-old"
+  },
+  {
+    "club": "ulster",
+    "players": [
+      "john-reid-1865"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source)."
+  },
+  {
+    "club": "vale-of-leven",
+    "players": [
+      "andrew-whitelaw-1865",
+      "daniel-bruce-1865",
+      "gilbert-rankin-1870",
+      "james-wilson-1865",
+      "john-winning-murray-1865",
+      "archibald-w-osborne-1865",
+      "thomas-cornock-1865",
+      "james-mcmillan-1869",
+      "james-j-paton-1865",
+      "james-mclachlan-1865",
+      "archie-osborne-1869",
+      "john-mcnicol-1865",
+      "james-sharp-1865",
+      "jimmy-mclachlan-1865-2",
+      "jim-paton-1865-2"
+    ],
+    "notes": "R-11: added from the Home Championship line-ups of 1889-90 (club as named in the cap source). R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188911301.html R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1890_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders.",
+    "ground": "millburn-park"
+  },
+  {
+    "club": "rotherham-town",
+    "ground": "clifton-grove-rotherham",
+    "players": [
+      "arthur-wharton-1865",
+      "billy-bridgewater-1865"
+    ],
+    "notes": "Only the men a source places there. Wharton: Rotherham Town 1889-94 (https://en.wikipedia.org/wiki/Arthur_Wharton). Bridgewater: professional from 1889, to Sheffield United Sept 1890 (https://en.wikipedia.org/wiki/Billy_Bridgewater). Midland League 3rd.",
+    "moves": [
+      {
+        "person": "billy-bridgewater-1865",
+        "from": "doncaster-rovers",
+        "to": "rotherham-town",
+        "date": "1889",
+        "source": "https://en.wikipedia.org/wiki/Billy_Bridgewater"
+      }
+    ]
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "charles-walker-1865-2",
+      "samuel-rowson-1865",
+      "james-eggleston-1865",
+      "frank-gardner-1865",
+      "jimmy-johnson-1865"
+    ],
+    "notes": "Leicestershire Senior Cup 1889-90 winners, from the Leicestershire Football Archive match reports https://leicestershirefootballarchive.com/wp-content/uploads/2024/05/Leic-Senior-Cup-1889-90-Final.pdf (semi-final 1 Mar 1890 and final replay 12 Apr 1890; surname-only men not staged). Not a League XI; played at Mill Lane."
+  },
+  {
+    "club": "newcastle-west-end",
+    "ground": "chillingham-road-heaton",
+    "players": [
+      "william-mckay-1865"
+    ],
+    "notes": "Willie McKay left Burnley for Newcastle West End in 1889 and left in 1890 (https://en.wikipedia.org/wiki/William_McKay_(footballer)). Ground unsure."
+  },
+  {
+    "club": "sunderland",
+    "ground": "newcastle-road",
+    "players": [
+      "william-kirkley-1865",
+      "tom-porteous-1865",
+      "george-millar-1865",
+      "john-auld-1862",
+      "will-gibson-1865",
+      "john-harvey-1865",
+      "jock-smith-1865",
+      "john-campbell-1869",
+      "john-scott-1865",
+      "david-hannah-1867",
+      "john-oliver-1865"
+    ],
+    "notes": "R-26: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189002151.html, https://londonhearts.com/scores/games/189003011.html"
+  },
+  {
+    "club": "corinthians",
+    "players": [
+      "william-moon-1868",
+      "percy-walters-1863",
+      "arthur-walters-1864",
+      "harry-daft-1866",
+      "tinsley-lindley-1865",
+      "edmund-currey-1868"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1889-90 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "oxford-university",
+    "players": [
+      "edmund-currey-1868"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1889-90 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad."
+  },
+  {
+    "club": "queens-park",
+    "ground": "hampden-park-1884",
+    "players": [
+      "thomas-robertson-1863",
+      "walter-arnott-1861",
+      "william-berry-1867",
+      "george-gillespie-1858",
+      "robert-smellie-1867",
+      "james-mcara-1865",
+      "allan-stewart-1865",
+      "tom-robertson-1865-3",
+      "william-gulliland-1871",
+      "james-hamilton-1869",
+      "david-allan-1865",
+      "william-sellar-1864"
+    ],
+    "notes": "R-29: only the men a source places at this club in a Home Championship XI of 1889-90 (englandfootballonline, londonhearts, RSSSF, Welsh Soccer Archive; clubs as printed in R-11 event notes). Not a full squad. R-68: the men named in the final XIs and/or the club-season appearance table of the Wikipedia page(s) https://en.wikipedia.org/wiki/1890_Scottish_Cup_final (printed names; surname-only and initial-only entries skipped); not a full squad. Same-club ids reused where staged; other ids are new placeholders."
+  },
+  {
+    "club": "partick-thistle",
+    "players": [
+      "william-paul-1866",
+      "roddy-mcleod-1865",
+      "john-drummond-1865"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad. Roddy McLeod: Partick Thistle 1889-91 per his Wikipedia page (not capped). R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): john-drummond-1865. Sources: https://en.wikipedia.org/wiki/John_Drummond_(footballer) ; https://www.wikidata.org/wiki/Q6230188"
+  },
+  {
+    "club": "east-stirlingshire",
+    "ground": "merchiston-park",
+    "players": [
+      "humphrey-jones-1862"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "kilbirnie",
+    "players": [
+      "frank-watt-1865"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "chester",
+    "ground": "faulkner-street",
+    "players": [
+      "sam-jones-1865",
+      "bob-lee-roberts-1868"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "builth",
+    "players": [
+      "edmund-howell-1867"
+    ],
+    "notes": "R-35: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "alloa-athletic",
+    "players": [
+      "thomas-a-bowie-1865",
+      "louis-sharkey-1865",
+      "james-hepburn-1865-2",
+      "archibald-harrower-1865",
+      "william-gourlay-1865",
+      "archibald-ewing-1865",
+      "james-laing-1865",
+      "james-m-ure-1865",
+      "james-hendry-1865",
+      "john-duff-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188911091.html"
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "charles-kelly-1865-2",
+      "john-quigley-1865",
+      "hugh-mcaulay-1865",
+      "james-mcghee-1865-2",
+      "james-quigley-1865",
+      "sandy-mcmahon-1870",
+      "george-smith-1865-2",
+      "charles-mcghee-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189001251.html, https://londonhearts.com/scores/games/189003151.html, https://londonhearts.com/scores/games/189004121.html, https://londonhearts.com/scores/games/189005011.html | PREP-DEDUPE2: removed willie-groves-1865 (wrong listing for 1889-90: Celtic 1888-90, West Bromwich Albion from 1890). Source: https://en.wikipedia.org/wiki/Willie_Groves"
+  },
+  {
+    "club": "motherwell",
+    "players": [
+      "james-waddell-1865",
+      "john-lappin-1865",
+      "james-gavin-1865",
+      "james-gray-1865",
+      "james-murray-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/189003221.html R-257: James Murray printed in the Motherwell line-up of https://londonhearts.com/scores/games/189003221.html; the 1884 correction of this id was wrong for him (restored to the 1865 placeholder)."
+  },
+  {
+    "club": "st-bernards",
+    "players": [
+      "william-mcintosh-1865",
+      "jimmy-methven-1868",
+      "andrew-foyer-1865",
+      "william-ross-1865",
+      "james-hutton-1865",
+      "john-waterston-1865-2",
+      "thomas-petrie-1865",
+      "james-baillie-1865",
+      "jamie-low-1865",
+      "thomas-lamb-1865-2",
+      "john-bell-1865-2",
+      "john-foyer-1865",
+      "combe-hall-1865",
+      "andrew-bishop-1865-2",
+      "robert-foyer-1865",
+      "william-mackay-1865",
+      "george-murdoch-1865-2",
+      "william-mcleod-1865-2",
+      "james-mcpherson-1865-2",
+      "john-potter-1865"
+    ],
+    "notes": "R-34: the men named (full names only; surname-only and initial-only entries skipped) in the line-ups of the London Hearts match pages for this club's matches against Hearts in 1889-90; not a full squad. Sources: https://londonhearts.com/scores/games/188909071.html, https://londonhearts.com/scores/games/188910051.html, https://londonhearts.com/scores/games/188912071.html, https://londonhearts.com/scores/games/189001181.html, https://londonhearts.com/scores/games/189004051.html"
+  },
+  {
+    "club": "newmilns",
+    "players": [
+      "hughie-wilson-1869"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "wynnstay",
+    "ground": "wynnstay-park",
+    "players": [
+      "william-p-jones-1865"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "st-columbs-court",
+    "ground": "lone-moor-road",
+    "players": [
+      "james-wilton-1868",
+      "robert-stewart-1868"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "wellingborough-grammar-school",
+    "players": [
+      "john-challen-1863"
+    ],
+    "notes": "R-38: only the men a source places at this club in a Home Championship XI of the season (R-11 event notes); not a full squad."
+  },
+  {
+    "club": "burslem-port-vale",
+    "players": [
+      "joe-barr-1865",
+      "jack-shields-1865",
+      "frank-mcginnes-port-vale-1865",
+      "billy-reynolds-port-vale-1865"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Jack Shields; Joe Barr. Sources: https://en.wikipedia.org/wiki/List_of_Port_Vale_F.C._players_(1%E2%80%9324_appearances) R-509: Frank McGinnes (1889-92), Billy Reynolds (1882-92). Source: https://footballfacts.co.uk/clubs/england/port-vale/port-vale.php (span read as first season to the season before the last year).",
+    "ground": "athletic-ground-cobridge",
+    "moves": []
+  },
+  {
+    "club": "lincoln-city",
+    "players": [
+      "quentin-neill-1865",
+      "john-irving-1865",
+      "frank-smallman-1865",
+      "jack-robinson-1870"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Frank Smallman; John Irving; Quentin Neill. Sources: https://en.wikipedia.org/wiki/List_of_Lincoln_City_F.C._players | R-282 (Wikidata): men whose item holds this club with start and end years covering the season (first year to the year before the end year; equal years ignored): Jack Robinson (1889-1891). Items: https://www.wikidata.org/wiki/Q459002",
+    "ground": "john-o-gaunts"
+  },
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "peter-connolly-1865",
+      "jack-mcbean-1865",
+      "harry-offer-1869",
+      "james-meggs-1865",
+      "humphrey-barbour-1865",
+      "bill-julian-1865",
+      "fred-beardsley-1856",
+      "morris-bates-1864"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Bill Julian; Harry Offer; Humphrey Barbour; Jack McBean; James Meggs; Peter Connolly. Sources: https://en.wikipedia.org/wiki/List_of_Arsenal_F.C._players_(1%E2%80%9324_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): fred-beardsley-1856; morris-bates-1864. Sources: https://en.wikipedia.org/wiki/Fred_Beardsley ; https://www.wikidata.org/wiki/Q1452230 ; https://en.wikipedia.org/wiki/Morris_Bates ; https://www.wikidata.org/wiki/Q585157",
+    "ground": "manor-ground-plumstead"
+  },
+  {
+    "club": "sheffield-united",
+    "players": [
+      "william-calder-1869",
+      "ned-stringer-1865",
+      "charlie-howlett-1865",
+      "billy-mosforth-1858",
+      "george-groves-1868",
+      "jack-hudson-1860"
+    ],
+    "notes": "R-282: men a Wikipedia club players list places at the club with a career span covering this season (spans read as first season to the season before the last year; single-year spans ignored): Charlie Howlett; Ned Stringer; William Calder. Sources: https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players ; https://en.wikipedia.org/wiki/List_of_Sheffield_United_F.C._players_(25%E2%80%9399_appearances) R-285: men Wikidata places at the club with a career span (infobox start/end years) covering this season (spans read as first season to the season before the last year; single-year spans ignored; spans over 5 years only at 15 or more apps a year): billy-mosforth-1858; george-groves-1868; jack-hudson-1860. Sources: https://en.wikipedia.org/wiki/Billy_Mosforth ; https://www.wikidata.org/wiki/Q4913072 ; https://en.wikipedia.org/wiki/George_Groves_(footballer) ; https://www.wikidata.org/wiki/Q5539949 ; https://en.wikipedia.org/wiki/Jack_Hudson_(English_footballer) ; https://www.wikidata.org/wiki/Q6240244",
+    "ground": "bramall-lane"
+  }
+]

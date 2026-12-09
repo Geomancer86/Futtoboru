@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.history;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.time.LocalDateTime;
@@ -115,6 +116,41 @@ class HistoryProviderTests {
         assertEquals(HistoryEntry.Source.REFERENCE, all.get(1).source);
     }
 
+    /** PACK-AR93: a calendar-year season's edition ("1893 Argentine ...", "Argentine Primera Division 1894") is "1893" */
+    @Test
+    void aCalendarYearEditionKeepsItsYearAlone() {
+        CompetitionEdition data1893 = new CompetitionEdition();
+        data1893.setName("1893 Argentine Association Football League");
+        CompetitionEdition next = new CompetitionEdition();
+        next.setName("Argentine Primera Division 1894");
+        CompetitionEdition english = new CompetitionEdition();
+        english.setName("Football League 1893-94");
+        assertEquals("1893", HistoryProvider.season(data1893));
+        assertEquals(1893, HistoryProvider.startYear(data1893));
+        assertEquals("1894", HistoryProvider.season(next));
+        assertEquals("1893-94", HistoryProvider.season(english));
+        assertEquals(1893, HistoryProvider.startYear(english));
+    }
+
+    /**
+     * PACK-AR93: an English 1893-94 career on its first day (1 April 1893) has 1892-93 as history but not Argentina's
+     * 1893 (played April to August 1893, beside the career); on 1 January 1894 Argentina's 1893 is history too.
+     */
+    @Test
+    void anotherCountrysSeasonIsHistoryOnlyOnceItHasEnded() {
+        LocalDateTime start = LocalDateTime.of(1893, 4, 1, 4, 0);
+        List<String> onDayOne = HistoryProvider.build(data, start, start, null, null, names::get).stream()
+                .map(e -> e.season).distinct().collect(Collectors.toList());
+        assertTrue(onDayOne.contains("1892-93"), "the season before is history: " + onDayOne);
+        assertFalse(onDayOne.contains("1893"), "Argentina 1893 is still to be played: " + onDayOne);
+        List<String> newYear = HistoryProvider.build(data, start, LocalDateTime.of(1894, 1, 1, 4, 0), null, null,
+                names::get).stream().map(e -> e.season).distinct().collect(Collectors.toList());
+        assertTrue(newYear.contains("1893"), "Argentina 1893 has ended: " + newYear);
+        assertFalse(HistoryProvider.seasonOver("1893", LocalDateTime.of(1893, 12, 31, 23, 0)));
+        assertTrue(HistoryProvider.seasonOver("1892-93", start));
+        assertFalse(HistoryProvider.seasonOver("1893-94", start));
+    }
+
     @Test
     void missingClubNameAndNoGameAreSafe() {
         assertTrue(HistoryProvider.forGame(null, data).isEmpty());
@@ -157,5 +193,53 @@ class HistoryProviderTests {
         c.setGoalsScored(gf);
         c.setGoalsConceded(ga);
         c.setPoints(pts);
+    }
+
+    // ---- FIX-HISTORY: country, level, filters, grouping
+
+    private static HistoryEntry entry(String season, int year, boolean cup, String country, String countryName, int tier) {
+        return new HistoryEntry(season, year, cup ? "Cup" : "League " + tier, cup, HistoryEntry.Source.REFERENCE, "A", "B",
+                new ArrayList<>(), new ArrayList<>(), country, countryName, tier);
+    }
+
+    private static List<HistoryEntry> mixed() {
+        return List.of(entry("1893-94", 1893, false, "scotland", "Scotland", 1), entry("1893-94", 1893, true, "england", "England", 0),
+                entry("1892-93", 1892, false, "england", "England", 2), entry("1892-93", 1892, false, "england", "England", 1),
+                entry("1892-93", 1892, true, null, null, 0));
+    }
+
+    @Test
+    void realEntriesCarryTheirCountryAndLevel() {
+        List<HistoryEntry> all = HistoryProvider.build(data, START_1889, null, null, names::get);
+        HistoryEntry league = all.stream().filter(e -> !e.cup).findFirst().orElseThrow();
+        HistoryEntry cup = all.stream().filter(e -> e.cup).findFirst().orElseThrow();
+        assertEquals("england", league.country);
+        assertEquals(1, league.tier);
+        assertEquals("england", cup.country);
+        assertEquals(0, cup.tier);
+        assertTrue(league.countryName != null && !league.countryName.isEmpty());
+    }
+
+    @Test
+    void filtersNarrowByCountryKindAndLevel() {
+        List<HistoryEntry> all = mixed();
+        assertEquals(5, HistoryProvider.filter(all, null, HistoryProvider.Kind.ALL, 0).size());
+        assertEquals(3, HistoryProvider.filter(all, "england", HistoryProvider.Kind.ALL, 0).size());
+        assertEquals(2, HistoryProvider.filter(all, null, HistoryProvider.Kind.CUP, 0).size());
+        assertEquals(1, HistoryProvider.filter(all, "england", HistoryProvider.Kind.CUP, 0).size());
+        assertEquals(1, HistoryProvider.filter(all, "england", HistoryProvider.Kind.LEAGUE, 2).size());
+        assertEquals(2, HistoryProvider.filter(all, null, HistoryProvider.Kind.ALL, 1).size(), "a level is a league's");
+        assertEquals(List.of(1, 2), HistoryProvider.tiers(all));
+    }
+
+    @Test
+    void entriesAreGroupedUnderTheirCountryTheCareersFirstNewestSeasonFirst() {
+        List<HistoryEntry> all = mixed();
+        assertEquals(List.of("england", "scotland"), HistoryProvider.countries(all, null));
+        assertEquals(List.of("scotland", "england"), HistoryProvider.countries(all, "scotland"));
+        var groups = HistoryProvider.grouped(all, "scotland");
+        assertEquals(List.of("scotland", "england", ""), List.copyOf(groups.keySet()), "no country last");
+        assertEquals("1893-94", groups.get("england").get(0).season, "newest first within a country");
+        assertEquals(3, groups.get("england").size());
     }
 }

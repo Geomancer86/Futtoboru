@@ -1,0 +1,150 @@
+[
+  {
+    "club": "charlton-athletic",
+    "players": [
+      "sam-bartram-1914",
+      "peter-croker-1921",
+      "jack-shreeve-1917",
+      "bert-johnson-1916",
+      "harold-phipps-1916",
+      "bill-whittaker-1922",
+      "gordon-hurst-1924",
+      "tommy-dawson-1915",
+      "bill-robinson-1919",
+      "don-welsh-1911",
+      "chris-duffy-1918"
+    ],
+    "ground": "the-valley-charlton",
+    "notes": "R-136: 1947 FA Cup final winners 1-0 a.e.t.; manager Jimmy Seed; Don Welsh captain; 19th in the First Division (34 points). Positions as the page prints them (GK, RB, LB, RH, CH, LH, OR, IR, CF, IL, OL). William Robinson = Bill Robinson (staged id from R-134)."
+  },
+  {
+    "club": "burnley",
+    "players": [
+      "george-strong-1916",
+      "arthur-woodruff-1913",
+      "harry-mather-1921",
+      "reg-attwell-1920",
+      "alan-brown-1914",
+      "george-bray-1918",
+      "jackie-chew-1920",
+      "billy-morris-1918",
+      "ray-harrison-1921",
+      "harry-potts-1920",
+      "peter-kippax-1922"
+    ],
+    "ground": "turf-moor",
+    "notes": "R-136: 1947 FA Cup final runners-up; manager Cliff Britton; Alan Brown captain; 2nd in the Second Division (58 points, promoted)."
+  },
+  {
+    "club": "torino-fc",
+    "ground": "stadio-filadelfia-turin",
+    "players": [
+      "aldo-ballarin-1922",
+      "virgilio-maroso-1925",
+      "mario-rigamonti-1922",
+      "giuseppe-grezar-1918",
+      "eusebio-castigliano-1921",
+      "romeo-menti-1919",
+      "valentino-mazzola-1919",
+      "pietro-ferraris-1912",
+      "ezio-loik-1919",
+      "guglielmo-gabetto-1916"
+    ],
+    "notes": "R-140: the ten Torino men the Grande Torino page lists as fielded by Italy v Hungary on 11 May 1947 (3-2, Turin). Not the whole squad; Sentimenti (Juventus) was the eleventh. The 1946-47 title side; Mazzola top scorer with 29."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "george-johnstone-1914",
+      "pat-mckenna-1920",
+      "george-taylor-1915",
+      "joe-mclaughlin-1865",
+      "frank-dunlop-1913",
+      "willie-waddell-1865",
+      "tony-harris-1923",
+      "george-hamilton-1917",
+      "stan-williams-1919",
+      "archie-baird-1919",
+      "willie-mccall-1920",
+      "willie-cooper-1909"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1947 (Aberdeen 2-1 Hibernian, winners) (manager Dave Halliday; captain Frank Dunlop) / Scottish League Cup final 1947 (runners-up) (manager Dave Halliday; captain Frank Dunlop). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "hibernian",
+    "players": [
+      "jimmy-kerr-1919",
+      "jock-govan-1923",
+      "davie-shaw-1917",
+      "hugh-howie-1924",
+      "peter-aird-1921",
+      "sammy-kean-1917",
+      "gordon-smith-1924",
+      "willie-finnigan-1912",
+      "jock-cuthbertson-1865",
+      "eddie-turnbull-1923",
+      "willie-ormond-1927"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1947 (runners-up) (manager Willie McCartney). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bobby-brown-1923",
+      "george-young-1922",
+      "jock-shaw-1912",
+      "ian-mccoll-1927",
+      "willie-woodburn-1919",
+      "willie-rae-1924",
+      "eddie-rutherford-1921",
+      "torry-gillick-1915",
+      "billy-williamson-1922",
+      "willie-thornton-1920",
+      "jimmy-duncanson-1919"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1947 (Rangers 4-0 Aberdeen, winners) (manager Bill Struth; captain Jock Shaw). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "athletic-club",
+    "players": [
+      "telmo-zarra-1921",
+      "raimundo-perez-lezama-1922"
+    ],
+    "ground": "san-mames-1913",
+    "notes": "R-147: top scorer and Zamora Trophy of 1946-47 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1946%E2%80%9347_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "robert-germain-1925",
+      "joseph-jadrejak-1918",
+      "jean-marie-prevost-1918",
+      "marceau-somerlinck-1922",
+      "albert-dubreucq-1924",
+      "jules-bigot-1915",
+      "bolek-tempowski-1921",
+      "roger-carre-1921",
+      "roger-vandooren-1923",
+      "jean-baratte-1923",
+      "jean-lechantre-1922"
+    ],
+    "notes": "R-146: the XI of the 1947 Coupe de France final only (1947 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1946-1947 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "rc-strasbourg",
+    "players": [
+      "marcel-lergenmuller-1865",
+      "secundo-pascual-1865",
+      "francisco-mateo-1917",
+      "gabriel-braun-1921",
+      "charles-heine-1865",
+      "joseph-lang-1920",
+      "oscar-heisserer-1914",
+      "alexandre-vanags-1865",
+      "joseph-heckel-1865",
+      "frederic-woehl-1865",
+      "alphonse-rolland-1919"
+    ],
+    "notes": "R-146: the XI of the 1947 Coupe de France final only (1947 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1946-1947 ; see the final event for scorers and the coach."
+  }
+]

@@ -1,0 +1,454 @@
+[
+  {
+    "id": "argentine-metropolitano",
+    "name": "Metropolitano",
+    "longName": "Campeonato Metropolitano of the Primera Division (Asociacion del Futbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-03-03T00:00:00",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg67.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1972_(Argentina)"
+    ],
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7: two competition ids a year from 1967): the first of the Primera's two tournaments each year. 1967: 22 clubs in two zones of 11, home and away inside the zone plus one interzonal match a round; the top two of each zone to semi-finals (first of one zone v second of the other) and a one-match final on a neutral ground (Estudiantes 3-0 Racing, El Gasometro, 6 August 1967); 3 March to 6 August. Relegation by the Reclasificatorio (afa-1967-reclasificatorio). The AI-only league (ForeignLeagues.editions) plays it as one table of the year's clubs, twice a week (zones and final placeholder, D30); the playable Argentine career (ER66-06b, ArgentineSplitYear) plays the zones (seeded snake from the year before's table: placeholder), the semi-finals and the neutral final (El Gasometro), dates of 1967 reused later (placeholder). ER66-06c: the interzonal match is played (RSSSF arg67 'Intergroup': one a round, each club home and away against one club of the other zone, counted in each club's zone table: 22 matches a club); its pairs follow the schedule (the two clubs resting), the real derby pairs are not modelled (placeholder). Openings per year as printed (1 March 1968, 21 February 1969, 20 March 1970, 5 March 1971, 25 February 1972). Relegation from 1967: the printed counts per year in the argentina-afa pyramid links (Reclasificatorio not played). 1970-72 were one table (es Wikipedia): the game keeps the zones (placeholder).",
+    "table": [
+      {
+        "from": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win, 1 a draw (era); the zone tables' tie-break is not printed (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "kind": "groups",
+        "rounds": "G",
+        "groups": 2,
+        "groupSize": 11,
+        "legs": 2,
+        "qualify": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "draw": "fixed",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Two zones of 11, home and away, plus one interzonal match each round; the top two of each zone go on."
+      },
+      {
+        "from": "1967",
+        "kind": "knockout",
+        "rounds": "SF-F",
+        "legs": 1,
+        "draw": "fixed",
+        "venue": "neutral",
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Semi-finals first v second of the other zone; one-match final on a neutral ground (El Gasometro, 6 August 1967). Tie rule not printed."
+      }
+    ]
+  },
+  {
+    "id": "argentine-nacional",
+    "name": "Nacional",
+    "longName": "Campeonato Nacional of the Primera Division (Asociacion del Futbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-09-08T00:00:00",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+    ],
+    "notes": "ER66-06 (ERA_RULES_1966_1972 5, Q-ER66-7): the second Primera tournament of the year from 1967. 1967: 16 clubs, 12 directly affiliated clubs qualified through the 1967 Metropolitano and 4 from the interior through the Torneo Regional (the first interior clubs the AFA let in); one round, all against all; 8 September to 17 December 1967; champions Independiente (26 points, Estudiantes 24). The AI-only league plays it with the Metropolitano's top 16; the playable career (ER66-06b) with the first six of each zone plus the next four (the interior clubs are not in the game yet: placeholder, D30). ER66-06c: the playable career's Nacional takes the interior clubs each year's page prints (ArgentineSplitYear.INTERIOR: 1967 Central Cordoba (SdE), Chaco For Ever, San Lorenzo (MdP), San Martin (Mendoza); 1968 Belgrano, Huracan (Ingeniero White), Independiente Rivadavia, San Martin (Tucuman); 1969 13 + 5; 1970-72 the four plazas fijas), in the season-1965 world with generated squads and grounds. Openings per year as printed (6 Sep 1968, 5 Sep 1969, 4 Sep 1970, 8 Oct 1971, 13 Oct 1972). The 1970-72 zones, knock-out and larger fields are not modelled (placeholder).",
+    "table": [
+      {
+        "from": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win (Independiente 26, Estudiantes 24 in 15 matches); the tie-break is not printed (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "kind": "table",
+        "legs": 1,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "One round robin of 16: 12 from the Metropolitano, 4 from the Torneo Regional."
+      }
+    ]
+  },
+  {
+    "id": "argentine-torneo-regional",
+    "name": "Torneo Regional",
+    "longName": "Torneo Regional of the Asociacion del Futbol Argentino (the interior leagues qualifier for the Nacional)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
+    ],
+    "notes": "ARG67-05a (D85, RP-ARG65REG and RP-ARG65REG2): the AFA qualifier for the interior clubs, the route to the Nacional from 1967. 1967: the winners of 21 provincial leagues in 4 groups (A 4 clubs, B 5, C 6, D 6); the four group winners play the 1967 Nacional (Central Cordoba SdE, San Martin Mendoza, Chaco For Ever, San Lorenzo MdP; two reads agree), the losing finalists the Promocional (not built). Its entrants are the qualification.json rows of this id: the sourced clubs that are in the world, by name, each with its group, until the regional leagues are (ARG67-07). A group with one club in the world is won by it; a group with two or more is played, so its winner is whoever wins it. Not sourced for 1967 and placeholder: the legs (home and away as in 1968), the points and tie-break, the dates (Sundays, the last the week before the Nacional qualification day), the venues. ARG67-05b (D85): the 1968-72 formats are the dated stages blocks below, each in its sourced shape; the game plays the LAST `groups` block of the year (its legs, points, order and qualify), the groups formed from the year's qualification.json rows; the earlier stages and the repechaje are data of record (the repechaje and the 1969 fifth place also as PLAYOFF edges of the Nacional rows).",
+    "table": [
+      {
+        "from": "1967",
+        "until": "1967",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "the group tables count 2 points a win like the Nacional; the points and the tie-break are not printed for the Regional (goal average, placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "until": "1967",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 6,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "21 league winners in 4 groups A-D (4, 5, 6 and 6 clubs, groupSize is the largest); the group winners to the Nacional. The legs (home and away) are a placeholder: the 1967 page prints no fixtures."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "knockout",
+        "rounds": "Q1",
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Etapa preliminar, 1 and 7 July 1968, two-legged (Compania Ferrocarrilera de Petroleo beat Guillermo Brown). Not played: the clubs of this stage are outside the world."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "knockout",
+        "rounds": "1",
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Primera etapa, 14 and 21 July 1968, two-legged. Not played in the game (the clubs of the world enter the groups)."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 4,
+        "qualify": 2,
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Segunda etapa, 28 July to 4 August 1968: four groups A-D of four, home and away; the first two of each go to the final stage. Not played in the game: the world's clubs play the final stage's groups directly."
+      },
+      {
+        "from": "1968",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 5,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Etapa final, 11-17 August 1968: four groups of two; the group winners (4) go to the Nacional, the losing finalists to the Promocional (es Wikipedia; venues not printed, 'Sede: Argentina'). This is the stage the game plays, the last groups block of the year: the printed groups A-D are filled with the sourced clubs that are in the world (their qualification.json rows), each played home and away, the first going through. Placeholder: the points and tie-break (not printed) are as in 1967."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "kind": "groups",
+        "groups": 4,
+        "groupSize": 6,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Torneo Regional 1969: 22 clubs, 4 groups A-D (the printed league groups); phases printed Primera, Segunda, Tercera fase (ligas regionales + fase de grupos), Fase final, Fase por la quinta plaza, Final; the shapes of the earlier phases are not read. This is the stage the game plays, the last groups block: the groups A-D filled with the sourced clubs that are in the world, home and away, the first of each going through (placeholder shape, legs and points not printed)."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "kind": "knockout",
+        "rounds": "F",
+        "legs": 1,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+        ],
+        "confidence": "medium",
+        "notes": "Fase por la quinta plaza: the Promocional 'dejo de disputarse', so a fifth Nacional place was played for among the losing finalists (San Martin Tucuman, Talleres, San Martin Mendoza and San Lorenzo took the four group places, Desamparados the fifth). The Nacional row's PLAYOFF edge carries it; the shape (legs, tie) is not printed: placeholder."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "kind": "groups",
+        "groups": 2,
+        "groupSize": 1,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+        ],
+        "confidence": "placeholder",
+        "notes": "Torneo Regional 1970: no live page for it (404); the Nacional 1970 page prints two winners ('Los 2 equipos ganadores de la edicion 1970'). The game's stand-in: two groups of one club each (the winners as printed), nothing is played. Format, participants, dates not sourced."
+      },
+      {
+        "from": "1971",
+        "until": "1971",
+        "kind": "groups",
+        "groups": 7,
+        "groupSize": 4,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1971"
+        ],
+        "confidence": "medium",
+        "notes": "Torneo Regional 1971: 23 clubs in 7 groups (two of four, five of three), round robin home and away; the 7 group winners go to the Nacional (the 4 plazas fijas of the Cordoba, Tucuman, Gran Mendoza and Mar del Plata champions play it directly). Placeholder: the points and tie-break and the dates are not printed."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "kind": "knockout",
+        "rounds": "QF",
+        "legs": 2,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+        ],
+        "confidence": "medium",
+        "notes": "Torneo Regional 1972, primera ronda: quarter-finals, two-legged, inside each of the 3 groups of 8 (es Wikipedia Torneo_Regional_1972, read to char 100000 of 205160). The second round and the later ties are not read. Not played as such: the game's stand-in is the groups block below."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "kind": "groups",
+        "groups": 3,
+        "groupSize": 8,
+        "qualify": 1,
+        "legs": 2,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_AVERAGE"
+        ],
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+        ],
+        "confidence": "placeholder",
+        "notes": "Torneo Regional 1972: 24 league winners in 3 groups of 8, each group's winner promoted directly to the Nacional. The game's stand-in for the group's ties (placeholder): the sourced clubs that are in the world play their printed group home and away and the first goes through. This is the stage the game plays, the last groups block of the year."
+      },
+      {
+        "from": "1972",
+        "until": "1972",
+        "kind": "knockout",
+        "rounds": "F",
+        "legs": 1,
+        "sources": [
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1972"
+        ],
+        "confidence": "placeholder",
+        "notes": "The repechaje: a fourth Nacional place, a final among the groups' repechaje winners and Gimnasia y Esgrima (Mendoza) (entered on its 1971 Nacional performance). The Nacional row's PLAYOFF edge carries it; the shape (legs, tie) is not printed."
+      }
+    ]
+  },
+  {
+    "id": "argentine-primera-b",
+    "name": "Argentine Primera B",
+    "longName": "Primera B, the second division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 2,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_B_1966_(Argentina)"
+    ],
+    "notes": "RP-10: second tier of Argentine football in 1965-66 (the Primera Division is argentine-primera-division); promoted clubs go up, none relegated those years. Files results_<YYYY>_argentina-b.csv, league_table_<YYYY>_argentina-b.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-primera-c",
+    "name": "Argentine Primera C",
+    "longName": "Primera C, the third division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 3,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1965_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_C_1966_(Argentina)"
+    ],
+    "notes": "RP-11: third tier of Argentine football in 1965-66 (Primera B is argentine-primera-b). Files league_table_<YYYY>_argentina-c.csv. C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-primera-d",
+    "name": "Argentine Primera D (Primera Aficionados)",
+    "longName": "Primera D, in 1965-66 the Division Superior de Futbol Aficionado ('Primera de Aficionados'), the fourth division of the Asociacion del Futbol Argentino",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "level": 4,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1965",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Divisi%C3%B3n_Superior_de_F%C3%BAtbol_Aficionado_1966"
+    ],
+    "notes": "RP-11: fourth tier in 1965-66 (a fifth tier only from 1986, per es Wikipedia 'Primera D (Argentina)'); amateur. Files league_table_<YYYY>_argentina-d.csv hold only the final-stage Torneo Octogonal table (no first-stage table is printed for 1965; the 1966 Zona Sur / Zona Norte tables are in RESEARCH_RP_11.md; pack_ready.py LATAM_LEAGUES has no mapping yet). C2-18c (D73): promoted from staging as level 2-4 of the argentina-afa pyramid from 1965; no club of this pack plays in it yet.",
+    "authority": "argentine-association-football-league"
+  },
+  {
+    "id": "argentine-primera-division",
+    "name": "Argentine Primera Division",
+    "longName": "The Argentine Association Football League championship",
+    "type": "LEAGUE",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg1893.html",
+      "https://en.wikipedia.org/wiki/1893_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "R-772. The 1893 championship (second Argentine league season, first run by the Argentine Association Football League): five clubs, each to play the others three times, 23 April to 20 August 1893. Name 'Argentine Primera Division' is the Wikipedia series title, RSSSF heading is 'The Argentine Association Football League'. ARG-PLAY-7: founded 21 February 1893 (es Wikipedia infobox) by its five founders, the members of its 1893 season: a career that started in Argentina before then (1891) sees the league founded on its day (LeagueFoundingDay); an 1893 start opens it by its edition.",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "founded": "1893-02-21T00:00:00",
+    "founders": [
+      "lomas-athletic",
+      "flores-athletic",
+      "quilmes-club",
+      "buenos-aires-english-high-school",
+      "buenos-aires-and-rosario-railway"
+    ]
+  }
+]

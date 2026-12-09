@@ -5,9 +5,14 @@ record's runtime id, so saved games keep pointing at the same records when the d
 adds: a new record gets the next free number of its pack, an existing entry is never changed, removed or reused.
 A renamed record (old id kept in aliases.json) needs nothing: it inherits the old id's number.
 A record removed for good: leave its entry and add its id to `retired` (by hand, in the same commit).
+A record moved from a season pack into core (PACK-89) keeps the pack's number: the pack's entry stays, and core's
+`moved` lists it as kind -> id -> {number, from}; core never numbers it again.
 
-Usage:  python tools/data/assign_ids.py [--root DIR] [--check]
+Usage:  python tools/data/assign_ids.py [--root DIR] [--check] [--mod FOLDER ...]
   --check  change nothing; exit 1 when some record has no number yet (for CI and the pre-push routine)
+  --mod    MOD-01b: number a mod data pack folder (or a folder of them) read after the root's packs; a mod without
+           ids.json gets the lowest free block of 10 000 numbers in the mod band (100 000-199 999). Only the mod
+           folders are written. A shipped pack without ids.json gets a pack-band block (ID-SPACE, DATA_MODEL.md).
 """
 from __future__ import annotations
 
@@ -21,38 +26,63 @@ sys.path.insert(0, str(HERE))
 import validate  # noqa: E402
 
 
-def new_registry(taken_ranges: list[tuple[int, int]]) -> dict:
-    """A registry for a pack that has none: the first free block of numbers (1..99 999, 100 000..199 999, ...)."""
-    for k in range((validate.REGISTRY_MAX + 1) // validate.BLOCK):
-        first, last = max(1, k * validate.BLOCK), (k + 1) * validate.BLOCK - 1
-        if not any(a <= last and first <= b for a, b in taken_ranges):
-            return {"range": [first, last], "next": first, "ids": {kind: {} for kind in validate.KINDS},
-                    "retired": {}}
-    raise SystemExit("no free block of numbers left for a new pack")
+def new_registry(taken_ranges: list[tuple[int, int]], pack: str | None = None, mod: bool = True) -> dict:
+    """A registry for a pack that has none (ID-SPACE): a block of 10 000, the lowest free one of the mod band
+    (100 000-199 999) for a mod, else the pack's reserved block or the next pack-band block (validate.free_block)."""
+    first, last = validate.free_block(taken_ranges, pack, mod)
+    return {"range": [first, last], "next": first, "ids": {kind: {} for kind in validate.KINDS}, "retired": {}}
 
 
-def assign(root: Path, write: bool = True) -> list[str]:
-    """Numbers every record that has none; returns `pack kind id -> number` lines. Writes only when `write`."""
-    s = validate.scan(root)
-    if s.rep.errors:
+def next_number(ranges: list, n: int) -> int | None:
+    """IDS-BLOCK2: n when it lies in a range of the pack; the first number of the next range when n is one past the
+    end of a full range (it rolls over); None when there is no range left."""
+    for i, (a, b) in enumerate(ranges):
+        if a <= n <= b:
+            return n
+        if n == b + 1 and i + 1 < len(ranges):
+            return ranges[i + 1][0]
+    return None
+
+
+def add_block(reg: dict, taken: list) -> tuple[int, int]:
+    """IDS-BLOCK2: gives a registry one more block of 10 000 (the next free one, validate.free_block) and returns it.
+    `range` becomes a list of pairs; the old single pair stays first, no number moves."""
+    first, last = validate.free_block(taken)
+    reg["range"] = [list(r) for r in validate.ranges_of(reg)] + [[first, last]]
+    return first, last
+
+
+def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list[str]:
+    """Numbers every record that has none; returns `pack kind id -> number` lines. Writes only when `write`.
+    `mods` (MOD-01b): mod pack folders read after the root's packs; then only their records are numbered."""
+    s = validate.scan(root, mods)
+    if s.rep.errors and strict:
         raise SystemExit("fix these data errors first:\n  " + "\n  ".join(s.rep.errors))
     numbers = validate.record_numbers(s)
-    taken = [tuple(reg["range"]) for reg, _w in s.registries.values()
-             if isinstance(reg, dict) and isinstance(reg.get("range"), list)]
+    taken = [r for reg, _w in s.registries.values() for r in (validate.ranges_of(reg) or [])]
+    # PACK-89: a number core keeps for a record moved in from a season pack holds that pack's block taken, also when
+    # the pack itself is not loaded (a new pack never gets the block of a pack whose records core carries)
+    for _pack, _kind, _low, n, _from, _where in validate.moved_entries(s):
+        first = n // validate.BLOCK * validate.BLOCK
+        if (first, first + validate.BLOCK - 1) not in taken:
+            taken.append((first, first + validate.BLOCK - 1))
     changed: dict[str, dict] = {}
     added: list[str] = []
     for pack, kind, low, _where in s.records:
-        if (kind, low) in numbers:
+        if (kind, low) in numbers or (s.mod_packs and pack not in s.mod_packs):
             continue
         if pack not in s.registries:
-            reg = new_registry(taken)
-            taken.append(tuple(reg["range"]))
+            reg = new_registry(taken, pack, mod=pack in s.mod_packs)
+            taken.extend(validate.ranges_of(reg))
             s.registries[pack] = (reg, f"{pack}/ids.json")
         reg = s.registries[pack][0]
         used = [n for t in reg["ids"].values() for n in t.values()]
-        n = max([reg["next"]] + [u + 1 for u in used])
-        if n > reg["range"][1]:
-            raise SystemExit(f"pack `{pack}` has no free number left in its range {reg['range']}")
+        rngs = validate.ranges_of(reg)
+        used_last = [u for u in used if rngs[-1][0] <= u <= rngs[-1][1]]
+        n = next_number(rngs, max([reg["next"]] + [u + 1 for u in used_last]))
+        if n is None:
+            raise SystemExit(f"pack `{pack}` has no free number left in its range {reg['range']} "
+                             f"(add a block: add_block in assign_ids.py)")
         reg["ids"].setdefault(kind, {})[low] = n
         reg["next"] = n + 1
         numbers[(kind, low)] = n
@@ -60,7 +90,7 @@ def assign(root: Path, write: bool = True) -> list[str]:
         added.append(f"{pack} {kind} `{low}` -> {n}")
     if write:
         for pack, reg in changed.items():
-            write_registry(root / pack, reg)
+            write_registry(s.pack_dirs.get(pack, root / pack), reg)
     return added
 
 
@@ -70,6 +100,8 @@ def write_registry(pdir: Path, reg: dict):
         ids.setdefault(k, t)
     out = {"range": reg["range"], "next": reg["next"], "ids": ids,
            "retired": {k: v for k, v in reg.get("retired", {}).items()}}
+    if reg.get("moved"):  # PACK-89: records moved in from a season pack keep that pack's number
+        out["moved"] = reg["moved"]
     write_json(pdir / "ids.json", out)
     manifest_path = pdir / "pack.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -89,8 +121,9 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--root", type=Path, default=validate.DEFAULT_ROOT)
     ap.add_argument("--check", action="store_true", help="change nothing, exit 1 if a record has no number")
+    ap.add_argument("--mod", type=Path, action="append", default=[], help="MOD-01b: a mod data pack folder to number")
     args = ap.parse_args()
-    added = assign(args.root, write=not args.check)
+    added = assign(args.root, write=not args.check, mods=args.mod)
     for line in added:
         print(("missing " if args.check else "added   ") + line)
     if args.check:

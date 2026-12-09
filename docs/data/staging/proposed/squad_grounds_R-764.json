@@ -1,0 +1,106 @@
+[
+  {
+    "season": "1919-20",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Printed (Ayresome Park lead): home to Middlesbrough \"from its construction in time for the 1903-04 season, until the Riverside Stadium opened in 1995\"; infobox Opened 1903, Closed 1995; Riverside Stadium page prints first match 26 August 1995. Range 1903-1995."
+  },
+  {
+    "season": "1925-26",
+    "club": "middlesbrough",
+    "ground": "ayresome-park",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ayresome_Park",
+      "https://en.wikipedia.org/wiki/Riverside_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Printed (Ayresome Park lead): home to Middlesbrough \"from its construction in time for the 1903-04 season, until the Riverside Stadium opened in 1995\"; infobox Opened 1903, Closed 1995. Range 1903-1995."
+  },
+  {
+    "season": "1925-26",
+    "club": "chesterfield-fc",
+    "ground": "saltergate",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Saltergate",
+      "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Printed: Saltergate page \"in use from 1871 until the club's relocation in July 2010\"; Chesterfield F.C. page \"in use from 1872 to 2010\" (its history section says 1871). Range 1871/72-2010."
+  },
+  {
+    "season": "1925-26",
+    "club": "durham-city",
+    "ground": "holiday-park-durham",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Holiday_Park,_Durham",
+      "https://en.wikipedia.org/wiki/Durham_City_A.F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Printed (Holiday Park page): infobox tenancy Durham City 1923-1939; \"Holiday Park opened in 1923 when Durham City left their Kepier Haughs ground\"; text says between 1923 and 1939 (page also says the club folded in 1938). Range 1923-1939."
+  },
+  {
+    "season": "1925-26",
+    "club": "aberdare-athletic",
+    "ground": "athletic-ground-aberdare",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Aberdare)",
+      "https://en.wikipedia.org/wiki/Aberdare_Athletic_F.C.",
+      "https://en.wikipedia.org/wiki/Aberdare"
+    ],
+    "confidence": "unverified",
+    "notes": "Printed (Athletic Ground Aberdare page): infobox tenants Aberdare Athletic F.C. 1893-1928. Club page: based at the Athletic Ground, League member 1921-1927; Aberdare page: home to Aberdare Athletic in the League 1921-1927, folded 1928. Range 1893-1928."
+  },
+  {
+    "season": "1925-26",
+    "club": "southend-united",
+    "ground": "the-kursaal-southend",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kursaal_(amusement_park)",
+      "https://en.wikipedia.org/wiki/Southend_United_F.C.",
+      "https://en.wikipedia.org/wiki/Southend_Stadium"
+    ],
+    "confidence": "unverified",
+    "notes": "Printed (Kursaal page): the park \"was home to Southend United F.C. between 1919 and 1934\"; club opened its ground there 9 August 1919; moved to Southend Stadium 1934 (also printed on the Southend United F.C. page, May 1934, and the Southend Stadium page). Range 1919-1934."
+  },
+  {
+    "season": "1898-99",
+    "club": "sheffield-wednesday",
+    "ground": "olive-grove",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Olive_Grove",
+      "https://en.wikipedia.org/wiki/Hillsborough_Stadium",
+      "https://en.wikipedia.org/wiki/History_of_Sheffield_Wednesday_F.C.",
+      "https://en.wikipedia.org/wiki/Sheffield_Wednesday_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Printed: Olive Grove page opened 1887 (first match 12 Sep 1887); Hillsborough Stadium page: during 1898-99 Wednesday were told the Olive Grove land was needed for railway expansion and \"were allowed to remain there for the rest of that season but had to find a new ground for the next season\". Range 1887 to end of 1898-99. PM: still held — 1887 is the ground opening; no page says Wednesday moved in then. PM 2026-12-04: released — the club history page prints that Wednesday built Olive Grove in 1887 and played its opening match there on 12 Sep 1887; the club page prints the move for 1899-1900. Range 1887 to end of 1898-99, both ends printed.",
+    "hold": false
+  },
+  {
+    "season": "1898-99",
+    "club": "loughborough",
+    "ground": "athletic-ground-loughborough",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Athletic_Ground_(Loughborough)",
+      "https://en.wikipedia.org/wiki/Loughborough_F.C."
+    ],
+    "confidence": "unverified",
+    "notes": "Printed (Athletic Ground Loughborough page): \"the home ground of Loughborough F.C. between 1886 and 1900\". Club page: League member until failing re-election in 1900. Range 1886-1900."
+  },
+  {
+    "season": "1898-99",
+    "club": "darwen",
+    "ground": "barley-bank",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Darwen_F.C._(1870)",
+      "https://en.wikipedia.org/wiki/Barley_Bank"
+    ],
+    "confidence": "unverified",
+    "notes": "Printed: Darwen F.C. (1870) page \"In October 1878, at their Barley Bank ground, Darwen played...\" and \"in 1899 ... they moved from Barley Bank to the Anchor Ground\"; Barley Bank page: home during League time, League from 1891, final match in 1898-99. Range 1878-1899."
+  }
+]

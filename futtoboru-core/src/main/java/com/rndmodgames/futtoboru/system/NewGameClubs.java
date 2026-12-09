@@ -22,7 +22,8 @@ public final class NewGameClubs {
     }
 
     /**
-     * Adds the competitions to the game's cup and league lists, then the participants of all their editions, then the
+     * Adds the competitions to the game's cup and league lists, then the participants of their start-season editions
+     * (LOAD-02), then the
      * clubs of the selected countries, each club once by id, in that order (stable: the data's order).
      *
      * @return the number of clubs the game lists afterwards
@@ -30,23 +31,42 @@ public final class NewGameClubs {
     public static int addTo(SaveGame game, List<Competition> competitions, List<Country> selectedCountries) {
         if (competitions != null) {
             for (Competition comp : competitions) {
-                if (comp == null) {
-                    continue;
+                if (comp == null || foundedLater(game, comp)) {
+                    continue; // SCO-1890: a league founded during the game joins the lists on its founding day
                 }
-                if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
-                    if (!game.getAllCups().contains(comp)) {
-                        game.getAllCups().add(comp);
+                if (com.rndmodgames.futtoboru.engine.cup.NationalCups.ownCalendar(comp)) {
+                    continue; // SCO-CUP: a cup on its country's calendar joins with that country's clubs (NationalCups)
+                }
+                if (cupOfAnotherCountry(comp, selectedCountries)) {
+                    continue; // FIX-ARG-WORLD: no FA Cup (its clubs, draws and letters) in an Argentine career
+                }
+                if (companionOfAnotherCountry(comp, selectedCountries)) {
+                    continue; // FIX-ARG65-WORLD: England 1965-66's league, not ticked, brings no clubs to an Argentine one
+                }
+                // FIX-COMPANION-SEASON: a ticked country on another calendar (England 1965-66 in an Argentine 1 January
+                // 1965 start) joins on its own season's day: its leagues and cups enter the lists by their creation
+                // scripts, never before (an "FA Cup 1964-65" opened in January 1965); its clubs are there from day one
+                boolean joinsLater = companionJoinsLater(game, comp);
+                // FIX-CUPSHARE: the game gets its own copy (the loaded data stays as loaded), once per competition id
+                if (joinsLater) {
+                    Log.info(Log.UI_MENU, "NewGameClubs", comp.getName() + " joins on its own season's day");
+                } else if (Competition.COMPETITION_CUP.equals(comp.getCompetitionType())) {
+                    if (!listsCompetition(game.getAllCups(), comp)) {
+                        game.getAllCups().add(comp.copyForGame());
                     }
                 } else if (Competition.COMPETITION_LEAGUE.equals(comp.getCompetitionType())) {
-                    if (!game.getAllLeagues().contains(comp)) {
-                        game.getAllLeagues().add(comp);
+                    if (!listsCompetition(game.getAllLeagues(), comp)) {
+                        game.getAllLeagues().add(comp.copyForGame());
                     }
                 }
                 if (comp.getEditions() == null) {
                     continue;
                 }
                 for (CompetitionEdition edition : comp.getEditions()) {
-                    if (edition == null || edition.getParticipantClubsIds() == null) {
+                    // LOAD-02: only the start season's editions bring clubs; a later season's real participants
+                    // never enter the world (D17)
+                    if (edition == null || edition.getParticipantClubsIds() == null
+                            || !DatabaseLoader.getInstance().isPlayEdition(edition)) {
                         continue;
                     }
                     for (Long clubId : edition.getParticipantClubsIds()) {
@@ -73,7 +93,17 @@ public final class NewGameClubs {
                     continue;
                 }
                 int added = 0;
+                // FIX-ENTERSLATER: with other countries ticked too, a later founder (the Scots in an 1888 start) waits
+                // for its founding day like in a one-country career; a career of that country alone keeps them
+                boolean otherCountries = selectedCountries.stream()
+                        .anyMatch(c -> c != null && c.getId() != null && !c.getId().equals(country.getId()));
                 for (Club club : clubs) {
+                    if (otherCountries && DatabaseLoader.getInstance().entersLater(club.getDataId())) {
+                        continue; // enters on its founding day (LeagueFoundingDay.daily), PACK-89
+                    }
+                    if (DatabaseLoader.getInstance().entersWithItsLeague(club.getDataId())) {
+                        continue; // ARG-PLAY-7: an 1893 founder in an 1891 start enters on its league's day
+                    }
                     if (game.addClub(club)) {
                         added++;
                     }
@@ -83,5 +113,99 @@ public final class NewGameClubs {
             }
         }
         return game.getAllClubs().size();
+    }
+
+    /**
+     * FIX-ARG-WORLD: true for a cup played in a country the career did not select (the FA Cup in an Argentina-only
+     * career). A cup without a country, or with no country selected, stays. Leagues abroad stay as background.
+     */
+    static boolean cupOfAnotherCountry(Competition comp, List<Country> selectedCountries) {
+        if (!Competition.COMPETITION_CUP.equals(comp.getCompetitionType()) || comp.getCountryId() == null
+                || selectedCountries == null || selectedCountries.isEmpty()) {
+            return false;
+        }
+        for (Country country : selectedCountries) {
+            if (country != null && comp.getCountryId().equals(country.getId())) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    /**
+     * FIX-ARG65-WORLD: true for a competition whose play editions all come from a companion season (another
+     * country's start season, DatabaseLoader.loadCompanions) of a country the career did not select.
+     */
+    static boolean companionOfAnotherCountry(Competition comp, List<Country> selectedCountries) {
+        if (comp.getCountryId() == null || comp.getEditions() == null || selectedCountries == null) {
+            return false;
+        }
+        for (Country country : selectedCountries) {
+            if (country != null && comp.getCountryId().equals(country.getId())) {
+                return false;
+            }
+        }
+        boolean companion = false;
+        for (CompetitionEdition e : comp.getEditions()) {
+            if (DatabaseLoader.getInstance().isPlayEdition(e)) {
+                if (!DatabaseLoader.getInstance().isCompanionEdition(e)) {
+                    return false;
+                }
+                companion = true;
+            }
+        }
+        return companion;
+    }
+
+    /**
+     * FIX-COMPANION-SEASON: true for a competition whose play editions all come from a companion season that starts
+     * after the career's first day (England's 1965-66 leagues and cups in an Argentina 1965 start).
+     */
+    static boolean companionJoinsLater(SaveGame game, Competition comp) {
+        if (comp.getEditions() == null || game.getGameStartDate() == null) {
+            return false;
+        }
+        boolean later = false;
+        for (CompetitionEdition e : comp.getEditions()) {
+            if (!DatabaseLoader.getInstance().isPlayEdition(e)) {
+                continue;
+            }
+            java.time.LocalDateTime start = DatabaseLoader.getInstance().getCompanionStart(e);
+            if (start == null || !start.isAfter(game.getGameStartDate())) {
+                return false;
+            }
+            later = true;
+        }
+        return later;
+    }
+
+    /** SCO-1890: true when the competition is a league founded after the game's start (competitions.json `founded`). */
+    static boolean foundedLater(SaveGame game, Competition comp) {
+        if (comp.getDataId() == null || game.getGameStartDate() == null) {
+            return false;
+        }
+        if (comp.getEditions() != null) { // ARG-PLAY-7: the start season opens it by its edition (Argentina 1893)
+            for (CompetitionEdition e : comp.getEditions()) {
+                if (DatabaseLoader.getInstance().isPlayEdition(e)) {
+                    return false;
+                }
+            }
+        }
+        for (com.rndmodgames.futtoboru.system.data.FoundedLeague f : DatabaseLoader.getInstance().getFoundedLeagues()) {
+            if (f.competitionDataId().equals(comp.getDataId()) && f.founded().isAfter(game.getGameStartDate())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** @return whether the list already holds the competition (the same object or one with its id) */
+    static boolean listsCompetition(List<Competition> list, Competition comp) {
+        for (Competition c : list) {
+            if (c == comp || (c != null && c.getId() != null && c.getId().equals(comp.getId()))) {
+                return true;
+            }
+        }
+        return false;
     }
 }

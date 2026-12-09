@@ -1,0 +1,357 @@
+{
+  "status": "ALL-00 proposal for competitions.json (core from 16 Dec, ALL-01g); not a staging file kind, so the validator does not read it. Fields marked placeholder are D30 numbers to be sourced.",
+  "id": "football-alliance",
+  "name": "Football Alliance",
+  "longName": "The Football Alliance (first called the Northern Counties League)",
+  "type": "LEAGUE",
+  "level": 2,
+  "founded": {
+    "value": "1889-05",
+    "certainty": "month",
+    "note": "day not found; Midland Hotel, Derby (Wikipedia) or Douglas Hotel, Manchester (the1888letter) meeting: unresolved"
+  },
+  "foundingAfterDays": {
+    "value": 7,
+    "confidence": "placeholder"
+  },
+  "foundingInvitations": {
+    "ids": [
+      "sheffield-wednesday",
+      "bootle",
+      "sunderland-albion",
+      "grimsby-town",
+      "crewe-alexandra",
+      "darwen",
+      "birmingham-st-georges",
+      "newton-heath",
+      "walsall",
+      "small-heath",
+      "nottingham-forest",
+      "long-eaton-rangers"
+    ],
+    "confidence": "unverified",
+    "note": "The twelve clubs of 1889-90 [T1, RSSSF]. Wikipedia: nine founders agreed, Crewe, Forest and Walsall were elected by ballot for the last places (Long Eaton, Halliwell, Witton the other candidates; Long Eaton won a casting vote over Witton). Which nine agreed is not printed; ballot-elected: crewe-alexandra, nottingham-forest, walsall. Candidates beaten in the ballot: halliwell, witton (not staged as clubs unless found in R-08 files)."
+  },
+  "chairs": 12,
+  "reElectionPlaces": 4,
+  "reElectionFrom": 1889,
+  "retiringMayVote": false,
+  "afterCompetition": "football-league",
+  "annualMeetingAfterDays": {
+    "value": 7,
+    "confidence": "placeholder"
+  },
+  "points": {
+    "win": 2,
+    "draw": 1,
+    "loss": 0
+  },
+  "tiebreak": "goal-average",
+  "matchesPerClub": 22,
+  "prize": {
+    "champion": 0,
+    "honour": "flag",
+    "note": "blue silk flag with a white border, about 12 by 6 feet, \"Alliance Champions\" [A]; no money"
+  },
+  "president": {
+    "name": "John Holmes",
+    "note": "also president of The Wednesday [A]"
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Football_Alliance",
+    "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+    "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
+    "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+    "https://rsssf.org/tablese/engfootalliancehist.html",
+    "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+  ],
+  "confidence": "unverified",
+  "seasons": [
+    {
+      "season": "1889-90",
+      "members": [
+        "sheffield-wednesday",
+        "bootle",
+        "sunderland-albion",
+        "grimsby-town",
+        "crewe-alexandra",
+        "darwen",
+        "birmingham-st-georges",
+        "newton-heath",
+        "walsall",
+        "small-heath",
+        "nottingham-forest",
+        "long-eaton-rangers"
+      ],
+      "champion": "sheffield-wednesday",
+      "table": "docs/data/alliance_table_1889-90.csv",
+      "results": "docs/data/alliance_results_1889-90.csv",
+      "adjustments": [
+        "sunderland-albion +2 points (St George's refused the ordered replay of a 5-3 win; 21 played each)"
+      ],
+      "leftAfter": {
+        "long-eaton-rangers": "Midland League (bottom, 10 pts)"
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance",
+        "https://rsssf.org/tablese/engfootalliancehist.html"
+      ]
+    },
+    {
+      "season": "1890-91",
+      "members": [
+        "sheffield-wednesday",
+        "bootle",
+        "sunderland-albion",
+        "grimsby-town",
+        "crewe-alexandra",
+        "darwen",
+        "birmingham-st-georges",
+        "newton-heath",
+        "walsall",
+        "small-heath",
+        "nottingham-forest",
+        "stoke"
+      ],
+      "champion": "stoke",
+      "table": "docs/data/alliance_table_1890-91.csv",
+      "results": "docs/data/alliance_results_1890-91.csv",
+      "adjustments": [
+        "nottingham-forest -2 points (unregistered player)"
+      ],
+      "leftAfter": {
+        "stoke": "elected to the Football League 1891",
+        "darwen": "elected to the Football League 1891",
+        "sunderland-albion": "left for the Northern League"
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
+        "https://rsssf.org/tablese/engfootalliancehist.html"
+      ]
+    },
+    {
+      "season": "1891-92",
+      "members": [
+        "nottingham-forest",
+        "newton-heath",
+        "small-heath",
+        "sheffield-wednesday",
+        "burton-swifts",
+        "crewe-alexandra",
+        "ardwick",
+        "bootle",
+        "lincoln-city",
+        "grimsby-town",
+        "walsall",
+        "birmingham-st-georges"
+      ],
+      "champion": "nottingham-forest",
+      "table": "docs/data/alliance_table_1891-92.csv",
+      "results": "docs/data/alliance_results_1891-92.csv",
+      "adjustments": [
+        "grimsby-town -2 points (ineligible players)",
+        "birmingham-st-georges -2 points (ineligible players)"
+      ],
+      "leftAfter": {
+        "nottingham-forest": "First Division 1892",
+        "newton-heath": "First Division 1892",
+        "sheffield-wednesday": "First Division 1892",
+        "small-heath": "Second Division 1892",
+        "burton-swifts": "Second Division 1892",
+        "crewe-alexandra": "Second Division 1892",
+        "ardwick": "Second Division 1892",
+        "bootle": "Second Division 1892",
+        "lincoln-city": "Second Division 1892",
+        "grimsby-town": "Second Division 1892",
+        "walsall": "Second Division 1892",
+        "birmingham-st-georges": "wound up (did not apply)"
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+        "https://rsssf.org/tablese/engfootalliancehist.html"
+      ]
+    }
+  ],
+  "meetings": [
+    {
+      "id": "1889-founding",
+      "date": null,
+      "dateCertainty": "month 1889-05 (day not found)",
+      "place": "Midland Hotel, Derby [A] / Douglas Hotel, Manchester [1888letter]: unresolved",
+      "outcome": "fixtures arranged; ballot for the last places (see foundingInvitations)",
+      "pressCitedNotRead": [
+        "Derby Daily Telegraph 10 May 1889 \"A Rival Football League\"",
+        "Nottinghamshire Guardian 18 May 1889 \"A Rival Football League\"",
+        "Sheffield Independent 29 May 1889 \"The Football Alliance\"",
+        "Sheffield & Rotherham Independent 14 May 1889 p.8 \"Cricket & Football Notes\" [T1 ref 1]",
+        "Birmingham Mail 8 April 1889 \"Football Notes\""
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Alliance",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+      ]
+    },
+    {
+      "id": "1890-annual",
+      "date": null,
+      "dateCertainty": "May 1890 (day not found)",
+      "bottomFourSeekingReElection": [
+        "walsall",
+        "small-heath",
+        "long-eaton-rangers",
+        "nottingham-forest"
+      ],
+      "applicants": 7,
+      "outcome": "stoke admitted; walsall, small-heath, nottingham-forest re-elected; long-eaton-rangers out (Midland League)",
+      "votes": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Alliance",
+        "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+      ]
+    },
+    {
+      "id": "1891-annual",
+      "date": null,
+      "dateCertainty": "May 1891 (day not found)",
+      "applicants": 8,
+      "places": 3,
+      "outcome": "ardwick, burton-swifts, lincoln-city elected; lincoln-city by one vote over sheffield-united; bottom four re-elected after Sunderland Albion left",
+      "votes": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Football_Alliance",
+        "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance",
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+      ]
+    },
+    {
+      "id": "1892-merger",
+      "date": "1892-03-23 (League meeting, Birmingham)",
+      "dateCertainty": "day (League meeting per the1888letter citing Twydell; not read in Twydell)",
+      "outcome": "the Alliance became the Second Division; the First Division took The Wednesday (10 votes), Nottingham Forest (9) and Newton Heath (6)",
+      "leagueVotes1892": {
+        "sheffield-wednesday": 10,
+        "nottingham-forest": 9,
+        "accrington": 7,
+        "stoke": 6,
+        "newton-heath": 6,
+        "sheffield-united": 5,
+        "darwen": 4,
+        "burton-swifts": 1,
+        "newcastle-east-end": 1,
+        "middlesbrough": 1,
+        "liverpool-caledonian": 0
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance",
+        "https://the1888letter.com/the-football-alliance-teams-who-didnt-make-the-league/"
+      ]
+    }
+  ],
+  "leagueRelation": {
+    "1890-league-meeting": {
+      "applied_and_refused": [
+        "bootle",
+        "darwen",
+        "grimsby-town",
+        "newton-heath",
+        "sunderland-albion"
+      ],
+      "votes": null,
+      "note": "no vote taken for the re-election (Burnley, Notts County re-elected, Sunderland in for Stoke) [1889-90 League page]"
+    },
+    "1891-league-meeting": {
+      "votes": {
+        "accrington": 8,
+        "aston-villa": 8,
+        "darwen": 7,
+        "stoke": 7,
+        "derby-county": 6,
+        "west-bromwich-albion": 6,
+        "ardwick": 4,
+        "nottingham-forest": 1,
+        "sunderland-albion": 1,
+        "newton-heath": 0
+      },
+      "note": "vote table from the 1890-91 Alliance page [T2]: Darwen and Stoke elected for 1891-92"
+    }
+  },
+  "pointDeductions": [
+    {
+      "season": "1889-90",
+      "club": "birmingham-st-georges v sunderland-albion",
+      "what": "5-3 result voided, 2 points to Albion",
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_Alliance"
+    },
+    {
+      "season": "1890-91",
+      "club": "nottingham-forest",
+      "points": -2,
+      "why": "unregistered player",
+      "source": "https://en.wikipedia.org/wiki/1890%E2%80%9391_Football_Alliance"
+    },
+    {
+      "season": "1891-92",
+      "club": "grimsby-town",
+      "points": -2,
+      "why": "ineligible players",
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    },
+    {
+      "season": "1891-92",
+      "club": "birmingham-st-georges",
+      "points": -2,
+      "why": "ineligible players",
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Football_Alliance"
+    },
+    {
+      "season": "1890-91",
+      "club": "stoke",
+      "fine": 10,
+      "why": "friendly with Notts County on an Alliance date at Forest; fine refused, expulsion threatened",
+      "source": "https://en.wikipedia.org/wiki/Football_Alliance"
+    }
+  ],
+  "flag": {
+    "description": "blue silk, white border, about 12 x 6 ft, \"Alliance Champions\"",
+    "source": "https://en.wikipedia.org/wiki/Football_Alliance"
+  },
+  "gatesContext": {
+    "leagueAverage1889-90": {
+      "value": 5466,
+      "source": "https://en.wikipedia.org/wiki/1889%E2%80%9390_Football_League (infobox)"
+    },
+    "newtonHeathHomeAverage": {
+      "1889-90": 3182,
+      "1890-91": 3273,
+      "1891-92": 5500,
+      "source": "computed from docs/data/alliance_gates_1889-92.csv (Wikipedia season pages, Matthews 2010 for the figures)"
+    },
+    "ardwickHome1891-92": {
+      "average": 5227,
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Ardwick_A.F.C._season (page figures; Newton Heath page has 13,000 for the 19 Dec match, Ardwick page 10,000)"
+    },
+    "smallHeathHome1891-92": {
+      "average": 2009,
+      "range": [
+        600,
+        3500
+      ],
+      "source": "https://en.wikipedia.org/wiki/1891%E2%80%9392_Small_Heath_F.C._season"
+    },
+    "birminghamStGeorge": {
+      "record": 12000,
+      "note": "FA Cup v Notts County 18 Jan 1889; highest home Alliance gate 5,000 (v Small Heath); 1890-91 best home 2,000; 1891-92 range 500-4,500",
+      "source": "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C."
+    },
+    "bootle": "about 2,000-3,000 in the Alliance, about 1,000 by the end of the 1892-93 League season [Wikipedia Bootle_F.C._(1879)]",
+    "sunderlandAlbion": "about 14,000 v Sunderland (Dec 1888 friendly); 1890-91 loss over 700 pounds on income 2,358 pounds (second figure: over 1,000 pounds, page conflict) [Wikipedia Sunderland_Albion_F.C.]",
+    "conclusion": "Newton Heath, Ardwick and Small Heath Alliance home gates 600-13,000, typically 2,000-5,500: about 0.5-1.0 of the 1889-90 League average 5,466. Placeholder gate factor 0.5 (ALLIANCE.md section 7) is at the low end; RS-89 still to source wages."
+  },
+  "gaps": [
+    "founding day and AGM days 1889-92 (press cited, not read: paywalled/archive)",
+    "vote totals of the 1890 and 1891 Alliance meetings",
+    "which nine clubs agreed to found the league",
+    "The Football Alliance Match by Match (SoccerData 2009) not available online",
+    "Alliance wages and fees"
+  ]
+}

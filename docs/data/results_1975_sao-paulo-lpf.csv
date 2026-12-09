@@ -1,0 +1,277 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1975-03-01,palestra-italia-sao-paulo,portuguesa-santista-santos,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,juventus-sao-paulo,esporte-clube-sao-bento,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,portuguesa-sao-paulo,associacao-ferroviaria-de-esportes,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,sport-club-corinthians-paulista,xv-de-novembro-piracicaba,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,santos-futebol-clube,marilia-atletico-clube,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,america-fc-sao-jose-do-rio-preto,comercial-futebol-clube-ribeirao-preto,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,guarani-campinas,saad-sao-paulo-lpf,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,botafogo-futebol-clube-ribeirao-preto,ponte-preta-campinas,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-02,sao-paulo-futebol-clube,paulista-futebol-clube,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-05,guarani-campinas,xv-de-novembro-piracicaba,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-05,esporte-clube-sao-bento,ponte-preta-campinas,2,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-05,comercial-futebol-clube-ribeirao-preto,sao-paulo-futebol-clube,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-05,esporte-clube-noroeste,america-fc-sao-jose-do-rio-preto,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-08,sao-paulo-futebol-clube,associacao-ferroviaria-de-esportes,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,juventus-sao-paulo,palestra-italia-sao-paulo,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,portuguesa-santista-santos,santos-futebol-clube,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,paulista-futebol-clube,portuguesa-sao-paulo,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,comercial-futebol-clube-ribeirao-preto,esporte-clube-sao-bento,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,saad-sao-paulo-lpf,esporte-clube-noroeste,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,marilia-atletico-clube,sport-club-corinthians-paulista,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,ponte-preta-campinas,america-fc-sao-jose-do-rio-preto,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-09,xv-de-novembro-piracicaba,botafogo-futebol-clube-ribeirao-preto,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-12,associacao-ferroviaria-de-esportes,comercial-futebol-clube-ribeirao-preto,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-12,xv-de-novembro-piracicaba,juventus-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-12,sport-club-corinthians-paulista,saad-sao-paulo-lpf,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-12,portuguesa-santista-santos,marilia-atletico-clube,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-12,america-fc-sao-jose-do-rio-preto,santos-futebol-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-15,juventus-sao-paulo,america-fc-sao-jose-do-rio-preto,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-15,saad-sao-paulo-lpf,santos-futebol-clube,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,sao-paulo-futebol-clube,guarani-campinas,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,comercial-futebol-clube-ribeirao-preto,portuguesa-santista-santos,5,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,esporte-clube-noroeste,botafogo-futebol-clube-ribeirao-preto,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,marilia-atletico-clube,esporte-clube-sao-bento,3,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,paulista-futebol-clube,sport-club-corinthians-paulista,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,ponte-preta-campinas,associacao-ferroviaria-de-esportes,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-16,xv-de-novembro-piracicaba,portuguesa-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-19,portuguesa-santista-santos,ponte-preta-campinas,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-19,sao-paulo-futebol-clube,marilia-atletico-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-19,comercial-futebol-clube-ribeirao-preto,saad-sao-paulo-lpf,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-19,esporte-clube-noroeste,sport-club-corinthians-paulista,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-20,palestra-italia-sao-paulo,xv-de-novembro-piracicaba,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-20,botafogo-futebol-clube-ribeirao-preto,juventus-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-22,sport-club-corinthians-paulista,comercial-futebol-clube-ribeirao-preto,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,juventus-sao-paulo,portuguesa-santista-santos,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,portuguesa-sao-paulo,santos-futebol-clube,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,ponte-preta-campinas,guarani-campinas,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,esporte-clube-noroeste,associacao-ferroviaria-de-esportes,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,america-fc-sao-jose-do-rio-preto,sao-paulo-futebol-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,saad-sao-paulo-lpf,xv-de-novembro-piracicaba,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-23,botafogo-futebol-clube-ribeirao-preto,palestra-italia-sao-paulo,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-26,portuguesa-sao-paulo,esporte-clube-noroeste,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-26,santos-futebol-clube,juventus-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-26,guarani-campinas,paulista-futebol-clube,2,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-27,palestra-italia-sao-paulo,saad-sao-paulo-lpf,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-29,portuguesa-sao-paulo,juventus-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-29,sport-club-corinthians-paulista,sao-paulo-futebol-clube,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-29,portuguesa-santista-santos,esporte-clube-noroeste,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-29,associacao-ferroviaria-de-esportes,america-fc-sao-jose-do-rio-preto,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-29,xv-de-novembro-piracicaba,marilia-atletico-clube,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-29,comercial-futebol-clube-ribeirao-preto,santos-futebol-clube,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-30,saad-sao-paulo-lpf,ponte-preta-campinas,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-30,guarani-campinas,esporte-clube-sao-bento,5,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-03-30,paulista-futebol-clube,palestra-italia-sao-paulo,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-02,esporte-clube-noroeste,paulista-futebol-clube,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-02,portuguesa-sao-paulo,saad-sao-paulo-lpf,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-05,sao-paulo-futebol-clube,xv-de-novembro-piracicaba,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,palestra-italia-sao-paulo,santos-futebol-clube,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,paulista-futebol-clube,saad-sao-paulo-lpf,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,esporte-clube-sao-bento,portuguesa-santista-santos,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,ponte-preta-campinas,juventus-sao-paulo,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,botafogo-futebol-clube-ribeirao-preto,comercial-futebol-clube-ribeirao-preto,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,esporte-clube-noroeste,guarani-campinas,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,associacao-ferroviaria-de-esportes,sport-club-corinthians-paulista,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-06,marilia-atletico-clube,america-fc-sao-jose-do-rio-preto,4,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-09,palestra-italia-sao-paulo,america-fc-sao-jose-do-rio-preto,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-09,santos-futebol-clube,paulista-futebol-clube,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-09,guarani-campinas,botafogo-futebol-clube-ribeirao-preto,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-12,juventus-sao-paulo,comercial-futebol-clube-ribeirao-preto,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,portuguesa-sao-paulo,sao-paulo-futebol-clube,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,ponte-preta-campinas,santos-futebol-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,associacao-ferroviaria-de-esportes,palestra-italia-sao-paulo,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,xv-de-novembro-piracicaba,esporte-clube-noroeste,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,paulista-futebol-clube,marilia-atletico-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,america-fc-sao-jose-do-rio-preto,guarani-campinas,1,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,botafogo-futebol-clube-ribeirao-preto,sport-club-corinthians-paulista,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-13,portuguesa-santista-santos,saad-sao-paulo-lpf,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-16,comercial-futebol-clube-ribeirao-preto,guarani-campinas,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-16,esporte-clube-sao-bento,palestra-italia-sao-paulo,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-16,portuguesa-santista-santos,sao-paulo-futebol-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-16,america-fc-sao-jose-do-rio-preto,portuguesa-sao-paulo,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-16,xv-de-novembro-piracicaba,associacao-ferroviaria-de-esportes,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-19,palestra-italia-sao-paulo,comercial-futebol-clube-ribeirao-preto,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,saad-sao-paulo-lpf,marilia-atletico-clube,2,4,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,santos-futebol-clube,sport-club-corinthians-paulista,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,portuguesa-santista-santos,xv-de-novembro-piracicaba,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,ponte-preta-campinas,sao-paulo-futebol-clube,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,botafogo-futebol-clube-ribeirao-preto,america-fc-sao-jose-do-rio-preto,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,associacao-ferroviaria-de-esportes,esporte-clube-sao-bento,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-20,paulista-futebol-clube,juventus-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-21,guarani-campinas,portuguesa-sao-paulo,2,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-23,esporte-clube-sao-bento,paulista-futebol-clube,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-23,sport-club-corinthians-paulista,ponte-preta-campinas,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-23,botafogo-futebol-clube-ribeirao-preto,sao-paulo-futebol-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-23,xv-de-novembro-piracicaba,santos-futebol-clube,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-23,associacao-ferroviaria-de-esportes,marilia-atletico-clube,1,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-23,america-fc-sao-jose-do-rio-preto,portuguesa-santista-santos,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-26,sao-paulo-futebol-clube,juventus-sao-paulo,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-26,portuguesa-santista-santos,botafogo-futebol-clube-ribeirao-preto,6,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-26,xv-de-novembro-piracicaba,ponte-preta-campinas,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-27,palestra-italia-sao-paulo,portuguesa-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-27,paulista-futebol-clube,associacao-ferroviaria-de-esportes,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-27,guarani-campinas,sport-club-corinthians-paulista,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-27,santos-futebol-clube,esporte-clube-noroeste,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-27,saad-sao-paulo-lpf,esporte-clube-sao-bento,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-27,marilia-atletico-clube,comercial-futebol-clube-ribeirao-preto,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-30,america-fc-sao-jose-do-rio-preto,paulista-futebol-clube,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-04-30,juventus-sao-paulo,sport-club-corinthians-paulista,0,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-01,comercial-futebol-clube-ribeirao-preto,esporte-clube-noroeste,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-01,associacao-ferroviaria-de-esportes,guarani-campinas,3,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-01,portuguesa-sao-paulo,botafogo-futebol-clube-ribeirao-preto,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-01,ponte-preta-campinas,marilia-atletico-clube,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-01,esporte-clube-sao-bento,xv-de-novembro-piracicaba,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-03,sport-club-corinthians-paulista,america-fc-sao-jose-do-rio-preto,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,sao-paulo-futebol-clube,santos-futebol-clube,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,guarani-campinas,portuguesa-santista-santos,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,portuguesa-sao-paulo,esporte-clube-sao-bento,2,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,saad-sao-paulo-lpf,juventus-sao-paulo,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,paulista-futebol-clube,xv-de-novembro-piracicaba,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,ponte-preta-campinas,comercial-futebol-clube-ribeirao-preto,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,botafogo-futebol-clube-ribeirao-preto,associacao-ferroviaria-de-esportes,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-04,marilia-atletico-clube,palestra-italia-sao-paulo,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-07,associacao-ferroviaria-de-esportes,juventus-sao-paulo,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-07,marilia-atletico-clube,botafogo-futebol-clube-ribeirao-preto,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-07,portuguesa-sao-paulo,portuguesa-santista-santos,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-07,sao-paulo-futebol-clube,esporte-clube-sao-bento,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-07,esporte-clube-noroeste,ponte-preta-campinas,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-10,juventus-sao-paulo,guarani-campinas,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-10,portuguesa-santista-santos,associacao-ferroviaria-de-esportes,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-10,saad-sao-paulo-lpf,sao-paulo-futebol-clube,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-10,comercial-futebol-clube-ribeirao-preto,portuguesa-sao-paulo,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-11,marilia-atletico-clube,esporte-clube-noroeste,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-11,esporte-clube-sao-bento,america-fc-sao-jose-do-rio-preto,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-11,palestra-italia-sao-paulo,sport-club-corinthians-paulista,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-11,santos-futebol-clube,botafogo-futebol-clube-ribeirao-preto,4,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-11,ponte-preta-campinas,paulista-futebol-clube,4,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-14,palestra-italia-sao-paulo,ponte-preta-campinas,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-14,associacao-ferroviaria-de-esportes,saad-sao-paulo-lpf,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-14,esporte-clube-sao-bento,esporte-clube-noroeste,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-14,santos-futebol-clube,guarani-campinas,2,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-17,santos-futebol-clube,associacao-ferroviaria-de-esportes,3,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-17,juventus-sao-paulo,marilia-atletico-clube,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,esporte-clube-sao-bento,botafogo-futebol-clube-ribeirao-preto,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,esporte-clube-noroeste,sao-paulo-futebol-clube,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,sport-club-corinthians-paulista,portuguesa-sao-paulo,2,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,guarani-campinas,palestra-italia-sao-paulo,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,america-fc-sao-jose-do-rio-preto,saad-sao-paulo-lpf,0,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,paulista-futebol-clube,portuguesa-santista-santos,0,2,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-18,comercial-futebol-clube-ribeirao-preto,xv-de-novembro-piracicaba,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-21,sport-club-corinthians-paulista,esporte-clube-sao-bento,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-21,marilia-atletico-clube,portuguesa-sao-paulo,2,5,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-21,botafogo-futebol-clube-ribeirao-preto,paulista-futebol-clube,5,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-21,esporte-clube-noroeste,palestra-italia-sao-paulo,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-24,sport-club-corinthians-paulista,portuguesa-santista-santos,3,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-24,juventus-sao-paulo,esporte-clube-noroeste,2,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-24,santos-futebol-clube,esporte-clube-sao-bento,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-24,portuguesa-sao-paulo,ponte-preta-campinas,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-25,sao-paulo-futebol-clube,palestra-italia-sao-paulo,1,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-25,america-fc-sao-jose-do-rio-preto,xv-de-novembro-piracicaba,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-25,saad-sao-paulo-lpf,botafogo-futebol-clube-ribeirao-preto,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-25,paulista-futebol-clube,comercial-futebol-clube-ribeirao-preto,0,0,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-25,marilia-atletico-clube,guarani-campinas,1,1,,SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;1st turno
+1975-05-28,saad-sao-paulo-lpf,portuguesa-sao-paulo,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,america-fc-sao-jose-do-rio-preto,esporte-clube-sao-bento,4,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,esporte-clube-noroeste,juventus-sao-paulo,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,guarani-campinas,paulista-futebol-clube,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,santos-futebol-clube,ponte-preta-campinas,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,sao-paulo-futebol-clube,portuguesa-santista-santos,3,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,sport-club-corinthians-paulista,botafogo-futebol-clube-ribeirao-preto,4,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,marilia-atletico-clube,xv-de-novembro-piracicaba,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-05-29,palestra-italia-sao-paulo,associacao-ferroviaria-de-esportes,3,3,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,ponte-preta-campinas,esporte-clube-noroeste,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,associacao-ferroviaria-de-esportes,portuguesa-santista-santos,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,saad-sao-paulo-lpf,paulista-futebol-clube,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,juventus-sao-paulo,santos-futebol-clube,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,marilia-atletico-clube,sao-paulo-futebol-clube,1,3,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,america-fc-sao-jose-do-rio-preto,palestra-italia-sao-paulo,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,xv-de-novembro-piracicaba,portuguesa-sao-paulo,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,esporte-clube-sao-bento,guarani-campinas,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-01,comercial-futebol-clube-ribeirao-preto,sport-club-corinthians-paulista,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-04,sport-club-corinthians-paulista,esporte-clube-sao-bento,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-04,guarani-campinas,marilia-atletico-clube,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-07,portuguesa-santista-santos,juventus-sao-paulo,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,portuguesa-sao-paulo,sao-paulo-futebol-clube,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,guarani-campinas,comercial-futebol-clube-ribeirao-preto,3,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,botafogo-futebol-clube-ribeirao-preto,xv-de-novembro-piracicaba,2,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,saad-sao-paulo-lpf,santos-futebol-clube,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,marilia-atletico-clube,ponte-preta-campinas,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,esporte-clube-sao-bento,associacao-ferroviaria-de-esportes,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,esporte-clube-noroeste,sport-club-corinthians-paulista,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-08,paulista-futebol-clube,america-fc-sao-jose-do-rio-preto,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-11,palestra-italia-sao-paulo,guarani-campinas,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-11,xv-de-novembro-piracicaba,comercial-futebol-clube-ribeirao-preto,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-11,sport-club-corinthians-paulista,paulista-futebol-clube,4,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-14,portuguesa-sao-paulo,guarani-campinas,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,palestra-italia-sao-paulo,sport-club-corinthians-paulista,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,santos-futebol-clube,america-fc-sao-jose-do-rio-preto,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,associacao-ferroviaria-de-esportes,esporte-clube-noroeste,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,ponte-preta-campinas,portuguesa-santista-santos,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,paulista-futebol-clube,sao-paulo-futebol-clube,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,marilia-atletico-clube,saad-sao-paulo-lpf,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,xv-de-novembro-piracicaba,esporte-clube-sao-bento,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-15,comercial-futebol-clube-ribeirao-preto,juventus-sao-paulo,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-21,america-fc-sao-jose-do-rio-preto,marilia-atletico-clube,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-21,comercial-futebol-clube-ribeirao-preto,associacao-ferroviaria-de-esportes,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-21,ponte-preta-campinas,botafogo-futebol-clube-ribeirao-preto,3,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-25,sao-paulo-futebol-clube,esporte-clube-sao-bento,3,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-25,santos-futebol-clube,xv-de-novembro-piracicaba,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-25,botafogo-futebol-clube-ribeirao-preto,saad-sao-paulo-lpf,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-28,juventus-sao-paulo,botafogo-futebol-clube-ribeirao-preto,3,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,sao-paulo-futebol-clube,santos-futebol-clube,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,associacao-ferroviaria-de-esportes,portuguesa-sao-paulo,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,palestra-italia-sao-paulo,xv-de-novembro-piracicaba,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,portuguesa-santista-santos,sport-club-corinthians-paulista,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,comercial-futebol-clube-ribeirao-preto,america-fc-sao-jose-do-rio-preto,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,guarani-campinas,esporte-clube-noroeste,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,paulista-futebol-clube,ponte-preta-campinas,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-06-29,esporte-clube-sao-bento,saad-sao-paulo-lpf,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-05,sao-paulo-futebol-clube,comercial-futebol-clube-ribeirao-preto,3,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,saad-sao-paulo-lpf,palestra-italia-sao-paulo,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs); printed with the bracketed note ""match played in Sao Paulo"", listed before the 05/Jul Ponte Preta-Sao Bento line"
+1975-07-05,ponte-preta-campinas,esporte-clube-sao-bento,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,portuguesa-sao-paulo,sport-club-corinthians-paulista,5,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,marilia-atletico-clube,associacao-ferroviaria-de-esportes,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,xv-de-novembro-piracicaba,portuguesa-santista-santos,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,guarani-campinas,santos-futebol-clube,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,paulista-futebol-clube,juventus-sao-paulo,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-06,america-fc-sao-jose-do-rio-preto,botafogo-futebol-clube-ribeirao-preto,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-09,comercial-futebol-clube-ribeirao-preto,ponte-preta-campinas,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-10,juventus-sao-paulo,palestra-italia-sao-paulo,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-10,sao-paulo-futebol-clube,esporte-clube-noroeste,5,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-12,portuguesa-sao-paulo,america-fc-sao-jose-do-rio-preto,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,sport-club-corinthians-paulista,santos-futebol-clube,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,saad-sao-paulo-lpf,comercial-futebol-clube-ribeirao-preto,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,ponte-preta-campinas,palestra-italia-sao-paulo,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,botafogo-futebol-clube-ribeirao-preto,sao-paulo-futebol-clube,2,4,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,juventus-sao-paulo,marilia-atletico-clube,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,portuguesa-santista-santos,guarani-campinas,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,esporte-clube-noroeste,xv-de-novembro-piracicaba,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-13,associacao-ferroviaria-de-esportes,paulista-futebol-clube,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-17,esporte-clube-noroeste,saad-sao-paulo-lpf,3,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-17,juventus-sao-paulo,portuguesa-sao-paulo,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-17,portuguesa-santista-santos,america-fc-sao-jose-do-rio-preto,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-17,associacao-ferroviaria-de-esportes,botafogo-futebol-clube-ribeirao-preto,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-19,sport-club-corinthians-paulista,marilia-atletico-clube,2,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,palestra-italia-sao-paulo,sao-paulo-futebol-clube,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,portuguesa-sao-paulo,ponte-preta-campinas,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,saad-sao-paulo-lpf,portuguesa-santista-santos,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,esporte-clube-sao-bento,juventus-sao-paulo,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,botafogo-futebol-clube-ribeirao-preto,guarani-campinas,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,america-fc-sao-jose-do-rio-preto,esporte-clube-noroeste,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,santos-futebol-clube,associacao-ferroviaria-de-esportes,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-20,xv-de-novembro-piracicaba,paulista-futebol-clube,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 1st phase (only matches between group A and group B clubs)"
+1975-07-26,sport-club-corinthians-paulista,america-fc-sao-jose-do-rio-preto,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-07-27,santos-futebol-clube,palestra-italia-sao-paulo,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-07-27,sao-paulo-futebol-clube,portuguesa-sao-paulo,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-07-30,america-fc-sao-jose-do-rio-preto,sao-paulo-futebol-clube,0,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-07-31,portuguesa-sao-paulo,palestra-italia-sao-paulo,3,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-07-31,sport-club-corinthians-paulista,santos-futebol-clube,0,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-03,santos-futebol-clube,america-fc-sao-jose-do-rio-preto,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-03,sao-paulo-futebol-clube,palestra-italia-sao-paulo,0,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-03,portuguesa-sao-paulo,sport-club-corinthians-paulista,1,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-06,portuguesa-sao-paulo,america-fc-sao-jose-do-rio-preto,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-07,santos-futebol-clube,sao-paulo-futebol-clube,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-07,palestra-italia-sao-paulo,sport-club-corinthians-paulista,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-10,palestra-italia-sao-paulo,america-fc-sao-jose-do-rio-preto,1,2,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-10,santos-futebol-clube,portuguesa-sao-paulo,1,0,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"
+1975-08-10,sao-paulo-futebol-clube,sport-club-corinthians-paulista,2,1,,"SRC:http://www.rsssfbrasil.com/tablessz/sp1975.htm;2nd turno, 2nd phase (six clubs, single round robin)"

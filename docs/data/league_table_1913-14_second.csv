@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1913-14,1,notts-county,38,23,7,8,77,36,53,champions; promoted,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,2,bradford-park-avenue,38,23,3,12,71,47,49,promoted,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,3,royal-arsenal,38,20,9,9,54,38,49,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,4,leeds-city,38,20,7,11,76,46,47,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,5,barnsley,38,19,7,12,51,45,45,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,6,clapton-orient,38,16,11,11,47,35,43,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,7,hull-city,38,16,9,13,53,37,41,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,8,bristol-city,38,16,9,13,52,50,41,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,9,wolverhampton-wanderers,38,18,5,15,51,52,41,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,10,bury,38,15,10,13,39,40,40,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,11,fulham,38,16,6,16,46,43,38,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,12,stockport-county,38,13,10,15,55,57,36,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,13,huddersfield-town,38,13,8,17,47,53,34,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,14,small-heath,38,12,10,16,48,60,34,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,15,grimsby-town,38,13,8,17,42,58,34,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,16,blackpool,38,9,14,15,33,44,32,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,17,glossop-north-end,38,11,6,21,51,67,28,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,18,leicester-fosse,38,11,4,23,45,61,26,,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,19,lincoln-city,38,10,6,22,36,66,26,re-elected,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League
+1913-14,20,nottingham-forest,38,7,9,22,37,76,23,re-elected,SRC:https://en.wikipedia.org/wiki/1913%E2%80%9314_Football_League

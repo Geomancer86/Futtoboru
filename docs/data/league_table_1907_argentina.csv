@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1907,1,buenos-aires-english-high-school,20,17,3,0,76,13,37,champions,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,2,estudiantes-buenos-aires,20,13,5,2,51,25,31,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,3,club-atletico-san-isidro,20,11,3,6,51,31,25,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,4,quilmes-cricket-club,20,11,2,7,44,31,24,forfeited the championship (RSSSF),SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,5,belgrano-athletic-club,20,10,3,7,26,26,23,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,6,porteno-athletic-club,20,8,6,6,42,41,22,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,7,reformer-athletic-club,20,8,1,11,36,53,17,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,8,argentino-de-quilmes,20,6,4,10,23,50,16,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,9,lomas-athletic,20,4,3,13,21,50,11,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,10,san-martin-athletic-club,20,4,2,14,24,70,10,,SRC:https://www.rsssf.org/tablesa/arg1907.html
+1907,11,barracas-athletic-club,20,2,0,18,17,21,4,forfeited the championship after 7 matches (RSSSF),SRC:https://www.rsssf.org/tablesa/arg1907.html

@@ -1,0 +1,6 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1907,1,guarani-asuncion,,,,,,,,"champions, ""unbeaten"" (RSSSF; es Wikipedia: invicto); no points or other numbers printed",SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907
+1907,2,olimpia-asuncion,,,,,,,,no numbers printed,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907
+1907,3,libertad-asuncion,,,,,,,,no numbers printed,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907
+1907,4,nacional-asuncion,,,,,,,,position 4 from es Wikipedia; RSSSF lists Nacional and Atlantida as other participants without ranks,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907
+1907,5,atlantida-sport-club-asuncion,,,,,,,,position 5 from es Wikipedia; RSSSF prints no rank,SRC:https://www.rsssf.org/tablesp/parahist.html;https://es.wikipedia.org/wiki/Campeonato_Paraguayo_de_F%C3%BAtbol_1907

@@ -1,0 +1,9 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+QF,,bohemians,belfast-celtic,0,4,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+QF,,distillery,glenavon,4,1,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+QF,,glentoran,shelbourne,1,2,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+QF,,linfield,cliftonville,3,2,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+SF,,belfast-celtic,shelbourne,0,0,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+SF,,linfield,distillery,2,0,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+SFr,,belfast-celtic,shelbourne,1,0,,,https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup
+F,1915-03-27,linfield,belfast-celtic,1,0,20000,"Solitude, Belfast","https://en.wikipedia.org/wiki/1914%E2%80%9315_Irish_Cup;page lists Bovill beside the final (probably the scorer, not stated); scorer not copied"

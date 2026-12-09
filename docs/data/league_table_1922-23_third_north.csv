@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1922-23,1,nelson,38,24,3,11,61,41,51,champions; promoted,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,2,bradford-park-avenue,38,19,9,10,67,38,47,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,3,walsall,38,19,8,11,51,44,46,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,4,chesterfield-fc,38,19,7,12,68,52,45,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,5,wigan-borough,38,18,8,12,64,39,44,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,6,crewe-alexandra,38,17,9,12,48,38,43,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,7,halifax-town,38,17,7,14,53,46,41,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,8,accrington-stanley,38,17,7,14,59,65,41,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,9,darlington,38,15,10,13,59,46,40,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,10,wrexham,38,14,10,14,38,48,38,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,11,stalybridge-celtic,38,15,6,17,42,47,36,resigned from the League,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,12,rochdale,38,13,10,15,42,53,36,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,13,lincoln-city,38,13,10,15,39,55,36,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,14,grimsby-town,38,14,5,19,55,52,33,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,15,hartlepools-united,38,10,12,16,48,54,32,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,16,tranmere-rovers,38,12,8,18,49,59,32,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,17,southport-central,38,12,7,19,32,46,31,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,18,barrow,38,13,4,21,50,60,30,,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,19,ashington,38,11,8,19,51,77,30,re-election,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League
+1922-23,20,durham-city,38,9,10,19,43,59,28,re-election,SRC:https://en.wikipedia.org/wiki/1922%E2%80%9323_Football_League

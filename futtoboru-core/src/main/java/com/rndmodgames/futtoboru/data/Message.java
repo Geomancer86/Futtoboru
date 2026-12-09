@@ -4,6 +4,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
+import java.util.List;
 
 /**
  * Message v1
@@ -39,6 +40,26 @@ public class Message implements Serializable {
     private LocalDateTime expirationDate;  // When message expires (optional)
     private String sender;  // Authority id when the message is an official circular or press item (e.g. "ifab"); null otherwise
     private Boolean isMandatory;  // If true, blocks time advancement until viewed/actioned (e.g., draw screen)
+    private Boolean needsReply;  // BUG-01: asks for an answer (its own mark; the priority is not touched)
+    private LocalDateTime replyBy;  // BUG-01: the answer is due by this day
+    private Boolean isFiled;  // QOL-14: filed away out of the tray (null on old saves: in the tray)
+    // DELEG-01: who answered a delegated letter and how (optional; null = the player answered, or unanswered)
+    private Long handledByPersonId;  // the delegate who answered (null = the player, or unanswered)
+    private String handledByRole;    // "trainer"/"committee" when the delegate was a role, for the label
+    private String handledChoiceKey; // the chosen option's bundle key, for the "why" line
+    private String handledWhy;       // DEL-01a: the delegate's one-line reason (a WhyLine spec), null when none
+    private LocalDateTime handledOn; // DEL-01c: the day the delegate answered (the undo window), null when none
+    private List<String> handledWeighed; // DEL-01c: the options he weighed (InboxDelegate.Weighed), null when none
+    private Boolean delegationTakenBack; // DEL-01c: the secretary took the answer back (no policy answers it again)
+    private List<Long> handledMen;   // DEL-01d: the men his answer settled (recruitment) or engaged (trainer), null when none
+    private Integer handledMark;     // DEL-01d: the fact his answer is later judged against (supporters' mood), null when none
+    private String handledVerdict;   // DEL-01d: how his answer turned out (DelegateTrust outcome code), null until judged
+    private Boolean handledByPolicy; // CAREER-04a: answered under a standing desk policy (not handed over by hand), null otherwise
+    private String craftNote;        // CAREER-04a: what the secretary learned of it: null not yet, "done", or "await:<practice>"
+    private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
+    private String answeredChoice;  // POL-26: the reply button the secretary pressed (its words), null when none recorded
+    private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
+    private List<String> mentions;  // POL-25: the men and clubs the letter names, as "P:<id>" / "C:<id>" / "N:<id>" (see Mentions); null = none
 
     public Long getId() {
         return id;
@@ -169,6 +190,15 @@ public class Message implements Serializable {
         return expirationDate != null && currentDate.isAfter(expirationDate);
     }
     
+    /** POL-25: the people and clubs the letter names, as {@code kind:id} references; null when it names none */
+    public List<String> getMentions() {
+        return mentions;
+    }
+
+    public void setMentions(List<String> mentions) {
+        this.mentions = mentions;
+    }
+
     public String getSender() {
         return sender;
     }
@@ -183,5 +213,180 @@ public class Message implements Serializable {
     
     public void setIsMandatory(Boolean isMandatory) {
         this.isMandatory = isMandatory;
+    }
+
+    /** BUG-01: true when the letter asks the secretary for an answer; null on letters never looked at (old saves). */
+    public Boolean getNeedsReply() {
+        return needsReply;
+    }
+
+    public void setNeedsReply(Boolean needsReply) {
+        this.needsReply = needsReply;
+    }
+
+    /** BUG-01: the last day an answer counts (the letter lapses after it); null: no date. */
+    public LocalDateTime getReplyBy() {
+        return replyBy;
+    }
+
+    public void setReplyBy(LocalDateTime replyBy) {
+        this.replyBy = replyBy;
+    }
+
+    /** QOL-14: true when the secretary filed the letter away (out of the tray, in the Filed view); null: in the tray. */
+    public Boolean getIsFiled() {
+        return isFiled;
+    }
+
+    public void setIsFiled(Boolean isFiled) {
+        this.isFiled = isFiled;
+    }
+
+    /** DELEG-01: the delegate who answered this letter, or null (the player answered, or it is unanswered). */
+    public Long getHandledByPersonId() {
+        return handledByPersonId;
+    }
+
+    public void setHandledByPersonId(Long handledByPersonId) {
+        this.handledByPersonId = handledByPersonId;
+    }
+
+    /** DELEG-01: "trainer"/"committee" when the delegate was a role, for the stamped thread line; null otherwise. */
+    public String getHandledByRole() {
+        return handledByRole;
+    }
+
+    public void setHandledByRole(String handledByRole) {
+        this.handledByRole = handledByRole;
+    }
+
+    /** DELEG-01: the bundle key of the option the delegate took, for the "why" line; null when not delegated. */
+    public String getHandledChoiceKey() {
+        return handledChoiceKey;
+    }
+
+    public void setHandledChoiceKey(String handledChoiceKey) {
+        this.handledChoiceKey = handledChoiceKey;
+    }
+
+    /**
+     * DEL-01a: the delegate's one-line reason, stored as a language-free spec ({@code engine.inbox.WhyLine}: a bundle
+     * key and its arguments) so it reads in the player's language; null when none was given.
+     */
+    public String getHandledWhy() {
+        return handledWhy;
+    }
+
+    public void setHandledWhy(String handledWhy) {
+        this.handledWhy = handledWhy;
+    }
+
+    /** DEL-01c: the day the delegate answered this letter (its undo window runs to the next day step); null if none. */
+    public LocalDateTime getHandledOn() {
+        return handledOn;
+    }
+
+    public void setHandledOn(LocalDateTime handledOn) {
+        this.handledOn = handledOn;
+    }
+
+    /**
+     * DEL-01c: the options the delegate weighed, each a language-free {@code engine.inbox.InboxDelegate.Weighed}
+     * (words + stars, and whether he took it), for the "Why he chose" expander; null when none was stored.
+     */
+    public List<String> getHandledWeighed() {
+        return handledWeighed;
+    }
+
+    public void setHandledWeighed(List<String> handledWeighed) {
+        this.handledWeighed = handledWeighed;
+    }
+
+    /** DEL-01c: true when the secretary took a delegated answer back (a standing policy leaves the letter to him). */
+    public Boolean getDelegationTakenBack() {
+        return delegationTakenBack;
+    }
+
+    public void setDelegationTakenBack(Boolean delegationTakenBack) {
+        this.delegationTakenBack = delegationTakenBack;
+    }
+
+    /** DEL-01d: the men the delegate's answer settled (a recruitment letter) or engaged (trainer applicants). */
+    public List<Long> getHandledMen() {
+        return handledMen;
+    }
+
+    public void setHandledMen(List<Long> handledMen) {
+        this.handledMen = handledMen;
+    }
+
+    /** DEL-01d: the fact the answer is later judged against (the supporters' mood when he answered), or null. */
+    public Integer getHandledMark() {
+        return handledMark;
+    }
+
+    public void setHandledMark(Integer handledMark) {
+        this.handledMark = handledMark;
+    }
+
+    /** DEL-01d: how the delegate's answer turned out (an outcome code of {@code DelegateTrust}), null until judged. */
+    public String getHandledVerdict() {
+        return handledVerdict;
+    }
+
+    public void setHandledVerdict(String handledVerdict) {
+        this.handledVerdict = handledVerdict;
+    }
+
+    /** DELEG-01: true when a delegate (not the player) answered this letter. */
+    public boolean wasDelegated() {
+        return handledByPersonId != null || handledByRole != null;
+    }
+
+    /** GP-10: the trainer's "pushing for a place" lines are in this digest (null: not yet) */
+    public Boolean getIsPushing() {
+        return isPushing;
+    }
+
+    public void setIsPushing(Boolean isPushing) {
+        this.isPushing = isPushing;
+    }
+
+    public Long getFoldedInto() {
+        return foldedInto;
+    }
+
+    public void setFoldedInto(Long foldedInto) {
+        this.foldedInto = foldedInto;
+    }
+
+    /** CAREER-04a: true when a standing desk policy answered it (the secretary learns less than by handing it over) */
+    public boolean wasByPolicy() {
+        return Boolean.TRUE.equals(handledByPolicy);
+    }
+
+    public Boolean getHandledByPolicy() {
+        return handledByPolicy;
+    }
+
+    public void setHandledByPolicy(Boolean handledByPolicy) {
+        this.handledByPolicy = handledByPolicy;
+    }
+
+    public String getCraftNote() {
+        return craftNote;
+    }
+
+    public void setCraftNote(String craftNote) {
+        this.craftNote = craftNote;
+    }
+
+    /** POL-26: the words of the reply button the secretary pressed, shown in place of the buttons; null when none. */
+    public String getAnsweredChoice() {
+        return answeredChoice;
+    }
+
+    public void setAnsweredChoice(String answeredChoice) {
+        this.answeredChoice = answeredChoice;
     }
 }

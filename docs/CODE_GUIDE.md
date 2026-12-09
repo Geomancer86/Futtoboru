@@ -20,25 +20,50 @@ Package paths below are under `futtoboru-core/src/main/java/com/rndmodgames/futt
 ## Application, session, data (RF-01)
 `Futtoboru` owns one root `RandomSource`, one `GameSession` (`getSession()`) and the database. `GameSession` gives the
 screens the current `SaveGame` (`getGame()`), `database()` (`DatabaseLoader`), `navigation()` (`ScreenNavigation`) and
-`progress()` (`UnsavedProgress`). Screens never reach static state; engine code still calls `DatabaseLoader.getInstance()`.
+`progress()` (`UnsavedProgress`). Screens never reach static state; most engine code still calls `DatabaseLoader.getInstance()`
+(see "Engine context" below for the way out, one area per lane).
 `DatabaseLoader` builds the world (clubs, people, competitions) from `GameData`, seeded by `random().fork("database")`.
 `SaveGame` is the whole game state (date, clubs, messages, seed, ids allocator).
 
+## Engine context (RF-02): one area per lane
+An engine area takes what it needs in a context record instead of looking it up. Proof: `engine/training` takes
+`TrainingContext(game, database, random, messages)`; the day loop builds it from the session
+(`FuttoboruGameEngine.trainingContext()` = `TrainingContext.of(gameInstance.getSession(), gameInstance.random(), messageManager)`)
+and calls `Training.daily(ctx, date)`. Helpers that only need data take the derived value (`TrainingRules rules`,
+`TrainingRules.of(database)`); screens pass `TrainingRules.of(game.getSession().database())`. To move the next area:
+1. Add `<Area>Context` (record) with `of(GameSession, RandomSource, ...)`; the day loop passes it.
+2. Replace every `getCurrentGame()` / `DatabaseLoader.getInstance()` in the package by the context or a parameter;
+   callers outside the area that have no session yet may call `DatabaseLoader.getInstance()` themselves (their area is
+   counted below and gets its own lane).
+3. Prove no behaviour change: a seeded 60-day `PlayerBot` run's `SaveCodec.encode` text is byte-identical before and
+   after; the area's tests unchanged in what they assert.
+4. Add the package to `EngineContextGuardTest.CLEAN`.
+
+Lookups left in `engine/` (`getCurrentGame(` + `DatabaseLoader.getInstance(`, 2 Dec 2026, 197 in all): engine root
+(`FuttoboruGameEngine` and siblings) 76, `recruitment` 28, `jobs` 14, `temporal` 13, `messages` 12, `contracts` 11,
+`season` 8, `committee` 8, `simulation` 6, `finances` 5, `fans` 5, `cup` 4, `injuries` 2, `team`, `report`, `morale`,
+`era`, `discipline` 1 each; `training` 0 (guarded).
+
 ## Game data
 `GameData` loads the packs listed in `gamedata/index.txt` (today `core/`: clubs, people, competitions, `seasons/<id>/`,
-`era/`, `recruitment/`, `text/`...). Ids: stable string ids, renames via `aliases.json`, runtime numbers from
+`era/`, `recruitment/`, `text/`...), then the optional packs in `<game folder>/mods/data/<pack>/` (MOD-01b). Ids: stable string ids, renames via `aliases.json`, runtime numbers from
 `tools/data/assign_ids.py` into append-only `ids.json`, a source per record (see [DATA_MODEL.md](DATA_MODEL.md)).
 
 ## The day loop: `engine/FuttoboruGameEngine.continueGame()`
 `nextAction()` decides the Continue button (draw message, match preview, continue). One `continueGame()` is one day:
-1. `MessageManager.deliverScheduledMessages(today)`; stop if a mandatory draw letter is unread.
-2. `simulateMatchesForDate(today)`: every match of the day through `MatchResultRecorder.play`.
-3. Date + 1 day, then in order: `EraEventScheduler.announce`, `InjuryManager.recoverDaily`, `ScriptsManager.checkGameScripts`,
-   `AuthorityManager.checkCompetitionsSchedule`, `CommitteeManager.daily`, `JobManager.updateJobOpenings`,
-   month reset (1st), `ContractManager.afterDay`, `Recruitment.afterDay`, `deliverScheduledMessages(newDate)`.
-4. Daily attributes, weekly snapshots, weekly expenses; `FriendlyArranger.arrangeAiFriendlies`; per club
-   `CompetitionScheduler` proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
-Add a daily system as a static `X.daily/afterDay(game, date, random)` call at the right place here, not inside a screen.
+`startDay()`, `matches.compute` (ECS only, may run on a worker), `finishDay()`. Each part is a named `step("...")`;
+the order is pinned in [day_order.txt](../futtoboru-core/src/test/resources/day_order.txt) (`DayOrderTest`, ORD-01).
+1. `startDay` (today): `settleInterval` (a match left at the half), `deliverScheduledMessages(today)`; stop if a
+   mandatory draw letter is unread; `matches.simulate` collects the day's matches (the instant engine plays them here).
+2. inishDay: matches.apply (MatchResultRecorder), then date + 1 and, on the new date: era meetings (W-05, Living History only), era delegate (W-13: the club delegate's letter before a meeting), era penalty vote (VOTE-91: the spring 1891 penalty-kick letter and its April/June result), era expansion (ELECT-92: the 1892 expansion campaign letters and AI canvass), era announce, era levy (RULE-91: a League levy on its day), era offices (ASM-02: a body office whose term ends is voted, news + new holder), injuries, influenza (FLU-01), call-ups (internationals.callups, CALL-UP),
+   scripts, authority schedule, continental cups (CONT-09: a UEFA cup edition at its season start), postponements (POST-01: frost/flood), cup scratches (FIX-LINDEBT3: an AI club on bare books gives up an away cup tie whose fare it cannot meet), Alliance founding (ALL-01b), league founding (SCO-1890), club arrivals (CLUB-ARRIVALS: a later pack's club on its founding day), detail pending (LD-11: a background league's detail change on its opening day), committee, preseason, redenominations (ECO-09: new franc, cruzeiro novo, peso ley), job openings, month reset (1st), member dues and board loans (1st, ECO-15), loans (TRF-07: returns at the season's end, AI loans on Mondays), contracts, recruitment,
+   candidate sources, signings, opponent watches (`matchday.watch`, OPP-WATCH), chief scout orders (`matchday.scout`, GP-03a), training, trainer hiring, spirits, words (+ `words.ai`), `motions.ai`, `motions.tabled` (DEPTH-PRESS), `press.ai`, `press.letters` (DEPTH-PRESS), `board.asks`, `family` (SUCC-05: the marriage letter, a child born), discipline,
+   unrest, supporters' petitions (DEL-01a), `deliverScheduledMessages(newDate)`, weekly paper, reply marks, inbox delegation (DELEG-01/DEL-01a), inbox trust (DEL-01d: delegated answers judged by their outcome), inbox budget (NP-03: weekly cap + digest, quiet week).
+3. Daily attributes, weekly snapshots, weekly expenses; `friendlies.ai`, `reserves.friendlies.ai` (XI2-FR), `gate.ai`; per club `CompetitionScheduler`
+   proposed/scheduled matches; `Autosave.afterDay`; `MainMenuManager.updateDynamicComponents()` (null in tests).
+Every step runs every club, the AI clubs and the player's alike; weekly/monthly systems run daily and check the date.
+Add a daily system as a static `X.daily/afterDay(game, date, random)` call wrapped in `step("name", ...)` at the right
+place here (and its line in `day_order.txt`), not inside a screen.
 
 ## Match path today
 `MatchSimulator` (`engine/simulation`): `TeamSheets.kickOff` freezes both sheets (G-01), the `MatchEngine` from
@@ -56,7 +81,7 @@ WORKSTATION's lane: design in [design/MATCH_ENGINE_ECS.md](design/MATCH_ENGINE_E
   Dates and numbers through `GameFormat`.
 
 ## Saves
-`system/save/SaveCodec.encode/decode` (JSON, `SAVE_VERSION = 3`). Format change: raise `SAVE_VERSION`, add the step in
+`system/save/SaveCodec.encode/decode` (JSON, `SAVE_VERSION = 16`, each version listed on the constant; v16 = NAT-14a the player's national post). Format change: raise `SAVE_VERSION`, add the step in
 `SaveMigrations.migrate`, keep old saves in `src/test/resources/saves/` loading. A new optional field needs no bump.
 `Autosave` (1st of the month, season rollover), `SaveSlots`. v0.4 saves (no version) are not loaded (D15).
 
@@ -65,10 +90,10 @@ Never `new Random()`/`Math.random()`. Fork the root: `game.random().fork("match:
 Stream names contain what makes the draw unique (club, day). Same seed = same game; saves store the seed.
 
 ## Tests and tiers (details in [BUILD.md](BUILD.md))
-- Before a merge (D35) a lane runs only the affected tests (`tools/test-changed.sh` / `.ps1`) plus the fast-tier level
-  gate (`python tools/test_level.py --run`, Maven under `tools/suite_lock.py`). Never slow/soak/bot seasons on the laptop.
-- Tags: untagged = fast tier (`./mvnw test`); `@Tag("slow")` (`-Pslow`/`-Pfull`) and `@Tag("soak")` (`-Psoak`) run on
-  Jenkins after each develop push and nightly. A test over ~2 s is slow.
+- Before a push (D40) a lane runs only its own new tests plus the four guard tests, once; no fast-tier gate, no
+  slow/soak/bot seasons, no playthrough. The rule is CLAUDE.md "Tests: the whole rule".
+- Tags: untagged = fast tier (`./mvnw test`); `@Tag("slow")` (`-Pslow`/`-Pfull`) and `@Tag("soak")` (`-Psoak`) run in
+  Jenkins' one unattended daily verdict (D36-1); a 0.x.0 release also needs the hand-played script. A test over ~2 s is slow.
 - Autotests (`src/test/.../autotest`): `PlayerBot` plays as the human through the screens' calls, `GameInvariants`
   checked daily; `GameplayShortTests`/`GameplayMidTests` (slow), `GameplayLongTests` (soak).
 - Seeded tests pin numbers: a change in draw order can move them; re-pin only on purpose and say so.
@@ -83,6 +108,7 @@ Stream names contain what makes the draw unique (club, day). Same seed = same ga
 | `match/ecs/JdkRandomnessGuardTest` | JDK RNGs (`SplittableRandom`, `ThreadLocalRandom`), `nextGaussian` |
 | `match/ecs/EcsDeterminismGuardTest` | Gdx, clocks, hash order, `Math` transcendentals, statics in `match/ecs` |
 | `history/ReferenceDataGuardTest` | main code outside `history/` reading real results (D17) |
+| `engine/EngineContextGuardTest` | `getCurrentGame()` / `DatabaseLoader.getInstance()` in an engine package moved to a context (RF-02) |
 
 ## How to add a feature
 1. Claim it in [BOARD.md](BOARD.md); branch `b3/<item>` or `ws/<item>` from `origin/develop` (own worktree).
@@ -101,14 +127,16 @@ Stream names contain what makes the draw unique (club, day). Same seed = same ga
 | Fixtures, competitions | `engine/AuthorityManager`, `engine/ScriptsManager`, `engine/temporal/CompetitionScheduler`, `engine/cup/` |
 | League tables | `engine/simulation/LeagueStandingsManager` |
 | Friendlies | `engine/temporal/FriendlyArranger` |
-| Team selection | `engine/team/TeamSheets`, `TeamSelector` |
+| Team selection | `engine/team/TeamSheets`, `TeamSelector`, `SecondEleven` (RES-01 reserves); UI `tables/squad/TeamSheetEditor`, `SecondElevenCard` |
 | Match result | `engine/simulation/MatchSimulator`, `MatchResultRecorder`, `InstantMatchEngine` |
 | Match report | `engine/report/MatchReport` |
 | Era rules and events | `engine/era/`, `gamedata/core/era/` |
 | Contracts, wages | `engine/contracts/ContractManager`, `seasons/<id>/contracts.json` |
 | Money | `engine/finances/`, `seasons/<id>/economy.json` |
 | Committee, jobs, staff | `engine/committee/CommitteeManager`, `engine/jobs/JobManager`, `ClubStaffManager` |
-| Recruitment | `engine/recruitment/Recruitment`, `CandidatePools`, `gamedata/core/recruitment/` |
+| Recruitment | `engine/recruitment/Recruitment`, `CandidatePools`, `CandidateSources`, `Shortlists`, `Signings` (offers), `Registrations` (rules.json), `Poaching`; UI `tables/recruitment/ShortlistScreenTable`, `SigningForm`; `gamedata/core/recruitment/` |
+| Injuries, treatment | `engine/injuries/InjuryManager`, `Treatments` (MED-01: sponge and rest / bone-setter / play on, committee default, AI rule); UI `tables/injuries/TreatmentLetterActions` |
+| Hidden ratings, perception | `engine/recruitment/Perception`, `Observers`, `ClubJudges` (any club's estimates for AI decisions, SCT-03); UI `tables/recruitment/PerceptionCard` |
 | Inbox letters | `engine/messages/MessageManager`, `data/Message` |
 | World build | `system/DatabaseLoader`, `system/data/GameData`, `system/generators/` |
 | Save / load | `system/save/SaveCodec`, `SaveMigrations`, `Autosave`, `SaveSlots` |

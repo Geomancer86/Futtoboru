@@ -1,0 +1,27 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+G1,1962-02-11,municipal-la-paz,cerro-porteno,2,1,20000,La Paz,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G1,1962-02-15,cerro-porteno,municipal-la-paz,3,2,13000,Asuncion,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G1,1962-02-18,municipal-la-paz,santos-futebol-clube,3,4,38000,La Paz,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G1,1962-02-21,santos-futebol-clube,municipal-la-paz,6,1,35000,Santos,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G1,1962-02-25,cerro-porteno,santos-futebol-clube,1,1,15000,Asuncion,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G1,1962-02-28,santos-futebol-clube,cerro-porteno,9,1,45000,Santos,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G2,1962-02-10,nacional-uruguay,sporting-cristal,3,2,32000,Montevideo,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G2,1962-02-14,racing-club-avellaneda,sporting-cristal,2,1,18000,Avellaneda,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G2,1962-02-17,sporting-cristal,nacional-uruguay,0,1,12000,Lima,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G2,1962-02-20,sporting-cristal,racing-club-avellaneda,2,1,15000,Lima,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G2,1962-02-24,nacional-uruguay,racing-club-avellaneda,3,2,40000,Montevideo,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G2,1962-02-27,racing-club-avellaneda,nacional-uruguay,2,2,10000,Avellaneda,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G3,1962-02-07,emelec,millonarios,4,2,40000,Guayaquil,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G3,1962-02-10,universidad-catolica,emelec,3,0,16542,Santiago,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G3,1962-02-14,universidad-catolica,millonarios,4,1,25000,Santiago,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G3,1962-02-18,millonarios,universidad-catolica,1,1,25000,Bogota,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G3,1962-02-21,emelec,universidad-catolica,7,2,40000,Guayaquil,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+G3,1962-02-28,millonarios,emelec,3,1,15000,Bogota,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+SF-A,1962-07-08,universidad-catolica,santos-futebol-clube,1,1,27236,Santiago,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+SF-A,1962-07-12,santos-futebol-clube,universidad-catolica,1,0,15000,Santos,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+SF-B,1962-07-08,nacional-uruguay,curcc,2,1,46235,Montevideo,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+SF-B,1962-07-18,curcc,nacional-uruguay,3,1,50381,Montevideo,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+SF-B-PO,1962-07-22,curcc,nacional-uruguay,1,1,58058,Montevideo,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+F,1962-07-28,curcc,santos-futebol-clube,1,2,,Montevideo,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+F,1962-08-02,santos-futebol-clube,curcc,2,3,,Santos,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html
+F-PO,1962-08-30,santos-futebol-clube,curcc,3,0,60000,Buenos Aires,https://en.wikipedia.org/wiki/1962_Copa_Libertadores;https://www.rsssf.org/sacups/copa62.html

@@ -1,0 +1,582 @@
+[
+  {
+    "id": "northern-football-gazette",
+    "country": "england",
+    "name": "The Northern Football Gazette",
+    "tagline": "A weekly record of the game in the North",
+    "regions": [],
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": ["{0} won {1}-{3} against {2}."],
+    "phrasesDraw": ["{0} and {2} shared the spoils, {1}-{3}."],
+    "phrasesLoss": ["{0} went down {1}-{3} to {2}."],
+    "phrasesNeedleWin": ["{0} took the day against {2}, {1}-{3}."],
+    "phrasesNeedleLoss": ["{0} lost {1}-{3} to {2}."],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Fictional paper (D37-2), the fallback for a place no other paper covers. Tone, look and phrases are placeholders for the NP-04 design pass; not a historical paper."
+  },
+  {
+    "id": "mill-towns-pioneer",
+    "country": "england",
+    "name": "The Mill Towns Pioneer",
+    "tagline": "Champion of the Cotton Towns' eleven",
+    "regions": ["lancashire"],
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "left",
+    "columns": 2,
+    "headings": "caps",
+    "favours": ["preston-north-end", "blackburn-rovers", "bolton-wanderers"],
+    "needles": ["burnley", "accrington"],
+    "rumourAppetite": 1,
+    "phrasesWin": ["Our own {0} marched to a {1}-{3} win over {2}!", "{0} did the town proud: {1}-{3} against {2}."],
+    "phrasesDraw": ["{0} could not be beaten, though {2} held on, {1}-{3}."],
+    "phrasesLoss": ["A black day for {0}, beaten {1}-{3} by {2}."],
+    "phrasesNeedleWin": ["{0} got a result against {2}, {1}-{3}, and are cock-a-hoop about it."],
+    "phrasesNeedleLoss": ["{0} were put in their place by {2}, {1}-{3}."],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Fictional paper (D37-2). Favoured and needled clubs are gameplay placeholders for the voice, not a historical claim."
+  },
+  {
+    "id": "mersey-sporting-herald",
+    "country": "england",
+    "name": "The Mersey Sporting Herald",
+    "tagline": "All the sport of the river and the docks",
+    "regions": ["liverpool"],
+    "tone": "sensational",
+    "palette": "rose",
+    "rule": "heavy",
+    "mastheadScale": "display",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": ["everton"],
+    "needles": ["bootle"],
+    "rumourAppetite": 2,
+    "phrasesWin": ["SENSATION! {0} triumph over {2}, {1}-{3}!", "{0} carry all before them: {1}-{3} against {2}!"],
+    "phrasesDraw": ["A DEAD HEAT! {0} and {2} cannot be parted, {1}-{3}!"],
+    "phrasesLoss": ["DISASTER for {0}, struck down {1}-{3} by {2}!"],
+    "phrasesNeedleWin": ["{0} stir themselves at last: {1}-{3} against {2}!"],
+    "phrasesNeedleLoss": ["{0} humbled by {2}, {1}-{3}!"],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Fictional paper (D37-2). Tone and clubs are placeholders."
+  },
+  {
+    "id": "midland-football-argus",
+    "country": "england",
+    "name": "The Midland Football Argus",
+    "tagline": "Watching every Midland ground",
+    "regions": ["birmingham", "derby-nottingham", "stoke", "sheffield"],
+    "tone": "partisan",
+    "palette": "slate",
+    "rule": "thin",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 2,
+    "headings": "plain",
+    "favours": ["aston-villa", "west-bromwich-albion", "derby-county", "stoke"],
+    "needles": ["wolverhampton-wanderers", "notts-county"],
+    "rumourAppetite": 1,
+    "phrasesWin": ["{0} did their duty, {1}-{3} over {2}."],
+    "phrasesDraw": ["{0} and {2} could not be separated, {1}-{3}."],
+    "phrasesLoss": ["{0} fell {1}-{3} to {2}, and will want to forget it."],
+    "phrasesNeedleWin": ["{0} won {1}-{3} against {2}, which the Argus notes without joy."],
+    "phrasesNeedleLoss": ["{0} lost {1}-{3} to {2}, as the Argus expected."],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Fictional paper (D37-2). Tone and clubs are placeholders."
+  },
+  {
+    "id": "metropolitan-football-review",
+    "country": "england",
+    "name": "The Metropolitan Football Review",
+    "tagline": "The game as the capital sees it",
+    "regions": ["london"],
+    "tone": "sober",
+    "palette": "slate",
+    "rule": "double",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "caps",
+    "favours": ["old-westminsters", "old-carthusians"],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": ["{0} defeated {2} by {1} goals to {3}."],
+    "phrasesDraw": ["{0} and {2} drew, {1} goals to {3}."],
+    "phrasesLoss": ["{0} were beaten by {2}, {1} goals to {3}."],
+    "phrasesNeedleWin": ["{0} defeated {2} by {1} goals to {3}."],
+    "phrasesNeedleLoss": ["{0} were beaten by {2}, {1} goals to {3}."],
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "Fictional paper (D37-2). Tone and clubs are placeholders."
+  },
+  {
+    "id": "the-standard-buenos-aires",
+    "name": "The Standard",
+    "tagline": "The English daily of the River Plate",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 2,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": [
+      "{0} beat {2} by {1} goals to {3}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew, {1} goals to {3}."
+    ],
+    "phrasesLoss": [
+      "{0} were beaten by {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} got the better of {2}, {1} goals to {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} went down to {2}, {1} goals to {3}."
+    ],
+    "founded": 1861,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/The_Standard_(Buenos_Aires)",
+      "https://webacademicos.udesa.edu.ar/santard/ficha.php?id=402"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): English daily of Buenos Aires, founded 1861 as a weekly (daily from Dec 1862), last issue 5 Feb 1959; one read, so confidence low; not a 1965 paper (until 1959). Tone, look and phrases are placeholders. A real name by the ARG-PLAY-5 brief (D71 Q7).",
+    "until": 1959,
+    "closed": 1959
+  },
+  {
+    "id": "el-grafico",
+    "name": "El Gráfico",
+    "tagline": "La Biblia del deporte",
+    "regions": [],
+    "country": "argentina",
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 2,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 2,
+    "phrasesWin": [
+      "{0} se impuso por {1} a {3} ante {2}.",
+      "{0} ganó {1}-{3} frente a {2} y sumó.",
+      "Triunfo de {0} sobre {2}: {1}-{3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} cayó {1}-{3} ante {2}.",
+      "Derrota de {0} frente a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} se llevó el clásico ante {2}, {1}-{3}, y los hinchas lo festejan."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} perdió {1}-{3} con {2}, y el golpe duele."
+    ],
+    "founded": 1919,
+    "from": 1919,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/El_Gr%C3%A1fico_(Argentina)",
+      "https://es.wikipedia.org/wiki/El_Gr%C3%A1fico"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1919-05-30 (verified); `from` is the founding year. Weekly sports magazine to 2002 (weekly in 1965-72, exclusively sports; verified). Tagline is the sourced epithet 'La Biblia del deporte' (undated). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "clarin",
+    "name": "Clarín",
+    "tagline": "Un toque de atención para la solución argentina de los problemas argentinos",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 2,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}.",
+      "{0} ganó {1}-{3} contra {2}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió {1}-{3} ante {2}.",
+      "{0} cayó por {1} a {3} frente a {2}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} no pudo con {2} y cayó {1}-{3}."
+    ],
+    "founded": 1945,
+    "from": 1945,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Clar%C3%ADn_(peri%C3%B3dico)",
+      "https://en.wikipedia.org/wiki/Clar%C3%ADn_(Argentine_newspaper)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1945-08-28 (verified); `from` is the founding year. Daily tabloid. Tagline is the masthead motto (undated, not a match phrase). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-nacion",
+    "name": "La Nación",
+    "tagline": "Tribuna de doctrina",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": [
+      "{0} derrotó a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron en {1} tantos."
+    ],
+    "phrasesLoss": [
+      "{0} fue vencido por {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} obtuvo una victoria sobre {2}, {1} a {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cedió ante {2}, {1} a {3}."
+    ],
+    "founded": 1870,
+    "from": 1870,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)",
+      "https://en.wikipedia.org/wiki/La_Naci%C3%B3n_(Argentina)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1870-01-04 (verified); `from` is the founding year. Broadsheet daily; conservative-liberal. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "cronica",
+    "name": "Crónica",
+    "tagline": "El diario de la gente",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sensational",
+    "palette": "rose",
+    "rule": "heavy",
+    "mastheadScale": "display",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 3,
+    "phrasesWin": [
+      "¡{0} goleó a {2}! {1}-{3}.",
+      "¡Gran triunfo de {0} sobre {2}: {1}-{3}!"
+    ],
+    "phrasesDraw": [
+      "{0} y {2} repartieron puntos, {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "¡Papelón de {0}! Perdió {1}-{3} con {2}.",
+      "{0} se hundió ante {2}: {1}-{3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} le ganó a {2}, {1}-{3}, y es una fiesta."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} perdió {1}-{3} con {2}: bronca en la tribuna."
+    ],
+    "founded": 1963,
+    "from": 1963,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Cr%C3%B3nica_(newspaper)",
+      "https://www.cadena3.com/noticia/sociedad/cronica-63-anos-de-un-diario-que-refleja-el-sentir-del-pueblo-argentino_578231"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1963-07-29 (verified); `from` is the founding year. Founded 29 Jul 1963, shut 1975, reopened 1977 (one read): `until` 1975, the 1977 reopening is not modelled. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline.",
+    "until": 1975,
+    "closed": 1975
+  },
+  {
+    "id": "la-razon",
+    "name": "La Razón",
+    "tagline": "El diario de la tarde",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2}, {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} cayó ante {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} se impuso a {2}, {1} a {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} no pudo con {2}: {1}-{3}."
+    ],
+    "founded": 1905,
+    "from": 1905,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Raz%C3%B3n_(Argentina)",
+      "https://en.wikipedia.org/wiki/La_Raz%C3%B3n_(Buenos_Aires)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1905-03-01 (verified); `from` is the founding year. Evening daily 1905-1986; close to military sectors in the 1960s-70s (sourced stance). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-prensa",
+    "name": "La Prensa",
+    "tagline": "Liberal y opositora",
+    "regions": [],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "double",
+    "mastheadScale": "title",
+    "mastheadAlign": "center",
+    "columns": 1,
+    "headings": "caps",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 0,
+    "phrasesWin": [
+      "{0} derrotó a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} fue superado por {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} se llevó el partido ante {2}, {1} a {3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cedió ante {2}, {1} a {3}."
+    ],
+    "founded": 1869,
+    "from": 1869,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Prensa_(Argentina)",
+      "https://en.wikipedia.org/wiki/La_Prensa_(Argentina)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1869-10-18 (verified); `from` is the founding year. Daily; expropriated 1951, returned to the Gainza Paz family Feb 1956; anti-Peronist. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-voz-del-interior",
+    "name": "La Voz del Interior",
+    "tagline": "El diario de Córdoba",
+    "regions": [
+      "arg-cordoba"
+    ],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "newsprint",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió ante {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cayó con {2}, {1}-{3}."
+    ],
+    "founded": 1904,
+    "from": 1904,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Voz_del_Interior",
+      "https://en.wikipedia.org/wiki/La_Voz_del_Interior"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1904-03-15 (verified); `from` is the founding year. Cordoba daily; covers the pool region arg-cordoba. Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-capital-rosario",
+    "name": "La Capital (Rosario)",
+    "tagline": "Las columnas de La Capital pertenecen al pueblo",
+    "regions": [
+      "arg-rosario-santa-fe"
+    ],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} igualaron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió con {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cayó ante {2}, {1}-{3}."
+    ],
+    "founded": 1867,
+    "from": 1867,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Capital_(Rosario)",
+      "https://www.lacapital.com.ar/la-ciudad/el-diario-la-capital-cumple-158-anos-la-historia-del-periodico-mas-antiguo-argentina-n10229662.html"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1867-11-15 (verified); `from` is the founding year. Rosario daily; tagline is the founder's motto (1867 origin, not a match phrase). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "la-gaceta-tucuman",
+    "name": "La Gaceta (Tucumán)",
+    "tagline": "Sí, es verdad. Lo dice La Gaceta.",
+    "regions": [
+      "arg-interior"
+    ],
+    "country": "argentina",
+    "tone": "sober",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} venció a {2} por {1} a {3}."
+    ],
+    "phrasesDraw": [
+      "{0} y {2} empataron {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} perdió con {2}, {1} a {3}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} superó a {2}, {1}-{3}."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} cayó ante {2}, {1}-{3}."
+    ],
+    "founded": 1912,
+    "from": 1912,
+    "confidence": "high",
+    "sources": [
+      "https://es.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)",
+      "https://en.wikipedia.org/wiki/La_Gaceta_(Tucum%C3%A1n)"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): founded 1912-08-04 (verified); `from` is the founding year. Tucuman daily; covers the pool region arg-interior (Los Andes of Mendoza, same region, is left out: one paper a region). Tagline is its slogan (undated). Tone, look, match phrases and `from` start of the game's reading are placeholders (D30): research found no 1965-72 headline."
+  },
+  {
+    "id": "buenos-aires-herald",
+    "name": "The Buenos Aires Herald",
+    "tagline": "Shipping, commerce and the British community",
+    "regions": [],
+    "country": "argentina",
+    "tone": "partisan",
+    "palette": "buff",
+    "rule": "heavy",
+    "mastheadScale": "heading",
+    "mastheadAlign": "left",
+    "columns": 1,
+    "headings": "plain",
+    "favours": [],
+    "needles": [],
+    "rumourAppetite": 1,
+    "phrasesWin": [
+      "{0} won {1}-{3} against {2}."
+    ],
+    "phrasesDraw": [
+      "{0} and {2} drew {1}-{3}."
+    ],
+    "phrasesLoss": [
+      "{0} lost {1}-{3} to {2}."
+    ],
+    "phrasesNeedleWin": [
+      "{0} beat {2} {1}-{3}, to the delight of their supporters."
+    ],
+    "phrasesNeedleLoss": [
+      "{0} lost {1}-{3} to {2}, and the Herald says so plainly."
+    ],
+    "founded": 1876,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Buenos_Aires_Herald",
+      "https://batimes.com.ar/news/opinion-and-analysis/a-little-history-of-the-buenos-aires-herald-pate-brandy-and-bomb-threats.phtml"
+    ],
+    "notes": "Sourced from the RES-ARG-PRESS research (docs/data/staging/proposed/arg_press_*_RES-ARG-PRESS*.json, RESEARCH_RES_ARG_PRESS_V.md): English-language paper founded 15 Sep 1876 as a weekly single sheet by William Cathcart; daily ended 26 Oct 2016, last edition 28 Jul 2017 (sources differ, both kept). Whether it was daily in 1965-72 is not stated, so no `until`: an English paper read through 1965-72 (no language flag in the schema); listed after the Spanish papers so it is never the player's own paper then. Tone, look and phrases are placeholders."
+  }
+]

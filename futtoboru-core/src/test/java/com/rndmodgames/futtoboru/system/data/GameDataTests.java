@@ -37,12 +37,32 @@ class GameDataTests {
         GameData data = GameData.loadDefault();
 
         assertEquals("", data.getReport().errorsText());
-        assertEquals(List.of("core"), data.getPacks());
-        assertEquals(35, data.all(GameData.CLUB).size());
-        // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad
-        assertEquals(545, data.all(GameData.PERSON).size());
-        assertEquals(13, data.all(GameData.POOL_REGION).size());
-        assertEquals(35, data.records("squad", "1888-89").size());
+        // CONT-01/03: the continental files load as history and their organisers resolve to confederation bodies
+        assertEquals(List.of("copa-libertadores", "cup-winners-cup", "european-cup", "fairs-cup", "mitropa-cup"), // CONT-05/06
+                data.continental().all().stream().map(ContinentalCompetitions.Competition::id).toList());
+        assertEquals(10, data.continental().get("european-cup").editions().size());
+        assertEquals("uefa", data.continentalOrganiser("european-cup").id());
+        assertEquals("conmebol", data.continentalOrganiser("copa-libertadores").id());
+        assertEquals(List.of("core", "season-1889-90", "season-1890-91", "season-1891-92", "season-1892-93", "season-1893-94", "season-1894-95", "season-1895-96", "season-1896-97", "season-1897-98", "season-1898-99", "season-1899-1900", "season-1905-06", "season-1919-20", "season-1925-26", "season-1965-66", "season-1893", "season-1891", "season-1965", "season-1890"),
+                data.getPacks()); // START-89, PACK-90, PACK-91 (follow-on), PACK-92, PACK-98, PACK-05, PACK-19, C2-18a, PACK-96, PACK-97, ARG-PLAY-8
+        // the 35 clubs of the 1888-89 world + SCO-1890's 11 Scottish League founders (they enter on 30 April 1890)
+        // + PACK-89: the 19 league-less Scottish clubs of 1890-91 (11 moved in from the season packs, numbers kept)
+        assertEquals(65, data.all(GameData.CLUB).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
+        assertEquals(java.util.Set.of("abercorn", "cambuslang", "celtic", "cowlairs", "dumbarton", "heart-of-midlothian",
+                "rangers", "renton", "st-mirren", "third-lanark", "vale-of-leven",
+                // PACK-90: the Irish League's founders (14 March 1890) outside the 1888-89 world (Linfield is in it)
+                "clarence", "cliftonville", "distillery", "glentoran", "milford", "oldpark", "ulster",
+                // PACK-89: the league-less Scottish clubs enter that day too
+                "leith-athletic", "hibernian", "kilmarnock", "mossend-swifts", "queens-park", "partick-thistle",
+                "east-stirlingshire", "kilbirnie", "montrose", "hurlford", "greenock-morton", "motherwell", "raith-rovers",
+                "ayr", "alloa-athletic", "linthouse", "royal-albert", "moffat", "dykebar"), data.laterClubs("1888-89"));
+        // + REF-02: Marindin, Clegg and Hughes, men of the match-officials list;
+        // H-01b data fixes (539 after slice 4, see REVIEW_1888-89_FINDINGS) + 3 R-03 pool men outside every squad,
+        // + SCO-1890's staged Scots and generated fillers (206)
+        // + PACK-89: 24 staged Scots, 38 men moved in from the season packs, 148 generated fillers (964)
+        assertEquals(964, data.all(GameData.PERSON).stream().filter(r -> "core".equals(r.pack)).count()); // START-89: core only
+        assertEquals(36, data.all(GameData.POOL_REGION).size()); // 13 core + ARG-POOL buenos-aires, rosario (season-1893) + FIX-ARG65-POOLS 5 (season-1965) + ENG65-POOLS 16 (season-1965-66)
+        assertEquals(65, data.records("squad", "1888-89").size()); // PACK-89: + the 19 league-less Scottish squads
         assertEquals(2, data.get(GameData.SEASON, "1888-89").children().size());
         // the same warnings validate.py gives (copied rosters, short squad, placeholders...)
         assertFalse(data.getReport().getWarnings().isEmpty());
@@ -298,12 +318,12 @@ class GameDataTests {
 
     @Test
     void badPositionOrDribblingIsAnErrorAndTheSquadIsSkipped() {
-        GameData.Source base = new GameData.ClasspathSource("gamedata");
+        GameData.Source base = SeasonPackFixture.coreOnly(); // START-89: core only
         String squads = base.read("core/seasons/1888-89/squads.json")
                 .replace("\"fred-dewhurst-1863\": { \"position\": \"inside-right\"",
-                        "\"fred-dewhurst-1863\": { \"position\": \"striker\"")
+                        "\"fred-dewhurst-1863\": { \"position\": \"wizard\"")
                 .replace("\"jack-edwards-1867\": {", "\"someone-else-1860\": {")
-                .replace("\"value\": 18,", "\"value\": 30,");
+                .replaceAll("(?<k>\"archie-hunter-1859\": \\{\\s*\"value\": )18,", "${k}30,"); // the dribbling entry only, not footballIq values
         GameData data = GameData.load(new GameData.Source() {
             @Override
             public String read(String path) {

@@ -1,0 +1,167 @@
+[
+  {
+    "person": "ernest-needham-1873",
+    "season": "1905-06",
+    "club": "sheffield-united",
+    "leagueApps": 27,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: Printed as Needham in the article; League 477/55 and FA Cup 49/13 totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Ernest_Needham (career statistics: 1905-06 First Division 27 apps 2 gls, FA Cup 0; row sums agree with printed totals 477/55 League, 49/13 FA Cup)"
+    ]
+  },
+  {
+    "person": "dusty-rhodes-1882",
+    "season": "1905-06",
+    "club": "sunderland",
+    "leagueApps": 24,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: League 115/5 and FA Cup 5/0 Sunderland totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Dusty_Rhodes_(footballer) (career statistics: Sunderland 1905-06: League 24 apps 1 gl, FA Cup 0; Sunderland total row 115/5, 5/0 agrees)"
+    ]
+  },
+  {
+    "person": "jimmy-gemmell-1880",
+    "season": "1905-06",
+    "club": "sunderland",
+    "leagueApps": 29,
+    "leagueGoals": 7,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: First-spell Sunderland totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Jimmy_Gemmell (career statistics: Sunderland 1905-06: League 29 apps 7 gls, FA Cup 4 apps 0 gls; first-spell total row 176/43, 14/0 agrees)"
+    ]
+  },
+  {
+    "person": "david-willis-1865",
+    "season": "1905-06",
+    "club": "sunderland",
+    "leagueApps": 29,
+    "leagueGoals": 2,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: Sunderland totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/David_Willis_(English_footballer) (career statistics: Sunderland 1905-06: League 29 apps 2 gls, FA Cup 4 apps 0 gls; Sunderland total row 48/2, 4/0 agrees)"
+    ]
+  },
+  {
+    "person": "thomas-mckenzie-sunderland-1865",
+    "season": "1905-06",
+    "club": "sunderland",
+    "leagueApps": 8,
+    "leagueGoals": 1,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: Same season he also made 6 League apps 4 gls for Third Lanark (not written).",
+    "source": [
+      "https://en.wikipedia.org/wiki/Thomas_McKenzie_(footballer) (career statistics: Sunderland 1905-06 First Division: 8 apps 1 gl, FA Cup 0; career League total 93/41 and FA Cup 8/3 agree)"
+    ]
+  },
+  {
+    "person": "tom-brittleton-1882",
+    "season": "1905-06",
+    "club": "sheffield-wednesday",
+    "leagueApps": 19,
+    "leagueGoals": 3,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: Wednesday totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Tom_Brittleton (career statistics: Sheffield Wednesday 1905-06: League 19 apps 3 gls, FA Cup 1 app 0 gls; Wednesday total row 343/30, 30/3 agrees)"
+    ]
+  },
+  {
+    "person": "frank-bradshaw-1884",
+    "season": "1905-06",
+    "club": "sheffield-wednesday",
+    "leagueApps": 1,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: 1 app 2 goals exactly as printed; Wednesday totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Frank_Bradshaw (career statistics: Sheffield Wednesday 1905-06: League 1 app 2 gls, FA Cup 0; Wednesday total row 87/37, 8/2 agrees)"
+    ]
+  },
+  {
+    "person": "vivian-simpson-1865",
+    "season": "1905-06",
+    "club": "sheffield-wednesday",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: Career totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Vivian_Simpson_(footballer) (career statistics: The Wednesday 1905-06: League 1 app 0 gls, FA Cup 0; career total row 30/8, 8/3 agrees)"
+    ]
+  },
+  {
+    "person": "grenville-morris-1877",
+    "season": "1905-06",
+    "club": "nottingham-forest",
+    "leagueApps": 32,
+    "leagueGoals": 19,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: FA Cup goals 3 printed (no field in the shape); Forest totals verified against the season rows.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Grenville_Morris (career statistics: Nottingham Forest 1905-06: League 32 apps 19 gls, FA Cup 4 apps 3 gls; Forest total row 421/199, 38/18 agrees)"
+    ]
+  },
+  {
+    "person": "enoch-west-1865",
+    "season": "1905-06",
+    "club": "nottingham-forest",
+    "leagueApps": 35,
+    "leagueGoals": null,
+    "cupApps": 4,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: League goals not written: the printed season goals (14 for 1905-06) sum to 95 against the printed Forest total 94, so they do not agree.",
+    "source": [
+      "https://en.wikipedia.org/wiki/Enoch_West (career statistics: Nottingham Forest 1905-06: League 35 apps, FA Cup 4 apps; Forest League apps total 168 and FA Cup apps 15 agree)"
+    ]
+  },
+  {
+    "person": "harry-hampton-1885",
+    "season": "1905-06",
+    "club": "aston-villa",
+    "leagueApps": 32,
+    "leagueGoals": 19,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "R-796: FA Cup not written: printed 1905-06 FA Cup 3 apps 1 gl, but the season FA Cup apps (31) and goals (22) do not sum to the printed Villa totals (34 and 27).",
+    "source": [
+      "https://en.wikipedia.org/wiki/Harry_Hampton_(footballer,_born_1885) (career statistics: Aston Villa 1905-06: League 32 apps 19 gls; Villa League total row 339/215 agrees)"
+    ]
+  }
+]

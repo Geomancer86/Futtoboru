@@ -1,0 +1,32 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+R1,,moyola-park,coleraine-ymca,3,2,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R1,,strabane,royal-inniskilling-fusiliers,2,1,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R1,,fintona,sion-mills,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Fintona (bold in source)
+R1,,clooney-park,bright-stars,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Clooney Park (bold in source)
+R1,,st-columbs-court-wanderers,st-columbs-court-swifts,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: St Columb's Court Wanderers (bold in source)
+R1,,young-ireland,st-columbs-hall-celtic,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: St Columb's Hall (bold in source)
+R1,,ivy,londonderry-sentinel,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Ivy (bold in source)
+R1,,milford,newry-wanderers,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Milford (bold in source)
+R1,,linfield-rangers,donacloney,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Donacloney (bold in source)
+R2,,kilrea,moyola-park,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Moyola Park (bold in source)
+R2,,fintona,strabane,2,1,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R2,,st-columbs-court-wanderers,clooney-park,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Clooney Park (bold in source)
+R2,,st-columbs-hall-celtic,rosemount,0,5,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R2,,distillery-rovers,donacloney,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Donacloney (bold in source)
+R3,,milford,limavady,1,4,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R3,,moyola-park,leinster-nomads,1,4,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R3,,derry-olympic,clooney-park,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Clooney Park (bold in source)
+R3,,cliftonville,st-columbs-court,1,0,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R3,,distillery,fintona,,,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;walkover advanced: Distillery (bold in source)
+R3,,rosemount,ulster,4,1,,,"https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;Ulster protested; replay ordered at Ulster's ground and Rosemount refused to play, so Ulster advanced (bold in source)"
+R3,,glentoran,linfield,1,6,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R3,,ivy,donacloney,2,1,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R4,,clooney-park,ivy,2,2,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R4,,limavady,ulster,0,1,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R4r,,ivy,clooney-park,0,2,,,"https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;as printed; Ivy is bold (winner) and plays the fifth round while Clooney Park does not: the page contradicts itself, not resolved"
+R5,,distillery,leinster-nomads,6,0,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+R5,,ivy,linfield,0,8,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+SF,,cliftonville,ulster,10,1,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+SF,,linfield,distillery,4,1,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;replay ordered after protest
+SFr,,linfield,distillery,4,0,,,https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup
+F,1893-03-11,linfield,cliftonville,5,1,,"Ulsterville, Belfast",https://en.wikipedia.org/wiki/1892%E2%80%9393_Irish_Cup;attendance and referee not printed

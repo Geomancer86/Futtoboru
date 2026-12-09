@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1930,1,general-cordova-guayaquil,,,,,,,,champion,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil
+1930,2,panama-guayaquil-amateur,,,,,,,,"printed ""Panamá""",SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil
+1930,3,barcelona-guayaquil-amateur,,,,,,,,"printed ""Barcelona""",SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil
+1930,4,norteamerica-guayaquil,,,,,,,,,SRC:https://es.wikipedia.org/wiki/Campeonato_Amateur_de_Guayaquil

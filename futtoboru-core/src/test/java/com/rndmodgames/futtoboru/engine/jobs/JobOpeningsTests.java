@@ -34,10 +34,9 @@ class JobOpeningsTests extends JobGameTestBase {
 
     /** It advertised agents, investors and owners at every club, and salaries such as 12.495. */
     @Test
-    void clubsAdvertiseTheirManagerDirectorAndScoutInPoundsAndPence() {
-        Set<Long> posts = Set.of(manager.getId(), director.getId(),
-                DatabaseLoader.getInstance().getProfessionByDataId(Profession.SCOUT).getId());
-        assertEquals(posts, ids(staff.getStaffPositions()));
+    void clubsAdvertiseTheirSecretaryInPoundsAndPence() {
+        Set<Long> posts = Set.of(manager.getId()); // D36-9b: "manager" is the secretary post here
+        assertEquals(posts, ids(staff.getBoardPositions()));
         Club bolton = DatabaseLoader.getInstance().getClubByDataId("bolton-wanderers");
         assertEquals(posts, ids(staff.getVacantPositions(bolton)), "agents, investors and owners are not club staff");
         assertFalse(game.getActiveJobOpenings().isEmpty());
@@ -52,9 +51,11 @@ class JobOpeningsTests extends JobGameTestBase {
     @Test
     void theManagerHoldsHisOwnPost() {
         Club preston = game.getCurrentClub();
-        assertEquals(owner.getId(), preston.getStaffId(manager.getId()), "the owner is Preston's manager");
-        assertFalse(staff.getVacantPositions(preston).contains(manager));
-        assertNull(opening("preston-north-end", manager), "no advert for the owner's own post");
+        Profession realManager = DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER);
+        assertEquals(owner.getId(), preston.getStaffId(realManager.getId()), "the owner is Preston's manager");
+        assertFalse(staff.getVacantPositions(preston).contains(realManager));
+        assertNull(opening("preston-north-end", realManager), "no advert for the owner's own post");
+        assertNull(opening("preston-north-end", manager), "nor for the secretary post of the player's club");
         assertTrue(MenuEntries.hasClub(game), "the manager sees the club menu");
     }
 

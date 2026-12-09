@@ -49,12 +49,15 @@ import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
  * weather of the ground and day and the G-02 men hurt in the match (as {@link MatchSimulator} rolls them), once per
  * seed; matches run on a thread pool (a result depends only on its fork).
  * Prints goals per game, home and away goals, H/D/A, 0-0s, the score histogram and its distance to the real one,
- * injuries, offsides and fouls per match. Prints only: the acceptance bands are the calibration's job, not a gate.
+ * injuries, offsides, fouls, corners and goal kicks per match. Prints only: the acceptance bands are the
+ * calibration's job, not a gate. E-19d: plays at the data's {@code unwatched} tick profile (what a result nobody
+ * watches runs at) unless {@code -Dfuttoboru.calibration.profile=watched}; {@code set=} overrides come on top.
  *
  * <pre>
  * mvnw -pl futtoboru-core test -Dtest=EcsCalibrationHarness -Dfuttoboru.calibration=true -Dsurefire.failIfNoSpecifiedTests=false
  *      [-Dfuttoboru.calibration.seeds=1888,1889] [-Dfuttoboru.calibration.matches=132] [-Dfuttoboru.calibration.threads=16]
  *      [-Dfuttoboru.calibration.set=ai.wShot=1.2;body.injuryRiskAtDouble=0.005]   (PhysicsParams overrides, for tuning)
+ *      [-Dfuttoboru.calibration.profile=watched|unwatched]   (tick profile from engine/ticks.json, default unwatched)
  * </pre>
  */
 @Tag("slow")
@@ -68,7 +71,37 @@ class EcsCalibrationHarness extends BaseTest {
     }
 
     /** What one simulated match gives the statistics. */
-    record Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls) {
+    record Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls, int corners,
+            int goalKicks, int shots, int onTarget, int saves, double maxOverlapM, double meanOverlapM,
+            long overlapTicks, long fallbacks, long droppedContacts, int largestPile, long ticks, int passes,
+            int passesFound, int freeKicks, int tackles) {
+
+        Played(int home, int away, int injuries, int off, int passengers, int offsides, int fouls, int corners,
+                int goalKicks) {
+            this(home, away, injuries, off, passengers, offsides, fouls, corners, goalKicks, 0, 0, 0, 0, 0, 0, 0, 0,
+                    0, 0, 0, 0, 0, 0);
+        }
+    }
+
+    /** CAL-MEN1: B-16 fouls given by kind over the run (trips, pushes, outfield handballs). */
+    private static final java.util.concurrent.atomic.LongAdder TRIPS = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder PUSHES = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder HANDBALLS = new java.util.concurrent.atomic.LongAdder();
+    /**
+     * ENG-FIX1: B-11 headers and aerial duels, and the GOAP plans made / come off by plan id
+     * ({@code FootballActions.PLAN_*}, index 0 unused) over the run.
+     */
+    private static final java.util.concurrent.atomic.LongAdder HEADERS = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder DUELS = new java.util.concurrent.atomic.LongAdder();
+    private static final java.util.concurrent.atomic.LongAdder[] PLANS_MADE = adders(5);
+    private static final java.util.concurrent.atomic.LongAdder[] PLANS_DONE = adders(5);
+
+    private static java.util.concurrent.atomic.LongAdder[] adders(int n) {
+        java.util.concurrent.atomic.LongAdder[] a = new java.util.concurrent.atomic.LongAdder[n];
+        for (int k = 0; k < n; k++) {
+            a[k] = new java.util.concurrent.atomic.LongAdder();
+        }
+        return a;
     }
 
     @AfterAll
@@ -82,7 +115,11 @@ class EcsCalibrationHarness extends BaseTest {
         int limit = Integer.getInteger("futtoboru.calibration.matches", real.size());
         int threads = Integer.getInteger("futtoboru.calibration.threads",
                 Math.max(1, Runtime.getRuntime().availableProcessors() / 2));
-        PhysicsParams params = overrides(new PhysicsParams(), System.getProperty("futtoboru.calibration.set", ""));
+        TickProfiles ticks = TickProfiles.loadDefault();
+        com.rndmodgames.futtoboru.match.ecs.TickProfile profile = "watched".equals(
+                System.getProperty("futtoboru.calibration.profile", "unwatched")) ? ticks.watched() : ticks.unwatched(null);
+        PhysicsParams params = overrides(ticks.apply(new PhysicsParams(), profile),
+                System.getProperty("futtoboru.calibration.set", ""));
         EcsMatchEngine engine = new EcsMatchEngine(params);
         List<Played> all = new ArrayList<>();
         long start = System.currentTimeMillis();
@@ -96,7 +133,16 @@ class EcsCalibrationHarness extends BaseTest {
             pool.shutdown();
         }
         long ms = System.currentTimeMillis() - start;
-        System.out.println(report(all, real, ms, threads, System.getProperty("futtoboru.calibration.set", "")));
+        System.out.println(report(all, real, ms, threads, "profile " + engine.tickProfile() + "; "
+                + System.getProperty("futtoboru.calibration.set", "")));
+        double n = Math.max(1, all.size());
+        System.out.println(String.format(Locale.ROOT, "B-16 fouls given/match: trips %.2f, pushes %.2f, handballs %.2f",
+                TRIPS.sum() / n, PUSHES.sum() / n, HANDBALLS.sum() / n));
+        System.out.println(String.format(Locale.ROOT, "B-11/GOAP per match: headers %.2f, aerial duels %.2f; plans "
+                + "made/done: turn-pass %.2f/%.2f, one-two %.2f/%.2f, channel-cross %.2f/%.2f, cut-back %.2f/%.2f",
+                HEADERS.sum() / n, DUELS.sum() / n, PLANS_MADE[1].sum() / n, PLANS_DONE[1].sum() / n,
+                PLANS_MADE[2].sum() / n, PLANS_DONE[2].sum() / n, PLANS_MADE[3].sum() / n, PLANS_DONE[3].sum() / n,
+                PLANS_MADE[4].sum() / n, PLANS_DONE[4].sum() / n));
         assertTrue(!all.isEmpty());
     }
 
@@ -151,15 +197,67 @@ class EcsCalibrationHarness extends BaseTest {
             RandomSource rng = root.fork("match:" + key);
             java.util.concurrent.Callable<Played> job = () -> {
                 int[] inj = new int[3];
-                EcsMatchResult r = engine.play(EcsMatchEngineAdapter.input(f, h, a), rng, world -> {
-                    for (Entity e : world.engine().getEntitiesFor(Family.all(InjuryComponent.class).get())) {
-                        InjuryComponent c = e.getComponent(InjuryComponent.class);
-                        inj[0] += c.count;
-                        inj[1] += c.isOff() ? 1 : 0;
-                        inj[2] += c.state == InjuryComponent.PASSENGER ? 1 : 0;
+                // ECS-WIND: the day's wind and the game's toss, as the adapter plays it
+                EcsMatchEngine.Live live = engine.start(
+                        EcsMatchEngineAdapter.input(f, h, a, EcsMatchEngineAdapter.tossOf(f, rng)), rng);
+                com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem laws = live.world().engine()
+                        .getSystem(com.rndmodgames.futtoboru.match.ecs.laws.LawsSystem.class);
+                live.world().engine().getSystem(com.rndmodgames.futtoboru.match.ecs.body.ContactSystem.class)
+                        .countOverlaps(true); // PERF-1: the A-11 counters are opt-in
+                int gk = 0;
+                while (!live.finished()) {
+                    live.tick();
+                    for (int j = 0; j < laws.recordCount(); j++) {
+                        com.rndmodgames.futtoboru.match.ecs.laws.LawRecord lr = laws.record(j);
+                        if (lr.type == com.rndmodgames.futtoboru.match.ecs.laws.LawRecord.OUT_OF_PLAY
+                                && lr.restartType == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.GOAL_KICK
+                                        .ordinal()) {
+                            gk++;
+                        }
                     }
-                });
-                return new Played(r.homeGoals(), r.awayGoals(), inj[0], inj[1], inj[2], r.offsides(), r.fouls());
+                }
+                Family injured = com.rndmodgames.futtoboru.match.ecs.Families.all(InjuryComponent.class);
+                for (Entity e : live.world().engine().getEntitiesFor(injured)) {
+                    InjuryComponent c = e.getComponent(InjuryComponent.class);
+                    inj[0] += c.count;
+                    inj[1] += c.isOff() ? 1 : 0;
+                    inj[2] += c.state == InjuryComponent.PASSENGER ? 1 : 0;
+                }
+                TRIPS.add(laws.tripsGiven());
+                PUSHES.add(laws.pushesGiven());
+                HANDBALLS.add(laws.handballsGiven());
+                com.rndmodgames.futtoboru.match.ecs.action.ActionSystem as = live.world().engine()
+                        .getSystem(com.rndmodgames.futtoboru.match.ecs.action.ActionSystem.class);
+                HEADERS.add(as.headers());
+                DUELS.add(as.aerialDuels());
+                for (Entity e : live.world().engine().getEntitiesFor(com.rndmodgames.futtoboru.match.ecs.Families
+                        .all(com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class))) {
+                    com.rndmodgames.futtoboru.match.ecs.ai.plan.PlanBoard b = e.getComponent(
+                            com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.class).board;
+                    for (int k = 1; k < 5; k++) {
+                        PLANS_MADE[k].add(b.madeBy[k]);
+                        PLANS_DONE[k].add(b.done[k]);
+                    }
+                }
+                EcsMatchResult r = live.result();
+                com.rndmodgames.futtoboru.engine.report.MatchStats st =
+                        com.rndmodgames.futtoboru.engine.report.MatchStats.decode(r.stats());
+                int corners = st.value(com.rndmodgames.futtoboru.engine.report.MatchStats.Row.CORNERS, true)
+                        + st.value(com.rndmodgames.futtoboru.engine.report.MatchStats.Row.CORNERS, false);
+                int shots = both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.SHOTS);
+                int onTarget = both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.ON_TARGET);
+                int saves = both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.SAVES);
+                // A-11 counters
+                com.rndmodgames.futtoboru.match.ecs.body.ContactSystem cs = live.world().engine()
+                        .getSystem(com.rndmodgames.futtoboru.match.ecs.body.ContactSystem.class);
+                long ticks = Math.max(1, r.ticks());
+                return new Played(r.homeGoals(), r.awayGoals(), inj[0], inj[1], inj[2], r.offsides(), r.fouls(),
+                        corners, gk, shots, onTarget, saves, cs.maxResidualOverlapM(), cs.residualOverlapSumM() / ticks,
+                        cs.residualOverlapTicks(), cs.broadPhaseFallbacks(), cs.droppedContacts(), cs.largestPile(),
+                        ticks, both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.PASSES),
+                        both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.PASSES_FOUND),
+                        both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.FREE_KICKS),
+                        both(st, com.rndmodgames.futtoboru.engine.report.MatchStats.Row.TACKLES));
             };
             futures.add(pool.submit(job));
         }
@@ -168,6 +266,42 @@ class EcsCalibrationHarness extends BaseTest {
             out.add(fu.get());
         }
         return out;
+    }
+
+    private static int both(com.rndmodgames.futtoboru.engine.report.MatchStats st,
+            com.rndmodgames.futtoboru.engine.report.MatchStats.Row row) {
+        return st.value(row, true) + st.value(row, false);
+    }
+
+    /**
+     * FUT-03 shot-and-save: the share of matches the stronger side wins, stronger by the real 1888-89 final points
+     * (2 a win, reference data in test code only, D17); pairings of equal points are left out. {@code null} scores:
+     * the real ones.
+     */
+    static double strongerWinPercent(List<Pairing> real, List<Played> sim) {
+        Map<String, Integer> pts = new HashMap<>();
+        for (Pairing p : real) {
+            pts.merge(p.home(), p.homeGoals() > p.awayGoals() ? 2 : p.homeGoals() == p.awayGoals() ? 1 : 0,
+                    Integer::sum);
+            pts.merge(p.away(), p.awayGoals() > p.homeGoals() ? 2 : p.homeGoals() == p.awayGoals() ? 1 : 0,
+                    Integer::sum);
+        }
+        int n = 0;
+        int won = 0;
+        int count = sim == null ? real.size() : Math.min(real.size(), sim.size());
+        for (int k = 0; k < count; k++) {
+            Pairing p = real.get(k);
+            int h = sim == null ? p.homeGoals() : sim.get(k).home();
+            int a = sim == null ? p.awayGoals() : sim.get(k).away();
+            int ph = pts.getOrDefault(p.home(), 0);
+            int pa = pts.getOrDefault(p.away(), 0);
+            if (ph == pa) {
+                continue;
+            }
+            n++;
+            won += ph > pa ? (h > a ? 1 : 0) : (a > h ? 1 : 0);
+        }
+        return n == 0 ? 0 : 100.0 * won / n;
     }
 
     static String report(List<Played> sim, List<Pairing> real, long ms, int threads, String set) {
@@ -198,7 +332,15 @@ class EcsCalibrationHarness extends BaseTest {
         double pas = 0;
         double offs = 0;
         double fouls = 0;
+        double corners = 0;
+        double goalKicks = 0;
+        int cornersMin = Integer.MAX_VALUE;
+        int cornersMax = 0;
         for (Played p : sim) {
+            corners += p.corners();
+            goalKicks += p.goalKicks();
+            cornersMin = Math.min(cornersMin, p.corners());
+            cornersMax = Math.max(cornersMax, p.corners());
             inj += p.injuries();
             off += p.off();
             pas += p.passengers();
@@ -216,11 +358,80 @@ class EcsCalibrationHarness extends BaseTest {
         }
         b.append(String.format(Locale.ROOT, "%-22s %8.3f%n", "goals hist TV dist", tvGoals));
         b.append(String.format(Locale.ROOT, "%-22s %8.3f%n", "score grid TV dist", tv));
+        StringBuilder gl = new StringBuilder("total goals 0..10+ %: ECS");
+        for (double v : gs) {
+            gl.append(String.format(Locale.ROOT, " %4.1f", v * 100));
+        }
+        gl.append("   real");
+        for (double v : gr) {
+            gl.append(String.format(Locale.ROOT, " %4.1f", v * 100));
+        }
+        b.append(gl).append(NL);
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "injuries/match", inj / n));
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "carried off/match", off / n));
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "passengers/match", pas / n));
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "offsides/match", offs / n));
         b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "fouls/match", fouls / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f   (min %d, max %d; band 2-16)%n", "corners/match", corners / n,
+                cornersMin, cornersMax));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f   (band 10-40)%n", "goal kicks/match", goalKicks / n));
+        double shots = 0;
+        double onTarget = 0;
+        double saves = 0;
+        double maxOverlap = 0;
+        double meanOverlap = 0;
+        double overlapTicks = 0;
+        double fallbacks = 0;
+        double droppedC = 0;
+        int pile = 0;
+        double ticks = 0;
+        for (Played p : sim) {
+            shots += p.shots();
+            onTarget += p.onTarget();
+            saves += p.saves();
+            maxOverlap = Math.max(maxOverlap, p.maxOverlapM());
+            meanOverlap += p.meanOverlapM();
+            overlapTicks += p.overlapTicks();
+            fallbacks += p.fallbacks();
+            droppedC += p.droppedContacts();
+            pile = Math.max(pile, p.largestPile());
+            ticks += p.ticks();
+        }
+        // stronger side over the seasons played: the pairings repeat per seed in order
+        List<Played> firstSeason = sim.subList(0, Math.min(sim.size(), real.size()));
+        double strongerSum = 0;
+        int seasons = 0;
+        for (int from = 0; from + real.size() <= sim.size(); from += real.size()) {
+            strongerSum += strongerWinPercent(real, sim.subList(from, from + real.size()));
+            seasons++;
+        }
+        double stronger = seasons > 0 ? strongerSum / seasons : strongerWinPercent(real, firstSeason);
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f %8.1f   (real: stronger by the real final points)%n",
+                "stronger side wins %", stronger, strongerWinPercent(real, null)));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "shots/match", shots / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "shots on target %", 100 * onTarget / Math.max(1, shots)));
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f   (saves / (saves + goals))%n", "save %",
+                100 * saves / Math.max(1, saves + s[0] * n)));
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "goals per shot %", 100 * s[0] * n / Math.max(1, shots)));
+        // ENG-MEN1 (FUT-03 "between men"): passes, completion, free kicks and balls won off a dribbler
+        double passes = 0;
+        double found = 0;
+        double freeKicks = 0;
+        double tackles = 0;
+        for (Played p : sim) {
+            passes += p.passes();
+            found += p.passesFound();
+            freeKicks += p.freeKicks();
+            tackles += p.tackles();
+        }
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "passes/match", passes / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.1f%n", "pass completion %", 100 * found / Math.max(1, passes)));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "free kicks/match", freeKicks / n));
+        b.append(String.format(Locale.ROOT, "%-22s %8.2f%n", "tackles/match", tackles / n));
+        b.append(String.format(Locale.ROOT, "A-11 contacts: max overlap %.3f m, mean worst overlap %.4f m/tick, "
+                + "ticks > 1 cm %.2f %%, broad-phase fallbacks %.1f/match, dropped %.2f/match, largest pile %d%n",
+                maxOverlap, meanOverlap / n, 100 * overlapTicks / Math.max(1, ticks), fallbacks / n, droppedC / n,
+                pile));
         b.append("most common scores ECS: ").append(top(simHist, 8)).append(NL);
         b.append("most common scores real: ").append(top(realHist, 8)).append(NL);
         return b.toString();
@@ -268,9 +479,17 @@ class EcsCalibrationHarness extends BaseTest {
     }
 
     static List<Pairing> readPairings() throws IOException {
-        Path csv = Path.of("../docs/data/results_1888-89.csv");
+        return readPairings("1888-89");
+    }
+
+    /**
+     * CAL-E: the real pairings of one season's results file {@code docs/data/results_<season>.csv} (for example
+     * {@code 1891-92} or {@code 1892-93_first}); reference data, test code only (D17).
+     */
+    static List<Pairing> readPairings(String season) throws IOException {
+        Path csv = Path.of("../docs/data/results_" + season + ".csv");
         if (!Files.exists(csv)) {
-            csv = Path.of("docs/data/results_1888-89.csv");
+            csv = Path.of("docs/data/results_" + season + ".csv");
         }
         List<Pairing> out = new ArrayList<>();
         List<String> lines = Files.readAllLines(csv, StandardCharsets.UTF_8);

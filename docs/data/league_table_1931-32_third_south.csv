@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1931-32,1,fulham,42,24,9,9,111,62,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,2,reading,42,23,9,10,97,67,55,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,3,southend-united,42,21,11,10,77,53,53,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,4,crystal-palace,42,20,11,11,74,63,51,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,5,brentford,42,19,10,13,68,52,48,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,6,luton-town,42,20,7,15,95,70,47,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,7,exeter-city,42,20,7,15,77,62,47,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,8,brighton-and-hove-albion,42,17,12,13,73,58,46,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,9,cardiff-city,42,19,8,15,87,73,46,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,10,norwich-city,42,17,12,13,76,67,46,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,11,watford,42,19,8,15,81,79,46,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,12,coventry-city,42,18,8,16,108,97,44,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,13,queens-park-rangers,42,15,12,15,79,73,42,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,14,northampton-town,42,16,7,19,69,69,39,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,15,afc-bournemouth,42,13,12,17,70,78,38,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,16,clapton-orient,42,12,11,19,77,90,35,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,17,swindon-town,42,14,6,22,70,84,34,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,18,bristol-rovers,42,13,8,21,65,92,34,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,19,torquay-united,42,12,9,21,72,106,33,,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,20,mansfield-town,42,11,10,21,75,108,32,transferred to Third Division North,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,21,new-brompton,42,10,8,24,40,82,28,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League
+1931-32,22,thames-afc,42,7,9,26,53,109,23,resigned; folded,SRC:https://en.wikipedia.org/wiki/1931%E2%80%9332_Football_League

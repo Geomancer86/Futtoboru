@@ -1,0 +1,192 @@
+[
+  {
+    "club": "wolverhampton-wanderers",
+    "players": [
+      "bert-williams-1920",
+      "roy-pritchard-1925",
+      "terry-springthorpe-1923",
+      "billy-crook-1926",
+      "bill-shorthouse-1922",
+      "billy-wright-1924",
+      "johnny-hancocks-1919",
+      "sammy-smyth-1925",
+      "jesse-pye-1919",
+      "jimmy-dunn-1923",
+      "jimmy-mullen-1923"
+    ],
+    "ground": "molineux",
+    "notes": "R-136: The XI of the 1949 FA Cup final only (marked); winners 3-1; manager Stan Cullis; Billy Wright captain; 6th in the First Division (46 points). The page prints shirt numbers only."
+  },
+  {
+    "club": "leicester-fosse",
+    "players": [
+      "gordon-bradley-1925",
+      "ted-jelly-1921",
+      "sandy-scott-1922",
+      "walter-harrison-1923",
+      "norman-plummer-1924",
+      "johnny-king-1926",
+      "mal-griffiths-1919",
+      "jack-lee-1920",
+      "jimmy-harrison-1921",
+      "ken-chisholm-1925",
+      "charlie-adam-1919"
+    ],
+    "ground": "filbert-street",
+    "notes": "R-136: Leicester City (staged under the club id leicester-fosse: no 'leicester-city' id exists in staging). The XI of the 1949 FA Cup final only (marked); runners-up; manager Johnny Duncan; Norman Plummer captain; 19th in the Second Division (36 points). Ian McGraw (broken finger) and Don Revie (nose) were absent."
+  },
+  {
+    "club": "torino-fc",
+    "ground": "stadio-filadelfia-turin",
+    "players": [
+      "valerio-bacigalupo-1924",
+      "aldo-ballarin-1922",
+      "dino-ballarin-1923",
+      "emile-bongiorni-1921",
+      "eusebio-castigliano-1921",
+      "rubens-fadini-1927",
+      "guglielmo-gabetto-1916",
+      "ruggero-grava-1922",
+      "giuseppe-grezar-1918",
+      "ezio-loik-1919",
+      "virgilio-maroso-1925",
+      "danilo-martelli-1923",
+      "valentino-mazzola-1919",
+      "romeo-menti-1919",
+      "piero-operto-1926",
+      "franco-ossola-1921",
+      "mario-rigamonti-1922",
+      "julius-schubert-1922"
+    ],
+    "notes": "R-140: the 18 players killed at Superga on 4 May 1949 (Superga air disaster page), all on Torino's books in 1948-49; the squad also had youth players who played the last four matches (names not on the pages read) and other men not on the plane. Staff killed: Egri Erbstein (technical director) and Lievesley (coach)."
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "bobby-brown-1923",
+      "george-young-1922",
+      "jock-shaw-1912",
+      "ian-mccoll-1927",
+      "willie-woodburn-1919",
+      "sammy-cox-1924",
+      "willie-waddell-1865",
+      "jimmy-duncanson-1919",
+      "willie-thornton-1920",
+      "billy-williamson-1922",
+      "eddie-rutherford-1921",
+      "torry-gillick-1915",
+      "willie-paton-1925"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1949 (Rangers 4-1 Clyde, winners; the treble) (manager Bill Struth) / Scottish League Cup final 1949 (Rangers 2-0 Raith Rovers, winners; the treble) (manager Bill Struth; captain Jock Shaw). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "clyde",
+    "players": [
+      "stan-gullan-1926",
+      "alex-gibson-1865-2",
+      "frank-mennie-1865",
+      "jim-campbell-1865",
+      "bob-milligan-1865",
+      "hugh-long-1865",
+      "roy-davies-1924",
+      "archie-wright-1924",
+      "alec-linwood-1920",
+      "peter-galletly-1865",
+      "charlie-bootland-1865"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish Cup final 1949 (runners-up) (manager Paddy Travers). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "raith-rovers",
+    "players": [
+      "doug-westland-1865",
+      "malcolm-mclure-1865",
+      "willie-mcnaught-1922",
+      "andy-young-1925",
+      "harry-colville-1924",
+      "andy-leigh-1865",
+      "johnny-maule-1865",
+      "allan-collins-1918",
+      "tom-brady-1865",
+      "willie-penman-1922",
+      "frank-joyner-1918"
+    ],
+    "notes": "R-139: the XI(s) of the cup final(s) only (marked: not the whole squad): Scottish League Cup final 1949 (runners-up) (manager Bert Herdman; captain Willie McNaught). Sources: the Wikipedia final pages named in the cup-final events."
+  },
+  {
+    "club": "vfr-mannheim",
+    "players": [
+      "hermann-jockel-1920",
+      "eugen-rossling-1917",
+      "philipp-henninger-1917",
+      "jakob-muller-1917",
+      "kurt-keuerleber-1924",
+      "rudi-maier-1922",
+      "fritz-bolleyer-1923",
+      "ernst-langlotz-1920",
+      "ernst-lottke-1919",
+      "kurt-stiefvater-1923",
+      "rudolf-de-la-vigne-1920"
+    ],
+    "notes": "R-143: XI of the German championship final of 1949-07-10 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1948/49). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "borussia-dortmund",
+    "players": [
+      "gunther-rau-1930",
+      "heinrich-ruhmhofer-1921",
+      "erwin-halfen-1925",
+      "wilhelm-buddenberg-1925",
+      "paul-koschmieder-1922",
+      "erich-schanko-1919",
+      "herbert-erdmann-1920",
+      "max-michallek-1922",
+      "edmund-kasperski-1865",
+      "alfred-preissler-1921",
+      "friedrich-ibel-1920"
+    ],
+    "notes": "R-143: XI of the German championship final of 1949-07-10 (https://de.wikipedia.org/wiki/Deutsche_Fußballmeisterschaft_1948/49). Eleven men of the final(s) only, not a full season squad."
+  },
+  {
+    "club": "fc-barcelona",
+    "players": [
+      "cesar-1920"
+    ],
+    "ground": "les-corts-barcelona",
+    "notes": "R-147: top scorer of 1948-49 as the es \"Trofeo Pichichi\"/\"Trofeo Zamora\" and the en La Liga page print; not a squad list. Source: https://en.wikipedia.org/wiki/1948%E2%80%9349_La_Liga , https://es.wikipedia.org/wiki/Trofeo_Pichichi , https://es.wikipedia.org/wiki/Trofeo_Zamora"
+  },
+  {
+    "club": "racing-club-de-france",
+    "players": [
+      "rene-vignal-1926",
+      "karl-arens-1865",
+      "roger-lamy-1926",
+      "marcel-salva-1922",
+      "angelo-grizzetti-1916",
+      "lucien-leduc-1918",
+      "henri-tessier-1918",
+      "ernest-vaast-1922",
+      "roger-gabet-1923",
+      "roger-quenolle-1925",
+      "georges-moreel-1924"
+    ],
+    "notes": "R-146: the XI of the 1949 Coupe de France final only (1949 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1948-1949 ; see the final event for scorers and the coach."
+  },
+  {
+    "club": "lille-osc",
+    "players": [
+      "felix-witkowski-1923",
+      "joseph-jadrejak-1918",
+      "jean-marie-prevost-1918",
+      "justo-nuevo-1922",
+      "albert-dubreucq-1924",
+      "roger-carre-1921",
+      "roger-vandooren-1923",
+      "andre-strappe-1928",
+      "marius-walter-1927",
+      "jean-baratte-1923",
+      "jean-lechantre-1922"
+    ],
+    "notes": "R-146: the XI of the 1949 Coupe de France final only (1949 final; marked: not the whole squad). Source: https://fr.wikipedia.org/wiki/Coupe_de_France_de_football_1948-1949 ; see the final event for scorers and the coach."
+  }
+]

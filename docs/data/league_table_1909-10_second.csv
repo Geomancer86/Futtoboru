@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1909-10,1,ardwick,38,23,8,7,81,40,54,champions; promoted,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,2,oldham-athletic,38,23,7,8,79,39,53,promoted,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,3,hull-city,38,23,7,8,80,46,53,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,4,derby-county,38,22,9,7,72,47,53,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,5,leicester-fosse,38,20,4,14,79,58,44,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,6,glossop-north-end,38,18,7,13,64,57,43,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,7,fulham,38,14,13,11,51,43,41,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,8,wolverhampton-wanderers,38,17,6,15,64,63,40,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,9,barnsley,38,16,7,15,62,59,39,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,10,bradford-park-avenue,38,17,4,17,64,59,38,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,11,west-bromwich-albion,38,16,5,17,58,56,37,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,12,blackpool,38,14,8,16,50,52,36,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,13,stockport-county,38,13,8,17,50,47,34,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,14,burnley,38,14,6,18,62,61,34,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,15,lincoln-city,38,10,11,17,42,69,31,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,16,clapton-orient,38,12,6,20,37,60,30,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,17,leeds-city,38,10,7,21,46,80,27,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,18,gainsborough-trinity,38,10,6,22,33,75,26,,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,19,grimsby-town,38,9,6,23,50,77,24,failed re-election,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League
+1909-10,20,small-heath,38,8,7,23,42,78,23,re-elected,SRC:https://en.wikipedia.org/wiki/1909%E2%80%9310_Football_League

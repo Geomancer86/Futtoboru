@@ -58,7 +58,7 @@ class RecruitmentGameTests extends BaseTest {
         Set<Long> holders = new HashSet<>();
         for (Club club : ContractManager.uniqueClubs(game)) {
             Person trainer = StaffRoles.trainerOf(game, club);
-            Person secretary = StaffRoles.secretaryOf(game, club);
+            Person secretary = StaffRoles.topPostOf(game, club);
             assertNotNull(trainer, club.getDataId());
             assertNotNull(secretary, club.getDataId());
             assertTrue(trainer.getPrimaryProfession().is(Profession.TRAINER));
@@ -99,7 +99,7 @@ class RecruitmentGameTests extends BaseTest {
         game.getOwner().setCurrentClubId(null);
         mine.setStaffId(DatabaseLoader.getInstance().getProfessionByDataId(Profession.MANAGER).getId(), null);
         assertEquals(1, StaffRoles.ensure(game, game.getGameDate().plusDays(1), application.random()));
-        assertTrue(StaffRoles.secretaryOf(game, mine).getPrimaryProfession().is(Profession.SECRETARY));
+        assertTrue(StaffRoles.topPostOf(game, mine).getPrimaryProfession().is(Profession.SECRETARY));
     }
 
     private static void assertJudges(Person p, String role) {
@@ -147,7 +147,7 @@ class RecruitmentGameTests extends BaseTest {
         List<String> out = new ArrayList<>(CandidatePoolsTests.fingerprint(game));
         for (Club club : ContractManager.uniqueClubs(game)) {
             Person t = StaffRoles.trainerOf(game, club);
-            Person s = StaffRoles.secretaryOf(game, club);
+            Person s = StaffRoles.topPostOf(game, club);
             out.add(club.getDataId() + "|" + t.getName() + " " + t.getLastname() + "|" + t.getJudgement() + "|"
                     + s.getName() + " " + s.getLastname() + "|" + s.getJudgement());
         }

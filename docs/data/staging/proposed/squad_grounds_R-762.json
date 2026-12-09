@@ -1,0 +1,66 @@
+[
+ {
+  "season": "1905-06",
+  "club": "stockport-county",
+  "ground": "edgeley-park",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Edgeley_Park"
+  ],
+  "notes": "R-762: article says County moved in 'from Green Lane in 1902' (first game 1-1 v Gainsborough Trinity); in use 1905-06."
+ },
+ {
+  "season": "1905-06",
+  "club": "barnsley",
+  "ground": "oakwell",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Oakwell"
+  ],
+  "notes": "R-762: infobox 'Barnsley (1887-present)', built 1887, opened 1888."
+ },
+ {
+  "season": "1905-06",
+  "club": "gainsborough-trinity",
+  "ground": "northolme",
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Northolme"
+  ],
+  "notes": "R-762: 'moved to the ground in 1884', tenant with no end date."
+ },
+ {
+  "season": "1905-06",
+  "club": "glossop-north-end",
+  "ground": "north-road-glossop",
+  "sources": [
+   "https://en.wikipedia.org/wiki/North_Road,_Glossop"
+  ],
+  "notes": "R-762: tenant 1898-1955 per infobox."
+ },
+ {
+  "season": "1905-06",
+  "club": "chesterfield-town",
+  "ground": "saltergate",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Saltergate",
+   "https://en.wikipedia.org/wiki/Chesterfield_F.C."
+  ],
+  "notes": "R-762: Saltergate the club's ground from 1871 (club paid full rent from 1894); stand extended after entering the League 1899."
+ },
+ {
+  "season": "1905-06",
+  "club": "burton-united",
+  "ground": "peel-croft",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Burton_United_F.C."
+  ],
+  "notes": "R-762: club 'took over residence at their Peel Croft home' after the 1901 formation; dissolved 1910."
+ },
+ {
+  "season": "1905-06",
+  "club": "clapton-orient",
+  "ground": "millfields-road-clapton",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Millfields_Road"
+  ],
+  "notes": "R-762: infobox 'Clapton Orient (1896-1930)'."
+ }
+]

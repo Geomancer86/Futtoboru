@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1977,1,union-espanola,34,21,9,4,72,28,51,rows in the printed order; champions (printed),https://www.rsssf.org/tablesc/chile77.html
+1977,2,everton-vina-del-mar,34,20,9,5,64,38,49,"rows in the printed order; qualified for the Liguilla Pre-Libertadores (3 points, 2nd)",https://www.rsssf.org/tablesc/chile77.html
+1977,3,palestino,34,18,11,5,70,33,47,rows in the printed order; Liguilla Pre-Libertadores winners (5 points),https://www.rsssf.org/tablesc/chile77.html
+1977,4,colo-colo,34,15,12,7,56,43,42,"rows in the printed order; Liguilla Pre-Libertadores (3 points, 3rd)",https://www.rsssf.org/tablesc/chile77.html
+1977,5,universidad-de-chile,34,13,13,8,50,35,39,"rows in the printed order; Liguilla Pre-Libertadores (1 point, 4th)",https://www.rsssf.org/tablesc/chile77.html
+1977,6,club-de-deportes-lota-schwager,34,11,14,9,46,45,36,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,7,deportes-concepcion,34,14,7,13,48,52,35,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,8,aviacion-santiago,34,12,10,12,46,51,34,"rows in the printed order; computed goals for 45, printed 46 (see table_exceptions_R-916.json); row as printed",https://www.rsssf.org/tablesc/chile77.html
+1977,9,audax-italiano,34,12,9,13,48,53,33,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,10,cd-ohiggins,34,10,11,13,40,44,31,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,11,huachipato-talcahuano,34,9,12,13,39,46,30,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,12,green-cross-temuco,34,10,10,14,46,62,30,"rows in the printed order; computed W/D/L 9-12-13, printed 10-10-14 (goals and points equal; see table_exceptions_R-916.json); row as printed",https://www.rsssf.org/tablesc/chile77.html
+1977,13,club-de-deportes-nublense,34,8,12,14,38,45,28,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,14,universidad-catolica,34,8,12,14,36,48,28,rows in the printed order,https://www.rsssf.org/tablesc/chile77.html
+1977,15,santiago-wanderers,34,9,10,15,50,66,28,"rows in the printed order; relegated (printed): lost the promotion/relegation Liguilla (2 points, 3rd of 4)",https://www.rsssf.org/tablesc/chile77.html
+1977,16,ovalle-chile,34,6,15,13,42,52,27,"rows in the printed order; level with Santiago Morning on 27; lost the relegation play-off 0-1; relegated (printed); the printed W/D/L (6-15-13) are Santiago Morning's computed W/D/L, see table_exceptions_R-916.json",https://www.rsssf.org/tablesc/chile77.html
+1977,17,santiago-morning,34,9,9,16,37,50,27,"rows in the printed order; level with Ovalle on 27; won the relegation play-off 1-0; won the promotion/relegation Liguilla and stayed up; the printed W/D/L (9-9-16) are Ovalle's computed W/D/L, see table_exceptions_R-916.json",https://www.rsssf.org/tablesc/chile77.html
+1977,18,cd-antofagasta,34,5,7,22,29,66,17,rows in the printed order; relegated (printed),https://www.rsssf.org/tablesc/chile77.html

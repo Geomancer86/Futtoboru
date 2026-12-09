@@ -1,0 +1,48 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RP1,,oak-alyn-rovers,burntwood-united,6,1,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2,,saltney,tranmere-rovers,0,1,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2,,aston-hall,mold-town,2,2,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2,,johnstown-amateurs,brymbo-victoria,5,0,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2,,summerhill,buckley-engineers,7,0,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2,,oak-alyn-rovers,rhos-rangers,7,1,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2,,llanbradach,treharris,,,,,https://www.rsssf.org/tablesw/wal1909.html;printed o/w (walkover); Treharris advance
+RP2,,barry-district,merthyr-town,2,0,,,https://www.rsssf.org/tablesw/wal1909.html;printed note: protest Merthyr dismissed
+RP2,,aberdare-town,ton-pentre,2,1,,,"https://www.rsssf.org/tablesw/wal1909.html;home printed ""Abderdare Town"", read as Aberdare Town"
+RP2,,cwm-parc,mardy-corinthians,1,8,,,https://www.rsssf.org/tablesw/wal1909.html
+RP2r,,aston-hall,mold-town,1,2,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,rhyl-1900,denbigh-town,,,,,https://www.rsssf.org/tablesw/wal1909.html;printed w/o (walkover); Rhyl advance
+R1,,bangor,llandudno-amateurs,3,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,nantwich-town,birkenhead,5,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,whitchurch,tranmere-rovers,3,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,summerhill,oak-alyn-rovers,1,2,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,johnstown-amateurs,mold-town,7,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,towyn-rovers,newtown-north-end,6,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,llanidloes-united,llandrindod-wells-fc,2,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,treharris,mardy-corinthians,1,2,,,https://www.rsssf.org/tablesw/wal1909.html
+R1,,barry-district,aberdare-town,1,6,,,https://www.rsssf.org/tablesw/wal1909.html
+R2,,rhyl-1900,bangor,2,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R2,,nantwich-town,whitchurch,2,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R2,,johnstown-amateurs,oak-alyn-rovers,2,3,,,"https://www.rsssf.org/tablesw/wal1909.html;printed note: also reported 1-3;home printed ""Johnston Amateurs"", read as Johnstown Amateurs"
+R2,,chirk,wellington-st-georges,0,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R2,,royal-welsh-warehouse-newtown,towyn-rovers,3,2,,,https://www.rsssf.org/tablesw/wal1909.html
+R2,,llanidloes-united,builth,4,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R2,,aberdare-town,mardy-corinthians,1,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R2r,,chirk,wellington-st-georges,2,6,,,https://www.rsssf.org/tablesw/wal1909.html
+R2r,,aberdare-town,mardy-corinthians,0,3,,,https://www.rsssf.org/tablesw/wal1909.html
+R3,,welshpool,llanidloes-united,3,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R3,,aberystwyth-town,royal-welsh-warehouse-newtown,4,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R3,,rhyl-1900,connahs-quay-shotton,1,2,,,https://www.rsssf.org/tablesw/wal1909.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+R3,,chester,nantwich-town,8,2,,,https://www.rsssf.org/tablesw/wal1909.html
+R3,,wrexham,oak-alyn-rovers,4,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R3,,oswestry-united,druids,1,1,,,https://www.rsssf.org/tablesw/wal1909.html
+R3,,wellington-town,wellington-st-georges,,,,,https://www.rsssf.org/tablesw/wal1909.html;printed o/w (walkover); Wellington St George advance
+R3,,mardy-corinthians,milford-haven-united,5,0,,,https://www.rsssf.org/tablesw/wal1909.html
+R3r,,oswestry-united,druids,0,2,,,https://www.rsssf.org/tablesw/wal1909.html
+QF,,wellington-st-georges,welshpool,4,1,,,https://www.rsssf.org/tablesw/wal1909.html
+QF,,connahs-quay-shotton,mardy-corinthians,2,0,,,https://www.rsssf.org/tablesw/wal1909.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+QF,,druids,wrexham,1,7,,,https://www.rsssf.org/tablesw/wal1909.html
+QF,,aberystwyth-town,chester,0,2,,,https://www.rsssf.org/tablesw/wal1909.html
+SF,,wrexham,connahs-quay-shotton,2,2,,Wrexham,https://www.rsssf.org/tablesw/wal1909.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+SF,,chester,wellington-st-georges,2,1,,,https://www.rsssf.org/tablesw/wal1909.html
+SFr,,wrexham,connahs-quay-shotton,4,0,,Wrexham,https://www.rsssf.org/tablesw/wal1909.html;id connahs-quay-and-shotton -> connahs-quay-shotton: read as the staged club: staged record `connahs-quay-shotton` is the Welsh Cup finalist of 1907-08 and 1910-11 under the same printed name (R-550)
+F,1909-04-12,wrexham,chester,1,0,9000,"Racecourse Ground, Wrexham",https://www.rsssf.org/tablesw/wal1909.html;attendance from the staged final event (List of Welsh Cup finals); RSSSF prints none

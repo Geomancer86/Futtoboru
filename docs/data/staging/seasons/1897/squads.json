@@ -1,0 +1,38 @@
+[
+  {
+    "club": "lomas-athletic",
+    "ground": "lomas-athletic-field",
+    "players": [
+      "bridger-lomas-1865",
+      "william-leslie-1865",
+      "joseph-edgar-wright-1865",
+      "lawrence-jacobs-1865",
+      "frederick-henry-jacobs-1865",
+      "arthur-anderson-1865",
+      "george-mervyn-comber-1865",
+      "carlos-gibson-1865",
+      "james-oswald-anderson-1865",
+      "william-newton-stirling-1865",
+      "frank-john-chevallier-boutell-1865"
+    ],
+    "notes": "Line-up of the third playoff, 19 Sep 1897 (1-0 v Lanus, title), RSSSF https://www.rsssf.org/tablesa/arg1897.html; the English page's earlier playoff line-ups add H. Ritchie and G. E. Leslie (not entered)."
+  },
+  {
+    "club": "lanus-athletic-club",
+    "ground": "lanus-los-talleres",
+    "players": [
+      "armando-coste-1865",
+      "bridge-lomas-1865",
+      "walter-buchanan-1865",
+      "italo-nobili-1865",
+      "aa-miller-1865",
+      "w-dunn-1865",
+      "john-j-bridge-1865",
+      "nobili-lomas-1865",
+      "jorge-gibson-brown-1865",
+      "hector-munro-1865",
+      "charles-proby-cautley-comber-1865"
+    ],
+    "notes": "Line-up of the third playoff, 19 Sep 1897, RSSSF https://www.rsssf.org/tablesa/arg1897.html; Italo and Luis Nobili, Bridge brothers etc. as printed."
+  }
+]

@@ -1,0 +1,4 @@
+{
+  "_comment": "R-793: no new 1905-06 positions. The season pages that print positions (Liverpool, Manchester United, Stoke, Port Vale, Birmingham, Chelsea, Manchester City) were already used by R-754; every man there with a GK/FB/HB/FW label and an exactly matching staged name already has a position row. The 1906 FA Cup final page prints no positions; Blackpool and Hull pages print none usable; Everton, Newcastle, Preston, Sheffield Wednesday, Bristol City pages 404.",
+  "rows": []
+}

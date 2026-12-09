@@ -1,0 +1,128 @@
+[
+  {
+    "club": "royal-arsenal",
+    "players": [
+      "david-seaman-1963",
+      "lee-dixon-1964",
+      "andy-linighan-1962",
+      "tony-adams-1966",
+      "nigel-winterburn-1963",
+      "paul-merson-1968",
+      "paul-davis-1961",
+      "john-jensen-1965",
+      "ray-parlour-1973",
+      "kevin-campbell-1970",
+      "ian-wright-1963",
+      "david-oleary-1958",
+      "alan-smith-1962",
+      "ian-selley-1974",
+      "steve-morrow-1970"
+    ],
+    "ground": "highbury",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for FA Cup 1993 + League Cup 1993 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "sheffield-wednesday",
+    "players": [
+      "chris-woods-1959",
+      "roland-nilsson-1963",
+      "viv-anderson-1956",
+      "paul-warhurst-1969",
+      "nigel-worthington-1961",
+      "chris-waddle-1960",
+      "carlton-palmer-1965",
+      "john-sheridan-1964",
+      "john-harkes-1967",
+      "david-hirst-1967",
+      "mark-bright-1962",
+      "chris-bartwilliams-1974",
+      "graham-hyde-1970",
+      "danny-wilson-1960",
+      "phil-king-1967"
+    ],
+    "ground": "owlerton-hillsborough",
+    "notes": "R-224: the XIs, substitutes and named unused substitutes of the match(es) staged for FA Cup 1993 + League Cup 1993 (only men a page places in that match; see the events)."
+  },
+  {
+    "club": "aberdeen",
+    "players": [
+      "theo-snelders-1963",
+      "stephen-wright-1971",
+      "david-winnie-1966",
+      "alex-mcleish-1959",
+      "gary-smith-1971",
+      "brian-grant-1964",
+      "jim-bett-1959",
+      "roy-aitken-1958",
+      "eoin-jess-1970",
+      "duncan-shearer-1962",
+      "lee-richardson-1969",
+      "scott-booth-1971",
+      "stewart-mckimmie-1962",
+      "brian-irvine-1965",
+      "paul-mason-1963"
+    ],
+    "ground": "pittodrie",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "rangers",
+    "players": [
+      "andy-goram-1964",
+      "stuart-mccall-1964",
+      "richard-gough-1962",
+      "dave-mcpherson-1964",
+      "john-brown-1962",
+      "trevor-steven-1963",
+      "ian-durrant-1966",
+      "ian-ferguson-1967",
+      "david-robertson-1968",
+      "ally-mccoist-1962",
+      "mark-hateley-1961",
+      "dale-gordon-1967",
+      "neil-murray-1973",
+      "steven-pressley-1973",
+      "gary-mcswegan-1970"
+    ],
+    "ground": "ibrox-park-1899",
+    "notes": "R-225: the XI, substitutes and used men of the 1990-94 Scottish Cup / League Cup finals staged in era/events.json as printed on the Wikipedia final pages (sources there); only men with a staged id: foreign players (e.g. Huistra, Mikhailichenko, Nijholt, van der Hoorn, Krivokapic, Kozma, Petric, van de Kamp, Paatelainen) and Gary Stevens (two staged ids, unresolved) are left out; staged men of the same exact name with one id are used (same-name pairing, not proven beyond the name). Not a full squad. Left out by this rule: "
+  },
+  {
+    "club": "olympique-de-marseille",
+    "players": [
+      "fabien-barthez-1971",
+      "jocelyn-angloma-1965",
+      "eric-di-meco-1963",
+      "basile-boli-1967",
+      "franck-sauzee-1965",
+      "marcel-desailly-1968",
+      "jean-jacques-eydelie-1966",
+      "alen-boksic-1970",
+      "rudi-voller-1960",
+      "abedi-pele-1964",
+      "didier-deschamps-1968",
+      "jean-philippe-durand-1960",
+      "jean-christophe-thomas-1964"
+    ],
+    "notes": "R-227: the 1993 Champions League final (XI and the two used substitutes; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1993_UEFA_Champions_League_final."
+  },
+  {
+    "club": "ac-milan",
+    "players": [
+      "sebastiano-rossi-1964",
+      "mauro-tassotti-1960",
+      "paolo-maldini-1968",
+      "demetrio-albertini-1971",
+      "alessandro-costacurta-1966",
+      "franco-baresi-1960",
+      "gianluigi-lentini-1969",
+      "frank-rijkaard-1962",
+      "marco-van-basten-1964",
+      "roberto-donadoni-1963",
+      "daniele-massaro-1961",
+      "jean-pierre-papin-1963",
+      "stefano-eranio-1966"
+    ],
+    "notes": "R-227: the 1993 Champions League final (XI and the two used substitutes; unused substitutes not staged) as printed on https://en.wikipedia.org/wiki/1993_UEFA_Champions_League_final."
+  }
+]

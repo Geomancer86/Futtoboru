@@ -1,0 +1,3 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1930-11-30,olimpia-asuncion,river-plate-asuncion,3,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates are the bracketed headings in RSSSF, no year (taken from its section); home/away order as printed, not verified;final round (RSSSF)"
+1930-11-30,libertad-asuncion,presidente-alvear-paraguay,2,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html;dates are the bracketed headings in RSSSF, no year (taken from its section); home/away order as printed, not verified;final round (RSSSF)"

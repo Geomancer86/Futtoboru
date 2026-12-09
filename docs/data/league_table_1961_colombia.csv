@@ -1,0 +1,13 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1961,1,millonarios,44,25,12,7,95,56,62,champions; Copa de Campeones de America 1962,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,2,independiente-medellin,44,21,12,11,72,54,54,runners-up,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,3,santa-fe,44,21,8,15,99,73,50,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,4,cucuta-deportivo,44,16,15,13,71,66,47,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,5,deportivo-cali,44,17,12,15,75,65,46,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,6,atletico-bucaramanga,44,16,12,16,61,61,44,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,7,once-caldas,44,15,13,16,64,58,43,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,8,america-de-cali,44,15,10,19,65,74,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,9,deportivo-pereira,44,15,10,19,68,82,40,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,10,deportes-quindio,44,12,13,19,54,91,37,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,11,atletico-nacional,44,13,9,22,69,90,35,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961
+1961,12,deportes-tolima,44,9,12,23,53,76,30,,SRC:https://es.wikipedia.org/wiki/Campeonato_colombiano_1961

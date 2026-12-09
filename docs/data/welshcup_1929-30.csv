@@ -1,0 +1,57 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+RQ,,barmouth,aberystwyth-town,8,2,,,https://www.rsssf.org/tablesw/wal1930.html;page inconsistency kept: barmouth win this tie but appear in no later printed round;page inconsistency kept: aberystwyth-town lose this tie but play a later printed round
+RQ,,llanidloes,aberystwyth-university-college,8,0,,,https://www.rsssf.org/tablesw/wal1930.html
+RQ,,rhayader,builth-wells,3,3,,,https://www.rsssf.org/tablesw/wal1930.html
+RQ,,welshpool,llanfyllin,4,3,,,https://www.rsssf.org/tablesw/wal1930.html
+RQ,,holt,summerhill-institute,3,2,,,https://www.rsssf.org/tablesw/wal1930.html
+RQ,,gwersyllt-church,cross-street-gwersyllt,5,1,,,https://www.rsssf.org/tablesw/wal1930.html
+RQ,,new-broughton,vron-united,4,2,,,https://www.rsssf.org/tablesw/wal1930.html
+RQr,,rhayader,builth-wells,4,5,,,https://www.rsssf.org/tablesw/wal1930.html
+R1,,gwersyllt-church,holt,1,1,,,https://www.rsssf.org/tablesw/wal1930.html
+R1,,penmaenmawr,bethesda-victoria,3,2,,,https://www.rsssf.org/tablesw/wal1930.html
+R1r,,gwersyllt-church,holt,,,,,https://www.rsssf.org/tablesw/wal1930.html;printed abd (abandoned);page: abandoned in extra time
+R1r2,,gwersyllt-church,holt,1,3,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,lovells-athletic,builth-wells,6,0,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,new-tredegar,barry,0,9,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,llanelli,ebbw-vale,3,1,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,cardiff-corinthians,penrhiwceiber,1,0,,,"https://www.rsssf.org/tablesw/wal1930.html;printed 'Penshiwceiber', read as penrhiwceiber by progression"
+R3,,welshpool,aberystwyth-town,2,5,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,llanidloes,llandrindod-wells-fc,3,3,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,holt,shrewsbury-town,1,12,,,https://www.rsssf.org/tablesw/wal1930.html;page: at Shrewsbury
+R3,,oswestry-town,mold-town,5,2,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,llanfairfechan,druids,9,0,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,new-broughton,holywell-afc,3,7,,,https://www.rsssf.org/tablesw/wal1930.html;page: at Holywell
+R3,,denbigh-town,holyhead,2,3,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,penmaenmawr,flint-town,0,3,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,holywell-arcadians,chester,1,2,,,https://www.rsssf.org/tablesw/wal1930.html;page: at Chester
+R3,,colwyn-bay-fc,bangor,7,1,,,https://www.rsssf.org/tablesw/wal1930.html
+R3,,blaenau-ffestiniog,carnarvon-athletic,2,7,,,"https://www.rsssf.org/tablesw/wal1930.html;printed 'BI Ffestintog', read as blaenau-ffestiniog by progression;page: at Caernarvon"
+R3,,llandudno-fc,prestatyn-town-fc,1,0,,,https://www.rsssf.org/tablesw/wal1930.html
+R3r,,llanidloes,llandrindod-wells-fc,1,2,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,llandudno-fc,carnarvon-athletic,2,4,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,shrewsbury-town,oswestry-town,3,2,,,https://www.rsssf.org/tablesw/wal1930.html;page: Shrewsbury expelled after Oswestry protest;advance=oswestry-town
+R4,,holyhead,flint-town,0,8,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,llandrindod-wells-fc,aberystwyth-town,0,3,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,colwyn-bay-fc,chester,4,4,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,llanfairfechan,holywell-afc,1,1,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,cardiff-corinthians,llanelli,0,1,,,https://www.rsssf.org/tablesw/wal1930.html
+R4,,barry,lovells-athletic,1,2,,,https://www.rsssf.org/tablesw/wal1930.html
+R4r,,colwyn-bay-fc,chester,,,,,https://www.rsssf.org/tablesw/wal1930.html;printed abd (abandoned);page: abandoned at 2-2
+R4r,,llanfairfechan,holywell-afc,1,5,,,https://www.rsssf.org/tablesw/wal1930.html
+R4r2,,colwyn-bay-fc,chester,4,2,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,holywell-afc,colwyn-bay-fc,0,4,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,new-brighton,oswestry-town,5,0,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,flint-town,rhyl-1900,0,3,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,wrexham,connahs-quay,2,0,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,aberystwyth-town,carnarvon-athletic,0,1,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,newport-county,lovells-athletic,3,2,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,llanelli,cardiff-city,1,4,,,https://www.rsssf.org/tablesw/wal1930.html
+R5,,swansea-town,merthyr-town,4,2,,,"https://www.rsssf.org/tablesw/wal1930.html;printed 'Merthyr own', read as merthyr-town by progression"
+QF,,wrexham,new-brighton,4,0,,,https://www.rsssf.org/tablesw/wal1930.html
+QF,,rhyl-1900,carnarvon-athletic,4,0,,,https://www.rsssf.org/tablesw/wal1930.html
+QF,,cardiff-city,swansea-town,4,0,,,https://www.rsssf.org/tablesw/wal1930.html
+QF,,colwyn-bay-fc,newport-county,4,0,,,https://www.rsssf.org/tablesw/wal1930.html
+SF,,wrexham,cardiff-city,0,2,,,https://www.rsssf.org/tablesw/wal1930.html
+SF,,rhyl-1900,colwyn-bay-fc,3,1,,,https://www.rsssf.org/tablesw/wal1930.html;page: at Llandudno
+F,1930-05-03,rhyl-1900,cardiff-city,0,0,5892,"Gay Meadow, Shrewsbury",https://www.rsssf.org/tablesw/wal1930.html;page: aet
+Fr,,rhyl-1900,cardiff-city,2,4,7000,"Racecourse Ground, Wrexham","https://www.rsssf.org/tablesw/wal1930.html;page prints the replay date as Oct 8 with no year, so no date is staged"

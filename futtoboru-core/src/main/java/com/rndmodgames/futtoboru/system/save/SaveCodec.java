@@ -45,13 +45,14 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
  * Save format v1 (P2-5, decisions D11/D15; the DarkBlade pattern).
  *
  * <pre>
  * { "saveVersion": 2, "gameVersion", "dataVersion", "packs": [{id, version, dataVersion}], "savedAt",
- *   "summary": {name, manager, club, clubDataId, gameDate},          (for the load list)
+ *   "summary": {name, manager, club, clubDataId, gameDate, seed, seedTyped},  (for the load list)
  *   "game": { the SaveGame's own fields },
  *   "authorities": [...], "competitions": [...], "editions": [...], "leagues": [...],
  *   "clubs": [...], "persons": [...], "players": [...], "matches": [...] }
@@ -63,7 +64,7 @@ import com.rndmodgames.futtoboru.system.Log;
  *   <li><b>Game objects</b> (the eight tables) are written exactly once, sorted by runtime id; everywhere else a
  *       reference to one is its runtime id. On load every table entry becomes one object first, then the fields are
  *       read, so every reference resolves to that single object.</li>
- *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocator) is plain state
+ *   <li>Everything else (messages, contracts, finances, jobs, scripts, snapshots, the id allocators) is plain state
  *       owned by one object and written inside it.</li>
  *   <li>A reference that doesn't resolve is left out (null, or dropped from its list) and reported in
  *       {@link LoadResult#getProblems()}; loading goes on.</li>
@@ -74,15 +75,64 @@ public final class SaveCodec {
 
     /**
      * The format written by this version of the game (2: players have {@code position} and {@code dribbling}, E-01;
-     * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a).
+     * 3: persons have {@code languages}, {@code homeLanguage}, {@code birthArea}, {@code parentsOrigin}, R-11a;
+     * 4: players have {@code footballIq}, FUT-03 IQ-02;
+     * 5: no new field, it marks a save written after the ECS engine became the default (E06-FLIP, D53 C-6), so only a
+     * save of version 4 or older is switched to it on load ({@link #ENGINE_SWITCH_BEFORE}); SAVE-RED;
+     * 6: clubs have a tactic library ({@code tactics}, {@code activeTacticId}) and team sheets a {@code tactic}, TAC-01;
+     * 7: persons have an optional {@code fameLog}, and an older career's secretary has his standing rebuilt from the
+     * career record on load ({@link #FAME_BACKFILL_BEFORE}), CAREER-02;
+     * 8: the game holds its governing bodies ({@code game.bodies}, the main authority first), C2-04;
+     * 9: clubs have a {@code bookCurrency} and their books are written in it (an Argentine club's in pesos m$n), the
+     * engine keeps them in it too from ECO-06 ({@link com.rndmodgames.futtoboru.engine.finances.BookMoney}), ECO-05;
+     * 10: a club's committee wage band is in its book money, ECO-11;
+     * 11: clubs have an optional latched {@code rung} and a top post's person a {@code contractTitle}; an older save's
+     * {@code manager} loads as a secretary-manager and every club latches its rung on load
+     * ({@link com.rndmodgames.futtoboru.engine.club.TopPost}), MGR-03b;
+     * 12: the game holds its regen profile pool ({@code game.regenProfiles}); an older save gets it built from the
+     * record (source A) on load ({@link com.rndmodgames.futtoboru.engine.regen.RegenProfiles#ensure}), RG-4;
+     * 13: every league, club and domestic competition carries its country ({@code country}, {@code countryId}); an
+     * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02;
+     * 14: persons have an optional {@code family} (spouse, children, siblings, the marriage letters' state); an older
+     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05;
+     * 15: the game holds the international tournament editions it plays ({@code game.tournaments}); an older save's
+     * edition under way on its day keeps the seeded model to its end ({@link #TOURNAMENT_STATE_BEFORE}), NAT-08;
+     * 16: the game holds the player's optional national post ({@code game.nationalPost}: side and since day), held with
+     * or without a club; an older save has none and loads unchanged, NAT-14a).
      */
-    public static final int SAVE_VERSION = 3;
+    public static final int SAVE_VERSION = 16;
+
+    /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
+    public static final int TOURNAMENT_STATE_BEFORE = 15;
+
+    /** SUCC-05: a save older than this version gets its owner's family drawn on load (siblings; marriage, children) */
+    public static final int FAMILY_BACKFILL_BEFORE = 14;
+
+    /** CAREER-02: a save older than this version gets the player's secretary's fame rebuilt from his career record. */
+    public static final int FAME_BACKFILL_BEFORE = 7;
+    /** RG-4: a save older than this has no regen profile pool; the load builds it (source A) */
+    public static final int REGEN_POOL_BEFORE = 12;
+
+    /** SAVE-RED: a save older than this version is an older career that E06-FLIP switches to the ECS engine on load. */
+    public static final int ENGINE_SWITCH_BEFORE = 5;
+
+    /**
+     * SAVE-FIX-062: a save older than this version is a career from before live perception tracking (R-04) and gets
+     * its observers' knowledge counted from its played matches on load ({@link
+     * com.rndmodgames.futtoboru.engine.recruitment.Perception#ensure}). A save written by the current version already
+     * tracks knowledge live, so the backfill is skipped: it sets {@code knowledgeCounted}, which would otherwise make a
+     * just-saved game differ from itself on its next save (the load would not be idempotent). A fresh career still gets
+     * its count on its first match through {@code Perception.afterMatch}.
+     */
+    public static final int KNOWLEDGE_BACKFILL_BEFORE = 5;
 
     static final String SAVE_VERSION_FIELD = "saveVersion";
 
     public static final String OLDER_VERSION_MESSAGE = "This save was made with an older version of Futtoboru and can't be loaded.";
     public static final String NEWER_VERSION_MESSAGE = "This save was made with a newer version of Futtoboru and can't be loaded.";
     public static final String UNREADABLE_MESSAGE = "This file is not a Futtoboru save or it is damaged.";
+    /** MOD-01b: followed by the missing pack ids (the screen shows its own bundle text) */
+    public static final String MISSING_PACK_MESSAGE = "This save needs data packs that are not installed: ";
 
     private SaveCodec() {
     }
@@ -125,27 +175,75 @@ public final class SaveCodec {
     // ------------------------------------------------------------------------------------------------ writing
 
     /**
+     * The save as pretty-printed standard JSON, for tests and for reading a save by eye; the same text the save wrote
+     * before SAVE-ENCODE. The game itself saves through {@link #encodeTo} (compact, straight into the file).
+     *
      * @param saveName the name the player gave the save (shown in the load list)
      * @return the save as pretty-printed standard JSON
      */
     public static String encode(SaveGame game, String saveName, LocalDateTime savedAt) {
-        Writing w = new Writing(game);
+        StringWriter out = new StringWriter();
+        encodeTo(game, saveName, savedAt, new PrettyJsonWriter(out)); // SAVE-ENCODE: printed as it streams, no tree
+        return out.toString();
+    }
+
+    /** SAVE-ENCODE: @return the save as compact standard JSON (one line; loads as the pretty text does) */
+    public static String encodeCompact(SaveGame game, String saveName, LocalDateTime savedAt) {
+        StringWriter out = new StringWriter();
+        encodeTo(game, saveName, savedAt, out);
+        return out.toString();
+    }
+
+    /**
+     * SAVE-ENCODE: writes the save as compact standard JSON into {@code out} as it goes (the save file streams it
+     * straight into its gzip), never holding the whole text or a parsed tree of it. The caller closes {@code out};
+     * it is flushed. An I/O failure of {@code out} comes out as an {@link java.io.UncheckedIOException}.
+     *
+     * @param saveName the name the player gave the save (shown in the load list)
+     */
+    public static void encodeTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out) {
+        prepare(game);
+        encodePreparedTo(game, saveName, savedAt, out, key -> { });
+    }
+
+    /** FIX-SAVE-HANG-a: the step keys {@link #encodePreparedTo} reports, in order (the progress bar's steps) */
+    public static List<String> encodeStepKeys() {
+        List<String> keys = new ArrayList<>();
+        keys.add("save_step_gathering");
+        keys.add("save_step_game");
+        for (Kind<?> kind : KINDS) {
+            keys.add("save_step_" + kind.table);
+        }
+        return keys;
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the first part of {@link #encodeTo}, the only one that changes the live game (the fill-ups and
+     * the pruning that make save -> load -> save identical). Run on the thread that owns the game (the render thread)
+     * before {@link #encodePreparedTo} goes to a worker, so a screen drawn meanwhile never sees a list change.
+     */
+    public static void prepare(SaveGame game) {
+        // FIX-06: the same current-country fill-up the load does (PT-E01), so save -> load -> save is identical
+        SaveDefaults.fillCurrentCountry(game.getAllPersons());
+        // SAVE-02: old report letters, old replays and thinned attribute snapshots go, on the live game too
+        SavePruning.beforeSave(game);
+        // ECO-05: every club keeps its books in a money (the player's and the AI's, D31)
+        com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(game.getAllClubs(), game.getGameDate());
+        // MGR-03b: the same latch and titles the load gives, so save -> load -> save is identical
+        com.rndmodgames.futtoboru.engine.club.TopPost.ensure(game);
+    }
+
+    /**
+     * FIX-SAVE-HANG-a: the second part of {@link #encodeTo}, after {@link #prepare}: it reads the game, so it may run on
+     * a save worker while the world is frozen. {@code step} hears each of {@link #encodeStepKeys()} as it begins.
+     */
+    public static void encodePreparedTo(SaveGame game, String saveName, LocalDateTime savedAt, Writer out,
+            java.util.function.Consumer<String> step) {
+        step.accept("save_step_gathering");
+        Writing w = collect(game);
         Json json = w.json;
 
-        // pass 1: find every game object reachable from the game (writing to nowhere)
-        json.setWriter(Writer.nullWriter());
-        json.writeObjectStart();
-        json.writeFields(game);
-        json.writeObjectEnd();
-        while (!w.pending.isEmpty()) {
-            json.setWriter(Writer.nullWriter());
-            json.writeObjectStart();
-            json.writeFields(w.pending.poll());
-            json.writeObjectEnd();
-        }
-
         // pass 2: the file
-        StringWriter out = new StringWriter();
         json.setWriter(out);
         json.writeObjectStart();
         json.writeValue(SAVE_VERSION_FIELD, SAVE_VERSION);
@@ -165,10 +263,12 @@ public final class SaveCodec {
         json.writeArrayEnd();
         json.writeValue("savedAt", savedAt.withNano(0).toString());
         writeSummary(json, game, saveName);
+        step.accept("save_step_game");
         json.writeObjectStart("game");
         json.writeFields(game);
         json.writeObjectEnd();
         for (Kind<?> kind : KINDS) {
+            step.accept("save_step_" + kind.table);
             json.writeArrayStart(kind.table);
             for (Object o : w.tables.get(kind).values()) {
                 json.writeObjectStart();
@@ -178,7 +278,53 @@ public final class SaveCodec {
             json.writeArrayEnd();
         }
         json.writeObjectEnd();
-        return new JsonReader().parse(out.toString()).prettyPrint(OutputType.json, 100);
+        // ECO-06 + ECO-11: the books and the contract terms are in each club's money in memory and in the save alike
+        try {
+            out.flush();
+        } catch (java.io.IOException e) {
+            throw new java.io.UncheckedIOException(e);
+        }
+    }
+
+    /** Pass 1 of {@link #encode}: every game object reachable from the game, found by writing to nowhere. */
+    private static Writing collect(SaveGame game) {
+        Writing w = new Writing(game);
+        Json json = w.json;
+        json.setWriter(Writer.nullWriter());
+        json.writeObjectStart();
+        json.writeFields(game);
+        json.writeObjectEnd();
+        while (!w.pending.isEmpty()) {
+            json.setWriter(Writer.nullWriter());
+            json.writeObjectStart();
+            json.writeFields(w.pending.poll());
+            json.writeObjectEnd();
+        }
+        return w;
+    }
+
+    /**
+     * FIX-CLUBREF (D31): every decode rebuilds the one shared database and binds its lookups ({@code getClubByDataId},
+     * {@code getClubById}, {@code getPersonByDataId}, the competitions) to the game it decoded. A caller that goes on
+     * with another game after a decode (a load that failed half way, a save/load equality check that keeps playing
+     * the live game) calls this, so the lookups hand out that game's own objects again, as after its own load: else a
+     * founding, a cup draw or a signing that resolves a club through the database stores the decoded copy and the
+     * game splits in two (FIX-SOAK175: the Irish League listed a Linfield whose table never moved).
+     */
+    public static void rebind(SaveGame game) {
+        if (game == null) {
+            return;
+        }
+        if (game.getSeed() != null) {
+            DatabaseLoader.setRandom(RandomSource.seeded(game.getSeed()).fork("database"));
+        }
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        DatabaseLoader.chooseStartSeason(game.getGameStartDate() != null && data != null
+                ? DatabaseLoader.startSeasonOf(data, game.getGameStartDate()) : null);
+        DatabaseLoader.rebuild();
+        Writing w = collect(game);
+        DatabaseLoader.getInstance().bindGame(w.all(Club.class), w.all(Person.class), w.all(Competition.class),
+                game.getMainAuthority());
     }
 
     private static void writeSummary(Json json, SaveGame game, String saveName) {
@@ -186,6 +332,8 @@ public final class SaveCodec {
         json.writeValue("name", saveName);
         Person owner = game.getOwner();
         if (owner != null) {
+            json.writeValue("managerId", owner.getId());
+            json.writeValue("managerDataId", owner.getDataId());
             json.writeValue("manager", ((owner.getName() == null ? "" : owner.getName()) + " "
                     + (owner.getLastname() == null ? "" : owner.getLastname())).trim());
         }
@@ -196,8 +344,41 @@ public final class SaveCodec {
         }
         if (game.getGameDate() != null) {
             json.writeValue("gameDate", game.getGameDate().toString());
+            LocalDateTime d = game.getGameDate();
+            json.writeValue("season", SeasonWindow.label(d.toLocalDate(), java.time.Month.JULY)); // same text, no machine locale
+        }
+        writePosition(json, game, club);
+        // POLISH-01: the world seed for the load list, and whether it was typed at New Career (optional fields)
+        if (game.getSeed() != null) {
+            json.writeValue("seed", game.getSeed());
+            if (com.rndmodgames.futtoboru.system.newgame.WorldOptions.seedTyped(game)) {
+                json.writeValue("seedTyped", true);
+            }
         }
         json.writeObjectEnd();
+    }
+
+    /** F-22: the club's league position for the load list; skipped when it can't be worked out. */
+    private static void writePosition(Json json, SaveGame game, Club club) {
+        try {
+            // QOL2-U3: the league as the committee and the Home table find it (the club's own field can be empty)
+            com.rndmodgames.futtoboru.data.League league = club == null ? null
+                    : com.rndmodgames.futtoboru.engine.committee.CommitteeManager.leagueOf(game, club);
+            if (league == null) {
+                return;
+            }
+            java.util.List<Club> table = new com.rndmodgames.futtoboru.engine.simulation.LeagueStandingsManager()
+                    .calculateStandings(league);
+            int at = table.indexOf(club);
+            if (at >= 0) {
+                json.writeValue("position", at + 1);
+                json.writeValue("leagueSize", table.size());
+                json.writeValue("played", club.getMatchesPlayed() != null ? club.getMatchesPlayed() : 0);
+            }
+        } catch (RuntimeException e) {
+            com.rndmodgames.futtoboru.system.Log.warn(com.rndmodgames.futtoboru.system.Log.SYSTEM_INIT, "SaveCodec",
+                    "no league position for the save header: " + e);
+        }
     }
 
     /** State of one encode: the Json with its serializers and the game objects found, per table, by id. */
@@ -257,6 +438,16 @@ public final class SaveCodec {
             }
             return kind.getId.apply(o);
         }
+
+        @SuppressWarnings("unchecked")
+        <T> List<T> all(Class<T> type) {
+            for (Kind<?> kind : KINDS) {
+                if (kind.type == type) {
+                    return new ArrayList<>((java.util.Collection<T>) tables.get(kind).values());
+                }
+            }
+            return Collections.emptyList();
+        }
     }
 
     // ------------------------------------------------------------------------------------------------ reading
@@ -266,39 +457,137 @@ public final class SaveCodec {
      * in the lookups), then binds the lookups to the loaded game. Never throws.
      */
     public static LoadResult decode(String text) {
+        return build(parse(text));
+    }
+
+    /**
+     * PT1-13b: a save's text parsed, checked and migrated, not yet built into a game. Made by {@link #parse} (any
+     * thread: it only reads the game data, never rebuilds the database), built by {@link #build} (render thread).
+     */
+    public static final class Parsed {
+        private final JsonValue root;
+        private final LoadResult failure;
+        /** SAVE-RED: the version the file was written with (before any migration) */
+        private final int fileVersion;
+
+        private Parsed(JsonValue root, LoadResult failure) {
+            this(root, failure, SAVE_VERSION);
+        }
+
+        private Parsed(JsonValue root, LoadResult failure, int fileVersion) {
+            this.root = root;
+            this.failure = failure;
+            this.fileVersion = fileVersion;
+        }
+
+        /** True when the text cannot become a game (unreadable, older or newer version); build says why. */
+        public boolean failed() {
+            return failure != null;
+        }
+    }
+
+    /** PT1-13b: the first part of {@link #decode}; safe off the render thread (no database rebuild). */
+    public static Parsed parse(String text) {
         JsonValue root;
         try {
             root = new JsonReader().parse(text);
         } catch (SerializationException | IllegalArgumentException e) {
-            return LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE));
         }
         if (root == null || !root.isObject()) {
-            return LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.UNREADABLE, UNREADABLE_MESSAGE));
         }
         JsonValue sv = root.get(SAVE_VERSION_FIELD);
         if (sv == null || !sv.isLong()) {
-            return LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE));
         }
         int version = sv.asInt();
         if (version > SAVE_VERSION) {
-            return LoadResult.failed(LoadResult.Status.NEWER_VERSION, NEWER_VERSION_MESSAGE);
+            return new Parsed(null, LoadResult.failed(LoadResult.Status.NEWER_VERSION, NEWER_VERSION_MESSAGE));
         }
         if (version < SAVE_VERSION) {
             root = SaveMigrations.migrate(root, version, SAVE_VERSION);
             if (root == null) {
-                return LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE);
+                return new Parsed(null, LoadResult.failed(LoadResult.Status.OLDER_VERSION, OLDER_VERSION_MESSAGE));
             }
         }
+        // MOD-01b: a save made with a data pack that is not installed now cannot be built (its clubs, men and
+        // seasons would be missing): a clear message instead
+        GameData data = DatabaseLoader.getInstance().getGameData();
+        List<String> missing = missingPacks(root, data != null ? data.getPacks() : java.util.Collections.emptyList());
+        if (!missing.isEmpty()) {
+            return new Parsed(null, LoadResult.missingPacks(missing, MISSING_PACK_MESSAGE + String.join(", ", missing)),
+                    version);
+        }
+        return new Parsed(root, null, version);
+    }
+
+    /**
+     * MOD-01b: the pack ids of the save's header ({@code packs[].id}) that are not in {@code installed} (compared
+     * ignoring case), in the header's order. A save without a pack list (or with an unreadable one) misses nothing.
+     */
+    public static List<String> missingPacks(JsonValue root, java.util.Collection<String> installed) {
+        List<String> out = new ArrayList<>();
+        JsonValue packs = root == null ? null : root.get("packs");
+        if (packs == null || !packs.isArray()) {
+            return out;
+        }
+        java.util.Set<String> have = new java.util.HashSet<>();
+        for (String p : installed) {
+            have.add(p.toLowerCase(java.util.Locale.ROOT));
+        }
+        for (JsonValue p = packs.child; p != null; p = p.next) {
+            String id = p.isObject() ? p.getString("id", null) : null;
+            if (id != null && !have.contains(id.toLowerCase(java.util.Locale.ROOT)) && !out.contains(id)) {
+                out.add(id);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * START-89: the declared start season the saved game started in (its {@code game.gameStartDate}), or null (the
+     * default start season: every save made before START-89 started in 1888-89).
+     */
+    static String startSeasonOf(JsonValue root) {
+        JsonValue game = root == null ? null : root.get("game");
+        String start = game == null ? null : game.getString("gameStartDate", null);
+        if (start == null) {
+            return null;
+        }
+        try {
+            GameData data = DatabaseLoader.getInstance().getGameData();
+            return DatabaseLoader.startSeasonOf(data, java.time.LocalDateTime.parse(start));
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
+    /**
+     * PT1-13b: the second part of {@link #decode} (render thread): the database rebuilt from the game's seed, the
+     * game read and bound to it. Never throws.
+     */
+    public static LoadResult build(Parsed parsed) {
+        if (parsed.failure != null) {
+            return parsed.failure;
+        }
+        JsonValue root = parsed.root;
         try {
             // the database is rebuilt from the game's own seed (P2-0), as it was when the game started
             JsonValue seed = root.has("game") ? root.get("game").get("seed") : null;
             if (seed != null && seed.isLong()) {
                 DatabaseLoader.setRandom(RandomSource.seeded(seed.asLong()).fork("database"));
             }
+            // START-89: the database is built for the season the game started in (1888-89 when the save says none)
+            DatabaseLoader.chooseStartSeason(startSeasonOf(root));
             DatabaseLoader.rebuild();
+            // ECO-06 + ECO-11: the books and the contract terms stay in each club's money (no conversion)
             LoadResult result = new Reading(root).read();
             if (result.isLoaded() && result.getGame() != null) {
-                // E-01b: a player the save and the data give no position (e.g. moved in the data since) gets the
+                // POL-03: letters have their own id counter (optional field, no version bump); an older save starts it
+                // above every letter it holds, first, before any load step below writes a letter
+                result.getGame().reserveLetterIds();
+                // E-01b:a player the save and the data give no position (e.g. moved in the data since) gets the
                 // slot his squad is shortest of
                 com.rndmodgames.futtoboru.system.generators.PositionAssigner.fillMissing(
                         result.getGame().getAllClubs(), "loaded save");
@@ -309,13 +598,85 @@ public final class SaveCodec {
                 com.rndmodgames.futtoboru.system.generators.LanguageGenerator.fillMissing(
                         result.getGame().getAllPersons(), DatabaseLoader.getInstance().getLanguageData(),
                         DatabaseLoader.getInstance().getGameData(), DatabaseLoader.getRandom());
+                // PT-E01: a person an older save gave no country gets his club's (else england)
+                SaveDefaults.fillMissingCountry(result.getGame().getAllPersons(),
+                        id -> DatabaseLoader.getInstance().getClubById(id),
+                        DatabaseLoader.getInstance().getCountryByDataId("england"));
+                // PT-B01: a draw message read in the inbox is no longer mandatory
+                SaveDefaults.clearReadMandatoryDraws(result.getGame().getAllMessages());
+                // STANDS-ALL (D31): a save from before GRD-VIS has finished works but none on the ground; draw them
+                com.rndmodgames.futtoboru.engine.grounds.GroundWorks.backfillBuilt(result.getGame());
+                // E06-FLIP (D53 C-6): a career from before the ECS default plays on it from its next match, with a letter;
+                // SAVE-RED: only a save written before it (version < 5), so a newer save loads and saves back unchanged
+                if (parsed.fileVersion < ENGINE_SWITCH_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.simulation.EngineSwitch.onLoad(result.getGame());
+                }
                 // R-09 + R-03: a save made before them gets its trainers, secretaries and pools as on its day
                 // (optional fields, no format change), from the game's own root source
                 SaveGame loaded = result.getGame();
+                // C2-05a: a league saved before League.pyramidId gets the pyramid its data id says (additive)
+                com.rndmodgames.futtoboru.engine.season.Leagues.fillPyramids(loaded);
+                // R-04 (SAVE-FIX-062): only a save from before live perception tracking is counted from its played
+                // matches on load; a current save already tracks knowledge, so counting it here would flip
+                // knowledgeCounted and make the next save differ (the load must be idempotent)
+                if (parsed.fileVersion < KNOWLEDGE_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.recruitment.Perception.ensure(loaded);
+                }
+                // TRF-03: an old save's single SFA flag becomes one SFA bar on the man (optional field, no version bump)
+                com.rndmodgames.futtoboru.engine.recruitment.Bars.migrate(loaded);
+                // RG-3a: a man an older save gives no ceiling gets one from his ability and age (optional field, no
+                // dice, no version bump; a current save has them all, so the load stays idempotent)
+                com.rndmodgames.futtoboru.engine.season.Ceiling.backfill(loaded);
+                // CAREER-02: a career from before the fame log is not stuck at 50
+                if (parsed.fileVersion < FAME_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.jobs.SecretaryFame.backfill(loaded);
+                }
+                // FIX-ECORATE: the pound rate is read on the loaded game's day
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.useDay(
+                        loaded.getGameDate() == null ? null : loaded.getGameDate().toLocalDate());
+                // CLUB-ARRIVALS: a save from before arrivals takes in the clubs formed since its start, one paper item
+                // (a save the day loop kept up to date has none: the load stays idempotent)
+                if (loaded.getSeed() != null && loaded.getGameDate() != null) {
+                    com.rndmodgames.futtoboru.engine.season.ClubArrivals.catchUp(
+                            new com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context(loaded,
+                                    DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()),
+                                    com.rndmodgames.futtoboru.engine.season.ClubArrivals.intoGame(loaded)));
+                    // ARG67-04: a save made before its data had regional pyramids gains their full divisions (their
+                    // clubs arrive, a creation script makes each league for its next season); a save that has them,
+                    // and every save while the data has no regional pyramid, is left as it was
+                    com.rndmodgames.futtoboru.engine.season.RegionalLeagues.joinOnLoad(loaded,
+                            DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()).fork("regional-join"));
+                }
+                // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's.
+                // FIX-REDDEV: after the arrivals, so a club the catch-up just took in opens its books on the loaded
+                // day as the save would (before, it kept pounds until the next save opened them on that day)
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.assign(loaded.getAllClubs(), loaded.getGameDate());
+                // MGR-03b: an older save's manager becomes a secretary-manager, every club latches its rung and every
+                // top post gets his title (a current save has them already: the load stays idempotent); FIX-REDDEV:
+                // after the arrivals too, as the save does
+                com.rndmodgames.futtoboru.engine.club.TopPost.ensure(loaded);
                 if (loaded.getCandidatePoolSeason() == null && loaded.getSeed() != null
                         && loaded.getGameDate() != null) {
                     com.rndmodgames.futtoboru.engine.recruitment.Recruitment.afterDay(loaded, loaded.getGameDate(),
                             RandomSource.seeded(loaded.getSeed()));
+                }
+                // RG-4 (last, once the world is complete): a save from before the regen pool (v11 or older) gets its source A profiles from the world it
+                // holds; a current save has its pool (even an empty one), so the load stays idempotent. RG-6 (D31): a
+                // current save without one (a hand-built game) is left as saved, so save-load-save is stable
+                if (parsed.fileVersion < REGEN_POOL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.regen.RegenProfiles.ensure(loaded,
+                            DatabaseLoader.getInstance().getGameData());
+                }
+                // SUCC-05 (D83): a save from before families (v13 or older) gets its owner's family, seeded; a current
+                // save has its own (or none drawn yet), so the load stays idempotent
+                if (parsed.fileVersion < FAMILY_BACKFILL_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.career.FamilyLife.backfill(loaded);
+                }
+                // NAT-08 (Q-8): a save from before saved tournaments (v14 or older) keeps the seeded model for an
+                // edition under way on its day; the next editions are played from their fixtures
+                if (parsed.fileVersion < TOURNAMENT_STATE_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.internationals.TournamentState.legacy(loaded,
+                            DatabaseLoader.getInstance().getGameData());
                 }
             }
             return result;
@@ -458,6 +819,27 @@ public final class SaveCodec {
                 return LocalDateTime.parse(v.isObject() ? v.getString("value") : v.asString());
             }
         });
+        // LD-11: a day (DetailChange, DetailUpgrade, Tour) as "1894-03-01"; it had no serializer, so a save holding one
+        // could be written but not read back (LocalDate has no no-arg constructor). An object written before this
+        // (its year, month, day fields) still reads.
+        json.setSerializer(java.time.LocalDate.class, new Json.Serializer<java.time.LocalDate>() {
+            @Override
+            public void write(Json j, java.time.LocalDate d, @SuppressWarnings("rawtypes") Class knownType) {
+                raw(j, d.toString());
+            }
+
+            @Override
+            public java.time.LocalDate read(Json j, JsonValue v, @SuppressWarnings("rawtypes") Class type) {
+                if (v == null || v.isNull()) {
+                    return null;
+                }
+                if (v.isObject()) {
+                    return v.has("value") ? java.time.LocalDate.parse(v.getString("value"))
+                            : java.time.LocalDate.of(v.getInt("year"), v.getInt("month"), v.getInt("day"));
+                }
+                return java.time.LocalDate.parse(v.asString());
+            }
+        });
         json.setSerializer(BigDecimal.class, new Json.Serializer<BigDecimal>() {
             @Override
             public void write(Json j, BigDecimal n, @SuppressWarnings("rawtypes") Class knownType) {
@@ -541,6 +923,25 @@ public final class SaveCodec {
             json.writeValue("landValue", s.getLandValue(), BigDecimal.class);
             json.writeValue("owned", s.isOwned());
             json.writeValue("annualRent", s.getAnnualRent(), BigDecimal.class);
+            if (!s.getBuilt().isEmpty()) { // GRD-VIS: optional, absent in old saves
+                json.writeArrayStart("built");
+                for (com.rndmodgames.futtoboru.data.GroundBuilt b : s.getBuilt()) {
+                    json.writeObjectStart();
+                    json.writeValue("kind", b.getKind());
+                    json.writeValue("side", b.getSide());
+                    json.writeValue("year", b.getYear());
+                    json.writeValue("places", b.getPlaces());
+                    json.writeObjectEnd();
+                }
+                json.writeArrayEnd();
+            }
+            if (s.getTurf() != null) { // WEAR-01: optional, absent on a fresh ground and in old saves
+                json.writeArrayStart("turf");
+                for (float w : s.getTurf()) {
+                    json.writeValue(Math.round(w * 1000f) / 1000f);
+                }
+                json.writeArrayEnd();
+            }
             json.writeObjectEnd();
         }
 
@@ -581,6 +982,17 @@ public final class SaveCodec {
             s.setLandValue(json.readValue(BigDecimal.class, v.get("landValue")));
             s.setOwned(v.getBoolean("owned", false));
             s.setAnnualRent(json.readValue(BigDecimal.class, v.get("annualRent")));
+            JsonValue built = v.get("built");
+            if (built != null && built.isArray()) {
+                for (JsonValue b = built.child; b != null; b = b.next) {
+                    s.getBuilt().add(new com.rndmodgames.futtoboru.data.GroundBuilt(b.getString("kind", null),
+                            b.getString("side", null), b.getInt("year", 0), b.getInt("places", 0)));
+                }
+            }
+            JsonValue turf = v.get("turf");
+            if (turf != null && turf.isArray() && turf.size == com.rndmodgames.futtoboru.engine.grounds.Turf.CELLS) {
+                s.setTurf(turf.asFloatArray());
+            }
             return s;
         }
     }

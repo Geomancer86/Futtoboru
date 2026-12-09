@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1965-66,1,internazionale-milano,34,20,10,4,70,28,50,champions (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,2,bologna-fc-1909,34,19,8,7,60,37,46,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,3,ssc-napoli,34,17,11,6,44,27,45,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,4,acf-fiorentina,34,16,11,7,45,22,43,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,5,juventus,34,13,16,5,38,23,42,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,6,vicenza-calcio,34,13,14,7,44,34,40,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,7,ac-milan,34,13,12,9,43,33,38,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,8,as-roma,34,13,10,11,28,31,36,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,9,brescia-calcio,34,12,8,14,43,44,32,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,10,torino-fc,34,9,13,12,31,34,31,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,11,cagliari-calcio,34,10,10,14,36,37,30,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,12,calcio-foggia-1920,34,8,13,13,22,30,29,tied on 29 points with Lazio and Atalanta; order as printed,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,12,lazio,34,8,13,13,28,41,29,tied on 29 points; order as printed,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,12,atalanta-bc,34,9,11,14,24,37,29,tied on 29 points; order as printed,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,15,spal-ferrara,34,9,10,15,38,45,28,,SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,16,uc-sampdoria,34,9,9,16,27,47,27,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,17,catania-fc,34,5,12,17,24,56,22,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html
+1965-66,18,varese-1965,34,2,11,21,23,62,15,relegated (printed),SRC:https://en.wikipedia.org/wiki/1965%E2%80%9366_Serie_A;https://www.rsssf.org/tablesi/ital66.html

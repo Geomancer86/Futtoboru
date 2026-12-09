@@ -1,0 +1,64 @@
+round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source
+PR,1964-08-17,kr-reykjavik,liverpool,0,5,10268,"Laugardalsvöllur, Reykjavík",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-14,liverpool,kr-reykjavik,6,1,32597,"Anfield, Liverpool",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-02,rangers,red-star-belgrade,3,1,77669,"Ibrox Park, Glasgow",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-09,red-star-belgrade,rangers,4,2,42939,"Stadion Crvene zvezde, Belgrade",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR-PO,1964-11-04,rangers,red-star-belgrade,3,1,,,"https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;third match after level aggregate 5-5 (RSSSF prints it as a third match without a label, Wikipedia as the play-off); venue and attendance not printed"
+PR,1964-09-02,bsg-chemie-leipzig-1964,gyori-eto-fc,0,2,36467,"Zentralstadion, Leipzig",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-09,gyori-eto-fc,bsg-chemie-leipzig-1964,4,2,8175,"Mártírok útja Stadion, Győr",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-06,dukla-prague,gornik-zabrze,4,1,8056,"Stadion Juliska, Prague",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-20,gornik-zabrze,dukla-prague,3,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;Wikipedia text read printed the second-leg details past its cut; venue and attendance not read
+PR-PO,1964-10-14,dukla-prague,gornik-zabrze,0,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;third match after level aggregate 4-4; Dukla Prague qualified on a coin toss; venue not printed
+PR,1964-09-09,saint-etienne,fc-la-chaux-de-fonds,2,2,17412,"Stade Geoffroy-Guichard, Saint-Étienne",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-16,fc-la-chaux-de-fonds,saint-etienne,2,1,9242,"Stade de la Charrière, La Chaux-de-Fonds",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-09,rsc-anderlecht,bologna-fc-1909,1,0,64091,"Heysel Stadium, Brussels",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-10-07,bologna-fc-1909,rsc-anderlecht,2,1,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR-PO,1964-10-14,rsc-anderlecht,bologna-fc-1909,0,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;third match after level aggregate 2-2; Anderlecht qualified on a coin toss; venue not printed
+PR,1964-09-09,reipas-lahti-1965,lyn-fotball,2,1,2336,"Lahden kisapuisto, Lahti",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-10-07,lyn-fotball,reipas-lahti-1965,3,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,1964-09-09,fk-partizani-tirana,1-fc-koeln,0,0,26483,"Stadiumi Qemal Stafa, Tirana",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-23,1-fc-koeln,fk-partizani-tirana,2,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,,lokomotiv-sofia,malmo-ff,8,3,15238,"Vasil Levski National Stadium, Sofia","https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;date left blank: Wikipedia 10 September 1964, RSSSF 16-09-64"
+PR,1964-09-30,malmo-ff,lokomotiv-sofia,2,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,1964-09-13,sliema-wanderers,dinamo-bucuresti,0,2,7784,"Empire Stadium, Gżira",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-19,dinamo-bucuresti,sliema-wanderers,5,0,10501,"Stadionul August 23, Bucharest",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-16,sk-rapid-wien,shamrock-rovers,3,0,42323,"Praterstadion, Vienna",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-30,shamrock-rovers,sk-rapid-wien,0,2,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,1964-09-16,glentoran,panathinaikos,2,2,16560,"The Oval, Belfast",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-30,panathinaikos,glentoran,3,2,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,1964-09-16,dws-1965,fenerbahce-sk,3,1,36837,"Olympisch Stadion, Amsterdam",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-10-07,fenerbahce-sk,dws-1965,0,1,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,1964-09-16,fc-aris-bonnevoie,sport-lisboa-e-benfica,1,5,4962,"Stade Municipal, Luxembourg City",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-09-30,sport-lisboa-e-benfica,fc-aris-bonnevoie,5,1,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+PR,1964-09-23,boldklubben-1909-1965,madrid-fc,2,5,18139,"Odense Stadion, Odense",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html
+PR,1964-10-14,madrid-fc,boldklubben-1909-1965,4,0,,,https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;second-leg details not read in Wikipedia
+R1,1964-11-11,internazionale-milano,dinamo-bucuresti,6,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-12-03,dinamo-bucuresti,internazionale-milano,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-18,rangers,sk-rapid-wien,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-12-08,sk-rapid-wien,rangers,0,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-11,panathinaikos,1-fc-koeln,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-25,1-fc-koeln,panathinaikos,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-25,liverpool,rsc-anderlecht,3,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-12-16,rsc-anderlecht,liverpool,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-18,gyori-eto-fc,lokomotiv-sofia,5,3,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-12-06,lokomotiv-sofia,gyori-eto-fc,4,3,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-04,dws-1965,lyn-fotball,5,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-18,lyn-fotball,dws-1965,1,3,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-18,madrid-fc,dukla-prague,4,0,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-12-02,dukla-prague,madrid-fc,2,2,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-11-04,fc-la-chaux-de-fonds,sport-lisboa-e-benfica,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+R1,1964-12-09,sport-lisboa-e-benfica,fc-la-chaux-de-fonds,5,0,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-02-17,internazionale-milano,rangers,3,1,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-03-03,rangers,internazionale-milano,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-02-10,1-fc-koeln,liverpool,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-03-17,liverpool,1-fc-koeln,0,0,,,https://www.rsssf.org/ec/ec196465det.html
+QF-PO,1965-03-24,liverpool,1-fc-koeln,2,2,,,https://www.rsssf.org/ec/ec196465det.html;third match after level aggregate 0-0; Liverpool qualified on a coin toss; venue not printed
+QF,1965-02-24,dws-1965,gyori-eto-fc,1,1,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-03-10,gyori-eto-fc,dws-1965,1,0,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-02-24,sport-lisboa-e-benfica,madrid-fc,5,1,,,https://www.rsssf.org/ec/ec196465det.html
+QF,1965-03-17,madrid-fc,sport-lisboa-e-benfica,2,1,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-05-04,liverpool,internazionale-milano,3,1,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-05-12,internazionale-milano,liverpool,3,0,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-04-30,gyori-eto-fc,sport-lisboa-e-benfica,0,1,,,https://www.rsssf.org/ec/ec196465det.html
+SF,1965-05-06,sport-lisboa-e-benfica,gyori-eto-fc,4,0,,,https://www.rsssf.org/ec/ec196465det.html
+F,1965-05-27,internazionale-milano,sport-lisboa-e-benfica,1,0,89000,"San Siro, Milan",https://en.wikipedia.org/wiki/1964%E2%80%9365_European_Cup;https://www.rsssf.org/ec/ec196465det.html;attendance RSSSF; venue Wikipedia introduction

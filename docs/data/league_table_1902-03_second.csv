@@ -1,0 +1,19 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1902-03,1,ardwick,34,25,4,5,95,29,54,champions; promoted,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,2,small-heath,34,24,3,7,74,36,51,promoted,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,3,royal-arsenal,34,20,8,6,66,30,48,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,4,bristol-city,34,17,8,9,59,38,42,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,5,newton-heath,34,15,8,11,53,38,38,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,6,chesterfield-town,34,14,9,11,67,40,37,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,7,preston-north-end,34,13,10,11,56,40,36,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,8,barnsley,34,13,8,13,55,51,34,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,9,burslem-port-vale,34,13,8,13,57,62,34,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,10,lincoln-city,34,12,6,16,46,53,30,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,11,glossop-north-end,34,11,7,16,43,57,29,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,12,gainsborough-trinity,34,11,7,16,41,59,29,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,13,burton-united,34,11,7,16,39,59,29,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,14,blackpool,34,9,10,15,44,59,28,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,15,leicester-fosse,34,10,8,16,41,65,28,,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,16,doncaster-rovers,34,9,7,18,35,72,25,failed re-election,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,17,stockport-county,34,7,6,21,38,74,20,re-elected,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League
+1902-03,18,burnley,34,6,8,20,30,77,20,re-elected,SRC:https://en.wikipedia.org/wiki/1902%E2%80%9303_Football_League

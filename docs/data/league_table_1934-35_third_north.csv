@@ -1,0 +1,23 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1934-35,1,doncaster-rovers,42,26,5,11,87,44,57,champions; promoted,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,2,halifax-town,42,25,5,12,76,67,55,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,3,chester,42,20,14,8,91,58,54,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,4,lincoln-city,42,22,7,13,87,58,51,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,5,darlington,42,21,9,12,80,59,51,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,6,tranmere-rovers,42,20,11,11,74,55,51,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,7,stockport-county,42,22,3,17,90,72,47,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,8,mansfield-town,42,19,9,14,75,62,47,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,9,rotherham-united,42,19,7,16,86,73,45,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,10,chesterfield-fc,42,17,10,15,71,52,44,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,11,wrexham,42,16,11,15,76,69,43,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,12,hartlepools-united,42,17,7,18,80,78,41,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,13,crewe-alexandra,42,14,11,17,66,86,39,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,14,walsall,42,13,10,19,81,72,36,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,15,york-city,42,15,6,21,76,82,36,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,16,new-brighton,42,14,8,20,59,76,36,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,17,barrow,42,13,9,20,58,87,35,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,18,accrington-stanley,42,12,10,20,63,89,34,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,19,south-shields,42,13,8,21,58,96,34,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,20,rochdale,42,11,11,20,53,71,33,,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,21,southport-central,42,10,12,20,55,85,32,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League
+1934-35,22,carlisle-united,42,8,7,27,51,102,23,re-election; re-elected,SRC:https://en.wikipedia.org/wiki/1934%E2%80%9335_Football_League

@@ -1,0 +1,100 @@
+{
+  "description": "POS-a (D80): the places a man is shown in, by date and his club's country. `sets` name the places of an era: each place has its line (goal, defence, midfield, attack), the stored positions it is read from (`from`, data ids of data/Position) and, when two places read the same position, the skills that choose (`skills`: the man's best sum wins, ties to the first listed) and the side (`side`: right / left, by the man's side). In a squad the two men of a position who lean most to a sided place always take one (FIX-CB65's rule: a squad keeps two full backs). A place whose id is a stored position's data id keeps that position's own word. `rows` say from which day a set holds: the rows of the club's country first (the latest `from` that has begun), else the rows with no country (every country without a row of its own). Stored positions never change: a set only reads them. Dates are placeholders (D30) until sourced.",
+  "sets": [
+    {
+      "id": "classic",
+      "places": [
+        { "id": "goalkeeper", "line": "goal", "from": ["goalkeeper"] },
+        { "id": "full-back", "line": "defence", "from": ["full-back"] },
+        { "id": "centre-half", "line": "defence", "from": ["centre-half"] },
+        { "id": "libero", "line": "defence", "from": ["libero"] },
+        { "id": "half-back", "line": "midfield", "from": ["half-back"] },
+        { "id": "wing-half", "line": "midfield", "from": ["wing-half"] },
+        { "id": "right-wing", "line": "attack", "from": ["right-wing"] },
+        { "id": "inside-right", "line": "attack", "from": ["inside-right"] },
+        { "id": "centre-forward", "line": "attack", "from": ["centre-forward"] },
+        { "id": "striker", "line": "attack", "from": ["striker"] },
+        { "id": "inside-left", "line": "attack", "from": ["inside-left"] },
+        { "id": "left-wing", "line": "attack", "from": ["left-wing"] }
+      ]
+    },
+    {
+      "id": "modern",
+      "places": [
+        { "id": "gk", "line": "goal", "from": ["goalkeeper"] },
+        { "id": "rb", "line": "defence", "from": ["full-back"], "side": "right", "skills": ["tackling", "speed", "endurance"] },
+        { "id": "cb", "line": "defence", "from": ["centre-half", "libero", "full-back"], "skills": ["heading", "strength", "marking"] },
+        { "id": "lb", "line": "defence", "from": ["full-back"], "side": "left", "skills": ["tackling", "speed", "endurance"] },
+        { "id": "dm", "line": "midfield", "from": ["half-back", "wing-half"], "skills": ["tackling", "marking", "positioning"] },
+        { "id": "cm", "line": "midfield", "from": ["half-back", "wing-half"], "skills": ["passing", "teamwork", "endurance"] },
+        { "id": "am", "line": "midfield", "from": ["inside-right", "inside-left"] },
+        { "id": "rw", "line": "attack", "from": ["right-wing"] },
+        { "id": "lw", "line": "attack", "from": ["left-wing"] },
+        { "id": "st", "line": "attack", "from": ["centre-forward", "striker"] }
+      ]
+    },
+    {
+      "id": "modern-libero",
+      "places": [
+        { "id": "gk", "line": "goal", "from": ["goalkeeper"] },
+        { "id": "rb", "line": "defence", "from": ["full-back"], "side": "right", "skills": ["tackling", "speed", "endurance"] },
+        { "id": "sw", "line": "defence", "from": ["libero"] },
+        { "id": "cb", "line": "defence", "from": ["centre-half", "full-back"], "skills": ["heading", "strength", "marking"] },
+        { "id": "lb", "line": "defence", "from": ["full-back"], "side": "left", "skills": ["tackling", "speed", "endurance"] },
+        { "id": "dm", "line": "midfield", "from": ["half-back", "wing-half"], "skills": ["tackling", "marking", "positioning"] },
+        { "id": "cm", "line": "midfield", "from": ["half-back", "wing-half"], "skills": ["passing", "teamwork", "endurance"] },
+        { "id": "am", "line": "midfield", "from": ["inside-right", "inside-left"] },
+        { "id": "rw", "line": "attack", "from": ["right-wing"] },
+        { "id": "lw", "line": "attack", "from": ["left-wing"] },
+        { "id": "st", "line": "attack", "from": ["centre-forward", "striker"] }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "classic",
+      "set": "classic",
+      "from": "1863-10-26",
+      "confidence": "placeholder",
+      "sources": [],
+      "note": "the old places (the 2-3-5 and its later words) for every country until a modern row of its own or the default modern row begins"
+    },
+    {
+      "id": "modern",
+      "set": "modern",
+      "from": "1965-07-01",
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Formation_(association_football)",
+        "https://channel4.com/news/fa-football-association-4-4-2-jonathan-wilson-pyramid",
+        "https://en.wikipedia.org/wiki/Alf_Ramsey"
+      ],
+      "note": "the back four and the modern places for every country without a row of its own, from the day the league.modernWordsFrom baseline already used (START_1965.md section 5); placeholder until RP-40. POS-R: England: WM common by the late 1930s; Ramsey 1966 4-4-2 (Wilson) vs 4-3-3 (Wikipedia); Scotland: Celtic 4-2-4 in 1966-67; Brazil 4-2-4 at the 1958 World Cup; none dates a change to 1965"
+    },
+    {
+      "id": "modern-argentina",
+      "set": "modern",
+      "country": "argentina",
+      "from": "1959-01-01",
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Formation_(association_football)",
+        "https://museumofjerseys.com/2023/07/13/history-of-numbers-argentina/"
+      ],
+      "note": "Printed: 4-3-3 commonplace in Argentina in the 1960s-70s (Wikipedia); 1958 national side with a half-back dropping into a three-man defence (low); no club date found."
+    },
+    {
+      "id": "modern-italy",
+      "set": "modern-libero",
+      "country": "italy",
+      "from": "1960-07-01",
+      "confidence": "placeholder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Catenaccio",
+        "https://en.wikipedia.org/wiki/Helenio_Herrera",
+        "https://en.wikipedia.org/wiki/Sweeper_(association_football)"
+      ],
+      "note": "catenaccio: the libero behind the stopper in the Italian game of the 1960s; the day is a placeholder until sourced. POS-R: catenaccio roots with Mario Villini of Triestina in the 1941 season; Ottavio Barbieri introduced the sweeper at Genoa in 1946; Foni's Inter used catenaccio in the early 1950s; Nereo Rocco's Padova pioneered a modified catenaccio in the late 1950s (the same page also says 1947: both kept); Herrera's Inter 1960-68 (5-3-2); the libero popularised in the 1960s (low)"
+    }
+  ]
+}

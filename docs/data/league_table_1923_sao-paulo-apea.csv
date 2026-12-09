@@ -1,0 +1,12 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1923,1,sport-club-corinthians-paulista,17,14,1,2,53,14,29,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,2,palestra-italia-sao-paulo,17,11,2,4,44,22,24,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,3,esporte-clube-sirio,17,10,3,4,35,20,23,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,4,associacao-atletica-sao-bento-sao-paulo,17,8,3,6,35,33,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,5,portuguesa-sao-paulo,17,6,6,5,25,25,18,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,6,club-athletico-ypiranga-sao-paulo,17,5,5,7,22,24,15,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,7,germania-sao-paulo,17,6,2,9,27,42,14,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,8,athletica-das-palmeiras-sao-paulo,17,4,3,10,26,47,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,9,santos-futebol-clube,10,2,3,5,12,19,7,eliminated after the first round (10 matches),SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,10,internacional-sao-paulo,10,1,1,8,10,37,3,eliminated after the first round (10 matches),SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm
+1923,11,minas-gerais-sao-paulo,10,0,3,7,13,28,3,eliminated after the first round (10 matches),SRC:http://www.rsssfbrasil.com/tablessz/sp1923.htm

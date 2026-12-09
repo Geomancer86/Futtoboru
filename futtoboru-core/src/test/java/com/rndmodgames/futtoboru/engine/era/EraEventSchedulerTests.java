@@ -59,7 +59,8 @@ class EraEventSchedulerTests extends BaseTest {
             world.engine.continueGame();
         }
         // 1 June: league-1891-fourteen-clubs; 2 June: the two IFAB laws
-        assertEquals(List.of("league-1891-fourteen-clubs", "ifab-1891-penalty-kick", "ifab-1891-referee-linesmen"),
+        assertEquals(List.of("league-1891-fourteen-clubs", "ifab-1891-penalty-kick", "ifab-1891-referee-linesmen",
+                "ifab-1891-penalty-area-markings"),
                 ids(world.game));
         Message penalty = era(world.game).get(1);
         assertEquals(MessageCategory.AUTHORITY, penalty.getCategory());
@@ -81,7 +82,8 @@ class EraEventSchedulerTests extends BaseTest {
         for (; day.isBefore(LocalDate.of(1891, 8, 3)); day = day.plusDays(1)) {
             scheduler.announce(world.game, day, day.plusDays(1));
         }
-        assertEquals(List.of("league-1891-goal-nets"), ids(world.game));
+        // ER65-01b: the Irish/Argentine nets placeholder is announced the same day (news only, never blocks)
+        assertEquals(List.of("league-1891-goal-nets", "press-1891-goal-nets-ireland-argentina"), ids(world.game));
         // one big jump over a whole season: everything in it, once
         List<Message> jump = scheduler.announce(world.game, LocalDate.of(1888, 9, 1), LocalDate.of(1892, 9, 1));
         assertFalse(jump.isEmpty());
@@ -106,11 +108,8 @@ class EraEventSchedulerTests extends BaseTest {
     @Test
     void everyEventHasEnglishAndSpanishText() throws Exception {
         for (String bundle : new String[] { "en_uk", "en_us", "sp_sp", "sp_la" }) {
-            Properties p = new Properties();
-            try (java.io.InputStream in = getClass().getResourceAsStream("/mods/language/BaseBundle_" + bundle
-                    + ".properties")) {
-                p.load(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8));
-            }
+            // the bundle as the game sees it: base, the language's fragments, then the English (UK) fragments
+            Properties p = com.rndmodgames.localization.BundleFragments.builtIn(bundle);
             for (EraProfile.Event e : EraProfile.loadDefault().events()) {
                 for (String part : new String[] { ".title", ".body" }) {
                     String v = p.getProperty(e.messageKey() + part);
@@ -121,5 +120,16 @@ class EraEventSchedulerTests extends BaseTest {
                 }
             }
         }
+    }
+
+    /** PACK-92b: the 1893 Second Division enlargement reaches the inbox once, however often the days are replayed. */
+    @Test
+    void theSecondDivisionEnlargementFiresOnce() {
+        EngineTestWorld world = world();
+        EraEventScheduler scheduler = new EraEventScheduler(world.engine.era(), world.engine.getMessageManager());
+        world.game.setGameStartDate(LocalDateTime.of(1893, 4, 1, 0, 0));
+        scheduler.announce(world.game, LocalDate.of(1893, 5, 30), LocalDate.of(1893, 6, 2));
+        scheduler.announce(world.game, LocalDate.of(1893, 5, 30), LocalDate.of(1893, 6, 2));
+        assertEquals(1, ids(world.game).stream().filter("league-1893-second-division-fifteen"::equals).count());
     }
 }

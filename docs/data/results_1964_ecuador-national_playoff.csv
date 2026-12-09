@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1965-01-14,deportivo-quito,ldu-quito,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964;final triangular matchday 1; El Nacional rested
+1965-01-17,deportivo-quito,el-nacional-quito,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964;final triangular matchday 2; LDU (Quito) rested; printed (C) champion
+1965-01-20,el-nacional-quito,ldu-quito,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Ecuatoriano_de_F%C3%BAtbol_1964;final triangular matchday 3; Dep.Quito rested

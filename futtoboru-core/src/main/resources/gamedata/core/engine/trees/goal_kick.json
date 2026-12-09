@@ -1,0 +1,13 @@
+{
+  "id": "goal_kick",
+  "confidence": "placeholder",
+  "sources": [],
+  "notes": "B-06H S2-05 (MATCH_AI_HYBRID 5): the nearest back walks to the ball, waits for the restart and clears it long to the flank (as before trees); the rest hold their places.",
+  "when": {"restart": "GOAL_KICK", "side": "for"},
+  "taker_tree": {"seq": [
+    {"act": "goToBall"},
+    {"wait": {"until": "restartReady", "maxS": 6.0}},
+    {"act": "kick:goalKick"}
+  ]},
+  "others_tree": {"act": "holdPosition"}
+}

@@ -50,7 +50,7 @@ class BodyWorldTest {
                     int own = ends.endDefendedBy(b.team).sign();
                     assertTrue(b.x * own > 0, shape + " " + i + ": in his own half, x " + b.x);
                     assertTrue(Math.abs(b.y) < PITCH.halfWidth() && Math.abs(b.x) < PITCH.halfLength());
-                    assertEquals(own < 0 ? 0 : StrictMath.PI, b.facing, 0, "faces the other goal");
+                    assertEquals(own < 0 ? 0 : StrictMath.PI, b.facing(), 0, "faces the other goal");
                     double fromBall = Math.sqrt(b.x * b.x + b.y * b.y);
                     if (b.team == kicking && b.slot == shape.kickerSlot()) {
                         kickers++;
@@ -153,7 +153,7 @@ class BodyWorldTest {
      * Two minutes of the scripted scrimmage in rain. Same rule as BallPhysicsTest.GOLDEN: identical on every machine;
      * update only in a PR that changes body physics on purpose (and bump EcsMatchEngine.ENGINE_VERSION).
      */
-    static final long GOLDEN_SCRIMMAGE = 0xd18db3a15f52d685L; // E-16b (ecs-0.6): AthleteComponent keeper flag hashed
+    static final long GOLDEN_SCRIMMAGE = 0xb7da1ad4b1a2992fL; // AI-S3 (ecs-0.32): skill sense and kick-off condition hashed
 
     @Test
     void scrimmageIsDeterministicAndPinnedByAGoldenHash() {

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "clarence-ground",
+    "name": "Clarence ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Clarence_F.C."
+    ],
+    "notes": "START-89: generated ground for clarence 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "doncaster-rovers-ground",
+    "name": "Doncaster Rovers ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Doncaster_Rovers_F.C."
+    ],
+    "notes": "START-89: generated ground for doncaster-rovers 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "glentoran-ground",
+    "name": "Glentoran ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Glentoran_F.C."
+    ],
+    "notes": "START-89: generated ground for glentoran 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "grosvenor-park",
+    "name": "Grosvenor Park",
+    "opened": 1887,
+    "description": "Distillery's ground in Belfast from 1887 (Distillery Street off Grosvenor Road); earlier Daisy Hill 1880-82 and Broadway 1882-87. Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Lisburn_Distillery_F.C."
+    ],
+    "ownedByClub": false,
+    "notes": "R-23: Dunville's Whiskey Distillery controlled the ground (its directors had also laid out the club's first pitch, Daisy Hill, on a waste pond behind the distillery, 1880-82; Broadway, next to Celtic Park (Belfast), 1882-87); in 1920 Dunville's decided to sell and in 1927 let the club play there again. ownedByClub false is inferred from that control. No capacity or rent given. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 3000
+  },
+  {
+    "id": "hyde-road",
+    "name": "Hyde Road",
+    "opened": 1887,
+    "capacity": 10000,
+    "description": "Built for the club and opened 17 September 1887; home of Ardwick, then Manchester City, until 1923 (the main stand burnt down in 1920). The 40,000 capacity is the figure by 1904, not for 1891-92.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Hyde_Road_(stadium)"
+    ],
+    "notes": "R-07: the 40,000 capacity is a later-years figure: Wikipedia has the ground at 'less than 5,000' in 1887, a 1,000-seat stand in 1888 replaced in 1889 by a 1,500 pound Main Stand (capacity listed as 4,000, unclear if seated or total). Landlord the Manchester, Sheffield and Lincolnshire Railway; first lease seven months at 10 pounds, annual rent 500 pounds once the club was sole leaseholder (date not found). Official record 41,709 (1913). Capacity left unchanged pending a decision; for 1888-92 use about 5,000. Coordinates 53.4694, -2.2089. | R-80: Chesters Brewery paid for the first seating in 1888 for the sole alcohol rights; Main Stand (north) 1889 for 1,500 pounds; a stand bought for 1,500 pounds in 1898; 2,000 pounds of improvements gave stands on three sides and a 40,000 capacity by 1904 (so the staged 40,000 is a post-1904 figure, not 1888-92); 1910 roofing of the three open sides brought covered accommodation to 35,000. Official record 41,709 for a 1913 cup tie v Sunderland (believed much higher). The 500-pound rent belongs to the war years, no 1895-1914 rent given. | R-451: Wikipedia (Hyde Road): the ground was a rudimentary pitch with no changing rooms; Furniss and Chew negotiated a seven-month lease at 10 pounds from the Manchester, Sheffield and Lincolnshire Railway; 1,000-seat stand 1888 (Chesters Brewery, sole alcohol rights), Main Stand 1889 for 1,500 pounds (capacity 'most sources' 4,000, seated or total unclear); 600 pounds of improvements 1890; changing rooms 1896; stand bought for 1,500 pounds 1898. The page gives no capacity for any year between 1889 and 1904 (less than 5,000 in 1887, 40,000 by 1904), so the staged 40,000 stays a post-1904 figure. Earlier grounds of the club (St Mark's, West Gorton, Gorton AFC): ground-shared with Kirkmanshulme Cricket Club until turned out a year later, three wasteland pitches over four seasons, the fifth arrangement collapsed in 1887 when the Bulls Head Hotel landlord asked more rent; Clowes Street, Queens Road and Pink Bank Lane are not printed on the page. | R-709: the 40,000 capacity is dated 1904 (page: 40,000 by 1904 after 2,000 pounds of improvements); moved out of `capacity` (set to null) so no season before 1904 shows it. The only earlier figures: under 5,000 (1887), about 4,000 after the 1889 Main Stand (most sources; seated or total unclear, year-level). START-89: capacity generated (placeholder, D67); no source gave one."
+  },
+  {
+    "id": "loughborough-town-ground",
+    "name": "Loughborough Town ground",
+    "capacity": 3000,
+    "sources": [
+      "https://rsssf.org/tablese/engmidlandhist.html"
+    ],
+    "notes": "START-89: generated ground for loughborough-town 1892-93 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "old-brightonians-ground",
+    "name": "Old Brightonians ground",
+    "capacity": 3000,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
+    ],
+    "notes": "START-89: generated ground for old-brightonians 1890-91 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "town-ground-nottingham",
+    "name": "Town Ground (Nottingham)",
+    "opened": 1890,
+    "ownedByClub": true,
+    "description": "Nottingham Forest bought Councillor Woodward's Field at the end of Arkwright Street in July 1890 and opened the Town Ground on 2 October 1890 with a 4-2 win over Queen's Park before 3,500; original covered stand held 1,000. Forest left for the City Ground in September 1898. Forest's earlier ground in the core pack is gregory-ground.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Town_Ground_(Nottingham)",
+      "https://en.wikipedia.org/wiki/City_Ground",
+      "https://en.wikipedia.org/wiki/1892%E2%80%9393_Football_League"
+    ],
+    "notes": "R-07: Forest bought Councillor Woodward's Field in July 1890; opened 2 October 1890 with a 4-2 friendly v Queen's Park before 3,500. Covered 1,000-capacity stand on the north touchline with standing in front, six-step embankment on the south, embankment with uncovered seating at the west end. Record 15,000 v Burnley (test match) 24 April 1897, equalled v Notts County 4 September 1897. CONFLICT: the Forest club page says the city council was landlord and ended the lease to build on the site, which sits badly with a purchase; ownedByClub kept true from the ground page, ownership unresolved. Coordinates 52.9384, -1.1404. | R-418: Nottingham Forest's average League home gate 1892-93 8,075, third in the First Division (Wikipedia 1892-93 Football League); cost of the ground works GBP 1,000 (1890, Wikipedia Town Ground). Admission prices not found. START-89: capacity generated (placeholder, D67); no source gave one.",
+    "capacity": 10000
+  },
+  {
+    "id": "ulster-cricket-ground",
+    "name": "Ulster Cricket Ground",
+    "opened": 1879,
+    "description": "Ulster's ground from 1879 into the 1930s, Ballynafeigh, Belfast (Prospect 1877-79). Capacity not stated.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ulster_F.C."
+    ],
+    "capacity": 3000,
+    "notes": "START-89: capacity generated (placeholder, D67); no source gave one."
+  }
+]

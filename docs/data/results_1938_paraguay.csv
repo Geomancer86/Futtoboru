@@ -1,0 +1,6 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+,olimpia-asuncion,cerro-porteno,0,1,,SRC:https://www.rsssf.org/tablesp/parahist.html; no date printed; round and date '?' in RSSSF
+1938-07-10,cerro-porteno,river-plate-asuncion,,,,"SRC:https://www.rsssf.org/tablesp/parahist.html; void: printed 'abd', abandoned at 2-2 in 86 minutes, Cerro had a penalty awarded (RSSSF); date [Jul 10] has no year in RSSSF, taken from its section"
+1938-08-16,cerro-porteno,libertad-asuncion,,,,"SRC:https://www.rsssf.org/tablesp/parahist.html; void: printed 'lt', temporarily awarded to Cerro, later revoked and the original score stood (RSSSF; neither score printed); date [Aug 16] has no year in RSSSF, taken from its section"
+1938-09-11,cerro-porteno,atletico-corrales-asuncion,10,1,,"SRC:https://www.rsssf.org/tablesp/parahist.html; date [Sep 11] has no year in RSSSF, taken from its section"
+,cerro-porteno,river-plate-asuncion,2,2,,"SRC:https://www.rsssf.org/tablesp/parahist.html; no date printed; continuation: the final 4 minutes of the match abandoned on Jul 10, an awarded penalty was missed (RSSSF); no date printed"

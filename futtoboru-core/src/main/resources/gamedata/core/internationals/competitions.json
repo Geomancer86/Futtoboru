@@ -1,0 +1,655 @@
+[
+  {
+    "id": "british-home-championship",
+    "name": "British Home Championship",
+    "kind": "round-robin",
+    "from": 1884,
+    "sides": 4,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "shared-title"
+    ],
+    "format": [
+      {
+        "from": "1884-01-01",
+        "until": "1966-01-01",
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "shared-title"
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/British_Home_Championship"
+        ]
+      },
+      {
+        "from": "1966-01-01",
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "shared-title"
+        ],
+        "editionsFrom": 1966,
+        "editionsUntil": 1975,
+        "open": "10-02",
+        "matchdayGapDays": 56,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/British_Home_Championship",
+      "docs/design/NATIONAL_SIDES.md",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-01 (D30): shape only; the 1889-92 fixtures stay in home_championship.json, which CallUps reads. NAT-10: `format` is the dated table rule (2 points a win; equal points share the title, no goal tie-break; the date a goal tie-break came in is not sourced yet, placeholder); the 1965-66 fixtures are tournament_home_championship_1965_66.json. Round robin of four, title shared on level points (NATIONAL_SIDES 4). NAT-D-ENG/SCO (D88): the 1966-67 and 1967-68 editions double as European Nations' Cup qualifying Group 8 (RES-NAT-ENGSCO, two reads); fixtures bunched at the end of the season, sometimes inside a few days. NAT-11 (D30): editions 1966-67 to 1975-76 are generated (all six matches, three matchdays from 2 October, 56 days apart; placeholder dates) from `format` + `entry`; the sourced 1965-66 file wins.",
+    "entry": [
+      {
+        "from": "1884-01-01",
+        "slots": [
+          {
+            "body": "ifab",
+            "count": 4,
+            "teams": [
+              "england",
+              "scotland",
+              "wales",
+              "ireland"
+            ]
+          }
+        ],
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "world-cup-1966",
+    "name": "FIFA World Cup 1966",
+    "nameHistory": [
+      {
+        "from": "1946",
+        "until": "1973",
+        "name": "World Championship for the Jules Rimet Cup 1966",
+        "sources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup_trophy",
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+        ]
+      }
+    ],
+    "kind": "tournament",
+    "from": 1966,
+    "until": 1966,
+    "sides": 16,
+    "groups": 4,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "noticeDays": 7,
+    "squad": 22,
+    "players": 11,
+    "quota": [
+      3,
+      7,
+      6,
+      6
+    ],
+    "gain": [
+      8,
+      6,
+      4,
+      3,
+      2
+    ],
+    "finalReplay": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-01 (D30): 16 finalists in 4 groups of 4, then quarter-finals to the final, no substitutes (NATIONAL_SIDES 4; verify the tie-break order). H-14d: `name` is the modern name (fallback), nameHistory the period name (the trophy was the Jules Rimet Cup from 1946 until 1974); noticeDays, quota, gain are placeholders (D30); squad 22 and players 11 as 1966; finalReplay: a level final was replayed (1966 rule, placeholder)."
+  },
+  {
+    "id": "european-nations-cup-1968",
+    "name": "European Nations' Cup 1968",
+    "kind": "tournament",
+    "from": 1966,
+    "until": 1968,
+    "sides": 4,
+    "groups": 8,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968",
+      "docs/design/NATIONAL_SIDES.md",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
+    ],
+    "notes": "NAT-01 (D30): qualifying in 8 groups (the Home Championships 1966-67 and 1967-68 are Group 8), quarter-finals over two legs, finals in Italy (NATIONAL_SIDES 4; verify). NAT-D-ENG/SCO (D88): Group 8 = the results of the 1966-67 and 1967-68 British Home Championships (31 teams in 8 groups; named European Nations' Cup until renamed European Championship in 1968; RES-NAT-ENGSCO, two reads). England won it (P6 W4 D1 L1, 9 pts), beat Spain in the quarter-final and finished third; Scotland second (8 pts)."
+  },
+  {
+    "id": "world-cup-1970",
+    "name": "FIFA World Cup 1970",
+    "kind": "tournament",
+    "from": 1970,
+    "until": 1970,
+    "sides": 16,
+    "groups": 4,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "squad": 22,
+    "players": 11,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder.",
+    "format": [
+      {
+        "from": "1970-01-01",
+        "sides": 16,
+        "groups": 4,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "stages": [
+          "group",
+          "quarter-final",
+          "semi-final",
+          "final"
+        ],
+        "editionsFrom": 1970,
+        "editionsUntil": 1978,
+        "cycleYears": 4,
+        "open": "05-31",
+        "qualifyingOpen": "03-01",
+        "qualifyingYearsBefore": 1,
+        "qualifyingGroupSize": 4,
+        "qualifyingGapDays": 14,
+        "drawDay": "12-01",
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1970-01-01",
+        "until": "1971-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 9,
+            "teams": [
+              "england"
+            ],
+            "groups": [
+              {
+                "teams": [
+                  "romania",
+                  "greece",
+                  "switzerland",
+                  "portugal"
+                ]
+              },
+              {
+                "teams": [
+                  "czechoslovakia",
+                  "hungary",
+                  "denmark",
+                  "republic-of-ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "italy",
+                  "east-germany",
+                  "wales"
+                ]
+              },
+              {
+                "teams": [
+                  "soviet-union",
+                  "ireland",
+                  "turkey"
+                ]
+              },
+              {
+                "teams": [
+                  "sweden",
+                  "france",
+                  "norway"
+                ]
+              },
+              {
+                "teams": [
+                  "belgium",
+                  "yugoslavia",
+                  "spain",
+                  "finland"
+                ]
+              },
+              {
+                "teams": [
+                  "west-germany",
+                  "scotland",
+                  "austria",
+                  "cyprus"
+                ]
+              },
+              {
+                "teams": [
+                  "bulgaria",
+                  "poland",
+                  "netherlands",
+                  "luxembourg"
+                ]
+              }
+            ]
+          },
+          {
+            "body": "conmebol",
+            "count": 3,
+            "groups": [
+              {
+                "teams": [
+                  "peru",
+                  "bolivia",
+                  "argentina"
+                ]
+              },
+              {
+                "teams": [
+                  "brazil",
+                  "paraguay",
+                  "colombia",
+                  "venezuela"
+                ]
+              },
+              {
+                "teams": [
+                  "uruguay",
+                  "chile",
+                  "ecuador"
+                ]
+              }
+            ]
+          },
+          {
+            "body": "concacaf",
+            "count": 1,
+            "teams": [
+              "el-salvador"
+            ]
+          },
+          {
+            "body": "caf",
+            "count": 1,
+            "teams": [
+              "morocco"
+            ]
+          },
+          {
+            "body": "afc",
+            "count": 1,
+            "teams": [
+              "israel"
+            ]
+          }
+        ],
+        "hostQualifies": true,
+        "holderQualifies": true,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md",
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification",
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup"
+        ]
+      },
+      {
+        "from": "1971-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 8
+          },
+          {
+            "body": "conmebol",
+            "count": 3
+          },
+          {
+            "body": "concacaf",
+            "count": 1
+          },
+          {
+            "body": "world",
+            "count": 4
+          }
+        ],
+        "hostQualifies": true,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "campeonato-sudamericano-1967",
+    "name": "Copa America 1967",
+    "nameHistory": [
+      {
+        "from": "1916-07-02",
+        "until": "1975-01-01",
+        "name": "Campeonato Sudamericano 1967",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1967_South_American_Championship"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1967,
+    "until": 1967,
+    "sides": 6,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_South_American_Championship",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Montevideo, 18 Jan-2 Feb 1967; Argentina plays five matches (Paraguay, Bolivia, Venezuela, Chile, Uruguay). Six sides in one group is a placeholder; the full table is not researched. Period name Campeonato Sudamericano; the Copa America name is later (1975), the bound is a placeholder."
+  },
+  {
+    "id": "world-cup-1966-qualifying-conmebol",
+    "name": "FIFA World Cup 1966 qualifying",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup_trophy"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina's group with Paraguay and Bolivia, home and away, 1-29 Aug 1965 (Argentina won the group). Points for a win 2 is a placeholder."
+  },
+  {
+    "id": "world-cup-1970-qualifying-conmebol",
+    "name": "FIFA World Cup 1970 qualifying",
+    "nameHistory": [
+      {
+        "from": "1946-01-01",
+        "until": "1973-01-01",
+        "name": "1970 World Cup qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/FIFA_World_Cup_trophy"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1969,
+    "until": 1969,
+    "sides": 3,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina's group with Peru and Bolivia, home and away, 27 Jul-31 Aug 1969 (Argentina finished last and did not qualify). Points for a win 2 is a placeholder."
+  },
+  {
+    "id": "copa-carlos-dittborn",
+    "name": "Copa Carlos Dittborn",
+    "kind": "knockout",
+    "from": 1965,
+    "until": 1972,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Chile, a two-leg cup in 1965, 1968, 1971 and 1972 (staged rows); format not researched."
+  },
+  {
+    "id": "copa-lipton",
+    "name": "Copa Lipton",
+    "kind": "knockout",
+    "from": 1968,
+    "until": 1971,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Lipton",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Uruguay, 5 Jun 1968 and 14/18 Jul 1971 (staged rows); the cup ran in other years, not researched."
+  },
+  {
+    "id": "copa-newton",
+    "name": "Copa Newton",
+    "kind": "knockout",
+    "from": 1968,
+    "until": 1968,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Copa_Newton",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Uruguay, 20 Jun 1968 in Montevideo (one staged match)."
+  },
+  {
+    "id": "copa-rosa-chevallier-boutell",
+    "name": "Copa Rosa Chevallier Boutell",
+    "kind": "knockout",
+    "from": 1971,
+    "until": 1971,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Paraguay, 4 and 9 Jul 1971 (staged rows)."
+  },
+  {
+    "id": "copa-julio-argentino-roca",
+    "name": "Copa Julio Argentino Roca",
+    "kind": "knockout",
+    "from": 1971,
+    "until": 1971,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Brazil, 28 and 31 Jul 1971 (staged rows; the second match went to extra time)."
+  },
+  {
+    "id": "copa-hispanidad",
+    "name": "Copa Hispanidad",
+    "kind": "knockout",
+    "from": 1972,
+    "until": 1972,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Spain, 11 Oct 1972 in Madrid (staged row)."
+  },
+  {
+    "id": "copa-ramon-castilla",
+    "name": "Copa Ramon Castilla",
+    "kind": "knockout",
+    "from": 1972,
+    "until": 1972,
+    "sides": 2,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Argentina v Peru, 25 Oct 1972 in Lima (staged row)."
+  },
+  {
+    "id": "brazil-independence-cup-1972",
+    "name": "Brazil Independence Cup 1972",
+    "kind": "tournament",
+    "from": 1972,
+    "until": 1972,
+    "sides": 20,
+    "groups": 4,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazil_Independence_Cup",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
+    ],
+    "notes": "NAT-D-ARG-FIX (D88, D30): Jun-Jul 1972 in Brazil; Argentina plays six matches, 22 Jun-9 Jul (staged rows). Sides and groups are placeholders: the field is not researched."
+  },
+  {
+    "id": "world-cup-1966-qualifying-uefa",
+    "name": "FIFA World Cup 1966 qualifying (UEFA)",
+    "nameHistory": [
+      {
+        "from": "1965-01-01",
+        "until": "1967-01-01",
+        "name": "Jules Rimet Cup 1966 qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1965,
+    "until": 1965,
+    "sides": 3,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: Spain, the Republic of Ireland and Syria (Syria withdrew; the Spain play-off of 10 Nov 1965 in Paris decided it). One group of the qualifying only; sides and groups are placeholders. The label is the Jules Rimet Cup period name already used for Argentina's qualifiers."
+  },
+  {
+    "id": "european-nations-cup-1968-qualifying",
+    "name": "UEFA Euro 1968 qualifying",
+    "nameHistory": [
+      {
+        "from": "1966-01-01",
+        "until": "1968-12-31",
+        "name": "European Nations' Cup 1968 qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1966,
+    "until": 1967,
+    "sides": 4,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1968_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 1: Spain, Czechoslovakia, Turkey and the Republic of Ireland (the four sides the research lists); the other groups are not stored. The period name (the finals are the 'European Nations' Cup 1968', competitions.json) is a placeholder for the qualifying."
+  },
+  {
+    "id": "world-cup-1970-qualifying-uefa",
+    "name": "FIFA World Cup 1970 qualifying (UEFA)",
+    "nameHistory": [
+      {
+        "from": "1968-01-01",
+        "until": "1970-12-31",
+        "name": "1970 World Cup qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1968,
+    "until": 1969,
+    "sides": 4,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_2",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 2: Czechoslovakia, Hungary, Denmark and the Republic of Ireland. The 4 Dec 1968 tie v Denmark in Dublin was abandoned (fog; 51' on the results list, 50th minute on the group page) and replayed on 15 Oct 1969: the replay is the fixture."
+  },
+  {
+    "id": "european-nations-cup-1972-qualifying",
+    "name": "UEFA Euro 1972 qualifying",
+    "kind": "round-robin",
+    "from": 1970,
+    "until": 1971,
+    "sides": 4,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/UEFA_Euro_1972_qualifying",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 6: Italy, Austria, Sweden and the Republic of Ireland. The 1972 period name is not read."
+  },
+  {
+    "id": "world-cup-1974-qualifying-uefa",
+    "name": "FIFA World Cup 1974 qualifying (UEFA)",
+    "nameHistory": [
+      {
+        "from": "1972-01-01",
+        "until": "1974-12-31",
+        "name": "1974 World Cup qualifying",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1972,
+    "until": 1973,
+    "sides": 3,
+    "groups": 1,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification_%E2%80%93_UEFA_Group_9",
+      "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
+    ],
+    "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: the Soviet Union, France and the Republic of Ireland (the two games of 1972 are stored; the 1973 ones are later research)."
+  }
+]

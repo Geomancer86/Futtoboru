@@ -1,0 +1,143 @@
+[
+  {
+    "id": "history-league-table-1914-15-first",
+    "kind": "other",
+    "date": "1915",
+    "clubs": [
+      "everton",
+      "oldham-athletic",
+      "blackburn-rovers",
+      "burnley",
+      "ardwick",
+      "sheffield-united",
+      "sheffield-wednesday",
+      "sunderland",
+      "bradford-park-avenue",
+      "west-bromwich-albion",
+      "bradford-city",
+      "middlesbrough",
+      "liverpool",
+      "aston-villa",
+      "newcastle-united",
+      "notts-county",
+      "bolton-wanderers",
+      "newton-heath",
+      "chelsea",
+      "tottenham-hotspur"
+    ],
+    "summary": "Final 1914-15 First Division table (position, club, points): 1 everton 46; 2 oldham-athletic 45; 3 blackburn-rovers 43; 4 burnley 43; 5 ardwick 43; 6 sheffield-united 43; 7 sheffield-wednesday 43; 8 sunderland 41; 9 bradford-park-avenue 41; 10 west-bromwich-albion 40; 11 bradford-city 40; 12 middlesbrough 38; 13 liverpool 37; 14 aston-villa 37; 15 newcastle-united 32; 16 notts-county 31; 17 bolton-wanderers 30; 18 newton-heath 30; 19 chelsea 29; 20 tottenham-hotspur 28. Champions Everton (46); Tottenham Hotspur 20th (28 points) finished bottom. Manchester City is `ardwick`, Manchester United `newton-heath`, Woolwich Arsenal `royal-arsenal`. This was the last League season before football was suspended in the First World War.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+    ],
+    "notes": "Reference only (D17). Points as printed on the Wikipedia League page; goals and records are in docs/data/league_table_1914-15_first.csv. Spurs \"relegated\" is as marked on the page; the page prints no day for it."
+  },
+  {
+    "id": "history-league-table-1914-15-second",
+    "kind": "other",
+    "date": "1915",
+    "clubs": [
+      "derby-county",
+      "preston-north-end",
+      "barnsley",
+      "wolverhampton-wanderers",
+      "royal-arsenal",
+      "small-heath",
+      "hull-city",
+      "huddersfield-town",
+      "clapton-orient",
+      "blackpool",
+      "bury",
+      "fulham",
+      "bristol-city",
+      "stockport-county",
+      "leeds-city",
+      "lincoln-city",
+      "grimsby-town",
+      "nottingham-forest",
+      "leicester-fosse",
+      "glossop-north-end"
+    ],
+    "summary": "Final 1914-15 Second Division table (position, club, points): 1 derby-county 53; 2 preston-north-end 50; 3 barnsley 47; 4 wolverhampton-wanderers 45; 5 royal-arsenal 43; 6 small-heath 43; 7 hull-city 43; 8 huddersfield-town 42; 9 clapton-orient 41; 10 blackpool 39; 11 bury 38; 12 fulham 37; 13 bristol-city 37; 14 stockport-county 37; 15 leeds-city 32; 16 lincoln-city 31; 17 grimsby-town 31; 18 nottingham-forest 29; 19 leicester-fosse 24; 20 glossop-north-end 18. Champions Derby County (53), promoted with Preston North End (50). Bottom three: Nottingham Forest 18th (second election, Pass), Leicester Fosse 19th (third election, Pass), Glossop 20th (fourth election, Fail). Birmingham is `small-heath`, Arsenal `royal-arsenal`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League",
+      "https://thecityground.com/re_election.php"
+    ],
+    "notes": "Reference only (D17). Points as printed; goals and records in docs/data/league_table_1914-15_second.csv. Positions 5-7 (Arsenal, Birmingham, Hull City) are level on 43 points: order as printed. The Wikipedia page also marks Arsenal 5th as promoted; no promotion date is printed for it in the text read, so no statement is made here."
+  },
+  {
+    "id": "history-fa-cup-final-1914-15",
+    "kind": "other",
+    "date": "1915-04-24",
+    "clubs": [
+      "sheffield-united",
+      "chelsea"
+    ],
+    "summary": "1914-15 FA Cup final: Sheffield United 3-0 Chelsea, Old Trafford, Manchester, Sat 24 April 1915 (49,557; Simmons 36, Fazackerley 84, Kitchen 88). Semi-finals Sat 27 March 1915: Sheffield United 2-1 Bolton Wanderers at Ewood Park, Blackburn; Chelsea 2-0 Everton at Villa Park, Birmingham (20,000). The final was moved from Crystal Palace to Old Trafford; it was the last held before the First World War stopped competitive football.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_FA_Cup"
+    ],
+    "confidence": "medium",
+    "notes": "Reference only (D17). Printed on the Wikipedia 1914-15 FA Cup page; ties are in docs/data/facup_1914-15.csv."
+  },
+  {
+    "id": "history-agm-1915",
+    "kind": "agm",
+    "date": "1915",
+    "clubs": [
+      "nottingham-forest",
+      "leicester-fosse",
+      "glossop-north-end"
+    ],
+    "summary": "1915 re-election (year only; no day, venue, votes or proposer printed). Second Division bottom three of 1914-15 (City Ground list): Nottingham Forest 18th (second election, Pass), Leicester Fosse 19th (third election, Pass), Glossop 20th (fourth election, Fail, no replacement named). The City Ground note says both divisions were expanded by two teams after the First World War and that Coventry City, Rotherham, South Shields, Stoke and West Ham United were subsequently admitted to Division 2.",
+    "confidence": "medium",
+    "sources": [
+      "https://thecityground.com/re_election.php",
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_Football_League"
+    ],
+    "notes": "Reference only (D17). Year only: no read source prints the meeting day."
+  },
+  {
+    "id": "history-middlesbrough-oldham-abandoned-1915-04-03",
+    "kind": "other",
+    "date": "1915-04-03",
+    "clubs": [
+      "middlesbrough",
+      "oldham-athletic"
+    ],
+    "summary": "Saturday 3 April 1915: the First Division match Middlesbrough v Oldham Athletic was abandoned after 55 minutes when Oldham full-back Billy Cook refused to leave the field after being sent off. The result stood (Middlesbrough were leading 4-1) and Cook was suspended for 12 months.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_in_English_football"
+    ],
+    "notes": "Reference only (D17). Dates and wording as printed on the Wikipedia 1914-15 in English football page (one source). The match is the Middlesbrough v Oldham row of docs/data/results_1914-15_first.csv; the CSV row carries no date because no dated club page for it was read."
+  },
+  {
+    "id": "history-liverpool-united-betting-1915",
+    "kind": "other",
+    "date": "1915",
+    "clubs": [
+      "liverpool",
+      "newton-heath"
+    ],
+    "summary": "Year only: \"Suspicious patterns of betting on the game between Liverpool and Manchester United led to allegations of match fixing\" (the 1915 British football betting scandal); \"eventually seven players (three from United, four from Liverpool) were banned from football\". Manchester United is `newton-heath`.",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_in_English_football"
+    ],
+    "notes": "Reference only (D17). The page read prints no match date and no ban date; the two fixtures of the season (League 1914-15) are not tied to the allegation here."
+  },
+  {
+    "id": "history-war-charity-shield-1914",
+    "kind": "other",
+    "date": "1914",
+    "clubs": [],
+    "summary": "Year only: the 1914 Charity Shield was not contested because of the suspension of football during the First World War (Wikipedia 1914-15 in English football); the 1914-15 League and FA Cup seasons were nevertheless completed.",
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1914%E2%80%9315_in_English_football"
+    ],
+    "notes": "Reference only (D17). The page says \"suspension of football\" for the Charity Shield but prints no day; the Football League and FA decision to stop after 1914-15 is not dated on any page read."
+  }
+]

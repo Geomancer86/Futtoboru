@@ -1,0 +1,8 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1928,1,sport-club-corinthians-paulista,12,10,1,1,41,12,21,champions,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,2,santos-futebol-clube,12,9,1,2,42,12,19,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,3,palestra-italia-sao-paulo,12,8,2,2,45,16,18,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,4,guarani-campinas,12,5,1,6,28,24,11,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,5,portuguesa-sao-paulo,12,3,1,8,12,35,7,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,6,club-athletico-ypiranga-sao-paulo,12,2,1,9,15,47,5,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm
+1928,7,esporte-clube-sirio,12,1,1,10,7,44,3,,SRC:http://www.rsssfbrasil.com/tablessz/sp1928.htm

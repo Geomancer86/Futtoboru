@@ -1,0 +1,57 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1939-08-20,deportivo-municipal-lima,atletico-chalaco,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1939-08-20,sporting-tabaco-lima,atletico-cordoba-lima,4,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1939-08-20,universitario-de-deportes,sucre-fbc-lima,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+1939-08-20,sport-boys,ciclista-lima,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 1
+,deportivo-municipal-lima,universitario-de-deportes,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2; no date printed; matchday dates printed only as 27 and 30 Aug 1939, no date per match"
+,sport-boys,atletico-cordoba-lima,4,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2; no date printed; matchday dates printed only as 27 and 30 Aug 1939, no date per match"
+,sporting-tabaco-lima,atletico-chalaco,1,3,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2; no date printed; matchday dates printed only as 27 and 30 Aug 1939, no date per match"
+,ciclista-lima,sucre-fbc-lima,0,1,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 2; no date printed; matchday dates printed only as 27 and 30 Aug 1939, no date per match"
+1939-09-03,universitario-de-deportes,ciclista-lima,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1939-09-03,deportivo-municipal-lima,sporting-tabaco-lima,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1939-09-03,atletico-chalaco,atletico-cordoba-lima,1,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1939-09-03,sport-boys,sucre-fbc-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 3
+1939-09-10,sporting-tabaco-lima,sucre-fbc-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1939-09-10,atletico-chalaco,ciclista-lima,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1939-09-10,universitario-de-deportes,sport-boys,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1939-09-10,atletico-cordoba-lima,deportivo-municipal-lima,3,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 4
+1939-09-17,ciclista-lima,deportivo-municipal-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1939-09-17,atletico-chalaco,universitario-de-deportes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1939-09-17,sporting-tabaco-lima,sport-boys,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1939-09-17,sucre-fbc-lima,atletico-cordoba-lima,3,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 5
+1939-09-24,ciclista-lima,atletico-cordoba-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6
+1939-09-24,deportivo-municipal-lima,sucre-fbc-lima,3,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6
+1939-09-24,atletico-chalaco,sport-boys,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6
+1939-09-24,universitario-de-deportes,sporting-tabaco-lima,2,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 6
+1939-10-01,universitario-de-deportes,atletico-cordoba-lima,4,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1939-10-01,sucre-fbc-lima,atletico-chalaco,3,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1939-10-01,sporting-tabaco-lima,ciclista-lima,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1939-10-01,sport-boys,deportivo-municipal-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 7
+1939-10-08,sport-boys,ciclista-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1939-10-08,universitario-de-deportes,sucre-fbc-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1939-10-08,atletico-cordoba-lima,sporting-tabaco-lima,1,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+1939-10-08,deportivo-municipal-lima,atletico-chalaco,1,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 8
+,atletico-cordoba-lima,sport-boys,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9; no date printed; matchday dates printed only as 12 and 15 Oct 1939, no date per match"
+,deportivo-municipal-lima,universitario-de-deportes,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9; no date printed; matchday dates printed only as 12 and 15 Oct 1939, no date per match"
+,sporting-tabaco-lima,atletico-chalaco,2,0,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9; no date printed; matchday dates printed only as 12 and 15 Oct 1939, no date per match"
+,ciclista-lima,sucre-fbc-lima,1,2,,"SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 9; no date printed; matchday dates printed only as 12 and 15 Oct 1939, no date per match"
+1939-10-29,universitario-de-deportes,ciclista-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 10
+1939-10-29,deportivo-municipal-lima,sporting-tabaco-lima,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 10
+1939-10-29,atletico-chalaco,atletico-cordoba-lima,6,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 10
+1939-10-29,sport-boys,sucre-fbc-lima,2,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 10
+1939-11-05,deportivo-municipal-lima,atletico-cordoba-lima,5,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 11
+1939-11-05,universitario-de-deportes,sport-boys,2,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 11
+1939-11-05,ciclista-lima,atletico-chalaco,6,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 11
+1939-11-05,sporting-tabaco-lima,sucre-fbc-lima,2,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 11
+1939-11-12,atletico-chalaco,universitario-de-deportes,0,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 12
+1939-11-12,ciclista-lima,deportivo-municipal-lima,0,5,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 12
+1939-11-12,sucre-fbc-lima,atletico-cordoba-lima,0,0,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 12
+1939-11-12,sporting-tabaco-lima,sport-boys,0,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 12
+1939-11-19,universitario-de-deportes,sporting-tabaco-lima,5,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 13
+1939-11-19,atletico-chalaco,sport-boys,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 13
+1939-11-19,deportivo-municipal-lima,sucre-fbc-lima,1,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 13
+1939-11-19,atletico-cordoba-lima,ciclista-lima,1,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 13
+1939-11-27,sport-boys,deportivo-municipal-lima,2,3,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 14
+1939-11-27,sucre-fbc-lima,atletico-chalaco,3,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 14
+1939-11-27,universitario-de-deportes,atletico-cordoba-lima,7,1,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 14
+1939-11-27,sporting-tabaco-lima,ciclista-lima,6,2,,SRC:https://es.wikipedia.org/wiki/Campeonato_Peruano_de_F%C3%BAtbol_de_1939;SRC:https://www.rsssf.org/tablesp/peruhist.html;round 14

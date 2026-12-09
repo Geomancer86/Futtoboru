@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1920,1,river-plate-buenos-aires,34,25,6,3,70,22,56,champions,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,2,racing-club-avellaneda,34,25,4,5,77,23,54,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,3,san-lorenzo-de-almagro,34,17,12,5,58,30,46,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,4,club-atletico-atlanta,34,17,7,10,49,29,41,joint 4th with Gimnasia y Esgrima LP as printed,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,5,gimnasia-y-esgrima-la-plata,34,17,7,10,46,32,41,joint 4th as printed,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,6,velez-sarsfield,34,17,5,12,60,32,39,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,7,platense,34,16,5,13,51,39,37,printed Platense (VL),SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,8,club-atletico-independiente,34,12,11,11,58,47,35,printed Independiente (A),SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,9,club-atletico-san-isidro,34,12,9,13,52,53,33,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,10,quilmes-cricket-club,34,13,6,15,35,48,32,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,11,estudiantil-porteno,34,9,12,13,38,42,30,joint 11th with Ferro Carril Oeste as printed,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,12,ferro-carril-oeste,34,12,6,16,34,61,30,joint 11th as printed; printed Ferro Carril Oeste (BA),SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,13,club-atletico-defensores-de-belgrano,34,9,9,16,28,40,27,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,14,barracas-central,34,9,8,17,28,49,26,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,15,club-atletico-tigre,34,9,4,21,38,77,22,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,16,sportivo-buenos-aires,34,6,6,22,33,64,18,,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,17,hispano-argentino,17,6,5,6,22,21,17,printed Sportivo Almagro; joined in round 22,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,18,club-atletico-lanus,17,6,3,8,14,23,15,joined in round 22,SRC:https://www.rsssf.org/tablesa/arg20.html
+1920,19,estudiantes-c-buenos-aires,34,4,5,25,31,90,13,printed Estudiantes (C),SRC:https://www.rsssf.org/tablesa/arg20.html

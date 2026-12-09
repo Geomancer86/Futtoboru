@@ -1,0 +1,178 @@
+[
+  {
+    "period": "1920s (year not stated)",
+    "club": "Boca Juniors",
+    "what": "per-Sunday payment to players",
+    "amount": 100,
+    "currency": "pesos",
+    "printed": "Boca paga 100 pesos por domingo a sus jugadores; Racing, 80; River, 75 y San Lorenzo, 70",
+    "source": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "confidence": "unverified",
+    "notes": "Press interview quoted in es Wikipedia; currency printed as 'pesos' (m$n by context, not stated); year not stated."
+  },
+  {
+    "period": "1920s (year not stated)",
+    "club": "Racing Club",
+    "what": "per-Sunday payment to players",
+    "amount": 80,
+    "currency": "pesos",
+    "printed": "Racing, 80",
+    "source": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "confidence": "unverified",
+    "notes": "Press interview quoted in es Wikipedia; currency printed as 'pesos' (m$n by context, not stated); year not stated."
+  },
+  {
+    "period": "1920s (year not stated)",
+    "club": "River Plate",
+    "what": "per-Sunday payment to players",
+    "amount": 75,
+    "currency": "pesos",
+    "printed": "River, 75",
+    "source": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "confidence": "unverified",
+    "notes": "Press interview quoted in es Wikipedia; currency printed as 'pesos' (m$n by context, not stated); year not stated."
+  },
+  {
+    "period": "1920s (year not stated)",
+    "club": "San Lorenzo",
+    "what": "per-Sunday payment to players",
+    "amount": 70,
+    "currency": "pesos",
+    "printed": "San Lorenzo, 70",
+    "source": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "sources": [
+      "https://es.wikipedia.org/wiki/Amateurismo_marr%C3%B3n"
+    ],
+    "confidence": "unverified",
+    "notes": "Press interview quoted in es Wikipedia; currency printed as 'pesos' (m$n by context, not stated); year not stated."
+  },
+  {
+    "period": "mid-1920s onward",
+    "club": "Argentine clubs generally",
+    "what": "prize after the match, travel and meal money on match days, kit",
+    "amount": null,
+    "currency": null,
+    "printed": "un premio al final del partido o solventar los viaticos y la comida (Frydenberg, Historia social del futbol pp.189-191, via Servera 2017)",
+    "source": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "sources": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "confidence": "unverified",
+    "notes": "Secondary (undergraduate thesis, UTDT); no amounts."
+  },
+  {
+    "period": "mid-1920s onward",
+    "club": "Argentine clubs generally",
+    "what": "nominal job: player enrolled at a public or private body, never attended",
+    "amount": null,
+    "currency": null,
+    "printed": "anotar a un jugador en una institucion publica o privada ... aunque luego el jugador nunca asistiera al supuesto trabajo",
+    "source": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "sources": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "confidence": "unverified",
+    "notes": "Frydenberg via Servera 2017."
+  },
+  {
+    "period": "c.1925-1929",
+    "club": "clubs seeking interior players",
+    "what": "material incentive to attract players from the interior",
+    "amount": null,
+    "currency": null,
+    "printed": "Los clubes buscaban atraer jugadores del interior por medio de algun incentivo material",
+    "source": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "sources": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "confidence": "unverified",
+    "notes": "Servera 2017 citing Frydenberg p.193; practice did not reach all players, esp. small clubs."
+  },
+  {
+    "period": "by 1929",
+    "club": "directors of amateur-association clubs",
+    "what": "directors first gave money to players",
+    "amount": null,
+    "currency": null,
+    "printed": "Los primeros en dar dinero a los jugadores fueron los dirigentes (El Grafico No 499, 26 Jan 1929 p.6)",
+    "source": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "sources": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "confidence": "unverified",
+    "notes": "Term 'marronismo' = pay outside the club accounts (Servera)."
+  },
+  {
+    "period": "retrospective, 21 Feb 1931",
+    "club": "Racing Club",
+    "what": "gift of a suitcase to a player; early signs were travel pay and clothing paid by club",
+    "amount": null,
+    "currency": null,
+    "printed": "un jugador de Racing a quien le habrian regalado una valija (El Grafico, Chantecler, 21 Feb 1931)",
+    "source": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "sources": [
+      "https://repositorio.utdt.edu/bitstreams/d0fec817-0374-4520-a499-fc5522af5632/download"
+    ],
+    "confidence": "unverified",
+    "notes": "Anecdote, 'habrian' = alleged."
+  },
+  {
+    "period": "1910s-1920s",
+    "club": "Argentine clubs generally",
+    "what": "membership dues waived, clothes, job offers, then cash",
+    "amount": null,
+    "currency": null,
+    "printed": "Del empleo se paso a la oferta de dinero",
+    "source": [
+      "https://www.laizquierdadiario.com/Amateurismo-marron-la-incentivacion-antes-del-profesionalismo"
+    ],
+    "sources": [
+      "https://www.laizquierdadiario.com/Amateurismo-marron-la-incentivacion-antes-del-profesionalismo"
+    ],
+    "confidence": "unverified",
+    "notes": "Names no club, year or amount; money from 'mediados de los anos 20'."
+  },
+  {
+    "period": "pre-1920 to c.1930",
+    "club": "Argentine clubs generally",
+    "what": "viaticos; players listed as club employees or administrative staff at firms run by club officials",
+    "amount": null,
+    "currency": null,
+    "printed": "amateurismo marron began before 1920",
+    "source": [
+      "https://alejandrofabbri.com.ar/el-sinuoso-camino-del-futbol-argentino-al-profesionalismo/"
+    ],
+    "sources": [
+      "https://alejandrofabbri.com.ar/el-sinuoso-camino-del-futbol-argentino-al-profesionalismo/"
+    ],
+    "confidence": "unverified",
+    "notes": "No amounts."
+  }
+]

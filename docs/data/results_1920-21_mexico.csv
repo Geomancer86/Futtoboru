@@ -1,0 +1,21 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source
+1920-11-07,deportivo-internacional-mexico-city,club-mexico-city-1910,1,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-11-14,asturias-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;tie, score not printed"
+1920-11-21,deportivo-internacional-mexico-city,morelos-mexico-city,1,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-11-28,asturias-mexico-city,morelos-mexico-city,0,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-12-05,germania-fv-mexico-city,deportivo-internacional-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;tie, score not printed"
+1920-12-12,morelos-mexico-city,club-mexico-city-1910,2,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-12-19,asturias-mexico-city,club-mexico-city-1910,2,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1920-12-26,asturias-mexico-city,deportivo-internacional-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Asturias won"", score not printed"
+1921-01-02,germania-fv-mexico-city,club-mexico-city-1910,1,2,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-01-09,morelos-mexico-city,asturias-mexico-city,1,3,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-01-23,germania-fv-mexico-city,morelos-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Germania won"", score not printed"
+1921-01-30,club-mexico-city-1910,asturias-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Asturias won"", score not printed"
+1921-02-06,germania-fv-mexico-city,asturias-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Asturias won"", score not printed"
+1921-02-13,deportivo-internacional-mexico-city,asturias-mexico-city,2,0,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-02-20,morelos-mexico-city,deportivo-internacional-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Deportivo won"", score not printed"
+1921-02-27,club-mexico-city-1910,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;tie, score not printed"
+1921-03-06,morelos-mexico-city,germania-fv-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;""Morelos won"", score not printed"
+1921-03-13,club-mexico-city-1910,deportivo-internacional-mexico-city,0,1,,SRC:https://www.rsssf.org/tablesm/mex21.html
+1921-03-20,club-mexico-city-1910,morelos-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;result unknown (printed ""unknown"")"
+1921-03-27,germania-fv-mexico-city,deportivo-internacional-mexico-city,,,,"SRC:https://www.rsssf.org/tablesm/mex21.html;result unknown (printed ""unknown"")"

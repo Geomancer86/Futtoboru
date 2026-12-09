@@ -174,7 +174,7 @@ public final class NeutralVenues {
                 || tie.getRound() == null || cup == null || tie.getMatchDateTime() == null) {
             return false;
         }
-        Rules rules = rulesFor(cup.getDataId(), SeasonCalendar.startYearOf(tie.getMatchDateTime().toLocalDate()));
+        Rules rules = rulesFor(cup.getDataId(), SeasonCalendar.defaultStartYearOf(tie.getMatchDateTime().toLocalDate()));
         String roundName = roundName(tie.getRound(), lastRound);
         List<String> candidates = rules == null ? Collections.emptyList() : rules.groundsFor(roundName);
         if (candidates.isEmpty()) {
@@ -246,7 +246,7 @@ public final class NeutralVenues {
                 }
             }
         }
-        int year = match.getMatchDateTime() != null ? SeasonCalendar.startYearOf(match.getMatchDateTime().toLocalDate())
+        int year = match.getMatchDateTime() != null ? SeasonCalendar.defaultStartYearOf(match.getMatchDateTime().toLocalDate())
                 : Integer.MAX_VALUE;
         Rules rules = rulesFor(competition, year);
         return rules != null ? rules.gate : Gate.HOME;

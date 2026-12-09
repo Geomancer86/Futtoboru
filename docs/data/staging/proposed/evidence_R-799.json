@@ -1,0 +1,293 @@
+[
+  {
+    "person": "sam-hardy-1865",
+    "season": "1919-20",
+    "club": "aston-villa",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1920,
+        "competition": "FA Cup",
+        "club": "aston-villa"
+      }
+    ],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Sam Hardy' = staged 'Samuel Hardy' (Sam=Samuel, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1920_FA_Cup_final (line-up)"
+    ]
+  },
+  {
+    "person": "james-garner-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Jimmy Garner' = staged 'James Garner' (Jimmy=James, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "james-jackson-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 12,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Jimmy Jackson' = staged 'James Jackson' (Jimmy=James, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "albert-shears-liverpool-1865",
+    "season": "1925-26",
+    "club": "liverpool",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Bert Shears' = staged 'Albert Shears' (Bert=Albert, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Liverpool_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "edward-a-linley-1894",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 16,
+    "leagueGoals": 2,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Ted Linley' = staged 'Edward A. Linley' (Ted=Edward, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+    ]
+  },
+  {
+    "person": "ernest-islip-1892",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 15,
+    "leagueGoals": 7,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Ernie Islip' = staged 'Ernest Islip' (Ernie=Ernest, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+    ]
+  },
+  {
+    "person": "henry-edward-hibbs-1906",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 1,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Harry Hibbs' = staged 'Henry Edward Hibbs' (Harry=Henry, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+    ]
+  },
+  {
+    "person": "frederick-charles-castle-1898",
+    "season": "1925-26",
+    "club": "small-heath",
+    "leagueApps": 2,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Frederick Castle' = staged 'Frederick Charles Castle' (identical form, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Birmingham_F.C._season (appearances and goals table)"
+    ]
+  },
+  {
+    "person": "robert-connelly-burslem-port-vale-1865",
+    "season": "1925-26",
+    "club": "burslem-port-vale",
+    "leagueApps": 37,
+    "leagueGoals": 2,
+    "cupApps": 1,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Bob Connelly' = staged 'Robert Connelly' (Bob=Robert, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Port_Vale_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "john-eyres-1899",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 3,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Jack Eyres' = staged 'John Eyres' (Jack=John, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "robert-gerald-mcgrory-1891",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 36,
+    "leagueGoals": 0,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Bob McGrory' = staged 'Robert Gerald McGrory' (Bob=Robert, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "thomas-dawson-1901",
+    "season": "1925-26",
+    "club": "stoke",
+    "leagueApps": 8,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Tommy Dawson' = staged 'Thomas Dawson' (Tommy=Thomas, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Stoke_City_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "tom-parker-1897",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 29,
+    "leagueGoals": 1,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Tom Parker' = staged 'Tom Parker' (identical form, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "fred-titmuss-1898",
+    "season": "1925-26",
+    "club": "southampton",
+    "leagueApps": 11,
+    "leagueGoals": 0,
+    "cupApps": 0,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Fred Titmuss' = staged 'Fred Titmuss' (identical form, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Southampton_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "percival-whitton-1892",
+    "season": "1925-26",
+    "club": "brentford",
+    "leagueApps": 25,
+    "leagueGoals": 5,
+    "cupApps": 2,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Percival Whitton' = staged 'Percival Whitton' (identical form, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Brentford_F.C._season (squad table prints Percival Whitton; appearances table prints Percy Whitton)"
+    ]
+  },
+  {
+    "person": "henry-johnson-1897",
+    "season": "1925-26",
+    "club": "queens-park-rangers",
+    "leagueApps": 9,
+    "leagueGoals": 2,
+    "cupApps": null,
+    "caps": null,
+    "honours": [],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Harry Johnson' = staged 'Henry Johnson' (Harry=Henry, one candidate at club/season); Third Division South apps",
+    "source": [
+      "https://en.wikipedia.org/wiki/1925%E2%80%9326_Queens_Park_Rangers_F.C._season (squad statistics table)"
+    ]
+  },
+  {
+    "person": "william-jennings-1865",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Billy Jennings' = staged 'William Jennings' (Billy=William, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  },
+  {
+    "person": "ted-vizard-1889",
+    "season": "1925-26",
+    "club": "bolton-wanderers",
+    "leagueApps": null,
+    "leagueGoals": null,
+    "cupApps": null,
+    "caps": null,
+    "honours": [
+      {
+        "kind": "cup-winner",
+        "year": 1926,
+        "competition": "FA Cup",
+        "club": "bolton-wanderers"
+      }
+    ],
+    "captain": false,
+    "notes": "rule-based short-name match (D61 PM): printed 'Ted Vizard' = staged 'Edward Thomas Vizard' (Ted=Edward, one candidate at club/season)",
+    "source": [
+      "https://en.wikipedia.org/wiki/1926_FA_Cup_final (match line-ups)"
+    ]
+  }
+]

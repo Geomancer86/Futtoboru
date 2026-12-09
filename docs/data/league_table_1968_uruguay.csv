@@ -1,0 +1,11 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1968,1,curcc,18,15,3,0,29,5,33,"champions, unbeaten (Copa Libertadores 1969)",SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,2,nacional-uruguay,18,11,5,2,29,7,27,Copa Libertadores 1969,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,3,cerro-montevideo,18,9,3,6,25,14,21,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,4,defensor-montevideo,18,5,8,5,15,15,18,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,5,rampla-juniors-montevideo,18,6,5,7,16,20,17,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,6,sud-america-montevideo,18,6,4,8,19,24,16,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,7,river-plate-fc-montevideo,18,4,7,7,18,25,15,promoted for 1968 (champion of the 1967 Segunda Division),SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,8,liverpool-montevideo,18,5,4,9,15,22,14,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,9,racing-club-montevideo,18,3,4,11,11,24,10,,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968
+1968,10,danubio-montevideo,18,2,5,11,8,29,9,reached the Torneo de Copa final and was allowed to stay in Primera Division,SRC:https://es.wikipedia.org/wiki/Campeonato_Uruguayo_de_Primera_Divisi%C3%B3n_1968

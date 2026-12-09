@@ -1,0 +1,28 @@
+[
+  {
+    "id": "country-retreat",
+    "example": "Aston Villa at Holt Fleet, 1887",
+    "days": 6,
+    "activities": ["walking", "sprints", "ball-practice"],
+    "intensity": "hard",
+    "costPence": 2880,
+    "condition": 18,
+    "injury": 0.01,
+    "confidence": "estimate",
+    "sources": ["https://spartacus-educational.com/Fcoaching.htm"],
+    "notes": "G-09: a week at a country inn before a cup tie: sprints and runs, 8-10 mile walks, about 1.5 hours of football, rub-down, bed by 10 (Villa's 1887 cup week at Holt Fleet, Hunter 1890; RECRUITMENT_1888-1900.md 6.6). The cost (12 pounds for board, lodging and the journey), the condition boost (spread over the days) and the injury chance per man are estimates."
+  },
+  {
+    "id": "seaside",
+    "example": "Liverpool at St Anne's, 1899",
+    "days": 6,
+    "activities": ["walking", "sprints", "rest"],
+    "intensity": "normal",
+    "costPence": 3600,
+    "condition": 22,
+    "injury": 0.008,
+    "confidence": "estimate",
+    "sources": ["https://lfchistory.net/articles/2845"],
+    "notes": "G-09: a week at the seaside: walks, baths and sprinting, no ball all week (Liverpool at St Anne's before the 1899 semi-final, Evening Express 16 Mar 1899; 6.6). The 1899 example is later than 1888; such weeks are offered from the start as a gameplay choice. Cost (15 pounds), boost and injury chance are estimates."
+  }
+]
