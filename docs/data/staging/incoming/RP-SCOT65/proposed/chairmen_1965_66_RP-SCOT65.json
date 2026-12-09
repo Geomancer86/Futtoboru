@@ -1,0 +1,19 @@
+{
+  "_comment": "RP-SCOT65: chairmen. 1 row; the other 18 club articles name no chairman for 1965-66.",
+  "rows": [
+    {
+      "club": "third-lanark",
+      "season": "1965-66",
+      "role": "chairman",
+      "person": null,
+      "name": "Bill Hiddleston",
+      "from": "",
+      "to": "",
+      "source": [
+        "https://en.wikipedia.org/wiki/Third_Lanark_A.C."
+      ],
+      "confidence": "single-source",
+      "note": "Article sentences, both reads: 'every appointment in the club's management was made personally by club chairman Bill Hiddleston'; 'he built a new grandstand for the club in 1963'; 'Hiddleston had died of a heart attack in Blackpool on 16 November 1967'; chairman at the 1967 liquidation. The page never says when he became chairman and prints no term covering 1965-66, so from/to are blank. Same man is listed manager 1965-66."
+    }
+  ]
+}
