@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import java.io.InputStream;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.HashMap;
@@ -12,12 +13,16 @@ import java.util.Map;
 
 import org.junit.jupiter.api.Test;
 
+import com.badlogic.gdx.utils.JsonReader;
+import com.badlogic.gdx.utils.JsonValue;
+
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.CupSection;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.cup.CupGroups;
+import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 
 /** ER66-06b: the split year's pure rules (who splits, the Nacional's sixteen, the merged table, a drawn tie). */
@@ -47,11 +52,48 @@ class ArgentineSplitYearTests {
         assertFalse(ArgentineSplitYear.splits(b, 1967));
     }
 
+    static final String METRO = "argentine-metropolitano";
+    static final String NACIONAL = "argentine-nacional";
+
+    /** ARG67-01b: the shipped Nacional entry rows (season-1965/qualification.json), by year */
+    static Map<Integer, Qualification.Rule> shippedNacionalRows() {
+        Map<Integer, Qualification.Rule> out = new HashMap<>();
+        try (InputStream in = ArgentineSplitYearTests.class.getResourceAsStream("/gamedata/season-1965/qualification.json")) {
+            for (JsonValue v = new JsonReader().parse(in).child; v != null; v = v.next) {
+                Qualification.Rule r = Qualification.parse(v);
+                if (NACIONAL.equals(r.to())) {
+                    for (int y = r.from(); y <= r.until(); y++) {
+                        out.put(y, r);
+                    }
+                }
+            }
+        } catch (java.io.IOException e) {
+            throw new IllegalStateException(e);
+        }
+        return out;
+    }
+
+    private static Qualification.Rule rule(String edges, int count) {
+        return Qualification.parse(new JsonReader().parse("{\"to\": \"" + NACIONAL + "\", \"from\": \"1967\", \"count\": "
+                + count + ", \"closed\": true, \"edges\": [" + edges + "], \"fallback\": \"NONE\"}"));
+    }
+
+    private static final String SIX_A_ZONE = "{\"source\": \"LEAGUE_PLACE\", \"competition\": \"" + METRO
+            + "\", \"perSection\": true, \"places\": [1,2,3,4,5,6], \"fallback\": \"NONE\"}";
+    private static final String FILL = "{\"source\": \"LEAGUE_PLACE\", \"competition\": \"" + METRO
+            + "\", \"places\": [1], \"fill\": true}";
+
+    /** test club ids: "i1".."i9" are 901..909 in the world, anything else is missing */
+    private static Long testClub(String dataId) {
+        return dataId.matches("i\\d") ? 900L + Integer.parseInt(dataId.substring(1)) : null;
+    }
+
     @Test
     void theNacionalTakesSixOfEachZoneThenTheNextBestToSixteen() {
         CompetitionEdition metro = new CompetitionEdition();
         metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 10)));
-        List<Long> clubs = ArgentineSplitYear.nacionalClubs(metro);
+        List<Long> clubs = ArgentineSplitYear.nacionalClubs(metro, METRO, rule(SIX_A_ZONE + "," + FILL, 16), 1967, 16,
+                ArgentineSplitYearTests::testClub);
         assertEquals(16, clubs.size());
         for (long i = 0; i < 6; i++) {
             assertTrue(clubs.contains(100 + i) && clubs.contains(200 + i), "the first six of each zone");
@@ -163,28 +205,147 @@ class ArgentineSplitYearTests {
     void theNacionalTakesTheInteriorClubsAfterTwelveOfTheMetropolitano() {
         CompetitionEdition metro = new CompetitionEdition();
         metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));
-        List<Long> interior = List.of(901L, 902L, 903L, 904L);
-        List<Long> clubs = ArgentineSplitYear.nacionalClubs(metro, 12, interior, 16);
+        String four = "{\"source\": \"INVITATION\", \"clubs\": [\"i1\", \"i2\", \"i3\", \"i4\"]}";
+        List<Long> clubs = ArgentineSplitYear.nacionalClubs(metro, METRO, rule(SIX_A_ZONE + "," + four + "," + FILL, 16),
+                1967, 16, ArgentineSplitYearTests::testClub);
         assertEquals(16, clubs.size());
-        assertTrue(clubs.containsAll(interior), "the four interior clubs");
+        assertTrue(clubs.containsAll(List.of(901L, 902L, 903L, 904L)), "the four interior clubs");
         assertEquals(12, clubs.stream().filter(c -> c < 900).count());
         // a printed interior club missing from the world: the Metropolitano's next best takes its place
-        List<Long> three = ArgentineSplitYear.nacionalClubs(metro, 12, List.of(901L, 902L, 903L), 16);
+        String missing = "{\"source\": \"INVITATION\", \"clubs\": [\"i1\", \"i2\", \"i3\", \"gone\"]}";
+        List<Long> three = ArgentineSplitYear.nacionalClubs(metro, METRO,
+                rule(SIX_A_ZONE + "," + missing + "," + FILL, 16), 1967, 16, ArgentineSplitYearTests::testClub);
         assertEquals(16, three.size());
         assertEquals(13, three.stream().filter(c -> c < 900).count());
-        // 1969: 13 of the Metropolitano and 5 of the interior (es Wikipedia)
-        assertEquals(18, ArgentineSplitYear.nacionalClubs(metro, ArgentineSplitYear.METRO_PLACES.get(1969),
-                List.of(901L, 902L, 903L, 904L, 905L), 18).size());
     }
 
-    @Test
-    void theInteriorListsFollowTheYearsPages() {
-        assertEquals(List.of("club-atletico-central-cordoba-santiago-del-estero", "chaco-for-ever",
-                "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-mendoza"), ArgentineSplitYear.INTERIOR.get(1967));
-        assertEquals(5, ArgentineSplitYear.INTERIOR.get(1969).size());
-        for (int y = 1967; y <= 1972; y++) {
-            assertTrue(ArgentineSplitYear.INTERIOR.containsKey(y), "interior clubs of " + y);
+    /**
+     * The Nacional's clubs as ArgentineSplitYear computed them before ARG67-01b (the oracle): six of each zone, the
+     * merged table's next best to {@code metroPlaces}, the interior clubs in the world, the next best to {@code size}.
+     */
+    private static List<Long> oldNacionalClubs(CompetitionEdition metro, int metroPlaces, List<Long> interior, int size) {
+        List<Long> out = new ArrayList<>();
+        for (CupSection s : metro.getSections()) {
+            for (int i = 0; i < 6 && i < s.getRows().size(); i++) {
+                out.add(s.getRows().get(i).getClubId());
+            }
         }
+        List<LeagueStandingRow> merged = ArgentineSplitYear.merged(metro.getSections());
+        for (LeagueStandingRow r : merged) {
+            if (out.size() < metroPlaces && !out.contains(r.getClubId())) {
+                out.add(r.getClubId());
+            }
+        }
+        for (Long id : interior) {
+            if (out.size() < size && !out.contains(id)) {
+                out.add(id);
+            }
+        }
+        for (LeagueStandingRow r : merged) {
+            if (out.size() < size && !out.contains(r.getClubId())) {
+                out.add(r.getClubId());
+            }
+        }
+        return out;
+    }
+
+    /** the old ArgentineSplitYear.INTERIOR lists (the Java the data replaces) */
+    private static final Map<Integer, List<String>> OLD_INTERIOR = Map.of(
+            1967, List.of("club-atletico-central-cordoba-santiago-del-estero", "chaco-for-ever",
+                    "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-mendoza"),
+            1968, List.of("club-atletico-belgrano", "club-huracan-ingeniero-white",
+                    "club-sportivo-independiente-rivadavia", "club-atletico-san-martin-tucuman"),
+            1969, List.of("club-sportivo-desamparados", "san-lorenzo-mar-del-plata-1965",
+                    "club-atletico-san-martin-tucuman", "club-atletico-san-martin-mendoza", "talleres-cordoba"),
+            // ARG67-NAC-DATA: 1970-72 are the verified entrants (plazas fijas, then the Torneo Regional's), RP-ARG65REG2
+            1970, List.of("gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata", "club-atletico-san-martin-tucuman",
+                    "talleres-cordoba", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"),
+            1971, List.of("club-atletico-belgrano", "gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata",
+                    "club-atletico-san-martin-tucuman", "guarani-antonio-franco-posadas", "don-orione-barranqueras",
+                    "club-atletico-san-martin-mendoza", "club-atletico-central-cordoba-santiago-del-estero",
+                    "juventud-antoniana-salta", "huracan-comodoro-rivadavia", "club-huracan-ingeniero-white"),
+            1972, List.of("club-atletico-belgrano", "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-tucuman",
+                    "club-atletico-san-martin-mendoza", "club-sportivo-desamparados", "bartolome-mitre-posadas",
+                    "independiente-trelew", "gimnasia-y-esgrima-de-mendoza"));
+
+    /** ARG67-01b: each shipped row gives the same clubs in the same order as the old Java (seeded runs keep their order) */
+    @Test
+    void theDataRowsGiveTheOldJavaNacionalInTheSameOrder() {
+        Map<Integer, Qualification.Rule> rows = shippedNacionalRows();
+        CompetitionEdition metro = new CompetitionEdition();
+        // zone 2 stronger at the top so the merged order differs from the zone order (the 1969 13th place)
+        List<LeagueStandingRow> a = new ArrayList<>();
+        List<LeagueStandingRow> b = new ArrayList<>();
+        List<Long> aIds = new ArrayList<>();
+        List<Long> bIds = new ArrayList<>();
+        for (int i = 0; i < 11; i++) {
+            aIds.add(100L + i);
+            bIds.add(200L + i);
+            a.add(LeagueStandingRow.of(i + 1, 100L + i, 22, 0, 0, 0, 20 - i, 20, 30 - 3 * i));
+            b.add(LeagueStandingRow.of(i + 1, 200L + i, 22, 0, 0, 0, 25 - i, 20, 40 - i));
+        }
+        CupSection za = new CupSection(1, aIds, 2, 2);
+        za.setRows(a);
+        CupSection zb = new CupSection(2, bIds, 2, 2);
+        zb.setRows(b);
+        metro.setSections(List.of(za, zb));
+        for (int year = 1967; year <= 1972; year++) {
+            List<String> old = OLD_INTERIOR.get(year);
+            Qualification.Rule row = rows.get(year);
+            assertTrue(row != null, "a row for " + year);
+            assertEquals(old, row.edges(Qualification.INVITATION).get(0).clubs(), year + " interior clubs");
+            // ARG67-NAC-DATA: 1969 13, 1970 12 + the Petit's two, 1971 17, 1972 18 (placeholder stand-ins until ARG67-14)
+            int metroPlaces = Map.of(1969, 13, 1970, 14, 1971, 17, 1972, 18).getOrDefault(year, 12);
+            // every interior club in the world, then one missing (its place to the Metropolitano's next best)
+            for (int missing = -1; missing < old.size(); missing += old.size()) {
+                Map<String, Long> world = new HashMap<>();
+                List<Long> interior = new ArrayList<>();
+                for (int i = 0; i < old.size(); i++) {
+                    if (i != missing) {
+                        world.put(old.get(i), 900L + i);
+                        interior.add(900L + i);
+                    }
+                }
+                List<Long> want = oldNacionalClubs(metro, metroPlaces, interior, metroPlaces + old.size());
+                assertEquals(want, ArgentineSplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get),
+                        year + " (missing " + missing + ")");
+            }
+        }
+        assertEquals(18, ArgentineSplitYear.nacionalClubs(metro, METRO, rows.get(1969), 1969, 16, d -> 1L + d.length())
+                .size(), "1969: 13 of the Metropolitano and 5 of the interior");
+    }
+
+    /** ARG67-NAC-DATA: an odd Nacional (23 clubs in 1971-style, 7 small) is a full single round robin with byes */
+    @Test
+    void anOddNacionalIsAFullSingleRoundRobinWithByes() {
+        for (int n : new int[] { 7, 23, 28, 26 }) {
+            List<Long> ids = new ArrayList<>();
+            for (int i = 0; i < n; i++) {
+                ids.add(1000L + i);
+            }
+            List<List<long[]>> days = CupGroups.matchdays(new CupSection(1, ids, 1, 1));
+            java.util.Set<String> pairs = new java.util.HashSet<>();
+            for (List<long[]> day : days) {
+                java.util.Set<Long> today = new java.util.HashSet<>();
+                for (long[] f : day) {
+                    assertTrue(today.add(f[0]) && today.add(f[1]), n + " clubs: a club twice on one day");
+                    assertTrue(pairs.add(Math.min(f[0], f[1]) + "-" + Math.max(f[0], f[1])), n + " clubs: a pair twice");
+                }
+            }
+            assertEquals(n * (n - 1) / 2, pairs.size(), n + " clubs: every pair meets once");
+            assertEquals(n % 2 == 1 ? n : n - 1, days.size(), n + " clubs: rounds");
+        }
+    }
+
+    /** ARG67-01b: with no rule at all the Nacional is the merged table's top (QualificationTests: no row, first row) */
+    @Test
+    void noRuleAtAllTakesTheMergedTop() {
+        CompetitionEdition metro = new CompetitionEdition();
+        metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));
+        // no rule at all (no data): the merged table's top secondClubs
+        List<Long> top = ArgentineSplitYear.nacionalClubs(metro, METRO, null, 1973, 16, d -> null);
+        assertEquals(16, top.size());
+        assertEquals(ArgentineSplitYear.merged(metro.getSections()).get(0).getClubId(), top.get(0));
     }
 
     @Test

@@ -1,6 +1,6 @@
 {
   "note": "DC-01 ratchet: per-file hardcode counts, may only go down. Lower with -Dhardcode.write=true.",
-  "total": 35,
+  "total": 33,
   "files": {
     "com/rndmodgames/futtoboru/engine/committee/CommitteeSelection.java": 1,
     "com/rndmodgames/futtoboru/engine/country/CountryContext.java": 1,
@@ -9,7 +9,7 @@
     "com/rndmodgames/futtoboru/engine/era/PenaltyVote.java": 1,
     "com/rndmodgames/futtoboru/engine/era/SeasonLaws.java": 5,
     "com/rndmodgames/futtoboru/engine/foreign/DetailCrossing.java": 1,
-    "com/rndmodgames/futtoboru/engine/foreign/ForeignLeagues.java": 3,
+    "com/rndmodgames/futtoboru/engine/foreign/ForeignLeagues.java": 1,
     "com/rndmodgames/futtoboru/engine/grounds/Floodlights.java": 1,
     "com/rndmodgames/futtoboru/engine/grounds/LimitedCompanies.java": 1,
     "com/rndmodgames/futtoboru/engine/internationals/CallUps.java": 2,

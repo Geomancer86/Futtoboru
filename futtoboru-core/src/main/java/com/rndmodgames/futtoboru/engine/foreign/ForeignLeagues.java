@@ -770,19 +770,36 @@ public final class ForeignLeagues {
      * D30); the Metropolitano's zones and final are played as one table, the Nacional's 4 interior clubs as the
      * Metropolitano's next four (placeholder: no interior club is in the game yet).
      */
-    public record Split(int from, String first, String second, int firstMonth, int firstDay, int secondMonth,
-            int secondDay, int secondClubs) {
+    public record Split(int from, String first, String second, int secondClubs, Opening firstOpening,
+            Opening secondOpening, int firstZones, String finalGroundClub) {
+        // ARG67-01b: firstZones = the first tournament's zones (1: one table); finalGroundClub = the club data id whose
+        // ground hosts its final (null: the best non-finalist's)
+
+        /**
+         * One tournament's printed opening: its default day and the dated days of the years that print one.
+         *
+         * @param month   the default month (a year with no printed day reuses it, placeholder, D30)
+         * @param day     the default day
+         * @param printed year to {month, day}
+         */
+        public record Opening(int month, int day, Map<Integer, int[]> printed) {
+
+            /** @return the opening's {month, day} in {@code year} */
+            int[] of(int year) {
+                return printed.getOrDefault(year, new int[] { month, day });
+            }
+        }
 
         /** @return the first round day (a Sunday) of the first tournament of {@code year} */
         public LocalDate firstOpening(int year) {
-            int[] d = SPLIT_DATES.getOrDefault(first + ":" + year, new int[] { firstMonth, firstDay });
+            int[] d = firstOpening.of(year);
             return LocalDate.of(year, d[0], d[1])
                     .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
         }
 
         /** @return the first round day (a Sunday) of the second tournament of {@code year} */
         public LocalDate secondOpening(int year) {
-            int[] d = SPLIT_DATES.getOrDefault(second + ":" + year, new int[] { secondMonth, secondDay });
+            int[] d = secondOpening.of(year);
             return LocalDate.of(year, d[0], d[1])
                     .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
         }
@@ -801,29 +818,6 @@ public final class ForeignLeagues {
         }
     }
 
-    /** ER66-06: the split leagues, by league id. */
-    private static final Map<String, Split> SPLITS = Map.of(ARGENTINA,
-            new Split(1967, "argentine-metropolitano", "argentine-nacional", 3, 3, 9, 8, 16));
-
-    /**
-     * ER66-06c: each tournament's printed opening day per year ({@code <competition>:<year>} -> month, day), es
-     * Wikipedia "Campeonato Metropolitano <year> (Argentina)" and "Campeonato Nacional <year> (Argentina)" (infobox
-     * "Fecha de inicio"). A year not listed reuses the record's 1967 day (placeholder, D30).
-     */
-    static final Map<String, int[]> SPLIT_DATES = Map.ofEntries(
-            Map.entry("argentine-metropolitano:1967", new int[] { 3, 3 }),
-            Map.entry("argentine-metropolitano:1968", new int[] { 3, 1 }),
-            Map.entry("argentine-metropolitano:1969", new int[] { 2, 21 }),
-            Map.entry("argentine-metropolitano:1970", new int[] { 3, 20 }),
-            Map.entry("argentine-metropolitano:1971", new int[] { 3, 5 }),
-            Map.entry("argentine-metropolitano:1972", new int[] { 2, 25 }),
-            Map.entry("argentine-nacional:1967", new int[] { 9, 8 }),
-            Map.entry("argentine-nacional:1968", new int[] { 9, 6 }),
-            Map.entry("argentine-nacional:1969", new int[] { 9, 5 }),
-            Map.entry("argentine-nacional:1970", new int[] { 9, 4 }),
-            Map.entry("argentine-nacional:1971", new int[] { 10, 8 }),
-            Map.entry("argentine-nacional:1972", new int[] { 10, 13 }));
-
     /** One competition's season inside a league's year (a split year has two). */
     public record Edition(String competition, Season season) {
 
@@ -835,7 +829,8 @@ public final class ForeignLeagues {
 
     /** @return the league's split from {@code year} on, or null when the year plays one competition */
     public static Split split(String league, int year) {
-        Split s = SPLITS.get(league);
+        ForeignLeagueManifest.Entry e = ForeignLeagueManifest.entry(league);
+        Split s = e == null ? null : e.split();
         return s != null && year >= s.from() ? s : null;
     }
 

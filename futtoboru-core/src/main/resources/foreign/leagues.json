@@ -19,6 +19,126 @@
     "pyramid": {
       "id": "argentina-afa",
       "level": 1
+    },
+    "split": {
+      "from": 1967,
+      "first": {
+        "id": "argentine-metropolitano",
+        "zones": 2,
+        "finalGroundClub": "san-lorenzo-de-almagro",
+        "formatSources": [
+          "RSSSF arg67 (two zones of 11, interzonal round)",
+          "es.wikipedia.org Campeonato Metropolitano 1967 (Argentina): final 6 August 1967 at El Gasometro (San Lorenzo)"
+        ],
+        "opening": "03-03",
+        "openings": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "opening": "03-03",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1967 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "opening": "03-01",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1968 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "opening": "02-21",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1969 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "opening": "03-20",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1970 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "opening": "03-05",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1971 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "opening": "02-25",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
+            ]
+          }
+        ]
+      },
+      "second": {
+        "id": "argentine-nacional",
+        "opening": "09-08",
+        "openings": [
+          {
+            "from": "1967",
+            "until": "1967",
+            "opening": "09-08",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1967 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1968",
+            "until": "1968",
+            "opening": "09-06",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1968 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1969",
+            "until": "1969",
+            "opening": "09-05",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1969 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1970",
+            "until": "1970",
+            "opening": "09-04",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1970 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1971",
+            "until": "1971",
+            "opening": "10-08",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1971 (Argentina), infobox Fecha de inicio"
+            ]
+          },
+          {
+            "from": "1972",
+            "until": "1972",
+            "opening": "10-13",
+            "sources": [
+              "es.wikipedia.org Campeonato Metropolitano/Nacional 1972 (Argentina), infobox Fecha de inicio"
+            ]
+          }
+        ]
+      },
+      "secondClubs": 16,
+      "confidence": "placeholder",
+      "notes": "ARG67-01 (D85, D80): ER66-06 split moved from ForeignLeagues.SPLITS/SPLIT_DATES; a year with no printed opening reuses the 1967 day (placeholder, D30)"
     }
   },
   {
