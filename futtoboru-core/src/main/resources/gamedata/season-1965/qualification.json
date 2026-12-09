@@ -210,7 +210,7 @@
     "to": "argentine-nacional",
     "from": "1970",
     "until": "1970",
-    "count": 18,
+    "count": 20,
     "closed": true,
     "edges": [
       {
@@ -226,7 +226,17 @@
           6
         ],
         "fallback": "NONE",
-        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+        "notes": "confidence: placeholder; single source RSSSF (RP-ARG67). the first six of each Metropolitano zone, zone 1 first (12 places; RSSSF prints 1970 places 1-12 of one table of 21)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1,
+          2
+        ],
+        "fallback": "NEXT_PLACE",
+        "notes": "PLACEHOLDER confidence: placeholder; single source RSSSF (RP-ARG67). the Petit torneo's top two (1970: Estudiantes LP, Chacarita; Metropolitano places 13-16 play it). Stand-in: the merged zone tables' next two best. ARG67-14 (1970-72 formats) builds this stage and wires it"
       },
       {
         "source": "INVITATION",
@@ -267,7 +277,7 @@
     "to": "argentine-nacional",
     "from": "1971",
     "until": "1971",
-    "count": 23,
+    "count": 28,
     "closed": true,
     "edges": [
       {
@@ -283,7 +293,20 @@
           6
         ],
         "fallback": "NONE",
-        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+        "notes": "confidence: placeholder; single source RSSSF (RP-ARG67). the first six of each Metropolitano zone, zone 1 first (12 places; RSSSF prints 1970 places 1-12 of one table of 21)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "fallback": "NEXT_PLACE",
+        "notes": "confidence: placeholder; single source RSSSF (RP-ARG67). PLACEHOLDER 1971: 17 of the 19 Metropolitano clubs (all but the two relegated); RSSSF prints one table, the world's zones give 12 + the next 5 best of the merged tables. ARG67-14 (1970-72 formats) builds this stage and wires it"
       },
       {
         "source": "INVITATION",
@@ -330,7 +353,7 @@
     "to": "argentine-nacional",
     "from": "1972",
     "until": "1972",
-    "count": 20,
+    "count": 26,
     "closed": true,
     "edges": [
       {
@@ -346,7 +369,21 @@
           6
         ],
         "fallback": "NONE",
-        "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
+        "notes": "confidence: placeholder; single source RSSSF (RP-ARG67). the first six of each Metropolitano zone, zone 1 first (12 places; RSSSF prints 1970 places 1-12 of one table of 21)"
+      },
+      {
+        "source": "LEAGUE_PLACE",
+        "competition": "argentine-metropolitano",
+        "places": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fallback": "NEXT_PLACE",
+        "notes": "confidence: placeholder; single source RSSSF (RP-ARG67). PLACEHOLDER 1972: all 18 Metropolitano clubs; RSSSF prints one table, the world's zones give 12 + the next 6 best of the merged tables. ARG67-14 (1970-72 formats) builds this stage and wires it"
       },
       {
         "source": "INVITATION",
