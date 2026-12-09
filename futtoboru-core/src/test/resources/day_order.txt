@@ -37,6 +37,7 @@ era.announce
 era.clubFolds
 era.levy
 era.offices
+era.presidency
 injuries.recover
 injuries.influenza
 internationals.callups

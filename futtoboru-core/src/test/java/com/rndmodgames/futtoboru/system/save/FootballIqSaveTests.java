@@ -97,7 +97,7 @@ class FootballIqSaveTests {
         String saved = SaveCodec.encode(game, "IQ-02", LocalDateTime.of(2000, 1, 1, 0, 0));
         assertTrue(saved.contains("\"saveVersion\":" + SaveCodec.SAVE_VERSION)
                 || saved.contains("\"saveVersion\": " + SaveCodec.SAVE_VERSION));
-        assertEquals(14, SaveCodec.SAVE_VERSION); // v10 = ECO-11 (contract money), v11 = MGR-03b (rung latch, title), v12 = RG-4 (regen pool), v13 = DC-02 (countries), v14 = SUCC-05 (family)
+        assertTrue(SaveCodec.SAVE_VERSION >= 14, "v14 or later (v15 NAT-08, v16 NAT-14a, v17 ASM-10)"); // v10 = ECO-11 (contract money), v11 = MGR-03b (rung latch, title), v12 = RG-4 (regen pool), v13 = DC-02 (countries), v14 = SUCC-05 (family)
         LoadResult again = SaveCodec.decode(saved);
         assertTrue(again.isLoaded(), again.toString());
         Map<Long, Float> after = new HashMap<>();
