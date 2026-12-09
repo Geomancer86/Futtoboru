@@ -103,8 +103,7 @@ class TeamSheetPenaltyLayoutTest extends BaseTest {
         Stage stage = stage();
         try {
             TeamSheetEditor editor = new TeamSheetEditor();
-            editor.setFillParent(true);
-            stage.addActor(editor);
+            TeamSheetHost.host(stage, editor);
 
             editor.setLawsDate(LocalDate.of(1888, 12, 8));
             editor.show(club, sheet, true, null);
@@ -119,6 +118,7 @@ class TeamSheetPenaltyLayoutTest extends BaseTest {
             VisSelectBox<?> box = stage.getRoot().findActor("penaltyTaker");
             assertNotNull(box, "the picker under the 1891 laws");
             assertEquals(sheet.selectedCount() + 1, box.getItems().size, "the eleven and the best on the day");
+            TeamSheetHost.reveal(box);
             Actor at = box;
             float x = 0;
             float y = 0;
