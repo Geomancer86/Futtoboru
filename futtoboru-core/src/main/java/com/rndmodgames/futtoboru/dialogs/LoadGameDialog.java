@@ -223,6 +223,11 @@ public class LoadGameDialog extends VisDialog {
             tag.setName("difficulty-tag");
             title.add(tag).padLeft(UiTheme.space("xs"));
         }
+        if (save.isLoadable() && save.isFinished()) {
+            Table finished = skin.tag(t("save_finished"), false); // SUCC-09: opens on the line of men
+            finished.setName("finished-tag");
+            title.add(finished).padLeft(UiTheme.space("xs"));
+        }
         if (save.isLoadable() && SaveSlotRow.sandbox(save) != null) {
             Table sandbox = skin.tag(LanguageModLoader.getValue("world_mode_sandbox"), false); // W-11
             sandbox.setName("sandbox-tag");

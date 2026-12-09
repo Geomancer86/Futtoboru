@@ -34,6 +34,17 @@ public class SaveSummary {
     private boolean madeEasier;
     /** W-11: "Sandbox: the penalty kick from 1888" when the career is a Sandbox one, else null */
     private String sandboxTag;
+    private boolean finished;
+
+    /** SUCC-09: the career was ended by the player: the Load screen lists the save as finished */
+    public SaveSummary withFinished(boolean finished) {
+        this.finished = finished;
+        return this;
+    }
+
+    public boolean isFinished() {
+        return finished;
+    }
 
     /** W-11: the Sandbox label of the save, from its world options (null outside Sandbox). */
     public SaveSummary withSandboxTag(String tag) {
