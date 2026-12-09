@@ -60,6 +60,13 @@ def test_shipped_file_is_listed_and_clean():
     assert (rows["market-yugoslavia-1946"]["exitAllowed"], rows["market-yugoslavia-1946"]["exitAge"]) == ("AGE", 28)
     assert rows["market-colombia-1949"]["outsideFifa"] is True and "outsideFifa" not in rows["market-colombia-1955"]
     assert "exitAllowed" not in england  # absent = OPEN
+    # ARGD-07: the pase 1965-72, the Nacional's closed window from 1967, Ley 20.160 from 15 Feb 1973
+    assert rows["market-argentina-1965"]["system"] == "PASE" and "closedDuring" not in rows["market-argentina-1965"]
+    assert rows["market-argentina-1967"]["closedDuring"] == ["argentine-nacional"]
+    law = rows["market-argentina-1973"]
+    assert (law["from"], law["contractYears"], law["libreBy"], law["libreCompensation"]) == ("1973-02-15", 4, "02-01", 3)
+    assert (law["playerShare"], law["playerSharePaidBy"], law["loanMaxMonths"]) == (0.1, "SELLER", 12)
+    assert not any(k in england for k in ("closedDuring", "libreBy", "loanMaxMonths", "playerSharePaidBy"))
 
 
 def test_malformed_rows_are_rejected():
@@ -132,6 +139,18 @@ def test_malformed_rows_are_rejected():
 
     bad = [r for r in copy.deepcopy(rows) if r["country"] != "england"]
     cases.append((bad, "the default market"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-argentina-1973"]["libreBy"] = "1 Feb"  # ARGD-07: MM-DD
+    cases.append((bad, "libreBy"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-argentina-1973"]["playerSharePaidBy"] = "PLAYER"
+    cases.append((bad, "must be BUYER or SELLER"))
+
+    bad = copy.deepcopy(rows)
+    by_id(bad)["market-argentina-1973"]["loanMaxMonths"] = 0
+    cases.append((bad, "must be at least 1"))
 
     for data, expected in cases:
         assert expected in errors(data), expected

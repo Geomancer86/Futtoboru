@@ -216,7 +216,8 @@
       "newells-old-boys",
       "rosario-central",
       "club-atletico-union-santa-fe",
-      "colon-santa-fe"
+      "colon-santa-fe",
+      "atenas-santo-tome"
     ],
     "size": 24,
     "monthly": 2,
@@ -258,7 +259,7 @@
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
     ],
-    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30)."
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). Batch 47: ARG67-19's invited 1969-70 Copa Argentina clubs join by their province (Córdoba province to arg-cordoba, Santo Tomé to arg-rosario-santa-fe, the rest, Buenos Aires province outside the capital area included, to arg-interior)."
   },
   {
     "id": "arg-cordoba",
@@ -275,7 +276,9 @@
     ],
     "clubs": [
       "club-atletico-belgrano",
-      "talleres-cordoba"
+      "talleres-cordoba",
+      "sportivo-belgrano-san-francisco",
+      "instituto-atletico-central-cordoba"
     ],
     "size": 14,
     "monthly": 1,
@@ -317,7 +320,7 @@
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
     ],
-    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: Belgrano and Talleres (Nacional interior clubs of 1967-72) join here."
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: Belgrano and Talleres (Nacional interior clubs of 1967-72) join here. Batch 47: ARG67-19's invited 1969-70 Copa Argentina clubs join by their province (Córdoba province to arg-cordoba, Santo Tomé to arg-rosario-santa-fe, the rest, Buenos Aires province outside the capital area included, to arg-interior)."
   },
   {
     "id": "arg-interior",
@@ -363,7 +366,25 @@
       "guarani-antonio-franco-posadas",
       "huracan-comodoro-rivadavia",
       "independiente-trelew",
-      "juventud-antoniana-salta"
+      "juventud-antoniana-salta",
+      "all-boys-santa-rosa",
+      "altos-hornos-zapla",
+      "americo-tesorieri-catamarca",
+      "lipton-corrientes",
+      "los-andes-san-juan",
+      "sarmiento-santiago-del-estero",
+      "sporting-punta-alta",
+      "argentinos-del-norte-tucuman",
+      "central-norte-argentino-chaco",
+      "colon-juniors-san-juan",
+      "juventud-unida-san-luis",
+      "atletico-palmira-mendoza",
+      "quilmes-mar-del-plata",
+      "rosario-puerto-belgrano",
+      "club-atletico-tucuman",
+      "godoy-cruz-antonio-tomba",
+      "club-atletico-central-norte-salta",
+      "club-atletico-mitre-santiago-del-estero"
     ],
     "size": 18,
     "monthly": 1,
@@ -405,6 +426,6 @@
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
     ],
-    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: the Nacional interior clubs of 1967-72 that sit in the 1965 world in no league join their region (Belgrano and Talleres to Córdoba; Santiago del Estero, Chaco, San Juan, Mendoza, Tucumán, Mar del Plata and Ingeniero White here). Batch 46: the eight interior clubs added by ARG67-04/04b (Posadas, Barranqueras, Salta, Comodoro Rivadavia, Trelew, Jujuy, San Juan) join arg-interior."
+    "notes": "FIX-ARG65-POOLS: an Argentine pool region of the professional era (from 1931, placeholder): men born here take Argentine names of their birth decade (no community); born abroad in Italy, Spain, Uruguay or Paraguay at placeholder shares. Size, arrivals, kinds, club patterns and shares are placeholders (D30). ER66-06c: the Nacional interior clubs of 1967-72 that sit in the 1965 world in no league join their region (Belgrano and Talleres to Córdoba; Santiago del Estero, Chaco, San Juan, Mendoza, Tucumán, Mar del Plata and Ingeniero White here). Batch 46: the eight interior clubs added by ARG67-04/04b (Posadas, Barranqueras, Salta, Comodoro Rivadavia, Trelew, Jujuy, San Juan) join arg-interior. Batch 47: ARG67-19's invited 1969-70 Copa Argentina clubs join by their province (Córdoba province to arg-cordoba, Santo Tomé to arg-rosario-santa-fe, the rest, Buenos Aires province outside the capital area included, to arg-interior)."
   }
 ]

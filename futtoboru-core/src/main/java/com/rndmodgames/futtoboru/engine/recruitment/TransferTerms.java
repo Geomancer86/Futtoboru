@@ -131,4 +131,59 @@ public final class TransferTerms {
         int share = sharePence(buyer, day, feePence);
         return share > 0 ? LanguageModLoader.format("trf08_share_line", Signings.money(share), buyer.getName()) : null;
     }
+
+    // ------------------------------------------------------------------------------------------- ARGD-07: who pays
+
+    /** ARGD-07: the club that pays the man his share of a fee and how much (pence of the fee), or none */
+    public record Share(Club payer, int pence) {
+    }
+
+    /**
+     * ARGD-07 (Ley 20.160 Art. 14, 1973: the man gets 10% of any transfer, paid by the selling club): a seller whose
+     * market says {@code playerSharePaidBy: SELLER} pays its {@code playerShare}; otherwise the buyer pays its own
+     * market's share (TRF-08), unless the buyer's market leaves the share to the seller.
+     */
+    public static Share share(Club buyer, Club seller, LocalDate day, int feePence) {
+        if (buyer == null || day == null || feePence <= 0) {
+            return new Share(null, 0);
+        }
+        if (seller != null) {
+            TransferMarkets.Market s = market(seller, day);
+            if (s.sellerPaysShare() && s.playerShare() > 0) {
+                return new Share(seller, (int) Math.round(feePence * Math.min(1, s.playerShare())));
+            }
+        }
+        if (market(buyer, day).sellerPaysShare()) {
+            return new Share(null, 0);
+        }
+        return new Share(buyer, sharePence(buyer, day, feePence));
+    }
+
+    /**
+     * {@link #book(Club, Player, PlayerContract, int, LocalDateTime)} with the seller known: the payer of
+     * {@link #share} books it on its ledger, and the sum is kept on his new engagement ({@code c}, the buyer's money).
+     *
+     * @return the share paid in pence (0 for none)
+     */
+    public static int book(Club buyer, Club seller, Player p, PlayerContract c, int feePence, LocalDateTime now) {
+        Share s = now == null ? new Share(null, 0) : share(buyer, seller, now.toLocalDate(), feePence);
+        if (s.pence() <= 0 || s.payer() == null || p == null) {
+            return 0;
+        }
+        Shortlists.book(s.payer(), s.pence(), now);
+        if (c != null) {
+            java.math.BigDecimal before = c.getSigningBonus() != null ? c.getSigningBonus() : java.math.BigDecimal.ZERO;
+            c.setSigningBonus(before.add(com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(buyer,
+                    Shortlists.pounds(s.pence()))));
+        }
+        return s.pence();
+    }
+
+    /** {@link #shareLine(Club, LocalDate, int)} with the seller known: names the club that pays it */
+    public static String shareLine(Club buyer, Club seller, LocalDate day, int feePence) {
+        Share s = share(buyer, seller, day, feePence);
+        return s.pence() > 0 && s.payer() != null
+                ? LanguageModLoader.format("trf08_share_line", Signings.money(s.pence()), s.payer().getName())
+                : null;
+    }
 }

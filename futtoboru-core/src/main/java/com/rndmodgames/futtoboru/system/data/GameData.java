@@ -966,6 +966,9 @@ public class GameData {
                 "enums:foreign_count", "signingOnMax", "num", "playerShare", "num", "exitAllowed", "enum:exit_allowed",
                 "exitAge", "int", "outsideFifa", "bool", "foreignOnField", "int", "professionalLevels", "int",
                 "defectorBarMonths", "int", // TRF-15
+                // ARGD-07: a closed window, the libre day and compensation, the loan limits, who pays the man's share
+                "closedDuring", "strs", "libreBy", "str", "libreCompensation", "num", "loanMaxMonths", "int",
+                "loansPerSeason", "int", "playerSharePaidBy", "str",
                 "default", "bool", // DC-03b: the one default market (a country without a row reads it)
                 "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
@@ -2182,7 +2185,8 @@ public class GameData {
             }
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
                     || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
-                    || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")) {
+                    || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")
+                    || f.equals("tactics/eras.json")) {
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
             if (f.equals("youth/intake.json")) {
@@ -4169,6 +4173,25 @@ public class GameData {
         String deadline = v.getString("deadline", null);
         if (deadline != null && !deadline.matches("\\d\\d-\\d\\d")) {
             report.error(where + ".deadline", "must be MM-DD");
+        }
+        // ARGD-07: the libre day MM-DD, a non-negative compensation, loan limits, who pays the share
+        String libre = v.getString("libreBy", null);
+        if (libre != null && !libre.matches("\\d\\d-\\d\\d")) {
+            report.error(where + ".libreBy", "must be MM-DD");
+        }
+        if (v.has("libreCompensation") && v.get("libreCompensation").isNumber()
+                && v.getDouble("libreCompensation") < 0) {
+            report.error(where + ".libreCompensation", "must not be negative");
+        }
+        if (v.has("loanMaxMonths") && v.get("loanMaxMonths").isLong() && v.getLong("loanMaxMonths") < 1) {
+            report.error(where + ".loanMaxMonths", "must be at least 1");
+        }
+        if (v.has("loansPerSeason") && v.get("loansPerSeason").isLong() && v.getLong("loansPerSeason") < 0) {
+            report.error(where + ".loansPerSeason", "must not be negative");
+        }
+        String paidBy = v.getString("playerSharePaidBy", null);
+        if (paidBy != null && !"BUYER".equals(paidBy) && !"SELLER".equals(paidBy)) {
+            report.error(where + ".playerSharePaidBy", "must be BUYER or SELLER");
         }
     }
 

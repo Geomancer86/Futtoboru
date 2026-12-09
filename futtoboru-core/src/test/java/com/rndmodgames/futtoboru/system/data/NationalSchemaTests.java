@@ -58,8 +58,7 @@ class NationalSchemaTests {
     private static GameData sample(Map<String, String> replaced) {
         Map<String, String> files = new HashMap<>(replaced);
         String pack = BASE.read("core/pack.json").replace("\"internationals/sides.json\",",
-                "\"internationals/sides.json\", \"internationals/editions.json\", \"internationals/windows.json\","
-                        + " \"internationals/posts.json\",");
+                "\"internationals/sides.json\", \"internationals/editions.json\", \"internationals/posts.json\",");
         files.put("core/pack.json", pack);
         return GameData.load(new GameData.Source() {
             @Override
@@ -163,6 +162,7 @@ class NationalSchemaTests {
                 && c.body() == null));
         assertTrue(n.editions("world-cup-1966").isEmpty());
         assertNull(n.posts("football-association", LocalDate.of(1966, 1, 1)));
+        assertEquals(1, n.windows("football-association", LocalDate.of(1966, 5, 4)).size());
         assertTrue(n.windows("football-association", LocalDate.of(1966, 5, 1)).isEmpty());
         NationalData.SelectionRules r = n.selection("england", LocalDate.of(1966, 7, 23)).rules();
         assertEquals(3, r.perClub());
