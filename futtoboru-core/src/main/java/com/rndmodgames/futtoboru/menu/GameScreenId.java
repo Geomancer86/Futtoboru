@@ -85,7 +85,9 @@ public enum GameScreenId {
     // NAT-15: the national manager's squad pool (from the desk; no menu entry)
     NATIONAL_POOL(50007),
     // NAT-23: one national side's history (results, caps leaders, scorers, honours; from the national desk, no menu entry)
-    NATIONAL_HISTORY(50008);
+    NATIONAL_HISTORY(50008),
+    // NAT-19: the player's international on its match day (sheet, tactics, watch or play, press, result; from the bar)
+    NATIONAL_MATCH(50009);
 
     private final int id;
 
