@@ -1,0 +1,72 @@
+season,movement,club_id,club_printed,from_level,to_level,note,source,vs_16B
+2016,promoted,talleres-cordoba,Talleres,BN,A,"page: ""Champion promoted to First Division 2016/2017""",SRC:https://www.rsssf.org/tablesa/arg2016.html,dup
+2016,promoted,flandria-1965,Flandria,BM,BN,"page: ""Champion, Promoted to Nacional B (second level)""",SRC:https://www.rsssf.org/tablesa/arg2016.html,dup
+2016,relegated,deportivo-armenio-ar-unresolved,Armenio,BM,C,"page: ""Relegated to Primera C (fourth level)""",SRC:https://www.rsssf.org/tablesa/arg2016.html,dup
+2016,promoted,excursionistas-buenos-aires,Excursionistas,C,BM,"page: ""Champion, promoted to Primera B""",SRC:https://www.rsssf.org/tablesa/arg2016.html,dup
+2016,relegated,liniers-1965,Liniers,C,D,"page: ""Relegated to Primera D""",SRC:https://www.rsssf.org/tablesa/arg2016.html,dup
+2016,promoted,club-el-porvenir,El Porvenir,D,C,"page: ""Promoted to Primera C""",SRC:https://www.rsssf.org/tablesa/arg2016.html,dup
+2016,relegated,juventud-unida-san-luis,Juventud Unida Universitario,BN,FA,"page L1392 and promedios L1433: ""Relegated to Federal A 2016/2017""",SRC:https://www.rsssf.org/tablesa/arg2016.html,new
+2016,promoted,club-atletico-san-martin-tucuman,San Martin SC (San Miguel de Tucuman),FA,BN,"Torneo Federal A 2016 final table L1816 ""Promoted"" (won the promotion phase table L2632 ""(Promoted)"")",SRC:https://www.rsssf.org/tablesa/arg2016.html,new
+2016-17,promoted,argentinos-juniors,Argentinos Juniors,BN,A,"page: ""Champion - Promoted""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,chacarita-juniors,Chacarita Juniors,BN,A,"page: ""Promoted""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,relegated,club-atletico-central-cordoba-santiago-del-estero,Central Córdoba SC,BN,FA,"page promedios L2104-2107 ""(Relegated to Federal A)""; RB3-ARG16B had to_level BM | 16B note: table status ""Relegation""",SRC:https://www.rsssf.org/tablesa/arg2017.html,fix
+2016-17,relegated,douglas-haig-pergamino,Douglas Haig,BN,FA,"page promedios L2104-2107 ""(Relegated to Federal A)""; RB3-ARG16B had to_level BM | 16B note: table status ""Relegation""",SRC:https://www.rsssf.org/tablesa/arg2017.html,fix
+2016-17,relegated,atletico-parana-ar-unresolved,Paraná,BN,FA,"page promedios L2104-2107 ""(Relegated to Federal A)""; RB3-ARG16B had to_level BM | 16B note: table status ""Relegation""",SRC:https://www.rsssf.org/tablesa/arg2017.html,fix
+2016-17,relegated,amd-personal-de-crucero-del-norte,Crucero del Norte,BN,FA,"page promedios L2104-2107 ""(Relegated to Federal A)""; RB3-ARG16B had to_level BM | 16B note: table status ""Relegation""",SRC:https://www.rsssf.org/tablesa/arg2017.html,fix
+2016-17,promoted,club-deportivo-moron,Morón,BM,BN,"page: ""Champion - Promoted to second level""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,deportivo-riestra,Riestra,BM,BN,"page: ""Deportivo Riestra promoted to second level (Primera B Nacional)"" (Reducido winner)",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,relegated,excursionistas-buenos-aires,Excursionistas,BM,C,"promedios: ""(Relegated to Primera C)""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,sacachispas-1965,Sacachispas,C,BM,"page: ""Champion, Promoted""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,club-atletico-san-miguel,San Miguel,C,BM,"page: ""CA San Miguel promoted to third level (Primera B)"" (Reducido)",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,relegated,argentino-de-merlo-ar-unresolved,Argentino de Merlo,C,D,"page: ""CA Argentino de Merlo relegated to fifth level (Primera D)"" after the relegation playoff",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,ituzaingo-1965,Ituzaingó,D,C,"page: ""Champion - Promoted to fourth level""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,leandro-n-alem-1965,Leandro N. Alem,D,C,"page: ""Leandro N. Alem won Reducido Tournament and the second promotion""",SRC:https://www.rsssf.org/tablesa/arg2017.html,dup
+2016-17,promoted,club-agropecuario-argentino,Agropecuario Argentino,FA,BN,"Torneo Federal A 2016/2017 table L2815 ""Federal A Winner Promoted""; BN 2017-18 table lists the club",SRC:https://www.rsssf.org/tablesa/arg2017.html,new
+2016-17,promoted,club-atletico-mitre-santiago-del-estero,Atletico Mitre,FA,BN,"Torneo Federal A table L2817 ""Revalida Winner - Promoted""; final group L4373 ""(Promoted to Nacional B)""",SRC:https://www.rsssf.org/tablesa/arg2017.html,new
+2016-17,disaffiliated,centro-espanol-ar-unresolved,Centro Espanol,D,out,"Primera D relegation table L7870 ""(had to disjoin for a year, but see note)""; no level move, kept as a status row",SRC:https://www.rsssf.org/tablesa/arg2017.html,new
+2017-18,promoted,aldosivi,Aldosivi,BN,A,"page: ""CA Aldosivi won the championship and first promotion""",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,promoted,club-atletico-san-martin-tucuman,San Martín (San Miguel de Tucumán),BN,A,"page: ""got the second promotion""",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,relegated,juventud-unida-gualeguaychu,Juventud Unida,BN,FA,"promedios status ""Relegation""; the club is not in the 2018-19 Primera B Metropolitana table (Federal A club); RB3-ARG16B had to_level BM | 16B note: promedios status ""Relegation"" (rows 20-25)",SRC:https://www.rsssf.org/tablesa/arg2018.html,fix
+2017-18,relegated,all-boys,All Boys,BN,BM,"promedios status ""Relegation"" (rows 20-25)",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,relegated,boca-unidos-corrientes,Boca Unidos,BN,FA,"promedios status ""Relegation""; the club is not in the 2018-19 Primera B Metropolitana table (Federal A club); RB3-ARG16B had to_level BM | 16B note: promedios status ""Relegation"" (rows 20-25)",SRC:https://www.rsssf.org/tablesa/arg2018.html,fix
+2017-18,relegated,estudiantes-san-luis-ar-unresolved,CS Estudiantes,BN,FA,"promedios status ""Relegation""; the club is not in the 2018-19 Primera B Metropolitana table (Federal A club); RB3-ARG16B had to_level BM | 16B note: promedios status ""Relegation"" (rows 20-25)",SRC:https://www.rsssf.org/tablesa/arg2018.html,fix
+2017-18,relegated,flandria-1965,Flandria,BN,BM,"promedios status ""Relegation"" (rows 20-25)",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,relegated,deportivo-riestra,Riestra,BN,BM,"promedios status ""Relegation"" (rows 20-25)",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,promoted,platense,Platense,BM,BN,"page: ""Platense won championship and promotion""",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,promoted,club-atletico-defensores-unidos,Defensores Unidos,C,BM,"page: ""Champion - Promoted""",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,relegated,defensores-de-cambaceres-1965,Defensores de Cambaceres,C,D,"promedios status ""Relegation""",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,promoted,victoriano-arenas-1965,Victoriano Arenas,D,C,"page: ""Champion, Promotion""",SRC:https://www.rsssf.org/tablesa/arg2018.html,dup
+2017-18,promoted,club-atletico-central-cordoba-santiago-del-estero,Central Cordoba (Santiago del Estero),FA,BN,"Torneo Federal A 2017/2018 L2949 ""(Champion - First promotion)""; 2018-19 BN table lists the club",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2017-18,promoted,gimnasia-y-esgrima-de-mendoza,Gimnasia y Esgrima (Mendoza),FA,BN,"page L3325 ""CA Gimnasia y Esgrima got the second promotion.""",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2017-18,promoted,club-atletico-defensores-de-belgrano,Defensores de Belgrano,BM,BN,"BM Reducido final L2123-2126: 0-0 and 1-1, ""pso"" [4]-[2] for Defensores de Belgrano; staged results_2017-18_argentina-bmetro_playoff.csv final legs; 2018-19 BN table lists the club",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2017-18,relegated,villa-san-carlos-ar-unresolved,Villa San Carlos,BM,C,"BM relegation table L2099 ""Relegation"" (18th); in the 2018-19 Primera C table",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2017-18,promoted,jj-urquiza-1965,J. J. de Urquiza,C,BM,"C Reducido final L3992-3995: 1-0 and 2-1 (agg 2-2), penalties [1]-[3] for Urquiza; staged results_2017-18_argentina-c_playoff.csv; in the 2018-19 Primera B Metropolitana table",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2017-18,promoted,general-lamadrid-1965,General Lamadrid,D,C,"D Reducido final L7335-7338: 0-0 and 1-1, ""pso"" [4]-[2] for General Lamadrid; staged results_2017-18_argentina-d_playoff.csv; in the 2018-19 Primera C table",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2017-18,disaffiliated,claypole-ar-unresolved,Claypole,D,out,"Primera D relegation table L7311 ""Desaffiliated (See May 17)""; the club plays 2018-19 Primera D; status row only",SRC:https://www.rsssf.org/tablesa/arg2018.html,new
+2018-19,promoted,arsenal-de-sarandi,Arsenal,BN,A,"page: ""Champion and promoted to first level""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,club-atletico-central-cordoba-santiago-del-estero,Central Córdoba (Santiago del Estero),BN,A,"page: ""promoted to first level""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,relegated,club-atletico-los-andes,Los Andes,BN,BM,"promedios: ""Relegated to third level""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,relegated,club-atletico-olimpo,Olimpo,BN,FA,"promedios status ""Relegated to third level.""; Olimpo is not in the 2019-20 Primera B Metropolitana tables (Federal A club); RB3-ARG16B had to_level BM | 16B note: promedios: ""Relegated to third level""",SRC:https://www.rsssf.org/tablesa/arg2019.html,fix
+2018-19,promoted,barracas-central,Barracas Central,BM,BN,"table status ""Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,club-atletico-atlanta,Atlanta,BM,BN,"table status ""Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,estudiantes-buenos-aires,Estudiantes,BM,BN,"table status ""Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,deportivo-riestra,Riestra,BM,BN,"table status ""Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,all-boys,All Boys,BM,BN,"page: ""CA All Boys got the 5th promotion to second level""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,relegated,deportivo-espanol-buenos-aires,Español,BM,C,"table/promedios status ""Relegation""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,argentino-de-quilmes,Argentino de Quilmes,C,BM,"table: ""Champion and Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,deportivo-armenio-ar-unresolved,Deportivo Armenio,C,BM,"table: ""Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,relegated,sportivo-barracas,Barracas,C,D,"relegation playoff, ""(Relegated)""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,argentino-de-merlo-ar-unresolved,Argentino de Merlo,D,C,"table: ""Champion- Promoted""",SRC:https://www.rsssf.org/tablesa/arg2019.html,dup
+2018-19,promoted,estudiantes-de-rio-cuarto,Estudiantes (Rio Cuarto),FA,BN,"Torneo Federal A 2018/2019 final stage L3338 ""(Champion - promoted to second level)""",SRC:https://www.rsssf.org/tablesa/arg2019.html,new
+2018-19,promoted,club-atletico-alvarado,Alvarado,FA,BN,"page L3740 ""CA Alvarado got the second promotion to second level.""",SRC:https://www.rsssf.org/tablesa/arg2019.html,new
+2018-19,promoted,villa-san-carlos-ar-unresolved,Villa San Carlos,C,BM,"C Reducido for the third promotion, final L4434-4436: 3-2 and 0-1 (agg 3-3), penalties [4]-[3] for Villa San Carlos; staged results_2018-19_argentina-c_playoff.csv",SRC:https://www.rsssf.org/tablesa/arg2019.html,new
+2018-19,promoted,real-pilar-ar-unresolved,Real Pilar,D,C,D Reducido final L8120-8123: 2-0 and 0-0 against Liniers; staged results_2018-19_argentina-d_playoff.csv; in the 2019-20 Primera C table,SRC:https://www.rsssf.org/tablesa/arg2019.html,new
+2019-20,promoted,club-atletico-sarmiento-junin,Sarmiento,BN,A,"page: ""won the championship and got the promotion to first level"" (Transicion 2020 final)",SRC:https://www.rsssf.org/tablesa/arg2020.html,dup
+2019-20,promoted,club-almirante-brown,Almirante Brown,BM,BN,"page: ""won the first promotion and the championship""",SRC:https://www.rsssf.org/tablesa/arg2020.html,dup
+2019-20,promoted,canuelas-ar-unresolved,Cañuelas,C,BM,page: AFA proclaimed Cañuelas FC champion and promoted on 2021-02-08,SRC:https://www.rsssf.org/tablesa/arg2020.html,dup
+2019-20,promoted,deportivo-merlo-ar-unresolved,Merlo,C,BM,same page line: CSyD Merlo promoted,SRC:https://www.rsssf.org/tablesa/arg2020.html,dup
+2019-20,promoted,claypole-ar-unresolved,Claypole,D,C,page: AFA proclaimed Claypole champion and promoted on 2021-02-08,SRC:https://www.rsssf.org/tablesa/arg2020.html,dup
+2019-20,promoted,atlas-ar-unresolved,Atlas,D,C,"page: ""CA Atlas won the second promotion to fourth level""",SRC:https://www.rsssf.org/tablesa/arg2020.html,dup
+2019-20,promoted,platense,Platense,BN,A,"Transicion 2020 second promotion final (31 Jan 2021): Estudiantes (RC) 1-1 Platense, penalties [2]-[4]; page L2341; staged results_2019-20_argentina-bnacional-transicion-segundo-ascenso_playoff.csv",SRC:https://www.rsssf.org/tablesa/arg2020.html,new
+2019-20,promoted,club-tristan-suarez,Tristan Suarez,BM,BN,BM Transicion second promotion final (25 Jan 2021): Tristan Suarez 1-0 San Telmo; staged results_2019-20_argentina-bmetro-transicion-segundo-ascenso_playoff.csv; page L2916-2918 (final of the knockout stage),SRC:https://www.rsssf.org/tablesa/arg2020.html,new
+2019-20,promoted,club-atletico-san-telmo,San Telmo,BM,BN,"third promotion, match shared with Torneo Federal A (4 Feb 2021): San Telmo 0-0 Madryn, penalties [3]-[1]; staged results_2019-20_argentina-bmetro-transicion-tercer-ascenso_playoff.csv; page L2921",SRC:https://www.rsssf.org/tablesa/arg2020.html,new
