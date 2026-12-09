@@ -1,0 +1,3132 @@
+{
+ "batch": "RB3-ARG-FMT",
+ "scope": "Argentine Primera tournament formats 1965 to 1988-89 (Metropolitano, Nacional, Primera, Reclasificatorio, Promocional, Petit, Liguillas)",
+ "confidence_key": {
+  "sourced": "two reads agree (es Wikipedia plus RSSSF or en Wikipedia)",
+  "unverified": "one read, or implied by the tables but not printed",
+  "differs": "two reads disagree or the page contradicts itself"
+ },
+ "method": "es Wikipedia season articles and RSSSF read through WebFetch (small-model extraction of each page, quotes as returned); 1965-72 rows are the staged RP-ARG67/RP-ARG67B second-read rows. Points per win is not printed on any es/RSSSF page except 1988-89; 2-for-a-win is derived from the tables only.",
+ "records": [
+  {
+   "id": "arg-1973-metropolitano",
+   "year": 1973,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 17,
+     "quote": "el número de participantes se redujo a 17",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg73.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "none; single table",
+     "quote": "todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 32 matches per club (RSSSF: 34 numbered rounds with one bye per round, consistent with 17 clubs)",
+     "quote": "en dos rondas ... por el sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg73.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "all clubs to the Nacional",
+     "quote": "clasificaron al próximo Torneo Nacional todos los equipos que tomaron parte del certamen",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "no relegation; All Boys promoted from Primera B (champion)",
+     "quote": "no se establecieron descensos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Metropolitano champion Huracan plus Nacional champion Rosario Central (Libertadores 1974)",
+     "quote": "clasificado directamente a la Copa Libertadores",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1973_argentina-metropolitano"
+   ],
+   "notes": "RSSSF: Huracan 'won the championship in this round' (round 32), no playoff printed."
+  },
+  {
+   "id": "arg-1973-nacional",
+   "year": 1973,
+   "tournament": "Nacional",
+   "kind": "league+final-group",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 30,
+     "quote": "llevándose a 30 equipos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "entrants",
+     "value": "17 Metropolitano + 8 interior fixed places (plazas fijas) + 5 Torneo Regional",
+     "quote": "page figures",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "two groups of 15",
+     "quote": "se dividieron en dos grupos de quince integrantes cada uno",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg73.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "single round-robin in each group plus one interzonal match per date (15 matches); then a four-team single round-robin final group on neutral ground from zero points",
+     "quote": "Hubo dos rondas, una previa clasificatoria y un cuadrangular final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg73.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two of each group to the final group: Atlanta, San Lorenzo, River Plate, Rosario Central",
+     "quote": "Los dos primeros de cada zona clasificaron a la fase final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg73.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "Rosario Central (champion) and Metropolitano champion Huracan",
+     "quote": "junto con el campeón del Metropolitano",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1973_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1973_argentina-nacional-a",
+    "league_table_1973_argentina-nacional-b",
+    "league_table_1973_argentina-nacional-final-round"
+   ]
+  },
+  {
+   "id": "arg-1974-metropolitano",
+   "year": 1974,
+   "tournament": "Metropolitano",
+   "kind": "league+final-group",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 18,
+     "quote": "18 teams, split into two sections of nine (A and B)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "two sections of nine (A and B); RSSSF and es label the groups differently",
+     "quote": "Formato: todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin inside each section (18 matches) plus one interzonal match each round; then a four-team single round-robin (torneo reducido de definición)",
+     "quote": "un partido interzonal por fecha",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "play-off for the second place of Section B: Boca Juniors 2-0 Ferro Carril Oeste (both 23 points), 22 May 1974; no general rule printed",
+     "quote": "Boca Juniors won 2-0 (second place playoff)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per section to the reduced final group: Newell's Old Boys, Rosario Central, Boca Juniors, Huracan; all clubs to the Nacional",
+     "quote": "Los dos primeros de cada grupo clasificaron al torneo reducido de definición",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "relegations annulled again; Banfield promoted as Primera B champion (Temperley and Union also promoted for 1975)",
+     "quote": "Nuevamente se anularon los descensos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "Newell's Old Boys (Metropolitano champion) for 1975; the es Nacional page says two Argentine places were decided by a reduced three-club tournament",
+     "quote": "Newell's Old Boys, to the 1975 Copa Libertadores (en)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "differs"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1974_argentina-metropolitano-a",
+    "league_table_1974_argentina-metropolitano-b",
+    "league_table_1974_argentina-metropolitano-final-tournament",
+    "league_table_1974_argentina-metropolitano-second-place-playoff"
+   ],
+   "notes": "differs: en Wikipedia says Rosario Central (Nacional champion) went to the Libertadores 1975; the es Nacional page prints a reduced tournament for the two places (Rosario Central 4 pts, Newell's 2, San Lorenzo 0)."
+  },
+  {
+   "id": "arg-1974-nacional",
+   "year": 1974,
+   "tournament": "Nacional",
+   "kind": "league+final-group",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 36,
+     "quote": "llegándose a 36 equipos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "entrants",
+     "value": "18 Metropolitano + 8 interior fixed places + 10 Torneo Regional",
+     "quote": "page figures",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four zones of nine, A to D; interzonal A-B and C-D",
+     "quote": "cruzándose los de la A con los de la B",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin inside the zone plus one interzonal match per round (18 matches); final: single round-robin octogonal on neutral ground from zero points",
+     "quote": "sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two of each zone to the octogonal (8 clubs)",
+     "quote": "Los dos primeros de cada zona clasificaron a la ronda final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "no relegation for the second consecutive season",
+     "quote": "For the second consecutive season, no teams were relegated (en)",
+     "source": [
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "two Argentine places for 1975 decided by a reduced single round-robin of three clubs (planned four, Rosario Central runner-up in both): Rosario Central 4 pts and Newell's 2 qualified, San Lorenzo 0 did not",
+     "quote": "con la finalidad de definir los dos cupos argentinos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1974_(Argentina)",
+      "https://en.wikipedia.org/wiki/1974_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "differs"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1974_argentina-nacional-a",
+    "league_table_1974_argentina-nacional-b",
+    "league_table_1974_argentina-nacional-c",
+    "league_table_1974_argentina-nacional-d",
+    "league_table_1974_argentina-nacional-final-tournament",
+    "league_table_1974_argentina-reducido"
+   ]
+  },
+  {
+   "id": "arg-1975-metropolitano",
+   "year": 1975,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 20,
+     "quote": "se aumentó a 20 el número de participantes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none; single table",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 38 matches",
+     "quote": "en dos ruedas de ida y vuelta",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "all clubs to the Nacional",
+     "quote": "todos los equipos participantes disputaron el Nacional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "relegations annulled for the third straight season; Temperley and Union promoted from Primera B",
+     "quote": "los descensos volvieron a ser anulados",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Metropolitano champion River Plate (Libertadores 1976) plus the Nacional champion",
+     "quote": "el derecho a participar de la Copa Libertadores 1976",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1975_argentina-metropolitano"
+   ]
+  },
+  {
+   "id": "arg-1975-nacional",
+   "year": 1975,
+   "tournament": "Nacional",
+   "kind": "league+final-group",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "completándose 32 equipos con los 20 provenientes del Metropolitano",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "entrants",
+     "value": "20 Metropolitano + 6 interior fixed places + 6 Torneo Regional",
+     "quote": "page figures",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four groups of eight",
+     "quote": "Los equipos se dividieron en cuatro grupos de ocho integrantes cada uno",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin plus two interzonal dates (16 matches); octogonal single round-robin on neutral ground from zero",
+     "quote": "En total cada equipo disputó dieciséis partidos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "Banfield had 2 points deducted in Zone C (footnote); no ranking rule printed",
+     "quote": "footnote 2-point deduction",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone to the octogonal",
+     "quote": "Los dos primeros de cada zona clasificaron a la ronda final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate won both the Metropolitano and the Nacional, so the second place was a neutral-ground match between the two runners-up: Estudiantes LP 3-2 Huracan, 25 Jan 1976",
+     "quote": "mediante un partido en cancha neutral entre los subcampeones de las dos competiciones",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1975_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1975_argentina-nacional-a",
+    "league_table_1975_argentina-nacional-b",
+    "league_table_1975_argentina-nacional-c",
+    "league_table_1975_argentina-nacional-d",
+    "league_table_1975_argentina-nacional-final-tournament"
+   ]
+  },
+  {
+   "id": "arg-1976-metropolitano",
+   "year": 1976,
+   "tournament": "Metropolitano",
+   "kind": "league+title-series+relegation-series",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 22,
+     "quote": "los participantes aumentaron a 22",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "two sections of 11",
+     "quote": "Se disputó en dos secciones clasificatorias conformadas cada una por la mitad de los equipos participantes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin inside the section plus one interzonal match per date (classic rivalries); then two series on neutral ground, each a single round-robin",
+     "quote": "más un partido interzonal por fecha, en dos ruedas de partido y revancha",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top six of each section (12) to the Serie por el campeonato; bottom five of each section (10) to the Serie por el descenso; all clubs not relegated plus Platense (Primera B champion) took part in the Nacional",
+     "quote": "Serie por el campeonato / Serie por el descenso",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "relegation series of 10 clubs in the same single round-robin format; San Telmo relegated (the page also lists San Telmo among the promoted); Quilmes and San Telmo promoted from Primera B (page table)",
+     "quote": "San Telmo descendió a Primera B",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "libertadores",
+     "value": "Boca Juniors (champion) for the Libertadores 1977",
+     "quote": "Clasificó de esta manera a la Copa Libertadores 1977",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1976_argentina-metropolitano-a",
+    "league_table_1976_argentina-metropolitano-b",
+    "league_table_1976_argentina-metropolitano-championship-group",
+    "league_table_1976_argentina-metropolitano-relegation-group"
+   ]
+  },
+  {
+   "id": "arg-1976-nacional",
+   "year": 1976,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 34,
+     "quote": "23 regular tournament + 7 interior fixed places + 4 Torneo Regional (page figures)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four zones: A and B of 8 clubs, C and D of 9",
+     "quote": "Zones A and B had 8 teams each; zones C and D had 9 each",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "A and B: double round-robin plus two interzonal dates (16 matches); C and D: double round-robin plus one interzonal date per round (18 matches); final phase single-leg knockout",
+     "quote": "Se disputó por eliminación directa, a partido único",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "first-place play-offs in Zone A (Boca Juniors v Quilmes 2-1) and Zone D (Talleres v Newell's 3-1 after extra time); knockout: extra time, then penalties",
+     "quote": "de persistir la igualdad, se definió con tiros desde el punto penal",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two of each zone to a single-match knockout of eight (A with B, C with D, first of one zone against second of the other)",
+     "quote": "Los dos primeros de cada zona clasificaron a la fase final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Boca Juniors won both tournaments; second place by a neutral-ground match between the runners-up: River Plate 4-1 Huracan, 29 Dec 1976",
+     "quote": "se dirimió el segundo cupo mediante un partido en cancha neutral",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1976_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1976_argentina-nacional-a",
+    "league_table_1976_argentina-nacional-b",
+    "league_table_1976_argentina-nacional-c",
+    "league_table_1976_argentina-nacional-d"
+   ]
+  },
+  {
+   "id": "arg-1977-metropolitano",
+   "year": 1977,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 23,
+     "quote": "Con 23 equipos, fue el certamen regular con mayor número de participantes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 46 matchdays",
+     "quote": "Debieron jugarse un total de 46 fechas",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "relegation tie-break match: Platense v Lanus (38 points each) 0-0, 16 Nov 1977, El Gasometro; the page says Lanus was relegated as a result",
+     "quote": "Desempate por el descenso",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "relegated clubs excluded from the Nacional; all others took part",
+     "quote": "marginados del siguiente Torneo Nacional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "three clubs relegated directly: Lanus, Temperley, Ferro Carril Oeste; the page contradicts itself on promotions (Estudiantes BA vs Platense/Lanus)",
+     "quote": "relegation section",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate (champion) for the Libertadores 1978",
+     "quote": "Copa Libertadores 1978",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1977_argentina-metropolitano"
+   ]
+  },
+  {
+   "id": "arg-1977-nacional",
+   "year": 1977,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "21 directly affiliated + 7 interior fixed places + 4 Torneo Regional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four zones of eight. A: Newell's, San Lorenzo, Independiente Rivadavia, Gimnasia LP, San Martin T, Estudiantes BA, Banfield, Circulo Deportivo. B: Estudiantes LP, Boca, Rosario Central, Los Andes SJ, Quilmes, Cipolletti, Chacarita, Central Norte S. C: Talleres C, Racing, River, Velez, Platense, Sarmiento R, Colon, Gimnasia J. D: Independiente, Belgrano, Huracan, Atlanta, Argentinos, Union, Atletico Ledesma, All Boys",
+     "quote": "zone lists as printed on the page",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 14 matches; final phase two-legged semifinals and final",
+     "quote": "jugaron a dos rondas por el sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: away goals first, then extra time, then penalties",
+     "quote": "como primer criterio de desempate ... tiempo suplementario ... tiros desde el punto penal",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "only the zone winner went to the four-club final phase",
+     "quote": "El primero de cada zona clasificó a la fase final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "the three clubs relegated from the Metropolitano were excluded; Estudiantes BA entered as Primera B champion",
+     "quote": "al quedar marginados los tres descendidos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Independiente (champion) and River Plate (Metropolitano winner) for the Libertadores 1978",
+     "quote": "Clasificó así a la Copa Libertadores 1978",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1977_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1977_argentina-nacional-a",
+    "league_table_1977_argentina-nacional-b",
+    "league_table_1977_argentina-nacional-c",
+    "league_table_1977_argentina-nacional-d"
+   ]
+  },
+  {
+   "id": "arg-1978-metropolitano",
+   "year": 1978,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 21,
+     "quote": "los equipos participantes disminuyeron a 21",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin",
+     "quote": "El certamen se desarrolló en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "all not relegated to the Nacional",
+     "quote": "clasificaron al Nacional todos los demás participantes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "the last two relegated: Estudiantes BA and Banfield; Ferro Carril Oeste promoted for the Nacional",
+     "quote": "descendieron a Primera B los dos equipos ubicados en los últimos lugares de la tabla",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Quilmes (champion) with the winner of the following Nacional (Libertadores 1979)",
+     "quote": "Clasificó de esta manera a la Copa Libertadores 1979, junto con el ganador del siguiente Torneo Nacional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1978_argentina-metropolitano"
+   ]
+  },
+  {
+   "id": "arg-1978-nacional",
+   "year": 1978,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "El número de participantes se mantuvo en 32",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "entrants",
+     "value": "20 regular tournament (19 Metropolitano + Ferro Carril Oeste) + 8 plazas fijas + 4 Torneo Regional",
+     "quote": "page figures",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four zones of eight",
+     "quote": "Zona A to D",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 14 matches; knockout over two legs",
+     "quote": "Los ocho equipos clasificados se enfrentaron bajo un sistema de eliminación directa a doble partido",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: away goals first, then extra time, then penalties",
+     "quote": "como primer criterio de desempate",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone (the page says both 'El primero de cada zona' and 'Los dos primeros'; eight clubs in the bracket)",
+     "quote": "Los dos primeros de cada grupo clasificaron a la fase final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Independiente (champion) and Quilmes (Metropolitano winner) for the Libertadores 1979",
+     "quote": "consiguió la clasificación a la Copa Libertadores 1979",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1978_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1978_argentina-nacional-a",
+    "league_table_1978_argentina-nacional-b",
+    "league_table_1978_argentina-nacional-c",
+    "league_table_1978_argentina-nacional-d"
+   ]
+  },
+  {
+   "id": "arg-1979-metropolitano",
+   "year": 1979,
+   "tournament": "Metropolitano",
+   "kind": "league+knockout+relegation-quadrangular",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 20,
+     "quote": "20 participants (infobox)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "two groups of ten (A and B)",
+     "quote": "Los equipos se dividieron en dos grupos de diez integrantes cada uno",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin inside each group, 18 matches; top two per group to a two-legged knockout (semifinals, final)",
+     "quote": "jugaron a dos rondas por el sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "play-off for second place of Zone A: Velez Sarsfield 4-0 Argentinos Juniors, 22 July; knockout: extra time, then penalties",
+     "quote": "se definió al ganador con tiros desde el punto penal",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone to the final phase; bottom two per zone to a relegation quadrangular",
+     "quote": "Los dos primeros de cada zona clasificaron a la fase final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "relegation quadrangular of four clubs, two legs: the winner stays (Platense), the other three relegated: Gimnasia LP, Chacarita, Atlanta; Ferro Carril Oeste promoted (Primera B 1978 champion)",
+     "quote": "El ganador mantuvo la categoría, mientras que los tres últimos descendieron a la Primera División B",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate (champion) with the following Nacional winner (Libertadores 1980)",
+     "quote": "Clasificó de esta manera a la Copa Libertadores 1980",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1979_argentina-metropolitano-a",
+    "league_table_1979_argentina-metropolitano-b",
+    "league_table_1979_argentina-metropolitano-playoff",
+    "league_table_1979_argentina-metropolitano-semifinals",
+    "league_table_1979_argentina-metropolitano-final",
+    "league_table_1979_argentina-metropolitano-relegation-tournament"
+   ]
+  },
+  {
+   "id": "arg-1979-nacional",
+   "year": 1979,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 28,
+     "quote": "El número de participantes se redujo a 28",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "entrants",
+     "value": "16 Metropolitano + 8 plazas fijas + 4 Torneo Regional",
+     "quote": "page figures",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four groups of seven",
+     "quote": "Los equipos se dividieron en cuatro grupos de siete integrantes cada uno",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin plus one interzonal match per date (18 matches); two-legged knockout",
+     "quote": "Se disputó por eliminación directa, en series de ida y vuelta",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: away goals rule, then extra time, then penalties",
+     "quote": "se implementó la regla del gol de visitante",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone to the final round (8)",
+     "quote": "Los dos primeros de cada zona clasificaron a la ronda final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate won both; second place by a two-legged tie of the runners-up Velez Sarsfield and Union: Velez won 3-0 on aggregate",
+     "quote": "una serie de partidos a ida y vuelta",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1979_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1979_argentina-nacional-a",
+    "league_table_1979_argentina-nacional-b",
+    "league_table_1979_argentina-nacional-c",
+    "league_table_1979_argentina-nacional-d",
+    "league_table_1979_argentina-nacional-quarterfinals",
+    "league_table_1979_argentina-nacional-semifinals",
+    "league_table_1979_argentina-nacional-final"
+   ]
+  },
+  {
+   "id": "arg-1980-metropolitano",
+   "year": 1980,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 19,
+     "quote": "el número de participantes se redujo a 19",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 38 matchdays",
+     "quote": "se desarrolló en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "all not relegated to the Nacional",
+     "quote": "clasificaron al Nacional todos los demás participantes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "bottom three relegated: Quilmes, All Boys, Tigre; Tigre (Primera B 1979 champion) had come up; Talleres (Cordoba) admitted under Resolucion 1.309 (indirectly affiliated clubs reaching the Nacional finals in two of three consecutive years join the regular championships)",
+     "quote": "descendieron a Primera B los tres equipos que terminaron en los últimos lugares de la tabla",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate (Metropolitano winner, named so on the Nacional 1980 page) and the Nacional winner Rosario Central for the Libertadores 1981",
+     "quote": "Copa Libertadores 1981",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1980_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "sourced"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1980_argentina-metropolitano"
+   ]
+  },
+  {
+   "id": "arg-1980-nacional",
+   "year": 1980,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 28,
+     "quote": "con 28 equipos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "entrants",
+     "value": "17 Metropolitano + 7 plazas fijas + 4 Torneo Regional",
+     "quote": "page figures",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four zones of seven (A to D)",
+     "quote": "enfrentó a los que quedaban libres en su respectiva zona",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin plus one interzonal match per date (18 matches); two-legged knockout",
+     "quote": "a doble partido",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: away goals first, then extra time, then penalties; first phase 'por acumulación de puntos', no further criteria printed",
+     "quote": "away goals; extra time; penalties",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone",
+     "quote": "Los dos primeros de cada zona clasificaron a la fase final",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "Instituto incorporated to the 1981 regular tournament after a second consecutive final-phase appearance (Resolucion 1.309)",
+     "quote": "incorporated",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Rosario Central (champion over Racing Cordoba, 5-1 and 0-2) and River Plate (Metropolitano winner) for the Libertadores 1981",
+     "quote": "la clasificación para la Copa Libertadores 1981",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1980_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1980_argentina-nacional-a",
+    "league_table_1980_argentina-nacional-b",
+    "league_table_1980_argentina-nacional-c",
+    "league_table_1980_argentina-nacional-d"
+   ]
+  },
+  {
+   "id": "arg-1981-metropolitano",
+   "year": 1981,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 18,
+     "quote": "el número de participantes se redujo a 18",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 34 matchdays",
+     "quote": "en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "17 clubs to the Nacional, all except the last-placed",
+     "quote": "todos los participantes del certamen, excepto el que ocupó el último puesto",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "two last-placed relegated (the page names Colon and San Lorenzo); Sarmiento (Junin) up as Primera B 1980 champion; Instituto added under Resolucion 1.309; Nueva Chicago and Quilmes promoted for 1982",
+     "quote": "al haber ocupado ambos las dos últimas posiciones de la tabla",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "libertadores",
+     "value": "champion (the Nacional page names Boca Juniors as Metropolitano winner) for the Libertadores 1982",
+     "quote": "Clasificó a la Copa Libertadores 1982",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1981_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1981_argentina-metropolitano"
+   ],
+   "notes": "relegation clubs unclear on the es extract (Colon in 1981 is doubtful); re-read before promotion to core."
+  },
+  {
+   "id": "arg-1981-nacional",
+   "year": 1981,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 28,
+     "quote": "Fueron 28 equipos, 7 provenientes de las plazas fijas, 4 del Torneo Regional y 17 del Metropolitano",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four zones of seven",
+     "quote": "divididos en 4 zonas de 7 equipos cada una",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin plus two interzonal matches per date (A with C, B with D), 18 matches; two-legged knockout",
+     "quote": "Se disputó por eliminación directa, en series de ida y vuelta",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: away goals, then extra time, then penalties",
+     "quote": "se implementó la regla del gol de visitante",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone; first of one zone against second of the other (A-B, C-D)",
+     "quote": "top two qualified",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate (champion over Ferro Carril Oeste) and Boca Juniors (Metropolitano winner) for the Libertadores 1982",
+     "quote": "obtuvo el derecho a participar de la Copa Libertadores 1982",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1981_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1981_argentina-nacional-a",
+    "league_table_1981_argentina-nacional-b",
+    "league_table_1981_argentina-nacional-c",
+    "league_table_1981_argentina-nacional-d"
+   ]
+  },
+  {
+   "id": "arg-1982-metropolitano",
+   "year": 1982,
+   "tournament": "Metropolitano",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 19,
+     "quote": "Racing (Cordoba) joined under Resolucion 1.309; San Lorenzo absent after relegation",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin (36 matches per club)",
+     "quote": "El certamen se desarrolló en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "single play-off for 17th place: Union 1-0 Quilmes, neutral ground (Junin), 20 Feb 1983; Quilmes relegated",
+     "quote": "desempate por el descenso",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "Sarmiento (Junin) relegated directly, Quilmes after the 17th-place play-off; San Lorenzo and Temperley promoted for the Nacional 1983",
+     "quote": "descendieron a la Primera División B",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Estudiantes LP (champion, two points clear of Independiente) for the Libertadores 1983",
+     "quote": "Campeón. Clasificó a la Copa Libertadores 1983",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1982_argentina-metropolitano"
+   ]
+  },
+  {
+   "id": "arg-1982-nacional",
+   "year": 1982,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "18 regular tournament + 6 plazas fijas + 8 Torneo Regional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "four groups of eight",
+     "quote": "four groups of eight",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin plus two interzonal dates (16 matches), A with C and B with D; two-legged knockout",
+     "quote": "eliminación directa a doble partido",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: away goals first, then extra time, then penalties",
+     "quote": "away goals; extra time; penalties",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone; quarterfinals A v B and C v D",
+     "quote": "top two advanced",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed; Racing (Cordoba) incorporated into the regular tournaments under Resolucion 1.309",
+     "quote": "Resolution 1.309",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Ferro Carril Oeste (champion, beat Quilmes 0-0 and 2-0) for the Libertadores 1983",
+     "quote": "obtuvo así el derecho",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1982_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1982_argentina-nacional-a",
+    "league_table_1982_argentina-nacional-b",
+    "league_table_1982_argentina-nacional-c",
+    "league_table_1982_argentina-nacional-d"
+   ]
+  },
+  {
+   "id": "arg-1983-metropolitano",
+   "year": 1983,
+   "tournament": "Metropolitano",
+   "kind": "league+promedios",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 19,
+     "quote": "19 participants, single table",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 38 matchdays (one free date each)",
+     "quote": "dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "promedios revived (last used 1957-1963 per the page): the two lowest averages relegated, Racing Club (29.00) and Nueva Chicago (30.00); Atlanta and Chacarita Juniors replaced them for the Nacional 1984; San Lorenzo (Primera B 1982 champion) and Temperley (reduced tournament) promoted",
+     "quote": "sistema de promedio de puntos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Independiente (champion) with the Nacional champion Estudiantes LP (Libertadores 1984)",
+     "quote": "junto con el campeón del Nacional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1983_argentina-metropolitano"
+   ],
+   "notes": "The es extract says the averages ran over 'the last two regular tournaments'; the 1984 page says three seasons (1982-84). The 1983 window is unverified."
+  },
+  {
+   "id": "arg-1983-nacional",
+   "year": 1983,
+   "tournament": "Nacional",
+   "kind": "league+two-group-stages+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "19 regular tournament + 7 plazas fijas + 6 Torneo Regional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "first stage: eight zones of four (A-H); second stage: eight zones of three (the 24 qualifiers re-drawn)",
+     "quote": "Los tres primeros de cada zona clasificaron a la segunda fase",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "first stage double round-robin (6 matches); second stage double round-robin plus four interzonal dates with the paired zone (6 matches); then a 16-team two-legged knockout",
+     "quote": "stage description",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: extra time on a level aggregate, then penalties; group tie-breaks not printed",
+     "quote": "as printed on the page",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top three of each first-stage zone (24); top two of each second-stage zone (16) to the knockout",
+     "quote": "Los tres primeros de cada zona clasificaron a la segunda fase",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Estudiantes LP (champion over Independiente on aggregate) and Independiente (Metropolitano winner) for the Libertadores 1984",
+     "quote": "as printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1983_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1983_argentina-nacional-first-stage-a..h",
+    "league_table_1983_argentina-nacional-second-stage-a..h"
+   ],
+   "notes": "First-stage zone clubs as printed: A Velez, Newell's, Altos Hornos Zapla, Kimberley; B Independiente, Argentinos, San Martin T, Chaco For Ever; C San Lorenzo, Rosario Central, Juventud Antoniana, Atletico Santa Rosa; D Huracan, Racing Club, Renato Cesarini, Atletico Concepcion; E Boca, Platense, Instituto, Gimnasia y Esgrima M; F Talleres C, Ferro, Temperley, Estudiantes RC; G Loma Negra, Nueva Chicago, River, Andino; H Racing C, Estudiantes LP, Union, Union San Vicente. The last 10,241 characters of the es page were not read."
+  },
+  {
+   "id": "arg-1984-metropolitano",
+   "year": 1984,
+   "tournament": "Metropolitano",
+   "kind": "league+promedios",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 19,
+     "quote": "19 participants",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin (the page lists 38 dates but the table shows 36 matches per club; unexplained)",
+     "quote": "dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "two lowest of the promedios table over the last three seasons (1982-84): Atlanta (24.00) and Rosario Central (30.66) relegated; replaced for the Nacional 1985 by Deportivo Espanol and Gimnasia y Esgrima LP; the page also lists Atlanta (Primera B champion) and Chacarita (reduced tournament) as promoted, which belongs to the previous cycle",
+     "quote": "los equipos que ocuparon los dos últimos lugares en la tabla de promedios de las tres últimas temporadas",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "libertadores",
+     "value": "Argentinos Juniors (champion, decided on the last matchday, no play-off) with the Nacional 1984 champion Ferro Carril Oeste (Libertadores 1985)",
+     "quote": "Debió esperar para su consagración hasta la última fecha",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1984_argentina-metropolitano"
+   ]
+  },
+  {
+   "id": "arg-1984-nacional",
+   "year": 1984,
+   "tournament": "Nacional",
+   "kind": "league+knockout",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "19 regular + 7 plazas fijas + 6 Torneo Regional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "eight zones of four (A-H)",
+     "quote": "jugaron a dos rondas por el sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin (6 matches); 16-team two-legged knockout with predetermined first-round pairings",
+     "quote": "as printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "knockout: extra time on a level aggregate, then penalties; group ranking criteria not printed",
+     "quote": "as printed on the page",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two of each zone",
+     "quote": "the top two of each zone advanced",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Ferro Carril Oeste (champion over River Plate) for the Libertadores 1985",
+     "quote": "el derecho de participar en la Copa Libertadores 1985",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1984_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1984_argentina-nacional-a",
+    "league_table_1984_argentina-nacional-b",
+    "league_table_1984_argentina-nacional-c",
+    "league_table_1984_argentina-nacional-d",
+    "league_table_1984_argentina-nacional-e",
+    "league_table_1984_argentina-nacional-f",
+    "league_table_1984_argentina-nacional-g",
+    "league_table_1984_argentina-nacional-h"
+   ]
+  },
+  {
+   "id": "arg-1985-nacional",
+   "year": 1985,
+   "tournament": "Nacional",
+   "kind": "league+winners-round+losers-round",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 32,
+     "quote": "19 regular + 6 plazas fijas + 7 Torneo Regional",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "zones",
+     "value": "eight zones (A-H) of four",
+     "quote": "as printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin (6 matches); winners' round of 16 (octavos and final two-legged, quarterfinals and semifinals single neutral matches); losers' round of seven single-elimination phases (first two-legged); the winners'-round winner met the losers'-round winner in a neutral final, with a rematch if the losers'-round winner won",
+     "quote": "se disputaron en series de ida y vuelta",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "extra time, then penalties in every round",
+     "quote": "De persistir la igualdad, se definió con tiros desde el punto penal",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "qualification",
+     "value": "top two per zone to the winners' round; bottom two to the losers' round; the winners'-round final loser entered the losers' round",
+     "quote": "Los dos primeros de cada zona clasificaron a la ronda de ganadores",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "not printed",
+     "quote": "",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "libertadores",
+     "value": "Argentinos Juniors won but was already in the Libertadores as holder, so its pre-Libertadores place went to the runner-up Velez Sarsfield",
+     "quote": "fue reemplazado por el subcampeón",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1985_(Argentina)"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "zone_club_tables_in_staging": [
+    "league_table_1985_argentina-nacional-a",
+    "league_table_1985_argentina-nacional-b",
+    "league_table_1985_argentina-nacional-c",
+    "league_table_1985_argentina-nacional-d",
+    "league_table_1985_argentina-nacional-e",
+    "league_table_1985_argentina-nacional-f",
+    "league_table_1985_argentina-nacional-g",
+    "league_table_1985_argentina-nacional-h"
+   ],
+   "notes": "Only 100,000 of 160,109 characters read; the page's intro and its match records disagree on which leg went to which team."
+  },
+  {
+   "id": "arg-1985-86-primera",
+   "year": 1985,
+   "tournament": "Primera 1985-86 with Octogonal reclasificatorio and Liguilla pre-Libertadores",
+   "kind": "league+octogonal+liguilla",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 19,
+     "quote": "19 participants (infobox); the RSSSF table lists 19",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg86.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "Se disputó a dos ruedas por el sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 36 matches per club",
+     "quote": "Se disputó a dos ruedas por el sistema de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "promedios over the last three tournaments, 'calculados por última vez dividiendo el puntaje obtenido por el número de temporadas jugadas'; Chacarita Juniors (27.50) relegated directly to the new Nacional B; Huracan (30.33, 18th) played the Octogonal reclasificatorio against the seven best of the Primera B Apertura 1986 and was relegated; RSSSF: Deportivo Italiano promoted by winning the Octogonal final",
+     "quote": "calculados por última vez dividiendo el puntaje obtenido por el número de temporadas jugadas",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg86.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "River Plate (champion) and Argentinos Juniors (holder); Liguilla pre-Libertadores: five clubs from the championship, six from the Torneo Regional and Velez Sarsfield (Nacional 1985 runner-up, in Argentinos' place); winner Boca Juniors (es: over Newell's 4-3 on aggregate); RSSSF: two-legged 1/8 finals, quarterfinals, semifinals and final",
+     "quote": "5 teams from Primera División championship / 6 teams from Interior tournament (RSSSF)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg86.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promotion_into_first",
+     "value": "es promotion section: Deportivo Espanol and Gimnasia y Esgrima LP promoted from Primera B; RSSSF: Deportivo Italiano promoted (Octogonal winner); the two statements are about different cycles",
+     "quote": "promotion section",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1985-86_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg86.html"
+     ],
+     "confidence": "differs"
+    }
+   ]
+  },
+  {
+   "id": "arg-1986-87-primera",
+   "year": 1986,
+   "tournament": "Primera 1986-87 with Liguilla pre-Libertadores",
+   "kind": "league+liguilla",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 20,
+     "quote": "el número de 20 equipos participantes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg87.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 38 matches",
+     "quote": "Se jugó en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "not printed in either source; 2 implied",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg87.html"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "relegation tie-break: Platense 2-0 Temperley, 6 May 1987 (average 0.790 each)",
+     "quote": "Temperley empató en promedio con Platense (0,790) y perdió el desempate",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg87.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "promedios of the last three tournaments ('2 worst averages (points/matches)'): Deportivo Italiano (0.605) and Temperley relegated to the Nacional B; promoted for the season: Rosario Central (Primera B 1985 champion), Racing Club (reduced tournament), Deportivo Italiano (Octogonal 1986)",
+     "quote": "Relegation was defined by the 2 worst averages (points/matches) of the last",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg87.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "Rosario Central (champion) directly; Liguilla pre-Libertadores by knockout with leg and return (quarterfinals, semifinals, final): five clubs from the championship plus Deportivo Armenio (Nacional B champion), Banfield and Belgrano; winner Independiente over Boca Juniors; both sources label the edition 1987",
+     "quote": "por eliminación directa, con partido y revancha",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1986-87_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg87.html"
+     ],
+     "confidence": "sourced"
+    }
+   ],
+   "notes": "RSSSF: Independiente 'won by goal difference' in a quarterfinal on aggregate 2-1 (goal difference as the first Liguilla tie-break, as printed for 1987-88)."
+  },
+  {
+   "id": "arg-1987-88-primera",
+   "year": 1987,
+   "tournament": "Primera 1987-88 with Liguilla pre-Libertadores and Liguilla Clasificacion",
+   "kind": "league+liguilla",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 20,
+     "quote": "20 clubs in the table",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1987-88_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg88.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1987-88_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin; Liguilla pre-Libertadores: clubs 2nd to 8th, quarterfinals, semifinals and final, each over two legs",
+     "quote": "Position 2 to 8: Liguilla Pre-Libertadores tournament",
+     "source": [
+      "https://www.rsssf.org/tablesa/arg88.html"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (not printed); Instituto 2 points deducted",
+     "quote": "Instituto: 2 points deducted",
+     "source": [
+      "https://www.rsssf.org/tablesa/arg88.html"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "position 8 decided by goal difference; Liguilla drawn ties: goal difference first, then position in the previous Primera championship; relegation tie: Racing (Cordoba) v Union (Santa Fe) 1-1 after extra time, Racing won 5-4 on penalties, 8 June 1988",
+     "quote": "Matches drawn were defined by position in the previous Primera División championship",
+     "source": [
+      "https://www.rsssf.org/tablesa/arg88.html"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "two worst promedios (points/matches) of the last three seasons: Banfield relegated directly, Union (SF) after the tie with Racing (C); Deportivo Armenio and Banfield listed as promoted from the Nacional B 1986-87 on the es page (page inconsistency)",
+     "quote": "Relegation was defined by the 2 worst averages (points/matches) of the last three seasons",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1987-88_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg88.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "Newell's Old Boys (champion) and the Liguilla pre-Libertadores winner San Lorenzo (over Racing Club 2-1 on aggregate per es); both sources label it Libertadores 1988; the Liguilla Clasificacion feeds the next Liguilla (Platense)",
+     "quote": "Libertadores cup 1988: Newell's Old Boys",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1987-88_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg88.html"
+     ],
+     "confidence": "sourced"
+    }
+   ],
+   "notes": "The es page carried an embedded instruction block, ignored."
+  },
+  {
+   "id": "arg-1988-89-primera",
+   "year": 1988,
+   "tournament": "Primera 1988-89 with Liguilla pre-Libertadores and Torneo Clasificacion",
+   "kind": "league+penalty-point+liguilla",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 20,
+     "quote": "20 participants",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg89.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "none; Apertura (first round) then the second round in one table",
+     "quote": "en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 11 Sep 1988 to 28 May 1989 (break 22 Dec to 28 Jan)",
+     "quote": "en dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "points_win",
+     "value": "3 for a win, 1 for a draw",
+     "quote": "In this season were give 3 points to winner, and 1 when a match ended tied",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg89.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "penalty_point",
+     "value": "drawn matches were settled by a penalty shootout at the end of the match: es page 'un punto extra' to the shootout winner; RSSSF full table '3 points to winner, 2 points to winner on P.K. and 1 point to loser on P.K.'; dropped the next tournament",
+     "quote": "tiros desde el punto penal / 3 points to winner, 2 points to winner on P.K. and 1 point to loser on P.K.",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg89.html"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "tiebreak",
+     "value": "Liguilla drawn ties: goal difference first, then position in the previous Primera championship (RSSSF)",
+     "quote": "Matches drawn were defined by goal differece in first instance",
+     "source": [
+      "https://www.rsssf.org/tablesa/arg89.html"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "promedios of the last three seasons with 2 points per win (the shootout point not counted): Deportivo Armenio and San Martin (Tucuman) relegated to the Nacional B; es lists Mandiyu and San Martin (T) as promoted from the Nacional B 1987-88 (page contradiction)",
+     "quote": "Se contabilizó 2 puntos por victoria de la temporada 1988-89",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg89.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "Apertura: top two (Racing Club and Boca Juniors) to the Libertadores 1989; Independiente (champion) directly for 1990; the Liguilla pre-Libertadores gave the second 1990 place: es says River Plate beat San Lorenzo in the final; the RSSSF extract shows a Boca v San Lorenzo final won by San Lorenzo 4-0 in the second leg and no overall winner",
+     "quote": "los equipos que ocuparon las dos primeras posiciones fueron clasificados a la Copa Libertadores 1989",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1988-89_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg89.html"
+     ],
+     "confidence": "differs"
+    }
+   ],
+   "notes": "Liguilla qualifiers per RSSSF: Boca Juniors, Deportivo Espanol, River Plate, San Lorenzo, Talleres (Cordoba), Argentinos Juniors and Platense (winner of the 1987/88 Clasificacion). es: winners' round 'Torneo Octogonal' (six best of the final table plus Chaco For Ever and Platense); losers' round 'Torneo Clasificacion'."
+  },
+  {
+   "id": "arg-1967-formats",
+   "year": 1967,
+   "tournament": "Metropolitano, Nacional and sub-tournaments (Promocional, Petit, Reclasificatorio)",
+   "kind": "1965-72 composite",
+   "rules": [
+    {
+     "field": "teams",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Metropolitano 22 (2x11), Nacional 16",
+      "second_read_en_wikipedia": "22 in two groups of 11; Nacional 16"
+     },
+     "quote": "The first round saw the 22 teams divided into two groups of 11.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "nacional_places",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "places 1-6 of each group + 4 Regional winners",
+      "second_read_en_wikipedia": "places 1-6 of each group (12) + 4 Regional"
+     },
+     "quote": "The top two teams in each group would advance to the semifinals and qualify for the Campeonato Nacional; the next four teams would qualify to the Campeonato Nacional; twelve qualified from the Metropolitano, and four qualified from the Regional Tournament.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promocional",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "places 7-8 of each group + 4 Regional runners-up, 8 clubs",
+      "second_read_en_wikipedia": "places 7-8 + the four runners-up of Torneo Regional"
+     },
+     "quote": "the next two teams would go to the Promocional tournament ... the four runners-up of Torneo Regional",
+     "source": [
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "reclasificatorio",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "places 9-11 (6 clubs) + top 4 of Primera B, 10 clubs",
+      "second_read_en_wikipedia": "same; top six stay/promoted, bottom four remain/relegated"
+     },
+     "quote": "the bottom three teams would go to the Reclasificatorio; the top six teams would stay/be promoted in Primera Division, while the bottom four teams would remain/be relegated to Primera B.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promotion_relegation",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Tigre, Los Andes promoted; Union (SF), Deportivo Espanol relegated",
+      "second_read_en_wikipedia": "Union (SF) and Deportivo Espanol relegated (infobox lists both under promoted and relegated: page error)"
+     },
+     "quote": "Unión de Santa Fe and Deportivo Español were relegated",
+     "source": [
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "tie_break",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "not printed",
+      "second_read_en_wikipedia": "not printed"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "notes": "Copied from staged RP-ARG67 (RSSSF read) and RP-ARG67B (en Wikipedia second read; agrees->sourced, differs->differs, not_printed/adds->unverified). Libertadores places for these years: gamedata season-1965 qualification.json. Dates, tables and the full RSSSF text: staging proposed/arg_1967_formats_RP-ARG67.json. Zone clubs: league_table_1967_argentina-metropolitano-a/b."
+  },
+  {
+   "id": "arg-1968-formats",
+   "year": 1968,
+   "tournament": "Metropolitano, Nacional and sub-tournaments (Promocional, Petit, Reclasificatorio)",
+   "kind": "1965-72 composite",
+   "rules": [
+    {
+     "field": "teams",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Metropolitano 22 (2x11), Nacional 16",
+      "second_read_en_wikipedia": "22 in Group A and B of 11; Nacional table lists 16"
+     },
+     "quote": "The Nacional table lists 16 teams, each playing 15 matches.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "nacional_places",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "12 Metropolitano (places 1-6 per group) + 4 interior",
+      "second_read_en_wikipedia": "page does not say how teams qualified"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "promocional",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "8 clubs, 26 Aug-1 Dec, Banfield champion",
+      "second_read_en_wikipedia": "places 7-8 of each zone + four Torneo Regional final losers; 26 Aug to 30 Nov; Banfield won, no official title"
+     },
+     "quote": "Teams placed 7th and 8th in each zone of Campeonato Metropolitano, plus four teams that lost Torneo Regional finals (ran 26 August to 30 November).",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "reclasificatorio",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "10 clubs, 18 matches, 2 Aug-7 Dec, Quilmes champion, Ferro and Tigre relegated",
+      "second_read_en_wikipedia": "places 9-11 (6) + 4 Primera B; double round-robin 2 Aug-7 Dec; first six stay/promoted, last four remain/relegated; Quilmes won; Ferro and Tigre relegated"
+     },
+     "quote": "The first six would remain in or be promoted to Primera Division, and the last four would remain in or be relegated to Primera B.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promotion_relegation",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Union (SF) and Deportivo Moron promoted, Ferro and Tigre relegated",
+      "second_read_en_wikipedia": "infobox: promoted Los Andes and Tigre, relegated Ferro and Tigre (Tigre in both; page internally inconsistent)"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "nacional_playoff",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "three clubs level on 22 pts played a playoff, Velez champion",
+      "second_read_en_wikipedia": "Velez, River Plate, Racing finished equal on points, playoff held at San Lorenzo stadium"
+     },
+     "quote": "finished equaled on points",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "tie_break",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "not printed",
+      "second_read_en_wikipedia": "no goal-difference or average rule named"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1968_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "notes": "Copied from staged RP-ARG67 (RSSSF read) and RP-ARG67B (en Wikipedia second read; agrees->sourced, differs->differs, not_printed/adds->unverified). Libertadores places for these years: gamedata season-1965 qualification.json. Dates, tables and the full RSSSF text: staging proposed/arg_1967_formats_RP-ARG67.json. Zone clubs: league_table_1968_argentina-metropolitano-a/b."
+  },
+  {
+   "id": "arg-1969-formats",
+   "year": 1969,
+   "tournament": "Metropolitano, Nacional and sub-tournaments (Promocional, Petit, Reclasificatorio)",
+   "kind": "1965-72 composite",
+   "rules": [
+    {
+     "field": "teams",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Metropolitano 22 (2x11), Nacional 18, 17 rounds",
+      "second_read_en_wikipedia": "22 in two groups of 11; Nacional 18, 17 matches each"
+     },
+     "quote": "Nacional: 18 teams. The standings show 17 matches per team.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "nacional_places",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "12 Metropolitano (places 1-6 per group) + Petit winner + 5 regional",
+      "second_read_en_wikipedia": "3rd of each group marked 'to Campeonato Nacional'; Union (SF) from Petit; no count of regional qualifiers"
+     },
+     "quote": "Unión (SF) qualified from the Petit Tournament.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "petit",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "4 clubs (Union SF, Newell's, Rosario Central, Gimnasia LP = places 7-8), winner to Nacional (Union)",
+      "second_read_en_wikipedia": "same four clubs; Union won and went to Nacional; Newell's second to Reclasificatorio"
+     },
+     "quote": "Unión won the group and advanced to the Nacional. Newell's finished second and went to the Reclasificatorio.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "reclasificatorio",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "A: 9 clubs (places 9-11 + Gimnasia, Newell's, Central from Petit); bottom two Moron, Banfield + Ferro, San Telmo; Banfield stays, Moron relegated",
+      "second_read_en_wikipedia": "same 9; places 1-7 stay; Moron 8th, Banfield 9th to second step with Ferro and San Telmo; Banfield stays, Moron relegated; Los Andes won, no official title"
+     },
+     "quote": "Places 1-7 stayed in Primera División. Deportivo Morón (8th) and Banfield (9th) advanced to a second step.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promotion_relegation",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Moron relegated; Ferro, San Telmo stay in B",
+      "second_read_en_wikipedia": "intro: Moron and Union (SF) promoted; sections: Moron relegated; 'only one team relegated'"
+     },
+     "quote": "there was only one team relegated",
+     "source": [
+      "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "tie_break",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "River beat Boca on goal difference 35 to 34 for (semifinal); second-place playoff River 1-0, 3-2 San Lorenzo",
+      "second_read_en_wikipedia": "River advanced on 'goals for' difference 35-34; River-San Lorenzo two legs 1-0, 3-2"
+     },
+     "quote": "River advanced on goals-for difference (35-34), per the page's note.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1969_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    }
+   ],
+   "notes": "Copied from staged RP-ARG67 (RSSSF read) and RP-ARG67B (en Wikipedia second read; agrees->sourced, differs->differs, not_printed/adds->unverified). Libertadores places for these years: gamedata season-1965 qualification.json. Dates, tables and the full RSSSF text: staging proposed/arg_1967_formats_RP-ARG67.json. Zone clubs: league_table_1969_argentina-metropolitano-a/b."
+  },
+  {
+   "id": "arg-1970-formats",
+   "year": 1970,
+   "tournament": "Metropolitano, Nacional and sub-tournaments (Promocional, Petit, Reclasificatorio)",
+   "kind": "1965-72 composite",
+   "rules": [
+    {
+     "field": "teams",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Metropolitano 21, single group, 20 matches; Nacional 20 (2x10)",
+      "second_read_en_wikipedia": "21 teams single round-robin, 20 matches; Nacional 20 in two groups of 10"
+     },
+     "quote": "Twenty teams were split into two groups of 10. The top two in each group advanced to single-match semifinals at neutral venues.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "nacional_places",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "places 1-12 of Metropolitano + 2 Petit + 6 interior",
+      "second_read_en_wikipedia": "page does not state how many Metropolitano teams qualified; River marked qualifying; Chacarita (13th) to Petit"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "petit",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Petit Torneo 2-16 Aug: Estudiantes, Chacarita to Nacional; Quilmes, Huracan to Reclasificatorio",
+      "second_read_en_wikipedia": "same four clubs, three matches each; Estudiantes and Chacarita to Nacional; Quilmes to Reclasificatorio"
+     },
+     "quote": "Estudiantes and Chacarita finished on top and went to the Nacional. Quilmes went to the Reclasificatorio.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "reclasificatorio",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "7 clubs; Colon and Quilmes to Reclasificatorio de Primera with Ferro and Almirante Brown; Ferro promoted, Colon stays, Quilmes relegated; Union and Lanus relegated",
+      "second_read_en_wikipedia": "same seven (Los Andes, Huracan, Argentinos, Colon, Quilmes, Union, Lanus), 12 matches each; same outcomes"
+     },
+     "quote": "Unión and Lanús were relegated.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promotion_relegation",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Ferro promoted; Union, Lanus, Quilmes relegated",
+      "second_read_en_wikipedia": "Ferro promoted via Reclasificatorio de Primera; relegated Lanus, Quilmes, Union (SF)"
+     },
+     "quote": "The page lists three relegated clubs: Lanús, Quilmes, and Unión (SF).",
+     "source": [
+      "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "tie_break",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Independiente and River both 27 pts; tie rule not printed",
+      "second_read_en_wikipedia": "Independiente took the title by goals-for difference (43-42)"
+     },
+     "quote": "goals for difference (43-42)",
+     "source": [
+      "https://en.wikipedia.org/wiki/1970_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "notes": "Copied from staged RP-ARG67 (RSSSF read) and RP-ARG67B (en Wikipedia second read; agrees->sourced, differs->differs, not_printed/adds->unverified). Libertadores places for these years: gamedata season-1965 qualification.json. Dates, tables and the full RSSSF text: staging proposed/arg_1967_formats_RP-ARG67.json."
+  },
+  {
+   "id": "arg-1971-formats",
+   "year": 1971,
+   "tournament": "Metropolitano, Nacional and sub-tournaments (Promocional, Petit, Reclasificatorio)",
+   "kind": "1965-72 composite",
+   "rules": [
+    {
+     "field": "teams",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Metropolitano 19, 36 matches; Nacional 28 (2x14)",
+      "second_read_en_wikipedia": "19 clubs listed; double round-robin; Nacional 28 in groups of 14"
+     },
+     "quote": "returning to a double round-robin format",
+     "source": [
+      "https://en.wikipedia.org/wiki/1971_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "nacional_places",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "17 of 19 Metropolitano (derived) + 11 interior (7 Regional + 4 league performance)",
+      "second_read_en_wikipedia": "not stated; groups hold 17 of the 19 (only Los Andes, Platense absent); no interior count or rule"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1971_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "promotion_relegation",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Los Andes, Platense relegated; Lanus promoted from B",
+      "second_read_en_wikipedia": "relegated Los Andes and Platense, number 'reduced to two' from four planned; Ferro promoted (as 1970 B champion)"
+     },
+     "quote": "the number of relegated teams was reduced to two",
+     "source": [
+      "https://en.wikipedia.org/wiki/1971_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tie_break",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Group B second place by goal difference (San Lorenzo 18, Boca 17)",
+      "second_read_en_wikipedia": "semifinal Independiente 2-2 San Lorenzo decided by penalty shootout 9-8; goal-difference note not printed"
+     },
+     "quote": "drew 2-2 and were decided by penalty shootout (9-8)",
+     "source": [
+      "https://en.wikipedia.org/wiki/1971_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "notes": "Copied from staged RP-ARG67 (RSSSF read) and RP-ARG67B (en Wikipedia second read; agrees->sourced, differs->differs, not_printed/adds->unverified). Libertadores places for these years: gamedata season-1965 qualification.json. Dates, tables and the full RSSSF text: staging proposed/arg_1967_formats_RP-ARG67.json."
+  },
+  {
+   "id": "arg-1972-formats",
+   "year": 1972,
+   "tournament": "Metropolitano, Nacional and sub-tournaments (Promocional, Petit, Reclasificatorio)",
+   "kind": "1965-72 composite",
+   "rules": [
+    {
+     "field": "teams",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Metropolitano 18, 34 rounds; Nacional 26 (2x13)",
+      "second_read_en_wikipedia": "18 listed, 34 matches each; Nacional 26 in groups of 13"
+     },
+     "quote": "26 teams, split into Group A and Group B of 13 each.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1972_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "nacional_places",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "all 18 Metropolitano (derived) + 8 interior (4 league performance + 4 Regional)",
+      "second_read_en_wikipedia": "not stated; interior qualification not explained"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1972_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "nacional_format",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Group A winner straight to final; A runner-up v B winner semifinal",
+      "second_read_en_wikipedia": "same"
+     },
+     "quote": "Group A's top club went directly to the final, and its runner-up went to the semifinal. Group B's top club went to the semifinal.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1972_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "reclasificatorio",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "6 clubs = places 13-18 (Estudiantes LP, Atlanta, Gimnasia LP, Ferro, Lanus, Banfield); Banfield and Lanus relegated",
+      "second_read_en_wikipedia": "same six clubs, five matches each; Banfield and Lanus relegated via Reclasificatorio"
+     },
+     "quote": "The two clubs with the lowest points earned were relegated.",
+     "source": [
+      "https://en.wikipedia.org/wiki/1972_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "promotion_relegation",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "Banfield (7), Lanus (14) relegated",
+      "second_read_en_wikipedia": "Lanus the only team promoted from lower division; Banfield and Lanus relegated"
+     },
+     "quote": "the only team promoted from the lower division",
+     "source": [
+      "https://en.wikipedia.org/wiki/1972_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "tie_break",
+     "value": {
+      "first_read_RSSSF_RP-ARG67": "not printed",
+      "second_read_en_wikipedia": "no rule; final decided in extra time (San Lorenzo 1-0 River aet)"
+     },
+     "quote": "",
+     "source": [
+      "https://en.wikipedia.org/wiki/1972_Argentine_Primera_Divisi%C3%B3n"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "notes": "Copied from staged RP-ARG67 (RSSSF read) and RP-ARG67B (en Wikipedia second read; agrees->sourced, differs->differs, not_printed/adds->unverified). Libertadores places for these years: gamedata season-1965 qualification.json. Dates, tables and the full RSSSF text: staging proposed/arg_1967_formats_RP-ARG67.json."
+  },
+  {
+   "id": "arg-1965-primera",
+   "year": 1965,
+   "tournament": "Primera",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 18,
+     "quote": "aumentó a 18",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg65.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "zones",
+     "value": "none",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "double round-robin, 34 matches per club, 18 Apr to 19 Dec 1965",
+     "quote": "dos ruedas de todos contra todos",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg65.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "points_win",
+     "value": "2 (derived from tables, not printed)",
+     "quote": "not printed on the page; the standings imply 2 points for a win and 1 for a draw (derived from the table, not a printed rule)",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "tiebreak",
+     "value": "not printed",
+     "quote": "not printed",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "no relegation: suspended for a third consecutive year although the promedios system was in force; es: Lanus (1st) and Platense (2nd) promoted from Primera B, a later section says Colon and Quilmes promoted for 1966 (the RSSSF read says Colon and Quilmes promoted from B)",
+     "quote": "No hubo descensos a la Primera B",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg65.html"
+     ],
+     "confidence": "differs"
+    },
+    {
+     "field": "libertadores",
+     "value": "two places for the Libertadores 1966: Boca Juniors (champion) and River Plate (runner-up); first edition with two representatives per country; the holders Independiente enter separately (gamedata season-1965 qualification.json)",
+     "quote": "Fue esa la primera edición del máximo torneo sudamericano de la que tomaron parte dos representantes por país",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1965_(Argentina)"
+     ],
+     "confidence": "sourced"
+    }
+   ]
+  },
+  {
+   "id": "arg-1966-primera",
+   "year": 1966,
+   "tournament": "Primera",
+   "kind": "league",
+   "rules": [
+    {
+     "field": "clubs",
+     "value": 20,
+     "quote": "Con los descensos anulados y el ascenso de Colón y Quilmes",
+     "source": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1966_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg66.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "rounds_legs",
+     "value": "two rounds, 38 matchdays, 6 Mar to 8 Dec 1966",
+     "quote": "staged RP-ARG67 note",
+     "source": [
+      "https://www.rsssf.org/tablesa/arg66.html"
+     ],
+     "confidence": "unverified"
+    },
+    {
+     "field": "relegation_promotion",
+     "value": "relegation annulled after round 37 with Colon last; Union (Santa Fe) promoted from B; Deportivo Espanol won a promotion play-off in Jan 1967; es: promedios 'nuevamente suspendido'",
+     "quote": "annulled after round 37",
+     "source": [
+      "https://www.rsssf.org/tablesa/arg66.html",
+      "https://rsssf.org/tablesa/arg2-66.html"
+     ],
+     "confidence": "sourced"
+    },
+    {
+     "field": "libertadores",
+     "value": "Libertadores 1967: champion and runner-up of the feeding year plus the holders (gamedata qualification.json, until 1967)",
+     "quote": "gamedata season-1965 qualification.json",
+     "source": [
+      "https://en.wikipedia.org/wiki/1966_Copa_Libertadores"
+     ],
+     "confidence": "unverified"
+    }
+   ],
+   "notes": "Not re-read this lane; copied from staged RP-ARG67 '1965_1966' and rules_1965_RP-ARG65F."
+  }
+ ]
+}
