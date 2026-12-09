@@ -37,3 +37,10 @@ Ayr Tom McCreath 1964-66; Queen of the South Bobby Shearer (P/C) 1965-66 (board 
 
 ## Chairmen
 Third Lanark: Bill Hiddleston, called "club chairman" in the 1960s and at the 1967 liquidation, no term printed (from/to blank). The other 18 club articles name only the current chairman: not searched elsewhere.
+
+## Fold (RP-SCOT65, 2026-12-08)
+- `incoming/RP-SCOT65/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/chairmen_1965_66_RP-SCOT65.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/grounds_1965_66_RP-SCOT65.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/managers_1965_66_RP-SCOT65.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
