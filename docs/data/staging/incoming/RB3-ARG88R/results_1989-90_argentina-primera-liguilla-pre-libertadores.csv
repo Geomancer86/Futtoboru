@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1990-05-27,boca-juniors,deportivo-espanol-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg90.html,,semifinal,leg1,
+1990-05-27,club-atletico-independiente,rosario-central,1,1,,SRC:https://www.rsssf.org/tablesa/arg90.html,,semifinal,leg1,
+1990-05-30,rosario-central,club-atletico-independiente,1,3,,SRC:https://www.rsssf.org/tablesa/arg90.html,,semifinal,leg2,aet
+1990-05-31,deportivo-espanol-buenos-aires,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg90.html,Vélez Sarsfield,semifinal,leg2,
+1990-06-03,boca-juniors,club-atletico-independiente,1,0,,SRC:https://www.rsssf.org/tablesa/arg90.html,,final,leg1,
+1990-06-06,club-atletico-independiente,boca-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg90.html,,final,leg2,

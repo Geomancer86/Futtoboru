@@ -1,0 +1,21 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1988-89,1,club-atletico-independiente,38,22,11,5,58,32,84,printed note: Champion,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,2,boca-juniors,38,20,9,9,56,38,76,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,3,deportivo-espanol-buenos-aires,38,16,14,8,45,31,68,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,4,river-plate-buenos-aires,38,16,13,9,61,36,67,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,5,san-lorenzo-de-almagro,38,16,10,12,58,44,66,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,6,talleres-cordoba,38,16,12,10,48,43,65,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,7,argentinos-juniors,38,13,16,9,55,39,61,printed note: to Liguilla Pre-Libertadores,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,8,estudiantes-la-plata,38,15,12,11,53,41,61,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,9,racing-club-avellaneda,38,13,16,9,47,41,59,printed note: to Liguilla Clasificación; printed points include a deduction of 2 (re-sum 61 - 2 = 59); includes the 0-1 awarded v Boca Juniors (round 19),SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,10,gimnasia-y-esgrima-la-plata,38,10,16,12,31,30,57,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,11,velez-sarsfield,38,8,17,13,37,54,53,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,12,newells-old-boys,38,11,13,14,42,44,51,printed note: to Liguilla Clasificación; printed points include a deduction of 2 (re-sum 53 - 2 = 51); Ga includes the 0-1 charged to both sides in Newell's 0-0 Rosario Central (round 13),SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,13,rosario-central,38,10,16,12,49,55,51,"printed note: to Liguilla Clasificación; printed points include a deduction of 2 (re-sum 53 - 2 = 51); Ga includes the 0-1 charged to both sides in Newell's 0-0 Rosario Central (round 13); points include 2 for the unprinted shoot-out win v Instituto (round 12, inferred)",SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,14,deportivo-mandiyu,38,7,19,12,35,44,51,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,15,platense,38,11,11,16,36,51,50,printed note: to Liguilla Pre-Libertadores; winner Clasificación 87/88,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,16,racing-cordoba-1965,38,11,11,16,38,54,50,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,17,club-atletico-san-martin-tucuman,38,12,10,16,38,49,46,printed note: Relegated; worst average; printed points include a deduction of 2 (re-sum 48 - 2 = 46),SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,18,ferro-carril-oeste,38,8,14,16,35,43,45,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,19,deportivo-armenio-ar-unresolved,38,5,15,18,29,57,37,printed note: Relegated; worst average,SRC:https://www.rsssf.org/tablesa/arg89.html
+1988-89,20,instituto-atletico-central-cordoba,38,7,9,22,38,65,31,printed note: to Liguilla Clasificación,SRC:https://www.rsssf.org/tablesa/arg89.html
