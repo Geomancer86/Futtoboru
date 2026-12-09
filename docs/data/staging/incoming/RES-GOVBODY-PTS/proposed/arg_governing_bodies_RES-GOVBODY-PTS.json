@@ -1,0 +1,105 @@
+{
+  "batch": "RES-GOVBODY-PTS",
+  "part": 1,
+  "note": "Argentine governing bodies by date. es/en Wikipedia only, two reads per date. Disagreements kept in `disagreements`. Nothing inferred; null = not printed.",
+  "bodies": [
+    {
+      "id": "aafl-aaf-main",
+      "names_by_date": [
+        {"from": "1893-02-21", "name": "The Argentine Association Football League"},
+        {"from": "1903-02-11", "name": "Argentine Football Association", "note": "es AFA table 11 Feb 1903; en names list 1903-1912"},
+        {"from": "1912-02-01", "name": "Asociacion Argentina de Football", "note": "es table 1 Feb 1912; en 'February 1912'"},
+        {"from": "1915-03-02", "name": "Asociacion Argentina de Football", "note": "after the 22 Feb 1915 merger with the FAF (AFAF, 23 Dec 1914-2 Mar 1915 per es table)"},
+        {"from": "1926-11-28", "name": "Asociacion Amateurs Argentina de Football (AAmAF)", "note": "merger with the AAmF; en: merged body ran the 1927 season as 'Asociacion Amateur Argentina de Football'"},
+        {"from": "1931-06-20", "name": "Asociacion Argentina de Football Amateurs y Profesionales (AFAP)", "note": "es table: split 18 May 1931 (LAF created), renamed AFAP 20 Jun 1931, AAF again 24 Nov 1933; en names list 1931-1934 'Asociacion de Football Amateurs y Profesionales'"}
+      ],
+      "founded": "1893-02-21",
+      "ended": "1934-11-03",
+      "ended_how": "merged with the Liga Argentina de Football into the Asociacion del Football Argentino",
+      "status": "amateur at founding; es AFA page prints no amateur/professional statement for this body; the LAF page calls the LAF 'declaradamente profesional' against it",
+      "competitions_run": "es AFA: 1893 championship won by Lomas Athletic (first); parallel tournaments with the dissident bodies 1912-1914 and 1919-1926; full year-by-year list not read",
+      "sources": ["https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino", "https://en.wikipedia.org/wiki/Argentine_Football_Association"],
+      "quotes": ["es: 'Fue fundada por Alejandro Watson Hutton en Buenos Aires, el 21 de febrero de 1893'", "es: 'tuvo a Lomas Athletic como ganador' (1893)", "en: 'was founded on 21 February 1893 by Alexander Watson Hutton'", "en: Names list 1912-1927 'Asociacion Argentina de Football'"],
+      "existing_row": "core/era/bodies.json id aafl (nameHistory 1893-02-21, 1903, 1912, 1927, 1931, 1934-11-03)"
+    },
+    {
+      "id": "faf",
+      "names_by_date": [
+        {"from": "1912-06-14", "name": "Federacion Argentina de Football (FAF)"},
+        {"from": "1914-12-23", "name": "Asociacion y Federacion Argentina de Football (AFAF)", "note": "es table as relayed by the page read"}
+      ],
+      "founded": "1912-06-14",
+      "founded_note": "es AFA table prints a split on 14 Jun 1912; en: 'establishing an own league' in 1912",
+      "ended": "1915-02-22",
+      "ended_how": "merged back into the AAF (22 Feb 1915 es table); en: 'the league lasted until 1914, when its members rejoined'",
+      "status": null,
+      "competitions_run": "parallel tournaments 1912-1914",
+      "sources": ["https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino", "https://en.wikipedia.org/wiki/Argentine_Football_Association"],
+      "quotes": ["es: 'se produjo la irrupcion de la Federacion Argentina de Football'", "es: 'se disputaron torneos paralelos entre 1912 y 1914 y entre 1919 y 1926'", "en: 'establishing an own league, the Federacion Argentina de Football'; led by Ricardo Aldao (Gimnasia y Esgrima BA)"]
+    },
+    {
+      "id": "aamf",
+      "names_by_date": [
+        {"from": "1919", "name": "Asociacion Amateurs de Football (AAmF)"},
+        {"from": "1926-11-28", "name": "merged into Asociacion Amateurs Argentina de Football (AAmAF)"}
+      ],
+      "founded": "1919",
+      "founded_note": "exact day not printed by the AAmF page; es AFA table prints a split on 22 Sep 1919; the AAmF page prints 'el 31 de agosto estalló el conflicto' (conflict, not foundation); en: 'formed in 1919'",
+      "ended": "1926-11-28",
+      "ended_note": "es AFA table 28 Nov 1926; the AAmF page prints the presidential award (laudo conciliatorio, Alvear) on 19 Nov 1926; en: merged 1926, merged body plays 1927",
+      "status": "dissident, not recognised by FIFA at the time; page ties the split to 'amateurismo marron' (covert paid play); AFA later recognised its championships",
+      "competitions_run": "1919-1926 parallel championships (Primera Division, Division Intermedia, Segunda, Tercera)",
+      "sources": ["https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football", "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino", "https://en.wikipedia.org/wiki/Argentine_Football_Association"],
+      "quotes": ["es AAmF: 'organizo campeonatos paralelos entre 1919 y 1926'", "es AAmF: 'el 19 de noviembre de 1926 el presidente de la Nacion Marcelo T. de Alvear dicto un laudo conciliatorio'", "es AAmF: 'dando origen a la Asociacion Amateurs Argentina de Football'", "es AFA: 'en noviembre de 1926 se reunifico con el ente oficial'", "en: 'The second dissident league was formed in 1919 and named Asociacion Amateurs de Football'"]
+    },
+    {
+      "id": "aamaf",
+      "names_by_date": [
+        {"from": "1926-11-28", "name": "Asociacion Amateurs Argentina de Football (es) / Asociacion Amateur Argentina de Football (en, from the 1927 season)"}
+      ],
+      "founded": "1926-11-28",
+      "founded_note": "es AFA table merger date; en gives the 1927 season as the first of the merged body",
+      "ended": "1931-05-18",
+      "ended_how": "es table: split of 18 May 1931 creating the LAF; the body continued as AFAP (20 Jun 1931) and AAF (24 Nov 1933) until the 1934 fusion",
+      "status": null,
+      "status_note": "amateur by name only",
+      "competitions_run": null,
+      "sources": ["https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino", "https://en.wikipedia.org/wiki/Argentine_Football_Association"]
+    },
+    {
+      "id": "laf",
+      "names_by_date": [{"from": "1931", "name": "Liga Argentina de Football (LAF)"}],
+      "founded": "1931-05-19",
+      "founded_note": "LAF page prints 'El 19 de mayo de 1931 los clubes de mayor convocatoria ... formaron la Liga Argentina de Football, declaradamente profesional' (read twice); es AFA page: meeting 10 May 1931 and a split date of 18 May 1931",
+      "ended": "1934-11-03",
+      "ended_how": "fused with the AAF (Amateurs y Profesionales) into the Asociacion del Football Argentino; LAF page: 'el 3 de noviembre de ese ultimo ano se fusionaron'",
+      "status": "professional (es: 'oficializo el profesionalismo de la actividad, hasta ese momento encubierto'); not recognised by FIFA at the time",
+      "competitions_run": "professional Primera Division 1931-1934 (first round 31 May 1931, 18 teams); one second-division championship in 1934",
+      "sources": ["https://es.wikipedia.org/wiki/Liga_Argentina_de_Football", "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino", "https://en.wikipedia.org/wiki/Argentine_Football_Association"],
+      "quotes": ["es AFA: 'El 31 de mayo comenzo la era del campeonato profesional con 18 equipos'", "es LAF: 'que organizo los torneos profesionales entre 1931 y 1934'", "en: 'The first round of the professional championship was on 31 May 1931'"]
+    },
+    {
+      "id": "afa",
+      "names_by_date": [
+        {"from": "1934-11-03", "name": "Asociacion del Football Argentino"},
+        {"from": "1939-10-10", "name": "Asociacion del Futbol Argentino", "note": "es AFA succession table says 10 Oct 1939"},
+        {"from": "1946", "name": "Asociacion del Futbol Argentino", "note": "es AFA text 'en 1946 se produjo un nuevo cambio'; en footnote 'Translated into Spanish ... in 1946'; LAF page 'castellanizada en 1946'"}
+      ],
+      "founded": "1934-11-03",
+      "ended": null,
+      "status": "professional league; first tournament 1935 (es: 'organizo su primer torneo en 1935')",
+      "sources": ["https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino", "https://en.wikipedia.org/wiki/Argentine_Football_Association", "https://es.wikipedia.org/wiki/Liga_Argentina_de_Football"],
+      "quotes": ["en: 'merged with LAF on 3 November 1934 to form the Asociacion del Football Argentino'"]
+    }
+  ],
+  "disagreements": [
+    "AAmF merger: 28 Nov 1926 (es AFA table) vs 19 Nov 1926 (AAmF page, presidential award date; reunification followed)",
+    "AAmF start: 22 Sep 1919 (es AFA table split) vs 31 Aug 1919 (AAmF page, conflict broke out) vs 'formed in 1919' (en)",
+    "LAF founding: 19 May 1931 (LAF page, twice) vs meeting 10 May / split 18 May 1931 (es AFA page)",
+    "Spanish-ised name: 10 Oct 1939 (es AFA table) vs 1946 (es AFA text, en footnote, LAF page)",
+    "Merged body name 1927: 'Amateurs Argentina' (es) vs 'Amateur Argentina' (en)",
+    "en History says the 1931 body 'switched to Liga Argentina de Football'; es treats the LAF as a separate dissident body and the old body as AFAP",
+    "FAF end: 22 Feb 1915 (es table) vs 'until 1914' (en)"
+  ],
+  "unread": "es AFA page chars 100000-154552 and en AFA page chars 100000-107270 not read"
+}
