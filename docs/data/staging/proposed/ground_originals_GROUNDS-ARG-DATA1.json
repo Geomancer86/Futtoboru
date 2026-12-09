@@ -131,6 +131,14 @@
       "description": null,
       "works": null
     },
+    "club-atletico-tucuman-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Tucum%C3%A1n"
+      ],
+      "name": "Atlético Tucumán ground",
+      "opened": null,
+      "description": null
+    },
     "club-atletico-union-santa-fe-ground": {
       "sources": [
         "https://www.rsssf.org/tablesa/arg65.html"
@@ -230,6 +238,16 @@
       ],
       "description": null
     },
+    "godoy-cruz-antonio-tomba-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Deportivo_Godoy_Cruz_Antonio_Tomba"
+      ],
+      "name": "Godoy Cruz ground",
+      "opened": null,
+      "description": null,
+      "floodlights": null,
+      "works": null
+    },
     "guarani-antonio-franco-posadas-ground": {
       "sources": [
         "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
@@ -250,6 +268,16 @@
       ],
       "opened": null,
       "description": null
+    },
+    "instituto-atletico-central-cordoba-ground": {
+      "sources": [
+        "https://es.wikipedia.org/wiki/Instituto_Atl%C3%A9tico_Central_C%C3%B3rdoba"
+      ],
+      "name": "Instituto ground",
+      "opened": null,
+      "description": null,
+      "floodlights": null,
+      "works": null
     },
     "juventud-antoniana-salta-ground": {
       "sources": [
@@ -386,7 +414,8 @@
             "https://es.wikipedia.org/wiki/Estadio_Gigante_de_Arroyito"
           ]
         }
-      ]
+      ],
+      "name": "Rosario Central ground"
     },
     "san-lorenzo-de-almagro-ground": {
       "sources": [
@@ -441,7 +470,8 @@
             "https://es.wikipedia.org/wiki/Estadio_Jos%C3%A9_Amalfitani"
           ]
         }
-      ]
+      ],
+      "name": "Vélez Sarsfield ground"
     }
   }
 }

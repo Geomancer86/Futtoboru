@@ -65,7 +65,7 @@ def _bytes(tmp):
 def test_spec_change_propagates_revert_restores_second_run_is_a_noop(tmp_path, monkeypatch):
     import copy
     tmp = _stage(tmp_path)
-    gid = "velez-sarsfield-ground"
+    gid = "boca-juniors-ground"
     base = {g["id"]: g for g in json.loads((tmp / "grounds.json").read_text(encoding="utf-8"))}[gid]
     fg.apply(tmp)
     fixed = _bytes(tmp)
