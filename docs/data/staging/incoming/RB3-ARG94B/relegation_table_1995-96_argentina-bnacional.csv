@@ -1,0 +1,23 @@
+season,pos,club_id,pts_1993-94,pts_1994-95,pts_1995-96,pts_total,matches_played,average,status,source,average_computed
+1995-96,1,huracan-corrientes,,,54,54,42,1.286,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.2857
+1995-96,2,talleres-cordoba,47,,54,101,84,1.202,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.2024
+1995-96,3,godoy-cruz-antonio-tomba,,50,48,98,84,1.167,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.1667
+1995-96,4,quilmes-cricket-club,55,45,43,143,126,1.135,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.1349
+1995-96,5,club-atletico-de-rafaela,42,54,46,142,126,1.127,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.1270
+1995-96,6,club-atletico-san-martin-san-juan,,,46,46,42,1.095,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0952
+1995-96,7,instituto-atletico-central-cordoba,46,43,48,137,126,1.087,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0873
+1995-96,8,douglas-haig-ar-unresolved,41,45,48,134,126,1.063,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0635
+1995-96,9,club-atletico-union-santa-fe,43,44,46,133,126,1.056,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0556
+1995-96,10,club-de-gimnasia-y-tiro,,48,40,88,84,1.048,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0476
+1995-96,11,club-atletico-san-martin-tucuman,47,48,33,128,126,1.016,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0159
+1995-96,12,club-atletico-tucuman,45,32,49,126,126,1.000,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0000
+1995-96,13,nueva-chicago,46,41,39,126,126,1.000,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,1.0000
+1995-96,14,club-atletico-los-andes,,,41,41,42,"0.976; club printed twice in this table (positions 14,16), kept as printed",,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9762
+1995-96,15,all-boys,45,45,32,122,126,0.968,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9683
+1995-96,16,club-atletico-los-andes,,39,41,80,84,"0.952; club printed twice in this table (positions 14,16), kept as printed",,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9524
+1995-96,17,club-deportivo-moron,45,41,33,119,126,0.944,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9444
+1995-96,18,chacarita-juniors,,40,39,79,84,0.940,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9405
+1995-96,19,central-cordoba-rosario,34,39,43,116,126,0.921,,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9206
+1995-96,20,club-almirante-brown,38,39,38,115,126,0.913,Reclassification Tournament,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.9127
+1995-96,21,arsenal-de-sarandi,43,36,34,113,126,0.897,Reclassification Tournament,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.8968
+1995-96,22,club-atletico-tigre,,,27,27,42,0.643,Reclassification Tournament,SRC:https://www.rsssf.org/tablesa/arg2-96.html,0.6429

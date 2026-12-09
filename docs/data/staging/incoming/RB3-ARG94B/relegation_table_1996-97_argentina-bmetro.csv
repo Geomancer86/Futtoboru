@@ -1,0 +1,19 @@
+season,pos,club_id,pts_1994-95,pts_1995-96,pts_1996-97,pts_total,matches_played,average,status,source,average_computed
+1996-97,1,club-atletico-san-miguel,35,42,42,119,104,1.144,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.1442
+1996-97,3,defensa-y-justicia,41,31,46,118,104,1.135,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.1346
+1996-97,3,club-atletico-tigre,36,,41,77,68,1.132,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.1324
+1996-97,4,club-tristan-suarez,,40,36,76,70,1.086,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.0857
+1996-97,5,deportivo-laferrere-ar-unresolved,,36,40,76,70,1.086,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.0857
+1996-97,6,leandro-n-alem-1965,,,36,36,34,1.059,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.0588
+1996-97,7,club-atletico-san-telmo,,,36,36,34,1.059,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.0588
+1996-97,8,sportivo-dock-sud,44,27,36,107,104,1.029,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,1.0288
+1996-97,9,club-el-porvenir,30,31,42,103,104,0.990,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.9904
+1996-97,10,club-atletico-colegiales-argentina,,,33,33,34,0.971,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.9706
+1996-97,11,talleres-remedios-de-escalada,,41,25,66,70,0.943,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.9429
+1996-97,12,argentino-de-rosario-ar-unresolved,37,31,30,98,104,0.942,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.9423
+1996-97,13,argentino-de-quilmes,37,31,29,97,104,0.937,"printed average 0,937, total/matches = 0.9327",SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.9327
+1996-97,14,club-atletico-defensores-de-belgrano,36,31,24,91,104,0.875,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.8750
+1996-97,15,club-atletico-defensores-unidos,30,30,31,91,104,0.875,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.8750
+1996-97,16,deportivo-armenio-ar-unresolved,25,28,33,86,104,0.827,,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.8269
+1996-97,17,villa-dalmine,,,25,25,34,0.735,Relegated,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.7353
+1996-97,18,club-atletico-ferrocarril-midland,,,24,24,34,0.706,Relegated,SRC:https://www.rsssf.org/tablesa/arg3-97.html,0.7059
