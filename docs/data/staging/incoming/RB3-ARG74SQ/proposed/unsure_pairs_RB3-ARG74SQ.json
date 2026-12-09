@@ -1,0 +1,1557 @@
+[
+  {
+    "season": 1974,
+    "club": "banfield-athletic-club",
+    "printed": "Héctor Rodolfo VEIRA",
+    "id": "hector-rodolfo-veira-1946",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "banfield-athletic-club",
+    "printed": "Juan Carlos MERLO",
+    "id": "juan-carlos-merlo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "banfield-athletic-club",
+    "printed": "Ángel Manuel SILVA",
+    "id": "angel-manuel-silva-1942",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "banfield-athletic-club",
+    "printed": "Raúl Alberto GIUSTOZZI",
+    "id": "raul-alberto-giustozzi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "banfield-athletic-club",
+    "printed": "Carlos Alberto CAPUTO",
+    "id": "carlos-alberto-caputo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "banfield-athletic-club",
+    "printed": "Roberto Osvaldo LOPEZ",
+    "id": "roberto-osvaldo-lopez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "Eduardo Roberto MARASCO",
+    "id": "eduardo-marasco-1865-2",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "gimnasia-y-esgrima-la-plata",
+    "printed": "René Martín DAULTE",
+    "id": "rene-martin-daulte-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "velez-sarsfield",
+    "printed": "Hugo José GENTILETTI",
+    "id": "hugo-jose-gentiletti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "velez-sarsfield",
+    "printed": "Oscar Abel DOBBOLETTA",
+    "id": "oscar-abel-dobboletta-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "velez-sarsfield",
+    "printed": "Rubén MARTINUCCIO",
+    "id": "ruben-martinuccio-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "rosario-central",
+    "printed": "Aurelio José PASCUTTINI",
+    "id": "aurelio-pascuttini-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "rosario-central",
+    "printed": "Carlos Daniel AIMAR",
+    "id": "carlos-aimar-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "rosario-central",
+    "printed": "Mario Alberto KEMPES",
+    "id": "mario-kempes-1954",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "rosario-central",
+    "printed": "José Luis SALDAÑO",
+    "id": "jose-luis-saldano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "rosario-central",
+    "printed": "Mario Estanislao KILLER",
+    "id": "mario-killer-1951",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "rosario-central",
+    "printed": "Jorge Héctor GUERCI",
+    "id": "jorge-hector-guerci-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-huracan",
+    "printed": "Carlos Alberto BABINGTON",
+    "id": "carlos-babington-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-huracan",
+    "printed": "René Orlando HOUSEMAN",
+    "id": "rene-houseman-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-huracan",
+    "printed": "Héctor Jesús MARTINEZ",
+    "id": "hector-jesus-martinez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-huracan",
+    "printed": "Ibrahim HALLAR",
+    "id": "ibrahim-hallar-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-huracan",
+    "printed": "Rubén Norberto DIAZ",
+    "id": "ruben-norberto-diaz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Osvaldo CORTES",
+    "id": "osvaldo-roberto-cortes-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Carmelo Héctor GIULIANO",
+    "id": "carmelo-hector-giuliano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Victoriano Gerardo DOMINE",
+    "id": "victoriano-gerardo-domine-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Humberto Jorge MINUTTI",
+    "id": "humberto-jorge-minutti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Carlos Segundo QUIPILDOR",
+    "id": "carlos-segundo-quipildor-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Raúl Osvaldo SALA",
+    "id": "raul-osvaldo-sala-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "Jorge Amadeo ROSSI",
+    "id": "jorge-amadeo-rossi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "ZEZINHO",
+    "id": "jose-carlos-andrade-zezinho-1865",
+    "kind": "mononym-same-club"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "Carlos Enrique RASCHIA",
+    "id": "carlos-enrique-raschia-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "Osvaldo Simón GONZALEZ",
+    "id": "osvaldo-simon-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "Jorge Néstor KALISZUK",
+    "id": "jorge-nestor-kaliszuk-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "Roberto Luis ASTUDILLO",
+    "id": "roberto-luis-astudillo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "all-boys",
+    "printed": "Edgardo Luis CANTU",
+    "id": "edgardo-luis-cantu-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "racing-club-avellaneda",
+    "printed": "Carlos Vicente SQUEO",
+    "id": "carlos-squeo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "racing-club-avellaneda",
+    "printed": "Ángel Clemente ROJAS",
+    "id": "angel-clemente-rojas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "racing-club-avellaneda",
+    "printed": "Néstor Antonio CHIRDO",
+    "id": "nestor-antonio-chirdo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "racing-club-avellaneda",
+    "printed": "Alejandro Edelmiro MASCAREÑO",
+    "id": "alejandro-edelmiro-mascareno-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "racing-club-avellaneda",
+    "printed": "Sebastián Horacio OVELAR",
+    "id": "sebastian-horacio-ovelar-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "newells-old-boys",
+    "printed": "Ramón ROBLEDO",
+    "id": "ramon-robledo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "newells-old-boys",
+    "printed": "Américo Rubén GALLEGO",
+    "id": "americo-gallego-1955",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "ferro-carril-oeste",
+    "printed": "Carlos Alberto COMESAÑA",
+    "id": "carlos-alberto-comesana-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "ferro-carril-oeste",
+    "printed": "Héctor Ángel ARREGUI",
+    "id": "hector-arregui-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "ferro-carril-oeste",
+    "printed": "Miguel Ángel VARGAS",
+    "id": "miguel-angel-vargas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "ferro-carril-oeste",
+    "printed": "Guillermo Carlos DECKERS",
+    "id": "guillermo-carlos-deckers-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "ferro-carril-oeste",
+    "printed": "Adolfo Ricardo MONTERO",
+    "id": "adolfo-ricardo-montero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "estudiantes-la-plata",
+    "printed": "Carlos Oscar PACHAME",
+    "id": "carlos-pachame-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "estudiantes-la-plata",
+    "printed": "Rubén Délfor BEDOGNI",
+    "id": "ruben-bedogni-1944",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "estudiantes-la-plata",
+    "printed": "Patricio José HERNANDEZ",
+    "id": "patricio-hernandez-1956",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "estudiantes-la-plata",
+    "printed": "Abel Aníbal CORIA",
+    "id": "abel-anibal-coria-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "estudiantes-la-plata",
+    "printed": "Daniel Mario ROMEO",
+    "id": "daniel-romeo-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "colon-santa-fe",
+    "printed": "Oscar Ángel GILE",
+    "id": "oscar-angel-gile-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "colon-santa-fe",
+    "printed": "Jorge Omar VAZQUEZ",
+    "id": "jorge-omar-vazquez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chacarita-juniors",
+    "printed": "Ramón Orlando SANCHEZ",
+    "id": "ramon-orlando-sanchez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chacarita-juniors",
+    "printed": "Ricardo Andrés MARRERO",
+    "id": "ricardo-andres-marrero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chacarita-juniors",
+    "printed": "Héctor Oscar JEREZ",
+    "id": "hector-oscar-jerez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Jorge Mario OLGUIN",
+    "id": "jorge-olguin-1952",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Héctor Horacio SCOTTA",
+    "id": "hector-scotta-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Carlos José VEGLIO",
+    "id": "carlos-veglio-1946",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Oscar Alberto ORTIZ",
+    "id": "oscar-ortiz-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Fernando Husef ALI",
+    "id": "fernando-husef-ali-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Antonio COMMISSO",
+    "id": "eduardo-commisso-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Francisco Pedro Manuel SA",
+    "id": "francisco-sa-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Elbio PAVONI",
+    "id": "ricardo-pavoni-1943",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo Enrique BOCHINI",
+    "id": "ricardo-bochini-1954",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Agustín Alberto BALBUENA",
+    "id": "agustin-balbuena-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Eduardo Miguel MENDEZ",
+    "id": "eduardo-miguel-mendez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Alejandro Estanislao SEMENEWICZ",
+    "id": "alejandro-semenewicz-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Hugo José SAGGIORATTO",
+    "id": "hugo-saggioratto-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Luis Alberto GIRIBET",
+    "id": "luis-giribet-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Osvaldo Miguel CARRICA",
+    "id": "osvaldo-carrica-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Ricardo César RUIZ MORENO",
+    "id": "ricardo-ruiz-moreno-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-independiente",
+    "printed": "Carlos Alfredo GAY",
+    "id": "carlos-gay-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "argentinos-juniors",
+    "printed": "Ricardo Enrique TRONCONE",
+    "id": "ricardo-enrique-troncone-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "argentinos-juniors",
+    "printed": "Marcial Osvaldo PALAVECINO",
+    "id": "marcial-osvaldo-palavecino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "argentinos-juniors",
+    "printed": "Jorge LANDINI",
+    "id": "jorge-landini-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "argentinos-juniors",
+    "printed": "Norberto ETCHEVERRY",
+    "id": "norberto-etcheverry-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "argentinos-juniors",
+    "printed": "Horacio Oscar BONGIOVANNI",
+    "id": "horacio-oscar-bongiovanni-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "boca-juniors",
+    "printed": "Vicente Alberto PERNIA",
+    "id": "vicente-pernia-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "boca-juniors",
+    "printed": "Alberto César TARANTINI",
+    "id": "alberto-tarantini-1955",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "boca-juniors",
+    "printed": "Jorge José BENITEZ",
+    "id": "jorge-benitez-1865",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ubaldo Matildo FILLOL",
+    "id": "ubaldo-fillol-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Enrique Ernesto WOLFF",
+    "id": "enrique-wolff-1949",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Reinaldo Carlos MERLO",
+    "id": "reinaldo-merlo-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Norberto Osvaldo ALONSO",
+    "id": "norberto-alonso-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Ernesto Enrique MASTRANGELO",
+    "id": "ernesto-mastrangelo-1948",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Eduardo Juan CARRANZA",
+    "id": "eduardo-juan-carranza-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Daniel Alberto PASSARELLA",
+    "id": "daniel-passarella-1953",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Adolfo Froilán MECCA",
+    "id": "adolfo-froilan-mecca-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Walter Horacio DURSO",
+    "id": "walter-durso-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Carlos María PINTOS",
+    "id": "carlos-maria-pintos-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Jorge Carlos ALTAMIR",
+    "id": "jorge-carlos-altamir-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Dardo Norberto URCHEVIK",
+    "id": "dardo-norberto-urchevik-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Carlos Luis RAMIREZ",
+    "id": "carlos-luis-ramirez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Rafael GIARDINI",
+    "id": "rafael-giardini-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Miguel Ramón JESUS",
+    "id": "miguel-ramon-jesus-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Victor Hugo SOSA",
+    "id": "victor-hugo-sosa-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Héctor Alfredo MILLICAY",
+    "id": "hector-alfredo-millicay-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Luis Leonardo RECUPERO",
+    "id": "luis-leonardo-recupero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Roberto GONZALEZ",
+    "id": "roberto-gonzalez-1939",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-central-norte-salta",
+    "printed": "José Luis VARELA",
+    "id": "jose-luis-varela-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Waldino PALACIOS",
+    "id": "waldino-palacios-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Benito Florencio RODRIGUEZ",
+    "id": "benito-florencio-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Carlos Rodolfo PACHECO",
+    "id": "carlos-rodolfo-pacheco-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Raúl Alberto SAVINO",
+    "id": "raul-alberto-savino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-central-norte-salta",
+    "printed": "Rodolfo Antulio DOMINGUEZ",
+    "id": "rodolfo-antulio-dominguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-belgrano",
+    "printed": "Osvaldo César ARDILES",
+    "id": "osvaldo-cesar-ardiles-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-belgrano",
+    "printed": "José Luis CEBALLOS",
+    "id": "jose-luis-ceballos-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-belgrano",
+    "printed": "Jorge Ramón BAEZ",
+    "id": "jorge-ramon-baez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-belgrano",
+    "printed": "Rubén Oscar LUNA",
+    "id": "ruben-oscar-luna-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "talleres-cordoba",
+    "printed": "Juan José VALIENTE",
+    "id": "juan-jose-valiente-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "talleres-cordoba",
+    "printed": "Ángel Osvaldo PEREYRA",
+    "id": "angel-osvaldo-pereyra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "talleres-cordoba",
+    "printed": "Miguel Ángel OVIEDO",
+    "id": "miguel-oviedo-1950",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "talleres-cordoba",
+    "printed": "Héctor Raúl PIGNANI",
+    "id": "hector-raul-pignani-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Juan Carlos ESCUDERO",
+    "id": "juan-carlos-escudero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Jorge Alberto PONT",
+    "id": "jorge-alberto-pont-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Oscar Roberto CARO",
+    "id": "oscar-roberto-caro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Oscar Alberto MAZZEI",
+    "id": "oscar-alberto-mazzei-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Juan Carlos GUTIERREZ",
+    "id": "juan-carlos-gutierrez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Orlando Oscar OROS",
+    "id": "orlando-oscar-oros-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-san-rafael",
+    "printed": "Carlos RODRIGUEZ",
+    "id": "carlos-rodriguez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Carlos Alberto BIASSINI",
+    "id": "carlos-alberto-biassini-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Roberto Omar DI PLACIDO",
+    "id": "roberto-omar-di-placido-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Francisco FERRARO",
+    "id": "francisco-ferraro-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "José Néstor MEIJA",
+    "id": "jose-nestor-meija-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Néstor Armando GOMEZ",
+    "id": "nestor-armando-gomez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Pedro Rafael CONFESOR",
+    "id": "pedro-rafael-confesor-1945",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "José Artemio LUÑIZ",
+    "id": "jose-luniz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Jorge José CASTIGLIA",
+    "id": "jorge-jose-castiglia-1946",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Antonio Domingo CORONEL",
+    "id": "antonio-domingo-coronel-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Miguel Ángel FEITO",
+    "id": "miguel-angel-feito-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Luis Antonio ANDREUCHI",
+    "id": "luis-antonio-andreuchi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Luis Héctor ADORNO",
+    "id": "luis-hector-adorno-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Jacinto Matías CORREIA",
+    "id": "jacinto-matias-correia-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Omar Jorge LIGUORI",
+    "id": "omar-jorge-liguori-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Fermín Pantaleón RIVERO",
+    "id": "fermin-pantaleon-rivero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Juan Enrique STRAK",
+    "id": "juan-enrique-strak-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Alfredo Rubén FRANCO",
+    "id": "alfredo-ruben-franco-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Salvador Aurelio Antonio PASINI",
+    "id": "salvador-aurelio-antonio-pasini-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Rubén Alberto FLORES",
+    "id": "ruben-alberto-flores-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Héctor Alfredo FERNANDEZ",
+    "id": "hector-alfredo-fernandez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Raúl Aníbal SALINAS",
+    "id": "raul-anibal-salinas-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Eduardo Rolando UCHA",
+    "id": "eduardo-rolando-ucha-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Julio Adrián CRESPO",
+    "id": "julio-adrian-crespo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Guillermo José TRAMA",
+    "id": "guillermo-jose-trama-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Oscar Raúl PAULIN",
+    "id": "oscar-raul-paulin-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "José Miguel SANCHEZ",
+    "id": "jose-miguel-sanchez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "José Enrique DIEZ",
+    "id": "jose-enrique-diez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Horacio Ricardo CARDONE",
+    "id": "horacio-ricardo-cardone-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Alberto GOMEZ",
+    "id": "alberto-gomez-1944",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "deportivo-mandiyu",
+    "printed": "Aparicio ACOSTA",
+    "id": "aparicio-acosta-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "deportivo-mandiyu",
+    "printed": "Alberto Alejandro MONZON",
+    "id": "alberto-alejandro-monzon-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "deportivo-mandiyu",
+    "printed": "Julio Omar AYALA",
+    "id": "julio-omar-ayala-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "deportivo-mandiyu",
+    "printed": "Ricardo Roberto ROMERO",
+    "id": "ricardo-roberto-romero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "deportivo-mandiyu",
+    "printed": "Ramón Oscar BENITEZ",
+    "id": "ramon-oscar-benitez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Eduardo Isidro SANCHEZ",
+    "id": "eduardo-isidro-sanchez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Arturo Ángel VILAR",
+    "id": "arturo-angel-vilar-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-tucuman",
+    "printed": "Juan José GONZALEZ",
+    "id": "juan-jose-gonzalez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-tucuman",
+    "printed": "Alberto Carlos PAFUNDI",
+    "id": "alberto-carlos-pafundi-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chaco-for-ever",
+    "printed": "Pedro Raimundo VILLALBA",
+    "id": "pedro-raimundo-villalba-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chaco-for-ever",
+    "printed": "Vicente Tadeo LUGO",
+    "id": "vicente-tadeo-lugo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chaco-for-ever",
+    "printed": "Oscar Antonio CURBETTI",
+    "id": "oscar-antonio-curbetti-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chaco-for-ever",
+    "printed": "José Luis ROMERO",
+    "id": "jose-luis-romero-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chaco-for-ever",
+    "printed": "Carlos Raúl GALLARD",
+    "id": "carlos-raul-gallard-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "chaco-for-ever",
+    "printed": "Jorge RIVERO",
+    "id": "jorge-rivero-1942",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Juan Carlos FIORE",
+    "id": "juan-carlos-fiore-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Carlos Alberto MARTINEZ",
+    "id": "carlos-alberto-martinez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Francisco Pablo GALAY",
+    "id": "francisco-pablo-galay-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Pedro Raúl GOMEZ",
+    "id": "pedro-raul-gomez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Adalberto Adrián CASARIEGO",
+    "id": "adalberto-adrian-casariego-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Adolfo FERNANDEZ VAZQUEZ",
+    "id": "adolfo-fernandez-vazquez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-mar-del-plata-1965",
+    "printed": "Juan Adolfo BAZERQUE",
+    "id": "juan-adolfo-bazerque-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "jorge-newbery-junin",
+    "printed": "Jorge Luis ISAMAT",
+    "id": "jorge-luis-isamat-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "jorge-newbery-junin",
+    "printed": "Ángel José TOMINO",
+    "id": "angel-jose-tomino-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "jorge-newbery-junin",
+    "printed": "Juan Manuel SANZ",
+    "id": "juan-manuel-sanz-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "jorge-newbery-junin",
+    "printed": "Oscar Santiago SHARRY",
+    "id": "oscar-santiago-sharry-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "puerto-comercial-ingeniero-white",
+    "printed": "Juan Carlos NANI",
+    "id": "juan-carlos-nani-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "puerto-comercial-ingeniero-white",
+    "printed": "Julio Juan Omar GRECO",
+    "id": "julio-juan-omar-greco-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Francisco Eduardo BAZAN",
+    "id": "francisco-eduardo-bazan-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Miguel Ángel ASTRADA",
+    "id": "miguel-angel-astrada-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Rolando Germán MOYANO",
+    "id": "rolando-german-moyano-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-mendoza",
+    "printed": "Emilio Francisco LOPEZ",
+    "id": "emilio-francisco-lopez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Héctor Osvaldo PEDONE",
+    "id": "hector-osvaldo-pedone-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Norberto Hermes YACOMO",
+    "id": "norberto-hermes-yacomo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Guillermo Alfredo BERRIOS",
+    "id": "guillermo-alfredo-berrios-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Osvaldo José BARRERA",
+    "id": "osvaldo-jose-barrera-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Carlos Hugo GELLY",
+    "id": "carlos-hugo-gelly-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Héctor Alfredo SUAREZ",
+    "id": "hector-alfredo-suarez-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Oscar Humberto PAIVA",
+    "id": "oscar-humberto-paiva-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Jorge Osvaldo PEREYRA",
+    "id": "jorge-osvaldo-pereyra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "José Luis MIRANDA",
+    "id": "jose-luis-miranda-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Jorge Raimundo PEREYRA",
+    "id": "jorge-raimundo-pereyra-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Oscar Enrique HAACK",
+    "id": "oscar-enrique-haack-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Jorge Néstor BALLEJOS",
+    "id": "jorge-nestor-ballejos-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Miguel Ángel ALBARRACIN",
+    "id": "miguel-angel-albarracin-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Mario Adolfo CORNEJO",
+    "id": "mario-adolfo-cornejo-1865",
+    "kind": "probable"
+  },
+  {
+    "season": 1974,
+    "club": "godoy-cruz-antonio-tomba",
+    "printed": "Roberto Isidoro MEDINA",
+    "id": "roberto-medina-1945",
+    "kind": "exact-prefix"
+  },
+  {
+    "season": 1974,
+    "club": "altos-hornos-zapla-palpala",
+    "printed": "Carlos Alberto CAPUTO",
+    "id": "carlos-alberto-caputo-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "banfield-athletic-club",
+    "shared_id": "carlos-alberto-caputo-1865"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-comodoro-rivadavia",
+    "printed": "Hugo VALENZUELA",
+    "id": "hugo-valenzuela-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "velez-sarsfield",
+    "shared_id": "hugo-valenzuela-1865"
+  },
+  {
+    "season": 1974,
+    "club": "huracan-comodoro-rivadavia",
+    "printed": "Juan Marcelo SAYAGO",
+    "id": "juan-marcelo-sayago-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "velez-sarsfield",
+    "shared_id": "juan-marcelo-sayago-1865"
+  },
+  {
+    "season": 1974,
+    "club": "velez-sarsfield",
+    "printed": "Carlos Alberto AVANZI",
+    "id": "carlos-alberto-avanzi-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "river-plate-buenos-aires",
+    "shared_id": "carlos-alberto-avanzi-1865"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-atlanta",
+    "printed": "Miguel Ángel Salvador PAPPALARDO",
+    "id": "miguel-angel-salvador-pappalardo-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "club-atletico-central-norte-salta",
+    "shared_id": "miguel-angel-salvador-pappalardo-1865"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Waldemar Eduardo NICOLETTI",
+    "id": "waldemar-eduardo-nicoletti-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "newells-old-boys",
+    "shared_id": "waldemar-eduardo-nicoletti-1865"
+  },
+  {
+    "season": 1974,
+    "club": "aldosivi",
+    "printed": "Armando Andrés GARRIDO",
+    "id": "armando-andres-garrido-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "newells-old-boys",
+    "shared_id": "armando-andres-garrido-1865"
+  },
+  {
+    "season": 1974,
+    "club": "newells-old-boys",
+    "printed": "Daniel Horacio MARANGONI",
+    "id": "daniel-horacio-marangoni-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "club-atletico-san-martin-tucuman",
+    "shared_id": "daniel-horacio-marangoni-1865"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "José Luis GIUSTI",
+    "id": "jose-luis-giusti-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "newells-old-boys",
+    "shared_id": "jose-luis-giusti-1865"
+  },
+  {
+    "season": 1974,
+    "club": "san-lorenzo-de-almagro",
+    "printed": "Horacio Oscar SALINAS",
+    "id": "horacio-oscar-salinas-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "estudiantes-la-plata",
+    "shared_id": "horacio-oscar-salinas-1865"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Carlos Alberto TRULLET",
+    "id": "carlos-alberto-trullet-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "colon-santa-fe",
+    "shared_id": "carlos-alberto-trullet-1865"
+  },
+  {
+    "season": 1974,
+    "club": "colon-santa-fe",
+    "printed": "Hugo SPADARO",
+    "id": "hugo-spadaro-1865-3",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "jorge-newbery-junin",
+    "shared_id": "hugo-spadaro-u"
+  },
+  {
+    "season": 1974,
+    "club": "colon-santa-fe",
+    "printed": "Salvador Aurelio Antonio PASINI",
+    "id": "salvador-aurelio-antonio-pasini-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "atletico-regina",
+    "shared_id": "salvador-aurelio-antonio-pasini-1865"
+  },
+  {
+    "season": 1974,
+    "club": "club-sportivo-desamparados",
+    "printed": "Roberto Miguel MANRIQUE",
+    "id": "roberto-miguel-manrique-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "chacarita-juniors",
+    "shared_id": "roberto-miguel-manrique-1865"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Ramón Orlando SANCHEZ",
+    "id": "ramon-orlando-sanchez-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "chacarita-juniors",
+    "shared_id": "ramon-orlando-sanchez-1865"
+  },
+  {
+    "season": 1974,
+    "club": "club-atletico-san-martin-tucuman",
+    "printed": "Héctor Osvaldo PITARCH",
+    "id": "hector-osvaldo-pitarch-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "san-lorenzo-de-almagro",
+    "shared_id": "hector-osvaldo-pitarch-1865"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "Horacio Edgardo COLL",
+    "id": "horacio-edgardo-coll-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "river-plate-buenos-aires",
+    "shared_id": "horacio-edgardo-coll-1865"
+  },
+  {
+    "season": 1974,
+    "club": "river-plate-buenos-aires",
+    "printed": "Héctor Osvaldo LOPEZ",
+    "id": "hector-osvaldo-lopez-1865-2",
+    "kind": "same-man-at-two-clubs-in-1974-split",
+    "other_club": "jorge-newbery-junin",
+    "shared_id": "hector-lopez-1865"
+  },
+  {
+    "season": 1974,
+    "club": "atletico-regina",
+    "printed": "MICHELI",
+    "id": null,
+    "kind": "mononym-not-staged"
+  }
+]
