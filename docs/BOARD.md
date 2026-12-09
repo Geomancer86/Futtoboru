@@ -36,7 +36,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG67R | Metropolitano 1967 and 1968: tables and results (RSSSF), Nacional 1968 results, champions, relegation by promedios | merged (research 531f4d805) | 22+22 Metro tables, 484 Metro results + 6 finals, Nacional 1968 (16, 120 + 3-way decider), Promocional 1967-68, Reclasificatorio 1967-68; all tables re-sum; single source RSSSF; provisional ids huracan-cnq / atletico-de-la-juventud |
 | RB3-ARG69R | Metropolitano and Nacional 1969-72: tables and results, Regional qualifiers' results | merged (research 9dd7d74a5) | 9fdcf18a9: Metro/Nacional/Petit/Reclasificatorio/Regional 1969-72, 52 files, 19/20 tables re-sum (1969 Nacional Union 10 vs 12 kept as printed), 51 -ar-unresolved Regional clubs |
 | RB3-ARG67SQ | Primera 1967-68 squads and men (the Metropolitano clubs), ids reused | running | `b3/R-RB3-ARG67SQ` |
-| RB3-ARG65CD | Primera C and D 1965-66: results where printed, squads where printed | todo | |
+| RB3-ARG65CD | Primera C and D 1965-66: results where printed, squads where printed | running | `b3/R-RB3-ARG65CD` |
 | RB3-ARG66B | Primera B 1967-72 (+ check of develop's 1966 B files): club lists, tables, results, promotion (RSSSF second-level sections) | running | `b3/R-RB3-ARG66B` |
 | RB3-ARG67F | finals and deciders 1967-68: scorers, line-ups, referees (RSSSF arg67/arg68); es Wikipedia season pages as second source (attendances, venues); resolve Huracan (CNQ) and Atletico de la Juventud via argint67/68 | todo | |
 
