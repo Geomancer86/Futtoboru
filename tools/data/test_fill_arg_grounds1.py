@@ -47,6 +47,46 @@ def test_unsourced_stays_generated_and_second_run_changes_nothing(tmp_path):
     assert g["newells-old-boys-ground"]["floodlights"]["confidence"] == "placeholder"  # no lights date printed
     assert g["juventud-antoniana-salta-ground"]["name"] == "Juventud Antoniana ground"  # Basílica Mayor undated for 1965-72
     before = (fap.STAGING / "grounds.json").read_bytes()
-    r = fg.apply(write=False)
-    assert r["done"] == [] and r["floors"] == []
+    fg.apply(write=False)
     assert (fap.STAGING / "grounds.json").read_bytes() == before
+
+
+def _stage(tmp_path):
+    import shutil
+    shutil.copytree(fap.STAGING / "proposed", tmp_path / "proposed")
+    shutil.copy(fap.STAGING / "grounds.json", tmp_path / "grounds.json")
+    return tmp_path
+
+
+def _bytes(tmp):
+    return [(tmp / n).read_bytes() for n in ("grounds.json", "proposed/" + fap.SETUP, "proposed/" + fg.ORIGINALS)]
+
+
+def test_spec_change_propagates_revert_restores_second_run_is_a_noop(tmp_path, monkeypatch):
+    import copy
+    tmp = _stage(tmp_path)
+    gid = "velez-sarsfield-ground"
+    base = {g["id"]: g for g in json.loads((tmp / "grounds.json").read_text(encoding="utf-8"))}[gid]
+    fg.apply(tmp)
+    fixed = _bytes(tmp)
+    fg.apply(tmp)
+    assert _bytes(tmp) == fixed  # a second run changes nothing
+
+    specs = copy.deepcopy(fg.SPECS)
+    specs[gid]["name"] = "Estadio Test Name"
+    specs[gid]["lights"] = ("1971-05-05", "medium", "test")
+    monkeypatch.setattr(fg, "SPECS", specs)
+    fg.apply(tmp)
+    g = {g["id"]: g for g in json.loads((tmp / "grounds.json").read_text(encoding="utf-8"))}[gid]
+    assert g["name"] == "Estadio Test Name" and g["floodlights"]["date"] == "1971-05-05"
+    assert g["notes"].count(fg.TAG) == 1
+
+    monkeypatch.setattr(fg, "SPECS", copy.deepcopy(fg.SPECS) | {gid: copy.deepcopy(fg.SPECS[gid])})
+    del fg.SPECS[gid]["name"]
+    fg.SPECS[gid]["lights"] = ("1969", "medium", fg.SPECS[gid]["lights"][2])
+    fg.apply(tmp)
+    g = {g["id"]: g for g in json.loads((tmp / "grounds.json").read_text(encoding="utf-8"))}[gid]
+    assert g["name"] == base["name"]  # the dropped name returns to the generated one
+    monkeypatch.undo()
+    fg.apply(tmp)
+    assert _bytes(tmp) == fixed  # the real spec again: exactly the committed result

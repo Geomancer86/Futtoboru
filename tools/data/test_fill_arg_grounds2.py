@@ -49,3 +49,55 @@ def test_every_spec_names_a_pack_ground_and_a_research_row():
     pack = _grounds()
     for gid, spec in fg2.SPECS.items():
         assert spec["key"] in rows and gid in pack, gid
+
+
+def _stage(tmp_path):
+    import shutil
+    shutil.copytree(fap.STAGING / "proposed", tmp_path / "proposed")
+    shutil.copy(fap.STAGING / "grounds.json", tmp_path / "grounds.json")
+    return tmp_path
+
+
+def _bytes(tmp):
+    return [(tmp / n).read_bytes() for n in ("grounds.json", "proposed/" + fap.SETUP, "proposed/" + fg2.ORIGINALS)]
+
+
+def _ground(tmp, gid):
+    return {g["id"]: g for g in json.loads((tmp / "grounds.json").read_text(encoding="utf-8"))}[gid]
+
+
+def test_real_staging_is_a_fixed_point(tmp_path):
+    tmp = _stage(tmp_path)
+    before = _bytes(tmp)
+    fg2.apply(tmp)
+    assert _bytes(tmp) == before
+
+
+def test_spec_change_propagates_revert_restores_second_run_is_a_noop(tmp_path, monkeypatch):
+    import copy
+    tmp = _stage(tmp_path)
+    gid = "club-deportivo-moron-ground"
+    fixed = _bytes(tmp)
+    specs = copy.deepcopy(fg2.SPECS)
+    specs[gid]["name"] = "Estadio Test Name"
+    specs[gid]["lights"] = ("1971-05-05", "medium", "test")
+    specs[gid]["caps"] = [(1961, 12345, "medium", "test anchor")]
+    monkeypatch.setattr(fg2, "SPECS", specs)
+    fg2.apply(tmp)
+    g = _ground(tmp, gid)
+    assert g["name"] == "Estadio Test Name" and g["floodlights"]["date"] == "1971-05-05" and g["capacity"] == 12345
+    assert g["notes"].count(fg2.TAG) == 1
+    once = _bytes(tmp)
+    fg2.apply(tmp)
+    assert _bytes(tmp) == once
+    monkeypatch.undo()
+    fg2.apply(tmp)
+    assert _bytes(tmp) == fixed  # back to the generated values, then the real spec
+
+    # a name the spec no longer sets returns to the generated one
+    specs = copy.deepcopy(fg2.SPECS)
+    del specs[gid]["name"]
+    monkeypatch.setattr(fg2, "SPECS", specs)
+    fg2.apply(tmp)
+    assert _ground(tmp, gid)["name"] == "Moron ground" or "ground" in _ground(tmp, gid)["name"]
+    assert _ground(tmp, gid)["name"] != "Estadio Francisco Urbano"

@@ -1,0 +1,180 @@
+{
+  "_comment": "GROUNDS-ARG-DATA2: the value each ground held before fill_arg_grounds2 set a field (None = no such field); the module restores these and re-applies its spec on every run, so a spec change or removal propagates.",
+  "grounds": {
+    "all-boys-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "All Boys ground",
+      "opened": null
+    },
+    "argentino-de-quilmes-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "works": null
+    },
+    "argentinos-juniors-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Estadio Argentinos Juniors"
+    },
+    "arsenal-de-sarandi-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Arsenal ground",
+      "opened": null
+    },
+    "boca-juniors-ground": {
+      "capacity": 61500,
+      "setupCapacity": 61500,
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://en.wikipedia.org/wiki/La_Bombonera",
+        "https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-la-bombonera"
+      ]
+    },
+    "central-cordoba-rosario-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "works": null
+    },
+    "club-atletico-defensores-de-belgrano-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "club-atletico-independiente-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://en.wikipedia.org/wiki/Estadio_Libertadores_de_Am%C3%A9rica"
+      ]
+    },
+    "club-atletico-los-andes-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "club-atletico-san-telmo-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "works": null,
+      "capacityHistory": null,
+      "capacity": 35500,
+      "setupCapacity": 35500
+    },
+    "club-atletico-sarmiento-junin-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null
+    },
+    "club-atletico-temperley-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null
+    },
+    "club-deportivo-moron-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "name": "Deportivo Morón ground",
+      "opened": null,
+      "description": null,
+      "floodlights": {
+        "date": "1960-01-01",
+        "confidence": "placeholder"
+      },
+      "works": null,
+      "capacityHistory": null,
+      "capacity": 50500,
+      "setupCapacity": 50500
+    },
+    "club-el-porvenir-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "description": null,
+      "works": null,
+      "capacityHistory": null,
+      "capacity": 14000,
+      "setupCapacity": 14000
+    },
+    "comunicaciones-buenos-aires-1965-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null
+    },
+    "deportivo-espanol-buenos-aires-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "deportivo-italiano-buenos-aires-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ]
+    },
+    "estudiantes-la-plata-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://en.wikipedia.org/wiki/Estadio_Jorge_Luis_Hirschi"
+      ]
+    },
+    "excursionistas-buenos-aires-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "description": null
+    },
+    "racing-club-avellaneda-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://en.wikipedia.org/wiki/Estadio_Presidente_Per%C3%B3n"
+      ]
+    },
+    "river-plate-buenos-aires-ground": {
+      "capacity": 60500,
+      "setupCapacity": 60500,
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html",
+        "https://es.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti",
+        "https://en.wikipedia.org/wiki/Estadio_Monumental_Antonio_Vespucio_Liberti"
+      ]
+    },
+    "sportivo-dock-sud-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null
+    },
+    "talleres-remedios-de-escalada-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null
+    },
+    "villa-dalmine-ground": {
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg65.html"
+      ],
+      "opened": null,
+      "description": null
+    }
+  }
+}

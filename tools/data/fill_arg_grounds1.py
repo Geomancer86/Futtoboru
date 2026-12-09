@@ -8,10 +8,14 @@ works as history steps (renamings and stands, dated), capacity anchors as `capac
 for what stays unused (undated capacities, conflicts, shared and moved grounds). Unsourced fields keep their generated
 label (D30). A ground the build generates (the interior clubs) gets a staged record without a capacity: the build keeps
 its placeholder. Grounds of clubs not in the pack stay in the staged research files for the lanes that add the clubs.
-Idempotent: a record carrying the tag is left alone. Sources are the research rows' own links."""
+Re-applied on every run, the spec being the single source of truth: the fields a spec sets are restored to the value the
+record held before this module (kept in `proposed/ground_originals_<TAG>.json`) and set again, so a changed or dropped spec
+value propagates (a dropped name returns to the generated one); a second run changes nothing. Sources are the research
+rows' own links."""
 from __future__ import annotations
 
 import argparse
+import copy
 import sys
 from pathlib import Path
 
@@ -25,6 +29,7 @@ TAG = "GROUNDS-ARG-DATA1:"
 GROUNDS_A = "grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A.json"
 GROUNDS_B = "grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json"
 HISTORY = "ground_history_GROUNDS-ARG-DATA1.json"
+ORIGINALS = "ground_originals_GROUNDS-ARG-DATA1.json"
 FLOOR_END = 1972  # the pack's Nacional years: a crowd dated up to here floors the generated capacity
 
 # gid -> spec. key: the research row (A: its `ground` id; B: the start of its `club`). Fields (all optional):
@@ -152,6 +157,73 @@ SPECS = {
 }
 
 
+# ---- the originals ledger (shared with fill_arg_grounds2): what a record held before the module set a field ----
+CLOSE = "(RES-ARG-GROUNDS)."
+
+
+class Originals:
+    """`proposed/<file>`: {gid: {field: value before the module, None = the record had no such field; setupCapacity}}.
+    A field enters the ledger the first time a spec sets it; `restore` puts every ledgered field back before the spec is
+    applied again, so the record always equals spec-applied-to-original (re-running changes nothing)."""
+
+    def __init__(self, path: Path):
+        self.path = path
+        self.used: dict = {}
+        self.data = (fap._read(path) or {}).get("grounds", {}) if path.exists() else {}
+
+    def snap(self, gid: str) -> dict:
+        return self.data.setdefault(gid, {})
+
+    def restore(self, gid: str, g: dict, setup: list) -> dict:
+        sn = self.snap(gid)
+        for f, v in sn.items():
+            if f == "setupCapacity":
+                for s in setup:
+                    if s.get("ground") == gid and v is not None:
+                        s["capacity"] = v
+            elif v is None:
+                g.pop(f, None)
+            else:
+                g[f] = copy.deepcopy(v)
+        return sn
+
+    def drop_orphans(self, live: set, by_id: dict, setup: list, tag: str, close: str):
+        """A ground the module no longer has any spec for: restored, its note segment removed, its ledger entry dropped."""
+        for gid in [k for k in self.data if k not in live]:
+            g = by_id.get(gid)
+            if g is not None:
+                self.restore(gid, g, setup)
+                g["notes"] = put_note(g.get("notes", ""), tag, close, "")
+            del self.data[gid]
+
+    def touch(self, gid: str, g: dict, field: str):
+        sn = self.snap(gid)
+        self.used.setdefault(gid, set()).add(field)
+        if field not in sn:
+            sn[field] = copy.deepcopy(g.get(field))
+
+    def touch_setup(self, gid: str, setup: list):
+        sn = self.snap(gid)
+        self.used.setdefault(gid, set()).add("setupCapacity")
+        if "setupCapacity" not in sn:
+            sn["setupCapacity"] = next((s.get("capacity") for s in setup if s.get("ground") == gid), None)
+
+    def write(self, comment: str):
+        for gid in list(self.data):  # a field the spec no longer sets was restored above: it leaves the ledger
+            self.data[gid] = {f: v for f, v in self.data[gid].items() if f in self.used.get(gid, ())}
+        st.write(self.path, {"_comment": comment, "grounds": {k: self.data[k] for k in sorted(self.data) if self.data[k]}})
+
+
+def put_note(notes: str, tag: str, close: str, segment: str) -> str:
+    """`notes` with this module's segment (from ` tag` to its closing marker) replaced by `segment`, in place; appended when absent."""
+    i = notes.find(f" {tag}")
+    if i < 0:
+        return (notes + segment).strip()
+    j = notes.find(close, i)
+    j = len(notes) if j < 0 else j + len(close)
+    return (notes[:i] + segment + notes[j:]).strip()
+
+
 def _norm(s: str) -> str:
     import unicodedata
     return unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -181,7 +253,9 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
     # the pack's own ground records (the generated interior grounds): the capacity and name they already carry
     if pack_grounds is None:
         pack_grounds = {r["id"]: r for r in fap._read(fap.GAME_DATA / "season-1965" / "grounds.json") or []}
+    led = Originals(proposed / ORIGINALS)
     res = {"done": [], "new": [], "floors": [], "skipped": []}
+    led.drop_orphans(set(SPECS), by_id, setup, TAG, CLOSE)
     for gid, spec in SPECS.items():
         g = by_id.get(gid)
         if g is None:
@@ -193,23 +267,28 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
             grounds.append(g)
             by_id[gid] = g
             res["new"].append(gid)
-        if TAG in g.get("notes", ""):
-            continue
+        led.restore(gid, g, setup)
         row = _row(spec, rows_a, rows_b)
         srcs = list(row.get("sources") or [])
+        led.touch(gid, g, "sources")
         for s in srcs:
             if s not in g["sources"]:
                 g["sources"].append(s)
         if spec.get("name"):
+            led.touch(gid, g, "name")
             g["name"] = spec["name"]
         if spec.get("opened") and g.get("opened") != spec["opened"]:
+            led.touch(gid, g, "opened")
             g["opened"] = spec["opened"]
         if spec.get("desc") and not g.get("description"):
+            led.touch(gid, g, "description")
             g["description"] = spec["desc"]
         if spec.get("lights") and (g.get("floodlights") or {}).get("confidence") in (None, "placeholder"):
             d, conf, why = spec["lights"]
+            led.touch(gid, g, "floodlights")
             g["floodlights"] = {"date": d, "confidence": conf, "sources": srcs, "notes": why}
         if spec.get("works"):
+            led.touch(gid, g, "works")
             have = {(w["date"], w.get("name")) for w in g.get("works", [])}
             works = list(g.get("works", []))
             for d, kind, name, places, conf in spec["works"]:
@@ -218,6 +297,8 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
                                   "confidence": conf, "sources": srcs})
             g["works"] = sorted(works, key=lambda w: w["date"])
         if spec.get("caps"):
+            for f in ("capacityHistory", "capacity"):
+                led.touch(gid, g, f)
             g["capacityHistory"] = [{"from": f, "capacity": c, "confidence": conf, "sources": srcs, "notes": why}
                                     for f, c, conf, why in spec["caps"]]
             g["capacity"] = g["capacityHistory"][0]["capacity"]
@@ -227,6 +308,8 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
             if isinstance(g.get("capacity"), int) and g["capacity"] < rec:
                 cap, _basis = gen_fill.capacity_for(gid, fap.SEASON, rec)
                 old = g["capacity"]
+                led.touch(gid, g, "capacity")
+                led.touch_setup(gid, setup)
                 g["capacity"] = cap
                 for s in setup:
                     if s.get("ground") == gid:
@@ -234,11 +317,13 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
                 note += (f" D67 floor: capacity floored from {old} to {cap} (staged match attendance {rec} on {day}, not a stated record; "
                          f"the capacity is otherwise still the band placeholder).")
                 res["floors"].append((gid, old, cap))
-        g["notes"] = (g.get("notes", "") + note + f" Source: {row_file(spec, rows_a)} (RES-ARG-GROUNDS).").strip()
+        g["notes"] = put_note(g.get("notes", ""), TAG, CLOSE, note + f" Source: {row_file(spec, rows_a)} {CLOSE}")
         res["done"].append(gid)
-    if write and (res["done"] or res["new"]):
+    if write:
         st.write(staging / "grounds.json", grounds)
         st.write(setup_path, setup)
+        led.write("GROUNDS-ARG-DATA1: the value each ground held before fill_arg_grounds1 set a field (None = no such field); "
+                  "the module restores these and re-applies its spec on every run, so a spec change or removal propagates.")
     return res
 
 

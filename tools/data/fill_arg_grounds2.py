@@ -8,8 +8,9 @@ neutral venues count for the ground they were played at) and the pack ground is 
 (D67), unless the row is an estimate or in conflict (Racing 120,000 v Celtic is an estimate; Estudiantes carries a
 55,000 / 28,000 conflict: nothing floors). A ground whose capacity is already higher keeps it. (2) Primera B grounds of clubs
 the pack holds: opening year, a dated period name, dated lights and works, capacity anchors as `capacityHistory` (the anchor in
-force at 1965 is the capacity). Undated names, capacities and conflicts stay notes. Idempotent by tag. Grounds of clubs not in
-the pack stay in the research file."""
+force at 1965 is the capacity). Undated names, capacities and conflicts stay notes. Re-applied on every run (the spec is the
+single source of truth: fields are restored from `proposed/ground_originals_GROUNDS-ARG-DATA2.json`, then set again; a second
+run changes nothing). Grounds of clubs not in the pack stay in the research file."""
 from __future__ import annotations
 
 import argparse
@@ -20,11 +21,14 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import fill_arg65_people as fap  # noqa: E402
 import gen_fill  # noqa: E402
+import fill_arg_grounds1 as fg1  # noqa: E402
 import staging as st  # noqa: E402
 
 TAG = "GROUNDS-ARG-DATA2:"
 RESEARCH = "grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json"
 HISTORY = "ground_history_GROUNDS-ARG-DATA2.json"
+ORIGINALS = "ground_originals_GROUNDS-ARG-DATA2.json"
+CLOSE = "(RES-ARG-GROUNDS-A2)."
 FLOOR_END = 1972
 M, L = "medium", "low"
 CAP_YEAR = 1965  # the capacity is the anchor in force at the pack's start year
@@ -154,6 +158,8 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
     if pack_grounds is None:
         pack_grounds = {r["id"]: r for r in fap._read(fap.GAME_DATA / "season-1965" / "grounds.json") or []}
     hist_rows = _history_rows(rows)
+    led = fg1.Originals(proposed / ORIGINALS)
+    led.drop_orphans(set(SPECS) | set(CROWD_GROUNDS), by_id, setup, TAG, CLOSE)
     res = {"done": [], "floors": [], "unfloored": [], "skipped": []}
 
     def staged(gid):
@@ -172,8 +178,7 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
             res["skipped"].append(gid)
             continue
         g = staged(gid)
-        if TAG in g.get("notes", ""):
-            continue
+        led.restore(gid, g, setup)
         note = f" {TAG} {CROWD_NOTE[gid]}"
         cand = floor_candidate(hr["recordGate"])
         cur = g["capacity"] if isinstance(g.get("capacity"), int) else pack_grounds[gid].get("capacity")
@@ -181,6 +186,8 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
             rec, day = cand
             if cur < rec:
                 cap, _ = gen_fill.capacity_for(gid, fap.SEASON, rec)
+                led.touch(gid, g, "capacity")
+                led.touch_setup(gid, setup)
                 g["capacity"] = cap
                 for s in setup:
                     if s.get("ground") == gid:
@@ -191,8 +198,9 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
                 res["unfloored"].append((gid, f"capacity {cur} already above the largest dated crowd {rec}"))
         else:
             res["unfloored"].append((gid, "no floor: " + (CONFLICT_GROUNDS.get(gid) or "no unflagged crowd")))
-        g["notes"] = (g.get("notes", "") + note + f" Source: {RESEARCH} (RES-ARG-GROUNDS-A2).").strip()
-        for s in {c["source"] for c in _crowds(rows, gid)}:
+        g["notes"] = fg1.put_note(g.get("notes", ""), TAG, CLOSE, note + f" Source: {RESEARCH} {CLOSE}")
+        led.touch(gid, g, "sources")
+        for s in sorted({c["source"] for c in _crowds(rows, gid)}):
             if s not in g["sources"]:
                 g["sources"].append(s)
         res["done"].append(gid)
@@ -203,23 +211,28 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
             res["skipped"].append(gid)
             continue
         g = staged(gid)
-        if TAG in g.get("notes", ""):
-            continue
+        led.restore(gid, g, setup)
         row = rows[spec["key"]]
         srcs = list(row.get("sources") or [])
+        led.touch(gid, g, "sources")
         for s in srcs:
             if s not in g["sources"]:
                 g["sources"].append(s)
         if spec.get("name"):
+            led.touch(gid, g, "name")
             g["name"] = spec["name"]
         if spec.get("opened") and g.get("opened") != spec["opened"]:
+            led.touch(gid, g, "opened")
             g["opened"] = spec["opened"]
         if spec.get("desc") and not g.get("description"):
+            led.touch(gid, g, "description")
             g["description"] = spec["desc"]
         if spec.get("lights") and (g.get("floodlights") or {}).get("confidence") in (None, "placeholder"):
             d, conf, why = spec["lights"]
+            led.touch(gid, g, "floodlights")
             g["floodlights"] = {"date": d, "confidence": conf, "sources": srcs, "notes": why}
         if spec.get("works"):
+            led.touch(gid, g, "works")
             have = {(w["date"], w.get("name")) for w in g.get("works", [])}
             works = list(g.get("works", []))
             for d, kind, name, conf in spec["works"]:
@@ -228,6 +241,9 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
             g["works"] = sorted(works, key=lambda w: w["date"])
         note = f" {TAG} {spec.get('note', '').strip()}"
         if spec.get("caps"):
+            for f in ("capacityHistory", "capacity"):
+                led.touch(gid, g, f)
+            led.touch_setup(gid, setup)
             g["capacityHistory"] = [{"from": f, "capacity": c, "confidence": conf, "sources": srcs, "notes": why}
                                     for f, c, conf, why in spec["caps"]]
             force = [c for c in g["capacityHistory"] if c["from"] <= CAP_YEAR][-1]
@@ -237,19 +253,20 @@ def apply(staging: Path = fap.STAGING, write: bool = True, pack_grounds: dict | 
                 if s.get("ground") == gid:
                     s["capacity"] = force["capacity"]
             note += (f" Capacity {force['capacity']} (anchor of {force['from']}, {force['confidence']}) replaces the generated {old}.")
-        g["notes"] = (g.get("notes", "") + note + f" Source: {RESEARCH} (RES-ARG-GROUNDS-A2).").strip()
+        g["notes"] = fg1.put_note(g.get("notes", ""), TAG, CLOSE, note + f" Source: {RESEARCH} {CLOSE}")
         res["done"].append(gid)
 
-    if write and res["done"]:
+    if write:
         st.write(staging / "grounds.json", grounds)
         st.write(setup_path, setup)
+        led.write("GROUNDS-ARG-DATA2: the value each ground held before fill_arg_grounds2 set a field (None = no such field); "
+                  "the module restores these and re-applies its spec on every run, so a spec change or removal propagates.")
         hp = proposed / HISTORY
-        if not hp.exists():
-            st.write(hp, {"_comment": "GROUNDS-ARG-DATA2: dated crowds 1964-72 at the five big Argentine grounds (RES-ARG-GROUNDS-A2, each read twice) as "
-                          "ground-history rows (shape of ground_history_RP-H03.json). recordGate rows are match attendance, not a stated record; "
-                          "neutral venues count for the ground they were played at. An entry or row flagged `conflict` is ignored by "
-                          "gen_fill.record_attendance (Racing 120,000 v Celtic is an estimate; Estudiantes holds a 55,000 / 28,000 conflict). "
-                          "fill_arg_grounds2 floors a pack ground at the largest unflagged crowd dated up to 1972.", "rows": hist_rows})
+        st.write(hp, {"_comment": "GROUNDS-ARG-DATA2: dated crowds 1964-72 at the five big Argentine grounds (RES-ARG-GROUNDS-A2, each read twice) as "
+                      "ground-history rows (shape of ground_history_RP-H03.json). recordGate rows are match attendance, not a stated record; "
+                      "neutral venues count for the ground they were played at. An entry or row flagged `conflict` is ignored by "
+                      "gen_fill.record_attendance (Racing 120,000 v Celtic is an estimate; Estudiantes holds a 55,000 / 28,000 conflict). "
+                      "fill_arg_grounds2 floors a pack ground at the largest unflagged crowd dated up to 1972.", "rows": hist_rows})
     return res
 
 
