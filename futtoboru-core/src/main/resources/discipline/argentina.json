@@ -1,0 +1,42 @@
+{
+  "_comment": "ARGD-11 (D87, D89): the disciplinary body and the printed sanction formulae of Argentine football, 1965-72 (RES-ARG-AFA-TRIB, docs/data/staging/proposed/afa_tribunal_1965_72_RES-ARG-AFA-TRIB.json). Quotes are ASCII-folded as printed in the AFA Cronicas y Estadisticas. The body name is printed once (1969, p.79); that it sat 1965-72 is an extension, confidence low outside 1969. No fines (none printed), no officers (not printed), no person named. Read by DisciplineBodies.forCountry(\"argentina\"); a country with no file keeps the FA wording.",
+  "country": "argentina",
+  "body": {
+    "name": "Tribunal de Penas de la AFA",
+    "from": 1965,
+    "to": 1972,
+    "confidence": "low",
+    "confidence_note": "printed in 1969 only (id afa-trib-body-penas-1969); the other years name no body",
+    "source": "afa-trib-body-penas-1969"
+  },
+  "formulae": {
+    "player-suspension": {
+      "text": "el tribunal de disciplina le aplico {n} fechas de suspension a {player}",
+      "source": "afa-trib-formula-07"
+    },
+    "player-suspension-matches": {
+      "text": "{player} fue suspendido por {n} partidos",
+      "source": "afa-trib-formula-08"
+    },
+    "match-awarded": {
+      "text": "se le dio por perdido el partido a {loser} y ganado a {winner}, por inclusion antirreglamentaria",
+      "source": "afa-trib-formula-01, afa-trib-formula-02"
+    },
+    "points-deducted": {
+      "text": "a {club} se le descontaron {n} puntos",
+      "source": "afa-trib-formula-06"
+    },
+    "club-suspension": {
+      "text": "{club} no se acredito los puntos por cuanto estaba cumpliendo una suspension de {n} dias aplicada por el Tribunal de Penas de la AFA",
+      "source": "afa-trib-formula-05"
+    },
+    "ground-closure": {
+      "text": "se dispuso la clausura de su cancha por {n} fechas",
+      "source": "afa-trib-formula-04"
+    },
+    "match-suspended": {
+      "text": "se suspendio el partido por \"falta de garantias\"",
+      "source": "afa-trib-formula-09"
+    }
+  }
+}
