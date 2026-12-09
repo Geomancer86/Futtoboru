@@ -1035,7 +1035,10 @@ SPECS = {
     "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
                          "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
                          "seeded": ("bool", False), "sources": ("strs", True)},
-    "tournament_slot": {"body": ("str", True), "count": ("int", True), "teams": ("refs:country", False)},
+    # NAT-11c: `groups` = the qualifying groups as printed (a list of {teams}); count = places (winners only)
+    "tournament_slot": {"body": ("str", True), "count": ("int", True), "teams": ("refs:country", False),
+                        "groups": ("list:tournament_slot_group", False)},
+    "tournament_slot_group": {"teams": ("refs:country", True)},
     # NAT-02 (NATIONAL_SIDES 2.2): one edition: a sourced draw, or slots + a seeded draw
     "tournament_edition": {"id": ("str", True), "tournament": ("str", True), "hosts": ("refs:country", True),
                            "opens": ("date", True), "closes": ("date", True),

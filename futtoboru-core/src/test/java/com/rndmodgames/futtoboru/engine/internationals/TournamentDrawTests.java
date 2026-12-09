@@ -78,20 +78,24 @@ class TournamentDrawTests extends BaseTest {
         assertEquals(16, in.size());
         assertTrue(finals.getField().containsAll(in));
         assertTrue(in.contains("england"), "the holders");
-        int lastOut = 0;
+        Set<String> winners = new java.util.HashSet<>();
         for (var g : q.tables().entrySet()) {
             List<Tournament.Row> rows = g.getValue();
             String winner = rows.get(0).country();
-            String last = rows.get(rows.size() - 1).country();
+            winners.add(winner);
             assertTrue(in.contains(winner), g.getKey() + " winner " + winner + " plays the finals " + in);
-            if (!in.contains(last)) {
-                lastOut++;
-                assertFalse("england".equals(last) || "mexico".equals(last), "the holders and host are in outright");
+            for (Tournament.Row r : rows.subList(1, rows.size())) {
+                assertFalse(in.contains(r.country()) && !"england".equals(r.country()) && !"mexico".equals(r.country()),
+                        g.getKey() + ": " + r.country() + " is not a winner, so it does not play the finals");
             }
         }
-        assertTrue(lastOut > 0, "a side that finishes last misses the finals");
-        assertTrue(q.tables().get("conmebol-1").stream().skip(3).noneMatch(r -> in.contains(r.country())),
-                "conmebol sends three: the fourth of its group does not play");
+        // NAT-11c: the printed zones: 8 European winners (+ England), 3 South American, one each from the others
+        assertEquals(7, winners.stream().filter(w -> q.tables().keySet().stream()
+                .anyMatch(k -> k.startsWith("uefa-") && q.tables().get(k).get(0).country().equals(w))).count());
+        assertTrue(in.containsAll(List.of("mexico", "england", "bulgaria", "brazil", "el-salvador", "morocco", "israel")),
+                "hosts, holders and the sides alone in their printed group or zone");
+        assertTrue(q.tables().keySet().stream().filter(k -> k.startsWith("conmebol-")).count() == 2,
+                "two played South American groups; the third is Brazil's alone");
     }
 
     @Test

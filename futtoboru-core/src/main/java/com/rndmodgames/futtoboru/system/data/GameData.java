@@ -875,7 +875,10 @@ public class GameData {
                 "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str");
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
-        spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country");
+        spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",
+                "groups", "list:tournament_slot_group");
+        // NAT-11c: a qualifying group as printed
+        spec("tournament_slot_group", "teams", "refs:country!");
         // NAT-02 (NATIONAL_SIDES 2.2): an edition: a sourced draw, or slots + a seeded draw
         spec("tournament_edition", "id", "str!", "tournament", "str!", "hosts", "refs:country!", "opens", "date!",
                 "closes", "date!", "qualifying", "list:tournament_slot", "finals", "list:edition_group",

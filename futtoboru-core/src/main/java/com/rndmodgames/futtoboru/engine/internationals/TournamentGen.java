@@ -185,6 +185,50 @@ public final class TournamentGen {
         int qualifyingGroups = 0;
         for (JsonValue s = entry.fields().get("slots").child; s != null; s = s.next) {
             String body = s.getString("body");
+            if (s.get("groups") != null) { // NAT-11c: the qualifying groups as printed (which sides in which group)
+                Set<String> single = new LinkedHashSet<>();
+                List<String> provisional = new ArrayList<>();
+                List<String> names = new ArrayList<>();
+                int n = 0;
+                for (JsonValue g = s.get("groups").child; g != null; g = g.next) {
+                    n++;
+                    List<String> known = new ArrayList<>();
+                    for (JsonValue t = g.get("teams") == null ? null : g.get("teams").child; t != null; t = t.next) {
+                        if (strength.containsKey(t.asString())) {
+                            known.add(t.asString());
+                        }
+                    }
+                    if (known.size() == 1) { // the only side of its printed group in the data: the group is its own
+                        single.add(known.get(0));
+                    } else if (known.size() > 1) {
+                        String name = body + "-" + n;
+                        names.add(name);
+                        qualifyingSides += known.size();
+                        qualifyingGroups++;
+                        addGroup(id + "-qualifying", name, known, qOpenOf(format, year), gapOf(format), true, sides,
+                                qualifying);
+                        known.sort(Comparator.comparingDouble((String c2) -> strength.get(c2)).reversed()
+                                .thenComparing(c2 -> c2));
+                        provisional.add(known.get(0));
+                    }
+                }
+                Set<String> direct = new LinkedHashSet<>();
+                for (JsonValue t = s.get("teams") == null ? null : s.get("teams").child; t != null; t = t.next) {
+                    if (strength.containsKey(t.asString())) {
+                        direct.add(t.asString());
+                    }
+                }
+                direct.addAll(single);
+                field.addAll(direct);
+                fixed.addAll(direct);
+                int need = Math.max(0, s.getInt("count", 0) - direct.size());
+                if (!names.isEmpty()) {
+                    List<String> through = new ArrayList<>(provisional.subList(0, Math.min(need, provisional.size())));
+                    field.addAll(through);
+                    planSlots.add(new Slot(body, need, names, through));
+                }
+                continue;
+            }
             List<String> pool = new ArrayList<>();
             for (NationalData.Side side : sides) {
                 boolean in = "world".equals(body) ? named.stream().noneMatch(n -> bodies.memberOn(side.country(), n, open))
@@ -435,6 +479,34 @@ public final class TournamentGen {
         return out;
     }
 
+    /** One qualifying group's round-robin fixtures (double when {@code both}), added to {@code out}. */
+    private static void addGroup(String competition, String name, List<String> teams, LocalDate open, int gap,
+            boolean both, List<NationalData.Side> sides, List<Tournament.Fixture> out) {
+        List<List<String[]>> legs = rounds(teams);
+        int days = legs.size();
+        for (int leg = 0; leg < (both ? 2 : 1); leg++) {
+            for (int md = 0; md < days; md++) {
+                LocalDate day = open.plusDays((long) (leg * days + md) * gap);
+                for (String[] m : legs.get(md)) {
+                    String home = leg == 0 ? m[0] : m[1];
+                    String away = leg == 0 ? m[1] : m[0];
+                    out.add(new Tournament.Fixture(competition + "-" + name + "-" + home + "-v-" + away + "-" + leg,
+                            competition, "group", name, day, home, away, null, null, ground(sides, home)));
+                }
+            }
+        }
+        out.sort(Comparator.comparing(Tournament.Fixture::date).thenComparing(Tournament.Fixture::id));
+    }
+
+    private static LocalDate qOpenOf(NationalData.Block format, int year) {
+        return monthDay(format.fields().getString("qualifyingOpen", null),
+                year - Math.max(0, format.fields().getInt("qualifyingYearsBefore", 1)), "03-01");
+    }
+
+    private static int gapOf(NationalData.Block format) {
+        return Math.max(1, format.fields().getInt("qualifyingGapDays", 14));
+    }
+
     /** Deals {@code contenders} into {@code count} groups and adds a double round-robin; returns the groups made. */
     private static int groups(String competition, String label, List<String> contenders, int count, LocalDate open,
             int gap, boolean both, Map<String, Double> strength, List<NationalData.Side> sides, RandomSource rnd,
@@ -460,19 +532,7 @@ public final class TournamentGen {
             made++;
             String name = label + "-" + (g + 1);
             names.add(name);
-            List<List<String[]>> legs = rounds(teams);
-            int days = legs.size();
-            for (int leg = 0; leg < (both ? 2 : 1); leg++) {
-                for (int md = 0; md < days; md++) {
-                    LocalDate day = open.plusDays((long) (leg * days + md) * gap);
-                    for (String[] m : legs.get(md)) {
-                        String home = leg == 0 ? m[0] : m[1];
-                        String away = leg == 0 ? m[1] : m[0];
-                        out.add(new Tournament.Fixture(competition + "-" + name + "-" + home + "-v-" + away + "-" + leg,
-                                competition, "group", name, day, home, away, null, null, ground(sides, home)));
-                    }
-                }
-            }
+            addGroup(competition, name, teams, open, gap, both, sides, out);
         }
         out.sort(Comparator.comparing(Tournament.Fixture::date).thenComparing(Tournament.Fixture::id));
         return made;

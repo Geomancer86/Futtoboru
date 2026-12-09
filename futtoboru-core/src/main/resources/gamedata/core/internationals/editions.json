@@ -9,14 +9,15 @@
     "closes": "1970-06-21",
     "confidence": "medium",
     "sources": [
-      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup"
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification"
     ],
-    "notes": "NAT-11: host and dates of the 1970 finals (Mexico, 31 May to 21 June); the draw is generated from the competition's `format` + `entry` (placeholder, D30).",
+    "notes": "NAT-11: host and dates of the 1970 finals (Mexico, 31 May to 21 June); NAT-11c: the zone places as printed (two reads), the qualifying groups are in the competition's `entry`; the draw is generated from it.",
     "seeded": true,
     "qualifying": [
       {
         "body": "uefa",
-        "count": 8
+        "count": 9
       },
       {
         "body": "conmebol",
@@ -27,8 +28,12 @@
         "count": 1
       },
       {
-        "body": "world",
-        "count": 4
+        "body": "caf",
+        "count": 1
+      },
+      {
+        "body": "afc",
+        "count": 1
       }
     ]
   }

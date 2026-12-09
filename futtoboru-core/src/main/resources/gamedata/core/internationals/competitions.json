@@ -152,7 +152,7 @@
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end.",
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder.",
     "format": [
       {
         "from": "1970-01-01",
@@ -189,28 +189,130 @@
         "slots": [
           {
             "body": "uefa",
-            "count": 8,
+            "count": 9,
             "teams": [
               "england"
+            ],
+            "groups": [
+              {
+                "teams": [
+                  "romania",
+                  "greece",
+                  "switzerland",
+                  "portugal"
+                ]
+              },
+              {
+                "teams": [
+                  "czechoslovakia",
+                  "hungary",
+                  "denmark",
+                  "republic-of-ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "italy",
+                  "east-germany",
+                  "wales"
+                ]
+              },
+              {
+                "teams": [
+                  "soviet-union",
+                  "ireland",
+                  "turkey"
+                ]
+              },
+              {
+                "teams": [
+                  "sweden",
+                  "france",
+                  "norway"
+                ]
+              },
+              {
+                "teams": [
+                  "belgium",
+                  "yugoslavia",
+                  "spain",
+                  "finland"
+                ]
+              },
+              {
+                "teams": [
+                  "west-germany",
+                  "scotland",
+                  "austria",
+                  "cyprus"
+                ]
+              },
+              {
+                "teams": [
+                  "bulgaria",
+                  "poland",
+                  "netherlands",
+                  "luxembourg"
+                ]
+              }
             ]
           },
           {
             "body": "conmebol",
-            "count": 3
+            "count": 3,
+            "groups": [
+              {
+                "teams": [
+                  "peru",
+                  "bolivia",
+                  "argentina"
+                ]
+              },
+              {
+                "teams": [
+                  "brazil",
+                  "paraguay",
+                  "colombia",
+                  "venezuela"
+                ]
+              },
+              {
+                "teams": [
+                  "uruguay",
+                  "chile",
+                  "ecuador"
+                ]
+              }
+            ]
           },
           {
             "body": "concacaf",
-            "count": 1
+            "count": 1,
+            "teams": [
+              "el-salvador"
+            ]
           },
           {
-            "body": "world",
-            "count": 4
+            "body": "caf",
+            "count": 1,
+            "teams": [
+              "morocco"
+            ]
+          },
+          {
+            "body": "afc",
+            "count": 1,
+            "teams": [
+              "israel"
+            ]
           }
         ],
         "hostQualifies": true,
         "holderQualifies": true,
         "sources": [
-          "docs/design/NATIONAL_SIDES.md"
+          "docs/design/NATIONAL_SIDES.md",
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_qualification",
+          "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup"
         ]
       },
       {
