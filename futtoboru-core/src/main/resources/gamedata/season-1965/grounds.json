@@ -1378,13 +1378,13 @@
   },
   {
     "id": "juventud-antoniana-salta-ground",
-    "name": "Basílica Mayor",
+    "name": "Juventud Antoniana ground",
     "capacity": 3000,
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
       "https://es.wikipedia.org/wiki/Estadio_Fray_Honorato_Pistoia"
     ],
-    "notes": "START-89: generated ground for juventud-antoniana-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Named Fray Honorato Pistoia after Nov 1987. Part of the platea and the dressing rooms built in the 1970s. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
+    "notes": "START-89: generated ground for juventud-antoniana-salta 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches. GROUNDS-ARG-DATA1: Basílica Mayor before Nov 1987 (start of that name undated: not proven for 1965-72); Fray Honorato Pistoia after Nov 1987. Part of the platea and the dressing rooms built in the 1970s. Source: grounds_arg_interior_1965_72_RES-ARG-GROUNDS-B.json (RES-ARG-GROUNDS). START-89: capacity generated (placeholder, D67); no source gave one.",
     "opened": 1931
   },
   {

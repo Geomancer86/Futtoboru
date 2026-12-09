@@ -45,6 +45,7 @@ def test_floor_is_the_staged_match_attendance_only():
 def test_unsourced_stays_generated_and_second_run_changes_nothing(tmp_path):
     g = _grounds()
     assert g["newells-old-boys-ground"]["floodlights"]["confidence"] == "placeholder"  # no lights date printed
+    assert g["juventud-antoniana-salta-ground"]["name"] == "Juventud Antoniana ground"  # Basílica Mayor undated for 1965-72
     before = (fap.STAGING / "grounds.json").read_bytes()
     r = fg.apply(write=False)
     assert r["done"] == [] and r["floors"] == []
