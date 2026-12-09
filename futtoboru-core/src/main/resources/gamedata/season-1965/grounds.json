@@ -241,6 +241,7 @@
   {
     "id": "boca-juniors-ground",
     "name": "Estadio de Boca Juniors",
+    "ownedByClub": true,
     "capacity": 81500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",

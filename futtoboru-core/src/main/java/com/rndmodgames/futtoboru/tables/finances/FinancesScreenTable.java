@@ -102,9 +102,11 @@ public class FinancesScreenTable extends VisTable {
         // FIN-WORDS (D46): the head line, health and wage bill in words + stars with a why
         this.add(FinanceReadout.card(FinanceWords.of(club, getCurrentSeasonStart()), true)).left().growX().pad(gap)
                 .row();
-        if (currentGame != null && currentGame.getGameDate() != null) { // PRESS-FIN: prices since the start season
-            VisLabel prices = Cards.tinted(com.rndmodgames.futtoboru.engine.messages.PriceLine.since(currentGame,
-                    currentGame.getGameDate().toLocalDate(), LanguageModLoader::getValue), "text.secondary");
+        String priceText = currentGame != null && currentGame.getGameDate() != null // PRESS-FIN: prices since the start season
+                ? com.rndmodgames.futtoboru.engine.messages.PriceLine.sinceOrNull(currentGame,
+                        currentGame.getGameDate().toLocalDate(), LanguageModLoader::getValue) : null;
+        if (priceText != null) {
+            VisLabel prices = Cards.tinted(priceText, "text.secondary");
             prices.setName("finance-prices");
             prices.setWrap(true);
             this.add(prices).left().growX().padLeft(gap).padRight(gap).row();
@@ -523,7 +525,7 @@ public class FinancesScreenTable extends VisTable {
         java.time.LocalDate today = currentGame == null || currentGame.getGameDate() == null ? null
                 : currentGame.getGameDate().toLocalDate();
         String gold = com.rndmodgames.futtoboru.engine.finances.GoldPremium.note(today == null ? null
-                : com.rndmodgames.futtoboru.engine.finances.GoldPremium.on(club.getCountry(), today));
+                : com.rndmodgames.futtoboru.engine.finances.GoldPremium.shownOn(club.getCountry(), today)); // ARGREV-14: no gold line past the series
         if (gold != null) {
             VisLabel goldLine = Cards.tinted(gold, "text.secondary");
             goldLine.setName("finance-gold-line");

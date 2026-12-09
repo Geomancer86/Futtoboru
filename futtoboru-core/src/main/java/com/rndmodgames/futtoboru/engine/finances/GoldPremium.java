@@ -114,6 +114,23 @@ public final class GoldPremium {
     }
 
     /**
+     * ARGREV-14: the premium to show on the accounts: like {@link #on(Country, LocalDate)}, but null once {@code day}
+     * is past the last dated change of the series (the sourced data ends there, the gold line of an 1890s page is not
+     * a 1965 one); the premium itself still prices imports.
+     */
+    public static BigDecimal shownOn(Country country, LocalDate day) {
+        return shownOn(country == null || country.getDataId() == null ? null : series().get(country.getDataId()), day);
+    }
+
+    /** @return {@link #shownOn(Country, LocalDate)} for a series already in hand */
+    public static BigDecimal shownOn(List<Change> series, LocalDate day) {
+        if (series == null || series.isEmpty() || day == null || day.isAfter(series.get(series.size() - 1).day())) {
+            return null;
+        }
+        return on(series, day);
+    }
+
+    /**
      * @return what one pound of gold price costs in engine pounds in {@code currency}'s country at {@code premium}:
      *         {@code goldPerPound x premium / perPound}; one when either is missing
      */
