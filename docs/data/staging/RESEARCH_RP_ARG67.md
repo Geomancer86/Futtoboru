@@ -42,3 +42,12 @@ Atlético Tucumán, Estudiantes (Río Cuarto), Instituto (after 1967) are printe
 ## Files
 proposed/arg_1967_formats_RP-ARG67.json (1967-72), results_1967_nacional_RP-ARG67.json, results_tables_1968_72_RP-ARG67.json,
 arg_rosters_1965_72_RP-ARG67.json, arg_club_tracks_1965_72_RP-ARG67.json
+
+## Fold (RP-ARG67, 2026-12-08)
+- `incoming/RP-ARG67/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_1967_formats_RP-ARG67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/arg_club_tracks_1965_72_RP-ARG67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/arg_rosters_1965_72_RP-ARG67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/results_1967_nacional_RP-ARG67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/results_tables_1968_72_RP-ARG67.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

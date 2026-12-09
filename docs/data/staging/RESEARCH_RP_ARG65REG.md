@@ -25,3 +25,8 @@ Liga Paranaense, Chaqueña, Correntina, Santiagueña pages; Rosario/Santa Fe non
 
 ## Dead (never retried)
 es `Liga_del_Sur_(Argentina)` 404; es `Campeonato_Nacional_de_Primera_División_1967` 404; es `Liga_Rosarina_de_Fútbol` fetched but 1905-1930 only. Fetched `Campeonato_de_Primera_División_1967_(Argentina)` = Metropolitano page, no Regional explanation.
+
+## Fold (RP-ARG65REG, 2026-12-08)
+- `incoming/RP-ARG65REG/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/leagues_1965_RP-ARG65REG.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
