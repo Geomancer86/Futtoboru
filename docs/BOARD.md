@@ -32,7 +32,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 
 | Id | Batch | Status | Branch |
 |---|---|---|---|
-| RB3-ARG66SQ | Primera 1966 (20 clubs) squads and men: line-ups and squad lists (RSSSF, es Wikipedia season and club pages, national-football-teams club pages), ids reused, births via Wikidata | running | `b3/R-RB3-ARG66SQ` |
+| RB3-ARG66SQ | Primera 1966 (20 clubs) squads and men: line-ups and squad lists (RSSSF, es Wikipedia season and club pages, national-football-teams club pages), ids reused, births via Wikidata | merged (research 39f3ce865) | AFA 1966 chronicle PDF: 20 clubs, 536 line-up entries, 237 new men (217 on 1865), 299 reused; needs develop's ARG65-LINEUP-DATA men on research before the fold; 68 unsure pairs in RESEARCH.md |
 | RB3-ARG67R | Metropolitano 1967 and 1968: tables and results (RSSSF), Nacional 1968 results, champions, relegation by promedios | merged (research 531f4d805) | 22+22 Metro tables, 484 Metro results + 6 finals, Nacional 1968 (16, 120 + 3-way decider), Promocional 1967-68, Reclasificatorio 1967-68; all tables re-sum; single source RSSSF; provisional ids huracan-cnq / atletico-de-la-juventud |
 | RB3-ARG69R | Metropolitano and Nacional 1969-72: tables and results, Regional qualifiers' results | merged (research 9dd7d74a5) | 9fdcf18a9: Metro/Nacional/Petit/Reclasificatorio/Regional 1969-72, 52 files, 19/20 tables re-sum (1969 Nacional Union 10 vs 12 kept as printed), 51 -ar-unresolved Regional clubs |
 | RB3-ARG67SQ | Primera 1967-68 squads and men (the Metropolitano clubs), ids reused | running | `b3/R-RB3-ARG67SQ` |
