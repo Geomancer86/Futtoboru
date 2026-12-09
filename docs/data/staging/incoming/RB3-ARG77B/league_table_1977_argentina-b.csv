@@ -1,0 +1,20 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1977,1,estudiantes-buenos-aires,36,17,14,5,55,38,48,Promoted to First Division,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,2,club-atletico-los-andes,36,17,12,7,64,52,46,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,3,deportivo-armenio-ar-unresolved,36,15,12,9,59,41,42,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,4,club-atletico-defensores-de-belgrano,36,13,14,9,56,48,40,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,5,flandria-1965,36,13,14,9,56,51,40,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,6,argentino-de-quilmes,36,14,11,11,50,45,39,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,7,club-atletico-tigre,36,10,19,7,49,44,39,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,8,club-atletico-san-telmo,36,15,9,12,48,44,39,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,9,villa-dalmine,36,11,16,9,47,52,38,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,10,club-almirante-brown,36,13,11,12,48,41,37,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,11,deportivo-italiano-buenos-aires,36,11,12,13,48,46,34,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,12,club-el-porvenir,36,8,17,11,47,48,33,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,13,nueva-chicago,36,12,9,15,46,50,33,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,14,arsenal-de-sarandi,36,13,6,17,55,53,32,,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,15,club-almagro,36,8,15,13,42,53,31,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,16,talleres-remedios-de-escalada,36,9,13,14,50,56,31,Relegation Playoff,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,17,central-cordoba-rosario,36,9,12,15,31,40,30,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,18,club-deportivo-moron,36,8,12,16,40,60,28,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-77.html
+1977,19,comunicaciones-buenos-aires-1965,36,9,6,21,43,72,24,Relegated,SRC:https://www.rsssf.org/tablesa/arg2-77.html

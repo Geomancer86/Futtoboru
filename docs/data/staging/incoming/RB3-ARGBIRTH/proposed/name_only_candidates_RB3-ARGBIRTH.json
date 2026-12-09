@@ -1,0 +1,669 @@
+[
+  {
+    "id": "roberto-salomone-1865",
+    "staged_name": "Roberto Salomone",
+    "clubs": [
+      "club-atletico-atlanta",
+      "racing-club-avellaneda"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q29401896",
+    "label": "Roberto Salomone",
+    "birth": [
+      "1944-01-16"
+    ],
+    "eswiki": "Roberto Salomone",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "luis-alberto-giribet-1865",
+    "staged_name": "Luis Alberto Giribet",
+    "clubs": [
+      "club-atletico-huracan"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q20015260",
+    "label": "Luis Giribet",
+    "birth": [
+      "1946-12-08"
+    ],
+    "eswiki": "Luis Giribet",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jorge-olmedo-1865",
+    "staged_name": "Jorge Olmedo",
+    "clubs": [
+      "chacarita-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q134788657",
+    "label": "Jorge Olmedo",
+    "birth": [
+      "1944-09-02"
+    ],
+    "eswiki": "Jorge Olmedo",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "omar-dieguez-1865",
+    "staged_name": "Omar Diéguez",
+    "clubs": [
+      "argentinos-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q135114710",
+    "label": "Omar Diéguez",
+    "birth": [
+      "1943-06-20"
+    ],
+    "eswiki": "Omar Diéguez",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "juan-de-la-cruz-kairuz-1865",
+    "staged_name": "Juan de la Cruz Kairuz",
+    "clubs": [
+      "club-atletico-atlanta"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q120123831",
+    "label": "Juan de la Cruz Kairuz",
+    "birth": [
+      "1945-03-15"
+    ],
+    "eswiki": "Juan de la Cruz Kairuz",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "orlando-medina-1865",
+    "staged_name": "Orlando Medina",
+    "clubs": [
+      "colon-santa-fe"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q96817507",
+    "label": "Orlando Medina",
+    "birth": [
+      "1945-10-29"
+    ],
+    "eswiki": "Orlando Medina",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "abayuba-ibanez-1865",
+    "staged_name": "Abayubá Ibañez",
+    "clubs": [
+      "newells-old-boys"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q19959938",
+    "label": "Abayubá Ibáñez",
+    "birth": [
+      "2000-01-01"
+    ],
+    "eswiki": "Abayubá Ibáñez",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "julio-bavastro-1865",
+    "staged_name": "Julio Bavastro",
+    "clubs": [
+      "quilmes-cricket-club"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q1031972",
+    "label": "Julio Bavastro",
+    "birth": [
+      "1894-04-07"
+    ],
+    "eswiki": "Julio Bavastro",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "ricardo-bernabe-romera-1865",
+    "staged_name": "Ricardo Bernabé Romera",
+    "clubs": [
+      "banfield-athletic-club",
+      "gimnasia-y-esgrima-la-plata",
+      "rosario-central"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q116878710",
+    "label": "Ricardo Romera",
+    "birth": [
+      "1947-08-20"
+    ],
+    "eswiki": "Ricardo Romera",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "mario-zanotti-1865",
+    "staged_name": "Mario Zanotti",
+    "clubs": [
+      "newells-old-boys"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q111534948",
+    "label": "Mario Zanotti",
+    "birth": [
+      "1947-03-08"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "adolfo-fernandez-vazquez-1865",
+    "staged_name": "Adolfo Fernandez Vazquez",
+    "clubs": [
+      "club-atletico-atlanta"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q21209129",
+    "label": "Adolfo Vázquez",
+    "birth": [
+      "1936-08-06"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jose-luis-cordoba-1865",
+    "staged_name": "José Luis Cordoba",
+    "clubs": [
+      "colon-santa-fe"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q108543955",
+    "label": "José Ángel Córdoba",
+    "birth": [
+      "2001-03-06",
+      "2001-06-03"
+    ],
+    "eswiki": "José Ángel Córdoba",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "luis-ramon-perez-1865",
+    "staged_name": "Luis Ramón Perez",
+    "clubs": [
+      "argentinos-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q6701015",
+    "label": "Luis Pérez",
+    "birth": [
+      "1961-09-17",
+      "1964-04-17"
+    ],
+    "eswiki": "Luis Pérez Ramírez",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "luis-ramon-perez-1865",
+    "staged_name": "Luis Ramón Perez",
+    "clubs": [
+      "argentinos-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q110612406",
+    "label": "Luis Pérez Franco",
+    "birth": [
+      "1969-01-27"
+    ],
+    "eswiki": "Luis Pérez Franco",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "gisleno-medina-1865",
+    "staged_name": "Gisleno Medina",
+    "clubs": [
+      "colon-santa-fe"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q111280642",
+    "label": "Gisleno Medina",
+    "birth": [
+      "1941-10-29"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "angel-paz-1865",
+    "staged_name": "Angel Paz",
+    "clubs": [
+      "ferro-carril-oeste"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q16735461",
+    "label": "Ángel Paz",
+    "birth": [
+      "1932-04-01"
+    ],
+    "eswiki": "Ángel Paz",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "angel-paz-1865",
+    "staged_name": "Angel Paz",
+    "clubs": [
+      "ferro-carril-oeste"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q8076879",
+    "label": "Ángel Paz",
+    "birth": [
+      "1950-10-28"
+    ],
+    "eswiki": "Ángel Ramón Paz",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "alfredo-victorino-torres-1865",
+    "staged_name": "Alfredo Victorino Torres",
+    "clubs": [
+      "gimnasia-y-esgrima-de-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q971253",
+    "label": "Alfredo Torres",
+    "birth": [
+      "1931-05-31"
+    ],
+    "eswiki": "Alfredo Torres (futbolista)",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "oscar-ramon-fornari-1865",
+    "staged_name": "Oscar Ramón Fornari",
+    "clubs": [
+      "club-atletico-san-martin-san-juan"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q6053862",
+    "label": "Oscar Fornari",
+    "birth": [
+      "1950-03-15"
+    ],
+    "eswiki": "Oscar Fornari",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "victor-antonio-legrotaglie-1865",
+    "staged_name": "Victor Antonio Legrotaglie",
+    "clubs": [
+      "gimnasia-y-esgrima-de-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q6165385",
+    "label": "Víctor Antonio Legrotaglie",
+    "birth": [
+      "1937-05-29"
+    ],
+    "eswiki": "Víctor Antonio Legrotaglie",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "humberto-pablo-taborda-1865",
+    "staged_name": "Humberto Pablo Taborda",
+    "clubs": [
+      "talleres-cordoba"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q36361281",
+    "label": "Humberto Taborda",
+    "birth": [
+      "1942-09-01"
+    ],
+    "eswiki": "Humberto Taborda",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jorge-paolino-1865",
+    "staged_name": "Jorge Paolino",
+    "clubs": [
+      "racing-club-avellaneda"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q20771089",
+    "label": "Jorge Paolino",
+    "birth": [
+      "1949-07-12"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "roberto-rodolfo-romero-1865",
+    "staged_name": "Roberto Rodolfo Romero",
+    "clubs": [
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q56247956",
+    "label": "Roberto Romero",
+    "birth": [
+      "1998-08-29"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "carlos-conde-mendez-1865",
+    "staged_name": "Carlos Conde Méndez",
+    "clubs": [
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q18619954",
+    "label": "Carlos Méndez",
+    "birth": [
+      "1988-03-03"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "hugo-ruben-pedraza-1865",
+    "staged_name": "Hugo Rubén Pedraza",
+    "clubs": [
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q141149843",
+    "label": "Hugo Pedraza",
+    "birth": [
+      "1951-01-01"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "fabian-ramon-gonzalez-1865",
+    "staged_name": "Fabián Ramón Gonzalez",
+    "clubs": [
+      "club-atletico-san-martin-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q60547648",
+    "label": "Fabián González",
+    "birth": [
+      "1992-11-23"
+    ],
+    "eswiki": "Fabián González",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "vicente-ernesto-vega-1865",
+    "staged_name": "Vicente Ernesto Vega",
+    "clubs": [
+      "club-atletico-san-martin-san-juan",
+      "club-sportivo-desamparados"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q4011132",
+    "label": "Vicente Vega",
+    "birth": [
+      "1955-02-21"
+    ],
+    "eswiki": "Vicente Vega",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "vicente-ernesto-vega-1865",
+    "staged_name": "Vicente Ernesto Vega",
+    "clubs": [
+      "club-atletico-san-martin-san-juan",
+      "club-sportivo-desamparados"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q130514581",
+    "label": "Vicente Vega Arancibia",
+    "birth": [
+      "2004-05-06"
+    ],
+    "eswiki": "Vicente Vega Arancibia",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "antonino-rodolfo-spilinga-1865",
+    "staged_name": "Antonino Rodolfo Spilinga",
+    "clubs": [
+      "argentinos-juniors",
+      "racing-club-avellaneda",
+      "rosario-central"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q51685401",
+    "label": "Antonino Spilinga",
+    "birth": [
+      "1940-06-21"
+    ],
+    "eswiki": "Antonino Spilinga",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jose-alfredo-cortez-1865",
+    "staged_name": "José Alfredo Cortez",
+    "clubs": [
+      "club-sportivo-desamparados"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q23668715",
+    "label": "José Cortez",
+    "birth": [
+      "1995-00-00"
+    ],
+    "eswiki": "José Cortez",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "miguel-angel-patire-1865",
+    "staged_name": "Miguel Ángel Patire",
+    "clubs": [
+      "talleres-cordoba"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q28769167",
+    "label": "Miguel Patire",
+    "birth": [
+      "1948-01-01"
+    ],
+    "eswiki": "Miguel Patire",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "miguel-angel-perez-1865",
+    "staged_name": "Miguel Ángel Perez",
+    "clubs": [
+      "club-atletico-san-martin-tucuman"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q6844940",
+    "label": "Miguel Ángel Pérez Pilipiux",
+    "birth": [
+      "1947-04-10"
+    ],
+    "eswiki": "Miguel Pérez Pilipiux",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "osvaldo-marcelo-sosa-1865",
+    "staged_name": "Osvaldo Marcelo Sosa",
+    "clubs": [
+      "club-atletico-san-martin-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q7108079",
+    "label": "Osvaldo Sosa",
+    "birth": [
+      "1948-01-26"
+    ],
+    "eswiki": "Osvaldo Sosa",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "francisco-ferraro-1865",
+    "staged_name": "Francisco Ferraro",
+    "clubs": [
+      "chacarita-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q16568953",
+    "label": "Francisco Ferraro",
+    "birth": [
+      "1945-05-21"
+    ],
+    "eswiki": "Francisco Ferraro",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "francisco-antonio-ruiz-1865",
+    "staged_name": "Francisco Antonio Ruiz",
+    "clubs": [
+      "club-atletico-san-martin-tucuman"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q130300265",
+    "label": "Francisco Antonio Ruiz",
+    "birth": [
+      "1951-02-26"
+    ],
+    "eswiki": "Francisco Antonio Ruíz",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jose-solorzano-1865",
+    "staged_name": "José Solórzano",
+    "clubs": [
+      "velez-sarsfield"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q131389183",
+    "label": "José Solórzano",
+    "birth": [
+      "1941-02-28"
+    ],
+    "eswiki": "José Solórzano",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "carlos-alfredo-griguol-1865",
+    "staged_name": "Carlos Alfredo Griguol",
+    "clubs": [
+      "talleres-cordoba"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q2009438",
+    "label": "Carlos Timoteo Griguol",
+    "birth": [
+      "1934-09-04"
+    ],
+    "eswiki": "Carlos Timoteo Griguol",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jorge-alberto-luna-1865",
+    "staged_name": "Jorge Alberto Luna",
+    "clubs": [
+      "gimnasia-y-esgrima-de-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q5935507",
+    "label": "Jorge Luna",
+    "birth": [
+      "1986-12-14"
+    ],
+    "eswiki": "Jorge Luna (futbolista)",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "jorge-alberto-luna-1865",
+    "staged_name": "Jorge Alberto Luna",
+    "clubs": [
+      "gimnasia-y-esgrima-de-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q106982606",
+    "label": "Jorge Luna",
+    "birth": [
+      "1994-01-26"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "carlos-gomez-1865",
+    "staged_name": "Carlos Gomez",
+    "clubs": [
+      "club-atletico-san-martin-tucuman"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q203210",
+    "label": "Carlos Gómez",
+    "birth": [
+      "1952-08-16"
+    ],
+    "eswiki": "Carlos Gómez Casillas",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "carlos-hipolito-rojas-1865",
+    "staged_name": "Carlos Hipólito Rojas",
+    "clubs": [
+      "argentinos-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q10886975",
+    "label": "Carlos Rojas",
+    "birth": [
+      "1956-01-18"
+    ],
+    "eswiki": "Carlos Rojas Muñoz",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "carlos-hipolito-rojas-1865",
+    "staged_name": "Carlos Hipólito Rojas",
+    "clubs": [
+      "argentinos-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q3660130",
+    "label": "Carlos Rojas",
+    "birth": [
+      "1928-10-02"
+    ],
+    "eswiki": "Carlos Rodolfo Rojas",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "carlos-hipolito-rojas-1865",
+    "staged_name": "Carlos Hipólito Rojas",
+    "clubs": [
+      "argentinos-juniors"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q141552435",
+    "label": "Carlos Rojas Medina",
+    "birth": [
+      "1958-05-04"
+    ],
+    "eswiki": "Carlos Rojas Medina",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "hector-osvaldo-pedone-1865",
+    "staged_name": "Héctor Osvaldo Pedone",
+    "clubs": [
+      "gimnasia-y-esgrima-de-mendoza"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q124376076",
+    "label": "Héctor Pedone",
+    "birth": [
+      "1945-10-14"
+    ],
+    "eswiki": "Héctor Pedone",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "oscar-lopez-1865-2",
+    "staged_name": "Oscar López",
+    "clubs": [
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q7106114",
+    "label": "Oscar López",
+    "birth": [
+      "1937-12-11"
+    ],
+    "eswiki": "Oscar López (entrenador)",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "oscar-lopez-1865-2",
+    "staged_name": "Oscar López",
+    "clubs": [
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q4025481",
+    "label": "Óscar López Vázquez",
+    "birth": [
+      "1939-04-02"
+    ],
+    "eswiki": "Óscar López Vásquez",
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  },
+  {
+    "id": "oscar-lopez-1865-2",
+    "staged_name": "Oscar López",
+    "clubs": [
+      "gimnasia-y-esgrima-la-plata"
+    ],
+    "wikidata": "https://www.wikidata.org/wiki/Q28935962",
+    "label": "Oscar López",
+    "birth": [
+      "1992-02-27"
+    ],
+    "eswiki": null,
+    "note": "name match only: no P54 statement for the staged club, not staged"
+  }
+]

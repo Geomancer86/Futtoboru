@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1979,1,river-plate-buenos-aires,2,2,0,0,6,4,4,Finalist; Metropolitano 1979 Semifinals tie 1,SRC:https://www.rsssf.org/tablesa/arg79.html
+1979,2,club-atletico-independiente,2,0,0,2,4,6,0,Metropolitano 1979 Semifinals tie 1,SRC:https://www.rsssf.org/tablesa/arg79.html
+1979,1,velez-sarsfield,2,1,1,0,1,0,3,Finalist; Metropolitano 1979 Semifinals tie 2,SRC:https://www.rsssf.org/tablesa/arg79.html
+1979,2,rosario-central,2,0,1,1,0,1,1,Metropolitano 1979 Semifinals tie 2,SRC:https://www.rsssf.org/tablesa/arg79.html
