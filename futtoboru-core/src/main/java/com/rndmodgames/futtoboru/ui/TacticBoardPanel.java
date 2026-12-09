@@ -190,8 +190,7 @@ public class TacticBoardPanel extends VisTable {
             row.setName(SQUAD + m.id());
             row.pad(UiTheme.space("xxs"));
             VisLabel l = new WrapLabel(m.label());
-            l.setWrap(false);
-            l.setEllipsis(true);
+            l.setWrap(true); // FIX-UXWALKER: a long "name (POS) - in the eleven" runs to a second line, never "..."
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
             row.add(l).growX().minWidth(UiTheme.size("col.short")); // REV65-12: the name ends in "..." beside his stars
@@ -222,7 +221,7 @@ public class TacticBoardPanel extends VisTable {
                 }
             });
         }
-        add(board).top().left();
+        add(board).top().left().growX().fillX(); // FIX-UXWALKER: takes the width left, so the discs stay wide
         inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
         inspector.top().left();
