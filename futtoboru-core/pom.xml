@@ -66,6 +66,8 @@
                     <!-- FIX-PREFS: tests keep the game preferences in memory, never the machine's file -->
                     <systemPropertyVariables>
                         <futtoboru.prefs.memory>true</futtoboru.prefs.memory>
+                        <!-- FIX-NEWCAREER-LOAD: tests never read or write the player's real saves -->
+                        <futtoboru.gamefolder>${project.build.directory}/test-gamefolder</futtoboru.gamefolder>
                     </systemPropertyVariables>
                 </configuration>
             </plugin>

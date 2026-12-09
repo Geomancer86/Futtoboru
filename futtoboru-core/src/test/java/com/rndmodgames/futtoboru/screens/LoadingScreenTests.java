@@ -16,6 +16,7 @@ import org.junit.jupiter.api.Test;
 import com.badlogic.gdx.math.Rectangle;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
+import com.badlogic.gdx.scenes.scene2d.ui.TextButton;
 import com.rndmodgames.futtoboru.system.LoadProgress;
 import com.rndmodgames.futtoboru.ui.LoadingOverlay;
 import com.rndmodgames.futtoboru.ui.LoadingPanel;
@@ -126,6 +127,68 @@ class LoadingScreenTests extends SaveScreenHarness {
         } finally {
             menu.dispose();
         }
+    }
+
+    /** FIX-NEWCAREER-LOAD: New Career answers within one frame (the overlay is up), and each stage of the way is timed */
+    @Test
+    void pressingNewCareerShowsTheOverlayAtOnceAndTimesTheWay() throws Exception {
+        MenuScreen menu = new MenuScreen(application);
+        try {
+            menu.show();
+            menu.resize(1280, 720);
+            menu.render(1 / 60f);
+            Stage stage = stageOf(menu);
+            TextButton button = findButton(stage.getRoot(), LanguageModLoader.getValue("menu_new_career"));
+            assertNotNull(button, "the New Career button");
+            long t0 = System.nanoTime();
+            press(button);
+            assertNotNull(stage.getRoot().findActor(LoadingOverlay.NAME), "the overlay is up the moment New Career is pressed");
+            long pressMs = (System.nanoTime() - t0) / 1_000_000;
+            StringBuilder timings = new StringBuilder("press " + pressMs + " ms");
+            for (int frame = 0; frame < 2000 && stage.getRoot().findActor(LoadingOverlay.NAME) != null; frame++) {
+                long f0 = System.nanoTime();
+                stage.act(1 / 60f);
+                long ms = (System.nanoTime() - f0) / 1_000_000;
+                if (ms > 100) {
+                    timings.append(", frame ").append(frame).append(' ').append(ms).append(" ms");
+                }
+            }
+            long s0 = System.nanoTime();
+            var builder = new com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder(application);
+            var options = builder.seasons();
+            timings.append(", seasons list ").append((System.nanoTime() - s0) / 1_000_000).append(" ms");
+            s0 = System.nanoTime();
+            for (var o : options) {
+                com.rndmodgames.futtoboru.system.newgame.HonestyShare.of(
+                        application.getSession().database().getGameData(), o.season().getDataId());
+            }
+            timings.append(", honesty x").append(options.size()).append(' ').append((System.nanoTime() - s0) / 1_000_000).append(" ms");
+            s0 = System.nanoTime();
+            NewCareerScreen career = new NewCareerScreen(application, new Stage());
+            career.show();
+            career.render(1 / 60f);
+            timings.append(", screen build+first frame ").append((System.nanoTime() - s0) / 1_000_000).append(" ms");
+            System.out.println("NEWCAREER-TIMING " + timings);
+            assertNull(stage.getRoot().findActor(LoadingOverlay.NAME), "the world is built and the overlay left");
+            assertTrue(pressMs < 500, "pressing draws nothing heavy: " + pressMs + " ms");
+        } finally {
+            menu.dispose();
+        }
+    }
+
+    private static TextButton findButton(com.badlogic.gdx.scenes.scene2d.Actor a, String text) {
+        if (a instanceof TextButton && text.equals(((TextButton) a).getText().toString())) {
+            return (TextButton) a;
+        }
+        if (a instanceof com.badlogic.gdx.scenes.scene2d.Group) {
+            for (com.badlogic.gdx.scenes.scene2d.Actor c : ((com.badlogic.gdx.scenes.scene2d.Group) a).getChildren()) {
+                TextButton found = findButton(c, text);
+                if (found != null) {
+                    return found;
+                }
+            }
+        }
+        return null;
     }
 
     private static Stage stageOf(Object screen) throws ReflectiveOperationException {
