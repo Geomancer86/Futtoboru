@@ -36,3 +36,8 @@ Libertadores 1964, 1965, 1966, 1968, 1970, 1971, 1972 and Intercontinental 1967,
 **AFA "Crónicas y Estadísticas" PDFs (historical-lineups.com), 1965 (69 pp) and 1966 (84 pp), text extracted with PyMuPDF and searched for espectadores, público, asistencia, concurrencia, recaudación, capacidad:** they print per match the venue ("CANCHA: Atlanta"), referee and a gate receipt in pesos ("RECAUDACION: $ 3.226.640", 1965 text), never a spectator count. No crowd taken from them; 1965 has about 300 receipt lines, 1966 none. The 1972 PDF was not fetched. (Gate receipts could feed a revenue field, not a crowd; not mapped here.)
 
 Not done (time): RSSSF match pages, Nacional/Metropolitano match articles, the 1972 PDF, further capacity anchors for Primera A grounds. Target 4 found only the Primera B anchors above.
+
+## Fold (RES-ARG-GROUNDS-A2, 2026-12-09)
+- `incoming/RES-ARG-GROUNDS-A2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

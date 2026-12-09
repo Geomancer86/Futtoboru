@@ -34,3 +34,9 @@ See `proposed/three_points_RES-GOVBODY-PTS.json`. List years on the en "Three po
 - Argentina: UNRESOLVED. List says 1995; the 1995-96 league page says "The 1994 Apertura was the first season in which the league implemented a system awarding 3 points per match won"; the 1994-95 page prints no rule. Brief belief 1995-96 not confirmed.
 - Uruguay 1995, Brazil 1995 (Serie A; 1988 shootout scheme differs), Chile 1995, Spain 1995, Germany 1995, Netherlands 1995, Italy 1994 (Serie A/B; C1/C2 1993), France 1994, Ireland 1993 (R_212 staging found 1982-83 tables fitting 3W+D: kept), Northern Ireland 1986, Wales not listed.
 - Only the one list page and three season pages were read; the other countries have one source (the list, read twice).
+
+## Fold (RES-GOVBODY-PTS, 2026-12-09)
+- `incoming/RES-GOVBODY-PTS/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_governing_bodies_RES-GOVBODY-PTS.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/three_points_RES-GOVBODY-PTS.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

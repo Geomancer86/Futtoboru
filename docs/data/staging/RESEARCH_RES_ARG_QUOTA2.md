@@ -15,3 +15,8 @@ Sources read (AFA "Cronicas y Estadisticas", historical-lineups.com, each fetche
 Not reached: AFA 1960s reglamento text, es wiki, academic papers.
 Earlier batches (COPA-ARG-R, RES-ARG-CUP): 1961/1965/1966/1972 not printed either.
 Conclusion for the game: no sourced per-match foreign limit for 1965-72; keep any such rule unsourced/placeholder.
+
+## Fold (RES-ARG-QUOTA2, 2026-12-09)
+- `incoming/RES-ARG-QUOTA2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_quota_matchday_RES-ARG-QUOTA2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
