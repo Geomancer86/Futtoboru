@@ -80,10 +80,12 @@
     "fallback": "NONE",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
-      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg67.html",
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
     ],
-    "confidence": "medium",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza)."
+    "confidence": "high",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza). Places 1-6 of each Metropolitano group of 11 (12; places 1-2 also play the semi-finals) + the 4 Torneo Regional winners = 16 (RSSSF arg67 and en Wikipedia agree: sourced, verified; the schema's top confidence word is `high`). Later cards, not built: the Promocional (Metropolitano places 7-8 + the four Regional runners-up) and the Reclasificatorio (places 9-11 + the Primera B top 4)."
   },
   {
     "to": "argentine-nacional",
@@ -132,10 +134,11 @@
     ],
     "fallback": "NONE",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg68.html"
     ],
-    "confidence": "low",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1968's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 of the Metropolitano + 4 from the Torneo Regional 1968 (es Wikipedia; RP-ARG65REG one read, matches)."
+    "confidence": "placeholder",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1968's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 12 of the Metropolitano + 4 from the Torneo Regional 1968 (es Wikipedia; RP-ARG65REG one read, matches)."
   },
   {
     "to": "argentine-nacional",
@@ -194,10 +197,11 @@
     ],
     "fallback": "NONE",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg69.html"
     ],
-    "confidence": "low",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1969's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. '13 clasificados en el Metropolitano y 5 a traves del Torneo Regional 1969' (es Wikipedia; RP-ARG65REG one read, matches)."
+    "confidence": "placeholder",
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1969's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. '13 clasificados en el Metropolitano y 5 a traves del Torneo Regional 1969' (es Wikipedia; RP-ARG65REG one read, matches)."
   },
   {
     "to": "argentine-nacional",
@@ -246,10 +250,11 @@
     ],
     "fallback": "NONE",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg70.html"
     ],
     "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1970's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): Torneo Regional 1970 qualifiers Gimnasia y Esgrima (Jujuy), San Martin (San Juan); plazas fijas Gimnasia y Esgrima (Mendoza), Kimberley (Mar del Plata), San Martin (Tucuman), Talleres (Cordoba). The 1970 format (zones of 10-14, knock-out) is not modelled."
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1970's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): Torneo Regional 1970 qualifiers Gimnasia y Esgrima (Jujuy), San Martin (San Juan); plazas fijas Gimnasia y Esgrima (Mendoza), Kimberley (Mar del Plata), San Martin (Tucuman), Talleres (Cordoba). The 1970 format (zones of 10-14, knock-out) is not modelled."
   },
   {
     "to": "argentine-nacional",
@@ -298,10 +303,11 @@
     ],
     "fallback": "NONE",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg71.html"
     ],
     "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1971's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): plazas fijas Belgrano, Gimnasia y Esgrima (Mendoza), Kimberley, San Martin (Tucuman); Torneo Regional 1971 group winners Guarani Antonio Franco, Don Orione, San Martin (Mendoza), Central Cordoba (Santiago del Estero), Juventud Antoniana, Huracan (Comodoro Rivadavia), Huracan (Ingeniero White)."
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1971's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): plazas fijas Belgrano, Gimnasia y Esgrima (Mendoza), Kimberley, San Martin (Tucuman); Torneo Regional 1971 group winners Guarani Antonio Franco, Don Orione, San Martin (Mendoza), Central Cordoba (Santiago del Estero), Juventud Antoniana, Huracan (Comodoro Rivadavia), Huracan (Ingeniero White)."
   },
   {
     "to": "argentine-nacional",
@@ -350,9 +356,10 @@
     ],
     "fallback": "NONE",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://www.rsssf.org/tablesa/arg72.html"
     ],
     "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1972's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code; research disagrees with this list. Research candidates (one read): Torneo Regional 1972 qualifiers Desamparados (San Juan), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, via the repechaje); plazas fijas not printed for 1972."
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1972's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code; research disagrees with this list. Research candidates (one read): Torneo Regional 1972 qualifiers Desamparados (San Juan), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, via the repechaje); plazas fijas not printed for 1972."
   }
 ]
