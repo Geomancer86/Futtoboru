@@ -129,6 +129,13 @@ public class TacticBoardPanel extends VisTable {
     private Inspect inspected;
     private final List<VisTable> bestRows = new ArrayList<>();
     private int bestCursor;
+    private Actor stripContent;
+
+    /** TB-06: the instructions strip shown under the board (the screen owns its rules) */
+    public void setStrip(Actor strip) {
+        stripContent = strip;
+        build();
+    }
 
     /**
      * @param onChange run after every move that changed the sheet (the screen refreshes its gauges); may be null
@@ -232,8 +239,12 @@ public class TacticBoardPanel extends VisTable {
         });
         foot.add(undo);
         add(foot).left().colspan(2).growX().padTop(UiTheme.space("xxs")).row();
-        VisTable strip = new VisTable(); // TB-06 fills this
+        VisTable strip = new VisTable(); // TB-06: the instructions strip
         strip.setName(STRIP_AREA);
+        strip.top().left();
+        if (stripContent != null) {
+            strip.add(stripContent).left().growX();
+        }
         add(strip).left().colspan(3).growX().row();
 
         if (content.editable()) {
