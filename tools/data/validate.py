@@ -5701,6 +5701,12 @@ def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
     if data.get("confidence") not in DATA_CONFIDENCE:
         rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
     steps = _tactic_step_ids(pdir)
+    known_roles = known_traits = None
+    try:
+        known_roles = {r["id"] for r in json.loads((pdir / "tactics" / "roles.json").read_text(encoding="utf-8"))["roles"]}
+        known_traits = set(json.loads((pdir / "tactics" / "leanings.json").read_text(encoding="utf-8"))["traits"])
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
     rows = data.get("rows")
     if not isinstance(rows, list) or not rows:
         rep.error(where, "`rows` must be a non-empty list")
@@ -5711,8 +5717,19 @@ def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
             rep.error(w, "a row needs a `club` id")
             continue
         for k in c:
-            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source"):
+            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source", "tags", "roles", "trait"):
                 rep.error(w, f"unknown field `{k}`")
+        # TAC66-21: style words, role ids and the manager trait of those years (all optional)
+        for k in ("tags", "roles"):
+            v = c.get(k, [])
+            if not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v):
+                rep.error(w, f"`{k}` must be a list of words")
+        if known_roles is not None:
+            for r in c.get("roles", []) if isinstance(c.get("roles", []), list) else []:
+                if r not in known_roles:
+                    rep.error(w, f"`roles` names `{r}`, not a role of tactics/roles.json")
+        if "trait" in c and known_traits is not None and c["trait"] not in known_traits:
+            rep.error(w, f"`trait` must be a manager trait of tactics/leanings.json: {sorted(known_traits)}")
         for k in ("from", "until"):
             if not isinstance(c.get(k), str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[k]):
                 rep.error(w, f"`{k}` must be a day YYYY-MM-DD")
