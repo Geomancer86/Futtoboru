@@ -59,6 +59,7 @@ public class TransfersScreenTable extends VisTable {
         title.setFontScale(UiTheme.fontScale("heading"));
         add(title).left().row();
         VisLabel hint = new WrapLabel(LanguageModLoader.getValue("transfers_hint"));
+        hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
 
@@ -86,6 +87,7 @@ public class TransfersScreenTable extends VisTable {
         });
         add(button).left().minWidth(UiTheme.size("col.label")).padTop(UiTheme.space("lg")).row();
         VisLabel line = new WrapLabel(why);
+        line.setWrap(true); // FIX-UXWALKER: a long line runs to a second row, never "..."
         line.setColor(UiTheme.color("text.secondary"));
         add(line).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
     }

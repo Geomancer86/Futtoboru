@@ -190,8 +190,7 @@ public class TacticBoardPanel extends VisTable {
             row.setName(SQUAD + m.id());
             row.pad(UiTheme.space("xxs"));
             VisLabel l = new WrapLabel(m.label());
-            l.setWrap(false);
-            l.setEllipsis(true);
+            l.setWrap(true); // FIX-UXWALKER: a long "name (POS) - in the eleven" runs to a second line, never "..."
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
             row.add(l).growX().minWidth(WrapLabel.narrowest());
