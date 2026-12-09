@@ -123,7 +123,24 @@ public enum Shape {
             new Slot(Position.WING_HALF, 0.50, 0.40),
             new Slot(Position.STRIKER, 1, -0.15), new Slot(Position.STRIKER, 1, 0.15)),
             Anchors.of(Duty.SWEEP, Duty.MARK, Duty.MARK, Duty.MARK, Duty.MARK, Duty.SCREEN, Duty.SCREEN, Duty.SCREEN,
-                    Duty.LEAD, Duty.LEAD));
+                    Duty.LEAD, Duty.LEAD)),
+
+    /**
+     * TAC66-22: the libero line, labelled 1-3-3-3: the libero sweeps behind a back three (the two outer backs stay
+     * home, the centre half marks tight), three halves screen them, two wingers and a striker go forward. Spots and
+     * duties placeholder (D30); the markers are those of {@code markingSweeper}.
+     */
+    ONE_THREE_THREE_THREE("1-3-3-3", 9, List.of(
+            new Slot(Position.GOALKEEPER, 0.02, 0),
+            new Slot(Position.SWEEPER, 0.12, 0),
+            new Slot(Position.FULL_BACK, 0.25, -0.45), new Slot(Position.CENTRE_HALF, 0.22, 0),
+            new Slot(Position.FULL_BACK, 0.25, 0.45),
+            new Slot(Position.WING_HALF, 0.50, -0.40), new Slot(Position.WING_HALF, 0.48, 0),
+            new Slot(Position.WING_HALF, 0.50, 0.40),
+            new Slot(Position.RIGHT_WING, 1, -0.70), new Slot(Position.STRIKER, 1, 0),
+            new Slot(Position.LEFT_WING, 1, 0.70)),
+            Anchors.of(Duty.SWEEP, Duty.MARK, Duty.MARK, Duty.MARK, Duty.SCREEN, Duty.SCREEN, Duty.SCREEN,
+                    Duty.WIDE, Duty.LEAD, Duty.WIDE));
 
     /** One place in a shape. */
     public record Slot(Position position, double depth, double lateral) {

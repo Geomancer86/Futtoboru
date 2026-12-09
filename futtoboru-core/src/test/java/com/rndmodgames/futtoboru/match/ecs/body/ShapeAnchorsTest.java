@@ -30,7 +30,7 @@ class ShapeAnchorsTest {
     @Test
     void onlyTheModernShapesAreAnchoredAndOrders() {
         for (Shape s : Shape.values()) {
-            assertEquals(ANCHORED.contains(s) || s == Shape.CATENACCIO, s.anchors() != null, s.label());
+            assertEquals(ANCHORED.contains(s) || s == Shape.CATENACCIO || s == Shape.ONE_THREE_THREE_THREE, s.anchors() != null, s.label());
         }
         for (Shape s : ANCHORED) {
             assertTrue(s.inMatchOrder(), s.label());
@@ -141,9 +141,9 @@ class ShapeAnchorsTest {
         int in1966 = OrderMenu.open(false, true, 1966, false).size();
         assertEquals(in1888 + 3, in1966, "4-2-4, 4-3-3 and 4-4-2 join the break's orders");
         int in1967 = OrderMenu.open(false, true, 1967, false).size();
-        assertEquals(in1966 + 1, in1967, "catenaccio joins them in 1967-68");
-        // Italy 1962: catenaccio already, 4-4-2 not yet (1966-67)
-        assertEquals(in1966, OrderMenu.open(false, true, 1962, "italy", false).size(), "earlier in Italy");
+        assertEquals(in1966 + 2, in1967, "catenaccio and the libero line join them in 1967-68");
+        // Italy 1962: catenaccio and the libero line already, 4-4-2 not yet (1966-67)
+        assertEquals(in1966 + 1, OrderMenu.open(false, true, 1962, "italy", false).size(), "earlier in Italy");
         assertEquals(OrderMenu.open(false, true).size(), in1967);
     }
 

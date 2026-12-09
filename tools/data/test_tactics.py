@@ -203,7 +203,7 @@ def test_the_1958_70_shapes_are_gated_by_season_and_country():
     """TAC65-03: Shapes v2 steps with placeholder dates; catenaccio comes to Italy first (countryFrom)."""
     data = json.loads((ROOT / FILE).read_text(encoding="utf-8"))
     gates = {"fourTwoFour": ("FOUR_TWO_FOUR", 1958), "fourThreeThree": ("FOUR_THREE_THREE", 1958),
-             "fourFourTwo": ("FOUR_FOUR_TWO", 1966), "catenaccio": ("CATENACCIO", 1967)}
+             "fourFourTwo": ("FOUR_FOUR_TWO", 1966), "catenaccio": ("CATENACCIO", 1967), "liberoLine": ("ONE_THREE_THREE_THREE", 1967)}
     for sid, (shape, season) in gates.items():
         p = step(data, "shape", sid)
         assert p["shape"] == shape and p["fromSeason"] == season and p["gateKey"].startswith("tac_why_"), sid

@@ -5531,7 +5531,7 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
                     "INSIDE_LEFT", "LEFT_WING", "CENTRE_HALF", "SWEEPER", "WING_HALF", "STRIKER")
 TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M",
-                 "FOUR_TWO_FOUR", "FOUR_THREE_THREE", "FOUR_FOUR_TWO", "CATENACCIO")  # TAC65-03: Shapes v2
+                 "FOUR_TWO_FOUR", "FOUR_THREE_THREE", "FOUR_FOUR_TWO", "CATENACCIO", "ONE_THREE_THREE_THREE")  # TAC65-03: Shapes v2; TAC66-22: libero line
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf", "ahead")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
@@ -5910,7 +5910,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, f"unknown group `{s.get('group')}`")
         text_key(s.get("labelKey"), w, "labelKey")
         st = s.get("steps")
-        most = 9 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations (TAC65-03: nine)
+        most = 10 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations (TAC66-22: ten)
         if not isinstance(st, list) or not 2 <= len(st) <= most:
             rep.error(w, f"`steps` must list 2 to {most} steps")
             st = st if isinstance(st, list) else []

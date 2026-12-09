@@ -102,6 +102,20 @@
       "note": "Herrera at Inter 1960-68, catenaccio with a sweeper"
     },
     {
+      "id": "shape-liberoline-italy",
+      "kind": "shape",
+      "ref": "liberoLine",
+      "country": "italy",
+      "fromSeason": 1960,
+      "date": "1960-07-09",
+      "confidence": "medium",
+      "source": {
+        "tag": "M",
+        "ref": "https://en.wikipedia.org/wiki/Helenio_Herrera"
+      },
+      "note": "Herrera at Inter 1960-68, the libero line (1-3-3-3): a sweeper behind three markers"
+    },
+    {
       "id": "role-sweeper-italy",
       "kind": "role",
       "ref": "sweeper",

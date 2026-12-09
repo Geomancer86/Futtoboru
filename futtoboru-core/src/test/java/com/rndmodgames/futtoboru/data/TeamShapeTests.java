@@ -18,7 +18,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 class TeamShapeTests {
 
     private static final List<TeamShape> MODERN = List.of(TeamShape.FOUR_TWO_FOUR, TeamShape.FOUR_THREE_THREE,
-            TeamShape.FOUR_FOUR_TWO, TeamShape.CATENACCIO);
+            TeamShape.FOUR_FOUR_TWO, TeamShape.CATENACCIO, TeamShape.ONE_THREE_THREE_THREE);
 
     @Test
     void everyDataShapeHasTheEcsShapeOfTheSameNameLabelAndSlots() {
@@ -56,6 +56,7 @@ class TeamShapeTests {
         assertLines(TeamShape.FOUR_THREE_THREE, 4, 3, 3);
         assertLines(TeamShape.FOUR_FOUR_TWO, 4, 4, 2);
         assertLines(TeamShape.CATENACCIO, 5, 3, 2);
+        assertLines(TeamShape.ONE_THREE_THREE_THREE, 4, 3, 3);
         assertEquals(Position.SWEEPER, TeamShape.CATENACCIO.slot(1), "the sweeper behind four");
         assertEquals(4, TeamShape.CATENACCIO.slots().subList(2, 6).stream()
                 .filter(p -> p.getLine() == Position.Line.BACK).count());

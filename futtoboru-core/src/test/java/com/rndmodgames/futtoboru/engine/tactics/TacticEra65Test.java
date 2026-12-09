@@ -51,7 +51,7 @@ class TacticEra65Test {
         assertEquals(with(old, TeamShape.FOUR_TWO_FOUR, TeamShape.FOUR_THREE_THREE, TeamShape.FOUR_FOUR_TWO),
                 offered(1966, "england"));
         assertEquals(with(old, TeamShape.FOUR_TWO_FOUR, TeamShape.FOUR_THREE_THREE, TeamShape.FOUR_FOUR_TWO,
-                TeamShape.CATENACCIO), offered(1967, "england"));
+                TeamShape.CATENACCIO, TeamShape.ONE_THREE_THREE_THREE), offered(1967, "england"));
     }
 
     @Test
