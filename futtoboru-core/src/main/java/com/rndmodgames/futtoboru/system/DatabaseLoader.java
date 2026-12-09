@@ -179,6 +179,41 @@ public class DatabaseLoader {
      */
     private RandomSource random = RandomSource.seeded(RandomSource.newSeed());
 
+    /** FIX-NEWCAREER-LOAD: the mod pack set the held {@link #gameData} was read with; null = unknown (always reused) */
+    private String packSignature;
+
+    /** FIX-NEWCAREER-LOAD: how many times the default packs were read from disk/classpath (tests count it) */
+    private static final java.util.concurrent.atomic.AtomicInteger packReads = new java.util.concurrent.atomic.AtomicInteger();
+
+    public static int packReadCount() {
+        return packReads.get();
+    }
+
+    private static GameData readDefault(DatabaseLoader db) {
+        packReads.incrementAndGet();
+        db.packSignature = packSetSignature();
+        return GameData.loadDefault();
+    }
+
+    /** the mods folder and the pack folders in it with their time stamps: a change means the packs must be read again */
+    static String packSetSignature() {
+        java.io.File mods = GameData.getModsFolder();
+        StringBuilder sb = new StringBuilder(String.valueOf(mods));
+        java.io.File[] folders = mods == null ? null : mods.listFiles(java.io.File::isDirectory);
+        if (folders != null) {
+            java.util.Arrays.sort(folders);
+            for (java.io.File f : folders) {
+                java.io.File pack = new java.io.File(f, "pack.json");
+                sb.append('|').append(f.getName()).append(':').append(pack.lastModified()).append(':').append(pack.length());
+            }
+        }
+        return sb.toString();
+    }
+
+    private boolean packsChanged() {
+        return packSignature != null && !packSignature.equals(packSetSignature());
+    }
+
     /** True once built (what the old singleton's "instance != null" meant); {@link #resetDatabaseLoaderInstance()} clears it. */
     private boolean loaded;
 
@@ -288,7 +323,7 @@ public class DatabaseLoader {
     public static synchronized DatabaseLoader getInstance() {
         DatabaseLoader db = holder();
         if (!db.loaded && !db.loading) {
-            db.reload(GameData.loadDefault(), db.random);
+            db.reload(readDefault(db), db.random);
             db.loaded = true;
         }
         return db;
@@ -457,15 +492,15 @@ public class DatabaseLoader {
     public static synchronized LoadProgress loadSteps() {
         DatabaseLoader db = holder();
         LoadProgress steps = new LoadProgress();
-        if (db.loaded && db.gameData != null) {
+        if (db.loaded && db.gameData != null && !db.packsChanged()) {
             db.buildSteps(db.gameData, null, () -> db.random, steps);
-        } else if (!db.loaded) {
+        } else if (!db.loaded || db.gameData != null) {
             GameData[] read = new GameData[1];
             steps.add("load_step_read", () -> {
                 synchronized (DatabaseLoader.class) {
                     db.loading = true;
                     try {
-                        read[0] = GameData.loadDefault();
+                        read[0] = readDefault(db);
                     } catch (RuntimeException | Error e) {
                         db.loading = false;
                         throw e;
@@ -497,6 +532,7 @@ public class DatabaseLoader {
                     com.rndmodgames.futtoboru.engine.messages.PressRules.from(data), press); // PRESS-01: placeholder numbers
 
             DataReport report = data.getReport();
+            if (data.markReportLogged()) { // once per read: a rebuild from the same data does not repeat thousands of lines
             for (String error : report.getErrors()) {
                 Log.error(Log.DATA_LOADING, "GameData", error);
             }
@@ -505,6 +541,7 @@ public class DatabaseLoader {
             }
             Log.info(Log.DATA_LOADING, "GameData",
                     "Read packs " + data.getPacks() + ": " + report);
+            }
             // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
             ctx[1] = new IdAllocator(data.getDataIdAllocator().peek());
         }));

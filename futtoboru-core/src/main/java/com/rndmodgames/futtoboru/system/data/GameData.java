@@ -1641,6 +1641,15 @@ public class GameData {
      * START-89: the start season the next database build uses ({@link #startSeason()}); null, or a season that is
      * not a declared start season, = the default (the first declared one).
      */
+    private boolean reportLogged;
+
+    /** FIX-NEWCAREER-LOAD: true the first time only (the loader logs the read report once per read) */
+    public synchronized boolean markReportLogged() {
+        boolean first = !reportLogged;
+        reportLogged = true;
+        return first;
+    }
+
     public void useStartSeason(String id) {
         chosenStartSeason = id;
     }
