@@ -45,7 +45,7 @@ class QualificationTests {
     }
 
     /** Outcomes by hand: one league table, one cup's finalists, entrants of other cups; days recorded. */
-    static final class Fake implements Qualification.Outcomes {
+    static class Fake implements Qualification.Outcomes {
         final Map<String, List<Long>> tables = new HashMap<>();
         final Map<String, List<Long>> finals = new HashMap<>();
         final Map<String, Set<Long>> entered = new HashMap<>();

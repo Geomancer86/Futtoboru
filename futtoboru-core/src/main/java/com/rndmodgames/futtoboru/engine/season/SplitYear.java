@@ -940,8 +940,18 @@ public final class SplitYear {
         if (record == null || split == null) {
             return;
         }
-        List<Long> clubs = nacionalClubs(metro, split.first(), nacionalRule(split.second(), year), year,
-                split.secondClubs(year), d -> worldClub(game, d), petit, regionalWinners(game, split.second(), year));
+        Qualification.Rule entry = nacionalRule(split.second(), year);
+        Map<String, List<Long>> winners = regionalWinners(game, split.second(), year);
+        List<Long> clubs = nacionalClubs(metro, split.first(), entry, year, split.secondClubs(year),
+                d -> worldClub(game, d), petit, winners);
+        // ARG67-10: each club's route objective to this competition is settled by the entry just made
+        if (entry != null) {
+            Map<Long, Qualification.Edge> picks = Qualification.resolve(entry,
+                    new MetroOutcomes(metro, split.first(), d -> worldClub(game, d), petit, winners), year,
+                    id -> true, 0).picks();
+            com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, split.second(), year, picks,
+                    game.getGameDate() != null ? game.getGameDate() : split.secondOpening(year).atStartOfDay());
+        }
         CompetitionEdition ed = new CompetitionEdition();
         ed.setId(game.getIdAllocator().nextId());
         ed.setName(record.getName() + " " + year);

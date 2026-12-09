@@ -208,6 +208,7 @@ public final class CommitteeManager {
         if (ours && messages != null) {
             derbyLetter(game, club, c, today, messages); // RIV-01b
         }
+        RouteGoals.daily(game, club, c, today, ours, messages); // ARG67-10: qualified or missed, once
         if (ChronoUnit.DAYS.between(c.getLastReview(), today) < REVIEW_DAYS) {
             return;
         }
@@ -403,6 +404,7 @@ public final class CommitteeManager {
                 ? DatabaseLoader.getInstance().getRecruitmentData().band(c.getStanding(), today.toLocalDate(),
                         club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
         c.setWageBandPence(wageBandPence(club, band, ContractManager.bandOf(game, club, year)));
+        RouteGoals.assign(game, club, c, year); // ARG67-10: the road to a higher competition, from the graph
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + ": top "
                 + c.getTargetPosition() + ", balance " + balance + ", cup " + c.getCupTiesExpected());
     }
@@ -1017,6 +1019,9 @@ public final class CommitteeManager {
                         .append('\n');
             }
         }
+        if (c.getRoute() != null && c.getRoute().result != null) {
+            lines.append(RouteGoals.resultText(game, c.getRoute())).append('\n'); // ARG67-10
+        }
         c.setConfidence(clamp(c.getConfidence() + delta));
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + " judged: "
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
@@ -1092,6 +1097,7 @@ public final class CommitteeManager {
         if (isAllianceLeague(game, league)) { // ALL-01e: an Alliance committee wants the League
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
+        lines.addAll(RouteGoals.lines(game, c)); // ARG67-10
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
         if (ours(game, club) && c.getTargetPosition() != null) {

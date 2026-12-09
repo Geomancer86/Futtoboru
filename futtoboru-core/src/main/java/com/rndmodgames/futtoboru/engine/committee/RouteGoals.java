@@ -1,0 +1,196 @@
+package com.rndmodgames.futtoboru.engine.committee;
+
+import java.time.LocalDate;
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+import java.util.function.Function;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.ClubCommittee;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.RouteGoalState;
+import com.rndmodgames.futtoboru.engine.cup.Qualification;
+import com.rndmodgames.futtoboru.engine.cup.RouteGoal;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * ARG67-10 (D85, D80): the board's route objective, "reach the Nacional". When the board sets its expectations it reads
+ * the qualification graph ({@link RouteGoal#pick}) for the way its club can reach a higher competition, and says which
+ * edge and why. When the target's entry is made ({@link #settle}) the club has qualified or missed: the board reacts
+ * (confidence, a word with stars, an inbox letter for the player, a line in the paper). AI clubs hold the same objective
+ * and the same judgement (D31). No country or year is named: the rows decide it all.
+ */
+public final class RouteGoals {
+
+    public static final String MSG_ROUTE = "COMMITTEE_ROUTE";
+    public static final String QUALIFIED = "qualified";
+    public static final String MISSED = "missed";
+
+    /** confidence moved when the club qualifies / misses (placeholder, D30) */
+    static final int QUALIFIED_DELTA = 6;
+    static final int MISSED_DELTA = -4;
+
+    private RouteGoals() {
+    }
+
+    // ------------------------------------------------------------------------------------------ the objective
+
+    /** Sets (or clears) the club's objective for {@code year}; call after the target place is set. */
+    public static void assign(SaveGame game, Club club, ClubCommittee c, int year) {
+        assign(game, club, c, year, Qualification.rulesAt(year));
+    }
+
+    static void assign(SaveGame game, Club club, ClubCommittee c, int year, List<Qualification.Rule> rules) {
+        League league = CommitteeManager.leagueOf(game, club);
+        RouteGoal.Goal g = rules.isEmpty() || club.getDataId() == null ? null
+                : RouteGoal.pick(rules, club.getDataId(), league != null ? com.rndmodgames.futtoboru.engine.season.Leagues.declaredIdOf(game, league) : null,
+                        RouteGoal.enteredBy(rules, club.getDataId()), c.getTargetPosition());
+        c.setRoute(g == null ? null : state(g, year));
+    }
+
+    static RouteGoalState state(RouteGoal.Goal g, int year) {
+        RouteGoalState s = new RouteGoalState();
+        s.year = year;
+        s.target = g.target();
+        s.source = g.source();
+        s.via = g.via();
+        s.place = g.place();
+        s.perSection = g.perSection();
+        s.stage = g.stage();
+        return s;
+    }
+
+    /** The objective's line and its why line (empty: no objective), in the bundle's words. */
+    public static List<String> lines(SaveGame game, ClubCommittee c) {
+        List<String> out = new ArrayList<>();
+        RouteGoalState s = c != null ? c.getRoute() : null;
+        if (s == null) {
+            return out;
+        }
+        out.add(goalText(game, s));
+        out.add(LanguageModLoader.format("route_goal_why", name(game, s.target), s.year));
+        if (s.result != null) {
+            out.add(resultText(game, s));
+        }
+        return out;
+    }
+
+    static String goalText(SaveGame game, RouteGoalState s) {
+        String target = name(game, s.target);
+        String via = s.via != null ? name(game, s.via) : "";
+        String key;
+        if (Qualification.STAGE.equals(s.source)) {
+            key = Qualification.GROUP_WINNERS.equals(s.stage) ? "route_goal_group" : "route_goal_stage";
+        } else if (Qualification.PLAYOFF.equals(s.source)) {
+            key = "route_goal_playoff";
+        } else if (s.place <= 1) {
+            key = "route_goal_win";
+        } else {
+            key = s.perSection ? "route_goal_zone" : "route_goal_top";
+        }
+        return LanguageModLoader.format(key, target, via, Qualification.STAGE.equals(s.source) ? s.stage : s.place);
+    }
+
+    /** The outcome as a word with stars (D46): "Delighted ★★★★★ ...". */
+    static String resultText(SaveGame game, RouteGoalState s) {
+        boolean ok = QUALIFIED.equals(s.result);
+        return LanguageModLoader.format(ok ? "route_result_qualified" : "route_result_missed",
+                stars(ok ? 5 : 2), name(game, s.target));
+    }
+
+    static String stars(int n) {
+        return "★".repeat(n) + "☆".repeat(5 - n);
+    }
+
+    // ------------------------------------------------------------------------------------------ the outcome
+
+    /**
+     * The target's entry has been made: every club whose objective is for this target and year is settled by the
+     * pick the entry holds (the club's edge) or by its absence.
+     */
+    public static void settle(SaveGame game, String target, int year, Map<Long, Qualification.Edge> picks,
+            LocalDateTime on) {
+        if (game == null || target == null || game.getAllClubs() == null) {
+            return;
+        }
+        for (Club club : game.getAllClubs()) {
+            RouteGoalState s = club != null && club.getCommittee() != null ? club.getCommittee().getRoute() : null;
+            if (s == null || s.result != null || s.year != year || !target.equals(s.target) || club.getId() == null) {
+                continue;
+            }
+            Qualification.Edge e = picks.get(club.getId());
+            s.result = e != null ? QUALIFIED : MISSED;
+            s.resultSource = e != null ? e.source() : null;
+            s.resultOn = on.toLocalDate();
+        }
+    }
+
+    /** Each day: the board reacts to a settled objective once (confidence, and a letter for the player). */
+    public static void daily(SaveGame game, Club club, ClubCommittee c, LocalDateTime today, boolean ours,
+            MessageManager messages) {
+        RouteGoalState s = c.getRoute();
+        if (s == null || s.result == null || s.announced) {
+            return;
+        }
+        s.announced = true;
+        c.setConfidence(Math.max(0, Math.min(100,
+                c.getConfidence() + (QUALIFIED.equals(s.result) ? QUALIFIED_DELTA : MISSED_DELTA))));
+        if (ours && messages != null) {
+            messages.deliverMessage(CommitteeManager.letter(game, club, c, MSG_ROUTE, today, "msg_route_title",
+                    "msg_route_text", name(game, s.target), resultText(game, s)));
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------ the paper
+
+    /** The paper's lines for the clubs settled in [from, to): the player's club first, then by id; at most 8. */
+    public static List<String> weekLines(SaveGame game, LocalDate from, LocalDate to, Function<String, String> text) {
+        List<String> out = new ArrayList<>();
+        if (game == null || game.getAllClubs() == null) {
+            return out;
+        }
+        List<Club> clubs = new ArrayList<>(game.getAllClubs());
+        clubs.sort((a, b) -> {
+            boolean x = a == game.getCurrentClub();
+            boolean y = b == game.getCurrentClub();
+            return x != y ? (x ? -1 : 1) : Long.compare(a.getId() != null ? a.getId() : 0, b.getId() != null ? b.getId() : 0);
+        });
+        for (Club club : clubs) {
+            RouteGoalState s = club != null && club.getCommittee() != null ? club.getCommittee().getRoute() : null;
+            if (s == null || s.result == null || s.resultOn == null || s.resultOn.isBefore(from)
+                    || !s.resultOn.isBefore(to) || out.size() >= 8) {
+                continue;
+            }
+            String line = text.apply(QUALIFIED.equals(s.result) ? "paper_route_qualified" : "paper_route_missed");
+            out.add(line.replace("{0}", club.getName()).replace("{1}", name(game, s.target)));
+        }
+        return out;
+    }
+
+    // ------------------------------------------------------------------------------------------ helpers
+
+    /** a competition's name in this save (league or cup), else its data id */
+    static String name(SaveGame game, String dataId) {
+        if (dataId == null) {
+            return "";
+        }
+        League l = Leagues.byDataId(game, dataId);
+        if (l != null && l.getName() != null) {
+            return l.getName();
+        }
+        for (List<Competition> list : java.util.Arrays.asList(game.getAllCups(), game.getAllLeagues())) {
+            for (Competition c : list != null ? list : List.<Competition>of()) {
+                if (c != null && dataId.equals(c.getDataId()) && c.getName() != null) {
+                    return c.getName();
+                }
+            }
+        }
+        return dataId;
+    }
+}

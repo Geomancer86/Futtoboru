@@ -707,6 +707,18 @@ public final class Qualification {
         return found;
     }
 
+    /** ARG67-10: every target's record for the season starting {@code startYear} (the latest {@code from} per target). */
+    public static List<Rule> rulesAt(int startYear) {
+        Map<String, Rule> found = new LinkedHashMap<>();
+        for (Rule r : rules()) {
+            if (r.to() != null && r.from() <= startYear && startYear <= r.until()
+                    && (!found.containsKey(r.to()) || r.from() >= found.get(r.to()).from())) {
+                found.put(r.to(), r);
+            }
+        }
+        return new ArrayList<>(found.values());
+    }
+
     /**
      * ARG67-01b: the target's earliest record (the first season its graph covers), or null; a season with no record
      * of its own reads it.
