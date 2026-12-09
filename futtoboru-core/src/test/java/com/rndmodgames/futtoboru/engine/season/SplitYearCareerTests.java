@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.engine.season;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
@@ -57,6 +58,8 @@ class SplitYearCareerTests extends BaseTest {
     static MatchResultRecorder recorder;
     static final Map<Integer, Year> years = new LinkedHashMap<>();
     static List<HistoryEntry> history;
+    /** ARG67-05a: the 1967 Torneo Regional's matches, played by hand like the rest */
+    static List<Match> regional1967 = new ArrayList<>();
 
     /** what one split year showed */
     record Year(int clubs, List<Integer> zoneSizes, LocalDate opening, LocalDate lastZoneDay, int zoneMatches,
@@ -182,6 +185,9 @@ class SplitYearCareerTests extends BaseTest {
         List<Match> zone = playUntil(LocalDate.of(year, 12, 31), SplitYear.ZONE);
         LocalDate opening = zone.stream().map(m -> m.getMatchDateTime().toLocalDate()).min(LocalDate::compareTo).get();
         LocalDate last = zone.stream().map(m -> m.getMatchDateTime().toLocalDate()).max(LocalDate::compareTo).get();
+        if (year == 1967) {
+            regional1967 = playUntil(LocalDate.of(year, 12, 31), SplitYear.REGIONAL);
+        }
         boolean ownPlays = zone.stream().anyMatch(m -> own.equals(m.getHomeClubId()) || own.equals(m.getAwayClubId()));
         day(last);
         List<Match> semis = playUntil(LocalDate.of(year, 12, 31), SplitYear.SEMI);
@@ -257,6 +263,9 @@ class SplitYearCareerTests extends BaseTest {
         for (int year : years.keySet()) {
             List<Long> clubs = SplitYear.nacionalOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year).getParticipantClubsIds();
             List<Long> primera = new ArrayList<>();
+            if (year == 1967) { // ARG67-05a: the interior four are the Regional's group winners (the next test)
+                continue;
+            }
             for (String dataId : SplitYear.nacionalRule(SplitYear.nacionalId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, year), year)
                     .edges(com.rndmodgames.futtoboru.engine.cup.Qualification.INVITATION).get(0).clubs()) {
                 Club c = db.getClubByDataId(dataId);
@@ -268,6 +277,48 @@ class SplitYearCareerTests extends BaseTest {
                 primera.add(c.getId());
             }
             assertEquals(12, clubs.stream().filter(id -> !primera.contains(id)).count(), "12 of the Metropolitano");
+        }
+    }
+
+    /**
+     * ARG67-05a: the 1967 Torneo Regional is played from the rows' clubs that are in the world (groups A and C of two,
+     * B and D of one), on Sundays before the Nacional's qualification day; its four group winners, whoever they are,
+     * play the Nacional, and the clubs that lost a group do not.
+     */
+    @Test
+    void the1967RegionalIsPlayedAndItsGroupWinnersEnterTheNacional() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        CompetitionEdition rg = SplitYear.regionalOf(game, "argentine-torneo-regional", 1967);
+        assertNotNull(rg, "the Regional's edition");
+        assertEquals(4, rg.getSections().size());
+        List<Integer> sizes = new ArrayList<>();
+        List<Long> winners = new ArrayList<>();
+        Set<Long> losers = new HashSet<>();
+        for (CupSection s : rg.getSections()) {
+            sizes.add(s.getClubIds().size());
+            winners.add(s.getRows().get(0).getClubId());
+            for (int i = 1; i < s.getRows().size(); i++) {
+                losers.add(s.getRows().get(i).getClubId());
+            }
+        }
+        assertEquals(List.of(2, 1, 2, 1), sizes, "groups A to D: the sourced clubs that are in the world");
+        assertEquals(4, regional1967.size(), "two groups of two, home and away");
+        for (Match m : regional1967) {
+            assertEquals(java.time.DayOfWeek.SUNDAY, m.getMatchDateTime().getDayOfWeek());
+            assertTrue(m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1967, 8, 20)), "before the 20 August");
+            assertTrue(m.getBracketPath().startsWith(SplitYear.REGIONAL + "A") || m.getBracketPath().startsWith(SplitYear.REGIONAL + "C"));
+        }
+        assertEquals(4, new HashSet<>(winners).size());
+        assertFalse(rg.getFinalStandings().isEmpty(), "done once every group is played");
+        List<Long> nacional = SplitYear.nacionalOf(game, com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967)
+                .getParticipantClubsIds();
+        assertEquals(16, nacional.size());
+        assertEquals(winners, nacional.subList(12, 16), "the group winners, group A first, after the twelve");
+        for (Long loser : losers) {
+            assertFalse(nacional.contains(loser), "a club that lost its group is out of the Nacional");
+        }
+        for (String d : List.of("club-atletico-san-martin-mendoza", "san-lorenzo-mar-del-plata-1965")) {
+            assertTrue(nacional.contains(db.getClubByDataId(d).getId()), d + " won its group of one");
         }
     }
 

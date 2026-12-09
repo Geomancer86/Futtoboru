@@ -28,6 +28,9 @@ import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.Log;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.system.data.DataRecord;
+import com.rndmodgames.futtoboru.system.data.GameData;
+import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker;
 import com.rndmodgames.futtoboru.engine.career.Honours;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -265,6 +268,7 @@ public final class SplitYear {
 
     private static void step(SaveGame game, League primera, CompetitionEdition metro, MessageManager messages) {
         int year = metro.getStartDate().getYear();
+        boolean regionalPlayed = regionalPlayed(game, primera, year);
         List<Match> zone = matches(game, metro.getSections(), m -> metro.getId().equals(m.getCompetitionEditionId())
                 && m.getBracketPath() != null && m.getBracketPath().startsWith(ZONE));
         zoneTables(game, metro.getSections(), zone);
@@ -333,7 +337,9 @@ public final class SplitYear {
         }
         CompetitionEdition nacional = nacionalOf(game, primera.getDataId(), year);
         if (nacional == null) {
-            openNacional(game, primera.getDataId(), metro, year);
+            if (regionalPlayed) { // ARG67-05a: the Nacional waits for the Torneo Regional's groups
+                openNacional(game, primera.getDataId(), metro, year);
+            }
             return;
         }
         if (nacional.getChampionsId() != null) {
@@ -378,6 +384,226 @@ public final class SplitYear {
         }
     }
 
+    // ------------------------------------------------------------------------------------------------ the Regional
+
+    /** ARG67-05a: a Torneo Regional group match's bracket path starts with this (then the group letter) */
+    static final String REGIONAL = "RG";
+
+    /**
+     * ARG67-05a (D80): the Torneo Regional the Nacional of {@code year} takes its group winners from: the competition
+     * its rule's {@code STAGE GW} edge names (no id in Java), or null when no Regional feeds that year.
+     */
+    static String regionalId(String nacional, int year) {
+        Qualification.Rule r = nacionalRule(nacional, year);
+        if (r == null) {
+            return null;
+        }
+        for (Qualification.Edge e : r.edges(Qualification.STAGE)) {
+            if (e.competition() != null && Qualification.GROUP_WINNERS.equals(e.stage())) {
+                return e.competition();
+            }
+        }
+        return null;
+    }
+
+    /** a groups stage's rules: the legs, the points of a win/draw/loss, the table order and the places that go through */
+    record RegionalStage(int legs, int[] points, List<TieBreaker> order, int qualify) {
+    }
+
+    /** the competition's dated {@code stages} block of {@code year}; the placeholder defaults when it has none */
+    static RegionalStage regionalStage(String regional, int year) {
+        int legs = 2;
+        int qualify = 1;
+        int[] points = POINTS;
+        List<TieBreaker> order = ORDER;
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        DataRecord c = data != null ? data.get(GameData.COMPETITION, regional) : null;
+        JsonValue blocks = c != null ? c.raw("stages") : null;
+        for (JsonValue b = blocks != null ? blocks.child : null; b != null; b = b.next) {
+            if (!"groups".equals(b.getString("kind", null)) || year < seasonYear(b.getString("from", null), Integer.MIN_VALUE)
+                    || year > seasonYear(b.getString("until", null), Integer.MAX_VALUE)) {
+                continue;
+            }
+            legs = b.getInt("legs", 2) == 1 ? 1 : 2;
+            qualify = Math.max(1, b.getInt("qualify", 1));
+            JsonValue p = b.get("points");
+            if (p != null && p.isArray() && p.size == 3) {
+                points = new int[] { p.getInt(0), p.getInt(1), p.getInt(2) };
+            }
+            JsonValue o = b.get("order");
+            if (o != null && o.isArray()) {
+                List<TieBreaker> words = new ArrayList<>();
+                for (JsonValue w = o.child; w != null; w = w.next) {
+                    try {
+                        words.add(TieBreaker.valueOf(w.asString()));
+                    } catch (IllegalArgumentException e) {
+                        // an unknown word: the table falls through to the next one
+                    }
+                }
+                if (!words.isEmpty()) {
+                    order = words;
+                }
+            }
+            break;
+        }
+        return new RegionalStage(legs, points, order, qualify);
+    }
+
+    private static int seasonYear(String key, int none) {
+        try {
+            return key != null && key.length() >= 4 ? Integer.parseInt(key.substring(0, 4)) : none;
+        } catch (NumberFormatException e) {
+            return none;
+        }
+    }
+
+    /** @return the Torneo Regional's edition of {@code year}, or null */
+    static CompetitionEdition regionalOf(SaveGame game, String regional, int year) {
+        Competition record = regional != null ? competition(game, regional) : null;
+        if (record == null || record.getEditions() == null) {
+            return null;
+        }
+        for (CompetitionEdition e : record.getEditions()) {
+            if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year) {
+                return e;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * ARG67-05a: the Regional's group winners of {@code year} (its competition id to the winners, group A first), empty
+     * with no Regional edition or before its groups are played.
+     */
+    static Map<String, List<Long>> regionalWinners(SaveGame game, String nacional, int year) {
+        String id = regionalId(nacional, year);
+        CompetitionEdition ed = id != null ? regionalOf(game, id, year) : null;
+        if (ed == null || ed.getFinalStandings().isEmpty()) {
+            return Map.of();
+        }
+        List<Long> winners = new ArrayList<>();
+        for (CupSection s : ed.getSections()) {
+            winners.addAll(top(s, s.getQualify()));
+        }
+        return Map.of(id, winners);
+    }
+
+    /**
+     * ARG67-05a: runs the year's Torneo Regional alongside the Metropolitano and keeps its group tables. Its entrants
+     * are the qualification rows of the Regional ({@code INVITATION} edges, each with its group in {@code stage});
+     * every club of the rows that is in the world plays its group, home and away, on Sundays ending the week before
+     * the Nacional's qualification day (placeholder: no 1967 date is printed). Group by group, the first of each goes
+     * on (the stages block's {@code qualify}) and enters the Nacional by its {@code STAGE GW} edge.
+     *
+     * @return true when the Nacional of the year may open: no Regional feeds it, or its groups are all played
+     */
+    static boolean regionalPlayed(SaveGame game, League primera, int year) {
+        ForeignLeagues.Split split = ForeignLeagues.split(primera.getDataId(), year);
+        String id = split != null ? regionalId(split.second(), year) : null;
+        Qualification.Rule entry = id != null ? Qualification.at(id, year) : null;
+        Competition record = entry != null ? competition(game, id) : null;
+        if (record == null) {
+            return true;
+        }
+        CompetitionEdition ed = regionalOf(game, id, year);
+        if (ed != null && !ed.getFinalStandings().isEmpty()) {
+            return true;
+        }
+        RegionalStage stage = regionalStage(id, year);
+        if (ed == null) {
+            LocalDate by = nacionalRule(split.second(), year).qualificationDate(year);
+            ed = openRegional(game, record, entry, year, stage, by != null ? by : split.secondOpening(year));
+            if (ed == null) {
+                return true; // nobody of the entry is in the world
+            }
+        }
+        final CompetitionEdition edition = ed;
+        List<Match> played = matches(game, edition.getSections(),
+                m -> edition.getId().equals(m.getCompetitionEditionId()));
+        for (CupSection s : edition.getSections()) {
+            s.setRows(CupGroups.table(s.getClubIds(), played(played, s.getClubIds()), stage.points(), stage.order(),
+                    c -> name(game, c)));
+        }
+        if (!allPlayed(played)) {
+            return false;
+        }
+        List<LeagueStandingRow> finals = new ArrayList<>();
+        for (CupSection s : edition.getSections()) {
+            finals.addAll(s.getRows());
+        }
+        edition.setFinalStandings(renumber(finals));
+        return true;
+    }
+
+    /** the Regional's edition: its groups from the rows' clubs that are in the world, and their home-and-away matches */
+    private static CompetitionEdition openRegional(SaveGame game, Competition record, Qualification.Rule entry, int year,
+            RegionalStage stage, LocalDate by) {
+        Map<String, List<Long>> groups = new java.util.TreeMap<>();
+        for (Qualification.Edge e : entry.edges(Qualification.INVITATION)) {
+            if (e.stage() == null || e.stage().length() < 2 || e.clubs() == null) {
+                continue;
+            }
+            for (String d : e.clubs()) {
+                Long c = worldClub(game, d);
+                if (c != null) {
+                    groups.computeIfAbsent(e.stage(), k -> new ArrayList<>()).add(c);
+                }
+            }
+        }
+        if (groups.isEmpty()) {
+            return null;
+        }
+        List<CupSection> sections = new ArrayList<>();
+        List<List<List<long[]>>> days = new ArrayList<>();
+        List<Long> clubs = new ArrayList<>();
+        int rounds = 0;
+        for (Map.Entry<String, List<Long>> g : groups.entrySet()) {
+            CupSection s = new CupSection(g.getKey().charAt(1) - 'A' + 1, g.getValue(), stage.legs(), stage.qualify());
+            s.setRows(CupGroups.table(g.getValue(), List.of(), stage.points(), stage.order(), c -> name(game, c)));
+            sections.add(s);
+            days.add(CupGroups.matchdays(s));
+            rounds = Math.max(rounds, days.get(days.size() - 1).size());
+            clubs.addAll(g.getValue());
+        }
+        // Sundays, the last the week before the Nacional's qualification day; none in the past (a career begun late)
+        LocalDate last = by.minusDays(7).with(java.time.temporal.TemporalAdjusters.previousOrSame(java.time.DayOfWeek.SUNDAY));
+        LocalDate first = last.minusWeeks(Math.max(0, rounds - 1));
+        LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate() : first;
+        if (!first.isAfter(today)) {
+            long weeks = (java.time.temporal.ChronoUnit.DAYS.between(first, today) / 7) + 1;
+            first = first.plusWeeks(weeks);
+            last = last.plusWeeks(weeks);
+        }
+        CompetitionEdition ed = new CompetitionEdition();
+        ed.setId(game.getIdAllocator().nextId());
+        ed.setName(record.getName() + " " + year);
+        ed.getParticipantClubsIds().addAll(clubs);
+        ed.setParticipantClubs(clubs.size());
+        List<Match> made = new ArrayList<>();
+        for (int i = 0; i < sections.size(); i++) {
+            int n = 1;
+            String letter = String.valueOf((char) ('A' + sections.get(i).getNumber() - 1));
+            for (int d = 0; d < days.get(i).size(); d++) {
+                LocalDate day = first.plusWeeks(d);
+                for (long[] f : days.get(i).get(d)) {
+                    made.add(match(game, f[0], f[1], day, record.getId(), ed.getId(), REGIONAL + letter + "M" + n++));
+                }
+            }
+        }
+        ed.setSections(sections);
+        ed.setStartDate(first.atStartOfDay());
+        ed.setEndDate(last.atTime(23, 0));
+        if (record.getEditions() == null) {
+            record.setEditions(new ArrayList<>());
+        }
+        record.getEditions().add(ed);
+        schedule(game, made);
+        Log.info(Log.ENGINE_AUTHORITY, "SplitYear", ed.getName() + ": " + sections.size() + " groups, " + clubs.size()
+                + " clubs, " + made.size() + " matches from " + first);
+        return ed;
+    }
+
     // ------------------------------------------------------------------------------------------------ the Nacional
 
     /**
@@ -398,6 +624,15 @@ public final class SplitYear {
      */
     static List<Long> nacionalClubs(CompetitionEdition metro, String metroId, Qualification.Rule rule, int year,
             int fallbackSize, Function<String, Long> club) {
+        return nacionalClubs(metro, metroId, rule, year, fallbackSize, club, Map.of());
+    }
+
+    /**
+     * ARG67-05a: as above, with the group winners of the Torneo Regional the rule's {@code STAGE GW} edge reads (the
+     * Regional's competition id to its winners, group A first).
+     */
+    static List<Long> nacionalClubs(CompetitionEdition metro, String metroId, Qualification.Rule rule, int year,
+            int fallbackSize, Function<String, Long> club, Map<String, List<Long>> groupWinners) {
         if (rule == null) {
             List<Long> out = new ArrayList<>();
             for (LeagueStandingRow r : merged(metro.getSections())) {
@@ -407,7 +642,8 @@ public final class SplitYear {
             }
             return out;
         }
-        return Qualification.resolve(rule, new MetroOutcomes(metro, metroId, club), year, id -> true, 0).clubs();
+        return Qualification.resolve(rule, new MetroOutcomes(metro, metroId, club, groupWinners), year, id -> true, 0)
+                .clubs();
     }
 
     /** ARG67-01b: what the Nacional's qualification graph reads: the finished Metropolitano edition only. */
@@ -416,11 +652,14 @@ public final class SplitYear {
         private final CompetitionEdition metro;
         private final String metroId;
         private final Function<String, Long> club;
+        private final Map<String, List<Long>> groupWinners;
 
-        MetroOutcomes(CompetitionEdition metro, String metroId, Function<String, Long> club) {
+        MetroOutcomes(CompetitionEdition metro, String metroId, Function<String, Long> club,
+                Map<String, List<Long>> groupWinners) {
             this.metro = metro;
             this.metroId = metroId;
             this.club = club;
+            this.groupWinners = groupWinners;
         }
 
         @Override
@@ -463,7 +702,8 @@ public final class SplitYear {
 
         @Override
         public List<Long> reached(String competition, String stage, LocalDate by) {
-            return List.of();
+            return Qualification.GROUP_WINNERS.equals(stage) ? groupWinners.getOrDefault(competition, List.of())
+                    : List.of();
         }
 
         @Override
@@ -497,7 +737,7 @@ public final class SplitYear {
             return;
         }
         List<Long> clubs = nacionalClubs(metro, split.first(), nacionalRule(split.second(), year), year,
-                split.secondClubs(), d -> worldClub(game, d));
+                split.secondClubs(), d -> worldClub(game, d), regionalWinners(game, split.second(), year));
         CompetitionEdition ed = new CompetitionEdition();
         ed.setId(game.getIdAllocator().nextId());
         ed.setName(record.getName() + " " + year);

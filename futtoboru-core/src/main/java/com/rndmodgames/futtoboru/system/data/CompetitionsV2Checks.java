@@ -26,7 +26,7 @@ final class CompetitionsV2Checks {
     /** One round or a range: {@code 1-SF}, {@code Q1-Q4}, {@code F}. */
     static final Pattern ROUNDS_RE = Pattern.compile("^" + ROUND_TOKEN + "(?:-" + ROUND_TOKEN + ")?$");
     /** C2-13: a {@code STAGE} edge's stage: the last n clubs ({@code L16}), {@code QF}, {@code SF}, {@code F}. */
-    static final Pattern STAGE_RE = Pattern.compile("^(?:L[1-9]\\d*|QF|SF|F)$");
+    static final Pattern STAGE_RE = Pattern.compile("^(?:L[1-9]\\d*|QF|SF|F|GW|G[A-Z])$"); // ARG67-05a: GW group winners, GA.. a group
 
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
@@ -391,7 +391,7 @@ final class CompetitionsV2Checks {
         // C2-13: the stage a STAGE edge reads, the round an edge's clubs enter, fill on a table edge only
         JsonValue stage = v.get("stage");
         if (stage != null && stage.isString() && !STAGE_RE.matcher(stage.asString()).matches()) {
-            report.error(where + ".stage", "`" + stage.asString() + "` is not a stage (L16 = the last sixteen, QF, SF, F)");
+            report.error(where + ".stage", "`" + stage.asString() + "` is not a stage (L16 = the last sixteen, QF, SF, F, GW = group winners, GA.. = a group)");
         }
         JsonValue round = v.get("round");
         if (round != null && round.isString() && (!ROUNDS_RE.matcher(round.asString()).matches()

@@ -33,6 +33,55 @@
     "notes": "CONT-16a (CONTINENTAL_CUPS 3.1): the holders and Argentina's two places, read in the feeding season (ContinentalSeasonKeys: Argentina 1965 into the Libertadores 1966). The other countries' entrants are the edition's staged `entries` until their leagues are competitions of the game (WORLD_1965)."
   },
   {
+    "to": "argentine-torneo-regional",
+    "from": "1967",
+    "until": "1967",
+    "closed": true,
+    "edges": [
+      {
+        "source": "INVITATION",
+        "stage": "GA",
+        "clubs": [
+          "club-atletico-central-cordoba-santiago-del-estero",
+          "gimnasia-y-esgrima-de-jujuy"
+        ],
+        "notes": "group A: Central Cordoba (Santiago del Estero, Liga Santiaguena) and Gimnasia y Esgrima (Jujuy, Liga Jujena) of the 4 printed (also Central Norte of Salta and Sportivo Guzman of Tucuman, not in the world)"
+      },
+      {
+        "source": "INVITATION",
+        "stage": "GB",
+        "clubs": [
+          "club-atletico-san-martin-mendoza"
+        ],
+        "notes": "group B: San Martin (Mendoza, Liga Mendocina) of the 5 printed (also Americo Tesorieri of La Rioja, Juventud Alianza of San Juan, Policial of Catamarca, Estudiantes of San Luis, not in the world)"
+      },
+      {
+        "source": "INVITATION",
+        "stage": "GC",
+        "clubs": [
+          "chaco-for-ever",
+          "guarani-antonio-franco-posadas"
+        ],
+        "notes": "group C: Chaco For Ever (Resistencia, Liga Chaquena) and Guarani Antonio Franco (Posadas, Liga Posadena) of the 6 printed (also Huracan of Corrientes, Instituto and Racing of Cordoba, Sportivo Patria of Formosa, not in the world)"
+      },
+      {
+        "source": "INVITATION",
+        "stage": "GD",
+        "clubs": [
+          "san-lorenzo-mar-del-plata-1965"
+        ],
+        "notes": "group D: San Lorenzo (Mar del Plata, Liga Marplatense) of the 6 printed (also All Boys of Santa Rosa, Germinal of Rawson, Independiente of Neuquen, Olimpo of Bahia Blanca, Villa Congreso of Viedma, not in the world)"
+      }
+    ],
+    "fallback": "NONE",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "confidence": "medium",
+    "notes": "ARG67-05a (D85): the 21 league winners of the Torneo Regional 1967 in 4 groups (RP-ARG65REG, es Wikipedia Torneo_Regional_1967_(Argentina); the four qualifiers agree with the second read in Torneo_Regional_(Argentina)). The regional leagues are not in the world until ARG67-07, so each edge names the printed clubs that ARE in the world, by name, with the group (`stage` G<letter>); a club outside the world simply is not there, and its group is played by those that are. Groups B and D have one club in the world and are won by it; groups A and C have two and are played, so history is not forced there. The clubs are placed in the printed group, the league each represents is in the note. Placeholder: home-and-away legs, the dates (the Sundays before the Nacional qualification day) and the venues, none printed for 1967."
+  },
+  {
     "to": "argentine-nacional",
     "from": "1967",
     "until": "1967",
@@ -55,14 +104,12 @@
         "notes": "the first six of each Metropolitano zone, zone 1 first (12 places)"
       },
       {
-        "source": "INVITATION",
-        "clubs": [
-          "club-atletico-central-cordoba-santiago-del-estero",
-          "chaco-for-ever",
-          "san-lorenzo-mar-del-plata-1965",
-          "club-atletico-san-martin-mendoza"
-        ],
-        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+        "source": "STAGE",
+        "competition": "argentine-torneo-regional",
+        "stage": "GW",
+        "count": 4,
+        "fallback": "NONE",
+        "notes": "the four Torneo Regional 1967 group winners (A to D), whoever wins the groups; a group no club of which is in the world gives its place to the Metropolitano next best (the last edge, placeholder D30)"
       },
       {
         "source": "LEAGUE_PLACE",
@@ -86,7 +133,8 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "confidence": "high",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza). Places 1-6 of each Metropolitano group of 11 (12; places 1-2 also play the semi-finals) + the 4 Torneo Regional winners = 16 (RSSSF arg67 and en Wikipedia agree: sourced, verified; the schema's top confidence word is `high`). Later cards, not built: the Promocional (Metropolitano places 7-8 + the four Regional runners-up) and the Reclasificatorio (places 9-11 + the Primera B top 4). RP-ARG65REG2 second read of the Regional qualifiers (Torneo_Regional_(Argentina)) agrees with the first pass."
+    "notes": "ARG67-05a (D85): the interim INVITATION edge is gone, the Regional is played (argentine-torneo-regional, the row below): its four group winners enter. ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza). Places 1-6 of each Metropolitano group of 11 (12; places 1-2 also play the semi-finals) + the 4 Torneo Regional winners = 16 (RSSSF arg67 and en Wikipedia agree: sourced, verified; the schema's top confidence word is `high`). Later cards, not built: the Promocional (Metropolitano places 7-8 + the four Regional runners-up) and the Reclasificatorio (places 9-11 + the Primera B top 4). RP-ARG65REG2 second read of the Regional qualifiers (Torneo_Regional_(Argentina)) agrees with the first pass.",
+    "qualificationDay": "08-20"
   },
   {
     "to": "argentine-nacional",

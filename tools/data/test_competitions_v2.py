@@ -477,3 +477,17 @@ def test_shipped_foreign_manifest_keeps_argentina_a_digest():
     entries = json.loads((ROOT.parent / "foreign" / "leagues.json").read_text(encoding="utf-8"))
     arg = next(e for e in entries if e["id"] == "argentine-primera-division")
     assert [b["depth"] for b in arg["depth"]] == ["digest"]
+
+
+def test_group_winner_and_group_stage_words(pack):
+    """ARG67-05a: a STAGE edge reads `GW` (the group winners of a groups stage) and an INVITATION edge names its
+    group by `G<letter>`; other stage words stay refused."""
+    q = copy.deepcopy(QUALIFICATION)
+    q["edges"] = [{"source": "STAGE", "stage": "GW", "competition": "football-league", "count": 4},
+                  {"source": "INVITATION", "stage": "GA", "clubs": ["kilmarnock"]}]
+    write(pack, qualification=q)
+    assert errors(pack) == ""
+    q["edges"] = [{"source": "STAGE", "stage": "GWX", "competition": "football-league"},
+                  {"source": "INVITATION", "stage": "Ga", "clubs": ["kilmarnock"]}]
+    write(pack, qualification=q)
+    assert errors(pack).count("is not a stage") == 2
