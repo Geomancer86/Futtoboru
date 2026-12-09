@@ -44,6 +44,7 @@ internationals.play
 internationals.matchday
 internationals.clubLevers
 internationals.offers
+internationals.aims
 scripts
 authority.schedule
 continental.cups

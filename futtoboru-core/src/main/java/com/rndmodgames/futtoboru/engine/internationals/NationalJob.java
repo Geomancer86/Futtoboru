@@ -80,6 +80,7 @@ public final class NationalJob {
         if (messages != null) {
             messages.deliverMessage(letter(country, leaveClub));
         }
+        NationalAims.now(game, day, messages); // NAT-20: the body's aim for the next edition
         return post;
     }
 

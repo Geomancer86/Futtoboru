@@ -72,6 +72,9 @@ public final class NationalManagers {
         private int played;
         /** NAT-14a: true when the player holds the post (his own man, never dismissed by this rule) */
         private boolean player;
+        /** NAT-20: the edition the body asked him to meet (competition id) and the level asked (1 qualify .. 3 win); none = 0 */
+        private String aimCompetition;
+        private int aimLevel;
 
         /** For the save codec. */
         public Post() {
@@ -126,6 +129,26 @@ public final class NationalManagers {
 
         public int played() {
             return played;
+        }
+
+        /** @return the competition id of the edition he has an aim for, or null */
+        public String aimCompetition() {
+            return aimCompetition;
+        }
+
+        /** @return the level asked (1 qualify, 2 reach a knock-out round, 3 win), 0 when none */
+        public int aimLevel() {
+            return aimLevel;
+        }
+
+        public void aim(String competition, int level) {
+            this.aimCompetition = competition;
+            this.aimLevel = level;
+        }
+
+        /** NAT-20: moves the body's confidence by {@code delta} (kept 0..100) */
+        void moveConfidence(int delta) {
+            confidence = Math.max(0, Math.min(100, confidence + delta));
         }
 
         public String fullName() {
@@ -295,10 +318,15 @@ public final class NationalManagers {
         int rep = reputation(person);
         person.setReputation(Math.max(0, Math.min(100, rep + (delta > 0.15 ? 1 : delta < -0.15 ? -1 : 0))));
         if (p.generated() && p.played >= MIN_MATCHES && p.confidence < DISMISS_BELOW) {
-            game.getNationalManagers().remove(p);
-            game.getNationalManagerNews().add(new News(day, "dismissed", country, p.fullName()));
-            NationalOffers.open(game, country, day, "dismissed"); // NAT-14b: the post goes on the job board
+            dismiss(game, p, day);
         }
+    }
+
+    /** Removes a generated manager: news, and the post goes on the job board (NAT-14b). */
+    static void dismiss(SaveGame game, Post p, LocalDate day) {
+        game.getNationalManagers().remove(p);
+        game.getNationalManagerNews().add(new News(day, "dismissed", p.country(), p.fullName()));
+        NationalOffers.open(game, p.country(), day, "dismissed");
     }
 
     /** @return the appointments and dismissals dated in [from, to) */

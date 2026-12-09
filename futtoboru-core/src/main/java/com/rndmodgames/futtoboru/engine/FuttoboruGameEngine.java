@@ -1527,6 +1527,10 @@ public class FuttoboruGameEngine {
         step("internationals.offers", () -> com.rndmodgames.futtoboru.engine.internationals.NationalOffers.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
 
+        // NAT-20 (D88): aims per edition, judged when it ends; confidence, reputation, dismissal
+        step("internationals.aims", () -> com.rndmodgames.futtoboru.engine.internationals.NationalAims.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);
 
