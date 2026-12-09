@@ -157,7 +157,7 @@ final class AiReading {
         shareRanking(c.world.tickCount());
         double tMe = c.brain[i].rankSelf;
         intercept(pc, c.body[i].x, c.body[i].y, c.sprint(i));
-        double tMeR = tMe - c.incumbentLead(i);
+        double tMeR = tMe - c.incumbentLead(i) - c.sweeperClaim(i); // TAC66-23: the libero takes the ball behind
         int rank = 0;
         double tMateBest = AiGeometry.INF;
         double tOppBest = AiGeometry.INF;
@@ -182,7 +182,7 @@ final class AiReading {
             double t = c.brain[j].rankTime;
             if (c.side[j] == c.side[i]) {
                 // B-06H exit hysteresis: a man already going for the ball ranks with his head start
-                double tr = t - c.incumbentLead(j);
+                double tr = t - c.incumbentLead(j) - c.sweeperClaim(j);
                 if (tr < tMeR - p.rankMarginS || tr <= tMeR + p.rankMarginS && j < i) {
                     rank++;
                 }
