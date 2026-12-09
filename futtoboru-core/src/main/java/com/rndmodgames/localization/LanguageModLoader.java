@@ -325,6 +325,14 @@ public class LanguageModLoader {
 	    countryScope = null;
 	}
 
+	/** REV65-07: the career club's role rung ("manager"...), or null on the base rung; {@code key@<rung>} overrides read second */
+	private static volatile java.util.function.Supplier<String> rungSource;
+
+	/** REV65-07: the rung is asked of {@code source} on each read (null, or the base rung's id, means none); null clears */
+	public static void useRungSource(java.util.function.Supplier<String> source) {
+	    rungSource = source;
+	}
+
 	/**
 	 * Returns a value from the loaded language: the chosen pack, then the override pack of its base language, then the
 	 * built-in bundle, then English (UK).
@@ -338,6 +346,16 @@ public class LanguageModLoader {
 	    String scope = source != null ? source.get() : countryScope;
 	    if (scope != null && key.indexOf('@') < 0) {
 	        String scoped = key + "@" + scope;
+	        if (hasValue(scoped)) {
+	            return getValue(scoped);
+	        }
+	    }
+
+	    // REV65-07: the wording of the club's rung ("<key>@manager"): after the country's words, before the plain key
+	    java.util.function.Supplier<String> rungs = rungSource;
+	    String rung = rungs != null ? rungs.get() : null;
+	    if (rung != null && key.indexOf('@') < 0) {
+	        String scoped = key + "@" + rung;
 	        if (hasValue(scoped)) {
 	            return getValue(scoped);
 	        }

@@ -718,6 +718,15 @@ public class Futtoboru extends Game {
         return countryOf;
     }
 
+    /** REV65-07: the rung of the club the player holds now ("manager"), null on the base rung (1888 words stay) */
+    private String careerRung() {
+        SaveGame game = session.getGame();
+        Long clubId = game == null || game.getOwner() == null ? null : game.getOwner().getCurrentClubId();
+        com.rndmodgames.futtoboru.data.Club club = clubId == null ? null : game.getClubById(clubId);
+        String rung = com.rndmodgames.futtoboru.engine.club.RoleTitles.rungOf(game, club);
+        return com.rndmodgames.futtoboru.engine.club.ClubRoles.BASE.equals(rung) ? null : rung;
+    }
+
     public void setCurrentGame(SaveGame currentGame) {
         session.setGame(currentGame);
         // W-03: the era rules follow this game's own schedule (none in Historical)
@@ -726,6 +735,7 @@ public class Futtoboru extends Game {
         com.rndmodgames.futtoboru.engine.finances.CareerCurrency.useGame(currentGame);
         // GP-15: the career country's own words (key@country overrides), read from the club he holds now
         com.rndmodgames.localization.LanguageModLoader.useCountrySource(this::careerCountry);
+        com.rndmodgames.localization.LanguageModLoader.useRungSource(this::careerRung);
         // the game keeps the seed its database and play are drawn from, so a save can restore it (P2-5)
         if (currentGame != null && currentGame.getSeed() == null) {
             currentGame.setSeed(getSeed());

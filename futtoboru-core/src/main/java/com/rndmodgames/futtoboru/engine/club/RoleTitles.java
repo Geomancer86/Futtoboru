@@ -55,6 +55,12 @@ public final class RoleTitles {
         return new Title(rung, ladder.label(country, rung, on), ladder.nativeLabel(country, rung, on));
     }
 
+    /** REV65-07: the rung of the club's top post on the game's date; {@link ClubRoles#BASE} when none is known */
+    public static String rungOf(SaveGame game, Club club) {
+        LocalDate date = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+        return club == null || date == null ? ClubRoles.BASE : roles(game).rungOf(club, date);
+    }
+
     /** @return the title of the club's top post on the game's date, in the game's world mode */
     public static Title of(SaveGame game, Club club) {
         LocalDate date = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
