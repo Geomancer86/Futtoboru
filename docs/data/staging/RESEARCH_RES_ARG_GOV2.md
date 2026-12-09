@@ -11,3 +11,8 @@ Cantilo "no se postulo a la reeleccion"; end date 6 vs 16 Apr 1979 (differs). Gr
 Grondona continuous; no re-election dates, votes, terms, statute, Comite Ejecutivo or Consejo Directivo composition on any page read. 1986 PDF dead. Gap stays open.
 ## Not printed (all periods)
 Delegates per club/division/league, interior-league seats, votes per delegate, terms, statute texts/dates for 1966-89. Untried: AFA statute archives, Spanish press archives, Grondona biographies.
+
+## Fold (RES-ARG-GOV2, 2026-12-09)
+- `incoming/RES-ARG-GOV2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/afa_electorate_1966_89_RES-ARG-GOV2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

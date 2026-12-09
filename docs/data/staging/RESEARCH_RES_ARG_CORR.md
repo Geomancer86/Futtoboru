@@ -34,3 +34,8 @@ is shown as `[persona]`. `first_year` = first year in the sources read, not a cl
 - Not found yet: AFA Tribunal de Disciplina rulings with printed article numbers, stadium closures by the AFA, the 1985/1993
   violence laws (page dead), AFA/state interventions of clubs (the 1966-74 AFA intervention is in RES-ARG-GOV, not re-read here).
 - Governance context: RES-ARG-GOV lives on `origin/ws/R-RES-ARG-GOV` (incoming/RES-ARG-GOV/RESEARCH.md), not on `research`.
+
+## Fold (RES-ARG-CORR, 2026-12-09)
+- `incoming/RES-ARG-CORR/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_governance_event_kinds_RES-ARG-CORR.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

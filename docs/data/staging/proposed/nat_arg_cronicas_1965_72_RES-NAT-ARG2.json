@@ -1,0 +1,460 @@
+{
+  "batch": "RES-NAT-ARG2",
+  "topic": "Argentina national team in AFA Cronicas y Estadisticas 1965-72",
+  "answer": "not printed in any of the eight yearbooks except one World Cup 1970 format note (1970 p.3)",
+  "rows": [
+    {
+      "year": 1965,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 69 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1965,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 69 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1965,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 69 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1965,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 69 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1965,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 69 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1966,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 84 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1966,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 84 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1966,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 84 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1966,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 84 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1966,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 84 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1967,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1967.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 172 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1967,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1967.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 172 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1967,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1967.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 172 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1967,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1967.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 172 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1967,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1967.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 172 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1968,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 178 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1968,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 178 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1968,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 178 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1968,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 178 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1968,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 178 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1969,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 168 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1969,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 168 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1969,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 168 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1969,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 168 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1969,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 168 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1970,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1970.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 163 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1970,
+      "field": "club_release_camp_league_suspension",
+      "value": "Prose p.3 says only that the 1970 World Cup in Mexico conditioned the format of AFA's championships (Metropolitano single round-robin, Nacional two zones, relegation by Reclasificatorio); no release obligation, camp days or suspended round is printed",
+      "quote": "La realización del campeonato Mundial de México 1970 condicionó la forma de disputa de los campeonatos organizados por AFA. El Metropolitano se jugó por el sistema de todos contra todos, a una sola rueda, mientras que los clubes que jugaron el Nacional fueron agrupados en dos zonas.",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1970.pdf",
+      "page": 3,
+      "verified": true
+    },
+    {
+      "year": 1970,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1970.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 163 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1970,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1970.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 163 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1970,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1970.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 163 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1971,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1971,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1971,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1971,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1971,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1971.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1972,
+      "field": "coach_appointment_powers_staff_pay",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1972.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1972,
+      "field": "club_release_camp_league_suspension",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1972.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1972,
+      "field": "match_fees_premios",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1972.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1972,
+      "field": "eligibility_exiles",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1972.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1972,
+      "field": "matchday_squad_substitutes_by_competition",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1972.pdf",
+      "page": null,
+      "verified": false,
+      "search_scope": "whole text layer, 179 pages, two passes (get_text text and blocks), terms selec, mundial, sudamericano, eliminatoria, lipton, newton, chevallier, roca, convocad, concentraci, preparador, premio, cesi, exterior: no national-team text"
+    },
+    {
+      "year": 1965,
+      "field": "league_round_dates_around_window",
+      "value": "previous round 17 FECHA (18 de julio) p26; none dated August",
+      "quote": "18 FECHA (12 de septiembre)",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": 27,
+      "verified": true
+    },
+    {
+      "year": 1966,
+      "field": "league_round_dates_around_window",
+      "value": "previous round 18 FECHA (3 de julio) p28; next 20 FECHA (24 de julio) p31",
+      "quote": "19 FECHA (17 de julio)",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": 30,
+      "verified": true
+    },
+    {
+      "year": 1969,
+      "field": "league_round_dates_around_window",
+      "value": "last Metropolitano round 22 FECHA (29 de junio) p46; Reclasificatorio 1 FECHA (10 de agosto) p95",
+      "quote": "Nacional 1 FECHA (7 de septiembre) (Se jugó el 5 de septiembre)",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": 55,
+      "verified": true
+    },
+    {
+      "year": 1965,
+      "field": "league_stop_statement",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1965.pdf",
+      "page": null,
+      "verified": false
+    },
+    {
+      "year": 1966,
+      "field": "league_stop_statement",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1966.pdf",
+      "page": null,
+      "verified": false
+    },
+    {
+      "year": 1969,
+      "field": "league_stop_statement",
+      "value": "not printed",
+      "quote": "",
+      "pdf_url": "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf",
+      "page": null,
+      "verified": false
+    }
+  ]
+}

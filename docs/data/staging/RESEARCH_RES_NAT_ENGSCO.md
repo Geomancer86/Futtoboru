@@ -18,3 +18,8 @@ Method: Wikipedia pages through the fetch tool (small-model answers, so quotes a
 - Friendlies/tours: May 1966 to Jun 1966 home friendlies (Netherlands, Portugal, Brazil), 1967 Israel/Australia/Canada tour (16 May-13 Jun), 1968 Netherlands/Denmark, 1969 Republic of Ireland. Who arranged: NOT FOUND.
 
 No caps/goals recorded (no pack man's own article read).
+
+## Fold (RES-NAT-ENGSCO, 2026-12-09)
+- `incoming/RES-NAT-ENGSCO/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/nat_eng_sco_1965_72_RES-NAT-ENGSCO.json`: 42 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
