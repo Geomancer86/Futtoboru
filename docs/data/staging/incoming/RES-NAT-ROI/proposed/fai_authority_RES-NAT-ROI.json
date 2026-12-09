@@ -1,0 +1,123 @@
+[
+  {
+    "id": "fai-001",
+    "subject": "fai",
+    "field": "founded",
+    "value": "2 September 1921, Dublin, by the Leinster FA",
+    "date_or_span": "1921-09-02",
+    "quote": "The FAI was founded in Dublin on \"2 September 1921\" by the Leinster FA (tool summary)",
+    "source": "https://en.wikipedia.org/wiki/Football_Association_of_Ireland; https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": false,
+    "note": "Team page prints only 'split from the IFA in 1921', no day: second read agrees on the year only"
+  },
+  {
+    "id": "fai-002",
+    "subject": "fai",
+    "field": "seat",
+    "value": "National Sports Campus, Abbotstown, Dublin (present headquarters; seat in 1921-1970s NOT FOUND)",
+    "date_or_span": "present",
+    "quote": "\"National Sports Campus\" in Abbotstown, Dublin",
+    "source": "https://en.wikipedia.org/wiki/Football_Association_of_Ireland",
+    "verified": false,
+    "note": "single read; historic seat not read"
+  },
+  {
+    "id": "fai-003",
+    "subject": "fai",
+    "field": "name",
+    "value": "Football Association of the Irish Free State (FAIFS); the page does not tie this name to 1921, only to the 1923 FIFA admission",
+    "date_or_span": "1921-1936",
+    "quote": "admitted into FIFA in 1923 as the Football Association of the Irish Free State (FAIFS)",
+    "source": "https://en.wikipedia.org/wiki/Football_Association_of_Ireland; https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": true,
+    "note": "Brief assumed the name from 1921; not printed. Team page: FAIFS 'split from the IFA in 1921'"
+  },
+  {
+    "id": "fai-004",
+    "subject": "fai",
+    "field": "name",
+    "value": "Football Association of Ireland, readopted by the FAIFS",
+    "date_or_span": "1936",
+    "quote": "readopted by the FAIFS in 1936",
+    "source": "https://en.wikipedia.org/wiki/Football_Association_of_Ireland",
+    "verified": false,
+    "note": "exact day NOT printed in what was read; single read"
+  },
+  {
+    "id": "fai-005",
+    "subject": "fai",
+    "field": "fifa_membership",
+    "value": "Admitted to FIFA 1923 (as FAIFS); exact day not printed",
+    "date_or_span": "1923",
+    "quote": "admitted into FIFA in 1923 as the Football Association of the Irish Free State (FAIFS)",
+    "source": "https://en.wikipedia.org/wiki/Football_Association_of_Ireland; https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": true,
+    "note": "team page: 'In 1923, the FAIFS was recognised by FIFA as the governing body of football in the Irish Free State'"
+  },
+  {
+    "id": "fai-006",
+    "subject": "fai",
+    "field": "uefa",
+    "value": "FAI infobox UEFA affiliation date 15 June 1954; UEFA page: UEFA inaugurated 15 June 1954 in Basel, FAI not named as a founding member",
+    "date_or_span": "1954-06-15",
+    "quote": "The infobox lists the UEFA affiliation date as 15 June 1954 (tool summary)",
+    "source": "https://en.wikipedia.org/wiki/Football_Association_of_Ireland; https://en.wikipedia.org/wiki/UEFA",
+    "verified": false,
+    "note": "UEFA page does not name Ireland as a founder; 'founding membership' NOT confirmed, only that the infobox date equals UEFA's inauguration day"
+  },
+  {
+    "id": "fai-007",
+    "subject": "national_side",
+    "field": "name",
+    "value": "Irish Free State",
+    "date_or_span": "1924-1936",
+    "quote": "between 1924 and 1936, the team competed as the Irish Free State",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": false,
+    "note": "single read"
+  },
+  {
+    "id": "fai-008",
+    "subject": "national_side",
+    "field": "name",
+    "value": "Eire or Ireland (as referred to by the FAI)",
+    "date_or_span": "1936-1950",
+    "quote": "from then until 1950, it was referred to by the FAI as Éire or Ireland",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": false,
+    "note": "single read"
+  },
+  {
+    "id": "fai-009",
+    "subject": "national_side",
+    "field": "name",
+    "value": "Republic of Ireland (FIFA decree 1953: for competitions both Irish teams could enter, neither could be called Ireland)",
+    "date_or_span": "1953",
+    "quote": "the FAI team would be officially called Republic of Ireland while the IFA team was to be named Northern Ireland",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team; https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team (earlier staged row)",
+    "verified": true,
+    "note": "1950-1953 name NOT printed"
+  },
+  {
+    "id": "fai-010",
+    "subject": "national_side",
+    "field": "selection",
+    "value": "Committee of selectors chose the team 1924-1969; Mick Meagan first manager to actually select the team",
+    "date_or_span": "1924-1969",
+    "quote": "Between 1924 and 1969, a committee of selectors chose the team, on occasions a coach or team manager was appointed. / Mick Meagan was the first manager to actually select the team.",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team; https://en.wikipedia.org/wiki/Mick_Meagan",
+    "verified": true,
+    "note": "Two different pages: national team page and Mick_Meagan (earlier staged: 'Up until then, a team of selectors picked the side', 'total control over selecting players'). Liam_Tuohy_(footballer) names Meagan only in a template and says nothing on selection, so it is no third read. Appointment 1969 printed on the team page"
+  },
+  {
+    "id": "fai-011",
+    "subject": "national_side",
+    "field": "manager",
+    "value": "Liam Tuohy appointed 1971; first game 10 Oct 1971 away to Austria; job paid 500 pounds a year",
+    "date_or_span": "1971",
+    "quote": "In 1971, Tuohy was appointed manager of the Republic of Ireland. / which only paid £500 a year",
+    "source": "https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)",
+    "verified": false,
+    "note": "single read; first game agrees with the Linz row of the match file"
+  }
+]
