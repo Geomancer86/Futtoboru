@@ -80,6 +80,19 @@ public final class Qualification {
     public static final String WITHDRAWAL = "WITHDRAWAL";
     /** CONT-06: an organiser's fixed national slots (the Mitropa Cup): the top {@code count} free clubs of a country. */
     public static final String REGIONAL = "REGIONAL";
+    /** ARG67-12: a fixed place: the named clubs (or a league's clubs at its places) enter without playing the qualifier. */
+    public static final String FIXED = "FIXED";
+    /** ARG67-12: a deciding match between two entrants (named, or ranked in a table); the winner takes the place. */
+    public static final String PLAYOFF = "PLAYOFF";
+
+    /** ARG67-12: a play-off's tie rules, when the match ends level. */
+    public static final String EXTRA_TIME = "EXTRA_TIME";
+    public static final String REPLAY = "REPLAY";
+    public static final String PENALTIES = "PENALTIES";
+    public static final String GOALS_FOR = "GOALS_FOR";
+    /** ARG67-12: a play-off's venue rules: the first-named entrant hosts, or a neutral ground. */
+    public static final String VENUE_HOME = "home";
+    public static final String VENUE_NEUTRAL = "neutral";
 
     public static final String NEXT_PLACE = "NEXT_PLACE";
     /** A fallback (the cup's runner-up, the next place); as a source (CONT-05) a league's place 2. */
@@ -102,7 +115,16 @@ public final class Qualification {
     public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
             List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
             String fallback, MonthDay qualificationDay, String country, List<City> cities, String league,
-            boolean perSection) {
+            boolean perSection, String tieRule, String venue) {
+
+        /** An edge before ARG67-12 (no tie rule, no venue rule). */
+        public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
+                List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
+                String fallback, MonthDay qualificationDay, String country, List<City> cities, String league,
+                boolean perSection) {
+            this(source, competition, pyramid, level, topFlights, places, fill, stage, count, clubs, round, fallback,
+                    qualificationDay, country, cities, league, perSection, null, null);
+        }
 
         /** An edge read in one table (every source before ARG67-01b). */
         public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
@@ -210,6 +232,21 @@ public final class Qualification {
          */
         default List<List<Long>> sections(String competition, LocalDate by) {
             return List.of(table(competition, by));
+        }
+
+        /**
+         * ARG67-12: the goals of one {@code PLAYOFF} match: {@code stage} 0 the match, 1 its extra time (the goals of
+         * the extra half-hours only), 2 the replay, 3 the penalty shoot-out (kicks scored). Returns {home goals, away
+         * goals} for the {@code home} club named first; by default a goalless match, so every tie rule reaches its last
+         * resort. A seeded world makes the result deterministic.
+         */
+        default int[] playOffGoals(Long home, Long away, int stage) {
+            return new int[] { 0, 0 };
+        }
+
+        /** ARG67-12: a club's goals scored in the table it came from ({@code GOALS_FOR}); 0 by default. */
+        default int goalsFor(Long club, LocalDate by) {
+            return 0;
         }
     }
 
@@ -375,6 +412,25 @@ public final class Qualification {
             case REGIONAL:
                 named.addAll(regional(e, world, by, free));
                 break;
+            case FIXED: { // ARG67-12: no fallback, the named place is the club's
+                for (String d : e.clubs() != null ? e.clubs() : List.<String>of()) {
+                    Long c = world.club(d);
+                    if (free.test(c) && !named.contains(c)) {
+                        named.add(c);
+                    }
+                }
+                if (e.places() != null && !e.places().isEmpty() && (e.competition() != null || e.pyramid() != null)) {
+                    named.addAll(places(e, e.places(), world, by, free, withdrawn, false, cap - picks.size()));
+                }
+                break;
+            }
+            case PLAYOFF: {
+                Long w = playOff(e, world, by, free);
+                if (w != null) {
+                    named.add(w);
+                }
+                break;
+            }
             default:
                 break; // PYRAMID: the pyramid's moves; topFlights: the continental cups (later cards)
             }
@@ -397,7 +453,70 @@ public final class Qualification {
     private static Edge passedOnCopy(Edge e) {
         return new Edge(e.source(), e.competition(), e.pyramid(), e.level(), e.topFlights(), e.places(), e.fill(),
                 e.stage(), e.count(), e.clubs(), e.round(), PASSED_ON, e.qualificationDay(), e.country(), e.cities(),
-                e.league(), e.perSection());
+                e.league(), e.perSection(), e.tieRule(), e.venue());
+    }
+
+    /**
+     * ARG67-12: a {@code PLAYOFF} edge's winner. The entrants are its free {@code clubs} (named), else the clubs at its
+     * {@code places} of a table (ranked); the first two meet, the first hosting unless the venue rule is
+     * {@code neutral}. One entrant alone takes the place, none leaves it empty. A level match goes by the tie rule:
+     * {@code EXTRA_TIME} then the shoot-out, {@code REPLAY} (hosts swapped unless neutral) then the shoot-out,
+     * {@code PENALTIES}, {@code GOALS_FOR} (the greater goals scored in the table wins); a last tie goes to the
+     * first-named entrant.
+     */
+    static Long playOff(Edge e, Outcomes world, LocalDate by, Predicate<Long> free) {
+        List<Long> in = new ArrayList<>();
+        for (String d : e.clubs() != null ? e.clubs() : List.<String>of()) {
+            Long c = world.club(d);
+            if (free.test(c) && !in.contains(c)) {
+                in.add(c);
+            }
+        }
+        if (in.isEmpty() && e.places() != null && (e.competition() != null || e.pyramid() != null)) {
+            List<Long> table = e.pyramid() != null ? world.table(e.pyramid(), e.level() != null ? e.level() : 1, by)
+                    : world.table(e.competition(), by);
+            for (Integer p : e.places()) {
+                if (p != null && p >= 1 && p <= table.size() && free.test(table.get(p - 1))
+                        && !in.contains(table.get(p - 1))) {
+                    in.add(table.get(p - 1));
+                }
+            }
+        }
+        if (in.size() < 2) {
+            return in.isEmpty() ? null : in.get(0);
+        }
+        Long a = in.get(0);
+        Long b = in.get(1);
+        String rule = e.tieRule() != null ? e.tieRule() : PENALTIES;
+        int[] g = world.playOffGoals(a, b, 0);
+        if (g[0] != g[1]) {
+            return g[0] > g[1] ? a : b;
+        }
+        switch (rule) {
+        case EXTRA_TIME: {
+            int[] x = world.playOffGoals(a, b, 1);
+            if (x[0] != x[1]) {
+                return x[0] > x[1] ? a : b;
+            }
+            break;
+        }
+        case REPLAY: {
+            boolean neutral = VENUE_NEUTRAL.equals(e.venue());
+            int[] r = neutral ? world.playOffGoals(a, b, 2) : world.playOffGoals(b, a, 2);
+            int ga = neutral ? r[0] : r[1];
+            int gb = neutral ? r[1] : r[0];
+            if (ga != gb) {
+                return ga > gb ? a : b;
+            }
+            break;
+        }
+        case GOALS_FOR:
+            return world.goalsFor(b, by) > world.goalsFor(a, by) ? b : a;
+        default:
+            break;
+        }
+        int[] k = world.playOffGoals(a, b, 3);
+        return k[1] > k[0] ? b : a;
     }
 
     /**
@@ -594,7 +713,8 @@ public final class Qualification {
                 count != null && count.isNumber() ? count.asInt() : null, strings(e.get("clubs")),
                 e.getString("round", null), e.getString("fallback", null),
                 monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")),
-                e.getString("league", null), e.getBoolean("perSection", false));
+                e.getString("league", null), e.getBoolean("perSection", false), e.getString("tieRule", null),
+                e.getString("venue", null));
     }
 
     /** CONT-06: an edge's city list ({@code [{id, clubs}]}), empty when absent. */

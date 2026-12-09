@@ -511,7 +511,9 @@ public class GameData {
                 // ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
                 "perSection", "bool",
                 // ARG67-03: which season of the league feeds the entry
-                "season", "enum:qualification_season");
+                "season", "enum:qualification_season",
+                // ARG67-12: a PLAYOFF edge's tie rule and venue rule
+                "tieRule", "enum:qualification_tie_rule", "venue", "enum:qualification_venue");
         // CONT-06: a city's clubs are soft refs (a club only a later pack holds, as a founder in a core-only tree)
         spec("qualification_city", "id", "str!", "name", "str", "clubs", "refs?:club!", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
