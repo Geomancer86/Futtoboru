@@ -3023,6 +3023,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      * Cup of 1965-66), before the cup's first draw; any other cup and every legacy save sends nothing.
      */
     public void cupOptInLetter(Competition cup, CompetitionEdition edition) {
+        currentGame(); // TAC66-02: called from the scripts, after a Load the stored game was the one before it
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
         if (cup == null || edition == null || edition.getStartDate() == null || messageManager == null) {
             return;
@@ -3037,7 +3038,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     /** CUP-02: the player's club hears whether and how it is in the next cup, with the reason (a "why" line) */
     void cupEntryLetter(Competition cup, CompetitionEdition edition,
             com.rndmodgames.futtoboru.engine.cup.CupEntry.Entry entry) {
-        Club own = currentGame.getCurrentClub();
+        Club own = currentGame().getCurrentClub(); // TAC66-02: the game being played (a script calls this)
         MessageManager messageManager = game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null;
         if (own == null || messageManager == null) {
             return;

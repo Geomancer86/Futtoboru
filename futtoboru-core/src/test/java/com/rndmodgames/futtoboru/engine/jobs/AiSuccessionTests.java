@@ -72,18 +72,16 @@ class AiSuccessionTests extends JobGameTestBase {
     /** the player's choose() and the AI's nameAiSuccessor() both reach Inheritance.apply through one door */
     @Test
     void bothPathsGoThroughInheritanceApplyOnce() throws Exception {
-        String src = Files.readString(Path.of("src/main/java/com/rndmodgames/futtoboru/engine/jobs/Succession.java"));
+        // a Windows checkout reads CRLF: the method ends are found on "\n    }\n"
+        String src = Files.readString(Path.of("src/main/java/com/rndmodgames/futtoboru/engine/jobs/Succession.java"))
+                .replace("\r\n", "\n");
         assertEquals(1, count(src, "Inheritance.apply("), "one call site in Succession");
         int ai = src.indexOf("static Person nameAiSuccessor(");
         int choose = src.indexOf("public static Person choose(SaveGame game, RandomSource root, Person man, String kind");
         int door = src.indexOf("static Inheritance.Preview applyInheritance(Person old, Person man, String kind, Inheritance.Rules rules)");
         assertTrue(ai > 0 && choose > 0 && door > 0);
         assertTrue(src.indexOf("Inheritance.apply(", door) > door, "the one call sits in the door");
-        int aiEnd = src.indexOf("
-    }
-", ai), chooseEnd = src.indexOf("
-    }
-", choose);
+        int aiEnd = src.indexOf("\n    }\n", ai), chooseEnd = src.indexOf("\n    }\n", choose);
         assertTrue(src.substring(ai, aiEnd).contains("applyInheritance("), "the AI path takes the door");
         assertTrue(src.substring(choose, chooseEnd).contains("applyInheritance("), "the player's path takes the door");
     }
