@@ -5491,13 +5491,30 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
         rep.error(where, "expected an object")
         return
     for k in data:
-        if k not in ("version", "confidence", "notes", "traits", "roles", "marker"):
+        if k not in ("version", "confidence", "notes", "book", "traits", "roles", "marker"):
             rep.error(where, f"unknown field `{k}`")
     if data.get("version") != 1:
         rep.error(where, "`version` must be 1")
     if data.get("confidence") not in DATA_CONFIDENCE:
         rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
     steps = _tactic_step_ids(pdir)
+    def check_book(book, bw):
+        if not isinstance(book, dict):
+            rep.error(bw, "`book` must be an object")
+            return
+        for side in ("chasing", "holding"):
+            part = book.get(side)
+            if part is None:
+                continue
+            if not isinstance(part, dict) or not isinstance(part.get("from"), int) or not 1 <= part["from"] <= 90:
+                rep.error(f"{bw}.{side}", "needs an integer `from` minute 1-90")
+                continue
+            for i, st in enumerate(part.get("steps") or []):
+                sid, step = (st or {}).get("setting"), (st or {}).get("step")
+                if steps and (sid not in steps or step not in steps[sid]):
+                    rep.error(f"{bw}.{side}.steps[{i}]", f"`{sid}:{step}` is not a step of tactics/options.json")
+    if "book" in data:
+        check_book(data["book"], f"{where}.book")
     traits = data.get("traits")
     if not isinstance(traits, dict) or not traits:
         rep.error(where, "`traits` must be a non-empty object (trait -> leans)")
@@ -5510,6 +5527,8 @@ def check_tactics_leanings(data, where: str, rep: Report, pdir: Path):
         md = t.get("markDanger", 0)
         if not isinstance(md, (int, float)) or not 0 <= md <= 1:
             rep.error(w, "`markDanger` must be a number 0-1")
+        if "book" in t:
+            check_book(t["book"], f"{w}.book")
         for i, lean in enumerate(t.get("settings") or []):
             lw = f"{w}.settings[{i}]"
             if not isinstance(lean, dict):
