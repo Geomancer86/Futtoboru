@@ -1,0 +1,24 @@
+[
+  {
+    "id": "general-san-martin-formosa-ar-unresolved",
+    "name": "General San Martín (Formosa)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://rsssf.org/tablesa/argcup69.html"
+    ],
+    "confidence": "unverified",
+    "notes": "RB3-ARG-COPA69: Club Sportivo General San Martín, printed in region B of the 1968-69 Copa Argentina regional preliminary (Dec 1968 - Jan 1969); town and province come only from the bracketed place of its home match (Formosa). Not identified with any club id in core or staging. Lost to Chaco For Ever 2-3 and 0-1."
+  },
+  {
+    "id": "talleres-juniors-rawson-ar-unresolved",
+    "name": "Talleres Juniors (Rawson)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://rsssf.org/tablesa/argcup69.html"
+    ],
+    "confidence": "unverified",
+    "notes": "RB3-ARG-COPA69: Club Atlético Talleres Juniors, region D of the 1968-69 Copa Argentina regional preliminary; lost 1-2 and 0-2 to Independiente (Trelew), played at the bracketed places Rawson and Comodoro Rivadavia; its own town is not printed. Not identified with any club id in core or staging."
+  }
+]
