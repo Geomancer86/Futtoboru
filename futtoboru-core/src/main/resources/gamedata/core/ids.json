@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2014,
+  "next": 2015,
   "ids": {
     "continent": {
       "africa": 38,
@@ -1599,6 +1599,9 @@
       "fa-kind-abusive": 1160,
       "fa-kind-rough": 1161,
       "fa-club-fine": 1162
+    },
+    "discipline-body": {
+      "afa-tribunal-de-penas": 2014
     },
     "finance-rule": {
       "ground-upkeep-share": 1168,

@@ -14,6 +14,7 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
@@ -93,7 +94,8 @@ public final class FaCommissions {
         Club club = game.getClubById(c.getClubId());
         Player p = playerOf(game, c);
         if (messages != null && p != null && TeamSheets.isManaged(club, game)) {
-            messages.deliverMessage(complaintLetter(game, c, p, match.getMatchDateTime()));
+            messages.deliverMessage(complaintLetter(game, c, p, match.getMatchDateTime(),
+                    DisciplineBodies.forCountry(CountryContext.of(club))));
         }
         return c;
     }
@@ -150,7 +152,7 @@ public final class FaCommissions {
             }
             Club holder = clubOf(game, p);
             if (messages != null && holder != null && TeamSheets.isManaged(holder, game)) {
-                messages.deliverMessage(findingLetter(c, p, today));
+                messages.deliverMessage(findingLetter(c, p, today, DisciplineBodies.forCountry(CountryContext.of(holder))));
             }
         }
         for (Club club : ContractManager.uniqueClubs(game)) {
@@ -220,16 +222,30 @@ public final class FaCommissions {
         return club != null && club.getName() != null ? club.getName() : "?";
     }
 
-    private static Message complaintLetter(SaveGame game, FaCase c, Player p, LocalDateTime when) {
+    static Message complaintLetter(SaveGame game, FaCase c, Player p, LocalDateTime when, DisciplineBodies body) {
         String name = TeamSheets.nameOf(p);
+        if (body.appliesIn(c.getHearingDate().getYear())) { // ARGD-11: no FA wording in a country with its own body
+            return base(MSG_COMPLAINT, LanguageModLoader.format("argd_complaint_title", name, body.name()),
+                    LanguageModLoader.format("argd_complaint_body", name, offence(c), clubName(game, c.getOtherClubId()),
+                            GameFormat.mediumDate(c.getOffenceDate().toLocalDate()),
+                            GameFormat.mediumDate(c.getHearingDate().toLocalDate()), body.name()), when);
+        }
         return base(MSG_COMPLAINT, LanguageModLoader.format("fa_complaint_title", name),
                 LanguageModLoader.format("fa_complaint_body", name, offence(c), clubName(game, c.getOtherClubId()),
                         GameFormat.mediumDate(c.getOffenceDate().toLocalDate()),
                         GameFormat.mediumDate(c.getHearingDate().toLocalDate())), when);
     }
 
-    private static Message findingLetter(FaCase c, Player p, LocalDateTime today) {
+    static Message findingLetter(FaCase c, Player p, LocalDateTime today, DisciplineBodies body) {
         String name = TeamSheets.nameOf(p);
+        if (body.appliesIn(c.getHearingDate().getYear())) { // ARGD-11: a country with its own body (data)
+            return base(MSG_FINDING, LanguageModLoader.format("argd_finding_title", name, body.name()),
+                    LanguageModLoader.format("argd_finding_body", name, offence(c), body.name(),
+                            GameFormat.mediumDate(c.getHearingDate().toLocalDate()),
+                            GameFormat.mediumDate(c.getBanUntil().toLocalDate()), c.getMatches(),
+                            body.formula("player-suspension", "n", String.valueOf(c.getMatches()), "player", name))
+                            + "\n" + LanguageModLoader.getValue("argd_finding_no_fine"), today);
+        }
         return base(MSG_FINDING, LanguageModLoader.format("fa_finding_title", name),
                 LanguageModLoader.format("fa_finding_body", name, offence(c),
                         GameFormat.mediumDate(c.getHearingDate().toLocalDate()),

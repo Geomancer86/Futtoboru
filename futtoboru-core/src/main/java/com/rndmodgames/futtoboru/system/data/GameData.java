@@ -104,6 +104,8 @@ public class GameData {
     public static final String SPIRITS_RULE = "spirits-rule";
     // DIS-01 discipline rules
     public static final String DISCIPLINE_RULE = "discipline-rule";
+    // ARGD-11: a country's disciplinary body and its printed sanction formulae
+    public static final String DISCIPLINE_BODY = "discipline-body";
     // CAL-01e club running-cost figures
     public static final String FINANCE_RULE = "finance-rule";
     // RET-02b retained-list advice weights
@@ -124,7 +126,7 @@ public class GameData {
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
-            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
+            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE, DISCIPLINE_BODY,
             FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID,
             CURRENCY);
 
@@ -783,6 +785,11 @@ public class GameData {
                 "homeRefusePenalty", "num", "interviewMinutes", "num", "perShilling", "num", "declineBelow", "num");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // ARGD-11 (D87): a country's disciplinary body, the years it sat and the formulae its notices printed
+        spec("discipline_body", "id", "str!", "country", "ref:country!", "name", "str!", "from", "int!", "until", "int!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "formulae", "list:discipline_formula!",
+                "notes", "str");
+        spec("discipline_formula", "kind", "str!", "text", "str!", "source", "str");
         // CAL-01e: one record per club running-cost figure (ExpenseCalculator via FinanceRules)
         // ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's base year and money (absent = 1888 pounds)
         spec("finance_rule", "id", "str!", "value", "num!", "baseYear", "int", "currency", "ref:currency",
@@ -1047,6 +1054,7 @@ public class GameData {
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("help/letter_help.json", new String[] { "letter_help", null }); // GP-16
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
+        PACK_FILES.put("discipline/bodies.json", new String[] { "discipline_body", DISCIPLINE_BODY });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
@@ -3758,6 +3766,7 @@ public class GameData {
         case "committee_rule":
         case "spirits_rule":
         case "discipline_rule":
+        case "discipline_body":
         case "finance_rule":
         case "advice_rule":
             checkSourced(v, where);
