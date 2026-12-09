@@ -22,7 +22,7 @@ class WorldCup1966Tests extends BaseTest {
     @Test
     void sixteenSidesInFourGroupsPlayToAWinner() {
         GameData data = GameData.loadDefault();
-        WorldCup1966.Result r = WorldCup1966.play(data, 1966L);
+        Tournament.Result r = Tournament.play(data, 1966L);
         assertNotNull(r);
         assertEquals(4, r.tables().size());
         Set<String> sides = new HashSet<>(r.sides());
@@ -38,23 +38,23 @@ class WorldCup1966Tests extends BaseTest {
             assertEquals(4, rows.size());
             rows.forEach(row -> assertEquals(3, row.played()));
         }
-        assertEquals(r.winner(), WorldCup1966.play(data, 1966L).winner()); // the same career, the same winner
+        assertEquals(r.winner(), Tournament.play(data, 1966L).winner()); // the same career, the same winner
     }
 
     @Test
     void roundNewsInTheWeeksOfTheTournament() {
-        WorldCup1966.Result r = WorldCup1966.play(GameData.loadDefault(), 7L);
+        Tournament.Result r = Tournament.play(GameData.loadDefault(), 7L);
         List<String> lines = new ArrayList<>();
         LocalDate monday = LocalDate.of(1966, 7, 11);
         while (monday.isBefore(LocalDate.of(1966, 8, 8))) {
-            lines.addAll(WorldCup1966.weekLines(r, monday, monday.plusDays(7), id -> id, key -> key + " {0}"));
+            lines.addAll(Tournament.weekLines(r, monday, monday.plusDays(7), id -> id, key -> key + " {0}"));
             monday = monday.plusDays(7);
         }
         assertTrue(lines.stream().anyMatch(l -> l.startsWith("paper_wc_round_group")));
         assertTrue(lines.stream().anyMatch(l -> l.startsWith("paper_wc_round_quarter_final")));
         assertTrue(lines.stream().anyMatch(l -> l.startsWith("paper_wc_round_semi_final")));
         assertTrue(lines.stream().anyMatch(l -> l.startsWith("paper_wc_champions")));
-        assertTrue(WorldCup1966.weekLines(r, LocalDate.of(1966, 8, 8), LocalDate.of(1966, 8, 15), id -> id, k -> k)
+        assertTrue(Tournament.weekLines(r, LocalDate.of(1966, 8, 8), LocalDate.of(1966, 8, 15), id -> id, k -> k)
                 .isEmpty());
     }
 }

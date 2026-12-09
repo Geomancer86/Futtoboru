@@ -59,7 +59,8 @@ SETUP65 = "club_setup_START65-05.json"
 RP30 = "grounds_1965_RP-30.json"
 # H03-DATA (RP-H03/RP-H03B): later sourced rows in the same shape; a non-null field overrides the RP-30 row's (Clyde at
 # Shawfield, St Mirren at Love Street, the dated Portman Road / Gigg Lane capacities)
-RP30_EXTRA = ("grounds_1965_H03-DATA.json",)
+RP30_EXTRA = ("grounds_1965_H03-DATA.json",
+              "grounds_1965_SCOT65-DATA.json")  # SCOT65-DATA: the 19 Scottish Division Two clubs' `<club>-ground-1965` records
 ROW_MARK = "(START65-05 ground)"
 SRC65 = "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
 # band, min percentile_world, capacity centre, floodlight chance (bands 1-2 always on)

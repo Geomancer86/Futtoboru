@@ -1,0 +1,176 @@
+{
+  "_comment": "SCOT65-DATA: the 19 Scottish Division Two clubs' 1965-66 ground rows; fill_grounds.py --season 1965-66 reads them after grounds_1965_RP-30.json.",
+  "rows": [
+    {
+      "club": "ayr-united",
+      "ground": "ayr-united-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Somerset_Park"
+      ],
+      "note": "SCOT65-DATA: Somerset Park, opened 1888; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "queen-of-the-south",
+      "ground": "queen-of-the-south-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Palmerston_Park"
+      ],
+      "note": "SCOT65-DATA: Palmerston Park, opened 1919; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "airdrieonians",
+      "ground": "airdrieonians-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Airdrieonians_F.C._(1878)"
+      ],
+      "note": "SCOT65-DATA: Broomfield Park, opened 1892; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "east-fife",
+      "ground": "east-fife-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bayview_Park,_Methil"
+      ],
+      "note": "SCOT65-DATA: Bayview Park, opened 1902; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "raith-rovers",
+      "ground": "raith-rovers-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stark%27s_Park"
+      ],
+      "note": "SCOT65-DATA: Stark's Park, opened 1891; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "arbroath",
+      "ground": "arbroath-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gayfield_Park"
+      ],
+      "note": "SCOT65-DATA: Gayfield Park, opened 1880; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "albion-rovers",
+      "ground": "albion-rovers-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cliftonhill"
+      ],
+      "note": "SCOT65-DATA: Cliftonhill, opened 1919; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "alloa-athletic",
+      "ground": "alloa-athletic-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Recreation_Park,_Alloa"
+      ],
+      "note": "SCOT65-DATA: Recreation Park, opened 1895; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "montrose",
+      "ground": "montrose-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Links_Park"
+      ],
+      "note": "SCOT65-DATA: Links Park, opened 1887; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "cowdenbeath",
+      "ground": "cowdenbeath-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Central_Park,_Cowdenbeath"
+      ],
+      "note": "SCOT65-DATA: Central Park, opened 1917; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "berwick-rangers",
+      "ground": "berwick-rangers-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Shielfield_Park"
+      ],
+      "note": "SCOT65-DATA: Shielfield Park, opened 1954; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "dumbarton",
+      "ground": "dumbarton-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boghead_Park"
+      ],
+      "note": "SCOT65-DATA: Boghead Park, opened 1879; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "queens-park",
+      "ground": "queens-park-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hampden_Park"
+      ],
+      "note": "SCOT65-DATA: Hampden Park, opened 1903-10-31; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "third-lanark",
+      "ground": "third-lanark-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cathkin_Park"
+      ],
+      "note": "SCOT65-DATA: Cathkin Park, opened 1884; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "stranraer-fc",
+      "ground": "stranraer-fc-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stair_Park"
+      ],
+      "note": "SCOT65-DATA: Stair Park, opened 1907; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "brechin-city",
+      "ground": "brechin-city-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Glebe_Park,_Brechin"
+      ],
+      "note": "SCOT65-DATA: Glebe Park, opened 1919; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "east-stirlingshire",
+      "ground": "east-stirlingshire-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Firs_Park"
+      ],
+      "note": "SCOT65-DATA: Firs Park, opened 1921; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "stenhousemuir",
+      "ground": "stenhousemuir-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ochilview_Park"
+      ],
+      "note": "SCOT65-DATA: Ochilview Park, opened 1890; capacity generated (no 1960-70 figure printed)."
+    },
+    {
+      "club": "forfar-athletic",
+      "ground": "forfar-athletic-ground-1965",
+      "capacity": null,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Station_Park,_Forfar"
+      ],
+      "note": "SCOT65-DATA: Station Park, opened 1888; capacity generated (no 1960-70 figure printed)."
+    }
+  ]
+}

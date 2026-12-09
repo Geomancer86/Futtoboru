@@ -892,9 +892,11 @@ public class ContractManager {
                     }
                     answer(club, p, c, season, day);
                 }
-                boolean held = heldByRetain(g, club, c, season) || listed; // TRF-05: a listed man is held
+                // ARGD-07: under a statute (Ley 20.160) an engagement not registered by its day leaves him libre
+                boolean libre = !listed && Libre.libre(club, c, season, day);
+                boolean held = (heldByRetain(g, club, c, season) && !libre) || listed; // TRF-05: a listed man is held
                 dressingRoom(g, club, p, c, band, day, byCommittee.contains(c));
-                if (c.getRetain() == PlayerContract.Retain.RETAINED
+                if (c.getRetain() == PlayerContract.Retain.RETAINED && !libre
                         && (c.getAnswer() == PlayerContract.Answer.ACCEPTED || held)) {
                     PlayerContract renewed = renew(c, band, next, start, ContractCalendar.seasonEnd(club, next));
                     // TRF-04: renewed for the seasons offered (the era's term for an AI club's man, D31)
@@ -902,7 +904,14 @@ public class ContractManager {
                     club.getPlayerContracts().set(club.getPlayerContracts().indexOf(c), renewed);
                     stayed++;
                     boolean appeals = listed && Eastham.afterListedRenewal(renewed, c, season, start, random());
-                    if (managed && listed) { // TRF-05: the close-season letter says he is listed, and his appeal
+                    // ARGD-07: a man held by the registered offer may go to a rival paying the statute's compensation
+                    boolean statute = held && !listed && c.getAnswer() == PlayerContract.Answer.DECLINED
+                            && Libre.afterHeldRenewal(club, renewed, start.toLocalDate());
+                    if (managed && statute) {
+                        summary.stayed.add(LanguageModLoader.format("argd07_held_compensation_line", name(p),
+                                com.rndmodgames.futtoboru.engine.recruitment.Signings
+                                        .money(renewed.getTribunalFeePence())));
+                    } else if (managed && listed) { // TRF-05: the close-season letter says he is listed, and his appeal
                         summary.stayed.add(LanguageModLoader.format(appeals ? "trf05_listed_appeal_line"
                                 : "trf05_listed_line", name(p), com.rndmodgames.futtoboru.engine.recruitment.Signings
                                         .money(renewed.getListedFeePence()),

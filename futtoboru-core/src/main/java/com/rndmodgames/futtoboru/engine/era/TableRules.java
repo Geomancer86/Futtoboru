@@ -33,8 +33,18 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class TableRules {
 
-    /** DC-04a: the era flag that, from its dated row (1981 in England), gives the modern defaults (3-1-0, GD). */
-    public static final String MODERN_POINTS = "league.modernPoints";
+    /** The points for a win from which a league takes the modern defaults (3-1-0, goal difference). */
+    private static final int MODERN_WIN = 3;
+
+    /**
+     * FIX-ARG-BODIES-PTS (D80): true when the competition's country gives three points for a win on {@code date}:
+     * the dated, per-country {@code league.pointsWin} rows of core/era/events.json (England 1981-82, Scotland
+     * 1994-95, ...) switch the modern defaults (3-1-0, goal difference) on from their day.
+     */
+    public static boolean modern(LocalDate date, String competition) {
+        return date != null && competition != null
+                && PostwarRules.pointsWin(EraRules.at(date, null, competition)) >= MODERN_WIN;
+    }
 
     /** The line of a table a tie can sit on. */
     public enum Zone {
@@ -148,10 +158,10 @@ public final class TableRules {
 
     /**
      * A league's rules on {@code date}: the table block's for a historical date, the modern defaults from
-     * {@link #MODERN_POINTS}; {@code fallback} when the competition has no block for the date.
+     * {@link #modern}; {@code fallback} when the competition has no block for the date.
      */
     public static CompetitionRules leagueRules(LocalDate date, String competition, CompetitionRules fallback) {
-        if (date != null && EraRules.onFor(date, competition, MODERN_POINTS)) {
+        if (modern(date, competition)) {
             return CompetitionRules.createDefaultRules();
         }
         TableRules t = at(date, competition);
@@ -164,7 +174,7 @@ public final class TableRules {
      */
     public static void refresh(League league, LocalDate date) {
         if (league == null || league.getDataId() == null || date == null
-                || EraRules.onFor(date, league.getDataId(), MODERN_POINTS)) {
+                || modern(date, league.getDataId())) {
             return;
         }
         TableRules t = at(date, league.getDataId());

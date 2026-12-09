@@ -104,6 +104,11 @@
     "category.derby": "press-crimson",
     "category.continental": "blue-sky",
     "pitch.grass": "green-grass",
+    "fit.1": "red-bright",
+    "fit.2": "orange",
+    "fit.3": "gold",
+    "fit.4": "green-light",
+    "fit.5": "green-pure",
     "pitch.line": "white",
     "pitch.home": "blue-bright",
     "pitch.away": "red-bright",
@@ -294,7 +299,13 @@
     "schedule.form.w": 340,
     "tactics.label.w": 130,
     "tactics.notches.w": 380,
-    "tactics.side.w": 260
+    "tactics.side.w": 260,
+    "tactics.board.w": 520,
+    "tactics.board.h": 480,
+    "tactics.board.min.w": 300,
+    "tactics.squad.w": 260,
+    "tactics.squad.min.w": 170,
+    "tactics.side.min.w": 170
   },
   "styles": {
     "button.primary": "blue",

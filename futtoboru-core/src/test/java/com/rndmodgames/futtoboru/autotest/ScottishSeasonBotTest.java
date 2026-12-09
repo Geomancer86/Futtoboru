@@ -86,10 +86,12 @@ class ScottishSeasonBotTest extends BaseTest {
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     // batch 43 re-pin (was 98da6826114a5d9d/1446): D83 succession day steps (AI successors SUCC-10, family/kids SUCC-14R)
     // FIX-PINS44 (bisect): ENG-FOGSTOP (B3, develop b77a0cca9, merged in with batch 43 at ab623d0ed untested) moves it: the referee stops a Nov-Jan match for fog from the 1889 law and it is replayed; intended (pin is identical at ab623d0ed with FogStops.decide off); batch 44 moves nothing before the founding
-    // FIX-ALLIANCE-AM re-pin (was 63c3be2f927b227b/1439): the 1889 Alliance takes no amateur club by stance (Corinthians, the old boys' do not stand),
+    // NAT-08 re-pin (was 63c3be2f927b227b/1439): NAT-07 crashed this run (CallUps fixtures had a null id); with the id fixed
+    // (D31) the Home Championship internationals are played from the national selection and the men are away, so AI play moves
+    // FIX-ALLIANCE-AM re-pin (was 909a2bf1373b8d34/1440): the 1889 Alliance takes no amateur club by stance (Corinthians, the old boys' do not stand),
     // Corinthians, Casuals, Oxford University and the Wellingborough side read the amateur band (no applications,
     // no wages, not put on wages in April 1889): England's run from April 1889 moves
-    static final String ENGLAND_TO_FOUNDING = "06f6d7dd37ce0ac0/1431";
+    static final String ENGLAND_TO_FOUNDING = "fe10bedc81f44dcb/1436";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -115,8 +117,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     // FIX-PINS44 (bisect): ENG-FOGSTOP (B3, develop b77a0cca9, merged in with batch 43 at ab623d0ed untested) moves it: the referee stops a Nov-Jan match for fog from the 1889 law and it is replayed; intended (pin is identical at ab623d0ed with FogStops.decide off): fogbound replays move 1890-91 dates and the 1890 votes read a different run; batch 44 moves nothing here
-    // FIX-ALLIANCE-AM re-pin (was 6b0bf50937f1021b/320): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_FIXTURES_1890 = "71a85ec5504bf7cb/320";
+    // NAT-08 re-pin (was 6b0bf50937f1021b/320): the same cause (see ENGLAND_TO_FOUNDING)
+    // FIX-ALLIANCE-AM re-pin (was a7b2101faa23bdc2/320): the same cause (see ENGLAND_TO_FOUNDING)
+    static final String ENGLAND_FIXTURES_1890 = "b3f4eb2f9640f09e/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -143,8 +146,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     // batch 43 re-pin (was 44f49ca02e7c80cc/2466): D83 succession day steps; FIX-PINS44: ENG-FOGSTOP gives 2e1957ead7c91fbc/2451,
     // then SUCC-15 (AI succession picks by the data's kind weights, heirs from a lazily drawn family) gives this; intended
-    // FIX-ALLIANCE-AM re-pin (was 1509a07d28766906/2446): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String ENGLAND_TO_1891 = "88408e4ae4ee5a10/2452";
+    // FIX-ALLIANCE-AM re-pin (was 1509a07d28766906/2446): the same cause (see ENGLAND_TO_FOUNDING); with NAT-08 merged in (was 88408e4ae4ee5a10/2452) it reads 58a9f916f4a006c5/2451
+    static final String ENGLAND_TO_1891 = "58a9f916f4a006c5/2451";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -179,8 +182,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // the data's weights (heirs among them) instead of the first card, so the Scottish clubs' new managers differ: 34 ties
     // FIX-PINS44 re-pin (was a581ef3d72102930/34, measured on SUCC-15's own base): the whole run moved before the founding
     // (ENG-FOGSTOP, see ENGLAND_TO_FOUNDING; 4e48e61a71b636c0/33 without SUCC-15), then SUCC-15 as above; intended: 33 ties
-    // FIX-ALLIANCE-AM re-pin (was adb2fab90cfeb7d1/33): the same cause (see ENGLAND_TO_FOUNDING)
-    static final String SCOTTISH_CUP_1891 = "7fd53f48b4a7d820/35";
+    // NAT-08 re-pin (was adb2fab90cfeb7d1/33): the same cause (see ENGLAND_TO_FOUNDING): Scots away on Home Championship days
+    // FIX-ALLIANCE-AM re-pin (was 44dfcd8913034836/36): the same cause (see ENGLAND_TO_FOUNDING)
+    static final String SCOTTISH_CUP_1891 = "a6dda4ce3b54cf50/34";
 
     @AfterAll
     static void finish() {

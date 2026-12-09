@@ -71,7 +71,7 @@ public final class RoleCatalogue {
         RoleCatalogue c = core;
         if (c == null) {
             String text = readResource(FILE);
-            c = text == null ? new RoleCatalogue(Map.of()) : parse(text);
+            c = text == null ? new RoleCatalogue(Map.of()) : parse(text, TacticTimeline.loadDefault());
             core = c;
         }
         return c;
@@ -100,6 +100,11 @@ public final class RoleCatalogue {
 
     /** A catalogue from the text of a {@code roles.json}. Throws on a row the compiler cannot run with. */
     public static RoleCatalogue parse(String json) {
+        return parse(json, TacticTimeline.EMPTY);
+    }
+
+    /** TAC66-20: {@link #parse(String)} with the role rows of a {@link TacticTimeline} laid over each role's {@code countryFrom}. */
+    static RoleCatalogue parse(String json, TacticTimeline timeline) {
         JsonValue root = new JsonReader().parse(json);
         if (root == null || !root.isObject() || root.getInt("version", 0) != 1) {
             throw new IllegalArgumentException("tactics/roles.json: version must be 1");
@@ -123,6 +128,7 @@ public final class RoleCatalogue {
             for (JsonValue e = cf == null ? null : cf.child; e != null; e = e.next) {
                 countryFrom.put(e.name, e.asInt());
             }
+            countryFrom = new TreeMap<>(timeline.overlay("role", id, countryFrom));
             if (out.put(id, new Role(id, places, r.getString("labelKey", null), r.getString("doesKey", null),
                     r.getString("whyKey", null), r.getString("duty", null), knobs,
                     r.has("fromSeason") ? r.getInt("fromSeason") : null,

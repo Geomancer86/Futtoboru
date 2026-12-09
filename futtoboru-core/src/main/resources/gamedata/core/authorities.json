@@ -468,6 +468,96 @@
     "notes": "ARG-PLAY-3 (D71 Q4). Founded 21 February 1893 in Buenos Aires by Alexander Watson Hutton (the body that is today's AFA; renamed Argentine Football Association in 1903, later names dated on the era body `aafl`, W65-04). No parent stored: FIFA affiliation came in 1912. Strictly amateur until the professional league of 1931 (amateurUntil: only the year is printed, its first day is stored): no wages, no transfer fees, no retain and transfer (engine/era/Amateurism). Players paid under the table ('amateurismo marron') were the open secret of the era (engine/recruitment/UnderTheTable)."
   },
   {
+    "id": "federacion-argentina-de-football",
+    "name": "Federación Argentina de Football",
+    "shortName": "FAF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1912-06-14T00:00:00",
+    "dissolved": "1915-02-22T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1912_Argentine_Primera_Divisi%C3%B3n",
+      "https://en.wikipedia.org/wiki/Gimnasia_y_Esgrima_de_Buenos_Aires"
+    ],
+    "ran": [
+      "FAF Copa Campeonato (Primera División), 1912-1914"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31), dates from RES-GOVBODY-PTS (es/en Wikipedia, two reads per date; docs/data/staging/incoming/RES-GOVBODY-PTS on origin/research): the split federation of 1912. Founded 14 June 1912 (es AFA table); Gimnasia y Esgrima (BA) and others left the Asociacion Argentina de Football and founded it (staging press-1912-faf-founded-split says July 1912: kept as the conflict), presided by Ricardo Aldao. Ran parallel tournaments with the AAF 1912-1914 (Porteno 1912, Estudiantes (LP) 1913, Porteno 1914) and its own national side. Ended by the merger of 22 February 1915 (es); the en page says only 'until 1914' (kept in this note). Renamed AFAF on 23 December 1914 (es). Not wired to competitions: the data holds no FAF league yet."
+  },
+  {
+    "id": "asociacion-amateurs-de-football",
+    "name": "Asociación Amateurs de Football",
+    "shortName": "AAmF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1919-09-22T00:00:00",
+    "dissolved": "1926-11-28T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1919_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football"
+    ],
+    "ran": [
+      "AAmF Copa Campeonato (Primera División), 1919-1926"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31), dates from RES-GOVBODY-PTS (es/en Wikipedia, two reads per date; docs/data/staging/incoming/RES-GOVBODY-PTS on origin/research): the dissident Amateurs of 1919 (Racing, River Plate, Independiente, San Lorenzo ... and Velez Sarsfield), the schism over 'amateurismo marron'. Founded 22 September 1919 per the AFA table; the staged era row press-1919-afa-aamf-split has 31 August 1919 (the annulment of the AAF's 1919 championship): conflict kept here. Ran parallel championships 1919-1926 (Racing 1919, River Plate 1920, Racing 1921, Independiente 1922, San Lorenzo 1923 and 1924, Racing 1925, Independiente 1926). Merged on 28 November 1926 (es table); the AAmF page dates President Alvear's award of the reunification 19 November 1926: conflict kept. The merged body is asociacion-amateurs-argentina-de-football."
+  },
+  {
+    "id": "asociacion-amateurs-argentina-de-football",
+    "name": "Asociación Amateurs Argentina de Football",
+    "shortName": "AAAF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1926-11-28T00:00:00",
+    "dissolved": "1931-05-18T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Amateurs_de_Football",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Argentina_de_Football_(Amateurs_y_Profesionales)"
+    ],
+    "ran": [
+      "Primera Division 1927-1930 (the one first division after the reunification)"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31), dates from RES-GOVBODY-PTS (es/en Wikipedia, two reads per date; docs/data/staging/incoming/RES-GOVBODY-PTS on origin/research): the 1926 merger body (es 'Amateurs' Argentina, en 'Amateur'), forerunner of the AFA: the AAF and the AAmF rejoined under the Amateurs' statute (all 26 Amateurs' clubs stayed in the top tier, staging press-1926-1119-alvear-award-argentine-reunification) and it ran the first division in 1927-1930. Founded 28 November 1926 (en: the 1927 season). Ended by the split of 18 May 1931 when eighteen clubs left for the Liga Argentina de Football (the date conflicts with 10 May and 19 May elsewhere); the clubs that stayed kept an amateur tournament under the AAF line (aafl nameHistory 1931: Amateur y Profesionales). No amateurUntil of its own: the amateur rule stays on argentine-association-football-league (Amateurism reads the country's amateur body from it)."
+  },
+  {
+    "id": "liga-argentina-de-football",
+    "name": "Liga Argentina de Football",
+    "shortName": "LAF",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1931-05-19T00:00:00",
+    "dissolved": "1934-11-03T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1931_(Argentina)",
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Argentina_de_Football_(Amateurs_y_Profesionales)"
+    ],
+    "ran": [
+      "Primera Division, the first professional championship, 1931-1934",
+      "a second division in 1934"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31): the professional dissident league: eighteen clubs (Argentinos Juniors, Atlanta, Boca Juniors, Chacarita Juniors, Estudiantes (LP), Ferro Carril Oeste, Gimnasia y Esgrima (LP), Huracán, Independiente, Lanús, Platense, Quilmes, Racing, River Plate, San Lorenzo, Talleres (RdE), Tigre, Vélez Sarsfield) left the official association and founded it on 19 May 1931 (the AAF page gives 10 and 18 May for the meeting and the succession table: dates conflict, 19 May kept). First professional matchday 31 May 1931, Boca Juniors the first champions (to 6 January 1932). Outside FIFA until the merger of 3 November 1934 (era event afa-1934-merger). The era event afa-1931-professional-league is the news of the day. Research RES-GOVBODY-PTS: founded 19 May 1931 (LAF page, read twice); the es AFA page gives 10 and 18 May (conflict kept); 18 teams, first round 31 May 1931; merged into the AFA on 3 November 1934."
+  },
+  {
+    "id": "asociacion-del-football-argentino",
+    "name": "Asociación del Football Argentino",
+    "shortName": "AFA",
+    "country": "argentina",
+    "level": 2,
+    "founded": "1934-11-03T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://es.wikipedia.org/wiki/Campeonato_de_Primera_Divisi%C3%B3n_1934_(Argentina)"
+    ],
+    "ran": [
+      "Primera División from 1935 (professional, one body)"
+    ],
+    "notes": "FIX-ARG-BODIES-PTS (D31): on 3 November 1934 the Liga Argentina de Football merged with the Asociación Argentina de Football (Amateurs y Profesionales) into the Asociación del Football Argentino, from then the only governing body of Argentine football (Ernesto F. Malbec acting president during the unification; first tournament under the name 1935). The 1965 data still carries this body as argentine-association-football-league (era body aafl nameHistory has the same day); competitions keep that id, so this row is the dated name for lookups by day (engine/era/GoverningBodies)."
+  },
+  {
     "id": "conmebol",
     "name": "South American Football Confederation",
     "shortName": "CONMEBOL",

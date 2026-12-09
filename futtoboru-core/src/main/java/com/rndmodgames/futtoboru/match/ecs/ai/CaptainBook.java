@@ -69,8 +69,15 @@ public record CaptainBook(int captainSlot, List<Rule> rules, Plan chasing, Plan 
      *
      * @param minute from this minute (on 90), for the "after N'" situations
      * @param order  the order of an {@link Then#ORDER} rule
+     * @param step   TAC66-17: the catalogue step code of an {@link Then#ORDER} rule on the modern sheet ({@code -1}:
+     *               none); ordered as a {@link MatchCommand.Kind#STEP} when the side can be ordered it, else the
+     *               {@code order} is the old way
      */
-    public record Rule(When when, int minute, Then then, TeamInstruction order) {
+    public record Rule(When when, int minute, Then then, TeamInstruction order, int step) {
+        public Rule(When when, int minute, Then then, TeamInstruction order) {
+            this(when, minute, then, order, -1);
+        }
+
         public Rule {
             if (when == null || then == null) {
                 throw new IllegalArgumentException("a rule needs a situation and an action");

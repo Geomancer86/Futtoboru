@@ -12,8 +12,9 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.internationals.CallUps;
-import com.rndmodgames.futtoboru.engine.internationals.WorldCup1966;
-import com.rndmodgames.futtoboru.engine.internationals.WorldCupCallUps;
+import com.rndmodgames.futtoboru.engine.internationals.RoundRobinTable;
+import com.rndmodgames.futtoboru.engine.internationals.Tournament;
+import com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps;
 import com.rndmodgames.futtoboru.engine.internationals.WorldCupView;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -37,11 +38,17 @@ public class WorldCupScreenTable extends VisTable {
     public static final String CHAMPIONS_NAME = "wc-champions";
     public static final String MEN_NAME = "wc-men";
     public static final String LINE_NAME = "wc-line-";
+    /** NAT-10: a round-robin tournament's block, its champions line and its table's shared marks */
+    public static final String RR_NAME = "rr-";
+    public static final String RR_CHAMPIONS_NAME = "rr-champions-";
+    public static final String RR_SHARED_NAME = "rr-shared-";
 
     private final Game game;
     private final VisTable content = new VisTable(false);
     /** a test's own tournament in place of the loaded data's */
-    private WorldCup1966.Result override;
+    private Tournament.Result override;
+    /** a test's own round-robin tournaments in place of the loaded data's */
+    private List<Tournament.Result> overrideRoundRobins;
 
     public WorldCupScreenTable(Game parent) {
         super(true);
@@ -53,8 +60,13 @@ public class WorldCupScreenTable extends VisTable {
     }
 
     /** headless tests: show this tournament instead of the loaded data's */
-    public void setTournament(WorldCup1966.Result result) {
+    public void setTournament(Tournament.Result result) {
         this.override = result;
+    }
+
+    /** headless tests: show these round-robin tournaments instead of the loaded data's */
+    public void setRoundRobins(List<Tournament.Result> results) {
+        this.overrideRoundRobins = results;
     }
 
     /** rebuilds the page from the game's day */
@@ -64,14 +76,22 @@ public class WorldCupScreenTable extends VisTable {
         content.top().left();
         content.defaults().left();
         float pad = UiTheme.space("sm");
-        content.add(CompetitionUi.title(LanguageModLoader.getValue("wc_title"))).padLeft(pad).padTop(pad).row();
-        WorldCup1966.Result cup = override != null ? override
-                : save == null ? null : WorldCup1966.of(save.getSeed() == null ? 0L : save.getSeed());
+        LocalDate day = save == null || save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
+        Tournament.Result cup = override != null ? override
+                : save == null ? null : Tournament.featured(save, day);
+        // H-14d: the period name of the tournament (dated data), the bundle's words when the data has none
+        content.add(CompetitionUi.title(cup == null ? LanguageModLoader.getValue("wc_title") : cup.name(day))).padLeft(pad)
+                .padTop(pad).row();
         if (save == null || cup == null || save.getGameDate() == null) {
             content.add(prose(LanguageModLoader.getValue("wc_none"), "text.secondary")).padLeft(pad).row();
             return;
         }
         LocalDate today = save.getGameDate().toLocalDate();
+        if (cup.roundRobin()) {
+            roundRobins(save, today, pad);
+            content.add().height(UiTheme.space("lg")).row();
+            return; // only round-robins in the data: their tables are the page
+        }
         WorldCupView view = WorldCupView.of(cup, today);
         content.add(prose(view.started() ? LanguageModLoader.format("wc_intro_on", view.opens().toString())
                 : LanguageModLoader.format("wc_intro_before", view.opens().toString()), "text.secondary")).padLeft(pad)
@@ -82,6 +102,7 @@ public class WorldCupScreenTable extends VisTable {
             champions.setName(CHAMPIONS_NAME);
             content.add(champions).padLeft(pad).padTop(UiTheme.space("xs")).row();
         }
+        roundRobins(save, today, pad);
         yourMen(save, view, pad);
         for (WorldCupView.Group g : view.groups()) {
             VisTable card = new VisTable(true);
@@ -110,6 +131,74 @@ public class WorldCupScreenTable extends VisTable {
         content.add().height(UiTheme.space("lg")).row();
     }
 
+    /** NAT-10: the table, results and champions (or the shared title) of each round-robin tournament near the day */
+    private void roundRobins(SaveGame save, LocalDate today, float pad) {
+        List<Tournament.Result> all = overrideRoundRobins != null ? overrideRoundRobins : Tournament.all(save);
+        for (Tournament.Result r : all) {
+            if (!r.roundRobin() || (overrideRoundRobins == null && !WorldCupView.offered(r, today))) {
+                continue;
+            }
+            RoundRobinTable table = RoundRobinTable.of(r, today);
+            VisTable block = new VisTable(true);
+            block.setName(RR_NAME + r.competition());
+            block.top().left();
+            block.add(CompetitionUi.heading(r.name(today))).growX().left().row();
+            block.add(rrTable(r, table)).left().padTop(UiTheme.space("xxs")).row();
+            if (table.complete()) {
+                List<String> names = new ArrayList<>();
+                table.champions().forEach(c -> names.add(CallUps.countryName(c)));
+                VisLabel champions = prose(table.sharedTitle()
+                        ? LanguageModLoader.format("nat10_shared", String.join(", ", names))
+                        : LanguageModLoader.format("nat10_champions", String.join(", ", names)), "state.winner");
+                champions.setName(RR_CHAMPIONS_NAME + r.competition());
+                block.add(champions).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                        .padLeft(UiTheme.space("md")).row();
+            } else {
+                block.add(prose(LanguageModLoader.getValue("nat10_unfinished"), "text.secondary")).left()
+                        .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md"))
+                        .row();
+            }
+            boolean goals = table.goalsDecide();
+            block.add(prose(LanguageModLoader.format("nat10_rule_points", table.pointsForWin()) + " "
+                    + LanguageModLoader.getValue(goals ? "nat10_rule_goals" : "nat10_rule_shared"), "text.secondary"))
+                    .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                    .padLeft(UiTheme.space("md")).row();
+            for (WorldCupView.Group g : WorldCupView.of(r, today).groups()) {
+                for (WorldCupView.Line l : g.lines()) {
+                    block.add(line(l)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
+                            .padLeft(UiTheme.space("md")).row();
+                }
+            }
+            content.add(block).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        }
+    }
+
+    private static VisTable rrTable(Tournament.Result r, RoundRobinTable table) {
+        VisTable t = new VisTable();
+        t.add(CompetitionUi.header("", Align.left)).width(UiTheme.size("col.label")).left();
+        for (String h : new String[] { "wc_col_p", "wc_col_w", "wc_col_d", "wc_col_l", "wc_col_f", "wc_col_a", "wc_col_pts" }) {
+            t.add(CompetitionUi.header(LanguageModLoader.getValue(h), Align.right)).width(UiTheme.size("col.short")).right();
+        }
+        t.row();
+        for (RoundRobinTable.Line l : table.lines()) {
+            Tournament.Row row = l.row();
+            VisTable name = new VisTable();
+            name.add(new WrapLabel(CallUps.countryName(row.country()))).left();
+            if (l.shared()) {
+                VisLabel mark = prose(LanguageModLoader.getValue("nat10_shared_tag"), "state.winner");
+                mark.setName(RR_SHARED_NAME + r.competition() + "-" + row.country());
+                name.add(mark).left().padLeft(UiTheme.space("xs"));
+            }
+            t.add(name).width(UiTheme.size("col.label")).left();
+            for (int v : new int[] { row.played(), row.won(), row.drawn(), row.lost(), row.goalsFor(), row.goalsAgainst(),
+                    row.points() }) {
+                t.add(new WrapLabel(String.valueOf(v), Align.right)).width(UiTheme.size("col.short")).right();
+            }
+            t.row();
+        }
+        return t;
+    }
+
     /** "Your men": the called-up men of the player's club, their side, played or not */
     private void yourMen(SaveGame save, WorldCupView view, float pad) {
         Club club = save.getCurrentClub();
@@ -118,7 +207,7 @@ public class WorldCupScreenTable extends VisTable {
             for (Player p : club.getPlayers()) {
                 if (p != null && p.getWorldCupSide() != null) {
                     lines.add(LanguageModLoader.format(p.isWorldCupPlayed() ? "wc_man_played" : "wc_man_squad",
-                            WorldCupCallUps.full(p), CallUps.countryName(p.getWorldCupSide())));
+                            TournamentCallUps.full(p), CallUps.countryName(p.getWorldCupSide())));
                 }
             }
         }
@@ -144,7 +233,7 @@ public class WorldCupScreenTable extends VisTable {
             t.add(CompetitionUi.header(LanguageModLoader.getValue(h), Align.right)).width(UiTheme.size("col.short")).right();
         }
         t.row();
-        for (WorldCup1966.Row r : g.table()) {
+        for (Tournament.Row r : g.table()) {
             t.add(new WrapLabel(CallUps.countryName(r.country()))).width(UiTheme.size("col.label")).left();
             for (int v : new int[] { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst(), r.points() }) {
                 t.add(new WrapLabel(String.valueOf(v), Align.right)).width(UiTheme.size("col.short")).right();

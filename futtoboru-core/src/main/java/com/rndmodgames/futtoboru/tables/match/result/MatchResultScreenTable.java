@@ -215,7 +215,9 @@ public class MatchResultScreenTable extends VisTable {
         java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls = hurtMan != null && hurtCall != null
                 ? java.util.Map.of(hurtMan.getPersonId(), hurtCall) : java.util.Map.of();
         // SUB-07: the tactical substitution goes with the word (none chosen: the trainer's plan)
-        engine.giveIntervalOrders(word, calls, tacticalBlocked() ? null : tacticalOrder); // records the match; the menu may rebuild this screen
+        // TAC66-13b: the instruction steps ordered for the second half go with it (STEP orders of the instant result)
+        engine.giveIntervalOrders(word, calls, tacticalBlocked() ? null : tacticalOrder,
+                stepsPanel != null ? stepsPanel.codes() : java.util.List.of()); // records the match; the menu may rebuild this screen
         if (tickerFlow.pending()) {
             updateDynamicComponents();
         }
@@ -638,6 +640,31 @@ public class MatchResultScreenTable extends VisTable {
         }
     }
 
+    /** TAC66-13b: the step section of the interval panel (null: the era's book has none to order) */
+    private IntervalStepsPanel stepsPanel;
+
+    /** TAC66-13b: the modern book's instruction steps for the second half, where the era offers them */
+    private void fillStepsRow(Match match, TeamSheet sheet, float wrap) {
+        stepsPanel = null;
+        if (sheet == null || sheet.getTactic() == null) {
+            return;
+        }
+        Club mine = game.getSession().getGame().getClubById(
+                game.getGameEngine().intervalHome() ? match.getHomeClubId() : match.getAwayClubId());
+        String country = mine == null || mine.getCountry() == null ? null : mine.getCountry().getDataId();
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(match.getMatchDateTime());
+        stepsPanel = IntervalStepsPanel.of(sheet.getTactic(), season, country,
+                com.rndmodgames.futtoboru.engine.tactics.TacticEra.anachronism(game.getSession().getGame()), wrap);
+        if (stepsPanel != null) {
+            intervalPanel.add(stepsPanel).left().padTop(UiTheme.space("xs")).row();
+        }
+    }
+
+    /** TAC66-13b: the step section of the interval panel, null when none (tests) */
+    public IntervalStepsPanel stepsPanel() {
+        return stepsPanel;
+    }
+
     /** MATCH-02: a ticker for the match, holding at the change of ends when it waits there for the word */
     private MinuteTicker intervalTicker(Match match, List<MinuteTicker.Goal> goals) {
         MinuteTicker ticker = new MinuteTicker(goals);
@@ -691,6 +718,7 @@ public class MatchResultScreenTable extends VisTable {
         intervalPanel.add(orderLine).width(wrap).left().padTop(UiTheme.space("xs")).row();
         fillHurtRow(match, wrap);
         fillTacticalRow(match, wrap, mine - theirs);
+        fillStepsRow(match, sheet, wrap);
         VisTable words = new VisTable(true);
         IntervalWord suggested = standing != null ? standing : IntervalWord.SILENT;
         for (IntervalWord word : IntervalWord.values()) {

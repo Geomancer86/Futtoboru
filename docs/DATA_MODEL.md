@@ -23,6 +23,9 @@ futtoboru-core/src/main/resources/gamedata/
                              years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
                              C2-18a: `openFrom` (season start year) = the first season the cup engine opens an edition
                              (League Cup, Charity Shield); `pyramidStage: true` = never (the test matches);
+                             ARG67-19: `abandoned` rows (`season` start year, `after` = `final-first-leg`, dated `note`,
+                             `sources`): that edition ends after the final's first leg with no champion
+                             (`CompetitionEdition.abandonedNote`; the cup page says "not completed") (Copa Argentina 1970);
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
@@ -514,6 +517,23 @@ with no overlap per country, `mode` committee/committee-manager/manager/technica
 `tier` 1-4, `strength` 0-1, `colours`, `homeGrounds`, `standingSquad` person ids for T4). Validator: `check_international_competitions`,
 `check_national_selection`, `check_national_sides`; tests `NationalDataTests`, `tools/data/test_internationals.py`.
 
+NAT-02 (NATIONAL_SIDES 2, schema only, no shipped rows yet, no behaviour): `international_competition` gains `body` (authorities.json id)
+and dated `format` / `entry` blocks (`from`/`until`, oldest first, no overlap; `entry.slots` = `{body, count, teams?}`); new pack
+files `internationals/editions.json` (`tournament_edition`: a sourced draw in `finals`, or `qualifying` slots + `seeded`/`seed`),
+`windows.json` (`national_window`: `body`, dated, `kind` friendly/tour/qualifier/finals, `months` or `dates`, `assembleDays`,
+`releaseDays`, `maxMatches`) and `posts.json` (`national_posts`: `body`, dated, `posts[]` role/count/appointedBy/contractMonths,
+`budget{currency, perYear, covers}`, `dualRole`, `friendlyRule`). `national_selection` gains optional `leagueStopKinds`, `perClub`,
+`squads[]`, `quota`, `eligibility`, `playerMayRefuse`, `matchFee` + `matchFeeCurrency`, `amateurOnly`. `NationalData` reads all of
+them; validators `check_tournament_editions`, `check_national_windows`, `check_national_posts`, `check_national_refs`; tests
+`NationalSchemaTests`, `tools/data/test_national_schema.py`.
+
+H-14d (D80): a tournament is data. Any `internationals/tournament_*.json` (listed in `pack.json`) holds `tournament_fixture`
+records (`competition` = the id in `competitions.json`; group matches name `home`/`away`, knockouts `homeSlot`/`awaySlot`
+such as `1:A`, `W:sf1`); `Tournament` plays every competition that has fixtures and `TournamentCallUps` calls men up.
+The competition record carries optional `nameHistory` (`{from, until?, name, sources}`: the period name shows by date, `name`
+is the fallback), `noticeDays`, `squad`, `players`, `quota` (goal, back, half, forward), `gain` (winners, finalists,
+semi-finalists, quarter-finalists, others) and `finalReplay`; a missing field takes the placeholder default.
+
 ## Training (G-09)
 `training/` (pack level; ids 1036-1061), from RECRUITMENT_1888-1900.md 6.3/6.6; numbers `estimate`/`placeholder`:
 `activities.json` (`training-activity`: `group` physical/technical/rest, trained `attributes` of that group,
@@ -657,6 +677,10 @@ TRF-08: `signingOnMax` (pounds; absent = offers carry no signing-on term, 0 = no
 man's share of a transfer fee, paid by the buyer), read by `TransferTerms`.
 TRF-15: `defectorBarMonths` (only with `exitAllowed` `NONE`/`AGE`; absent = 18, placeholder): how long a man who
 leaves the body without its leave may not play, read by `StateFootball`.
+ARGD-07: `closedDuring` (competition ids: no signing, approach or loan while one of their editions is in play, its
+own first to last day; `TransferWindow`), `libreBy` (MM-DD: an engagement not registered by then leaves the man free)
+and `libreCompensation` (times the offered annual pay a rival pays for a man held by his registered offer;
+`engine/contracts/Libre`), `loanMaxMonths`/`loansPerSeason` (`Loans`), `playerSharePaidBy` (`BUYER`/`SELLER`).
 
 H-10a (Q-9): dated moves are `transfer_anchor` rows (TRF-16), in `core/transfers/anchors.json` or a season pack's own
 `transfers/anchors.json` (`person`, `from`, `to`, `date`, optional `fee`+`currency`+`feeText` in the seller's money, `sources`);

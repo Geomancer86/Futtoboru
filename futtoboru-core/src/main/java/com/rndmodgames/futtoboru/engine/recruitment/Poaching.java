@@ -114,6 +114,9 @@ public final class Poaching {
             if (TransferDeadline.passed(game, rival, day)) {
                 continue; // TRF-06: past its league's transfer deadline the club stops buying for the run-in
             }
+            if (TransferWindow.closed(game, rival, day)) {
+                continue; // ARGD-07: its signing window is closed (the Nacional)
+            }
             RandomSource rng = root.fork("recruit:poach:ai:" + CandidateSources.clubKey(rival) + ":" + day);
             boolean dorado = OutlawLeagues.outsideFifa(rival, day); // TRF-14: El Dorado looks more, all year
             if (rng.nextDouble() >= AI_APPROACH_A_WEEK * OutlawLeagues.approachScale(rival, day)) {
@@ -344,6 +347,9 @@ public final class Poaching {
         for (Club club : ContractManager.uniqueClubs(game)) {
             if (club.getId() == null || club.getId().equals(mine.getId())) {
                 continue;
+            }
+            if (TransferWindow.closed(game, club, mine, day)) {
+                continue; // ARGD-07: no approach while either club's window is closed
             }
             RandomSource rng = root.fork("recruit:poach:" + CandidateSources.clubKey(club) + ":" + day);
             if (rng.nextDouble() >= POACH_A_WEEK) {
@@ -625,6 +631,9 @@ public final class Poaching {
             int current = Signings.pence(c.getWeeklyWage());
             // TRF-10: a rule that changed since the approach (a body closing its doors) stops the move abroad
             String feeWhy = TransferGates.refusal(p, own, rival, today);
+            if (feeWhy == null && TransferWindow.closed(game, rival, own, today)) {
+                feeWhy = LanguageModLoader.getValue(Signings.WHY_WINDOW); // ARGD-07: no move while the window is closed
+            }
             if (feeWhy == null && a.getFeePence() != null && !a.isReleased()) {
                 // RULE-FEE: retain and transfer: he goes only with his club's consent to a fee
                 if (a.getAskedFeePence() != null && rivalMeets(a, rival, own, today)) {
@@ -697,7 +706,7 @@ public final class Poaching {
                 if (terms != null) {
                     body += " " + terms;
                 }
-                String share = TransferTerms.shareLine(rival, today, a.getFeePence()); // TRF-08
+                String share = TransferTerms.shareLine(rival, own, today, a.getFeePence()); // TRF-08, ARGD-07
                 if (share != null) {
                     body += " " + share;
                 }
@@ -950,7 +959,7 @@ public final class Poaching {
                 Shortlists.receive(from, a.getFeePence(), now);
             }
             // TRF-08: the man's share of the fee, paid by the buyer (none before the market names one)
-            TransferTerms.book(to, p, c, a.getFeePence(), now);
+            TransferTerms.book(to, from, p, c, a.getFeePence(), now); // ARGD-07: or the seller, by its law
         }
         int fee = Registrations.retainingFeePence(now.toLocalDate());
         if (fee > 0) {

@@ -976,6 +976,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return CaptainBook.NONE;
         }
         List<CaptainBook.Rule> rules = new ArrayList<>();
+        boolean modern = com.rndmodgames.futtoboru.engine.tactics.TacticSteps.modernOrders(
+                com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
+                        fixture != null ? fixture.kickOff() : null),
+                club == null || club.getCountry() == null ? null : club.getCountry().getDataId());
         for (com.rndmodgames.futtoboru.data.BookTrigger t : book.getTriggers()) {
             if (t == null || !t.isValid()) {
                 continue;
@@ -986,8 +990,11 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 case HOLDING -> rules.add(new CaptainBook.Rule(when, t.getMinute(), CaptainBook.Then.HOLDING, null));
                 case STEP -> {
                     TeamInstruction order = TacticInstructions.instruction(t.getSetting(), t.getStep());
-                    if (order != TeamInstruction.NONE) {
-                        rules.add(new CaptainBook.Rule(when, t.getMinute(), CaptainBook.Then.ORDER, order));
+                    // TAC66-17: on the modern sheet a step is also ordered by its catalogue code (a STEP order)
+                    int code = modern ? com.rndmodgames.futtoboru.engine.tactics.TacticSteps.code(
+                            t.getSetting() + ":" + t.getStep()) : -1;
+                    if (order != TeamInstruction.NONE || code >= 0) {
+                        rules.add(new CaptainBook.Rule(when, t.getMinute(), CaptainBook.Then.ORDER, order, code));
                     }
                 }
                 default -> { }
