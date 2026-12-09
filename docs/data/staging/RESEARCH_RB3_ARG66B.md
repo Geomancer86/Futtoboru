@@ -93,3 +93,7 @@ Every table was re-summed from its result rows (P W D L GF GA Pts, 2 points a wi
 2. es Wikipedia `Campeonato de Primera B 19xx` pages as a second source: resolve the 1966 Tigre-Central Cordoba score, the 1968 Promocional All Boys award and
    the 1968 Reclasificatorio discrepancy.
 3. Primera C 1967-72 (RSSSF arg3-nn pages if present) and the Primera A Reclassification overlaps with RB3-ARG67R/69R for a promotion/relegation ledger.
+
+## Fold (RB3-ARG66B, 2026-12-09)
+- `incoming/RB3-ARG66B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

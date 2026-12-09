@@ -85,3 +85,7 @@ Every Metropolitano/Nacional/Petit/Reclasificatorio/Interior table (20 tables) w
 2. Resolve the `-ar-unresolved` Regional clubs (Huracan BB/CR, Juventud Antoniana, Guarani A. Franco, Don Orione, Bartolome Mitre, Independiente
    Trelew, All Boys LP) against es Wikipedia / the Federacion regional pages, and stage them with grounds and places.
 3. Reclasificatorio sources for the Primera B 1969-72 tables (the 2nd-level pages sitting next to these) as the feeder to the 1965 pack.
+
+## Fold (RB3-ARG69R, 2026-12-09)
+- `incoming/RB3-ARG69R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

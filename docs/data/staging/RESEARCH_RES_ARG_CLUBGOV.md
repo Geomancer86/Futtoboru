@@ -11,3 +11,11 @@ Rows in proposed/arg_club_governance_RES-ARG-CLUBGOV.json. Dead (404, not retrie
 - SAD debate in Argentina: not found.
 ## 2009-2026
 - Fútbol para Todos from Aug 2009, 600m pesos guaranteed to clubs; ended 2017-18 (2 reads). Socios (undated page figures): River 351,487; Boca 282,644; Racing 103,422 (es+en agree); Independiente 160,000.
+
+## Fold (RES-ARG-CLUBGOV, 2026-12-09)
+- `incoming/RES-ARG-CLUBGOV/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_club_governance_RES-ARG-CLUBGOV.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+
+
+PM (fold): removed the Boca 2023-2027 four-year-term row (term inferred from a heading: never infer). The 1995 Boca office-holder row is staging_only (D89: modern office-holders are generated in game).

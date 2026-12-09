@@ -12,3 +12,8 @@ TSC (Clarín + TyC) from 1991; no tender; TyC Max pay-per-event; 1996 renewal to
 Fútbol para Todos from 21 Aug 2009, Canal 7, state-funded, >4000m pesos to 2012, last broadcast 27 Jun 2017 (contract was to 2019).
 ## 2017-
 Superliga with Fox and Turner; no amounts printed.
+
+## Fold (RES-ARG-TV, 2026-12-09)
+- `incoming/RES-ARG-TV/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_broadcast_rights_RES-ARG-TV.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

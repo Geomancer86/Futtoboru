@@ -74,3 +74,7 @@ All reused: develop CSV ids and the `season-1965` pack ids. `club-atletico-acass
 1. Yametti, *El libro de la C* / CIHF (print) or Biblioteca del Futbol Argentino "Memoria y Balance 1965/1966" for the Reducido and awarded match scores.
 2. Primera C/D 1967-1970 in the same shape (es Wikipedia season articles, same tables) to extend the lower-league series.
 3. Scorers (Primera C 1965 top scorers: J.C. Pizarro 29 Colegiales, H. Onzari and J.J. Valiente 23, printed on the 1965 page) as people/squad notes.
+
+## Fold (RB3-ARG65CD, 2026-12-09)
+- `incoming/RB3-ARG65CD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

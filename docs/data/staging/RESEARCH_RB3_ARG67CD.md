@@ -70,3 +70,7 @@ Reused from ARG65CD (the 1965/66 page tables aligned row by row with its CSV ids
 1. Primera C/D 1973-1976 in the same shape (the es Wikipedia series continues), and Primera C/D 1960-64 backwards.
 2. Goleadores tables (C 1967-72) as people/squad notes, with birth data from es Wikipedia player pages.
 3. Resolve the six `-ar-unresolved` clubs (club pages: Argentino de Rosario, Deportivo Armenio, Deportivo Merlo, Ferrocarril Urquiza, Sportivo Italiano, Villa San Carlos) and fold the Talleres RdE duplicate.
+
+## Fold (RB3-ARG67CD, 2026-12-09)
+- `incoming/RB3-ARG67CD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

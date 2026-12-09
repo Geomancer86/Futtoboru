@@ -72,15 +72,9 @@
       "value": "Boca: Macri took office 13 Dec 1995, cycle to 2008; office-holder fact only",
       "quote": "\"El 13 de diciembre de 1995, Mauricio Macri asumió la presidencia de Boca Juniors\"",
       "source": "es.wikipedia.org/wiki/Club_Atlético_Boca_Juniors",
-      "verified": "single read"
-    },
-    {
-      "period": "2023-2027",
-      "field": "committee",
-      "value": "Boca page has a 'Comisión directiva 2023-2027' section (president and first vice president named); a 4-year committee term is implied by the heading only, text of rules not printed",
-      "quote": "heading 'Comisión directiva 2023-2027'; \"Jorge Amor Ameal\" first vice president",
-      "source": "es.wikipedia.org/wiki/Club_Atlético_Boca_Juniors",
-      "verified": "single read; term length inferred from heading: treat as unverified"
+      "verified": "single read",
+      "staging_only": true,
+      "pm_fold_note": "modern (1990s+) office-holder name: staging-only reference (D89)"
     },
     {
       "period": "1998-07-10",

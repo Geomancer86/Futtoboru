@@ -75,3 +75,7 @@ for all 8 tables, 0 mismatches (one rule, see Notes: the awarded match). Match c
 1. Scorers + line-ups + referees of the 1967 and 1968 finals and the Nacional 1968 playoff decider (printed on the same pages).
 2. es Wikipedia season pages for a second source on the 1967/1968 Metropolitano (attendances, venues) and the Nacional 1968 rounds.
 3. Resolve "Huracan (CNQ)" and "Atletico de la Juventud" (Regional runners-up) against Regional pages (argint67/argint68).
+
+## Fold (RB3-ARG67R, 2026-12-09)
+- `incoming/RB3-ARG67R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
