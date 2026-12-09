@@ -6181,7 +6181,7 @@ def validate(root: Path = DEFAULT_ROOT, mods=()) -> Report:
     return rep
 
 
-FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes", "depth", "pyramid"}
+FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail", "textKey", "data", "notes", "depth", "pyramid", "split"}
 DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
