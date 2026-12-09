@@ -99,15 +99,39 @@ public class TacticBoard extends WidgetGroup {
         }
     }
 
-    /** What the board draws: the shape's name, its eleven slots and the squad's fit in each of them. */
-    public record Model(String shape, List<Slot> slots, List<Man> squad) {
+    /**
+     * TB-07: where the engine puts a man in the two phases of the ball (attack: his side has it; defend: the other
+     * side has it), as depth and lateral in the same frame as a {@link Slot}; {@code marks}: he marks his man.
+     */
+    public record PhaseSpot(double attackDepth, double attackLateral, double defendDepth, double defendLateral,
+            boolean marks) {
+    }
+
+    /** TB-07: what the board shows: the shape's own spots, or the spots of a phase of play. */
+    public enum View { SHAPE, ATTACK, DEFEND }
+
+    /**
+     * What the board draws: the shape's name, its eleven slots and the squad's fit in each of them. TB-07:
+     * {@code phases} the per-slot phase spots (empty: the shape has none).
+     */
+    public record Model(String shape, List<Slot> slots, List<Man> squad, List<PhaseSpot> phases) {
         public Model {
             slots = List.copyOf(slots);
             squad = List.copyOf(squad);
+            phases = phases == null || phases.size() != slots.size() ? List.of() : List.copyOf(phases);
+        }
+
+        public Model(String shape, List<Slot> slots, List<Man> squad) {
+            this(shape, slots, squad, List.of());
         }
 
         public Model(String shape, List<Slot> slots) {
-            this(shape, slots, List.of());
+            this(shape, slots, List.of(), List.of());
+        }
+
+        /** @return true when the engine has phase spots for this shape */
+        public boolean hasPhases() {
+            return !phases.isEmpty();
         }
     }
 
@@ -124,6 +148,7 @@ public class TacticBoard extends WidgetGroup {
     private final List<VisLabel> fitWords = new ArrayList<>();
     private final List<VisTable> markRows = new ArrayList<>();
     private Man focus;
+    private View view = View.SHAPE;
 
     public TacticBoard(Model model) {
         this.model = model;
@@ -240,13 +265,52 @@ public class TacticBoard extends WidgetGroup {
         return getPrefHeight();
     }
 
+    /** TB-07: shows the shape's spots or a phase's; a shape without phase spots stays on its own */
+    public void setView(View v) {
+        View next = v == null || !model.hasPhases() ? View.SHAPE : v;
+        if (next != view) {
+            view = next;
+            invalidateHierarchy();
+        }
+    }
+
+    public View view() {
+        return view;
+    }
+
+    /** TB-07: the depth of a slot in the view shown */
+    public double depthOf(Slot s) {
+        if (view == View.SHAPE) {
+            return s.depth();
+        }
+        PhaseSpot p = model.phases().get(s.index());
+        return view == View.ATTACK ? p.attackDepth() : p.defendDepth();
+    }
+
+    /** TB-07: the lateral of a slot in the view shown */
+    public double lateralOf(Slot s) {
+        if (view == View.SHAPE) {
+            return s.lateral();
+        }
+        PhaseSpot p = model.phases().get(s.index());
+        return view == View.ATTACK ? p.attackLateral() : p.defendLateral();
+    }
+
     /** centre of a slot inside the board, in board coordinates (y up) */
     float centreX(Slot s) {
-        return getWidth() * (0.5f - (float) s.lateral() * LATERAL_SPAN);
+        return xAt(lateralOf(s));
     }
 
     float centreY(Slot s) {
-        return getHeight() * (MARGIN_BOTTOM + (float) s.depth() * (FRONT - MARGIN_BOTTOM));
+        return yAt(depthOf(s));
+    }
+
+    private float xAt(double lateral) {
+        return getWidth() * (0.5f - (float) lateral * LATERAL_SPAN);
+    }
+
+    private float yAt(double depth) {
+        return getHeight() * (MARGIN_BOTTOM + (float) depth * (FRONT - MARGIN_BOTTOM));
     }
 
     @Override
@@ -257,7 +321,7 @@ public class TacticBoard extends WidgetGroup {
         float gap = w * 0.20f;
         for (Slot a : model.slots()) {
             for (Slot b : model.slots()) {
-                if (a.index() < b.index() && Math.abs(a.depth() - b.depth()) < 0.12) {
+                if (a.index() < b.index() && Math.abs(depthOf(a) - depthOf(b)) < 0.12) {
                     gap = Math.min(gap, Math.abs(centreX(a) - centreX(b)));
                 }
             }
@@ -328,7 +392,38 @@ public class TacticBoard extends WidgetGroup {
                 }
             }
         }
+        if (view != View.SHAPE) {
+            drawPhase(batch, white, a);
+        }
         batch.setPackedColor(saved);
         super.draw(batch, parentAlpha);
+    }
+
+    /** TB-07: an arrow from each shape spot to the phase spot, and (defending) a faint line up from a marking man */
+    private void drawPhase(Batch batch, Drawable white, float a) {
+        Color c = UiTheme.color("text.heading");
+        float dot = Math.max(2f, getHeight() / 120f);
+        for (Slot s : model.slots()) {
+            float x0 = getX() + xAt(s.lateral());
+            float y0 = getY() + yAt(s.depth());
+            float x1 = getX() + centreX(s);
+            float y1 = getY() + centreY(s);
+            float len = (float) Math.hypot(x1 - x0, y1 - y0);
+            if (len > 3 * dot) {
+                batch.setColor(c.r, c.g, c.b, a * 0.8f);
+                int n = (int) (len / (2 * dot));
+                for (int k = 0; k < n; k++) {
+                    float f = (float) k / n;
+                    white.draw(batch, x0 + (x1 - x0) * f - dot / 2, y0 + (y1 - y0) * f - dot / 2, dot, dot);
+                }
+                white.draw(batch, x1 - dot, y1 - dot, 2 * dot, 2 * dot); // the head
+            }
+            if (view == View.DEFEND && model.phases().get(s.index()).marks()) {
+                Color m = UiTheme.color("state.warning");
+                batch.setColor(m.r, m.g, m.b, a * 0.35f);
+                float top = getY() + yAt(0.95);
+                white.draw(batch, x1 - dot / 4, y1, Math.max(1f, dot / 2), Math.max(0, top - y1));
+            }
+        }
     }
 }

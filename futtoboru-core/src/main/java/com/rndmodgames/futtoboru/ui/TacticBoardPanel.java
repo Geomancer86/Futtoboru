@@ -33,6 +33,7 @@ public class TacticBoardPanel extends VisTable {
     /** Actor names for the headless tests. */
     public static final String NAME = "tactic-panel", SQUAD = "tactic-squad-", STARS = "tactic-squad-stars-", SQUAD_LIST = "tactic-squad-list",
             STATUS = "tactic-board-status", UNDO = "tactic-undo", INSPECTOR_AREA = "tactic-inspector-area",
+            PHASES = "tactic-phases", PHASE = "tactic-phase-", PHASE_NONE = "tactic-phase-none",
             STRIP_AREA = "tactic-strip-area", BEST = "tactic-best-", ORDER = "tactic-order-",
             INSPECT_PLACE = "tactic-inspect-place", INSPECT_ROLE = "tactic-inspect-role",
             INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee";
@@ -129,6 +130,7 @@ public class TacticBoardPanel extends VisTable {
     private Inspect inspected;
     private final List<VisTable> bestRows = new ArrayList<>();
     private int bestCursor;
+    private TacticBoard.View view = TacticBoard.View.SHAPE;
 
     /**
      * @param onChange run after every move that changed the sheet (the screen refreshes its gauges); may be null
@@ -215,6 +217,9 @@ public class TacticBoardPanel extends VisTable {
                 .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("xs"));
         row();
 
+        add(phaseRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-07
+        board.setView(view);
+
         VisTable foot = new VisTable(true);
         status = new WrapLabel(statusText);
         status.setName(STATUS);
@@ -243,6 +248,51 @@ public class TacticBoardPanel extends VisTable {
         }
         clampCursor();
         showMarks();
+    }
+
+    /** TB-07: Shape / With the ball / Without the ball; a shape without anchors says so instead */
+    private VisTable phaseRow() {
+        VisTable r = new VisTable(true);
+        r.setName(PHASES);
+        if (!content.model().hasPhases()) {
+            r.add(wrap(LanguageModLoader.getValue("tb_phase_none"), "text.muted", PHASE_NONE)).left().growX()
+                    .minWidth(WrapLabel.narrowest());
+            view = TacticBoard.View.SHAPE;
+            return r;
+        }
+        com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<VisTextButton> group =
+                new com.badlogic.gdx.scenes.scene2d.ui.ButtonGroup<>();
+        for (TacticBoard.View v : TacticBoard.View.values()) {
+            String word = LanguageModLoader.getValue(switch (v) {
+                case SHAPE -> "tb_phase_shape";
+                case ATTACK -> "tb_phase_attack";
+                case DEFEND -> "tb_phase_defend";
+            });
+            VisTextButton b = new VisTextButton(word, UiTheme.style("button.toggle"));
+            b.setName(PHASE + v.name().toLowerCase());
+            group.add(b);
+            b.setChecked(v == view);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (b.isChecked()) {
+                        showView(v);
+                    }
+                }
+            });
+            r.add(b);
+        }
+        return r;
+    }
+
+    /** TB-07: the board shows the shape or a phase; the moves work in the shape view only. Public for the tests. */
+    public void showView(TacticBoard.View v) {
+        view = v;
+        board.setView(v);
+        if (v != TacticBoard.View.SHAPE) {
+            held = null;
+            board.mark(-1, -1);
+        }
     }
 
     private void wireDrag() {
@@ -351,6 +401,11 @@ public class TacticBoardPanel extends VisTable {
      * keyboard. Public for the headless tests.
      */
     public void drop(Pick from, int slot) {
+        if (view != TacticBoard.View.SHAPE) { // TB-07: the phases are read only
+            held = null;
+            setStatus(LanguageModLoader.getValue("tb_phase_readonly"));
+            return;
+        }
         String why;
         if (slot >= 0) {
             why = from.slot() >= 0 ? controller.swap(from.slot(), slot) : controller.place(from.man(), slot);
