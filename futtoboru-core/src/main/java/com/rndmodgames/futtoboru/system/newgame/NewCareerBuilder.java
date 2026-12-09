@@ -15,6 +15,10 @@ import java.util.Map;
 import java.util.Set;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.cup.Qualification;
+import com.rndmodgames.futtoboru.engine.cup.RouteGoal;
+import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
@@ -512,6 +516,73 @@ public final class NewCareerBuilder {
             }
         }
         return best == null ? null : club.getCountry().getDataId() + ":" + best;
+    }
+
+    /**
+     * ARG67-08b (D85, D80): the road of a club outside a split year's top league, as a line for the start step: "plays
+     * its {league}; the {target} is reached by ...", read from the qualification graph ({@link RouteGoal#pick}; a fixed
+     * place by right is named too). Null for a club in the split league itself, a club with no road, or a season with no
+     * rows. No competition id or year is named here: the rows and the split blocks decide.
+     */
+    public String routeLine(NewCareerChoices choices) {
+        Club club = choices != null ? choices.club() : null;
+        if (club == null || club.getDataId() == null || club.getId() == null || club.getCountry() == null
+                || choices.season() == null) {
+            return null;
+        }
+        int year = startDay(choices.season()).getYear();
+        List<Qualification.Rule> rules = Qualification.rulesAt(year);
+        if (rules.isEmpty()) {
+            return null;
+        }
+        Competition own = null;
+        for (Competition c : competitionsOf(Collections.singletonList(club.getCountry()))) {
+            if (Competition.COMPETITION_LEAGUE.equals(c.getCompetitionType()) && participants(c).contains(club.getId())) {
+                if (ForeignLeagues.split(c.getDataId(), year) != null) {
+                    return null; // the split league's own club plays the Metropolitano then the Nacional
+                }
+                own = own == null ? c : own;
+            }
+        }
+        // an interior club's regional league is names-only in the data (no member list): the rows name its road
+        java.util.Set<String> entered = RouteGoal.enteredBy(rules, club.getDataId());
+        RouteGoal.Goal g = RouteGoal.pick(rules, club.getDataId(), own != null ? own.getDataId() : null, entered, null);
+        String way = null;
+        String target = null;
+        if (g != null) {
+            target = g.target();
+            String via = nameOf(g.via());
+            switch (g.source()) {
+            case Qualification.STAGE:
+                way = LanguageModLoader.format(Qualification.GROUP_WINNERS.equals(g.stage()) ? "newcareer_route_group"
+                        : "newcareer_route_stage", via, g.stage());
+                break;
+            case Qualification.PLAYOFF:
+                way = LanguageModLoader.format("newcareer_route_playoff");
+                break;
+            default:
+                way = LanguageModLoader.format(g.place() <= 1 ? "newcareer_route_win"
+                        : g.perSection() ? "newcareer_route_zone" : "newcareer_route_top", via, g.place());
+            }
+        } else {
+            for (Qualification.Rule r : rules) {
+                for (Qualification.Edge e : r.edges()) {
+                    if (Qualification.FIXED.equals(e.source()) && e.clubs() != null
+                            && e.clubs().contains(club.getDataId()) && r.closed()) {
+                        target = r.to();
+                        way = LanguageModLoader.format("newcareer_route_fixed");
+                    }
+                }
+            }
+        }
+        return target == null ? null
+                : LanguageModLoader.format("newcareer_route_line",
+                        own != null ? own.getName() : LanguageModLoader.format("newcareer_route_regional"), nameOf(target), way);
+    }
+
+    private String nameOf(String competitionDataId) {
+        Competition c = competitionDataId != null ? database().getCompetitionByDataId(competitionDataId) : null;
+        return c != null && c.getName() != null ? c.getName() : competitionDataId != null ? competitionDataId : "";
     }
 
     private static int levelOf(GameData data, Competition c) {
