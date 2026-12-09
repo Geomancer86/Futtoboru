@@ -383,6 +383,16 @@ public class SaveGame implements Serializable {
      * no meeting has come; optional in saves.
      */
     private java.util.Map<String, String> delegateBook = new java.util.TreeMap<>();
+    /**
+     * ASM-02 (D89): who holds each office with terms, key {@code body/office}, value {@code name|since|termEnd|G or H}
+     * (G generated, H a sourced historical figure). Empty until the first day an office is read; optional in saves.
+     */
+    private java.util.Map<String, String> officeHolders = new java.util.TreeMap<>();
+    /**
+     * ASM-03 (D89): the blocs on the last season start, key {@code country/bloc} = the member club ids, comma separated;
+     * {@code country/@} = the day they were computed. Empty until first read; optional in saves.
+     */
+    private java.util.Map<String, String> blocs = new java.util.TreeMap<>();
     /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
     private Integer delegateStanding;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
@@ -641,6 +651,22 @@ public class SaveGame implements Serializable {
 
     public void setDelegateBook(java.util.Map<String, String> delegateBook) {
         this.delegateBook = delegateBook;
+    }
+
+    /** @return the office-holders of the authorities' bodies (ASM-02; never null, empty in an older save) */
+    public java.util.Map<String, String> getOfficeHolders() {
+        if (officeHolders == null) {
+            officeHolders = new java.util.TreeMap<>();
+        }
+        return officeHolders;
+    }
+
+    /** @return the bloc membership of the last season start (ASM-03, see {@code engine.era.Blocs}; never null) */
+    public java.util.Map<String, String> getBlocs() {
+        if (blocs == null) {
+            blocs = new java.util.TreeMap<>();
+        }
+        return blocs;
     }
 
     /** W-13: the delegate's Standing points, or null when never moved (read through {@code engine.era.Delegate}) */

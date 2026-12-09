@@ -978,6 +978,11 @@ SPECS = {
     "succession_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-03 (D89): a bloc rule (type bloc: criterion, op, value) or a non-voting stakeholder (type stakeholder: disposition)
+    "bloc_rule": {"id": ("str", True), "type": ("str", True), "bloc": ("str", True), "criterion": ("str", False),
+                  "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
+                  "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1492,6 +1497,7 @@ PACK_FILES = {
     "career/language_use.json": ("language_use", None),
     "career/succession.json": ("succession_rule", None),
     "people/family.json": ("succession_rule", None),
+    "politics/blocs.json": ("bloc_rule", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -4358,6 +4364,8 @@ def check_body_v2(b: dict, w: str, rep: Report):
     for j, o in enumerate(b.get("offices", [])):
         if not isinstance(o, dict) or not isinstance(o.get("id"), str) or not is_int(o.get("seats")) or o["seats"] < 0:
             rep.error(f"{w}.offices[{j}]", "expected {id, seats 0 or more}")
+        else:
+            check_office_politics(o, f"{w}.offices[{j}]", {x.get("id") for x in b["offices"] if isinstance(x, dict)}, rep)
     check_body_names(b, w, rep)
     if "founding" in b:
         f = b["founding"]
@@ -4365,6 +4373,113 @@ def check_body_v2(b: dict, w: str, rep: Report):
             rep.error(f"{w}.founding", "expected {anchor yyyy-mm-dd, by, pressure}")
         elif start and abs((_body_date(f["anchor"]) - start).days) > 1:
             rep.error(f"{w}.founding.anchor", "differs from `from` by more than a day")
+
+
+OFFICE_FIELDS = {"id", "seats", "electorate", "terms", "mayHoldWith", "generatedHolderFrom", "holders", "placeholder", "notes"}
+VOTER_KINDS = {"club", "league", "region", "union", "delegate", "council", "bloc"}
+
+
+def _office_spans(rows, w, rep):
+    """Dated rows of one office run oldest first and never overlap (`until` null = still)."""
+    last = None
+    for i, r in enumerate(rows):
+        f, u = _body_date(r.get("from")), _body_date(r.get("until"))
+        if f is not None and last is not None and f < last:
+            rep.error(f"{w}[{i}].from", "rows overlap or are not oldest first")
+        last = u if u is not None else date(9999, 12, 31)
+
+
+def check_office_politics(o: dict, w: str, siblings: set, rep: Report):
+    """ASM-01 (AUTHORITY_POLITICS 3, D89): an office's optional `electorate` (dated rows of voters {kind, of, weight}),
+    `terms` (dated {from, until, years}), `mayHoldWith` (office ids of the same body, or `body:office`; never a
+    national-manager post, Q1) and `generatedHolderFrom` (a date, Q5). A `placeholder: true` row needs `notes` (D30)."""
+    for k in o:
+        if k not in OFFICE_FIELDS:
+            rep.error(f"{w}.{k}", "unknown field")
+    if "placeholder" in o and (not isinstance(o["placeholder"], bool) or not isinstance(o.get("notes"), str)
+                               or not o["notes"].strip()):
+        rep.error(f"{w}.placeholder", "expected true, with a `notes` text saying what is unsourced")
+    if "electorate" in o:
+        rows = o["electorate"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.electorate", "expected a non-empty list of {from, until, voters, majority, quorum}")
+            rows = []
+        for i, r in enumerate(rows):
+            rw = f"{w}.electorate[{i}]"
+            if not isinstance(r, dict):
+                rep.error(rw, "expected an object")
+                continue
+            for k in r:
+                if k not in {"from", "until", "voters", "majority", "quorum"}:
+                    rep.error(f"{rw}.{k}", "unknown field")
+            if _body_date(r.get("from")) is None:
+                rep.error(f"{rw}.from", "expected a date yyyy-mm-dd")
+            check_body_span(r, rw, rep)
+            if "majority" in r and (not is_num(r["majority"]) or not 0.5 < r["majority"] <= 1):
+                rep.error(f"{rw}.majority", "expected a share above 0.5 and at most 1")
+            if "quorum" in r and (not is_num(r["quorum"]) or not 0 < r["quorum"] <= 1):
+                rep.error(f"{rw}.quorum", "expected a share above 0 and at most 1")
+            voters = r.get("voters")
+            if not isinstance(voters, list) or not voters:
+                rep.error(f"{rw}.voters", "expected a non-empty list of {kind, of, weight}")
+                continue
+            for j, v in enumerate(voters):
+                vw = f"{rw}.voters[{j}]"
+                if not isinstance(v, dict) or v.get("kind") not in VOTER_KINDS:
+                    rep.error(vw, f"expected {{kind, of, weight}} with a kind from {sorted(VOTER_KINDS)}")
+                    continue
+                if set(v) - {"kind", "of", "weight"}:
+                    rep.error(vw, f"unknown field(s) {sorted(set(v) - {'kind', 'of', 'weight'})}")
+                if "of" in v and (not isinstance(v["of"], str) or not v["of"]):
+                    rep.error(f"{vw}.of", "expected an id")
+                if not is_num(v.get("weight")) or v["weight"] <= 0:
+                    rep.error(f"{vw}.weight", "expected a number above 0")
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.electorate", rep)
+    if "terms" in o:
+        rows = o["terms"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.terms", "expected a non-empty list of {from, until, years}")
+            rows = []
+        for i, r in enumerate(rows):
+            tw = f"{w}.terms[{i}]"
+            if not isinstance(r, dict) or not is_int(r.get("years")) or not 1 <= r["years"] <= 12:
+                rep.error(tw, "expected {from, until, years 1 to 12}")
+                continue
+            if set(r) - {"from", "until", "years"}:
+                rep.error(tw, f"unknown field(s) {sorted(set(r) - {'from', 'until', 'years'})}")
+            check_body_span(r, tw, rep)
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.terms", rep)
+    if "mayHoldWith" in o:
+        mh = o["mayHoldWith"]
+        if not isinstance(mh, list) or any(not isinstance(x, str) or not x for x in mh) or len(set(mh)) != len(mh):
+            rep.error(f"{w}.mayHoldWith", "expected a list of distinct office ids")
+        else:
+            for x in mh:
+                if x == o.get("id"):
+                    rep.error(f"{w}.mayHoldWith", "an office cannot list itself")
+                elif x.split(":")[-1] == "national-manager":
+                    rep.error(f"{w}.mayHoldWith", "a national-manager post is never held with an office of the body (Q1)")
+                elif ":" not in x and x not in siblings:
+                    rep.error(f"{w}.mayHoldWith", f"`{x}` is not an office of this body (use `body:office` for another)")
+    if "generatedHolderFrom" in o and _body_date(o["generatedHolderFrom"]) is None:
+        rep.error(f"{w}.generatedHolderFrom", "expected a date yyyy-mm-dd")
+    if "holders" in o:  # ASM-02: sourced historical holders, older eras only, a name and a span, never past the generated date
+        rows = o["holders"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.holders", "expected a non-empty list of {name, from, until}")
+            rows = []
+        gen = _body_date(o.get("generatedHolderFrom")) if "generatedHolderFrom" in o else None
+        for i, r in enumerate(rows):
+            hw = f"{w}.holders[{i}]"
+            if not isinstance(r, dict) or not isinstance(r.get("name"), str) or not r["name"].strip():
+                rep.error(hw, "expected {name, from, until}")
+                continue
+            if set(r) - {"name", "from", "until", "person"}:
+                rep.error(hw, f"unknown field(s) {sorted(set(r) - {'name', 'from', 'until', 'person'})}")
+            check_body_span(r, hw, rep)
+            if gen is not None and (_body_date(r.get("until")) is None or _body_date(r["until"]) > gen):
+                rep.error(hw, "a sourced holder must end by the generatedHolderFrom date (Q5: modern holders are generated)")
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.holders", rep)
 
 
 def check_body_names(b: dict, w: str, rep: Report):

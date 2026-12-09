@@ -708,7 +708,47 @@
         },
         {
           "id": "president",
-          "seats": 1
+          "seats": 1,
+          "electorate": [
+            {
+              "from": "1967-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.667
+            }
+          ],
+          "terms": [
+            {
+              "from": "1967-01-01",
+              "years": 2
+            }
+          ],
+          "mayHoldWith": [
+            "committee"
+          ],
+          "generatedHolderFrom": "1990-01-01",
+          "placeholder": true,
+          "notes": "ASM-01 (D89, D30): sample AFA row, unsourced; ASM-03: the voters are the four computed blocs (engine/era/Blocs), one ballot weight per member club. Electorate, term and majority wait for RES-ARG-GOV (none printed yet); the 1990 generated-holder date is the design default (Q-POL-4). No office-holder is named."
         }
       ],
       "founding": {
