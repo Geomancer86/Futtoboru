@@ -3865,20 +3865,26 @@
         "param": "rules.substituteReason",
         "op": "set",
         "value": "INJURY"
+      },
+      {
+        "param": "rules.substituteBefore",
+        "op": "set",
+        "value": "INTERVAL"
       }
     ],
     "message": {
       "key": "era.afa-1968-field-player-substitute"
     },
-    "confidence": "unverified",
+    "confidence": "verified",
     "activation": "E",
     "coded": true,
     "sources": [
+      "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=105",
       "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
       "https://laferropedia.com/cambios-ferro-covid-suplentes/",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
     ],
-    "notes": "ER65-04: for the 1968 Nacional (from 6 September 1968) the one substitute may replace a field player as well as the keeper, the change made before the second half begins (Infocielo, via a search summary; LaFerropedia: 'la AFA admitio que el reemplazo permitido fuera tanto el arquero como un jugador de campo'; the Primera B took it in 1969: Turco Weber of Ferro on 8 March 1969 at half-time). Reason kept INJURY (the 1959 check widened): whether a fit man could be changed is not sourced, and the before-half-time limit is not a parameter. The country scope reaches the Primera B a season early."
+    "notes": "ER65-04: for the 1968 Nacional (from 6 September 1968) the one substitute may replace a field player as well as the keeper. Verbatim, AFA Crónicas y Estadísticas 1968 PDF p.105 (Promocional 1968, 1st date, Chacarita Juniors v Central Córdoba): 'N.D.R.: Hasta entonces solamente se autorizaba el reemplazo de un jugador de campo durante el primer tiempo. Días después la AFA emitió una aclaratoria, indicando que estaba permitido realizar modificaciones en el entretiempo.' ERA-SUBWIN: rules.substituteBefore INTERVAL (no change in the second half) follows the clarification: first half and the interval; the first-half-only wording of the first days is not modelled. Also sourced: LaFerropedia 'la AFA admitio que el reemplazo permitido fuera tanto el arquero como un jugador de campo'; the Primera B took it in 1969 (Turco Weber of Ferro on 8 March 1969 at half-time). Reason kept INJURY (the 1959 check widened): whether a fit man could be changed is not sourced. The country scope reaches the Primera B a season early."
   },
   {
     "id": "afa-1970-two-substitutes",
@@ -3907,6 +3913,11 @@
         "param": "rules.substituteReason",
         "op": "set",
         "value": "ANY"
+      },
+      {
+        "param": "rules.substituteBefore",
+        "op": "set",
+        "value": "ANY"
       }
     ],
     "message": {
@@ -3920,7 +3931,7 @@
       "https://laferropedia.com/cambios-ferro-covid-suplentes/",
       "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1970_(Argentina)"
     ],
-    "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match, a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
+    "notes": "ER65-04: in 1970 the AFA adds a second change in the Primera, two per side at any moment of the match (ERA-SUBWIN: the 1968 interval window is lifted again), a rule that stands to 1995 (three substitutes from the 1995 Apertura). The year is sourced, not the day: the 1970 Metropolitano's opening day, 20 March, is used. Two men named on the bench is a placeholder (D30): the bench size is not sourced."
   },
   {
     "id": "league-1970-reelection-cambridge",

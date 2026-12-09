@@ -20,6 +20,7 @@ public final class PostwarRules {
     public static final String MAX_SUBSTITUTES = "rules.maxSubstitutes";
     public static final String SUBSTITUTES_NAMED = "rules.substitutesNamed";
     public static final String SUBSTITUTE_REASON = "rules.substituteReason";
+    public static final String SUBSTITUTE_BEFORE = "rules.substituteBefore";
     public static final String WHITE_BALL = "ball.white";
     public static final String SUBSTITUTE_NUMBER = "kit.substituteNumber";
     public static final String FLOODLIT_MATCHES = "league.floodlitMatches";
@@ -43,6 +44,14 @@ public final class PostwarRules {
         INJURY,
         /** Any man, any minute (England from 1966-67). */
         ANY
+    }
+
+    /** ERA-SUBWIN: when a substitute may come on ({@code rules.substituteBefore}). */
+    public enum SubstituteWindow {
+        /** Any minute of the match (today's behaviour). */
+        ANY,
+        /** Up to and including half-time: no change in the second half (Argentina, from 6 September 1968). */
+        INTERVAL
     }
 
     /** ER66-02: how the lowest division's bottom places keep their seats ({@code league.reelection}). */
@@ -95,6 +104,11 @@ public final class PostwarRules {
             return SubstituteReason.NONE;
         }
         return word(r, SUBSTITUTE_REASON, SubstituteReason.class, SubstituteReason.NONE);
+    }
+
+    /** ERA-SUBWIN: the window a substitute may come on in; ANY when the era says nothing. */
+    public static SubstituteWindow substituteWindow(EraProfile.Resolved r) {
+        return word(r, SUBSTITUTE_BEFORE, SubstituteWindow.class, SubstituteWindow.ANY);
     }
 
     /** True when a substitute may come on at all in the read's competition. */

@@ -206,6 +206,7 @@ ERA_GROUPS = ("rules", "ball", "kit", "league", "tie")  # ER66-09: tie.decider
 # ER65-02 (D73, ERA_RULES_1946_1966 2.1): the words a text era parameter may hold (EraProfile.WORDS checks the new three)
 ERA_WORDS = {
     "rules.substituteReason": ("NONE", "GOALKEEPER_INJURY", "INJURY", "ANY"),
+    "rules.substituteBefore": ("ANY", "INTERVAL"),  # ERA-SUBWIN
     "league.titleTie": ("TIEBREAK", "PLAYOFF"),
     "league.relegation": ("PLACES", "AVERAGES", "NONE"),
     "league.reelection": ("VOTE", "NONE"),  # ER66-02
