@@ -6215,6 +6215,54 @@ FOREIGN_FIELDS = {"id", "country", "resource", "calendar", "firstYear", "detail"
 DEPTH_FIELDS = {"from", "until", "depth", "sources", "confidence", "notes"}
 
 
+SPLIT_STAGE_KINDS = {"zones", "semi-finals", "final", "round-robin", "playoff"}
+SPLIT_STAGE_FIELDS = {"kind", "zones", "qualify", "clubs", "position", "legs"}
+SPLIT_BLOCK_FIELDS = {"from", "until", "stages", "sources", "confidence", "notes"}
+
+
+def check_split_stages(split, w: str, rep: Report):
+    """ARG67-13: a split's tournaments carry dated `stages` blocks (year range + a list of stages, each of a known kind);
+    ranges of one tournament never overlap; a zones stage names its zones, a playoff its position."""
+    if not isinstance(split, dict):
+        return
+    for which in ("first", "second"):
+        t = split.get(which)
+        blocks = t.get("stages") if isinstance(t, dict) else None
+        if blocks is None:
+            continue
+        if not isinstance(blocks, list):
+            rep.error(f"{w}.split.{which}", "`stages` must be a list of dated blocks")
+            continue
+        seen = []
+        for j, b in enumerate(blocks):
+            bw = f"{w}.split.{which}.stages[{j}]"
+            if not isinstance(b, dict) or not isinstance(b.get("stages"), list) or not b["stages"]:
+                rep.error(bw, "needs `from`, `until` and a non-empty `stages` list")
+                continue
+            for k in sorted(set(b) - SPLIT_BLOCK_FIELDS):
+                rep.error(bw, f"unknown field `{k}`")
+            try:
+                lo, hi = int(b["from"]), int(b.get("until", b["from"]))
+            except (KeyError, TypeError, ValueError):
+                rep.error(bw, "`from`/`until` must be whole years")
+                continue
+            if hi < lo or any(not (hi < a or lo > z) for a, z in seen):
+                rep.error(bw, "year range is reversed or overlaps another block")
+            seen.append((lo, hi))
+            for st in b["stages"]:
+                if not isinstance(st, dict) or st.get("kind") not in SPLIT_STAGE_KINDS:
+                    rep.error(bw, f"a stage needs `kind` one of {sorted(SPLIT_STAGE_KINDS)}")
+                    continue
+                for k in sorted(set(st) - SPLIT_STAGE_FIELDS):
+                    rep.error(bw, f"unknown stage field `{k}`")
+                if st["kind"] == "zones" and not (is_int(st.get("zones")) and st["zones"] >= 1):
+                    rep.error(bw, "a zones stage needs `zones` >= 1")
+                if st["kind"] == "playoff" and st.get("position") not in (1, 2, 3):
+                    rep.error(bw, "a playoff stage needs `position` (the place it decides)")
+                if st["kind"] == "round-robin" and not (is_int(st.get("clubs")) and st["clubs"] >= 2):
+                    rep.error(bw, "a round-robin stage needs `clubs` >= 2")
+
+
 def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
     """W65-07: foreign/leagues.json (WORLD_1965 5.3): unique ids, a known country, a calendar code, a detail word,
     its CSV beside it whose first season is the entry's firstYear."""
@@ -6260,6 +6308,7 @@ def check_foreign_manifest(path: Path, s: "Scan", rep: Report):
                 rep.error(f"{w}.depth[{j}]", f"needs `from` (a season key) and `depth` one of {sorted(LEAGUE_DEPTHS)}")
             elif set(b) - DEPTH_FIELDS:
                 rep.error(f"{w}.depth[{j}]", f"unknown fields {sorted(set(b) - DEPTH_FIELDS)}")
+        check_split_stages(e.get("split"), w, rep)
         data = e.get("data")
         if data is not None and (not isinstance(data, list) or not data or not all(isinstance(d, str) for d in data)):
             rep.error(w, "`data` must be a non-empty list of file names")

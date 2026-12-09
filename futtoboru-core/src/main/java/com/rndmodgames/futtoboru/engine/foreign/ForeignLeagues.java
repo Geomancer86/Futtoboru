@@ -771,9 +771,88 @@ public final class ForeignLeagues {
      * Metropolitano's next four (placeholder: no interior club is in the game yet).
      */
     public record Split(int from, String first, String second, int secondClubs, Opening firstOpening,
-            Opening secondOpening, int firstZones, String finalGroundClub) {
-        // ARG67-01b: firstZones = the first tournament's zones (1: one table); finalGroundClub = the club data id whose
-        // ground hosts its final (null: the best non-finalist's)
+            Opening secondOpening, String finalGroundClub, List<StageBlock> firstStages,
+            List<StageBlock> secondStages) {
+        // finalGroundClub = the club data id whose ground hosts the first tournament's final (null: the best
+        // non-finalist's); ARG67-13: firstStages/secondStages = each tournament's dated stage list (the split block's
+        // `stages`), which SplitYear plays in order; a year no block covers plays the default list
+
+        /** the stage kinds a split tournament is played in */
+        public static final String ZONES = "zones";
+        public static final String SEMI_FINALS = "semi-finals";
+        public static final String FINAL = "final";
+        public static final String ROUND_ROBIN = "round-robin";
+        public static final String PLAYOFF = "playoff";
+
+        /**
+         * One stage of a tournament (ARG67-13).
+         *
+         * @param kind     {@link #ZONES}, {@link #SEMI_FINALS}, {@link #FINAL}, {@link #ROUND_ROBIN} or {@link #PLAYOFF}
+         * @param zones    zones: how many zones the clubs split into (snake by the year before's table)
+         * @param qualify  zones: how many of each zone go on to the knock-out
+         * @param clubs    round-robin: how many clubs play (0: not printed)
+         * @param position playoff: the table position it decides (1: the title, 2: second place)
+         * @param legs     playoff: matches between each two clubs (1, or 2 home and away)
+         */
+        public record Stage(String kind, int zones, int qualify, int clubs, int position, int legs) {
+        }
+
+        /** the stages of the years {@code from}..{@code until} */
+        public record StageBlock(int from, int until, List<Stage> stages) {
+        }
+
+        private static List<Stage> in(List<StageBlock> blocks, int year) {
+            for (StageBlock b : blocks) {
+                if (year >= b.from() && year <= b.until()) {
+                    return b.stages();
+                }
+            }
+            return null;
+        }
+
+        /** the first tournament's stages in {@code year}: zones, then the knock-out (the 1967 shape when no block covers it) */
+        public List<Stage> firstStages(int year) {
+            List<Stage> s = in(firstStages, year);
+            return s != null ? s : List.of(new Stage(ZONES, 2, 2, 0, 0, 0),
+                    new Stage(SEMI_FINALS, 0, 0, 0, 0, 0), new Stage(FINAL, 0, 0, 0, 0, 0));
+        }
+
+        /** the second tournament's stages in {@code year}: one round robin of {@link #secondClubs()} unless a block says more */
+        public List<Stage> secondStages(int year) {
+            List<Stage> s = in(secondStages, year);
+            return s != null ? s : List.of(new Stage(ROUND_ROBIN, 0, 0, secondClubs, 0, 0));
+        }
+
+        /** @return the stage of that kind in the first tournament of {@code year}, or null */
+        public Stage first(int year, String kind) {
+            return find(firstStages(year), kind);
+        }
+
+        /** @return the stage of that kind in the second tournament of {@code year}, or null */
+        public Stage second(int year, String kind) {
+            return find(secondStages(year), kind);
+        }
+
+        private static Stage find(List<Stage> list, String kind) {
+            for (Stage s : list) {
+                if (s.kind().equals(kind)) {
+                    return s;
+                }
+            }
+            return null;
+        }
+
+        /** @return the first tournament's zones in {@code year} (1: one table) */
+        public int firstZones(int year) {
+            Stage z = first(year, ZONES);
+            return z != null ? Math.max(1, z.zones()) : 1;
+        }
+
+        /** @return the second tournament's clubs in {@code year} (its round robin's, else {@link #secondClubs()}) */
+        public int secondClubs(int year) {
+            Stage r = second(year, ROUND_ROBIN);
+            return r != null && r.clubs() > 0 ? r.clubs() : secondClubs;
+        }
 
         /**
          * One tournament's printed opening: its default day and the dated days of the years that print one.
