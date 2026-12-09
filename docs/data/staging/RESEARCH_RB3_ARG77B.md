@@ -48,3 +48,7 @@ Every table was re-summed from its result rows. Exact equality for 1977, 1979, 1
 1. Line-ups, goals, referees of the 1978, 1979, 1980 deciders and the 1980 top scorers (printed on the same pages), plus the 1973-76 deciders from 73B.
 2. es Wikipedia `Campeonato de Primera B 1977..1980` as a second source for the 1978 table faults and award scores.
 3. Primera C 1977-80 (RSSSF arg3-nn) to complete the promotion ledger (Sarmiento, Talleres (RdE), Deportivo Espanol, Deportivo Moron entered from C) and resolve Deportivo Armenio.
+
+## Fold (RB3-ARG77B, 2026-12-09)
+- `incoming/RB3-ARG77B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

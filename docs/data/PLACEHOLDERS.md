@@ -294,7 +294,7 @@ In the game's words: a guess 5524 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-2147 marked lines in 673 files.
+2148 marked lines in 674 files.
 
 | File | Lines |
 |---|---|
@@ -612,6 +612,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/ReserveFriendlies.java` | 37, 403 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SecondEleven.java` | 57, 61, 65, 67, 69, 71, 73, 75, 81, 83, 85, 373, 375, 377, 515 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SelectionModes.java` | 24, 28 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SlotFit.java` | 9 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/SquadDepth.java` | 19 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/StyleHabits.java` | 26, 30, 32, 34, 36, 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/team/TeamRatings.java` | 9 |
@@ -802,7 +803,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/tables/schedule/FriendlyChoices.java` | 18, 23 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/tables/squad/SquadDepthTable.java` | 38 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/tables/tactics/ModernInstructionsPanel.java` | 39 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/tables/tactics/TacticSheetScreenTable.java` | 161 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/tables/tactics/TacticSheetScreenTable.java` | 159 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/ui/gfx/atlas/RuntimeAtlas.java` | 33 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/ui/gfx/GraphicsQuality.java` | 202 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/ui/gfx/GroundVignette.java` | 25 |

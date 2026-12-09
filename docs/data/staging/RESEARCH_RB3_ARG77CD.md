@@ -50,3 +50,7 @@ Reused from `participants_*` of ARG67CD/ARG73CD (now in staging) and `clubs.json
 1. Primera C/D 1981-84 in the same shape (the es Wikipedia series continues), and 1960-64 backwards.
 2. Goleadores tables (C and D 1977-80) as people/squad notes with birth data.
 3. Resolve the `-ar-unresolved` clubs (club pages) and fold the duplicates; find a source for the 16 unplayed-or-unprinted D 1978 Ronda Final scores.
+
+## Fold (RB3-ARG77CD, 2026-12-09)
+- `incoming/RB3-ARG77CD/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

@@ -80,3 +80,7 @@ Where a page prints a table twice (top summary and again after the matches) the 
 1. Resolve the 120 `-ar-unresolved` Regional clubs (es Wikipedia / federation pages) and stage them with grounds and places; start with the Nacional guests of 1977-80 (Atletico Ledesma, Circulo Deportivo MdP, Los Andes San Juan, Sarmiento Resistencia, Altos Hornos Zapla, Alvarado MdP, Deportivo Roca, Atletico Concepcion, Alianza Juventud Unida Pringles).
 2. Scorers, line-ups and referees of the finals and last-round deciders 1977-80 (arg77-arg80) plus the top-scorer lists; check the 1980 tables and the two missing Regional matches against es Wikipedia / El Grafico.
 3. Primera B 1977-80 (second-level pages next to these) and the Metropolitano/Nacional 1981-85 batch (arg81..arg85, argint81..).
+
+## Fold (RB3-ARG77R, 2026-12-09)
+- `incoming/RB3-ARG77R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
