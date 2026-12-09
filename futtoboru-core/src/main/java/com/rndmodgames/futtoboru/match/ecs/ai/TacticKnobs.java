@@ -176,7 +176,24 @@ public final class TacticKnobs {
     }
 
     /**
-     * ENG-SIGHT-c: this tactic with deltas added: {@code side[k]} to the side's value of knob k (by ordinal), and
+     * TAC66-14: named knob deltas as an array by {@link Knob} ordinal (unknown names ignored), the form
+     * {@link #plus} and {@link StepOrders} take.
+     */
+    public static double[] deltas(Map<String, Double> knobs) {
+        double[] out = new double[KNOBS];
+        if (knobs != null) {
+            for (Map.Entry<String, Double> e : knobs.entrySet()) {
+                Knob k = Knob.of(e.getKey());
+                if (k != null && e.getValue() != null) {
+                    out[k.ordinal()] += e.getValue();
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
+     * ENG-SIGHT-c: this tactic with deltas added:{@code side[k]} to the side's value of knob k (by ordinal), and
      * {@code byPosition[p][k]} to position p's (null: each position takes the side's delta). This tactic itself when
      * every delta is 0, so a side that does not adapt plays and hashes as before.
      */
