@@ -84,7 +84,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-PINS41 also ties a voided match's fare to it (Travel.tagOf), which the Oxford University invariant needed
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
-    static final String ENGLAND_TO_FOUNDING = "98da6826114a5d9d/1446"; // batch 43: D83 succession day steps (AI successors SUCC-10, family/kids SUCC-14R) move the England world
+    // ENG-FOGSTOP (B3, b77a0cca9): fog stops and replays move the 1889-91 England world
+    static final String ENGLAND_TO_FOUNDING = "63c3be2f927b227b/1439";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
     // above); SCO-CUP leaves it bit-identical (England's calendar and the FA Cup's dates are untouched)
@@ -109,7 +110,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-PINS41 re-pin (was 82a0da993e08cf83/320): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
-    static final String ENGLAND_FIXTURES_1890 = "54044a8af740d3dc/320";
+    // ENG-FOGSTOP (B3, b77a0cca9): fog stops and replays move the 1889-91 England world
+    static final String ENGLAND_FIXTURES_1890 = "6b0bf50937f1021b/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
     // 1890) keep Scottish clubs off friendly dates and draw from the shared id and random streams, so England's
@@ -134,7 +136,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-PINS41 re-pin (was 86e8879d0128ca78/2451): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
-    static final String ENGLAND_TO_1891 = "44f49ca02e7c80cc/2466"; // batch 43: D83 succession day steps
+    // ENG-FOGSTOP (B3, b77a0cca9): fog stops and replays move the 1889-91 England world
+    static final String ENGLAND_TO_1891 = "2e1957ead7c91fbc/2451";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
     // spirits follow the expenses policy and reach the instant result; men lured south or kept by a job) play other
@@ -165,7 +168,8 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-PINS41 re-pin (was ba326f60f208328b/37): the whole run moved (FIX-REQUESTS-FLOOD, see ENGLAND_TO_FOUNDING): 35 ties
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), FIX-PINS42: all of it is POS-b (see ENGLAND_TO_FOUNDING); the later SUCC merges move nothing
-    static final String SCOTTISH_CUP_1891 = "94192076e6b18c8b/36"; // batch 43: D83 succession day steps
+    // ENG-FOGSTOP (B3, b77a0cca9): fog stops and replays move the 1889-91 England world
+    static final String SCOTTISH_CUP_1891 = "4e48e61a71b636c0/33";
 
     @AfterAll
     static void finish() {
