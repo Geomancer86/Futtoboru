@@ -124,6 +124,18 @@ class CopaArgentinaTests extends BaseTest {
         finished(w.game, w.primera, year - 1, List.of(club(w.game, "estudiantes-la-plata"),
                 club(w.game, "velez-sarsfield"), club(w.game, "river-plate-buenos-aires")));
         finished(w.game, w.primeraB, year - 1, List.of(club(w.game, year == 1969 ? "club-almagro" : "ferro-carril-oeste")));
+        // ARGD-09: the 1970 Libertadores reads the 1969 Nacional's champion and runner-up (the 1969 edition: the holders only)
+        Competition nacional = DatabaseLoader.getInstance().getCompetitionByDataId("argentine-nacional").copyForGame();
+        nacional.setEditions(new ArrayList<>());
+        w.game.getAllLeagues().add(nacional);
+        CompetitionEdition n = new CompetitionEdition();
+        n.setId(w.game.getIdAllocator().nextId());
+        n.setName("Nacional " + (year - 1));
+        n.setStartDate(LocalDateTime.of(year - 1, 3, 1, 0, 0));
+        n.setEndDate(LocalDateTime.of(year - 1, 12, 20, 0, 0));
+        n.setChampionsId(club(w.game, "estudiantes-la-plata").getId());
+        n.setRunnersUpId(club(w.game, "velez-sarsfield").getId());
+        nacional.getEditions().add(n);
         return w;
     }
 
@@ -208,7 +220,9 @@ class CopaArgentinaTests extends BaseTest {
                 argentine.add(id);
             }
         }
-        assertTrue(argentine.containsAll(List.of("estudiantes-la-plata", "velez-sarsfield")), "Libertadores: " + argentine);
+        // ARGD-09: 1969 holds the holders only (none in a world with no earlier edition), 1970 the Nacional's two
+        assertEquals(year == 1969 ? Set.<String>of() : Set.of("estudiantes-la-plata", "velez-sarsfield"), argentine,
+                "Libertadores: " + argentine);
         for (String out : argentine) {
             assertFalse(in.contains(out), "a Libertadores club stays out: " + out);
         }
