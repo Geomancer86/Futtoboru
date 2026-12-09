@@ -54,3 +54,7 @@ Unsure pairs for the PM: `germinal-ar-unresolved` vs `germinal-rawson` / `germin
 1. Nacional B / B Metro / C / D 1997-98 to 1999-2000 with the same scripts (arg2-98.., arg3-98..; es Wikipedia season articles).
 2. Primera C/D league results 1991-97 from Biblioteca del Futbol Argentino.
 3. Resolve the new and older `-ar-unresolved` ids with club pages (es Wikipedia), starting with the unsure pairs above.
+
+## Fold (RB3-ARG94B, 2026-12-09)
+- `incoming/RB3-ARG94B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

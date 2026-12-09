@@ -47,3 +47,7 @@ Unsure pairs for the PM:
 1. Primera C/D league results 1994-98 from Biblioteca del Futbol Argentino / historiayfutbol (read the pages, no inference).
 2. Resolve the 7 new and older `-ar-unresolved` ids with club pages (es Wikipedia), starting with Barraca, Huracán (OYO), Tiro Federal.
 3. Torneo Argentino / Torneo Argentino B 1995-2000 (the interior clubs in the mixed argall lists).
+
+## Fold (RB3-ARG97B2, 2026-12-09)
+- `incoming/RB3-ARG97B2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

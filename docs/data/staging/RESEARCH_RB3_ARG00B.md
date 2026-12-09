@@ -45,3 +45,7 @@ All reused from clubs.json, staging and the precedent batches; no id was left un
 - `arg2-03` round 14 (Apertura) results; Primera D 2002-03 has no aggregate table (none printed).
 - Interior levels below B Nacional (Torneo Argentino) are out of this batch; the mixed argall lists keep levels blank for those clubs.
 - Not read: es Wikipedia season articles (RSSSF covered every level and season of the batch).
+
+## Fold (RB3-ARG00B, 2026-12-09)
+- `incoming/RB3-ARG00B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

@@ -71,3 +71,7 @@ Rule: 3 for a win, 1 a draw, printed deductions subtracted. W/D/L, gf, ga and po
 - No attendances, referees, venues or line-ups; top-scorer lists (printed per half and not staged), home/away splits and the second-level tables are not staged. The relegation playoffs' opponents come from Nacional B (second level), whose tables sit on separate RSSSF pages (arg01 2nd level etc., not read): Quilmes, Instituto (Cba.), Huracan (TA), Gimnasia (ER) and San Martin (Mza) are staged by name only.
 - The page prints no reason for the Los Andes deduction, nor the two goal-total discrepancies' source; second source (es Wikipedia, El Grafico) not read, so the printed typos listed above are flagged, not corrected.
 - Not staged: no reading of "Copa Mercosur 2000" label (2000-01) against the real tournament year.
+
+## Fold (RB3-ARG00R, 2026-12-09)
+- `incoming/RB3-ARG00R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

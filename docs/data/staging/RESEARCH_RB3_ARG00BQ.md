@@ -26,3 +26,7 @@ Yes. Reasons:
 - Kept as printed in RB3-ARG00B; no action needed beyond the one correction. The audit CSV gives, per row, printed minus re-sum.
 
 Side note: my naive re-sum without the batch conventions flags 149 rows (44 more); they are deduction rows or replays and agree with RB3-ARG00B's own notes, so they are not listed.
+
+## Fold (RB3-ARG00BQ, 2026-12-09)
+- `incoming/RB3-ARG00BQ/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

@@ -60,3 +60,7 @@ Rule: 3 for a win, 1 a draw, printed deductions subtracted, printed awards count
 - No attendances, referees or line-ups; venues only on the six 2005-06 rows above; top-scorer lists (printed per half and not staged), home/away splits, the second-level tables and the 2003-04 "Promoted: Instituto and Almagro" line as rows are not staged. The opponents in the playoffs from the second level (Huracan (TA) 2003-04, Huracan (BA) 2004-05 and 2005-06, Belgrano 2005-06) come from Nacional B tables on separate RSSSF pages, not read.
 - The page prints no reason for the Chacarita deduction; second source (es Wikipedia, El Grafico) not read, so the printed typos listed above are flagged, not corrected.
 - 2004-05 has no General table and no qualification list on its page, so no such files exist for that season.
+
+## Fold (RB3-ARG03R, 2026-12-09)
+- `incoming/RB3-ARG03R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

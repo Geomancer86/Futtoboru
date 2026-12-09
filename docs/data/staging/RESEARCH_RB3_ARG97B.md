@@ -20,3 +20,7 @@ raw HTML parsed by script; every table re-summed from its printed results (3 poi
 - Primera D 1999-2000 has no aggregate table (none printed).
 - Divisional movements from argall.html not staged.
 - Venues are only present where the source printed them (Nacional B 1997-98 via CHP scrape); C and D have none.
+
+## Fold (RB3-ARG97B, 2026-12-09)
+- `incoming/RB3-ARG97B/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.

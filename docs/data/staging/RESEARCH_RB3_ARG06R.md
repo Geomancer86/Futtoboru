@@ -48,3 +48,7 @@ Rule as in 03R: 3 for a win, 1 a draw, printed deductions subtracted.
 - No attendances, referees or line-ups; top-scorer lists (printed per half, not staged), home/away splits, the second-level tables and the promotion side of the playoffs (Tigre, Huracán (BA), Belgrano, Unión, Atlético de Rafaela come from Nacional B on other RSSSF pages, not read) are not staged. The page gives no reason for the Newell's -3 in 2006-07 (a second source such as es Wikipedia was not read).
 - 2007-08 and 2008-09 print no Aggregate/General table and no complete qualification list; the 2008-09 Libertadores aggregate (Apertura 2007 + Clausura 2008 + Apertura 2008) can be computed from these files if wanted.
 - Next ideas: 2009-10 to 2011-12 (`arg10.html`..`arg12.html`), and a second source for the 2006-07 promedios column typos.
+
+## Fold (RB3-ARG06R, 2026-12-09)
+- `incoming/RB3-ARG06R/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- No conflicts.
