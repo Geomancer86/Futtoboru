@@ -183,7 +183,7 @@ public class BodiesTreeTable extends VisTable {
                 bloc.setName(BLOC_LINE + b.id() + "/" + bl.substring(0, bar));
                 box.add(bloc).width(w).left().row();
                 String id = bl.substring(0, bar);
-                if (lobbying != null && !id.startsWith("forecast-") && !id.startsWith("vote-")) {
+                if (lobbying != null && !id.startsWith("forecast-") && !id.startsWith("vote-") && !id.startsWith("promise-")) {
                     box.add(lobbyButtons(b, id)).left().row();
                 }
             }
