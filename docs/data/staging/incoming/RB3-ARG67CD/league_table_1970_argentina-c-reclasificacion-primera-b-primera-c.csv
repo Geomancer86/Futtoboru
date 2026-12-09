@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1970,1,talleres-remedios-de-escalada,3,2,1,0,8,1,5,Ascendió a la Primera B,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,2,argentino-de-quilmes,3,2,0,1,8,5,4,,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,3,club-almagro,3,1,1,1,7,8,3,Descendió a la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)
+1970,4,liniers-1965,3,0,0,3,5,14,0,Descendió a la Primera C,SRC:https://es.wikipedia.org/wiki/Campeonato_de_Primera_División_C_1970_(Argentina)

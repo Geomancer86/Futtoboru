@@ -1,0 +1,8 @@
+season,round,club_a_id,scores_a,club_b_id,scores_b,note,source
+1968,QF1,villa-san-carlos-ar-unresolved,2,club-atletico-ferrocarril-midland,3,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
+1968,SF1,club-atletico-ferrocarril-midland,10,juventud-unida-san-miguel-1965,1,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
+1968,QF2,juventud-unida-san-miguel-1965,3,central-argentino-san-martin-1965,1,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
+1968,F,sportivo-barracas,2,club-atletico-ferrocarril-midland,4,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
+1968,QF3,sacachispas-1965,6,porteno-ac-1965,6,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
+1968,SF2,sportivo-barracas,8,sacachispas-1965,3,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
+1968,QF4,club-atletico-acassuso,1,sportivo-barracas,6,scores as printed in the bracket (single value or two values; leg/aggregate not stated),SRC:https://es.wikipedia.org/wiki/Campeonato_de_División_Superior_de_Fútbol_Aficionado_1968
