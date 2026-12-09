@@ -49,9 +49,14 @@
     "blockDropM": 6,
     "stopperGoalSideM": 3.5,
     "stopperLeadShare": 0.6,
+    "sweeperClaimS": 0.15,
+    "sweeperClaimLeadS": 0.0,
+    "sweeperCarry": [{"from": 1958, "freeM": 15}, {"from": 1968, "freeM": 11}],
+    "sweeperCarryUtility": 0.9,
+    "sweeperCarryToM": 12,
     "confidence": "placeholder",
     "sources": ["https://en.wikipedia.org/wiki/Catenaccio"],
-    "notes": "TAC65-06 (START_1965.md 5): catenaccio (1-4-3-2). The libero (SWEEPER) has no man: he stands sweeperBehindM goal-side of his deepest back and sweeperGoalSideM goal-side of the deepest opposing outfielder, slides sweeperBallPull of the way across toward that man, and reads a run at his goal (to the spot a through ball would go). The four markers (CENTRE_HALF stoppers on the strikers, FULL_BACK on the wide men) follow their man stopperRadiusGain times the usual duty radius with mark weight stopperWeight, stopperGoalSideM goal-side of where he will be (stopperLeadShare of a through ball's lead); the halves the opposing midfield. The side's backs and halves sit blockDropM deeper when defending. The usual account of Rocco's and Herrera's bolt; D30 placeholder until RP-40."
+    "notes": "TAC65-06 (START_1965.md 5): catenaccio (1-4-3-2). The libero (SWEEPER) has no man: he stands sweeperBehindM goal-side of his deepest back and sweeperGoalSideM goal-side of the deepest opposing outfielder, slides sweeperBallPull of the way across toward that man, and reads a run at his goal (to the spot a through ball would go). The four markers (CENTRE_HALF stoppers on the strikers, FULL_BACK on the wide men) follow their man stopperRadiusGain times the usual duty radius with mark weight stopperWeight, stopperGoalSideM goal-side of where he will be (stopperLeadShare of a through ball's lead); the halves the opposing midfield. The side's backs and halves sit blockDropM deeper when defending. The usual account of Rocco's and Herrera's bolt; D30 placeholder until RP-40. TAC66-23: the libero takes the ball the other side plays (or a loose one) into the space behind his back line, now or within sweeperClaimLeadS seconds at its speed, with a head start of sweeperClaimS seconds in his side's race for it (the markers stay on their men); on the ball he steps into midfield (up to sweeperCarryToM metres past halfway, with worth sweeperCarryUtility) only when no opponent is within the sweeperCarry row's freeM of the season (from 1958 a wide berth, from 1968 the attacking libero of the later 1960s steps out sooner; none before 1958), else he passes or clears. Dates and numbers placeholder (D30), verify with RP-40."
   },
   "phases": {
     "BUILD_UP": {"shiftAttack": 0.55, "shiftDefendBacks": 0.45, "shiftDefendHalves": 0.5, "shiftDefendForwards": 0.4, "pushAttackM": 8, "dropDefendM": 5, "spreadCombination": 0.95, "spreadDribbling": 0.8, "spreadDefend": 0.7, "lateralPull": 0.25, "markWeight": 0.45, "extraChasers": 0, "runStartChance": 0.15},
