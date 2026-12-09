@@ -9,6 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
+| TB-05..TB-12 | WS, gaffer session (D90/D91 tactics board; producer 9 Dec) | ws/TB-xx | 2026-12-09 |
 | ENG-AI65 + TAC66-DSN + TAC66-01 + SUCC-04..18 | WS | 2026-12-08 | FUT-05 F12 AI 1965 shapes on ECS (works, test only); modern tactics design + fullBacks ECS bug (D31); D83 succession build cards |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
