@@ -1,0 +1,306 @@
+year,round,date,home_id,away_id,home_goals,away_goals,attendance,venue,source,confidence,notes
+1965,G1,1965-02-07,deportivo-quito,boca-juniors,1,2,,Quito,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,G1,1965-02-14,the-strongest,boca-juniors,2,3,,La Paz,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,G1,1965-02-26,boca-juniors,deportivo-quito,4,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,G1,1965-03-05,boca-juniors,the-strongest,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,SF-A,1965-03-24,club-atletico-independiente,boca-juniors,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,SF-A,1965-03-28,boca-juniors,club-atletico-independiente,1,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,SF-A-PO,1965-04-05,boca-juniors,club-atletico-independiente,0,0,,Buenos Aires,https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,F,1965-04-09,club-atletico-independiente,curcc,1,0,45000,"La Doble Visera, Avellaneda",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,F,1965-04-12,curcc,club-atletico-independiente,3,1,45000,"Estadio Centenario, Montevideo",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1965,F-PO,1965-04-15,club-atletico-independiente,curcc,4,1,40000,"Estadio Nacional, Santiago",https://en.wikipedia.org/wiki/1965_Copa_Libertadores;https://www.rsssf.org/sacups/copa65.html,sourced,already staged in docs/data/copalibertadores_1965.csv; copied for completeness
+1966,G1,1966-02-10,river-plate-buenos-aires,boca-juniors,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-15,lara-fc-venezuela,river-plate-buenos-aires,1,2,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-17,universitario-de-deportes,boca-juniors,2,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-17,deportivo-italia-caracas,river-plate-buenos-aires,0,3,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-19,alianza-lima,boca-juniors,0,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-23,deportivo-italia-caracas,boca-juniors,1,2,,Caracas,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-23,universitario-de-deportes,river-plate-buenos-aires,1,1,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-25,lara-fc-venezuela,boca-juniors,0,3,,Barquisimeto,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-02-26,alianza-lima,river-plate-buenos-aires,0,2,,Lima,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-02,river-plate-buenos-aires,universitario-de-deportes,5,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-02,boca-juniors,lara-fc-venezuela,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-04,river-plate-buenos-aires,lara-fc-venezuela,3,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-08,river-plate-buenos-aires,alianza-lima,3,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-08,boca-juniors,deportivo-italia-caracas,5,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-10,river-plate-buenos-aires,deportivo-italia-caracas,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-10,boca-juniors,alianza-lima,0,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-18,boca-juniors,universitario-de-deportes,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,G1,1966-03-24,boca-juniors,river-plate-buenos-aires,2,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-03-30,guarani-asuncion,boca-juniors,1,3,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-06,guarani-asuncion,river-plate-buenos-aires,1,3,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-08,boca-juniors,club-atletico-independiente,0,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-12,club-atletico-independiente,river-plate-buenos-aires,1,1,,Avellaneda,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-14,river-plate-buenos-aires,boca-juniors,2,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-14,guarani-asuncion,club-atletico-independiente,0,2,,Asunción,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-19,river-plate-buenos-aires,club-atletico-independiente,4,2,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-19,boca-juniors,guarani-asuncion,1,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-21,river-plate-buenos-aires,guarani-asuncion,3,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-26,club-atletico-independiente,guarani-asuncion,2,1,,Avellaneda,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-04-29,club-atletico-independiente,boca-juniors,0,0,,Avellaneda,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A,1966-05-04,boca-juniors,river-plate-buenos-aires,1,0,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,SF-A-PO,1966-05-10,river-plate-buenos-aires,club-atletico-independiente,2,1,,Buenos Aires,https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,F,1966-05-12,curcc,river-plate-buenos-aires,2,0,46041,"Estadio Centenario, Montevideo",https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,F,1966-05-18,river-plate-buenos-aires,curcc,3,2,60000,"Estadio Antonio V. Liberti (Monumental), Buenos Aires",https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1966,F-PO,1966-05-20,river-plate-buenos-aires,curcc,2,4,40240,"Estadio Nacional, Santiago",https://en.wikipedia.org/wiki/1966_Copa_Libertadores;https://www.rsssf.org/sacups/copa66.html,sourced,already staged in docs/data/copalibertadores_1966.csv; copied for completeness
+1967,R1-G2,1967-03-08,racing-club-avellaneda,river-plate-buenos-aires,2,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-03-15,31-de-octubre-la-paz,racing-club-avellaneda,3,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-03-19,bolivar-la-paz,river-plate-buenos-aires,3,3,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-03-22,31-de-octubre-la-paz,river-plate-buenos-aires,0,4,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-03-26,independiente-medellin,racing-club-avellaneda,0,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-03-29,santa-fe,racing-club-avellaneda,1,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-02,santa-fe,river-plate-buenos-aires,2,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-05,bolivar-la-paz,racing-club-avellaneda,0,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-05,independiente-medellin,river-plate-buenos-aires,0,1,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-18,river-plate-buenos-aires,santa-fe,4,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-18,racing-club-avellaneda,independiente-medellin,5,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-20,river-plate-buenos-aires,independiente-medellin,6,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-04-20,racing-club-avellaneda,santa-fe,4,1,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-05-02,river-plate-buenos-aires,bolivar-la-paz,2,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-05-02,racing-club-avellaneda,31-de-octubre-la-paz,6,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-05-04,racing-club-avellaneda,bolivar-la-paz,6,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-05-04,river-plate-buenos-aires,31-de-octubre-la-paz,7,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,R1-G2,1967-05-11,river-plate-buenos-aires,racing-club-avellaneda,0,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,"Argentina/Bolivia/Colombia group; one RSSSF read labelled it Second Round, en Wikipedia says First round (R1 kept)."
+1967,SF-G1,1967-06-01,river-plate-buenos-aires,racing-club-avellaneda,0,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-07,colo-colo,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-07,universitario-de-deportes,racing-club-avellaneda,1,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-13,river-plate-buenos-aires,universitario-de-deportes,0,1,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-15,racing-club-avellaneda,universitario-de-deportes,1,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-22,colo-colo,racing-club-avellaneda,0,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-28,racing-club-avellaneda,colo-colo,3,1,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-06-29,universitario-de-deportes,river-plate-buenos-aires,2,2,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-07-05,river-plate-buenos-aires,colo-colo,1,1,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1,1967-07-12,racing-club-avellaneda,river-plate-buenos-aires,3,1,,,https://www.rsssf.org/sacups/copa1967.html,unverified,
+1967,SF-G1-PO,1967-07-18,racing-club-avellaneda,universitario-de-deportes,2,1,,Santiago (city only),https://www.rsssf.org/sacups/copa1967.html,unverified,"first place play-off, Racing and Universitario level on 9 pts"
+1967,F,1967-08-15,racing-club-avellaneda,nacional-uruguay,0,0,,"Mozart y Cuyo, Avellaneda",https://www.rsssf.org/sacups/copa1967.html,unverified,"RSSSF match report, first leg"
+1967,F,1967-08-25,nacional-uruguay,racing-club-avellaneda,0,0,,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1967.html,unverified,second leg
+1967,F-PO,1967-08-29,racing-club-avellaneda,nacional-uruguay,2,1,,"Estadio Nacional, Santiago",https://www.rsssf.org/sacups/copa1967.html,unverified,"play-off; Cardozo 14, Raffo 43 / Viera 79; Racing won the Copa"
+1968,R1-G1,1968-01-27,club-atletico-independiente,estudiantes-la-plata,2,4,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-04,millonarios,club-atletico-independiente,1,2,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-07,millonarios,estudiantes-la-plata,0,1,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-08,deportivo-cali,club-atletico-independiente,1,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-11,deportivo-cali,estudiantes-la-plata,1,2,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-17,estudiantes-la-plata,deportivo-cali,3,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-18,club-atletico-independiente,millonarios,3,1,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-21,estudiantes-la-plata,millonarios,0,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-22,club-atletico-independiente,deportivo-cali,1,1,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1,1968-02-29,estudiantes-la-plata,club-atletico-independiente,2,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"en Wikipedia group table: Estudiantes 11 pts, Independiente 5, Cali 5; second place by play-off."
+1968,R1-G1-PO,1968-03-06,club-atletico-independiente,deportivo-cali,3,2,,Lima (city only),https://www.rsssf.org/sacups/copa1968.html,unverified,second place play-off
+1968,R2-G1,1968-03-14,universitario-de-deportes,estudiantes-la-plata,1,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1968,R2-G1,1968-03-21,universitario-de-deportes,club-atletico-independiente,0,3,,,https://www.rsssf.org/sacups/copa1968.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1968,R2-G1,1968-03-28,club-atletico-independiente,estudiantes-la-plata,1,2,,,https://www.rsssf.org/sacups/copa1968.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1968,R2-G1,1968-04-04,estudiantes-la-plata,club-atletico-independiente,1,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1968,R2-G1,1968-04-09,estudiantes-la-plata,universitario-de-deportes,1,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1968,R2-G1,1968-04-11,club-atletico-independiente,universitario-de-deportes,3,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1968,SF,1968-04-18,racing-club-avellaneda,estudiantes-la-plata,2,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"RSSSF prints Racing Estudiantes 2-0 0-3 [1-1]x; leg home order = first-named team home first leg (unconfirmed); footnote: 2nd leg 24 Apr, play-off 27 Apr at River Plate ground, Estudiantes through on goal difference. Leg 1 (date from header Apr 18 & 23); Maschio, Perfumo."
+1968,SF,1968-04-24,estudiantes-la-plata,racing-club-avellaneda,3,0,,,https://www.rsssf.org/sacups/copa1968.html,unverified,"RSSSF prints Racing Estudiantes 2-0 0-3 [1-1]x; leg home order = first-named team home first leg (unconfirmed); footnote: 2nd leg 24 Apr, play-off 27 Apr at River Plate ground, Estudiantes through on goal difference. Leg 2; Veron 2, Fucceneco."
+1968,SF-PO,1968-04-27,racing-club-avellaneda,estudiantes-la-plata,1,1,,"River Plate stadium, Buenos Aires (footnote)",https://www.rsssf.org/sacups/copa1968.html,unverified,"RSSSF prints Racing Estudiantes 2-0 0-3 [1-1]x; leg home order = first-named team home first leg (unconfirmed); footnote: 2nd leg 24 Apr, play-off 27 Apr at River Plate ground, Estudiantes through on goal difference. Play-off; Cardenas / Veron."
+1968,F,1968-05-02,estudiantes-la-plata,palestra-italia-sao-paulo,2,1,,"Estadio La Plata, La Plata",https://www.rsssf.org/sacups/copa1968.html;https://en.wikipedia.org/wiki/1968_Copa_Libertadores,sourced,"RSSSF report; Servilio, Veron 83, Flores 87; referee Marino (Uruguay)"
+1968,F,1968-05-07,palestra-italia-sao-paulo,estudiantes-la-plata,3,1,,"Pacaembu, Sao Paulo",https://www.rsssf.org/sacups/copa1968.html;https://en.wikipedia.org/wiki/1968_Copa_Libertadores,sourced,"Tupazinho 2, Reinaldo / Veron; referee Massaro (Chile)"
+1968,F-PO,1968-05-16,estudiantes-la-plata,palestra-italia-sao-paulo,2,0,,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1968.html;https://en.wikipedia.org/wiki/1968_Copa_Libertadores,sourced,"play-off Ribaudo 13, Veron 82; referee Orozco (Peru)"
+1969,SF,1969-05-01,universidad-catolica,estudiantes-la-plata,1,3,,,https://www.rsssf.org/sacups/copa1969.html;https://en.wikipedia.org/wiki/1969_Copa_Libertadores,sourced,"RSSSF header May 1 & 7; scores agree with en Wikipedia (3-1 both legs, 6-2); home order by listing, unconfirmed; Sarnari / Conigliaro, Rudzki, Togneri"
+1969,SF,1969-05-07,estudiantes-la-plata,universidad-catolica,3,1,,,https://www.rsssf.org/sacups/copa1969.html;https://en.wikipedia.org/wiki/1969_Copa_Libertadores,sourced,"Veron, Flores, Vallejos o/g / Messen"
+1969,F,1969-05-15,nacional-uruguay,estudiantes-la-plata,0,1,,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1969.html;https://en.wikipedia.org/wiki/1969_Copa_Libertadores,sourced,Flores 66
+1969,F,1969-05-22,estudiantes-la-plata,nacional-uruguay,2,0,,"Estadio La Plata, La Plata",https://www.rsssf.org/sacups/copa1969.html;https://en.wikipedia.org/wiki/1969_Copa_Libertadores,sourced,"Flores 22, Conigliaro 37; Estudiantes won 3-0 on aggregate"
+1970,R1-G1,1970-02-17,river-plate-buenos-aires,boca-juniors,1,3,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-02-22,bolivar-la-paz,boca-juniors,2,3,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-02-26,universitario-de-deportes,boca-juniors,0,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-01,universitario-de-deportes,river-plate-buenos-aires,0,2,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-05,bolivar-la-paz,river-plate-buenos-aires,1,1,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-07,boca-juniors,universitario-de-deportes,4,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-11,river-plate-buenos-aires,universitario-de-deportes,9,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-12,boca-juniors,bolivar-la-paz,2,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-15,river-plate-buenos-aires,bolivar-la-paz,1,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R1-G1,1970-03-19,boca-juniors,river-plate-buenos-aires,2,1,,,https://www.rsssf.org/sacups/copa1970.html,unverified,"RSSSF header prints the fourth club as Universitario (La Paz); Universitario (Lima) assumed from the Lima quarter-final group, unconfirmed."
+1970,R2-G1,1970-04-11,universitario-de-deportes,boca-juniors,1,3,,,https://www.rsssf.org/sacups/copa1970.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1970,R2-G1,1970-04-14,universitario-de-deportes,river-plate-buenos-aires,1,2,,,https://www.rsssf.org/sacups/copa1970.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1970,R2-G1,1970-04-16,river-plate-buenos-aires,boca-juniors,1,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1970,R2-G1,1970-04-22,boca-juniors,universitario-de-deportes,1,0,,,https://www.rsssf.org/sacups/copa1970.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1970,R2-G1,1970-04-25,river-plate-buenos-aires,universitario-de-deportes,5,3,,,https://www.rsssf.org/sacups/copa1970.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1970,R2-G1,1970-04-30,boca-juniors,river-plate-buenos-aires,1,1,,,https://www.rsssf.org/sacups/copa1970.html,unverified,RSSSF Second Round (Quarter-Finals) group 1.
+1970,SF,1970-05-05,estudiantes-la-plata,river-plate-buenos-aires,3,1,,La Plata,https://www.rsssf.org/sacups/copa1970.html;https://en.wikipedia.org/wiki/1970_Copa_Libertadores,differs,"RSSSF: River Plate - Estudiantes 0-1, 1-3 (header May 7 & 15, no venues); en Wikipedia: 5 May Estudiantes 3-1 River (La Plata), 7 May River 0-1 Estudiantes (Buenos Aires). Staged per en Wikipedia; RSSSF order/dates differ."
+1970,SF,1970-05-07,river-plate-buenos-aires,estudiantes-la-plata,0,1,,Buenos Aires,https://www.rsssf.org/sacups/copa1970.html;https://en.wikipedia.org/wiki/1970_Copa_Libertadores,differs,"RSSSF: River Plate - Estudiantes 0-1, 1-3 (header May 7 & 15, no venues); en Wikipedia: 5 May Estudiantes 3-1 River (La Plata), 7 May River 0-1 Estudiantes (Buenos Aires). Staged per en Wikipedia; RSSSF order/dates differ."
+1970,F,1970-05-21,estudiantes-la-plata,curcc,1,0,40000,"Estadio La Plata, La Plata",https://www.rsssf.org/sacups/copa1970.html;https://en.wikipedia.org/wiki/1970_Copa_Libertadores,sourced,Togneri 87; referee Robles (Chile)
+1970,F,1970-05-27,curcc,estudiantes-la-plata,0,0,60000,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1970.html;https://en.wikipedia.org/wiki/1970_Copa_Libertadores,sourced,referee Larrosa (Paraguay)
+1971,R1-G1,1971-02-19,boca-juniors,rosario-central,2,1,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-02-23,sporting-cristal,rosario-central,1,2,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-02-26,universitario-de-deportes,rosario-central,3,2,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-03-01,sporting-cristal,boca-juniors,2,0,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-03-04,universitario-de-deportes,boca-juniors,0,0,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-03-16,rosario-central,universitario-de-deportes,2,2,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-03-17,boca-juniors,sporting-cristal,2,2,,,https://www.rsssf.org/sacups/copa1971.html,unverified," Mar 17 match marked x: abandoned after a brawl; CSF ruled Boca lost its remaining matches, awarded to the opponents 0-0."
+1971,R1-G1,1971-03-25,rosario-central,sporting-cristal,4,0,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,R1-G1,1971-03-25,boca-juniors,universitario-de-deportes,,,,,https://www.rsssf.org/sacups/copa1971.html,unverified,"not played, awarded to Universitario (RSSSF n/p; goals not printed)"
+1971,R1-G1,1971-03-31,rosario-central,boca-juniors,,,,,https://www.rsssf.org/sacups/copa1971.html,unverified,"not played, awarded to Rosario Central (RSSSF n/p; goals not printed; Boca was the away side in the RSSSF listing order Rosario Central - Boca Juniors)"
+1971,SF-G2,1971-04-18,barcelona-sc,estudiantes-la-plata,0,1,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,SF-G2,1971-04-29,estudiantes-la-plata,barcelona-sc,0,1,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,SF-G2,1971-05-12,union-espanola,estudiantes-la-plata,0,1,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,SF-G2,1971-05-19,estudiantes-la-plata,union-espanola,2,1,,,https://www.rsssf.org/sacups/copa1971.html,unverified,
+1971,F,1971-05-26,estudiantes-la-plata,nacional-uruguay,1,0,,"Estadio La Plata, La Plata",https://www.rsssf.org/sacups/copa1971.html,unverified,Romeo 60
+1971,F,1971-06-02,nacional-uruguay,estudiantes-la-plata,1,0,,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1971.html,unverified,Masnik 28
+1971,F-PO,1971-06-09,nacional-uruguay,estudiantes-la-plata,2,0,,"Estadio Nacional, Lima",https://www.rsssf.org/sacups/copa1971.html,unverified,"Esparrago 22, Artime 65"
+1972,R1-G1,1972-02-16,rosario-central,club-atletico-independiente,2,2,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-02-22,santa-fe,rosario-central,0,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-02-22,atletico-nacional,club-atletico-independiente,1,1,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-02-24,santa-fe,club-atletico-independiente,2,4,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-02-24,atletico-nacional,rosario-central,0,1,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-03-09,club-atletico-independiente,rosario-central,2,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-03-21,club-atletico-independiente,santa-fe,2,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-03-21,rosario-central,atletico-nacional,3,1,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-03-23,rosario-central,santa-fe,2,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,R1-G1,1972-03-23,club-atletico-independiente,atletico-nacional,2,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,
+1972,SF-G2,1972-04-06,barcelona-sc,club-atletico-independiente,1,1,,,https://www.rsssf.org/sacups/copa1972.html,unverified,Munoz / Sa
+1972,SF-G2,1972-04-18,club-atletico-independiente,barcelona-sc,1,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,"abandoned, Barcelona walked off at 1-0 (Magan); result stood"
+1972,SF-G2,1972-04-27,sao-paulo-futebol-clube,club-atletico-independiente,1,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,Toninho
+1972,SF-G2,1972-05-04,club-atletico-independiente,sao-paulo-futebol-clube,2,0,,,https://www.rsssf.org/sacups/copa1972.html,unverified,"Balbuena, Mercoli"
+1972,F,1972-05-17,universitario-de-deportes,club-atletico-independiente,0,0,45000,"Estadio Nacional, Lima",https://www.rsssf.org/sacups/copa1972.html,unverified,referee Marques (Brazil)
+1972,F,1972-05-24,club-atletico-independiente,universitario-de-deportes,2,1,55000,"Cordero, Avellaneda",https://www.rsssf.org/sacups/copa1972.html,unverified,"Maglioni 6, 61 / Rojas 79; referee Favilli Neto (Brazil); Independiente won 2-1 on aggregate"
+1973,R1-G1,1973-02-21,oriente-petrolero,river-plate-buenos-aires,1,3,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-02-25,jorge-wilstermann-cochabamba,san-lorenzo-de-almagro,1,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-02-28,oriente-petrolero,san-lorenzo-de-almagro,0,3,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-02-28,jorge-wilstermann-cochabamba,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-03-13,san-lorenzo-de-almagro,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-03-19,river-plate-buenos-aires,jorge-wilstermann-cochabamba,2,2,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-03-20,san-lorenzo-de-almagro,oriente-petrolero,4,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-03-22,san-lorenzo-de-almagro,jorge-wilstermann-cochabamba,3,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-03-23,river-plate-buenos-aires,oriente-petrolero,7,1,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,R1-G1,1973-03-27,river-plate-buenos-aires,san-lorenzo-de-almagro,0,4,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,SF-G1,1973-04-06,millonarios,club-atletico-independiente,1,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,SF-G1,1973-04-11,millonarios,san-lorenzo-de-almagro,0,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,SF-G1,1973-04-24,san-lorenzo-de-almagro,millonarios,2,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,SF-G1,1973-04-26,club-atletico-independiente,millonarios,2,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,SF-G1,1973-05-05,san-lorenzo-de-almagro,club-atletico-independiente,2,2,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,SF-G1,1973-05-09,club-atletico-independiente,san-lorenzo-de-almagro,1,0,,,https://www.rsssf.org/sacups/copa1973.html,unverified,
+1973,F,1973-05-22,club-atletico-independiente,colo-colo,1,1,40000,"Cordero, Avellaneda",https://www.rsssf.org/sacups/copa1973.html,unverified,"Sa o/g 71, Mendoza 75; referee Lorenzo (Uruguay)"
+1973,F,1973-05-29,colo-colo,club-atletico-independiente,0,0,80000,"Estadio Nacional, Santiago",https://www.rsssf.org/sacups/copa1973.html,unverified,referee Arpi Filho (Brazil)
+1973,F-PO,1973-06-06,club-atletico-independiente,colo-colo,2,1,50000,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1973.html,unverified,"after extra time; Mendoza 25, Caszely 39, Giachello 107; referee Romei (Paraguay)"
+1974,R1-G1,1974-02-28,rosario-central,club-atletico-huracan,1,0,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-05,union-espanola,club-atletico-huracan,1,3,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-07,colo-colo,club-atletico-huracan,1,2,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-12,rosario-central,colo-colo,2,0,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-14,club-atletico-huracan,colo-colo,2,0,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-19,union-espanola,rosario-central,0,1,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-21,colo-colo,rosario-central,1,3,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-03-26,club-atletico-huracan,rosario-central,1,0,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-04-02,rosario-central,union-espanola,4,0,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1,1974-04-04,club-atletico-huracan,union-espanola,5,1,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,R1-G1-PO,1974-04-11,club-atletico-huracan,rosario-central,4,0,,Buenos Aires (city only),https://www.rsssf.org/sacups/copa1974.html,unverified,first place play-off
+1974,SF-G1,1974-09-04,club-atletico-huracan,club-atletico-independiente,1,1,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,SF-G1,1974-09-11,curcc,club-atletico-huracan,1,1,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,SF-G1,1974-09-18,curcc,club-atletico-independiente,2,3,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,SF-G1,1974-09-20,club-atletico-independiente,club-atletico-huracan,3,0,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,SF-G1,1974-09-25,club-atletico-huracan,curcc,0,3,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,SF-G1,1974-10-02,club-atletico-independiente,curcc,1,1,,,https://www.rsssf.org/sacups/copa1974.html,unverified,
+1974,F,1974-10-12,sao-paulo-futebol-clube,club-atletico-independiente,2,1,50000,"Pacaembu, Sao Paulo",https://www.rsssf.org/sacups/copa1974.html,unverified,"Saggioratto 28 / Rocha 48, Mirandinha 50; referee Perez (Peru)"
+1974,F,1974-10-16,club-atletico-independiente,sao-paulo-futebol-clube,2,0,55000,"Cordero, Avellaneda",https://www.rsssf.org/sacups/copa1974.html,unverified,"Bochini 34, Balbuena 48; referee Barreto (Uruguay)"
+1974,F-PO,1974-10-19,club-atletico-independiente,sao-paulo-futebol-clube,1,0,,"Estadio Nacional, Santiago",https://www.rsssf.org/sacups/copa1974.html,unverified,Pavoni 37
+1975,R1-G1,1975-02-28,rosario-central,newells-old-boys,1,1,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-03-07,rosario-central,cerro-porteno,2,1,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-03-07,olimpia-asuncion,newells-old-boys,2,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-03-14,rosario-central,olimpia-asuncion,1,1,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-03-14,cerro-porteno,newells-old-boys,0,1,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-03-21,newells-old-boys,rosario-central,1,1,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-04-04,newells-old-boys,olimpia-asuncion,3,2,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-04-04,cerro-porteno,rosario-central,1,3,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-04-09,newells-old-boys,cerro-porteno,3,2,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1,1975-04-09,olimpia-asuncion,rosario-central,0,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,R1-G1-PO,1975-04-11,rosario-central,newells-old-boys,1,0,,Rosario (city only),https://www.rsssf.org/sacups/copa1975.html,unverified,"first place play-off, Kempes"
+1975,SF-G2,1975-05-06,rosario-central,club-atletico-independiente,2,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,SF-G2,1975-05-21,cruzeiro-esporte-clube,rosario-central,2,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,SF-G2,1975-05-23,cruzeiro-esporte-clube,club-atletico-independiente,2,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,SF-G2,1975-05-30,club-atletico-independiente,rosario-central,2,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,SF-G2,1975-06-03,rosario-central,cruzeiro-esporte-clube,3,1,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,SF-G2,1975-06-06,club-atletico-independiente,cruzeiro-esporte-clube,3,0,,,https://www.rsssf.org/sacups/copa1975.html,unverified,
+1975,F,1975-06-18,union-espanola,club-atletico-independiente,1,0,,"Estadio Nacional, Santiago",https://www.rsssf.org/sacups/copa1975.html,unverified,Ahumada 87
+1975,F,1975-06-25,club-atletico-independiente,union-espanola,3,1,,"Cordero, Avellaneda",https://www.rsssf.org/sacups/copa1975.html,unverified,"goals as printed: Rojas 1-0, Las Heras 1-1, Pavoni 2-1, Bertoni 3-1"
+1975,F-PO,1975-06-29,club-atletico-independiente,union-espanola,2,0,,"Defensores del Chaco, Asuncion",https://www.rsssf.org/sacups/copa1975.html,unverified,"Ruiz Moreno 29, Bertoni 65"
+1976,R1-G1,1976-02-25,river-plate-buenos-aires,estudiantes-la-plata,1,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-01,portuguesa-fc-araure,estudiantes-la-plata,2,2,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-04,deportivo-galicia,river-plate-buenos-aires,0,1,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-05,portuguesa-fc-araure,river-plate-buenos-aires,0,2,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-06,deportivo-galicia,estudiantes-la-plata,0,1,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-23,river-plate-buenos-aires,portuguesa-fc-araure,2,1,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-25,estudiantes-la-plata,portuguesa-fc-araure,3,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-03-30,estudiantes-la-plata,deportivo-galicia,4,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-04-01,river-plate-buenos-aires,deportivo-galicia,4,1,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,R1-G1,1976-04-07,estudiantes-la-plata,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2,1976-05-13,river-plate-buenos-aires,club-atletico-independiente,0,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2,1976-05-26,club-atletico-independiente,curcc,1,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2,1976-06-15,curcc,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2,1976-06-23,club-atletico-independiente,river-plate-buenos-aires,0,1,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2,1976-06-30,river-plate-buenos-aires,curcc,3,0,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2,1976-07-15,curcc,club-atletico-independiente,0,1,,,https://www.rsssf.org/sacups/copa1976.html,unverified,
+1976,SF-G2-PO,1976-07-16,river-plate-buenos-aires,club-atletico-independiente,1,0,,Buenos Aires (city only),https://www.rsssf.org/sacups/copa1976.html,unverified,"first place play-off, P.Gonzalez"
+1976,F,1976-07-21,cruzeiro-esporte-clube,river-plate-buenos-aires,4,1,58720,"Mineirao, Belo Horizonte",https://www.rsssf.org/sacups/copa1976.html,unverified,"Nelinho, Palhinha 2, Valdo / Mas; referee Llobregat (Venezuela)"
+1976,F,1976-07-28,river-plate-buenos-aires,cruzeiro-esporte-clube,2,1,90000,"Monumental, Buenos Aires",https://www.rsssf.org/sacups/copa1976.html,unverified,"J.J.Lopez, P.Gonzalez / Palhinha; referee Martinez Bazan (Uruguay)"
+1976,F-PO,1976-07-30,cruzeiro-esporte-clube,river-plate-buenos-aires,3,2,40000,"Estadio Nacional, Santiago",https://www.rsssf.org/sacups/copa1976.html,unverified,"Nelinho, Ronaldo, Joaozinho / Mas, Urquiza; referee Martinez (Chile)"
+1977,R1-G1,1977-03-09,boca-juniors,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-04-13,river-plate-buenos-aires,curcc,2,1,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-04-14,defensor-montevideo,boca-juniors,0,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-04-20,curcc,boca-juniors,0,1,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-04-21,river-plate-buenos-aires,defensor-montevideo,1,1,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-04-26,curcc,river-plate-buenos-aires,2,2,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-04-28,boca-juniors,defensor-montevideo,2,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-05-11,boca-juniors,curcc,1,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-05-12,defensor-montevideo,river-plate-buenos-aires,0,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,R1-G1,1977-05-18,river-plate-buenos-aires,boca-juniors,0,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,only Boca and River matches of the group staged.
+1977,SF-G1,1977-07-14,boca-juniors,libertad-asuncion,1,0,,,https://www.rsssf.org/sacups/copa1977.html,unverified,
+1977,SF-G1,1977-07-20,libertad-asuncion,boca-juniors,0,1,,,https://www.rsssf.org/sacups/copa1977.html,unverified,
+1977,SF-G1,1977-08-03,deportivo-cali,boca-juniors,1,1,,,https://www.rsssf.org/sacups/copa1977.html,unverified,
+1977,SF-G1,1977-08-16,boca-juniors,deportivo-cali,1,1,,,https://www.rsssf.org/sacups/copa1977.html,unverified,
+1977,F,1977-09-06,boca-juniors,cruzeiro-esporte-clube,1,0,60000,"La Bombonera, Buenos Aires",https://www.rsssf.org/sacups/copa1977.html,unverified,Veglio 3; referee Cerullo (Uruguay)
+1977,F,1977-09-11,cruzeiro-esporte-clube,boca-juniors,1,0,80000,"Mineirao, Belo Horizonte",https://www.rsssf.org/sacups/copa1977.html,unverified,Nelinho 76; referee Orozco (Peru)
+1977,F-PO,1977-09-14,boca-juniors,cruzeiro-esporte-clube,0,0,60000,"Centenario, Montevideo",https://www.rsssf.org/sacups/copa1977.html,unverified,after extra time; Boca won 5-4 on penalties; referee Llobregat (Venezuela)
+1978,R1-G1,1978-06-27,ldu-quito,club-atletico-independiente,1,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-06-27,el-nacional-quito,river-plate-buenos-aires,1,1,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-06-30,el-nacional-quito,club-atletico-independiente,1,2,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-06-30,ldu-quito,river-plate-buenos-aires,0,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-07-05,club-atletico-independiente,river-plate-buenos-aires,0,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-07-11,river-plate-buenos-aires,el-nacional-quito,2,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-07-14,club-atletico-independiente,el-nacional-quito,2,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-07-18,river-plate-buenos-aires,ldu-quito,4,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-07-20,club-atletico-independiente,ldu-quito,2,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1,1978-07-26,river-plate-buenos-aires,club-atletico-independiente,0,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,R1-G1-PO,1978-08-02,river-plate-buenos-aires,club-atletico-independiente,4,1,,Buenos Aires (city only),https://www.rsssf.org/sacups/copa1978.html,unverified,"first place play-off; Luque 2, Passarella, P.Gonzalez / Outes"
+1978,SF-G1,1978-09-19,boca-juniors,river-plate-buenos-aires,0,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,SF-G1,1978-09-24,atletico-mineiro,boca-juniors,1,2,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,SF-G1,1978-09-28,river-plate-buenos-aires,atletico-mineiro,1,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,SF-G1,1978-10-05,boca-juniors,atletico-mineiro,3,1,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,SF-G1,1978-10-08,atletico-mineiro,river-plate-buenos-aires,1,0,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,SF-G1,1978-10-17,river-plate-buenos-aires,boca-juniors,0,2,,,https://www.rsssf.org/sacups/copa1978.html,unverified,
+1978,F,1978-11-23,deportivo-cali,boca-juniors,0,0,50000,"Pascual Guerrero, Cali",https://www.rsssf.org/sacups/copa1978.html,unverified,referee Ortiz (Paraguay)
+1978,F,1978-11-28,boca-juniors,deportivo-cali,4,0,80000,"La Bombonera, Buenos Aires",https://www.rsssf.org/sacups/copa1978.html,unverified,"Perotti 15, 85, Mastrangelo 60, Salinas 71; referee Perez (Peru)"
+1979,R1-G1,1979-03-14,quilmes-atletico-club,club-atletico-independiente,1,2,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-03-20,millonarios,club-atletico-independiente,3,3,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-03-20,deportivo-cali,quilmes-atletico-club,3,2,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-03-23,deportivo-cali,club-atletico-independiente,1,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-03-23,millonarios,quilmes-atletico-club,1,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-04-04,club-atletico-independiente,quilmes-atletico-club,2,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-04-10,quilmes-atletico-club,millonarios,1,2,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-04-10,club-atletico-independiente,deportivo-cali,1,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-04-13,quilmes-atletico-club,deportivo-cali,3,1,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,R1-G1,1979-04-13,club-atletico-independiente,millonarios,4,1,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1,1979-05-10,curcc,club-atletico-independiente,0,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1,1979-05-16,boca-juniors,curcc,1,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1,1979-06-13,club-atletico-independiente,boca-juniors,1,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1,1979-06-20,club-atletico-independiente,curcc,1,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1,1979-06-27,boca-juniors,club-atletico-independiente,2,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1,1979-07-04,curcc,boca-juniors,0,0,,,https://www.rsssf.org/sacups/copa1979.html,unverified,
+1979,SF-G1-PO,1979-07-11,boca-juniors,club-atletico-independiente,1,0,,Buenos Aires (city only),https://www.rsssf.org/sacups/copa1979.html,unverified,"first place play-off, after extra time; Mastrangelo"
+1979,F,1979-07-22,olimpia-asuncion,boca-juniors,2,0,50000,"Defensores del Chaco, Asuncion",https://www.rsssf.org/sacups/copa1979.html,unverified,"Aquino 2, Piazza 27; referee Castro (Chile)"
+1979,F,1979-07-27,boca-juniors,olimpia-asuncion,0,0,65000,"La Bombonera, Buenos Aires",https://www.rsssf.org/sacups/copa1979.html,unverified,referee Cardellino (Uruguay); Olimpia won 2-0 on aggregate
+1980,R1-G1,1980-02-27,river-plate-buenos-aires,velez-sarsfield,0,0,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-03-01,atletico-chalaco,velez-sarsfield,0,2,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-03-11,river-plate-buenos-aires,sporting-cristal,3,2,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-03-14,velez-sarsfield,sporting-cristal,2,0,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-03-27,velez-sarsfield,atletico-chalaco,5,2,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-03-27,river-plate-buenos-aires,atletico-chalaco,3,0,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-04-09,sporting-cristal,velez-sarsfield,0,1,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-04-15,sporting-cristal,river-plate-buenos-aires,1,2,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-04-18,atletico-chalaco,river-plate-buenos-aires,0,2,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1,1980-04-25,velez-sarsfield,river-plate-buenos-aires,0,0,,,https://www.rsssf.org/sacups/copa1980.html,unverified,
+1980,R1-G1-PO,1980-05-08,velez-sarsfield,river-plate-buenos-aires,1,1,,Avellaneda (ground not named),https://www.rsssf.org/sacups/copa1980.html;https://en.wikipedia.org/wiki/1980_Copa_Libertadores,differs,after extra time; Damiano / R.Diaz; Velez through on group goal difference. RSSSF prints 8 May; es Wikipedia prints 28 April at Avellaneda; date staged per RSSSF
+1980,SF-G1,1980-06-13,velez-sarsfield,sport-club-internacional-porto-alegre,0,1,,,https://www.rsssf.org/sacups/copa1980.html,unverified,"America assumed America de Cali (only ""America"" printed), unconfirmed."
+1980,SF-G1,1980-06-18,america-de-cali,velez-sarsfield,0,0,,,https://www.rsssf.org/sacups/copa1980.html,unverified,"America assumed America de Cali (only ""America"" printed), unconfirmed."
+1980,SF-G1,1980-06-25,sport-club-internacional-porto-alegre,velez-sarsfield,3,1,,,https://www.rsssf.org/sacups/copa1980.html,unverified,"America assumed America de Cali (only ""America"" printed), unconfirmed."
+1980,SF-G1,1980-07-16,velez-sarsfield,america-de-cali,0,0,,,https://www.rsssf.org/sacups/copa1980.html,unverified,"America assumed America de Cali (only ""America"" printed), unconfirmed."

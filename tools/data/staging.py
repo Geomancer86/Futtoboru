@@ -331,12 +331,26 @@ def fold(staging: Path, fid: str) -> Result:
             continue
         top_path = staging / rel
         top = read(top_path) if top_path.exists() else None
+        # A proposal file with no top-level copy yet is copied verbatim: keyed by `key_of` its per-row lists (coach spells,
+        # president terms: one club, many rows) collapsed into one row per club (RB3-ARG-COACH 461 -> 50, 2026-12-10).
+        if rel.startswith("proposed/") and top is None:
+            rows = data.get("corrections") if isinstance(data, dict) else data
+            if isinstance(rows, list):  # an incoming correction is never applied yet (see below)
+                rows[:] = [{k: v for k, v in r.items() if k != "applied"} if isinstance(r, dict) and "field" in r
+                           and "new" in r else r for r in rows]
+            res.outputs[rel] = data
+            stats["new"] += len(data) if isinstance(data, list) else 1
+            continue
         # Lanes sometimes wrap a proposed list as {note, corrections: [...]}: fold the list inside.
         if rel.startswith("proposed/"):
             if isinstance(data, dict) and isinstance(data.get("corrections"), list):
                 data = data["corrections"]
             if isinstance(top, dict) and isinstance(top.get("corrections"), list):
                 top = top["corrections"]
+            # ... or a club list as {batch, clubs: [...]} (RB3-ARG-REG73/REG81 new_clubs.json): kept whole, the fold
+            # dropped every club in it as "differs from the top-level file" (RB3-FOLD-1210, 2026-12-10).
+            if isinstance(top, list) and isinstance(data, dict) and isinstance(data.get("clubs"), list):
+                data = data["clubs"]
             # An incoming correction is never applied yet: a lane copying "applied": true from its scratch run made
             # `corrections` skip it (R-508, R-744; R-747 drift review, 2026-12-04).
             if isinstance(data, list):
