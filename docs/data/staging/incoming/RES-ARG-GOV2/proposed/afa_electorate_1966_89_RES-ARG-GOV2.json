@@ -1,0 +1,238 @@
+{
+ "batch": "RES-ARG-GOV2",
+ "note": "Electorate/procedure 1966-89. AFA Cronicas PDFs are match lineups and print no governance. Dead: 1986.pdf 404. No wrongdoing attributed.",
+ "rows": [
+  {
+   "period": "1966-1969",
+   "field": "body",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1966-1969",
+   "field": "membership",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1966-1969",
+   "field": "votes",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1966-1969",
+   "field": "term",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1966-1969",
+   "field": "selection procedure",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1966-1969",
+   "field": "statute",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1970-1973",
+   "field": "body",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1970-1973",
+   "field": "membership",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1970-1973",
+   "field": "votes",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1970-1973",
+   "field": "term",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1970-1973",
+   "field": "selection procedure",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1970-1973",
+   "field": "statute",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1976",
+   "field": "body",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1976",
+   "field": "membership",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1976",
+   "field": "votes",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1976",
+   "field": "term",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1976",
+   "field": "selection procedure",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1976",
+   "field": "statute",
+   "value": "not printed",
+   "quote": "no hit for asamblea/consejo directivo/comite ejecutivo/estatuto/delegad/votos/interven (governance sense) in the year texts read",
+   "source": "AFA Cronicas y Estadisticas PDFs historical-lineups.com 1966-1973,1976 (PyMuPDF, 2 passes: regex line search + page read), years: 1966 (84 pp), 1967 (172), 1968 (178), 1969 (168), 1970 (163), 1971 (179), 1972 (179), 1973 (176), 1976 (195)",
+   "verified": "not printed (two passes: regex hits all non-governance, e.g. 1968 p.3 'intervencion de conjuntos del interior' = clubs taking part; 1976 p.2 'eleccion de canchas')"
+  },
+  {
+   "period": "1968",
+   "field": "membership",
+   "value": "interior-league clubs took part in AFA tournaments (Nacional, Promocional)",
+   "quote": "\"el Nacional y el Promocional con la intervencion de conjuntos del interior\"",
+   "source": "AFA Cronicas 1968 PDF p.3",
+   "verified": "verified (two passes); this is tournament entry, not electorate or votes"
+  },
+  {
+   "period": "1966-07-10..1968-07-11",
+   "field": "selection procedure",
+   "value": "called by de facto president Ongania 'para encargarle la intervencion de la AFA'; delegates/Asamblea role not printed",
+   "quote": "(es Suarez page as read in RES-ARG-GOV, once)",
+   "source": "es.wikipedia.org Valentin Suarez via origin/ws/R-RES-ARG-GOV RESEARCH.md",
+   "verified": "differs (en labels 1967-74 entries 'interventor'; es AFA text does not); no legal basis printed"
+  },
+  {
+   "period": "1968-1973",
+   "field": "selection procedure",
+   "value": "short presidencies (Ramos Ruiz, Porri, Ferrari, Oneto Gaona, D'Onofrio); how each was chosen: not printed",
+   "quote": "list only",
+   "source": "es.wikipedia.org AFA presidents table (RES-ARG-GOV twice; this batch es AFA page read again: list only)",
+   "verified": "not printed"
+  },
+  {
+   "period": "1976-03-24..1976-04",
+   "field": "selection procedure",
+   "value": "Bracuto removed under the Proceso dictatorship; Wiedrich held the presidency just over a month",
+   "quote": "\"Proceso de Reorganizacion Nacional\" had earlier removed his predecessor, David Bracutto",
+   "source": "es.wikipedia.org/wiki/Alfredo_Cantilo (once)",
+   "verified": "verified with RES-ARG-GOV (Bracuto to 24 Mar 1976, Wiedrich interim); by whom and legal basis not printed"
+  },
+  {
+   "period": "1976-04-26",
+   "field": "selection procedure",
+   "value": "Cantilo elected AFA president by unanimous vote; Asamblea composition, delegates, tallies not printed",
+   "quote": "\"Fue elegido presidente de la AFA el 26 de abril de 1976\"; \"por votacion unanime, lo consagro como presidente de la AFA\"",
+   "source": "es.wikipedia.org/wiki/Alfredo_Cantilo (once)",
+   "verified": "differs: term start 3 May 1976 in infobox and AFA table vs elected 26 Apr 1976 in body (not reconciled)"
+  },
+  {
+   "period": "1976-1979",
+   "field": "term",
+   "value": "Cantilo in office to April 1979",
+   "quote": "infobox 6 abril 1979; body \"Ejercio el cargo hasta el 16 de abril de 1979\"",
+   "source": "es.wikipedia.org/wiki/Alfredo_Cantilo; es AFA presidents table 3 May 1976-6 Apr 1979",
+   "verified": "differs (6 vs 16 Apr 1979, keep both)"
+  },
+  {
+   "period": "1979-04",
+   "field": "selection procedure",
+   "value": "Cantilo did not stand again; Grondona named/elected by the AFA's leaders",
+   "quote": "\"No se postulo a la reeleccion en su cargo\"; Grondona \"designado presidente de la Asociacion del Futbol Argentino\" \"con el importante apoyo de Carlos Alberto Lacoste\"",
+   "source": "es.wikipedia.org Alfredo_Cantilo and Julio_Grondona, once each; en Julio_Grondona once",
+   "verified": "differs: es Cantilo says the leaders elected him, es Grondona says 'designado', en says 'elected to succeed Huracan's David Bracuto' (omits Cantilo); who designated, Asamblea, votes: not printed"
+  },
+  {
+   "period": "1979-1989",
+   "field": "selection procedure",
+   "value": "Grondona continuous president; re-election dates, votes, terms 1980-89: not printed",
+   "quote": "\"de manera ininterrumpida, desde 1979 hasta la fecha de su muerte\"",
+   "source": "es.wikipedia.org/wiki/Julio_Grondona (once); es AFA page to char 154552 (two chunks); en Julio_Grondona",
+   "verified": "not printed (three pages; 1986 era remains a gap)"
+  },
+  {
+   "period": "1986",
+   "field": "body",
+   "value": "Asamblea, Comite Ejecutivo, voting: not printed; the 1986 AFA Cronicas PDF URL returned 404 (dead, not retried)",
+   "quote": "n/a",
+   "source": "historical-lineups.com 1986.pdf 404",
+   "verified": "not printed"
+  },
+  {
+   "period": "1980-1989",
+   "field": "statute",
+   "value": "no statute text or date for 1966-1989 on any page read; only dated statute is 24 Feb 2017 (mod. 19 May 2020)",
+   "quote": "\"Segun el Estatuto aprobado el 24 de febrero de 2017 y modificado el 19 de mayo de 2020\"",
+   "source": "es.wikipedia.org AFA page 'Organos'",
+   "verified": "not printed for the period (2017 statute is outside scope, staging only)"
+  },
+  {
+   "period": "1966-1989",
+   "field": "votes",
+   "value": "votes per delegate/club, delegates per club/division/league, interior-league seats: not printed anywhere read",
+   "quote": "n/a",
+   "source": "all sources above",
+   "verified": "not printed"
+  }
+ ]
+}
