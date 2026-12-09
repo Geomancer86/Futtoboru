@@ -303,7 +303,7 @@ public final class ClubStature {
         }
         if (place != null && size > 0) {
             double frac = size == 1 ? 1 : clamp01((double) (size - place) / (size - 1));
-            int level = com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, league); // C2-05b: per pyramid (a missing level read 1)
+            int level = com.rndmodgames.futtoboru.engine.season.Leagues.effectiveLevelOf(game, league); // ARG67-04b: a regional league ranks below the national ones
             double target = level <= 1 ? 40 + 60 * frac : 10 + 50 * frac;
             d += PLACE_PULL * (target - now);
         }

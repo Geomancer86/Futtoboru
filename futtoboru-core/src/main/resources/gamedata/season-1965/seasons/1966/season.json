@@ -37,7 +37,60 @@
         "notes": "Matches mostly on Sundays, with some Wednesday, Thursday, Friday and Saturday dates printed; no no-match day is printed."
       },
       "notes": "Calendar-year season: label 1966, every month in the start year (inverted). ER66-06b (D31): the season turns on 1 January as 1965 does (without it the 1966 season ran on to 1 May 1967 and 1967 was never made); ER66-06c: staged here so a pack rebuild keeps it.",
-      "rollover": "01-01"
+      "rollover": "01-01",
+      "cups": [
+        {
+          "competition": "copa-argentina",
+          "opens": {
+            "onOrAfter": "01-02",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "ARG67-19: the entry day is not printed; a placeholder Monday at the year's turn, before the first draw."
+          },
+          "firstDraw": {
+            "onOrAfter": "01-20",
+            "weekday": "monday",
+            "confidence": "placeholder",
+            "notes": "ARG67-19: the draw day is not printed; a placeholder Monday before the first round (5 February 1969)."
+          },
+          "laterDraws": "open-draw",
+          "drawDaysAfterRound": 2,
+          "properFrom": "02-05",
+          "daysBetweenRounds": 14,
+          "maxEarlyRounds": 0,
+          "roundDays": [
+            "02-05",
+            "02-12",
+            "07-09",
+            "07-16",
+            "07-23"
+          ],
+          "legPairs": [
+            "02-05",
+            "02-10",
+            "02-12",
+            "02-19",
+            "07-09",
+            "07-13",
+            "07-16",
+            "07-20",
+            "07-23",
+            "07-27"
+          ],
+          "final": {
+            "onOrBefore": "07-27",
+            "weekday": "sunday",
+            "confidence": "unverified",
+            "source": "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+            "notes": "1969: the final's two legs on 23 and 27 July at El Gasometro (es Copa_Argentina_1969)."
+          },
+          "sources": [
+            "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+            "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+          ],
+          "notes": "ARG67-19 (es Copa_Argentina_1969): dieciseisavos 5-10 Feb, octavos 12-20 Feb, cuartos 9-13 Jul, semifinales 16-20 Jul, final 23 and 27 Jul 1969 (first-leg days and the days of the second legs are the first and last printed day of each window: placeholder, D30). The 1970 edition reuses these days: the real 1970 cup ran 4 March 1970 to March 1971 (es Copa_Argentina_1970), which a calendar-year season cannot hold (placeholder). The game's dates come from these rules, never from the real fixture list (D17)."
+        }
+      ]
     }
   ],
   "editions": [

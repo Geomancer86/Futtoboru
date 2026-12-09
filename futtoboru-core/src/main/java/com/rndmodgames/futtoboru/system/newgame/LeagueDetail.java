@@ -322,7 +322,7 @@ public final class LeagueDetail {
         if (country == null && Leagues.isTopOf(game, league, Leagues.legacyPyramid())) {
             country = "england"; // a save made before leagues carried their country: the Football League
         }
-        return new Place(id, country, Leagues.levelOf(game, league));
+        return new Place(id, country, Leagues.effectiveLevelOf(game, league));
     }
 
     private static Place placeOf(GameData data, String id) {

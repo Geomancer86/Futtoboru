@@ -15,10 +15,39 @@ class DatedCountryRowsTests {
 
     @Test
     void modernPointsFrom1981ForTheDatedCountries() {
-        assertFalse(EraRules.on(LocalDate.of(1980, 12, 31), "england", TableRules.MODERN_POINTS));
-        assertTrue(EraRules.on(LocalDate.of(1981, 1, 1), "england", TableRules.MODERN_POINTS));
-        assertTrue(EraRules.on(LocalDate.of(1990, 1, 1), "argentina", TableRules.MODERN_POINTS));
-        assertFalse(EraRules.on(LocalDate.of(1990, 1, 1), "testland", TableRules.MODERN_POINTS));
+        assertFalse(TableRules.modern(LocalDate.of(1981, 6, 30), "football-league"));
+        assertTrue(TableRules.modern(LocalDate.of(1981, 9, 1), "football-league"));
+        assertFalse(TableRules.modern(LocalDate.of(1990, 1, 1), "argentine-primera-division"));
+        assertFalse(TableRules.modern(LocalDate.of(1990, 1, 1), "scottish-league"));
+        assertTrue(TableRules.modern(LocalDate.of(1995, 9, 1), "scottish-league"));
+        assertTrue(TableRules.modern(LocalDate.of(1995, 9, 1), "argentine-primera-division"));
+        assertEquals(3, TableRules.at(LocalDate.of(1981, 9, 1), "football-league").points()[0]);
+        assertEquals(2, ScriptsManagerPoints.winFor(LocalDate.of(1990, 1, 1), "argentine-primera-division"));
+        assertEquals(3, ScriptsManagerPoints.winFor(LocalDate.of(1981, 9, 1), "football-league"));
+    }
+
+    /** The league rules a new career gets for a competition on a day (TableRules.leagueRules, as ScriptsManager asks). */
+    private static final class ScriptsManagerPoints {
+        static int winFor(LocalDate day, String competition) {
+            com.rndmodgames.futtoboru.data.CompetitionRules fallback = com.rndmodgames.futtoboru.data.CompetitionRules
+                    .fromEra(EraRules.at(day, competition));
+            return TableRules.leagueRules(day, competition, fallback).getPointsForWin();
+        }
+    }
+
+    @Test
+    void argentinaGoverningBodiesResolveByDate() {
+        assertEquals(java.util.List.of("federacion-argentina-de-football", "argentine-association-football-league"),
+                GoverningBodies.inForce("argentina", LocalDate.of(1913, 5, 1)));
+        assertTrue(GoverningBodies.inForce("argentina", LocalDate.of(1920, 5, 1))
+                .contains("asociacion-amateurs-de-football"));
+        assertEquals("asociacion-amateurs-argentina-de-football",
+                GoverningBodies.inForce("argentina", LocalDate.of(1928, 5, 1)).get(0));
+        assertEquals("liga-argentina-de-football", GoverningBodies.inForce("argentina", LocalDate.of(1932, 5, 1)).get(0));
+        assertEquals("asociacion-del-football-argentino",
+                GoverningBodies.inForce("argentina", LocalDate.of(1935, 5, 1)).get(0));
+        assertEquals("Liga Argentina de Football", GoverningBodies.name("liga-argentina-de-football"));
+        assertTrue(GoverningBodies.inForce("testland", LocalDate.of(1932, 5, 1)).isEmpty());
     }
 
     @Test

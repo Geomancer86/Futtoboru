@@ -78,7 +78,12 @@ class SavedGameInto1890Test {
 
     @Test
     void anEighteenEightyNineSaveWalksIntoEighteenNinety() throws Exception {
-        PlayerBot bot = PlayerBot.loaded(app, SavedGameThroughRolloverTest.load(), 1888);
+        SaveGame fixture = SavedGameThroughRolloverTest.load();
+        // DC-03c: a league is founded only in a career that ticked its country; the 1888 fixture predates Ireland's tick
+        List<com.rndmodgames.futtoboru.data.Country> ticked = new ArrayList<>(fixture.getSelectedCountries());
+        ticked.add(com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance().getCountryByDataId("ireland"));
+        fixture.setSelectedCountries(ticked);
+        PlayerBot bot = PlayerBot.loaded(app, fixture, 1888);
         List<String> errors = new ArrayList<>();
         Log.ErrorListener listener = (category, tag, message, error) -> errors
                 .add(category + "/" + tag + ": " + message + (error != null ? " (" + error + ")" : ""));

@@ -78,6 +78,7 @@ public class MainGameMenuTable extends VisTable {
     /** DESK-01d: match day in one press: the match is played, the day goes on and the result is told by the ticker */
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
+    private boolean drawButtonWired;
     /** FIX-SUCCESSION-CHOICE: opens the full-screen succession choice (or the career summary) */
     VisTextButton successionButton = new VisTextButton(LanguageModLoader.getValue("succession_topbar_button"));
     /** UX-01: returns to the page Back left (Alt+Right, the mouse's forward button) */
@@ -722,23 +723,18 @@ public class MainGameMenuTable extends VisTable {
             // Button text: "INBOX -> DRAW"
             drawButton.setDisabled(false);  // Enable button
             
-            // Set up draw button listener if not already set
-            // Q-01: the capture listeners (a Button always has its ClickListener in getListeners(), so the old
-            // getListeners().size == 0 check never added this one and the button did nothing)
-            if (drawButton.getCaptureListeners().size == 0) {
-                drawButton.addCaptureListener(new InputListener() {
+            // Q-01: one ChangeListener (the screen harness's assertButtonsListen sees it; the old capture listener
+            // worked but looked unwired); added once
+            if (!drawButtonWired) {
+                drawButtonWired = true;
+                drawButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                     @Override
-                    public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                        return true;
-                    }
-                    
-                    @Override
-                    public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+                    public void changed(ChangeEvent event, Actor actor) {
                         openMandatoryDraw();
                     }
                 });
             }
-            
+
             setActions(drawButton, drawButton);
             
             break;

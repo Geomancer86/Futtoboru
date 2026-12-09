@@ -1,0 +1,703 @@
+[
+  {
+    "club": "all-boys-santa-rosa",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969,
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "vicente-bagnulo-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "domingo-carricaberry-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "altos-hornos-zapla",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "juan-cabillon-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "angel-pedevilla-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "americo-tesorieri-catamarca",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "alberto-freschi-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "jose-rua-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "lipton-corrientes",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "arcadio-arrieta-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "carlos-garasini-1899",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "los-andes-san-juan",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "fernando-masantonio-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "lorenzo-maglio-1907",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "sarmiento-santiago-del-estero",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "leon-damico-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "ricardo-marapodi-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "sportivo-belgrano-san-francisco",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "angel-martinez-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "rodolfo-paternoster-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "sporting-punta-alta",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "luis-griffa-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "jorge-gayol-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "atenas-santo-tome",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "juan-garcia-perez-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "ernesto-torres-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "argentinos-del-norte-tucuman",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "claudio-areso-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "ramon-hayes-1899",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "central-norte-argentino-chaco",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "oscar-valussi-1917",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "mariano-zumelzu-1903",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "colon-juniors-san-juan",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "laureano-marvezzi-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "atilio-cesarini-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "juventud-unida-san-luis",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "manuel-kolbowski-1908",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "lorenzo-cancino-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "atletico-palmira-mendoza",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "rene-grillo-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "pedro-de-cesari-1907",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "quilmes-mar-del-plata",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "ernesto-varallo-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "julio-de-jonge-1904",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "rosario-puerto-belgrano",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "jose-masantonio-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "ernesto-libonatti-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "club-atletico-tucuman",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "jose-diaz-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "vicente-canteli-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "godoy-cruz-antonio-tomba",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "arnaldo-pizarro-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    },
+    "president": "obdulio-vacca-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
+      ]
+    }
+  },
+  {
+    "club": "club-atletico-central-norte-salta",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1969,
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "alberto-cucchiaroni-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "ennis-vivaldo-1899",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1969",
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "francisco-soriva-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "luis-zumelzu-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  },
+  {
+    "club": "club-atletico-mitre-santiago-del-estero",
+    "band": 3,
+    "currency": "ars-mn",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500,
+    "copaArgentina": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+    ],
+    "notes": "ARG67-19: an invited interior club of the Copa Argentina (years in `copaArgentina`, sourced); in the 1965 world in no league so the cup can take it. Money: the band-3 median of club_setup_ARG65-03 (m$n, placeholder D30); squad and ground generated.",
+    "manager": "antonio-rial-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    },
+    "president": "vicente-rodriguez-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Copa_Argentina_1970"
+      ]
+    }
+  }
+]

@@ -130,6 +130,21 @@ class IrishLeagueFoundingTests extends BaseTest {
         assertEquals(56, fixtures.size(), "a double round robin of 8 clubs, 14 games each");
     }
 
+    /** FIX-IRISH1890: founding follows the career's ticked countries, also in a game that was saved and loaded. */
+    @Test
+    void theLeagueIsFoundedOnlyWhereIrelandIsTicked() {
+        SaveGame g = newGame().game();
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        g.setGameDate(FOUNDED);
+        assertEquals(1, LeagueFoundingDay.daily(new LeagueFoundingDay.Context(g, db, application.random(), null),
+                g.getGameDate()).size(), "Ireland ticked: founded");
+        SaveGame without = newGame().game();
+        without.getSelectedCountries().removeIf(c -> "ireland".equals(c.getDataId()));
+        without.setGameDate(FOUNDED);
+        assertTrue(LeagueFoundingDay.daily(new LeagueFoundingDay.Context(without, db, application.random(), null),
+                without.getGameDate()).isEmpty(), "Ireland not ticked: no Irish League");
+    }
+
     /**
      * PACK-89 (the 1888 bot's "squad man has no engagement" on 17 March 1890): a founder short of men in mid-season
      * (Clarence has no squad in the data) engages every man it signs from the founding day, not from 1 May.

@@ -469,6 +469,22 @@ public final class AiParams {
     /** The backs' offside line steps up in fits and starts: knob-equivalent noise x the backs' cohesion deficit. */
     public double understandingLineNoise = 0.15;
 
+    // TAC66-07 (D84 Q-4, placeholders D30): the back four's coordinated offside trap
+    /** Metres the back four steps up together when the trap is sprung (times the {@code trapStep} knob). */
+    public double trapStepM = 12;
+    /** Seconds the four hold the stepped-up line after the leader's last call. */
+    public double trapHoldS = 2.5;
+    /** The ball must move at least this fast (m/s) for the leader to call it (a pass or a carry turned back). */
+    public double trapTriggerSpeed = 3;
+    /** A square ball counts: its speed toward our goal may be up to this share of its speed. */
+    public double trapSquareShare = 0.25;
+    /** The ball must be at least this far ahead of the line (m) for the step to pay. */
+    public double trapBallAheadM = 8;
+    /** Chance per call that one man misses the step, with the backs as one (cohesion and familiarity at neutral). */
+    public double trapMisstepBase = 0.08;
+    /** Extra misstep chance per unit of the backs' cohesion or the side's familiarity deficit (the larger). */
+    public double trapMisstepGain = 0.5;
+
     /** B-15: the noise factor behind his back for a man of this perception share (see {@link #behindPerceptionGain}). */
     public double behindScale(double perception) {
         double f = behindFactor * (1 + behindPerceptionGain * (0.5 - perception));
@@ -622,6 +638,9 @@ public final class AiParams {
                 && understandingSpellRate <= 1 && understandingLeadProtect >= 0 && understandingLeadProtect <= 1
                 && understandingDriftM >= 0 && understandingDutyLoss >= 0 && understandingDutyLoss <= 1
                 && understandingIndependentShare >= 0 && understandingLineNoise >= 0, "understanding (TAC-08)");
+        req(trapStepM >= 0 && trapHoldS >= 0 && trapTriggerSpeed >= 0 && trapSquareShare >= 0 && trapSquareShare <= 1
+                && trapBallAheadM >= 0 && trapMisstepBase >= 0 && trapMisstepBase <= 1 && trapMisstepGain >= 0,
+                "offside trap (TAC66-07)");
         req(rankSelfSigmaS >= 0, "shared ranking (A-07)");
         req(spotEveryS > 0 && spotsCombination >= 0 && spotsCombination <= 3 && spotsDribbling >= 0
                 && spotsDribbling <= 3 && spotCols >= 1 && spotRows >= 2 && spotColStepM > 0 && spotPassMps > 0

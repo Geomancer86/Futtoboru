@@ -1040,6 +1040,11 @@ public class DatabaseLoader {
             int n = 0;
             for (com.badlogic.gdx.utils.JsonValue c = own == null ? null : own.child; c != null; c = c.next, n++) {
                 String country = first(r.refs("countryCalendars[" + n + "].country"));
+                // ARG67-04: a regional body's own calendar (`body`, an authority id) is keyed by the body
+                String body = c.getString("body", null);
+                if (body != null) {
+                    country = body;
+                }
                 if (country == null) {
                     continue; // unknown country (reported by GameData)
                 }
@@ -1348,6 +1353,9 @@ public class DatabaseLoader {
                         continue;
                     }
                     edition.getParticipantClubsIds().add(club.getId());
+                }
+                if (namesOnlyRegional(data, competition, leftOut, e, season.getDataId())) {
+                    continue; // ARG67-04: a regional division whose clubs are not all in the world: names only
                 }
                 logLeftOut(e, season.getDataId(), leftOut);
                 sourcedQualifying(e, edition);
@@ -1721,6 +1729,9 @@ public class DatabaseLoader {
                     continue;
                 }
                 edition.getParticipantClubsIds().add(club.getId());
+            }
+            if (namesOnlyRegional(data, competition, leftOut, e, r.id())) {
+                continue; // ARG67-04: names only
             }
             logLeftOut(e, r.id(), leftOut);
             sourcedQualifying(e, edition);
@@ -2172,7 +2183,20 @@ public class DatabaseLoader {
      * START65-09: a squad's own posts in the data: the man in its top post, its chairman (both people.json records,
      * sourced or labelled placeholders) and its yearly wage bill in its own money; any of them may be null.
      */
-    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill) {
+    public record SquadPosts(Person manager, Person president, java.math.BigDecimal wageBill, boolean secretaryRun,
+            java.time.LocalDate secretaryRunUntil) {
+    }
+
+    /** CLUB-NOMGR: true when the start squad of this club (data id) says it is run by a secretary and committee */
+    public boolean isSecretaryRun(String clubDataId) {
+        return isSecretaryRun(clubDataId, null);
+    }
+
+    /** CLUB-NOMGR-b: as above, but false from the squad's {@code managerPostUntil} day (the board appoints a manager) */
+    public boolean isSecretaryRun(String clubDataId, java.time.LocalDate date) {
+        SquadPosts p = getSquadPosts(clubDataId);
+        return p != null && p.secretaryRun()
+                && (date == null || p.secretaryRunUntil() == null || date.isBefore(p.secretaryRunUntil()));
     }
 
     /** START65-09: the posts the start season's squad of this club (data id) names, or null when it names none */
@@ -2230,10 +2254,13 @@ public class DatabaseLoader {
                 club.setForeignGuarantee(sq.decimal("foreignGuarantee"));
             }
             // START65-09: the squad's own top post and chairman (people.json), for the start (PackPosts)
-            if (sq.ref("manager") != null || sq.ref("president") != null) {
+            boolean secretaryRun = "secretary".equals(sq.str("managerPost", null));
+            if (sq.ref("manager") != null || sq.ref("president") != null || secretaryRun) {
                 squadPosts.put(club.getDataId(), new SquadPosts(personsByDataId.get(sq.ref("manager")),
                         personsByDataId.get(sq.ref("president")),
-                        sq.has("wageBill") ? sq.decimal("wageBill") : null));
+                        sq.has("wageBill") ? sq.decimal("wageBill") : null, secretaryRun,
+                        secretaryRun && sq.str("managerPostUntil", null) != null
+                                ? java.time.LocalDate.parse(sq.str("managerPostUntil", null)) : null));
             }
             if (sq.ref("currency") != null && sq.has("balance")) { // ARG65-08: books stated in the pack's own money
                 packBooks.put(club.getDataId(), new com.rndmodgames.futtoboru.engine.finances.PackBooks.Row(
@@ -2938,6 +2965,22 @@ public class DatabaseLoader {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /**
+     * ARG67-04: true for the edition of a regional division (a {@code kind: regional} body's pyramid) that lists a
+     * club the world does not hold (no squad): the division is names only that season (a seeded table, no league), so
+     * the edition is neither played nor scripted (logged once, not as an error)
+     */
+    private static boolean namesOnlyRegional(GameData data, Competition competition, List<String> leftOut,
+            DataRecord edition, String season) {
+        if (leftOut.isEmpty() || competition == null || !com.rndmodgames.futtoboru.engine.season.RegionalLeagues
+                .isRegionalDivision(data, competition.getDataId())) {
+            return false;
+        }
+        Log.info(Log.DATA_LOADING, edition.where() + ": regional division " + competition.getDataId() + " is names only in "
+                + season + " (" + leftOut.size() + " clubs without a squad)");
+        return true;
     }
 
     /** POL-29: clubs with no squad in a season are left out of its edition: one summary line (log file), never stderr */

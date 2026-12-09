@@ -1,0 +1,233 @@
+package com.rndmodgames.futtoboru.engine.team;
+
+import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Map;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.SetPieceTakers;
+import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.TeamShape;
+import com.rndmodgames.futtoboru.data.TeamSheet;
+import com.rndmodgames.futtoboru.engine.club.BoardTraits;
+import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.tactics.AiLeanings;
+import com.rndmodgames.futtoboru.engine.tactics.RoleCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue;
+import com.rndmodgames.futtoboru.engine.tactics.TacticEra;
+import com.rndmodgames.futtoboru.system.SaveGame;
+
+/**
+ * TAC66-16 (D84 Q-6, TACTICS_MODERN.md 3c): how an AI club picks the modern instructions, by <b>identity first, then
+ * manager trait</b>. Only on the modern sheet ({@link TacticEra#modernSheet}); on any other season every method does
+ * nothing, so 1888-1964 AI sheets are untouched. No year or country in this class: the gates are those of the
+ * catalogue and the roles ({@link TacticEra}) and the dated rows of {@code tactics/modern_identities.json}.
+ * <ol>
+ *   <li>The club's sourced identity of the day ({@link AiLeanings#identity}): its shape (when printed) and steps.</li>
+ *   <li>The manager trait's leanings ({@code tactics/leanings.json}), only for settings the identity left alone, one
+ *       seeded draw per club, season and setting (the same answer in the preview and at kick-off).</li>
+ *   <li>Roles from skills: a man gets a role only where his skills reach the rule's minimum and his place fits.</li>
+ *   <li>A named marker on the opponent's danger man, when the identity or the trait says so and he rates clearly
+ *       above the rest (as the club's own judges see him).</li>
+ * </ol>
+ * All numbers are placeholders (D30).
+ */
+final class AiModern {
+
+    /** the root of every draw here (a fixed number: a pick depends on club, season and setting only) */
+    static final long SEED = 0x7AC6616L;
+
+    private AiModern() {
+    }
+
+    /** The club's sourced identity on {@code when}, or null (also null off the modern sheet). */
+    static AiLeanings.Identity identity(Club club, LocalDateTime when, int season, String country) {
+        if (club == null || when == null || !TacticEra.modernSheet(season, country)) {
+            return null;
+        }
+        return AiLeanings.loadDefault().identity(club.getDataId(), when.toLocalDate());
+    }
+
+    /**
+     * The identity's steps, then the trait's leanings, set on {@code played}. @return the identity of the day (or null)
+     * for the later steps
+     */
+    static AiLeanings.Identity settings(Club club, Tactic played, LocalDateTime when, int season, String country) {
+        AiLeanings.Identity identity = identity(club, when, season, country);
+        if (!TacticEra.modernSheet(season, country)) {
+            return null;
+        }
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        List<String> fixed = new ArrayList<>();
+        if (identity != null) {
+            for (Map.Entry<String, String> s : identity.settings().entrySet()) {
+                TacticCatalogue.Setting setting = catalogue.setting(s.getKey());
+                TacticCatalogue.Step step = setting != null ? setting.step(s.getValue()) : null;
+                if (step == null || !step.allowedIn(season, country)) {
+                    continue; // a step the season or country has not opened is left out
+                }
+                fixed.add(s.getKey());
+                if (!setting.defaultId().equals(step.id())) {
+                    played.setStep(s.getKey(), step.id());
+                }
+            }
+        }
+        AiLeanings.TraitLean lean = AiLeanings.loadDefault().trait(BoardTraits.managerOf(club));
+        if (lean != null) {
+            for (AiLeanings.Lean l : lean.settings()) {
+                TacticCatalogue.Setting setting = catalogue.setting(l.setting());
+                TacticCatalogue.Step step = setting != null ? setting.step(l.step()) : null;
+                if (step == null || !step.allowedIn(season, country) || fixed.contains(l.setting())
+                        || played.getStep(l.setting()) != null) {
+                    continue;
+                }
+                if (draw(club, season, "lean:" + l.setting()) < l.weight()) {
+                    played.setStep(l.setting(), step.id());
+                }
+            }
+        }
+        return identity;
+    }
+
+    /**
+     * Roles from skills: for each rule of {@code leanings.json}, the man (of the sheet's outfield slots, no role yet)
+     * whose skills fit best, if they reach the minimum, takes the role; one man per role. A role the era has not
+     * opened, or no slot of its places, is skipped.
+     */
+    static void roles(Tactic played, TeamSheet sheet, Map<Long, Player> squad, int season, String country) {
+        if (!TacticEra.modernSheet(season, country)) {
+            return;
+        }
+        RoleCatalogue roles = RoleCatalogue.loadDefault();
+        TeamShape shape = played.getShape();
+        for (AiLeanings.RoleRule rule : AiLeanings.loadDefault().roleRules()) {
+            RoleCatalogue.Role role = roles.role(rule.role());
+            if (role == null || !role.allowedIn(season, country)) {
+                continue;
+            }
+            int bestSlot = -1;
+            double best = -1;
+            for (int slot = 1; slot < TeamShape.SLOTS; slot++) {
+                Long id = sheet.getPlayerId(slot);
+                Player p = id != null ? squad.get(id) : null;
+                if (p == null || played.getRole(slot) != null || !role.fits(shape.slot(slot))) {
+                    continue;
+                }
+                double score = skill(p, rule.skills());
+                if (score >= rule.min() && score > best + 1e-9) {
+                    best = score;
+                    bestSlot = slot;
+                }
+            }
+            if (bestSlot > 0) {
+                played.setRole(bestSlot, role.id());
+            }
+        }
+    }
+
+    /** The mean of the named attributes (3-23; a missing one counts as the sheet's default). */
+    static double skill(Player p, List<String> skills) {
+        double sum = 0;
+        for (String s : skills) {
+            sum += TeamRatings.v(attribute(p, s));
+        }
+        return skills.isEmpty() ? 0 : sum / skills.size();
+    }
+
+    private static Float attribute(Player p, String name) {
+        return switch (name) {
+            case "passing" -> p.getPassing();
+            case "footballIq" -> p.getFootballIq();
+            case "heading" -> p.getHeading();
+            case "strength" -> p.getStrength();
+            case "tackling" -> p.getTackling();
+            case "stamina" -> p.getStamina();
+            case "marking" -> p.getMarking();
+            case "speed" -> p.getSpeed();
+            case "dribbling" -> p.getDribbling();
+            default -> null;
+        };
+    }
+
+    /**
+     * A named marker on the opponent's danger man, set on {@code sheet} (the sheet's other named men are kept): when
+     * the identity says so, or the trait's chance is drawn, and the man rates {@code clearMargin} above the next
+     * outfielder of the other side; the marker is our best back or half-back at marking and tackling. @return true
+     * when one was named
+     */
+    static boolean marker(SaveGame game, Club club, Club opponent, AiLeanings.Identity identity, TeamSheet sheet,
+            Map<Long, Player> squad, int season, String country) {
+        if (opponent == null || sheet == null || !TacticEra.modernSheet(season, country)) {
+            return false;
+        }
+        boolean want = identity != null && identity.markDanger();
+        AiLeanings.TraitLean lean = AiLeanings.loadDefault().trait(BoardTraits.managerOf(club));
+        if (!want && lean != null && lean.markDanger() > 0) {
+            want = draw(club, season, "mark") < lean.markDanger();
+        }
+        if (!want) {
+            return false;
+        }
+        Player danger = dangerMan(game, club, opponent);
+        if (danger == null) {
+            return false;
+        }
+        Long markerId = null;
+        double best = -1;
+        for (int slot = 1; slot < TeamShape.SLOTS; slot++) {
+            Long id = sheet.getPlayerId(slot);
+            Player p = id != null ? squad.get(id) : null;
+            Position.Line line = p != null ? sheet.getShape().slot(slot).getLine() : null;
+            if (line != Position.Line.BACK && line != Position.Line.HALF) {
+                continue;
+            }
+            double score = skill(p, List.of("marking", "tackling"));
+            if (score > best + 1e-9) {
+                best = score;
+                markerId = id;
+            }
+        }
+        if (markerId == null) {
+            return false;
+        }
+        SetPieceTakers named = sheet.getSetPieceTakers() != null ? sheet.getSetPieceTakers().copy()
+                : new SetPieceTakers();
+        named.setMarker(markerId, danger.getId());
+        sheet.setSetPieceTakers(named);
+        return true;
+    }
+
+    /**
+     * The opponent's danger man as {@code club}'s judges see him: its best outfield man, when he rates at least
+     * {@code clearMargin} above the next; else null.
+     */
+    static Player dangerMan(SaveGame game, Club club, Club opponent) {
+        ClubJudges judges = game != null ? ClubJudges.of(game, club, RandomSource.seeded(SEED)) : null;
+        Player top = null;
+        double topValue = -1, second = -1;
+        for (Player p : TeamSheets.available(opponent)) {
+            if (p.getId() == null || p.getPosition() == Position.GOALKEEPER) {
+                continue;
+            }
+            double v = judges != null ? judges.ability(p) : ContractTerms.ability(p);
+            if (v > topValue) {
+                second = topValue;
+                topValue = v;
+                top = p;
+            } else if (v > second) {
+                second = v;
+            }
+        }
+        return top != null && second >= 0 && topValue - second >= AiLeanings.loadDefault().clearMargin() ? top : null;
+    }
+
+    private static double draw(Club club, int season, String what) {
+        String key = club.getDataId() != null ? club.getDataId() : String.valueOf(club.getId());
+        return RandomSource.seeded(SEED).fork(what + ":" + key + ":" + season).nextDouble();
+    }
+}

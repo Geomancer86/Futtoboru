@@ -75,6 +75,9 @@ public final class NationalStandIn {
         List<Player> xi = new ArrayList<>(men.subList(0, Math.min(CallUps.SIDE, men.size())));
         TeamSheet sheet = TeamSheets.committeeSheet(side, xi, null, kickOff);
         if (tactic != null) {
+            if (tactic.getShape() == null) {
+                tactic.setShape(sheet.getShape()); // NAT-13: a manager's style keeps the era's shape
+            }
             sheet.applyTactic(tactic);
         }
         sheet.setClubId(side.getId());

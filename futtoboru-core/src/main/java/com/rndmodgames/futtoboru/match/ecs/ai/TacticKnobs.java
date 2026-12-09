@@ -29,7 +29,10 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
  *       clearUtility, crossEarly (cross weight and the depth crosses start from);</li>
  *   <li>per man (place notes add to the side's value for his position): every knob through {@link #of};</li>
  *   <li>per slot (TAC66-10, the roles of the tactic's slots, {@link #withSlots}): roleDuty and roleWidth, read by
- *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ.</li>
+ *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ. TAC66-11, through
+ *       {@code TeamTacticsComponent#slotRole}: chaser (DecisionSystem), outletWeight and targetWeight (OnBallRole's
+ *       pass choice; UnitDefence leaves the playmaker free), freedom (OffBallRole#anchor), wShot, cutInside and the
+ *       slot's crossEarly (OnBallRole).</li>
  * </ul>
  * The toss knobs (tossWindFirst, tossKickOff) are read by the game before kick-off, not here.
  */
@@ -70,7 +73,17 @@ public final class TacticKnobs {
         // TAC66-12 (appended likewise): the set-piece routines, codes picking the side's restart tree (0: the base
         // tree; BtLeaves#CORNER_ROUTINES etc. by index + 1): corners (near post, far post, short), free kicks near
         // goal (shoot, cross, work it), throw-ins (long throw)
-        CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine");
+        CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine"),
+        // TAC66-07 (appended likewise): the back four's coordinated step-up for offside (D84 Q-4), a share of
+        // AiParams#trapStepM; set by the offsideTrap step's backFour form (a back-four shape under the two-opponent law)
+        TRAP_STEP("trapStep"),
+        // TAC66-11 (appended likewise): per slot only, the new roles' knobs (each 0 = none): the ball-winner closes
+        // down the man on the ball in his zone (chaser), team-mates look for the playmaker (outletWeight) and he takes
+        // no man, long balls and crosses go to the target man who holds it up (targetWeight), the free role leaves his
+        // spot for the ball side and space (freedom), the wide man who cuts inside shoots more (wShot) and carries the
+        // ball in toward goal (cutInside)
+        CHASER("chaser"), OUTLET_WEIGHT("outletWeight"), TARGET_WEIGHT("targetWeight"), FREEDOM("freedom"),
+        W_SHOT("wShot"), CUT_INSIDE("cutInside");
 
         public final String id;
 
@@ -238,6 +251,23 @@ public final class TacticKnobs {
     }
 
     /**
+     * TAC66-14: named knob deltas as an array by {@link Knob} ordinal (unknown names ignored), the form
+     * {@link #plus} and {@link StepOrders} take.
+     */
+    public static double[] deltas(Map<String, Double> knobs) {
+        double[] out = new double[KNOBS];
+        if (knobs != null) {
+            for (Map.Entry<String, Double> e : knobs.entrySet()) {
+                Knob k = Knob.of(e.getKey());
+                if (k != null && e.getValue() != null) {
+                    out[k.ordinal()] += e.getValue();
+                }
+            }
+        }
+        return out;
+    }
+
+    /**
      * ENG-SIGHT-c: this tactic with deltas added: {@code side[k]} to the side's value of knob k (by ordinal), and
      * {@code byPosition[p][k]} to position p's (null: each position takes the side's delta). This tactic itself when
      * every delta is 0, so a side that does not adapt plays and hashes as before.
@@ -342,6 +372,14 @@ public final class TacticKnobs {
                         : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN.ordinal()
                                 ? Knob.THROW_ROUTINE : null;
         return k == null ? 0 : (int) Math.round(team[k.ordinal()]);
+    }
+
+    /**
+     * TAC66-07: the back four's step-up ordered (a share of {@code AiParams#trapStepM}), 0 when none: the static line
+     * and its jitter play as before.
+     */
+    public double trapStep() {
+        return neutral ? 0 : team[Knob.TRAP_STEP.ordinal()];
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

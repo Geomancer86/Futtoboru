@@ -154,7 +154,7 @@ public final class Leagues {
         if (league == null) {
             return CountryContext.LEGACY_COUNTRY;
         }
-        return league.getCountryDataId() != null ? league.getCountryDataId() : CountryContext.of(league);
+        return league.calendarKey() != null ? league.calendarKey() : CountryContext.of(league); // ARG67-04: a body's own
     }
 
     // ------------------------------------------------------------------------------------------ pyramids (C2-05a)
@@ -265,6 +265,16 @@ public final class Leagues {
         }
         Integer data = pyramidLevel(dataIdOf(game, league)); // FIX-DIV3: a save made before levels came from data
         return data != null ? data : 2;
+    }
+
+    /**
+     * ARG67-04b: the level to compare clubs of different pyramids by: the plain {@link #levelOf} for a national league,
+     * and for a regional league its level plus the national levels it ranks below ({@link Pyramids#levelsAbove}), so a
+     * regional champion sits below the national bottom division. Per-pyramid uses (fixtures, moves) keep levelOf.
+     */
+    public static int effectiveLevelOf(SaveGame game, League league) {
+        int level = levelOf(game, league);
+        return league == null ? level : level + Pyramids.levelsAbove(pyramidOf(game, league));
     }
 
     /**

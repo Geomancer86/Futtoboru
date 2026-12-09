@@ -141,6 +141,16 @@ public final class AwayWindows {
         return new Span(date.minusDays(Math.max(0, a)), date.plusDays(Math.max(0, r)));
     }
 
+    /** NAT-12: the national data of these windows (null for {@link #NONE}). */
+    NationalData national() {
+        return national;
+    }
+
+    /** NAT-12: body id to country id. */
+    Map<String, String> bodyCountry() {
+        return bodyCountry;
+    }
+
     private Match match(CallUps.Fixture f) {
         for (Match m : matches) {
             if (m.date().equals(f.date()) && m.home().equals(f.home()) && m.away().equals(f.away())) {
@@ -178,7 +188,7 @@ public final class AwayWindows {
         return any;
     }
 
-    private static boolean inSlot(NationalData.Window w, LocalDate day) {
+    static boolean inSlot(NationalData.Window w, LocalDate day) {
         if (w.months() != null && !w.months().isEmpty()) {
             return w.months().contains(day.getMonthValue());
         }

@@ -23,6 +23,9 @@ futtoboru-core/src/main/resources/gamedata/
                              years, inclusive) and `suspendedSources`; the game opens no edition of it in those seasons;
                              C2-18a: `openFrom` (season start year) = the first season the cup engine opens an edition
                              (League Cup, Charity Shield); `pyramidStage: true` = never (the test matches);
+                             ARG67-19: `abandoned` rows (`season` start year, `after` = `final-first-leg`, dated `note`,
+                             `sources`): that edition ends after the final's first leg with no champion
+                             (`CompetitionEdition.abandonedNote`; the cup page says "not completed") (Copa Argentina 1970);
                              SCO-1890: a league founded during the game has `founded` (datetime) and `founders` (club
                              ids): the founders' squads (in the start season's squads.json) are built as of that day,
                              after the start world, and the clubs enter the game on it (scottish-league, 30 Apr 1890)
@@ -595,7 +598,7 @@ on the League divisions; `football-league-second` moved into core (number kept v
 - `pyramid` (`pyramids.json`; kind `pyramid`): `id`, `name`, `body` (an authorities.json id: one pyramid per body,
   D73 Q1), `country`, `levels` (`from`, `until`, `level` 1 = top, `divisions` = competition ids; several = regional
   groups), `links` (`from`, `until`, `upper`, `lower`, `up`/`down`/`exit` = ordered move lists, `eraKey`), `feeders`
-  (names), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
+  (names), `belowLevel` (optional int: a regional pyramid ranks below this national level, default its country's pyramid depth; ARG67-04b), `sources`, `confidence`. A link's levels must be in `levels`; `up`/`down` need `upper`. A move has `kind`
   (`auto` count|perGroup, `testMatches` pairs, `playoff` places, `promocion` upperPlaces+lowerPlaces, `round`
   groupSize+count, `reElection` count+body, `election` body, `averages` seasons, `assign` by, `closed`, `expand`
   targetSize) plus `pairing`, `legs`, `venue`, `tie`, `format`, `qualify`, `minSeasons`, `chairs`, `fillFrom`, `eraKey`.
@@ -615,6 +618,15 @@ on the League divisions; `football-league-second` moved into core (number kept v
   name; a pack format's exempt count wins) and `closed` (only the named clubs enter: a continental cup); edge `stage`
   `L16`/`QF`/`SF`/`F`, `fill` (a table edge walks down to the cap), `round` (the round its clubs enter), `fallback` and
   `qualificationDay` of its own. Edges in order, one entry per club; a taken club passes its place on by the fallback.
+  ARG67-03 (schema only, ARG67-04 plays it): an `authorities.json` body may carry `kind` (international, national, league,
+  county, regional, federation) and a dated `nameHistory` [{from, until?, name}] (oldest first, inside `founded`..`dissolved`);
+  a `regional` body has its own pyramid (one pyramid per body, the body's country, levels dated inside its life); a
+  `LEAGUE_PLACE` edge may carry `season` (`current` | `previous`: which season of the league feeds the entry).
+  ARG67-04 (`engine/season/RegionalLeagues`): a regional division is **full** in a season when its season-pack
+  edition lists only clubs with squads (a league of the world, AI matches on the instant result unless its `depth`
+  says otherwise), else **names only** (no league, a seeded table of the edition's club names); it runs only where its
+  country has a national league in the career. A `countryCalendars` entry may carry `body` (a regional authority id
+  of that country): the body's divisions play on that calendar. An older save gains the full divisions on load.
 
 - ER66-04: a `continental/<id>.json` competition may carry `names` (`from` season key, `name`, optional `organiser` body,
   `confidence`, `sources`): the same id under a dated name and organiser (`fairs-cup` is the "UEFA Cup" run by `uefa`

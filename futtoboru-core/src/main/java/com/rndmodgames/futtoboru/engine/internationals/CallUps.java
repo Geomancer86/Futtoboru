@@ -133,7 +133,19 @@ public final class CallUps {
 
     /** The day's step for every club, on the loaded data. */
     public static void daily(SaveGame game, LocalDateTime today, MessageManager messages) {
-        daily(game, today, messages, current(), CallUps::countryName);
+        daily(game, today, messages, today == null ? current() : withAi(game, today.toLocalDate(), current()),
+                CallUps::countryName);
+    }
+
+    /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
+    static List<Fixture> withAi(SaveGame game, LocalDate day, List<Fixture> sourced) {
+        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, sourced);
+        if (ai.isEmpty()) {
+            return sourced;
+        }
+        List<Fixture> all = new ArrayList<>(sourced);
+        all.addAll(ai);
+        return all;
     }
 
     /**
@@ -181,8 +193,9 @@ public final class CallUps {
                 continue;
             }
             pool = pool != null ? pool : withMen(game, clubs);
-            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home()));
-            picks.addAll(choose(pool, f, f.away()));
+            NationalData nat = national();
+            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
+            picks.addAll(choose(pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
                 AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
@@ -235,11 +248,22 @@ public final class CallUps {
     }
 
     static List<Pick> choose(List<Club> clubs, Fixture fixture, String country, NationalData national) {
+        return choose(clubs, fixture, country, national, null);
+    }
+
+    /** NAT-13: the trait nudge of the manager of {@code country} on the fixture's day (null: a committee picks). */
+    static java.util.function.ToDoubleFunction<NationalSelection.Chosen> managerNudge(SaveGame game, NationalData national,
+            Fixture f, String country) {
+        return NationalManagers.nudge(NationalManagers.ensure(game, national, country, f.date()), country);
+    }
+
+    static List<Pick> choose(List<Club> clubs, Fixture fixture, String country, NationalData national,
+            java.util.function.ToDoubleFunction<NationalSelection.Chosen> nudge) {
         NationalData.Selection row = rule(national, country, fixture.date());
         NationalSelection.Params params = NationalSelection.Params.of(row == null ? null : row.rules(), KIND, SIDE,
                 PER_CLUB, null, SCORE_MIN);
         NationalSelection.Squad squad = NationalSelection.choose(clubs, country, fixture.date(), params,
-                p -> p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(fixture.date()));
+                p -> p.getCallUpDate() != null && p.getCallUpDate().toLocalDate().equals(fixture.date()), nudge);
         List<Pick> out = new ArrayList<>();
         for (NationalSelection.Chosen c : squad.xi(params.size())) {
             out.add(new Pick(c.player(), c.club(), fixture, country));

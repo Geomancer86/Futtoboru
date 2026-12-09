@@ -10,6 +10,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.function.Predicate;
+import java.util.function.ToDoubleFunction;
 
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
@@ -94,6 +95,15 @@ public final class NationalSelection {
      * count against their club's cap and are not chosen again).
      */
     public static Squad choose(List<Club> clubs, String country, LocalDate day, Params params, Predicate<Player> away) {
+        return choose(clubs, country, day, params, away, null);
+    }
+
+    /**
+     * As above with the manager's nudge (NAT-13): a trait adds to the score of each candidate ({@code null} = none),
+     * so the same world gives other men under another manager.
+     */
+    public static Squad choose(List<Club> clubs, String country, LocalDate day, Params params, Predicate<Player> away,
+            ToDoubleFunction<Chosen> nudge) {
         LocalDateTime when = day.atStartOfDay();
         List<Chosen> cands = new ArrayList<>();
         Map<Club, Integer> used = new IdentityHashMap<>();
@@ -121,7 +131,7 @@ public final class NationalSelection {
                 if (StateFootball.lostTo(p, country)) {
                     continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
                 }
-                double s = score(p, rules);
+                double s = score(p, rules) + (nudge == null ? 0 : nudge.applyAsDouble(new Chosen(p, club)));
                 if (s >= params.minScore()) {
                     scores.put(p, s);
                     cands.add(new Chosen(p, club));
