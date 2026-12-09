@@ -98,6 +98,11 @@ class PoliticsSaveTests {
         s.visionAnswers().put("afa/wages", "a");
         s.visions().put("afa/player", "lower,fair");
         s.visions().put("afa/ai:Don Pedro", "earning");
+        s.temptations().put("afa/player/1969-03", "tempt-grant-votes|treasurer|1969-03-01|accepted|1969-03-04"); // ASM-22
+        s.exposure().put("afa/player/audit", "2.0");
+        s.exposureDue().put("afa/player/1970-03-04/tempt-grant-votes", "1969-03-04|audit|2.0");
+        s.exposed().put("afa/ai:Don Pedro/1969-05-01/press", "|check|");
+        s.advisorMoods().put("player/afa/treasurer", "-1");
         String once = SaveCodec.encode(game, "ASM-10", AT);
         LoadResult again = SaveCodec.decode(once);
         assertTrue(again.isLoaded(), again.toString());
@@ -114,6 +119,11 @@ class PoliticsSaveTests {
         assertEquals(s.advisorPaid(), back.advisorPaid());
         assertEquals(s.visionAnswers(), back.visionAnswers());
         assertEquals(s.visions(), back.visions());
+        assertEquals(s.temptations(), back.temptations());
+        assertEquals(s.exposure(), back.exposure());
+        assertEquals(s.exposureDue(), back.exposureDue());
+        assertEquals(s.exposed(), back.exposed());
+        assertEquals(s.advisorMoods(), back.advisorMoods());
         assertEquals(once, SaveCodec.encode(again.getGame(), "ASM-10", AT), "byte for byte");
     }
 
