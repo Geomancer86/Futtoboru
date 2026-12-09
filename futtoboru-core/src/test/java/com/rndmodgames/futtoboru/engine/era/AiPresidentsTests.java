@@ -159,4 +159,22 @@ class AiPresidentsTests {
         assertEquals(1, sent.size());
         assertNull(sent.stream().filter(m -> FormatProposal.MSG_PROPOSES.equals(m.getMessageType())).findFirst().orElse(null));
     }
+
+    /** true when the canvass of the seed moved a group's trust or wrote a promise (trust starts at 0.4) */
+    private static boolean canvassActs(long seed) {
+        SaveGame g = game(WorldMode.LIVING_HISTORY, "lower");
+        BlocVote.setTrust(g, "assoc", "big", 0.4);
+        BlocVote.setTrust(g, "assoc", "lower", 0.4);
+        double big = BlocVote.trust(g, "assoc", "big");
+        double low = BlocVote.trust(g, "assoc", "lower");
+        FormatProposal.lobby(g, BODY, MEETING, RandomSource.seeded(seed));
+        return BlocVote.trust(g, "assoc", "big") != big || BlocVote.trust(g, "assoc", "lower") != low
+                || !Promises.ledger(g, "assoc").isEmpty();
+    }
+
+    @Test
+    void theCanvassMovesAGroupsTrustOrWritesAPromise() {
+        assertTrue(canvassActs(3), "seed 3 (found once by search, pinned): the chair canvasses and a trust or a promise moves");
+        assertTrue(canvassActs(3) == canvassActs(3), "seeded: the same canvass again");
+    }
 }
