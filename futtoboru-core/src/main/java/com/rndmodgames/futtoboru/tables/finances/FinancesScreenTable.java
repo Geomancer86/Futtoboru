@@ -219,7 +219,7 @@ public class FinancesScreenTable extends VisTable {
             if (dues.signum() != 0) {
                 d.setColor(UiTheme.color("state.positive"));
             }
-            ledger.add(d).right().minWidth(UiTheme.size("col.long"));
+            ledger.add(d).right().minWidth(moneyMin(d));
             ledger.row();
         }
         // MONEY-EVENTS: a dated real grant, as its own line (the loan shows under the debts)
@@ -231,7 +231,7 @@ public class FinancesScreenTable extends VisTable {
             g.setAlignment(Align.right);
             g.setColor(UiTheme.color("state.positive"));
             category(ledger, LanguageModLoader.getValue("money_event_finances_line"));
-            ledger.add(g).right().minWidth(UiTheme.size("col.long"));
+            ledger.add(g).right().minWidth(moneyMin(g));
             ledger.row();
         }
         // FIX-LEDGER: one-off income (fines paid by the men, fees repaid, fees received)
@@ -923,6 +923,20 @@ public class FinancesScreenTable extends VisTable {
                 .row();
     }
 
+    /**
+     * POL-23: a money column is never narrower than its widest figure: {@code col.long} where the figures are short
+     * (pounds), the label's own width where they are long ("-$33,966,999.95 m$n"), read at layout time because the
+     * game's font is dressed on after the label is built.
+     */
+    private static com.badlogic.gdx.scenes.scene2d.ui.Value moneyMin(VisLabel label) {
+        return new com.badlogic.gdx.scenes.scene2d.ui.Value() {
+            @Override
+            public float get(com.badlogic.gdx.scenes.scene2d.Actor context) {
+                return Math.max(UiTheme.size("col.long"), label.getPrefWidth());
+            }
+        };
+    }
+
     /** a sub-title of a section */
     private void sub(String title) {
         this.add(tipped(Cards.tinted(bare(title), "text.secondary"), title)).left().padLeft(UiTheme.space("sm")).row();
@@ -932,7 +946,7 @@ public class FinancesScreenTable extends VisTable {
     private static void moneyHeader(VisTable t, String text) {
         VisLabel h = tipped(Cards.header(text), text);
         h.setAlignment(Align.right);
-        t.add(h).right().minWidth(UiTheme.size("col.long"));
+        t.add(h).right().minWidth(moneyMin(h));
     }
 
     /** the category label of a row: dim, left */
@@ -968,7 +982,7 @@ public class FinancesScreenTable extends VisTable {
         if (token != null) {
             l.setColor(UiTheme.color(token));
         }
-        t.add(l).right().minWidth(UiTheme.size("col.long"));
+        t.add(l).right().minWidth(moneyMin(l));
     }
 
     /** the total of a table: a rule above, the label and the amount in the subheading font, the amount right */
@@ -983,7 +997,7 @@ public class FinancesScreenTable extends VisTable {
         if (token != null) {
             a.setColor(UiTheme.color(token));
         }
-        t.add(a).right().minWidth(UiTheme.size("col.long"));
+        t.add(a).right().minWidth(moneyMin(a));
         for (int i = 2; i < columns; i++) {
             t.add();
         }
@@ -1056,7 +1070,7 @@ public class FinancesScreenTable extends VisTable {
         if (money.signum() == 0) {
             l.setColor(UiTheme.color("text.muted"));
         }
-        t.add(l).right().minWidth(UiTheme.size("col.long"));
+        t.add(l).right().minWidth(moneyMin(l));
         t.row();
     }
 
@@ -1213,7 +1227,7 @@ public class FinancesScreenTable extends VisTable {
             if (i == totals.length - 1) {
                 l.setColor(UiTheme.color(onBudget ? "state.positive" : "state.negative"));
             }
-            t.add(l).right().minWidth(UiTheme.size("col.long"));
+            t.add(l).right().minWidth(moneyMin(l));
         }
         t.row();
         this.add(t).left().pad(UiTheme.space("sm")).row();

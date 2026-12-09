@@ -165,6 +165,7 @@ public class PersonDetailsScreenTable extends VisTable {
             }
         }
         add().grow();
+        com.rndmodgames.futtoboru.ui.UiFit.fit(this); // POL-23: the cards' fixed columns give up a few pixels beside the scroll bar
     }
 
     /**
@@ -322,7 +323,7 @@ public class PersonDetailsScreenTable extends VisTable {
         for (ManagerDetailsData.Season s : d.seasons) {
             String line = LanguageModLoader.getValue("pd_season_line")
                     .replace("{0}", String.valueOf(s.position())).replace("{1}", String.valueOf(s.points()));
-            VisLabel value = new WrapLabel(s.champion() ? line + "  " + LanguageModLoader.getValue("pd_champions") : line);
+            VisLabel value = WrapLabel.wrapped(s.champion() ? line + "  " + LanguageModLoader.getValue("pd_champions") : line);
             if (s.champion()) {
                 value.setColor(UiTheme.color("state.positive"));
             }
@@ -459,7 +460,7 @@ public class PersonDetailsScreenTable extends VisTable {
 
     /** a dim label (bundle key) and its value text */
     private static void pair(VisTable card, String labelKey, String value) {
-        Cards.pair(card, LanguageModLoader.getValue(labelKey), new WrapLabel(value));
+        Cards.pair(card, LanguageModLoader.getValue(labelKey), WrapLabel.wrapped(value)); // POL-23: a long post name wraps
     }
 
     /** LINK-04: a club value that opens the club's page (plain text without a live menu). */
