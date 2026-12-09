@@ -1,0 +1,252 @@
+[
+  {
+    "id": "nat-wal-001",
+    "country": "Wales",
+    "field": "selector body",
+    "value": "Before 1954 a panel of selectors ran all issues except match-day team selection",
+    "date_or_span": "to 1954",
+    "quote": "Before 1954 a \"panel of selectors\" would manage all issues barring the actual match day team selection",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-002",
+    "country": "Wales",
+    "field": "manager",
+    "value": "Walley Barnes, first manager appointed by the FAW",
+    "date_or_span": "1954-05 to 1956-10 (list: first game 9 May 1954, last 11 Apr 1956; Barnes article: 'between May 1954 and October 1956')",
+    "quote": "being in the role between May 1954 and October 1956",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers; https://en.wikipedia.org/wiki/Walley_Barnes",
+    "verified": true
+  },
+  {
+    "id": "nat-wal-003",
+    "country": "Wales",
+    "field": "manager",
+    "value": "Jimmy Murphy, Wales manager",
+    "date_or_span": "1956-10-20 to 1963-11-20 (first and last game listed; list shows 1956-64)",
+    "quote": "Murphy 20 Oct 1956 to 20 Nov 1963 (tool table reading)",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-004",
+    "country": "Wales",
+    "field": "manager",
+    "value": "Trevor Morris, caretaker, one game",
+    "date_or_span": "1964-04-15",
+    "quote": "Morris, caretaker, 15 Apr 1964 (tool table reading)",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-005",
+    "country": "Wales",
+    "field": "manager",
+    "value": "Dave Bowen, manager; also Northampton manager 1969-72 (overlap), club general manager/secretary",
+    "date_or_span": "1964-10 to 1974-05 (list: 3 Oct 1964 - 18 May 1974; Bowen article: 1 Oct 1964 - 31 May 1974; dates differ, both kept)",
+    "quote": "had also been manager of Wales between 1964 and 1974",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers; https://en.wikipedia.org/wiki/Dave_Bowen",
+    "verified": true
+  },
+  {
+    "id": "nat-wal-006",
+    "country": "Wales",
+    "field": "manager",
+    "value": "Mike Smith, manager from 4 Sep 1974 (list reads 1974-79)",
+    "date_or_span": "1974-09-04 onward",
+    "quote": "Smith from 4 Sep 1974 (tool table reading); Bowen article navbox 'Smith (1974-79)'",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers; https://en.wikipedia.org/wiki/Dave_Bowen",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-007",
+    "country": "Wales",
+    "field": "powers",
+    "value": "Manager has 'sole responsibility for all on-the-field elements'. Present-tense description, not dated to 1954-75; the page does not say a committee stopped selecting in 1954",
+    "date_or_span": "as printed, undated",
+    "quote": "The Wales manager's role means he has sole responsibility for all on-the-field elements of the Wales team.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-008",
+    "country": "Wales",
+    "field": "part/full-time",
+    "value": "NOT FOUND for Barnes, Murphy, Bowen, Smith: no page read states part- or full-time (Bowen stayed with Northampton)",
+    "date_or_span": "1954-1975",
+    "quote": "The article does not describe his Wales role as part-time or full-time (tool statement on Bowen)",
+    "source": "https://en.wikipedia.org/wiki/Dave_Bowen",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-009",
+    "country": "Wales",
+    "field": "body name",
+    "value": "Football Association of Wales (FAW); Welsh Cymdeithas Bêl-droed Cymru. Name by date not found",
+    "date_or_span": "as printed, undated",
+    "quote": "Football Association of Wales, abbreviated as FAW",
+    "source": "https://en.wikipedia.org/wiki/Wales_national_football_team",
+    "verified": false
+  },
+  {
+    "id": "nat-wal-010",
+    "country": "Wales",
+    "field": "selector body",
+    "value": "Committee's role alongside managers after 1954: NOT FOUND",
+    "date_or_span": "1954-",
+    "quote": "Since 1954 a manager has been appointed by the Football Association of Wales.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+    "verified": false
+  },
+  {
+    "id": "nat-nir-001",
+    "country": "Northern Ireland",
+    "field": "selector body",
+    "value": "Irish FA Selection Committee listed as the team's 'manager' before Doherty",
+    "date_or_span": "1882-02-18 to 1951-05-12",
+    "quote": "Irish FA Selection Committee (tool table reading, games 18 Feb 1882 to 12 May 1951)",
+    "source": "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "verified": false
+  },
+  {
+    "id": "nat-nir-002",
+    "country": "Northern Ireland",
+    "field": "manager",
+    "value": "Peter Doherty, 'first national team manager'",
+    "date_or_span": "1951-10-06 to 1962-05-09",
+    "quote": "He also worked as Northern Ireland's first national team manager from October 1951 to May 1962.",
+    "source": "https://en.wikipedia.org/wiki/Peter_Doherty_(footballer); https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "verified": true
+  },
+  {
+    "id": "nat-nir-003",
+    "country": "Northern Ireland",
+    "field": "manager",
+    "value": "Bertie Peacock",
+    "date_or_span": "1962-10-10 to 1967-04-12 (first/last game in table)",
+    "quote": "became Northern Ireland manager a year after his retirement as a footballer in 1961",
+    "source": "https://en.wikipedia.org/wiki/Bertie_Peacock; https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "verified": true
+  },
+  {
+    "id": "nat-nir-004",
+    "country": "Northern Ireland",
+    "field": "manager",
+    "value": "Billy Bingham; dates differ: text Oct 1967 start / May 1971 end; Bingham table 1 Feb 1967 / 4 Aug 1971; team-page table first game 21 Oct 1967, last 22 May 1971",
+    "date_or_span": "1967-1971",
+    "quote": "He left Southport to take charge of the Northern Ireland national team in October 1967.",
+    "source": "https://en.wikipedia.org/wiki/Billy_Bingham; https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "verified": false
+  },
+  {
+    "id": "nat-nir-005",
+    "country": "Northern Ireland",
+    "field": "part/full-time",
+    "value": "Bingham: 'not a taxing' post; Plymouth Argyle Feb 1968 and Linfield Aug 1970 while still NI boss; part-time not printed",
+    "date_or_span": "1968-1971",
+    "quote": "The position was not a taxing one, however, and Bingham took charge at Plymouth Argyle in February 1968.",
+    "source": "https://en.wikipedia.org/wiki/Billy_Bingham",
+    "verified": false
+  },
+  {
+    "id": "nat-nir-006",
+    "country": "Northern Ireland",
+    "field": "manager",
+    "value": "Terry Neill, player-manager of Hull City from July 1970 and 'later of his country as well'; dates differ (infobox 1971-74, list 1971-75; team table 22 Sep 1971 - 30 Oct 1974)",
+    "date_or_span": "1971-1974/75",
+    "quote": "he later became player-manager of his country as well",
+    "source": "https://en.wikipedia.org/wiki/Terry_Neill; https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "verified": false
+  },
+  {
+    "id": "nat-nir-007",
+    "country": "Northern Ireland",
+    "field": "powers",
+    "value": "Powers of Doherty/Peacock/Bingham/Neill vs the IFA selection committee: NOT FOUND in any page read",
+    "date_or_span": "1951-1975",
+    "quote": "The article doesn't address how team selection was handled (tool statement on Doherty)",
+    "source": "https://en.wikipedia.org/wiki/Peter_Doherty_(footballer)",
+    "verified": false
+  },
+  {
+    "id": "nat-nir-008",
+    "country": "Northern Ireland",
+    "field": "body name",
+    "value": "IFA = Irish Football Association; FIFA 1953 ruling that neither team could be called Ireland, IFA team designated Northern Ireland. Printed team name by date on IFA records not found",
+    "date_or_span": "1953",
+    "quote": "In 1953 FIFA ruled neither team could be referred to as Ireland.",
+    "source": "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+    "verified": false
+  },
+  {
+    "id": "nat-irl-001",
+    "country": "Republic of Ireland",
+    "field": "selector body",
+    "value": "A team of selectors picked the side until the first permanent manager",
+    "date_or_span": "to 1969",
+    "quote": "Up until then, a team of selectors picked the side.",
+    "source": "https://en.wikipedia.org/wiki/Mick_Meagan",
+    "verified": false
+  },
+  {
+    "id": "nat-irl-002",
+    "country": "Republic of Ireland",
+    "field": "manager",
+    "value": "Mick Meagan, first permanent manager",
+    "date_or_span": "1969-1971",
+    "quote": "In 1969, the FAI appointed Mick Meagan as the first permanent manager of the national side.",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team; https://en.wikipedia.org/wiki/Mick_Meagan",
+    "verified": true
+  },
+  {
+    "id": "nat-irl-003",
+    "country": "Republic of Ireland",
+    "field": "powers",
+    "value": "Meagan 'to be given total control over selecting players' (cites FAI website per tool)",
+    "date_or_span": "1969",
+    "quote": "to be given total control over selecting players",
+    "source": "https://en.wikipedia.org/wiki/Mick_Meagan",
+    "verified": false
+  },
+  {
+    "id": "nat-irl-004",
+    "country": "Republic of Ireland",
+    "field": "manager",
+    "value": "Liam Tuohy; first game 10 Oct 1971, last 19 May 1973, eleven games; job paid 500 pounds a year",
+    "date_or_span": "1971-10-10 to 1973-05-19",
+    "quote": "financial pressures forced him to give up the Ireland job which only paid £500 a year",
+    "source": "https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)",
+    "verified": false
+  },
+  {
+    "id": "nat-irl-005",
+    "country": "Republic of Ireland",
+    "field": "part/full-time",
+    "value": "Tuohy worked as an area sales manager for HB Ice Cream while managing Ireland (Meagan part/full-time not printed)",
+    "date_or_span": "1971-1973",
+    "quote": "worked as an area sales manager for HB Ice Cream while managing Ireland (tool paraphrase)",
+    "source": "https://en.wikipedia.org/wiki/Liam_Tuohy_(footballer)",
+    "verified": false
+  },
+  {
+    "id": "nat-irl-006",
+    "country": "Republic of Ireland",
+    "field": "manager",
+    "value": "Johnny Giles, player-manager; his article prints no selection powers",
+    "date_or_span": "1973-10 to 1980-03",
+    "quote": "As player-manager of the Republic of Ireland between October 1973 and March 1980",
+    "source": "https://en.wikipedia.org/wiki/Johnny_Giles; https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": true
+  },
+  {
+    "id": "nat-irl-007",
+    "country": "Republic of Ireland",
+    "field": "body name",
+    "value": "Football Association of the Irish Free State from 1921; reverted to Football Association of Ireland after 1936; FAI called team Eire or Ireland until 1950; FIFA 1953: Republic of Ireland",
+    "date_or_span": "1921-1953",
+    "quote": "After 1936, they reverted to the designation Football Association of Ireland (FAI).",
+    "source": "https://en.wikipedia.org/wiki/Republic_of_Ireland_national_football_team",
+    "verified": false
+  }
+]
