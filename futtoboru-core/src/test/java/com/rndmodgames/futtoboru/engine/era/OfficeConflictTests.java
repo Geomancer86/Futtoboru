@@ -123,6 +123,26 @@ class OfficeConflictTests extends BaseTest {
     }
 
     @Test
+    void theShippedArgentinePostResolvesToItsBodyAndAnAfaPresidentGetsTheLetterThroughAccept() {
+        NationalData nat = NationalData.of(GameData.loadDefault());
+        String authority = "argentine-association-football-league";
+        Map<String, String> bodies = Map.of(authority, "argentina");
+        LivingHistoryData real = LivingHistoryData.loadDefault();
+        NationalData.Posts row = NationalOffers.postsOf(nat, bodies, "argentina", DAY);
+        assertNotNull(row, "the shipped row of the Argentine body on the day");
+        assertNotNull(OfficeConflict.bodyOf(real, row.body()), "its era body resolves by authority");
+        SaveGame g = game();
+        g.getOwner().setReputation(95);
+        PoliticsState.of(g).presidencies().put("aafl/president", "1967-01-01");
+        NationalOffers.open(g, "argentina", DAY, "dismissed");
+        NationalOffers.daily(g, nat, bodies, DAY, null);
+        assertTrue(NationalOffers.vacancy(g, "argentina").invited(), "the Association writes to him");
+        assertFalse(NationalOffers.accept(g, nat, bodies, "argentina", DAY, null), "not appointed");
+        assertTrue(OfficeConflict.asked(g, "argentina"), "the OFFICE_CONFLICT letter asks which to leave");
+        assertFalse(NationalJob.holds(g));
+    }
+
+    @Test
     void anAiManagerWhoIsTheBodysPresidentLosesThePost() {
         NationalData nat = NationalData.of(GameData.loadDefault());
         SaveGame g = game();
