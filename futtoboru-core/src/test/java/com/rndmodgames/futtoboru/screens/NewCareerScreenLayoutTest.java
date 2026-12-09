@@ -165,6 +165,47 @@ class NewCareerScreenLayoutTest extends BaseTest {
         }
     }
 
+    /** HON-c: the season details and every pickable country card carry the honesty card (word, stars, shares) and fit */
+    @Test
+    void honestyCardsShowHowMuchIsHistoryAndFit() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                for (int pick : new int[] { 0, 6, 12 }) { // the first season, an Argentine one, a 1965 one
+                    screen.pickSeasonAt(pick);
+                    screen.buildStepNow(0, false);
+                    String where = size[0] + "x" + size[1] + " season " + pick;
+                    assertFits(screen.stage(), size, where, false);
+                    Group details = screen.stage().getRoot().findActor("season-details");
+                    Group card = details.findActor("honesty-card");
+                    assertNotNull(card, where + ": honesty card");
+                    com.badlogic.gdx.scenes.scene2d.ui.Label men = card.findActor("honesty-men");
+                    assertNotNull(men, where);
+                    assertTrue(men.getText().toString().contains("from the record"), men.getText().toString());
+                    assertTrue(card.getWidth() > 0f && card.getHeight() > 0f, where);
+                    screen.buildStepNow(NewCareerScreen.WORLD, false);
+                    where = size[0] + "x" + size[1] + " world step " + pick;
+                    assertFits(screen.stage(), size, where, false);
+                    assertCardsInsideStep(screen.stage(), where);
+                    Group grid = screen.stage().getRoot().findActor("card-grid");
+                    int shown = 0;
+                    for (Actor c : grid.getChildren()) {
+                        Actor h = ((Group) c).findActor("honesty-word");
+                        if (h != null) {
+                            shown++;
+                            assertTrue(h.getWidth() > 0f && h.getHeight() > 0f, where);
+                        }
+                    }
+                    assertTrue(shown > 0, where + ": a country card carries the honesty card");
+                }
+            }
+            screen.pickSeasonAt(0);
+        } finally {
+            screen.dispose();
+        }
+    }
+
     /** CAREER-07 (D46): the manager step's background pick shows words and stars for each choice and still fits */
     @Test
     void backgroundPickShowsWordsAndStarsAndFits() {
