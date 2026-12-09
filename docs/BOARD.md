@@ -12,7 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | TS-02a/b (B3 next v2; 5.4b): a - August First XI v Reserves trial match, up to 4 trialists, AI too (Opus); b - 1889+ gate (~£19, placeholder) + paper line per trialist | BOOK3PRO | `b3/TS-02a` | 2026-12-07 |
 | FIX-ALLIANCE-AM (D31: amateur old-boys/university/gentlemen clubs - Old Brightonians, Oxford University, Corinthians - elected into the 1889 Football Alliance in the parity career) | BOOK3PRO | `b3/FIX-ALLIANCE-AM` | 2026-12-08 |
-| GP-16b (first-time help for the letter kinds GP-16 skipped) | BOOK3PRO | `b3/GP-16b` | 2026-12-08 |
+| POL-23 (slow sweep on a 1965 world: long names, 24-club tables, at three sizes; findings fixed at the widget) | BOOK3PRO | `b3/POL-23` | 2026-12-08 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -23,7 +23,6 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| POL-23 | slow sweep on a 1965 world (long names, 24-club tables) at three sizes; findings fixed at the widget | Sonnet | FUT-05 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
