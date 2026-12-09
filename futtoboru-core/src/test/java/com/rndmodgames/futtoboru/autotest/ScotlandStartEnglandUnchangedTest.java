@@ -46,7 +46,7 @@ class ScotlandStartEnglandUnchangedTest extends BaseTest {
     // on 0ce16c068 before it): low spirits alone no longer raise a transfer or unrest request (a real cause, a cap of two
     // a month, no new signing or man just picked), so AI squads keep other men and the AI play moves; intended rule change
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
-    // batch 42 (8 Dec): POS-b signs AI squads for the club's own shape (1888 2-2-6/1-2-7 clubs), SUCC-05 family day step, SUCC-08 derby standing, SUCC-17 level-up letters; attribution check FIX-PINS42
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     static final String PLAYED_DIGEST = "ebe7feb92ef129c6/129/129";
     static final String FIXTURES_DIGEST = "a556eb7bf3c3a148/132";
 

@@ -83,7 +83,7 @@ class ScottishSeasonBotTest extends BaseTest {
     // alone raise no request (real cause, two a month, no new or just-picked man), so AI squads and play move;
     // FIX-PINS41 also ties a voided match's fare to it (Travel.tagOf), which the Oxford University invariant needed
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
-    // batch 42 (8 Dec): POS-b signs AI squads for the club's own shape (1888 2-2-6/1-2-7 clubs), SUCC-05 family day step, SUCC-08 derby standing, SUCC-17 level-up letters; attribution check FIX-PINS42
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     static final String ENGLAND_TO_FOUNDING = "40794389c9ffeee2/1446";
     /** {@link EnglandDigest#leagueFixtures} 1 Aug 1890 to 31 May 1891, same run. */
     // SCO-CUP re-pin (was fb350ad15cb33c32/320): develop a9b868f21 alone gives e4279acf781f85a3/320 too (same run as
@@ -108,7 +108,7 @@ class ScottishSeasonBotTest extends BaseTest {
     // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
     // FIX-PINS41 re-pin (was 82a0da993e08cf83/320): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
-    // batch 42 (8 Dec): POS-b signs AI squads for the club's own shape (1888 2-2-6/1-2-7 clubs), SUCC-05 family day step, SUCC-08 derby standing, SUCC-17 level-up letters; attribution check FIX-PINS42
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     static final String ENGLAND_FIXTURES_1890 = "54044a8af740d3dc/320";
     /** {@link EnglandDigest#played} to 30 April 1891, same run (reported, not asserted: see the class note). */
     // SCO-CUP re-pin (reported only; develop a9b868f21: 5abb987a7ed45cf8/2357): the Scottish Cup's ties (from 15 Nov
@@ -133,7 +133,7 @@ class ScottishSeasonBotTest extends BaseTest {
     // open-market AiOffers.weekly bids, no regen hype, AI squads filled not strengthened)
     // FIX-PINS41 re-pin (was 86e8879d0128ca78/2451): the same FIX-REQUESTS-FLOOD drift (see ENGLAND_TO_FOUNDING)
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
-    // batch 42 (8 Dec): POS-b signs AI squads for the club's own shape (1888 2-2-6/1-2-7 clubs), SUCC-05 family day step, SUCC-08 derby standing, SUCC-17 level-up letters; attribution check FIX-PINS42
+    // batch 42 (8 Dec), attributed by FIX-PINS42 (bisect): the whole move is POS-b (merged via POS-c, 545a675d4): ContractManager, Poaching, TrialMatches and PositionAssigner read each club's own shape, so 1888 2-2-6/1-2-7 AI clubs sign for it; intended. SUCC-05/08/13/17, H-02b, H03-DATA, SUCC-02/03 and H16-DATA moved nothing here (pin is identical at 545a675d4 and at the tip)
     static final String ENGLAND_TO_1891 = "d55c64ca6b04e50f/2474";
     /** SCO-CUP: the played ties of the 1890-91 Scottish Cup in this run (seeded, AI only). */
     // SCOT-PLAY-2 re-pin (was d67460c1f2bbc741/36): the same cause, on purpose: amateur Scottish sides (their men's
@@ -164,7 +164,7 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-START-HOLIDAY re-pin (was ead4084bbeb2d5b9/38): lighter close-season days (see ENGLAND_TO_FOUNDING)
     // FIX-PINS41 re-pin (was ba326f60f208328b/37): the whole run moved (FIX-REQUESTS-FLOOD, see ENGLAND_TO_FOUNDING): 35 ties
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
-    // batch 42 (8 Dec): POS-b shape-based AI signing, SUCC-05/08/17 day steps; attribution check FIX-PINS42
+    // batch 42 (8 Dec), FIX-PINS42: all of it is POS-b (see ENGLAND_TO_FOUNDING); the later SUCC merges move nothing
     static final String SCOTTISH_CUP_1891 = "1871da9efd0589c3/38";
 
     @AfterAll
