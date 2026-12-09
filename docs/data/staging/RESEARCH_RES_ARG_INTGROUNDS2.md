@@ -20,3 +20,8 @@ Result: only two clubs have a name that a source dates over 1965-72. Everything 
 - Independiente (Trelew): Nacional '72 / Ingeniero Alfredo García, undated. Null.
 
 No capacity for any year 1960-72 is printed in any page read. Not read: the last third of the San Martín (Mendoza) and San Martín (San Juan) club pages (partly), club official sites, period press.
+
+## Fold (RES-ARG-INTGROUNDS2, 2026-12-09)
+- `incoming/RES-ARG-INTGROUNDS2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/grounds_arg_interior2_RES-ARG-INTGROUNDS2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -16,3 +16,8 @@ Result: 0 rows in all five kinds. File `proposed/arg_money_1965_67_RES-ARG-MONEY
 
 ## Dead / not fetched
 elgrafico.com.ar (403 per brief). Not tried: Clarin/La Nacion archives, redalyc Frydenberg PDF (wrong era), efdeportes pages (late 1990s).
+
+## Fold (RES-ARG-MONEY2, 2026-12-09)
+- `incoming/RES-ARG-MONEY2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_money_1965_67_RES-ARG-MONEY2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
