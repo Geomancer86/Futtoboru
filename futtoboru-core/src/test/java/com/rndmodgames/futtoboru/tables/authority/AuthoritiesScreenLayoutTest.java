@@ -71,4 +71,34 @@ class AuthoritiesScreenLayoutTest extends ScreenHarness {
             }
         }
     }
+
+    /** ASM-05: the forecast and the result lines of a bloc vote (long, with the why) wrap inside the body's box. */
+    @Test
+    void theBlocVoteForecastAndResultLinesFit() {
+        LocalDate date = LocalDate.of(1967, 10, 18);
+        String why = "The smaller top-flight clubs: 27 of 30 votes to Horacio Fernandez Villanueva; needs safety, and "
+                + "Horacio Fernandez Villanueva offers it; good trust (4 stars) in the chair; owes the chair favours";
+        String forecast = "The regions: undecided between Horacio Fernandez Villanueva and Ernesto Gutierrez Ocampo (2 to 4 stars)";
+        for (float[] size : SIZES) {
+            Stage stage = stage();
+            try {
+                VisTable content = new VisTable(false);
+                content.top().left();
+                content.add(new BodiesTreeTable(LivingHistoryData.loadDefault(), date, body -> List.of(),
+                        (club, text) -> new EntityLink(text, () -> { }), null,
+                        body -> body.offices().isEmpty() ? List.<String>of()
+                                : List.of("forecast-president-regions|" + forecast, "vote-president-small-top|" + why)))
+                        .left().row();
+                VisTable screen = new VisTable();
+                screen.top().left();
+                screen.add(UiScroll.vertical(content)).grow();
+                place(stage, size, screen);
+                String w = where("bloc vote lines", size);
+                assertTrue(text(stage.getRoot()).contains("owes the chair favours"), w);
+                assertFits(stage, screen, w);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
 }
