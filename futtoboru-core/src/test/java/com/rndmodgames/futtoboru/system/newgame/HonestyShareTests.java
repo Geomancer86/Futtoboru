@@ -26,6 +26,18 @@ class HonestyShareTests {
     }
 
     @Test
+    void theSquadsAreWalkedOncePerReadSeasonAndCountry() {
+        GameData data = GameData.load(new GameData.ClasspathSource("gamedata-fixtures/named"));
+        int before = HonestyShare.countedRuns();
+        HonestyShare.Counts first = HonestyShare.of(data, "1900-01");
+        assertEquals(before + 1, HonestyShare.countedRuns());
+        assertEquals(first, HonestyShare.of(data, "1900-01"));
+        assertEquals(before + 1, HonestyShare.countedRuns(), "the second ask is the cached answer");
+        HonestyShare.of(data, "1900-01", "england");
+        assertEquals(before + 2, HonestyShare.countedRuns(), "another country is another count");
+    }
+
+    @Test
     void aCountryCountsOnlyItsOwnClubs() {
         GameData data = GameData.load(new GameData.ClasspathSource("gamedata-fixtures/named"));
         assertEquals(4, HonestyShare.of(data, "1900-01", "england").men());

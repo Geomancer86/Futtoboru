@@ -59,6 +59,8 @@ public class SaveLoadSystem {
     private static final String GAME_FOLDER_NAME = "Futtoboru";
     /** The folder's earlier, misspelt name: its contents are moved to {@link #GAME_FOLDER_NAME} once. */
     static final String OLD_GAME_FOLDER_NAME = "Futtuboru";
+    /** system property: the game folder to use instead of Documents (surefire sets it to a folder under target/) */
+    public static final String GAME_FOLDER_PROPERTY = "futtoboru.gamefolder";
     private static final String MANAGERS_FOLDER = "managers";
     private static final String SAVEGAMES_FOLDER = "savegames";
 
@@ -90,6 +92,10 @@ public class SaveLoadSystem {
     public static synchronized File getGameFolder() {
         if (gameFolderOverride != null) {
             return gameFolderOverride;
+        }
+        String forced = System.getProperty(GAME_FOLDER_PROPERTY); // the test run: never the player's real saves
+        if (forced != null && !forced.isEmpty()) {
+            return new File(forced);
         }
         File parent = new File(System.getProperty(USER_HOME), RNDMOD_FOLDER);
         File folder = new File(parent, GAME_FOLDER_NAME);

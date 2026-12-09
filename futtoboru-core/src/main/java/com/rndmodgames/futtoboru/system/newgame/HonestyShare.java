@@ -85,6 +85,25 @@ public final class HonestyShare {
         if (data == null || seasonId == null) {
             return new Counts(0, 0, 0, 0);
         }
+        // FIX-NEWCAREER-LOAD: counted once per read of the packs and season (the data does not change after it is read)
+        synchronized (CACHE) {
+            return CACHE.computeIfAbsent(data, d -> new java.util.HashMap<>())
+                    .computeIfAbsent(seasonId + "|" + countryId, k -> count(data, seasonId, countryId));
+        }
+    }
+
+    private static final java.util.Map<GameData, java.util.Map<String, Counts>> CACHE = new java.util.WeakHashMap<>();
+    private static int counted;
+
+    /** how many times the squads were really walked (tests check the cache) */
+    static synchronized int countedRuns() {
+        return counted;
+    }
+
+    private static Counts count(GameData data, String seasonId, String countryId) {
+        synchronized (HonestyShare.class) {
+            counted++;
+        }
         Set<String> later = data.laterClubs(seasonId);
         Set<String> seen = new LinkedHashSet<>();
         int record = 0;
