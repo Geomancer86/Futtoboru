@@ -153,6 +153,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.era.Council.owns(m)) {
             return com.rndmodgames.futtoboru.engine.era.Council.FA.answered(game, m); // GB-3: stood / answered
         }
+        if (com.rndmodgames.futtoboru.engine.era.ExecSeat.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.ExecSeat.answered(game, m); // ASM-09: stood / answered
+        }
         if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.PenaltyVote.answered(game); // VOTE-91: a position taken
         }

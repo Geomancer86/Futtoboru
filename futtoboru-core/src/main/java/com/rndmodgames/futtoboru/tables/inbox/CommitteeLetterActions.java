@@ -10,6 +10,9 @@ import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.era.Committee;
 import com.rndmodgames.futtoboru.engine.era.Council;
+import com.rndmodgames.futtoboru.engine.era.ExecSeat;
+import com.rndmodgames.futtoboru.engine.era.Meetings;
+import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.engine.era.Seat;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.player.Cards;
@@ -52,7 +55,60 @@ public final class CommitteeLetterActions {
             Committee.Asked asked = seat.ofLetter(game, letter);
             return asked == null ? null : question(seat, game, letter, asked, refresh);
         }
-        return null;
+        return exec(game, letter, refresh);
+    }
+
+    /** ASM-09: an executive seat's letters: the invitation's Stand / Decline (a refusal says why), then the questions. */
+    private static VisTable exec(SaveGame game, Message letter, Runnable refresh) {
+        LivingHistoryData data = Meetings.data();
+        if (!ExecSeat.owns(letter) || data == null) {
+            return null;
+        }
+        if (ExecSeat.MSG_QUESTION.equals(letter.getMessageType())) {
+            Seat seat = ExecSeat.seatOf(data, letter);
+            Committee.Asked asked = seat == null ? null : seat.ofLetter(game, letter);
+            return asked == null ? null : question(seat, game, letter, asked, refresh);
+        }
+        String[] p = ExecSeat.invite(letter);
+        LivingHistoryData.Body body = p == null ? null : data.body(p[0]);
+        LivingHistoryData.Office office = body == null ? null : ExecSeat.officeOf(body);
+        if (office == null) {
+            return null;
+        }
+        VisTable t = new VisTable(true);
+        t.setName(TABLE_NAME);
+        if (ExecSeat.decided(game, p[0], p[1], p[2])) {
+            done(t, LanguageModLoader.getValue(ExecSeat.standing(game, p[0], p[1], p[2]) ? "exec_invite_stood"
+                    : "exec_invite_declined"));
+            return t;
+        }
+        String why = ExecSeat.mayHoldWith(game, data, body, office);
+        if (why != null) {
+            done(t, why);
+            return t;
+        }
+        String labelStand = ExecSeat.PREFIX + "_stand";
+        String labelDecline = ExecSeat.PREFIX + "_decline";
+        for (boolean yes : new boolean[] { true, false }) {
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(yes ? labelStand : labelDecline));
+            b.setName(INVITE_NAME + (yes ? "stand" : "decline"));
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    boolean ok = yes ? ExecSeat.stand(game, data, body, office, p[2],
+                            ExecSeat.defaultFocus(game, data, body, office, p[2])).ok()
+                            : ExecSeat.decline(game, p[0], p[1], p[2]);
+                    if (ok) {
+                        letter.setIsRead(true);
+                    }
+                    if (refresh != null) {
+                        refresh.run();
+                    }
+                }
+            });
+            t.add(b).left();
+        }
+        return t;
     }
 
     private static VisTable invite(Seat seat, SaveGame game, Message letter, int year, Runnable refresh) {

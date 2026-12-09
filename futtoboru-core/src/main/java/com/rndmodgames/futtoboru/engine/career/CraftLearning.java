@@ -158,6 +158,10 @@ public final class CraftLearning {
                 shares(ADMINISTRATION, 1), false);
         kind(com.rndmodgames.futtoboru.engine.era.Council.FA.msgQuestion(), "council", W_LETTER,
                 shares(ADMINISTRATION, 1), false);
+        kind(com.rndmodgames.futtoboru.engine.era.ExecSeat.MSG_INVITE, "council", W_LETTER, shares(ADMINISTRATION, 1),
+                false);
+        kind(com.rndmodgames.futtoboru.engine.era.ExecSeat.MSG_QUESTION, "council", W_LETTER,
+                shares(ADMINISTRATION, 1), false);
         kind(com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER, "council", W_LETTER, shares(ADMINISTRATION, 1),
                 false);
         kind(ReElectionManager.MSG_CANVASS, "council", W_LETTER, shares(ADMINISTRATION, 1), false);
