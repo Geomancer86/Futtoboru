@@ -741,7 +741,8 @@ public class FuttoboruGameEngine {
         }
         stopAt = 0;
         stopOrders.clear();
-        staged = askStops && stopsOffered(match);
+        stopSteps = java.util.List.of();
+        staged =askStops && stopsOffered(match);
         match.simulator.apply(match.prepared, staged
                 ? match.simulator.computeStaged(match.prepared, null, java.util.Map.of(), null, java.util.Map.of())
                 : match.compute());
@@ -787,6 +788,17 @@ public class FuttoboruGameEngine {
     public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
             com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub) {
+        giveIntervalOrders(word, calls, sub, java.util.List.of());
+    }
+
+    /**
+     * TAC66-14 (INST-PAR): as {@link #giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord, java.util.Map,
+     * com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order)} with the secretary's step orders for the
+     * second half ({@code steps}: catalogue step codes, {@code TacticSteps#code}; empty: none).
+     */
+    public void giveIntervalOrders(com.rndmodgames.futtoboru.data.IntervalWord word,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls,
+            com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order sub, java.util.List<Integer> steps) {
         PlayerMatch match = atInterval;
         if (match == null) {
             return;
@@ -798,6 +810,7 @@ public class FuttoboruGameEngine {
             stopWord = word;
             stopCalls = calls != null ? calls : java.util.Map.of();
             stopSub = sub;
+            stopSteps = steps != null ? java.util.List.copyOf(steps) : java.util.List.of();
             com.rndmodgames.futtoboru.engine.simulation.MatchOutcome outcome = stagedOutcome(match);
             match.simulator.apply(match.prepared, outcome);
             stopAt = nextStop(match, MinuteStops.FIRST_LATER);
@@ -809,7 +822,8 @@ public class FuttoboruGameEngine {
             return;
         }
         atInterval = null;
-        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub));
+        finishMatchResult(match, match.simulator.computeAtInterval(match.prepared, word, calls, sub,
+                steps != null ? steps : java.util.List.of()));
     }
 
     // ------------------------------------------------------------------ SUB-INSTANT-STOP: 60' and 75'
@@ -830,6 +844,8 @@ public class FuttoboruGameEngine {
     private com.rndmodgames.futtoboru.data.IntervalWord stopWord;
     private java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> stopCalls = java.util.Map.of();
     private com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order stopSub;
+    /** TAC66-14: the step orders given at the interval of a staged match */
+    private java.util.List<Integer> stopSteps = java.util.List.of();
     private final java.util.Map<Integer, com.rndmodgames.futtoboru.engine.simulation.InstantSubstitutes.Order> stopOrders =
             new java.util.TreeMap<>();
 
@@ -846,7 +862,7 @@ public class FuttoboruGameEngine {
     }
 
     private com.rndmodgames.futtoboru.engine.simulation.MatchOutcome stagedOutcome(PlayerMatch match) {
-        return match.simulator.computeStaged(match.prepared, stopWord, stopCalls, stopSub, stopOrders);
+        return match.simulator.computeStaged(match.prepared, stopWord, stopCalls, stopSub, stopOrders, stopSteps);
     }
 
     /** the player's side's substitutions the match as written stands on */

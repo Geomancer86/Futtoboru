@@ -76,6 +76,15 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
      * before kick-off (an input); the one in force is hashed through {@link #knobs()} when not neutral.
      */
     private TacticKnobs[] tacticByOrder = NEUTRAL_ORDERS;
+    /** TAC66-14: the steps the side may be ordered in play, fixed before kick-off (an input, not hashed). */
+    private StepOrders stepOrders = StepOrders.NONE;
+    /** TAC66-14: the step code ordered per setting id, in id order; their summed deltas (null: none ordered). */
+    private final java.util.TreeMap<String, Integer> stepsInForce = new java.util.TreeMap<>();
+    private double[] stepSum;
+    private int stepVersion;
+    /** TAC66-14: the tactic in force with the steps added, built once per base and change (never hashed itself). */
+    private TacticKnobs stepBase, stepBuilt;
+    private int stepBuiltVersion = -1;
     /**
      * TAC-05: the captain's book plans by order, by book slot ({@link CaptainBook#PLAN} = {@link #tacticByOrder});
      * null entries: no such plan (a switch to it keeps the tactic). Fixed before kick-off.
@@ -217,10 +226,58 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     private Shape.Anchors rolesBase;
     private Shape.Anchors rolesBuilt;
 
-    /** TAC66-01: the tactic in force before the murk adaptation (which never touches the full backs' duty). */
+    /**
+     * TAC66-01: the tactic in force before the murk adaptation (which never touches the full backs' duty). TAC66-14:
+     * with the steps ordered in play added ({@link #stepsInForce}); the same object while nothing changes.
+     */
     private TacticKnobs orderedKnobs() {
         TacticKnobs[] plan = bookSlot == CaptainBook.PLAN ? null : bookTactics[bookSlot];
-        return (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        TacticKnobs base = (plan != null ? plan : tacticByOrder)[instruction.ordinal()];
+        if (stepSum == null) {
+            return base;
+        }
+        if (base != stepBase || stepBuiltVersion != stepVersion) {
+            stepBase = base;
+            stepBuilt = base.plus(stepSum, null);
+            stepBuiltVersion = stepVersion;
+        }
+        return stepBuilt;
+    }
+
+    /** TAC66-14: the steps this side may be ordered in play (by code). Before kick-off only. */
+    public void setStepOrders(StepOrders orders) {
+        stepOrders = orders != null ? orders : StepOrders.NONE;
+    }
+
+    /** TAC66-14: the steps this side may be ordered in play ({@link StepOrders#NONE} when none). */
+    public StepOrders stepOrders() {
+        return stepOrders;
+    }
+
+    /** TAC66-14, read only: the step code ordered in play per setting id (empty: none ordered). */
+    public java.util.Map<String, Integer> stepsInForce() {
+        return java.util.Collections.unmodifiableMap(stepsInForce);
+    }
+
+    /**
+     * TAC66-14: puts step {@code code} in force now (the tick the order is given at): it replaces any step ordered
+     * before in the same setting. A code the side was not offered changes nothing.
+     */
+    private void applyStep(int code) {
+        StepOrders.Entry e = stepOrders.get(code);
+        if (e == null) {
+            return;
+        }
+        stepsInForce.put(e.setting(), code);
+        double[] sum = new double[TacticKnobs.Knob.values().length];
+        for (Integer c : stepsInForce.values()) {
+            StepOrders.Entry in = stepOrders.get(c);
+            for (int k = 0; k < sum.length; k++) {
+                sum[k] += in.delta(k);
+            }
+        }
+        stepSum = sum;
+        stepVersion++;
     }
 
     /** ENG-NVN: the slot of the man who kicks off. */
@@ -422,6 +479,7 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             case TALK -> pendingTalk = TeamTalk.values()[c.arg()];
             case TACTIC -> pendingBookSlot = c.arg();
             case SUBSTITUTE -> { } // TAC65-08: the SubstitutionSystem's, not the tactics'
+            case STEP -> applyStep(c.arg()); // TAC66-14: from the next tick, no dead ball needed
         }
     }
 

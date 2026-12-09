@@ -294,7 +294,8 @@ public final class EcsMatchEngine {
             }
             queued.add(at, c);
             commands.add(c);
-            if (c.kind() == MatchCommand.Kind.INSTRUCTION && !captainOrdering) {
+            if ((c.kind() == MatchCommand.Kind.INSTRUCTION || c.kind() == MatchCommand.Kind.STEP)
+                    && !captainOrdering) {
                 managed.add(c.side()); // B-17: the manager has taken the orders over from his captain
             }
             if (c.kind() == MatchCommand.Kind.SUBSTITUTE && !aiSubOrdering) {
@@ -664,6 +665,33 @@ public final class EcsMatchEngine {
             return new OrderState(-1, -1, -1, -1, -1, -1);
         }
 
+        /**
+         * TAC66-14, read only: the catalogue step code ordered in play per setting id for {@code side}, those in force
+         * and those logged for the next tick (empty: none).
+         */
+        public java.util.Map<String, Integer> stepsOrdered(Team side) {
+            TeamTacticsComponent tc = tacticsOf(side);
+            if (tc == null) {
+                return java.util.Map.of();
+            }
+            java.util.Map<String, Integer> out = new java.util.TreeMap<>(tc.stepsInForce());
+            for (MatchCommand c : queued) {
+                if (c.side() == side && c.kind() == MatchCommand.Kind.STEP) {
+                    com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.Entry e = tc.stepOrders().get(c.arg());
+                    if (e != null) {
+                        out.put(e.setting(), c.arg());
+                    }
+                }
+            }
+            return out;
+        }
+
+        /** TAC66-14, read only: the steps {@code side} may be ordered in play. */
+        public com.rndmodgames.futtoboru.match.ecs.ai.StepOrders stepOrders(Team side) {
+            TeamTacticsComponent tc = tacticsOf(side);
+            return tc == null ? com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.NONE : tc.stepOrders();
+        }
+
         private void give(MatchCommand c) {
             if (c.kind() == MatchCommand.Kind.SUBSTITUTE) { // TAC65-08: held by the substitutes' system, not the tactics
                 if (subs == null) {
@@ -918,6 +946,7 @@ public final class EcsMatchEngine {
             TeamTacticsComponent tc = e.getComponent(TeamTacticsComponent.class);
             tc.setSight(adapt);
             tc.setMurkOrder((tc.team == Team.HOME ? input.home() : input.away()).murk()); // ORD-FOG
+            tc.setStepOrders((tc.team == Team.HOME ? input.home() : input.away()).steps()); // TAC66-14
             CaptainBook book = (tc.team == Team.HOME ? input.home() : input.away()).book();
             for (int slot = CaptainBook.CHASING; slot < CaptainBook.SLOTS; slot++) {
                 CaptainBook.Plan plan = book.plan(slot);
