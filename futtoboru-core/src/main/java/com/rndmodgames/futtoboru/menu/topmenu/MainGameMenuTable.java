@@ -79,6 +79,9 @@ public class MainGameMenuTable extends VisTable {
     VisTextButton playAndContinueButton = new VisTextButton(LanguageModLoader.getValue("play_match_and_continue"));
     VisTextButton drawButton = new VisTextButton(LanguageModLoader.getValue("mandatory_draw"));  // Mandatory draw button
     private boolean drawButtonWired;
+    /** NAT-19: the player's international is today: opens its match screen */
+    VisTextButton nationalMatchButton = new VisTextButton(LanguageModLoader.getValue("nat19_topbar_button"));
+    private boolean nationalMatchWired;
     /** FIX-SUCCESSION-CHOICE: opens the full-screen succession choice (or the career summary) */
     VisTextButton successionButton = new VisTextButton(LanguageModLoader.getValue("succession_topbar_button"));
     /** UX-01: returns to the page Back left (Alt+Right, the mouse's forward button) */
@@ -739,6 +742,22 @@ public class MainGameMenuTable extends VisTable {
             
             break;
             
+        case FuttoboruGameEngine.NATIONAL_MATCH_ACTION:
+            // NAT-19: the player's international is today; Continue waits until it is played
+            if (!nationalMatchWired) {
+                nationalMatchWired = true;
+                nationalMatchButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        if (mainMenuManager != null) {
+                            mainMenuManager.openNationalMatch();
+                        }
+                    }
+                });
+            }
+            setActions(nationalMatchButton, nationalMatchButton);
+            break;
+
         case FuttoboruGameEngine.SUCCESSION_ACTION:
             // FIX-SUCCESSION-CHOICE: the player's man is going; nothing moves on until he chooses
             if (successionButton.getListeners().size <= 1) {
@@ -1170,6 +1189,10 @@ public class MainGameMenuTable extends VisTable {
         }
         if (contains(successionButton)) {
             openSuccessionChoice();
+            return true;
+        }
+        if (contains(nationalMatchButton)) { // NAT-19
+            mainMenuManager.openNationalMatch();
             return true;
         }
         return false;
@@ -1617,6 +1640,10 @@ public class MainGameMenuTable extends VisTable {
             matchPreview();
         } else if (stop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED) {
             mainMenuManager.openTeamSheet(); // POL-26b
+        } else if (stop.kind() == AutoAdvanceStop.Kind.NATIONAL_MATCH) {
+            mainMenuManager.openNationalMatch(); // NAT-19
+        } else if (stop.kind() == AutoAdvanceStop.Kind.NATIONAL_SHEET) {
+            mainMenuManager.setActiveMainScreen(GameScreenId.NATIONAL_POOL); // NAT-19
         } else if (stop.kind() == AutoAdvanceStop.Kind.DRAW || stop.kind() == AutoAdvanceStop.Kind.SUCCESSION) {
             pressPrimary();
         }
@@ -1642,6 +1669,8 @@ public class MainGameMenuTable extends VisTable {
             over = shownStop.kind() == AutoAdvanceStop.Kind.DRAW ? next != FuttoboruGameEngine.DRAW_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.SUCCESSION ? next != FuttoboruGameEngine.SUCCESSION_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.SHEET_UNPICKED ? next != FuttoboruGameEngine.CONTINUE_GAME_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.NATIONAL_SHEET ? next != FuttoboruGameEngine.CONTINUE_GAME_ACTION
+                    : shownStop.kind() == AutoAdvanceStop.Kind.NATIONAL_MATCH ? next != FuttoboruGameEngine.NATIONAL_MATCH_ACTION
                     : shownStop.kind() == AutoAdvanceStop.Kind.MATCH_DAY && next == FuttoboruGameEngine.CONTINUE_GAME_ACTION;
         }
         if (over) {

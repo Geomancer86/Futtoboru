@@ -19,6 +19,10 @@ public final class NationalSideState implements Serializable {
     private List<Long> watch = new ArrayList<>();
     private List<Long> squad = new ArrayList<>();
     private List<Long> xi = new ArrayList<>();
+    /** NAT-19: the side's own tactic (null: the manager's style and the era's shape); optional in the save */
+    private com.rndmodgames.futtoboru.data.Tactic tactic;
+    /** NAT-19: the fixtures whose unnamed XI already stopped a run (once each); optional in the save */
+    private List<String> stopped = new ArrayList<>();
 
     /** For the save codec. */
     public NationalSideState() {
@@ -82,5 +86,22 @@ public final class NationalSideState implements Serializable {
     /** @return true when the player has named a squad */
     public boolean named() {
         return !squad().isEmpty();
+    }
+
+    /** @return the side's own tactic, or null when the player never set one */
+    public com.rndmodgames.futtoboru.data.Tactic tactic() {
+        return tactic;
+    }
+
+    public void setTactic(com.rndmodgames.futtoboru.data.Tactic tactic) {
+        this.tactic = tactic;
+    }
+
+    /** @return the fixtures whose unnamed XI already stopped a run, live (never null) */
+    public List<String> stopped() {
+        if (stopped == null) {
+            stopped = new ArrayList<>();
+        }
+        return stopped;
     }
 }

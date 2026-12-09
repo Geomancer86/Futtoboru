@@ -96,6 +96,7 @@ public final class MenuEntries {
             Map.entry(GameScreenId.WORLD_CUP, GameScreenId.COMPETITIONS),
             Map.entry(GameScreenId.NATIONAL_POOL, GameScreenId.NATIONAL_DESK),
             Map.entry(GameScreenId.NATIONAL_HISTORY, GameScreenId.NATIONAL_DESK),
+            Map.entry(GameScreenId.NATIONAL_MATCH, GameScreenId.NATIONAL_DESK),
             Map.entry(GameScreenId.PLAYER_DETAIL, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.RETAINED_LIST, GameScreenId.MAIN_SQUAD),
             Map.entry(GameScreenId.SIGNING_PROPOSAL, GameScreenId.MAIN_SQUAD),

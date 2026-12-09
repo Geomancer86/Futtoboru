@@ -21,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.internationals.CallUps;
 import com.rndmodgames.futtoboru.engine.internationals.NationalDesk;
 import com.rndmodgames.futtoboru.engine.internationals.NationalJob;
 import com.rndmodgames.futtoboru.engine.internationals.NationalPool;
+import com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay;
 import com.rndmodgames.futtoboru.engine.internationals.NationalSideState;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -128,7 +129,9 @@ public class NationalPoolScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 if (menuManager != null) {
-                    menuManager.setActiveMainScreen(GameScreenId.NATIONAL_DESK);
+                    // NAT-19: on the day of his international the sheet goes back to the match
+                    menuManager.setActiveMainScreen(NationalMatchDay.today(save, day) != null
+                            ? GameScreenId.NATIONAL_MATCH : GameScreenId.NATIONAL_DESK);
                 }
             }
         });

@@ -57,7 +57,8 @@ public final class InternationalPlay {
         LocalDate day = today.toLocalDate();
         List<CallUps.Fixture> todays = new ArrayList<>();
         for (CallUps.Fixture f : fixtures) {
-            if (f.id() != null && f.date().equals(day) &&!NationalRecord.has(game, f.id())) {
+            if (f.id() != null && f.date().equals(day) &&!NationalRecord.has(game, f.id())
+                    && !NationalMatchDay.holds(game, f)) { // NAT-19: the player's own international waits for him
                 todays.add(f);
             }
         }
@@ -79,17 +80,27 @@ public final class InternationalPlay {
             InternationalMatch.Result r = InternationalMatch.play(game, root, null, f, home, away,
                     NationalManagers.tactic(homeManager, f.date().atStartOfDay()),
                     NationalManagers.tactic(awayManager, f.date().atStartOfDay()));
-            NationalRecord.Entry e = new NationalRecord.Entry(f.id(), f.date().toString(), f.competition(), f.venue(),
-                    r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
-                    names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
-            game.getNationalRecord().add(e);
-            Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
-            Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
-            ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
-            played.add(e);
-            NationalManagers.result(game, nat, e); // NAT-13: the run of results judges a generated manager
+            played.add(record(game, root, f, home, away, r, messages));
         }
         return played;
+    }
+
+    /**
+     * Keeps a played international: the national record, the caps, the club levers' knocks and the managers' run of
+     * results. The one path both the day's background play and the player's own match day (NAT-19) end in.
+     */
+    static NationalRecord.Entry record(SaveGame game, RandomSource root, CallUps.Fixture f,
+            NationalSelection.Squad home, NationalSelection.Squad away, InternationalMatch.Result r,
+            MessageManager messages) {
+        NationalRecord.Entry e = new NationalRecord.Entry(f.id(), f.date().toString(), f.competition(), f.venue(),
+                r.home(), r.away(), r.homeGoals(), r.awayGoals(), names(home, r.homeScorerIds()),
+                names(away, r.awayScorerIds()), r.homeGoalMinutes(), r.awayGoalMinutes(), r.engine());
+        game.getNationalRecord().add(e);
+        Caps.award(xi(home), r.homeScorerIds(), r.home(), r.away(), e.date());
+        Caps.award(xi(away), r.awayScorerIds(), r.away(), r.home(), e.date());
+        ClubLevers.afterMatch(game, root, f, xi(home), xi(away), messages); // NAT-22: hurt and tired men
+        NationalManagers.result(game, CallUps.national(), e); // NAT-13: the run of results judges a generated manager
+        return e;
     }
 
     /** The men the selectors called up for {@code f} for {@code country}, best first (the order of the choice). */
