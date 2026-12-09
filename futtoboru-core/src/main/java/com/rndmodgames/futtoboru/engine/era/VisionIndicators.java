@@ -15,6 +15,8 @@ import com.badlogic.gdx.utils.JsonValue;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -110,7 +112,20 @@ public final class VisionIndicators {
         return data().axes().getOrDefault(axis, List.of());
     }
 
+    /** outside Living History the ledger is never recorded (its levels would change saves): read the world live, three seasons back */
+    private static boolean live(SaveGame game) {
+        return game != null && game.getGameDate() != null
+                && WorldOptions.worldMode(game) != WorldMode.LIVING_HISTORY;
+    }
+
     private static double level(SaveGame game, String word, int back) {
+        if (live(game)) {
+            if (back > 0) {
+                return PressureLedger.NEUTRAL;
+            }
+            LocalDate today = game.getGameDate().toLocalDate();
+            return PressureLedger.level(game, word, today.minusYears(3), today);
+        }
         List<Integer> v = PressureLedger.values(game, word);
         int i = v.size() - 1 - back;
         return i >= 0 ? v.get(i) / 100.0 : PressureLedger.NEUTRAL;
@@ -136,7 +151,7 @@ public final class VisionIndicators {
         }
         double now = score(game, axis, 0);
         int before = data().trendMonths();
-        boolean history = parts.stream().anyMatch(p -> PressureLedger.values(game, p.word()).size() > before);
+        boolean history = !live(game) && parts.stream().anyMatch(p -> PressureLedger.values(game, p.word()).size() > before);
         double delta = history ? now - score(game, axis, before) : 0;
         Trend trend = delta > data().trendStep() ? Trend.RISING
                 : delta < -data().trendStep() ? Trend.FALLING : Trend.STEADY;

@@ -78,4 +78,26 @@ class VisionIndicatorsTests {
         }
         assertEquals(2, VisionIndicators.of(g, "fair").stars(), "a wide gap at the top is unfair");
     }
+
+    @Test
+    void inHistoricalAnIndicatorMovesWhenItsLedgerMoves() {
+        SaveGame g = new SaveGame();
+        g.setAllClubs(new java.util.ArrayList<>());
+        g.setGameDate(java.time.LocalDateTime.of(1970, 3, 1, 0, 0));
+        com.rndmodgames.futtoboru.system.newgame.WorldOptions.recordWorldMode(g,
+                com.rndmodgames.futtoboru.system.newgame.WorldMode.HISTORICAL);
+        for (long i = 1; i <= 4; i++) {
+            com.rndmodgames.futtoboru.data.Club c = new com.rndmodgames.futtoboru.data.Club();
+            c.setId(i);
+            c.setClubBalance(new java.math.BigDecimal("100"));
+            g.getAllClubs().add(c);
+        }
+        int rich = VisionIndicators.of(g, "earning").stars();
+        for (com.rndmodgames.futtoboru.data.Club c : g.getAllClubs()) {
+            c.setClubBalance(new java.math.BigDecimal("-100"));
+        }
+        int broke = VisionIndicators.of(g, "earning").stars();
+        assertTrue(rich > broke, rich + " vs " + broke);
+        assertTrue(g.getPressureLedger().isEmpty(), "nothing is recorded outside Living History");
+    }
 }
