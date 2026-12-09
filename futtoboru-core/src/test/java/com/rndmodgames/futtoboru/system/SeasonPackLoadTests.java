@@ -119,7 +119,9 @@ class SeasonPackLoadTests extends BaseTest {
                 .replace("\nargentine-primera-b:\n", "\n").replace("\nargentine-primera-c:\n", "\n")
                 .replace("\nargentine-primera-d:\n", "\n")
                 // ER66-06: the season-1893 pack's two 1967 Primera tournament records (no edition in 1888-89)
-                .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n"), withPack,
+                .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n")
+                // ARG-RECON: the season-1893 pack's Torneo Regional record (no edition in 1888-89)
+                .replace("\nargentine-torneo-regional:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 
