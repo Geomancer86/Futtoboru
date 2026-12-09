@@ -111,6 +111,13 @@ public class AuthoritiesScreenTable extends VisTable {
             }
 
             @Override
+            public java.util.List<String> effects(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body,
+                    int size, int sections, int up, int down) {
+                return com.rndmodgames.futtoboru.engine.era.FormatProposal.effectsOf(save, body, today, size, sections,
+                        up, down);
+            }
+
+            @Override
             public String table(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, int size, int sections,
                     int up, int down) {
                 com.rndmodgames.futtoboru.engine.era.FormatProposal.Outcome o = com.rndmodgames.futtoboru.engine.era.FormatProposal

@@ -218,6 +218,7 @@ public final class FormatProposal {
         PoliticsState s = PoliticsState.of(game);
         if (passed) {
             s.formats().put(rowKey(p.competition(), p.fromYear()), p.encode());
+            FormatForecast.record(game, p, current); // ASM-18: set against the season it starts
         }
         s.proposals().put(minuteKey(p), (passed ? PASSED : FAILED) + "|" + day + "|" + fmt(yes) + "|" + fmt(no) + "|"
                 + p.encode());
@@ -279,6 +280,12 @@ public final class FormatProposal {
         return forecast(game, body, draft(game, body, day, size, sections, up, down), day, currentSize(game, body, day));
     }
 
+    /** ASM-18: what the draft would do to money, gates, travel, competitiveness, meaning and derbies, words + stars with a why each */
+    public static List<String> effectsOf(SaveGame game, Body body, LocalDate day, int size, int sections, int up,
+            int down) {
+        return FormatForecast.lines(draft(game, body, day, size, sections, up, down), currentSize(game, body, day));
+    }
+
     /** the player-president tables a draft: the vote, and on a tie his casting vote is for his own motion */
     public static Outcome tableFor(SaveGame game, Body body, LocalDate day, RandomSource rng, MessageManager messages,
             int size, int sections, int up, int down) {
@@ -336,7 +343,9 @@ public final class FormatProposal {
         }
         int size = Math.min(MAX_SIZE, base + Math.max(2, (int) Math.round(base * AI_GROWTH / 2) * 2));
         size -= size % 2;
-        return new Proposal(body.id(), id, fromYear, size, 1, 0, 2, 2, null);
+        Proposal p = new Proposal(body.id(), id, fromYear, size, 1, 0, 2, 2, null);
+        // ASM-18 (D31): he weighs the same forecast the player reads, and does not table what costs more than it buys
+        return FormatForecast.aiAccepts(FormatForecast.of(p, base)) ? p : null;
     }
 
     /** the daily step: an AI-chaired body of the player's country tables a format on its meeting day (seeded) */

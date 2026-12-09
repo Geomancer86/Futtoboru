@@ -35,6 +35,8 @@ class PresidentDeskLayoutTest extends SaveScreenHarness {
         game.getPressureLedger().put("solvency", "15");
         String body = chair();
         assertNotNull(body, "the data has a chair");
+        // ASM-18: a format played a season ago shows its forecast against what came out
+        PoliticsState.of(game).forecasts().put(body + "/some-league/1900", "money=2:0.5:3;travel=3::0");
         openScreen(w, h);
         open(GameScreenId.AUTHORITY);
         Actor desk = stage().getRoot().findActor(AuthorityScreenTable.DESK_NAME + body);
@@ -42,6 +44,9 @@ class PresidentDeskLayoutTest extends SaveScreenHarness {
         String page = text(desk);
         assertTrue(page.contains("Excellent") || page.contains("Good"), page);
         assertTrue(page.contains("steady"), page);
+        assertTrue(page.contains("Money per club: forecast worse (2 stars)"), page);
+        assertTrue(page.contains("better than forecast"), page);
+        assertTrue(page.contains("Travel: forecast much as now (3 stars); no reading of it yet"), page);
         assertSound("Authorities, the president's desk at " + w);
     }
 

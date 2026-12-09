@@ -53,6 +53,8 @@ public final class PoliticsState implements Serializable {
     /** ASM-17: absent in an older save (loads null, the accessors make it) */
     private TreeMap<String, String> formats = new TreeMap<>();
     private TreeMap<String, String> proposals = new TreeMap<>();
+    /** ASM-18: {@code body/competition/fromYear} = {@code measure=forecast:before:actual;...} (actual empty until the season is played); null in an older save */
+    private TreeMap<String, String> forecasts = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -130,6 +132,10 @@ public final class PoliticsState implements Serializable {
 
     public Map<String, String> formats() {
         return formats = safe(formats);
+    }
+
+    public Map<String, String> forecasts() {
+        return forecasts = safe(forecasts);
     }
 
     public Map<String, String> proposals() {

@@ -92,6 +92,12 @@ class FormatFormLayoutTest extends ScreenHarness {
                     }
 
                     @Override
+                    public List<String> effects(Body body, int s, int sections, int up, int down) {
+                        return List.of("Money per club: worse (2 stars). With 18 clubs each takes 89% of the money it takes now.",
+                                "Travel: much as now (3 stars). The journeys stay about as long as they are now.");
+                    }
+
+                    @Override
                     public String table(Body body, int s, int sections, int up, int down) {
                         tabled.add(new int[] { s, sections, up, down });
                         return "The assembly carried the format: " + s + " clubs, from the 1968 season.";
@@ -113,6 +119,7 @@ class FormatFormLayoutTest extends ScreenHarness {
                 place(stage, size, screen);
                 assertTrue(text(stage.getRoot()).contains("likely for the motion"), "forecast before tabling: " + w);
                 assertTrue(text(stage.getRoot()).contains("Clubs in the league: 18"), w);
+                assertTrue(text(stage.getRoot()).contains("Money per club: worse"), "effects before tabling: " + w);
                 assertFits(stage, screen, w);
 
                 click(named(stage.getRoot(), BodiesTreeTable.FORMAT_VOTE + b.id()));

@@ -181,4 +181,45 @@ class FormatProposalTests {
         assertNotNull(o.letter());
         assertNotNull(FormatProposal.minute(g, new Proposal("assoc", COMP, 1967, 20, 1, 0, 2, 2, null)), "tabling records the proposal");
     }
+
+    @Test
+    void asmEighteenTheForecastLowersMoneyPerClubWithAWhyAndTheAiWeighsIt() {
+        FormatForecast.Forecast big = FormatForecast.of(grow(30), 16);
+        assertTrue(big.of("money").stars() <= 2, "30 clubs thin the money per club: " + big.of("money").score());
+        assertTrue(big.of("money").why().contains("53%"), big.of("money").why());
+        assertFalse(big.of("travel").why().startsWith("fc_why"), "words, not keys: " + big.of("travel").why());
+        assertEquals(FormatForecast.measures().size(), FormatForecast.lines(grow(30), 16).size());
+        assertEquals(3, FormatForecast.of(grow(16), 16).of("money").stars(), "no change, no effect");
+        assertTrue(FormatForecast.lines(grow(30), 16).get(0).contains("stars"), "words + stars (D46)");
+        assertFalse(FormatProposal.effectsOf(game(1, 1), BODY, MEETING, 30, 1, 2, 2).isEmpty());
+        // the AI weighs the same forecast: a huge growth is not tabled, a modest one is, and a stricter floor refuses it
+        assertFalse(FormatForecast.aiAccepts(big), "the money and the talent cost more than the places buy");
+        assertTrue(FormatForecast.aiAccepts(FormatForecast.of(grow(20), 16)));
+        assertFalse(FormatForecast.aiAccepts(FormatForecast.of(grow(20), 16), 0.2));
+    }
+
+    @Test
+    void asmEighteenTheActualIsSetAgainstTheForecastASeasonLater() {
+        SaveGame g = null;
+        for (long seed = 1; seed < 40 && g == null; seed++) {
+            SaveGame trial = game(1, 1);
+            if (table(trial, grow(20), seed).passed()) {
+                g = trial;
+            }
+        }
+        assertNotNull(g, "a trusted chair carries a growth on some seed in 40");
+        assertEquals(1, PoliticsState.read(g).forecasts().size(), "a passed format keeps its forecast");
+        assertTrue(FormatForecast.reviews(g, "assoc", MEETING).isEmpty(), "nothing to review before the season is played");
+        List<FormatForecast.Review> reviews = FormatForecast.reviews(g, "assoc", LocalDate.of(1969, 8, 1));
+        assertEquals(FormatForecast.measures().size(), reviews.size());
+        FormatForecast.Review money = reviews.get(0);
+        assertEquals("money", money.measure());
+        assertEquals(FormatForecast.of(grow(20), 16).of("money").stars(), money.forecastStars());
+        assertTrue(money.actualStars() > 0, "money has a reader in the ledger");
+        assertEquals(0, reviews.get(2).actualStars(), "travel has none: not measured");
+        assertFalse(money.line().contains("fc_review"), money.line());
+        String kept = PoliticsState.read(g).forecasts().values().iterator().next();
+        FormatForecast.reviews(g, "assoc", LocalDate.of(1970, 8, 1));
+        assertEquals(kept, PoliticsState.read(g).forecasts().values().iterator().next(), "the actual is written once");
+    }
 }

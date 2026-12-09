@@ -78,12 +78,18 @@ public class BodiesTreeTable extends VisTable {
         /** the forecast per group, words + stars */
         List<String> forecast(Body body, int size, int sections, int up, int down);
 
+        /** ASM-18: what the draft would do to money, gates, travel, competitiveness, meaning and derbies, words + stars with a why each */
+        default List<String> effects(Body body, int size, int sections, int up, int down) {
+            return List.of();
+        }
+
         /** tables the draft; returns the result text (the vote's why lines) */
         String table(Body body, int size, int sections, int up, int down);
     }
 
     public static final String FORMAT_OPEN = "gbh-format-open-";
     public static final String FORMAT_FORECAST = "gbh-format-forecast-";
+    public static final String FORMAT_EFFECT = "gbh-format-effect-";
     public static final String FORMAT_VOTE = "gbh-format-vote-";
     public static final String FORMAT_RESULT = "gbh-format-result-";
     public static final String FORMAT_STEP = "gbh-format-step-";
@@ -298,6 +304,15 @@ public class BodiesTreeTable extends VisTable {
             VisLabel fl = line(f, false);
             fl.setName(FORMAT_FORECAST + b.id());
             t.add(fl).width(w).left().row();
+        }
+        List<String> effects = formatting.effects(b, d[0], d[1], d[2], d[3]);
+        if (!effects.isEmpty()) {
+            t.add(line(LanguageModLoader.getValue("fmt_form_effects"), true)).width(w).left().row();
+            for (String f : effects) {
+                VisLabel el = line(f, false);
+                el.setName(FORMAT_EFFECT + b.id());
+                t.add(el).width(w).left().row();
+            }
         }
         VisTextButton vote = new VisTextButton(LanguageModLoader.getValue("fmt_btn_vote"));
         vote.setName(FORMAT_VOTE + b.id());

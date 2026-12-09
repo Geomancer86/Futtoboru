@@ -61,6 +61,7 @@ public class AuthorityScreenTable extends VisTable {
     public static final String OFFICES_CARD_NAME = "authority-offices-card";
     /** ASM-13: the president's desk (the vision's five indicators) of a body he chairs */
     public static final String DESK_NAME = "authority-desk-";
+    public static final String REVIEW_NAME = "authority-format-review-";
     /** FIX-ARG-WORLD: the prefix of a body's row (its data id follows), for the headless tests */
     public static final String BODY_ROW_PREFIX = "authority-body-";
     /** W-11: the name of the Sandbox rule book (headless tests find it). */
@@ -446,6 +447,17 @@ public class AuthorityScreenTable extends VisTable {
             VisLabel why = wrapped(new WrapLabel(r.why()));
             why.setColor(UiTheme.color("text.secondary"));
             t.add(why).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padBottom(UiTheme.space("xs")).row();
+        }
+        // ASM-18: the formats a season has been played on, the forecast against what came out
+        java.util.List<com.rndmodgames.futtoboru.engine.era.FormatForecast.Review> reviews = com.rndmodgames.futtoboru.engine.era.FormatForecast
+                .reviews(currentGame, body.id(), currentGame.getGameDate().toLocalDate());
+        if (!reviews.isEmpty()) {
+            t.add(CompetitionUi.dim(text("fc_desk_title"))).left().padTop(UiTheme.space("xs")).row();
+            for (com.rndmodgames.futtoboru.engine.era.FormatForecast.Review r : reviews) {
+                VisLabel line = wrapped(new WrapLabel(r.line()));
+                line.setName(REVIEW_NAME + body.id());
+                t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().row();
+            }
         }
         return t;
     }

@@ -1,0 +1,14 @@
+{
+  "_comment": "ASM-18 (D89, AUTHORITY_POLITICS 9, D30): the forecast of a format proposal, per measure, 0..1 with 0.5 = as the league is now. Every weight is a placeholder for review. growth = (new clubs - clubs now) / clubs now; a club's matches = (clubs in its section - 1) x 2. Words: fc_measure_<m>, fc_why_<m>_<down|same|up>. 'actual' reads the pressure ledger a season after the format starts (word, invert = a high level is bad): a measure without a reader shows 'not measured'. 'ai' is how an AI president weighs the measures before he tables a format (D31): the weighted mean of (score - 0.5) must reach minNet.",
+  "confidence": "placeholder",
+  "measures": ["money", "gates", "travel", "competitiveness", "meaning", "derbies"],
+  "weights": { "moneySplit": 1.5, "moneyMatches": 0.2, "gatesMatches": 0.5, "gatesTalent": 0.3, "travel": 0.6, "travelSections": 0.1, "talent": 0.8, "meaning": 1.0, "derbies": 0.6 },
+  "placesBaseline": 0.2,
+  "wordCuts": [0.2, 0.4, 0.6, 0.8],
+  "sameBand": 0.05,
+  "actual": {
+    "money": { "word": "solvency", "invert": true },
+    "competitiveness": { "word": "competitiveness", "invert": true }
+  },
+  "ai": { "minNet": -0.1, "weights": { "money": 3, "gates": 2, "travel": 1, "competitiveness": 2, "meaning": 1, "derbies": 1 } }
+}

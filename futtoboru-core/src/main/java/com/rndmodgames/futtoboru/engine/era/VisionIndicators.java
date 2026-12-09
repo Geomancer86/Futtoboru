@@ -118,7 +118,7 @@ public final class VisionIndicators {
                 && WorldOptions.worldMode(game) != WorldMode.LIVING_HISTORY;
     }
 
-    private static double level(SaveGame game, String word, int back) {
+    static double level(SaveGame game, String word, int back) {
         if (live(game)) {
             if (back > 0) {
                 return PressureLedger.NEUTRAL;
