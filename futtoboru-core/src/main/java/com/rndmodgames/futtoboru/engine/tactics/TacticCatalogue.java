@@ -212,7 +212,7 @@ public final class TacticCatalogue {
             if (json == null) {
                 throw new IllegalStateException(RESOURCE + " is missing");
             }
-            return parse(json);
+            return parse(json, TacticTimeline.loadDefault());
         }
     }
 
@@ -292,6 +292,11 @@ public final class TacticCatalogue {
 
     /** A catalogue from the text of an {@code options.json}. Throws on anything the compiler cannot run with. */
     public static TacticCatalogue parse(String json) {
+        return parse(json, TacticTimeline.EMPTY);
+    }
+
+    /** TAC66-20: {@link #parse(String)} with the shape rows of a {@link TacticTimeline} laid over each step's {@code countryFrom}. */
+    static TacticCatalogue parse(String json, TacticTimeline timeline) {
         JsonValue root = new JsonReader().parse(json);
         if (root == null || !root.isObject() || root.getInt("version", 0) != 1) {
             throw new IllegalArgumentException("tactics/options.json: version must be 1");
@@ -310,7 +315,7 @@ public final class TacticCatalogue {
             String sid = s.getString("id");
             List<Step> steps = new ArrayList<>();
             for (JsonValue p = child(s, "steps"); p != null; p = p.next) {
-                steps.add(step(sid, p, knobs));
+                steps.add(step(sid, p, knobs, timeline));
             }
             Setting setting = new Setting(sid, s.getString("group"), s.getString("labelKey"), s.getString("default"),
                     steps, s.has("fromSeason") && !s.get("fromSeason").isNull() ? s.getInt("fromSeason") : null);
@@ -362,7 +367,7 @@ public final class TacticCatalogue {
                 u.getDouble("independentWeight", 1), u.getDouble("reportBelow", 1));
     }
 
-    private static Step step(String setting, JsonValue p, List<String> knobs) {
+    private static Step step(String setting, JsonValue p, List<String> knobs, TacticTimeline timeline) {
         String id = p.getString("id");
         JsonValue inst = p.get("instant");
         if (inst == null || p.get("ecs") == null) {
@@ -395,7 +400,7 @@ public final class TacticCatalogue {
                 instruction != null ? TeamInstruction.valueOf(instruction) : null, instant,
                 new Ecs(knobs(ecs, knobs, setting + ":" + id), plans), p.getString("eraFrom", null),
                 p.getString("eraUntil", null), p.getString("gateKey", null), p.getBoolean("needsEngine", false),
-                countryFrom(p));
+                SHAPE.equals(setting) ? timeline.overlay("shape", id, countryFrom(p)) : countryFrom(p));
     }
 
     /** TAC65-03: a step's {@code countryFrom} (country data id to its first season start year), empty when absent. */
