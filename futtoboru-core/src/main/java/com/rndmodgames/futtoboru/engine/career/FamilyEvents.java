@@ -16,6 +16,10 @@ public final class FamilyEvents {
 
     public static final String MARRIAGE = "marriage";
     public static final String BIRTH = "birth";
+    /** SUCC-14: a child's life */
+    public static final String LEFT_SCHOOL = "left-school";
+    public static final String FIRST_MATCH = "first-match";
+    public static final String CHILD_MARRIAGE = "child-marriage";
 
     /** one line of the list: when, what, and who (the wife, or the child) */
     public record Event(LocalDate date, String kind, Kin who) {
@@ -36,6 +40,15 @@ public final class FamilyEvents {
         for (Kin child : family.getChildren()) {
             if (child.getBirthDate() != null) {
                 out.add(new Event(child.getBirthDate(), BIRTH, child));
+            }
+            if (child.getLeftSchoolOn() != null) {
+                out.add(new Event(child.getLeftSchoolOn(), LEFT_SCHOOL, child));
+            }
+            if (child.getFirstMatchOn() != null) {
+                out.add(new Event(child.getFirstMatchOn(), FIRST_MATCH, child));
+            }
+            if (child.getMarriedOn() != null) {
+                out.add(new Event(child.getMarriedOn(), CHILD_MARRIAGE, child));
             }
         }
         out.sort(Comparator.comparing(Event::date).reversed()

@@ -1041,7 +1041,11 @@ public class InboxScreenTable extends VisTable {
         }
 
         // SUCC-11: the doctor's letter (Hand over early)
-        VisTable doctor = DoctorLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        VisTable doctor = DoctorLetterActions.of(currentGame, message, () -> displayMessageDetail(message), () -> {
+            if (menuManager != null && menuManager.getTopMenu() != null) {
+                menuManager.getTopMenu().openSuccessionChoice();
+            }
+        });
         if (doctor != null) {
             replyBox.add(doctor).left().growX().pad(UiTheme.space("xs")).row();
         }
