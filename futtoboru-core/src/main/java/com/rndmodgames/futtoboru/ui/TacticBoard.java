@@ -232,7 +232,9 @@ public class TacticBoard extends WidgetGroup {
             }
         }
         float pad = UiTheme.space("xxs");
-        float dw = Math.max(UiTheme.size("tactics.board.disc.min"), gap - pad);
+        // TB-05 (D31): a disc is never wider than the gap, so two close places (4-2-4's strikers on a narrow board)
+        // don't overlap; its labels ellipsise instead (the old 56 px floor made them overlap at 960x540)
+        float dw = Math.max(1f, gap - pad);
         for (int i = 0; i < discs.size(); i++) {
             VisTable d = discs.get(i);
             Slot s = model.slots().get(i);

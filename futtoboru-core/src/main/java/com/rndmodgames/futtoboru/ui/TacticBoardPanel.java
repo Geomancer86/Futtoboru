@@ -193,7 +193,9 @@ public class TacticBoardPanel extends VisTable {
         squadPane = new VisScrollPane(squad);
         squadPane.setFadeScrollBars(false);
         squadPane.setScrollingDisabled(true, false);
-        add(squadPane).top().left().width(UiTheme.size("tactics.squad.w")).height(UiTheme.size("tactics.board.h"))
+        // TB-05 (D31): the side columns give way to their minimums, so the panel fits a 960x540 window
+        add(squadPane).top().left().prefWidth(UiTheme.size("tactics.squad.w"))
+                .minWidth(UiTheme.size("tactics.squad.min.w")).height(UiTheme.size("tactics.board.h"))
                 .padRight(UiTheme.space("xs"));
 
         board = new TacticBoard(content.model());
@@ -209,7 +211,8 @@ public class TacticBoardPanel extends VisTable {
         inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
         inspector.top().left();
-        add(inspector).top().left().width(UiTheme.size("tactics.side.w")).padLeft(UiTheme.space("xs"));
+        add(inspector).top().left().prefWidth(UiTheme.size("tactics.side.w"))
+                .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("xs"));
         row();
 
         VisTable foot = new VisTable(true);
@@ -334,7 +337,8 @@ public class TacticBoardPanel extends VisTable {
     private static DragAndDrop.Payload payload(Pick pick, String text) {
         DragAndDrop.Payload p = new DragAndDrop.Payload();
         p.setObject(pick);
-        VisLabel l = new VisLabel(text);
+        VisLabel l = new WrapLabel(text); // TB-05 (D31): WrapLabelGuard
+        l.setWrap(false);
         l.setColor(UiTheme.color("text.heading"));
         p.setDragActor(l);
         return p;
