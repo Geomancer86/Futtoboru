@@ -17,6 +17,7 @@
       "keeperChargeProtected": false,
       "keeperSteps": 2,
       "officials": "UMPIRES_AND_REFEREE",
+      "officialsAppointment": "CLUB",
       "refereeActsWithoutAppeal": false,
       "refereeFreeKickWithoutAppeal": false,
       "refereeDecisionFinal": false,

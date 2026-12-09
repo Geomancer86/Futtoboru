@@ -4378,5 +4378,31 @@
       "https://en.wikipedia.org/wiki/Three_points_for_a_win"
     ],
     "notes": "FIX-ARG-BODIES-PTS: three points for a win from the 1994 Apertura in Argentina (RES-GOVBODY-PTS: the 1995-96 Primera Division page says 'The 1994 Apertura was the first season in which the league implemented a system awarding 3 points per match won'; the en list 'Three points for a win' prints 1995 and the 1994-95 page prints no rule: both kept, the league page used). The day is a placeholder (1 July before the season); before it the 2-1-0 historical rule holds."
+  },
+  {
+    "id": "rule-linesmen-neutral-appointed",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1950-01-01",
+    "effective": "1950-07-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.officialsAppointment",
+        "op": "set",
+        "value": "NEUTRAL"
+      }
+    ],
+    "message": {
+      "key": "era.rule-linesmen-neutral-appointed",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Assistant_referee_(association_football)"
+    ],
+    "notes": "REV65-06 placeholder (D30): the date linesmen (the umpires of 1888-91) stopped being club men and were named neutrally by the league or association. Not sourced; unscoped, so every country reads it. Before it each club names a committee man (tagged on the officials card); from it both linesmen come from the pool of neutral officials, untagged."
   }
 ]
