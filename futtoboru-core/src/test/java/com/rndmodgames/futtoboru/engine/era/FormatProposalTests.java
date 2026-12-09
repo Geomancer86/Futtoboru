@@ -179,6 +179,6 @@ class FormatProposalTests {
         assertFalse(FormatProposal.forecastOf(g, BODY, MEETING, 20, 1, 2, 2).isEmpty());
         Outcome o = FormatProposal.tableFor(g, BODY, MEETING, RandomSource.seeded(5), null, 20, 1, 2, 2);
         assertNotNull(o.letter());
-        assertNotNull(FormatProposal.minute(g, new Proposal("assoc", COMP, 1967, 20, 1, 0, 2, 2, null)), "tabling records the proposal");
+        assertNotNull(FormatProposal.minute(g, new Proposal("assoc", COMP, FormatProposal.nextYear(MEETING), 20, 1, 0, 2, 2, null)), "tabling records the proposal");
     }
 }
