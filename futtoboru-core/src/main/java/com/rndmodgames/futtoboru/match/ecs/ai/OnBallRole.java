@@ -987,6 +987,12 @@ final class OnBallRole {
         if (paced) {
             u *= mTempoDribble; // TAC66-05: a quick side lets it go, the counter carries it
         }
+        // TAC66-23: the libero steps into midfield with the ball only when no opponent is near (dated free radius);
+        // with one near he plays it (a pass or a clear), short of halfway plus carryToM; beyond it he plays as anyone
+        int libero = liberoCarry(i, fwd, nearest);
+        if (libero > 0) {
+            u = Math.max(u, p.brains.sweeper().carryUtility());
+        }
         double tx = c.clampX(bx + ddx * 8);
         double ty = c.clampY(by + ddy * 8);
         double dStick = brain.isChoice(ActionIntent.DRIBBLE_TOUCH, -1, ddx, ddy) ? stick : 0;
@@ -994,7 +1000,9 @@ final class OnBallRole {
         if (db > 0 && u > stepU) {
             stepU = u;
         }
-        consider(u + wDribble + dStick + db, ActionIntent.DRIBBLE_TOUCH, -1, tx, ty, 0, dPower);
+        if (libero >= 0 || bestIntent == ActionIntent.NONE) {
+            consider(u + wDribble + dStick + db, ActionIntent.DRIBBLE_TOUCH, -1, tx, ty, 0, dPower);
+        }
 
         // S1-06 dribble commitment: a chosen dribble holds (the whims above were all drawn, their result unused)
         long tick = c.world.tickCount();
@@ -1002,7 +1010,7 @@ final class OnBallRole {
         // ENG-FIX1: nor over a plan step's kick (the one-two's return, the cut-back): it held the return 1 in 5
         boolean planKick = bestIntent != ActionIntent.DRIBBLE_TOUCH
                 && plans.bonus(i, bestIntent, bestMate, bestZ == 0, 0, 0) > 0;
-        if (bestIntent != ActionIntent.DRIBBLE_TOUCH && !planKick && brain.dribbleHeld(tick, t.dribbleHoldTicks,
+        if (bestIntent != ActionIntent.DRIBBLE_TOUCH && !planKick && libero >= 0 && brain.dribbleHeld(tick, t.dribbleHoldTicks,
                 pressure, p.dribbleBreakPressure, shotU, p.shotBreakU, lostControl)) {
             bestIntent = ActionIntent.DRIBBLE_TOUCH;
             bestMate = -1;
@@ -1022,6 +1030,24 @@ final class OnBallRole {
         } else {
             c.go(i, bx, by, Math.max(c.cruise(i), 0.75 * c.athlete[i].topSpeed));
         }
+    }
+
+    /**
+     * TAC66-23: the libero's carry on the ball: 1 when he may step into midfield with it (no opponent within the
+     * season's {@code sweeperCarry} free radius as he sees them, {@code nearest}, and short of halfway plus
+     * {@code sweeperCarryToM}, {@code fwd} in his attacking frame), -1 when an opponent is near there (he plays it, no
+     * dribble), 0 for any other man, beyond that line, or in a season before the first row (as before).
+     */
+    private int liberoCarry(int i, double fwd, double nearest) {
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.SweeperKnobs k = p.brains.sweeper();
+        if (fwd > k.carryToM() || !c.sweeper(i)) {
+            return 0;
+        }
+        double free = k.carryFreeM(c.world.params().rules.seasonStartYear());
+        if (free <= 0) {
+            return 0;
+        }
+        return nearest >= free ? 1 : -1;
     }
 
     // B-10: the chosen cross (no allocation)
