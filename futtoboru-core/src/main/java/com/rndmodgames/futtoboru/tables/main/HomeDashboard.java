@@ -40,10 +40,11 @@ public final class HomeDashboard {
 
     /**
      * The club's next match not yet played, from today on. {@code opponent} is null while not drawn yet.
-     * {@code tags} are the SCHED-TAGS marks it carries (Derby, Cup), never null.
+     * {@code tags} are the SCHED-TAGS marks it carries (Derby, Cup), never null; {@code rivalry} (ARGD-05b) is the
+     * derby's own name ("Superclasico"), or null.
      */
     public record Fixture(LocalDateTime date, String opponent, boolean home, int matchType, String competition,
-            long daysUntil, List<FixtureTags.Tag> tags) {
+            long daysUntil, List<FixtureTags.Tag> tags, String rivalry) {
     }
 
     /** The club's last played match. {@code competition} is the league/cup name, or null for a friendly. */
@@ -192,7 +193,8 @@ public final class HomeDashboard {
                 : ChronoUnit.DAYS.between(today.toLocalDate(), next.getMatchDateTime().toLocalDate());
         return new Fixture(next.getMatchDateTime(), opponent != null ? opponent.getName() : null, home,
                 matchType(next), next.isTestMatch() ? com.rndmodgames.localization.LanguageModLoader.getValue("test_match_name") // LG-1892g
-                        : competitionName(game, next.getCompetitionId()), days, FixtureTags.of(game, next));
+                        : competitionName(game, next.getCompetitionId()), days, FixtureTags.of(game, next),
+                com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(game, next)); // ARGD-05b
     }
 
     /** The club's next match not yet played, from today on (null when there is none); shared by the fixture widgets. */

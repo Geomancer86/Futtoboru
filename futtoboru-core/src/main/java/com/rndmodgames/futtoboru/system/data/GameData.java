@@ -426,7 +426,11 @@ public class GameData {
                 // C2-11: dated cup structure (stages' draws, exemptRound, optIn), read by CupStructure
                 "structure", "list:cup_structure",
                 // C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
-                "depth", "list:depth_block");
+                "depth", "list:depth_block",
+                // ARG67-19: an edition never finished (the 1970 Copa Argentina): season, stage, dated note
+                "abandoned", "list:cup_abandoned");
+        spec("cup_abandoned", "season", "int!", "after", "str!", "note", "str!", "sources", "strs!",
+                "confidence", "enum:confidence");
         spec("depth_block", "from", "seasonkey!", "until", "seasonkey", "depth", "enum:league_depth!",
                 "sources", "strs", "confidence", "enum:data_confidence", "notes", "str");
         // MGR-01 (D73, MANAGER_CAREER §2-§5): the role ladder; same specs as tools/data/validate.py, rules in Ladder.check
@@ -456,7 +460,7 @@ public class GameData {
                 // ER66-06c (D80): its automatic up/down links move clubs by the final table even with a down link
                 // (no votes; PyramidRollCall), e.g. Argentina's Primera from 1967
                 "movesByTable", "bool",
-                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "sources", "strs!",
+                "lapses", "list:division_lapse", "nationalCup", "ref:competition", "belowLevel", "int", "sources", "strs!",
                 "confidence", "enum:data_confidence!", "notes", "str");
         spec("pyramid_level", "from", "seasonkey!", "until", "seasonkey", "level", "int!",
                 "divisions", "refs:competition!", "formedBy", "obj:division_formation", "notes", "str");
@@ -525,7 +529,13 @@ public class GameData {
                 // CONT-06: a REGIONAL edge's country; an INVITATION edge's city list (the Fairs Cup)
                 "country", "ref:country", "cities", "list:qualification_city",
                 // ER66-03: a CUP_WINNER edge's league: only its clubs may take the place, else it passes down its table
-                "league", "ref:competition");
+                "league", "ref:competition",
+                // ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
+                "perSection", "bool",
+                // ARG67-03: which season of the league feeds the entry
+                "season", "enum:qualification_season",
+                // ARG67-12: a PLAYOFF edge's tie rule and venue rule
+                "tieRule", "enum:qualification_tie_rule", "venue", "enum:qualification_venue");
         // CONT-06: a city's clubs are soft refs (a club only a later pack holds, as a founder in a core-only tree)
         spec("qualification_city", "id", "str!", "name", "str", "clubs", "refs?:club!", "notes", "str");
         // MC-01 (D58): who runs a country's football: parent = the law body above it; ids stay derived at load
@@ -536,13 +546,17 @@ public class GameData {
                 "enum:confidence", "notes", "str",
                 // ARG-PLAY-3 (D71 Q4): strict amateurism: no wages, fees or retain and transfer before this day
                 "amateurUntil", "datetime",
+                // FIX-ARG-BODIES-PTS: the leagues the body ran (words, the data holds no competition for some)
+                "ran", "strs",
                 // SCOT-PLAY-1: the amateur rule holds only in a career whose start season plays the body's country
-                "amateurStartOnly", "bool");
+                "amateurStartOnly", "bool",
+                // ARG67-03: the kind of body (regional = a provincial league's) and the names it bore by date
+                "kind", "enum:authority_kind", "nameHistory", "list:country_name");
         // H-05: origin, nicknames, rivals, nameHistory (the prose is in text/<lang>/history.json)
         spec("club", "id", "str!", "name", "str!", "fullName", "str", "founded", "int", "foundedOn", "date",
                 "country", "ref:country!",
                 "sources", "strs!", "notes", "str", "origin", "enum:club_origin", "nicknames", "list:nickname",
-                "rivals", "refs:club", "nameHistory", "list:club_name",
+                "rivals", "refs:club", "rivalryNames", "list:rivalry_name", "nameHistory", "list:club_name",
                 // PLACE-01 (D61 F7): the town the club belongs to (places.json id), optional
                 "place", "ref:place",
                 // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
@@ -557,6 +571,7 @@ public class GameData {
         spec("place_population", "year", "int!", "population", "int!", "confidence", "enum:data_confidence!",
                 "sources", "strs", "notes", "str");
         spec("nickname", "name", "str!", "from", "int", "to", "int", "period", "bool", "sources", "strs!");
+        spec("rivalry_name", "club", "ref:club!", "name", "str!"); // ARGD-05, same as validate.py
         spec("club_name", "name", "str!", "from", "int!", "to", "int", "rename", "bool", "sources", "strs!");
         spec("history_club", "hook", "str!", "history", "strs!", "seasons", "seasontexts", "sources", "strs!");
         spec("history_person", "bio", "str!", "sources", "strs!");
@@ -624,7 +639,9 @@ public class GameData {
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
         // (engine/cup/NeutralVenues); a date rule needs exactly one anchor (checkRules), as in validate.py
         spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str",
-                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday");
+                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday",
+                // ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' own calendar
+                "body", "str");
         spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
                 "noMatchOn", "monthdays", "extraDays", "monthdays", "breakFrom", "monthday", "breakTo", "monthday", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",
@@ -639,7 +656,7 @@ public class GameData {
                 "notes", "str");
         // E-01 positions / dribbling: keyed by a person id of `players` (checked in checkSquadRoles)
         spec("squad", "club", "ref:club!", "ground", "ref:ground", "balance", "num", "currency", "ref:currency",
-                "manager", "ref:person", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
+                "manager", "ref:person", "managerPost", "str", "managerPostUntil", "str", "president", "ref:person", "wageBill", "num", "subscriptions", "num", "foreignGuarantee", "num", "socios", "int", "players", "refs:person!",
                 "notes", "str", "moves", "list:squad_move", "positions", "map:squad_position", "dribbling", "map:squad_dribbling", "fanTiers", "tiers:person",
                 "ratings", "map:squad_rating", "footballIq", "map:squad_footballIq", "fame", "map:squad_fame");
         spec("squad_rating", "tier", "int", "R", "num", "confidence", "num", "roles", "enums:rating_role!", "source",
@@ -2160,8 +2177,9 @@ public class GameData {
                 continue; // E-19d tick profiles (TickProfiles), B-06H brains (BrainProfiles) and trees (BtLibrary); validate.py
             }
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
-                    || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")) {
-                continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities); validate.py
+                    || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
+                    || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")) {
+                continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
             if (f.equals("youth/intake.json")) {
                 continue; // RG-15 intake dates (YouthIntake reads the resource); validate.py checks the file
@@ -3017,6 +3035,9 @@ public class GameData {
         case "club":
             checkClubStates(v, where);
             break;
+        case "authority":
+            checkAuthorityNames(v, where);
+            break;
         case "neutral_venues": {
             countTwice(v.get("rounds"), "round", where + ".rounds", " times");
             JsonValue rounds = v.get("rounds");
@@ -3058,6 +3079,45 @@ public class GameData {
      */
     private static String dated(JsonValue v) {
         return v != null && v.isString() && DATE_RE.matcher(v.asString()).matches() ? v.asString() : null;
+    }
+
+    /**
+     * ARG67-03: a body's {@code nameHistory} runs oldest first, {@code until} not before {@code from}, inside the
+     * body's life (same as validate.py check_authority_names).
+     */
+    private void checkAuthorityNames(JsonValue v, String where) {
+        String start = v.getString("founded", "");
+        start = start.length() > 10 ? start.substring(0, 10) : start;
+        String end = v.getString("dissolved", "");
+        end = end.length() > 10 ? end.substring(0, 10) : end;
+        String last = null;
+        JsonValue names = v.get("nameHistory");
+        int i = 0;
+        for (JsonValue n = names != null && names.isArray() ? names.child : null; n != null; n = n.next, i++) {
+            String f = n.isObject() ? dated(n.get("from")) : null;
+            if (f == null) {
+                continue;
+            }
+            String w = where + ".nameHistory[" + i + "]";
+            if (last != null && f.compareTo(last) <= 0) {
+                report.error(w + ".from", f + " is not after the name before (" + last + "): names run oldest first");
+            }
+            last = f;
+            String u = dated(n.get("until"));
+            if (u != null && f.compareTo(u) > 0) {
+                report.error(w, "`from` " + f + " is after `until` " + u);
+            }
+            if (!start.isEmpty() && f.compareTo(start.substring(0, Math.min(f.length(), start.length()))) < 0) {
+                report.error(w + ".from", f + " is before the body was founded (" + start + ")");
+            }
+            if (!end.isEmpty() && f.compareTo(end.substring(0, Math.min(f.length(), end.length()))) > 0) {
+                report.error(w + ".from", f + " is after the body was dissolved (" + end + ")");
+            }
+            String name = n.getString("name", null);
+            if (name != null && name.trim().isEmpty()) {
+                report.error(w + ".name", "empty");
+            }
+        }
     }
 
     /**

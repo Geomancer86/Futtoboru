@@ -68,14 +68,16 @@ public final class ForeignLeagueManifest {
      * @param relegation W65-09: who leaves and who comes in between generated seasons (closed when absent)
      * @param depth     C2-16: the dated depth blocks (empty = a digest every season)
      * @param pyramid   C2-18d: the pyramid level this league is (null = none; its seasons are its own)
+     * @param split     ARG67-01: the dated split of its year into two competitions (null = one tournament a year)
      */
     public record Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
-            String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth, Pyramid pyramid) {
+            String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth, Pyramid pyramid,
+            ForeignLeagues.Split split) {
 
         /** an entry in no pyramid */
         public Entry(String id, String country, String resource, String calendar, int firstYear, Detail detail,
                 String textKey, Rules rules, Relegation relegation, List<LeagueDepth.Block> depth) {
-            this(id, country, resource, calendar, firstYear, detail, textKey, rules, relegation, depth, null);
+            this(id, country, resource, calendar, firstYear, detail, textKey, rules, relegation, depth, null, null);
         }
 
         /** an entry with no depth blocks (a digest every season) */
@@ -241,13 +243,93 @@ public final class ForeignLeagueManifest {
                 }
                 out.add(new Entry(r.getString("id"), country, r.getString("resource"), calendar, r.getInt("firstYear"),
                         detail, r.getString("textKey", "foreign_" + country + "_name"), rules(r, calendar, resource),
-                        relegation(r, resource), LeagueDepth.blocks(r.get("depth"), resource), pyramid(r)));
+                        relegation(r, resource), LeagueDepth.blocks(r.get("depth"), resource), pyramid(r), split(r)));
             }
         } catch (IOException | RuntimeException e) {
             Log.error(Log.DATA_LOADING, "ForeignLeagueManifest", "cannot read " + resource + ": " + e);
             return List.of();
         }
         return Collections.unmodifiableList(out);
+    }
+
+    /** ARG67-01: @return the {@code split} block of an entry (ER66-06: two competitions a year from a year), or null */
+    static ForeignLeagues.Split split(JsonValue r) {
+        JsonValue b = r.get("split");
+        if (b == null || !b.isObject()) {
+            return null;
+        }
+        JsonValue f = b.get("first");
+        JsonValue s = b.get("second");
+        return new ForeignLeagues.Split(b.getInt("from"), f.getString("id"), s.getString("id"),
+                b.getInt("secondClubs", 0), opening(f), opening(s), f.getString("finalGroundClub", null),
+                stages(f, f.getInt("zones", 1)), stages(s, 0));
+    }
+
+    /**
+     * ARG67-13: a tournament's dated {@code stages} blocks ({@code from}/{@code until} years, a list of stages); with
+     * {@code legacyZones} above 1 and no block, the zones of the first tournament's older {@code zones} field.
+     */
+    private static List<ForeignLeagues.Split.StageBlock> stages(JsonValue t, int legacyZones) {
+        List<ForeignLeagues.Split.StageBlock> out = new ArrayList<>();
+        JsonValue list = t.get("stages");
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            int from = Integer.parseInt(c.getString("from"));
+            List<ForeignLeagues.Split.Stage> stages = new ArrayList<>();
+            for (JsonValue st = c.get("stages") == null ? null : c.get("stages").child; st != null; st = st.next) {
+                stages.add(new ForeignLeagues.Split.Stage(st.getString("kind"), st.getInt("zones", 0),
+                        st.getInt("qualify", 0), st.getInt("clubs", 0), st.getInt("position", 0), st.getInt("legs", 1), members(st.get("members")), strings(st.get("pairs")),
+                        st.getString("tie", null), st.getString("venue", null)));
+            }
+            out.add(new ForeignLeagues.Split.StageBlock(from, Integer.parseInt(c.getString("until", c.getString("from"))),
+                    Collections.unmodifiableList(stages)));
+        }
+        if (out.isEmpty() && legacyZones >= 1) { // a manifest with only `zones` (no stage list): zones, semis, final
+            out.add(new ForeignLeagues.Split.StageBlock(0, 9999, List.of(
+                    new ForeignLeagues.Split.Stage(ForeignLeagues.Split.ZONES, legacyZones, 2, 0, 0, 0),
+                    new ForeignLeagues.Split.Stage(ForeignLeagues.Split.SEMI_FINALS, 0, 0, 0, 0, 0),
+                    new ForeignLeagues.Split.Stage(ForeignLeagues.Split.FINAL, 0, 0, 0, 0, 0))));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** ARG67-16: a knock-out stage's printed {@code pairs} (empty: none given) */
+    private static List<String> strings(JsonValue list) {
+        List<String> out = new ArrayList<>();
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            out.add(c.asString());
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    /** ARG67-15: a zones stage's {@code members}: one list of club data ids per zone (empty: none given) */
+    private static List<List<String>> members(JsonValue list) {
+        List<List<String>> out = new ArrayList<>();
+        for (JsonValue z = list == null ? null : list.child; z != null; z = z.next) {
+            List<String> ids = new ArrayList<>();
+            for (JsonValue c = z.child; c != null; c = c.next) {
+                ids.add(c.asString());
+            }
+            out.add(Collections.unmodifiableList(ids));
+        }
+        return Collections.unmodifiableList(out);
+    }
+
+    private static ForeignLeagues.Split.Opening opening(JsonValue t) {
+        int[] d = monthDay(t.getString("opening"));
+        Map<Integer, int[]> printed = new HashMap<>();
+        JsonValue list = t.get("openings");
+        for (JsonValue c = list == null ? null : list.child; c != null; c = c.next) {
+            int from = Integer.parseInt(c.getString("from"));
+            int until = Integer.parseInt(c.getString("until", c.getString("from")));
+            for (int y = from; y <= until; y++) {
+                printed.put(y, monthDay(c.getString("opening")));
+            }
+        }
+        return new ForeignLeagues.Split.Opening(d[0], d[1], Collections.unmodifiableMap(printed));
+    }
+
+    private static int[] monthDay(String md) {
+        return new int[] { Integer.parseInt(md.substring(0, 2)), Integer.parseInt(md.substring(3, 5)) };
     }
 
     /** C2-18d: @return the pyramid level of an entry, or null */

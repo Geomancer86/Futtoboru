@@ -116,7 +116,7 @@ public final class Amateurism {
     /** TRF-13: true when the club plays at one of the top {@code levels} levels (the professional body's league) */
     static boolean professionalBody(SaveGame game, Club club, int levels) {
         League league = game != null ? Leagues.of(game, club) : null;
-        return league != null && Leagues.levelOf(game, league) <= levels;
+        return league != null && Leagues.effectiveLevelOf(game, league) <= levels;
     }
 
     /** @return the short name of the club's governing body ("AAFL"), or null */

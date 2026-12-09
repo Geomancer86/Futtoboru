@@ -339,6 +339,25 @@ public class CompetitionEdition implements Serializable {
         this.lateEntryRounds = lateEntryRounds;
     }
 
+    /**
+     * ARG67-19: set when the edition was never finished (the 1970 Copa Argentina: the final's return leg was never
+     * played): the dated note of the competition's {@code abandoned} row. Null for every edition that ran its course.
+     */
+    private String abandonedNote;
+
+    /** @return true when the edition ended with no champion because it was abandoned (shown as "not completed") */
+    public boolean isAbandoned() {
+        return abandonedNote != null;
+    }
+
+    public String getAbandonedNote() {
+        return abandonedNote;
+    }
+
+    public void setAbandonedNote(String abandonedNote) {
+        this.abandonedNote = abandonedNote;
+    }
+
     /** FA-QUAL65: true for a data edition whose qualifying rounds the data dates (they are played, not skipped) */
     public boolean hasSourcedQualifying() {
         return qualifyingDays != null && !qualifyingDays.isEmpty();

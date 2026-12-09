@@ -9,7 +9,7 @@
       739999
     ]
   ],
-  "next": 868967,
+  "next": 868977,
   "ids": {
     "continent": {},
     "country": {},
@@ -422,7 +422,14 @@
       "nl65-worthing-ground": 865804,
       "cambridge-united-ground": 867342,
       "love-street": 868963,
-      "shawfield": 868964
+      "shawfield": 868964,
+      "airdrieonians-ground-1965": 868967,
+      "cowdenbeath-ground-1965": 868968,
+      "dumbarton-ground-1965": 868969,
+      "east-stirlingshire-ground-1965": 868970,
+      "montrose-ground-1965": 868971,
+      "queens-park-ground-1965": 868972,
+      "third-lanark-ground-1965": 868973
     },
     "person": {
       "aaron-king-1907": 860153,
@@ -8930,7 +8937,10 @@
       "syd-collings-1901": 868961,
       "ted-buller-1899": 868962,
       "clifford-coombs-1905": 868965,
-      "norman-smith-1899": 868966
+      "norman-smith-1899": 868966,
+      "archie-liddell-1927": 868974,
+      "bob-murdoch-1909": 868975,
+      "george-baird-1913": 868976
     },
     "region": {},
     "season": {
@@ -9155,6 +9165,7 @@
       "andy-beattie-1909",
       "andy-boyle-1940",
       "andy-campbell-1943",
+      "andy-combe-1927",
       "andy-fascione-1944",
       "andy-ferguson-1945",
       "andy-gowans-1945",
@@ -9344,6 +9355,7 @@
       "bobby-darling-1946",
       "bobby-duncan-1943",
       "bobby-evans-1910",
+      "bobby-evans-1913",
       "bobby-evans-1944",
       "bobby-ewing-1938",
       "bobby-fowler-1939",
@@ -9374,6 +9386,7 @@
       "bobby-quinn-1947",
       "bobby-robb-1942",
       "bobby-sewell-1933",
+      "bobby-shearer-1909",
       "bobby-shearer-1928",
       "bobby-sjoberg-1945",
       "bobby-trollope-1941",
@@ -9559,6 +9572,7 @@
       "david-bradley-1944",
       "david-brodie-1937",
       "david-brownlee-1933",
+      "david-buchanan-1924",
       "david-carr-1898",
       "david-cutbush-1937",
       "david-farrimond-1940",
@@ -11175,6 +11189,7 @@
       "willie-rodger-1934",
       "willie-rutherford-1924",
       "willie-scott-1945",
+      "willie-telfer-1927",
       "willie-thornton-1928",
       "willie-toner-1911",
       "willie-watson-1922",

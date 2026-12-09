@@ -130,6 +130,7 @@ class HomeDashboardTests {
         assertEquals(7, fixture.daysUntil());
         // SCHED-TAGS: a cup tie reads "Cup"; the hand-built clubs have no data id, so no derby is derived
         assertEquals(List.of(FixtureTags.Tag.CUP), fixture.tags());
+        assertNull(fixture.rivalry(), "ARGD-05b: no rivalry named, the widget keeps plain tags");
     }
 
     @Test

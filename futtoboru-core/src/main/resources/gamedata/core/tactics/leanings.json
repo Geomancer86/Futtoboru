@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "confidence": "placeholder",
+  "notes": "TAC66-16 (D84 Q-6, TACTICS_MODERN.md 3c): how an AI club on the modern sheet fills the settings its identity leaves at the default. `traits`: per manager trait (BoardTraits.MANAGER) a lean per setting: `weight` is the chance (0-1, drawn once per club and season) that the club takes that step, only where the step is open in the season and country (TacticEra) and the identity (modern_identities.json, then identities.json) has not set the setting. `markDanger` is the chance the club names a marker on the opponent's danger man. `roles`: a man gets a role only where his skills fit: the mean of `skills` (Player attributes, 3-23) must reach `min`; at most one man per role. `marker.clearMargin`: the danger man must rate this much above the next man on the 0-1 ability scale. Every number is a placeholder (D30).",
+  "traits": {
+    "cautious": {
+      "markDanger": 0.6,
+      "settings": [
+        { "setting": "backs", "step": "stayHome", "weight": 0.6 },
+        { "setting": "transition", "step": "counter", "weight": 0.6 },
+        { "setting": "leadPlay", "step": "keepBall", "weight": 0.5 },
+        { "setting": "tempo", "step": "patient", "weight": 0.4 }
+      ]
+    },
+    "attacking": {
+      "markDanger": 0.1,
+      "settings": [
+        { "setting": "closing", "step": "pressHigh", "weight": 0.6 },
+        { "setting": "tempo", "step": "quick", "weight": 0.5 },
+        { "setting": "fullBacks", "step": "overlap", "weight": 0.6 }
+      ]
+    },
+    "youth-minded": {
+      "markDanger": 0.1,
+      "settings": [
+        { "setting": "tempo", "step": "quick", "weight": 0.6 }
+      ]
+    },
+    "wheeler-dealer": {
+      "markDanger": 0.2,
+      "settings": []
+    }
+  },
+  "roles": [
+    { "role": "playmaker", "skills": ["passing", "footballIq"], "min": 14.0 },
+    { "role": "target-man", "skills": ["heading", "strength"], "min": 14.0 },
+    { "role": "ball-winner", "skills": ["tackling", "stamina"], "min": 14.0 }
+  ],
+  "marker": { "clearMargin": 0.08 }
+}

@@ -102,6 +102,24 @@ public enum TeamShape {
         return ordinal() >= FOUR_TWO_FOUR.ordinal();
     }
 
+    /**
+     * TAC66-07: true for a flat back four: four places in the back line, two of them centre halves, no sweeper behind
+     * (4-2-4, 4-3-3, 4-4-2; not catenaccio, whose libero plays everyone on). The shapes the offside trap's step-up
+     * serves (D84 Q-4).
+     */
+    public boolean backFour() {
+        int centre = 0;
+        for (Position p : slots) {
+            if (p == Position.SWEEPER) {
+                return false;
+            }
+            if (p == Position.CENTRE_HALF) {
+                centre++;
+            }
+        }
+        return centre == 2 && count(Position.Line.BACK) == 4;
+    }
+
     /** "2-3-5" (also the label of the ECS engine's shape). */
     public String label() {
         return label;

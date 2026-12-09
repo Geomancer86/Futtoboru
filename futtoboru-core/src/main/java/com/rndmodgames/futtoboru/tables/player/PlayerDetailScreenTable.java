@@ -297,6 +297,13 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new WrapLabel(retired)).left();
             infoTable.row();
         }
+        // NAT-09: caps and international goals, in words, per country
+        java.util.List<String> caps = com.rndmodgames.futtoboru.engine.internationals.Caps.lines(currentPlayer);
+        if (!caps.isEmpty()) {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("nat09_label"))).left().width(UiTheme.size("col.label"));
+            infoTable.add(new WrapLabel(String.join("\n", caps))).left().growX();
+            infoTable.row();
+        }
         // TRF-03: a bar on the man says who laid it, since when and why
         java.util.List<String> bars = PlayerDetailData.barLines(currentPlayer, futtoboru.getSession().getGame().getGameDate());
         if (!bars.isEmpty()) {

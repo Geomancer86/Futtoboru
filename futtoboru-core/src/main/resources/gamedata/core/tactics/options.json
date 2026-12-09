@@ -63,7 +63,8 @@
     "restartDelayS",
     "cornerRoutine",
     "freeKickRoutine",
-    "throwRoutine"
+    "throwRoutine",
+    "trapStep"
   ],
   "groups": [
     {
@@ -905,6 +906,25 @@
               "lineBiasM": 10,
               "offsideLineNoise": 0.15
             }
+          },
+          "backFour": {
+            "note": "TAC66-07 (D84 Q-4): the step's second meaning for a back four (two centre halves between the full backs) under the two-opponent offside law: the four step up together when the ball goes back or square, called by the centre back who leads the line; a man out of step (the backs' cohesion and the side's familiarity) plays the runners on. Replaces the jitter of the static line for that shape; the old shapes keep the 1907 form. Numbers placeholder (D30).",
+            "source": {
+              "tag": "M",
+              "ref": "Offside law of June 1925, two opponents (era/events.json ifab-1925-offside-two); the coordinated offside trap of the flat back four (Wilson, Inverting the Pyramid, 2008, on the 1960s back four; https://en.wikipedia.org/wiki/Offside_trap)"
+            },
+            "eraFrom": "ifab-1925-offside-two",
+            "fromSeason": 1925,
+            "instant": {
+              "attack": 1.0,
+              "defence": 1.01,
+              "variance": 0.02
+            },
+            "ecs": {
+              "knobs": {
+                "trapStep": 1
+              }
+            }
           }
         }
       ]
@@ -1620,9 +1640,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_leadplay_keepball",
-          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knob keepBall (TAC66-08).",
+          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knob keepBall, played by TAC66-08 (LeadPlay: safer passes, fewer shots, slower dead balls while ahead).",
           "instant": {
             "attack": 1.0,
             "defence": 1.0,
@@ -1650,9 +1669,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_leadplay_wastetime",
-          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knobs keepBall, restartDelayS (TAC66-08).",
+          "note": "TAC66-04: placeholder (D30); condition ahead; ECS knobs keepBall, restartDelayS, played by TAC66-08 (the referee adds part back from 1898, cautions where the era takes names).",
           "instant": {
             "attack": 1.0,
             "defence": 1.0,

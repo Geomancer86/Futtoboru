@@ -218,7 +218,9 @@ public final class WeeklyPaper {
 
     /** NAT-07: true when an international was played in [from, monday): the summer paper prints it. */
     private static boolean internationalsIn(SaveGame game, LocalDate from, LocalDate monday) {
-        return !com.rndmodgames.futtoboru.engine.internationals.NationalRecord.between(game, from, monday).isEmpty();
+        return !com.rndmodgames.futtoboru.engine.internationals.NationalRecord.between(game, from, monday).isEmpty()
+                || !com.rndmodgames.futtoboru.engine.internationals.NationalManagers.newsBetween(game, from, monday)
+                        .isEmpty();
     }
 
     /** NAT-07 (D88): the week's internationals, score and scorers (from the national record). */
@@ -236,11 +238,24 @@ public final class WeeklyPaper {
             if (!away.isEmpty()) {
                 scorers = scorers.isEmpty() ? away : scorers + "; " + away;
             }
-            String line = t("paper_intl_line", com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.home()),
-                    e.homeGoals(), com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.away()),
-                    e.awayGoals());
+            String homeName = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.home());
+            String awayName = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(e.away());
+            String line;
+            if (com.rndmodgames.futtoboru.engine.internationals.AiWindows.KIND_TOUR.equals(e.competition())) {
+                line = t("paper_intl_tour_line", awayName, homeName, e.homeGoals(), e.awayGoals()); // NAT-12
+            } else if (com.rndmodgames.futtoboru.engine.internationals.AiWindows.KIND_FRIENDLY.equals(e.competition())) {
+                line = t("paper_intl_friendly_line", homeName, e.homeGoals(), awayName, e.awayGoals());
+            } else {
+                line = t("paper_intl_line", homeName, e.homeGoals(), awayName, e.awayGoals());
+            }
             out.append(scorers.isEmpty() ? line : line + " " + t("paper_intl_scorers", scorers)).append('\n');
         }
+    }
+
+    /** NAT-13: "X appointed manager of Wales" / "X dismissed as manager of Wales". */
+    String managerLine(com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News n) {
+        return t("appointed".equals(n.kind()) ? "paper_intl_manager_in" : "paper_intl_manager_out", n.name(),
+                com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(n.country()));
     }
 
     private static String scorers(List<String> names, List<Integer> minutes) {
@@ -290,12 +305,12 @@ public final class WeeklyPaper {
                 "paper_table_gap", "paper_leading", "paper_leading_row", "paper_talk", "paper_tp_disputed_stood",
                 "paper_tp_disputed_off", "paper_tp_disputed_stood_lm", "paper_tp_disputed_off_lm", "paper_tp_sent_off", "paper_tp_lace", "paper_tp_heavy", "paper_tp_best",
                 "paper_tp_big_win", "paper_tp_derby", "paper_derby", "paper_derby_win", "paper_derby_draw",
-                "paper_derby_loss", "paper_derby_mood_win", "paper_derby_mood_draw", "paper_derby_mood_loss",
+                "paper_derby_loss", "paper_derby_named_win", "paper_derby_named_draw", "paper_derby_named_loss", "paper_derby_mood_win", "paper_derby_mood_draw", "paper_derby_mood_loss",
                 "paper_gates", "paper_gate_row", "paper_gate_total",
                 "paper_committee", "paper_committee_mood", "paper_committee_why", "paper_supporters", "paper_elsewhere", "paper_meetings", "paper_meeting_one",
                 "paper_meeting_two", "paper_meeting_nobody", "paper_meeting_excused", "paper_testmatches",
                 "paper_test_arranged", "paper_test_result", "paper_test_decided",
-                "paper_intl", "paper_intl_line", "paper_intl_scorers",
+                "paper_intl", "paper_intl_line", "paper_intl_scorers", "paper_intl_manager_in", "paper_intl_manager_out",
                 "paper_else_signing", "paper_else_tactic_change", "paper_game_combination", "paper_game_longShort",
                 "paper_game_longRushes", "paper_game_dribbling", "paper_else_dismissed", "secretary_move_line", "secretary_poach_line", "succession_ai_line", "career06_paper_line", "paper_else_elected", "paper_else_out",
                 "paper_else_result", "paper_else_lamp", "paper_authority", "paper_authority_row", "paper_new_clubs", "paper_abroad", "paper_abroad_row",
@@ -353,6 +368,7 @@ public final class WeeklyPaper {
         testMatches(news, from);
         internationals(news, from);
         qualifying(news, from);
+        routes(news, from);
         if (week.isEmpty() && news.length() == 0 && trial.isEmpty()) {
             return null;
         }
@@ -627,6 +643,20 @@ public final class WeeklyPaper {
         }
     }
 
+    /** ARG67-10: the clubs that qualified for, or missed, a competition by their route this week. */
+    private void routes(StringBuilder out, LocalDate from) {
+        List<String> lines = com.rndmodgames.futtoboru.engine.committee.RouteGoals.weekLines(game, from, monday,
+                key -> t(key));
+        if (lines.isEmpty()) {
+            return;
+        }
+        out.append('\n');
+        section(out, "paper_route");
+        for (String line : lines) {
+            out.append(line).append('\n');
+        }
+    }
+
     /** FA-QUAL65: one line per cup qualifying round decided in the week (played in the background). */
     private void qualifying(StringBuilder out, LocalDate from) {
         List<String> lines = com.rndmodgames.futtoboru.engine.cup.CupQualifyingNews.weekLines(game, from, monday,
@@ -859,6 +889,10 @@ public final class WeeklyPaper {
             String result = mine > theirs ? "win" : mine == theirs ? "draw" : "loss";
             out.append('\n');
             section(out, "paper_derby");
+            String rivalry = com.rndmodgames.futtoboru.engine.fans.Derbies.rivalryName(game, m); // ARGD-05
+            if (rivalry != null) {
+                out.append(t("paper_derby_named_" + result, rivalry)).append('\n');
+            }
             out.append(t("paper_derby_" + result, own.getName(), home ? f.away() : f.home(), mine, theirs)).append('\n');
             if (own.getSupporters() != null) {
                 out.append(t("paper_derby_mood_" + result,

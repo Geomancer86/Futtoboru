@@ -95,6 +95,33 @@ class InternationalPlayTests extends BaseTest {
     }
 
     @Test
+    void theWeeklyPaperReportsTheToursAndFriendliesOfTheWindows() {
+        List<String> none = List.of();
+        List<Integer> noMin = List.of();
+        game.getNationalRecord().add(new NationalRecord.Entry("ai-tour", day.toString(), AiWindows.KIND_TOUR, "", home,
+                away, 2, 1, none, none, noMin, noMin, "classic"));
+        game.getNationalRecord().add(new NationalRecord.Entry("ai-friendly", day.toString(), AiWindows.KIND_FRIENDLY,
+                "", away, home, 0, 3, none, none, noMin, noMin, "classic"));
+        LocalDate monday = day.plusDays(1);
+        while (monday.getDayOfWeek() != DayOfWeek.MONDAY) {
+            monday = monday.plusDays(1);
+        }
+        if (com.rndmodgames.futtoboru.engine.season.Leagues.all(game).isEmpty()) {
+            League league = new League();
+            league.setId(game.getIdAllocator().nextId());
+            league.setName("Football League");
+            league.setLeagueClubs(new ArrayList<>(List.of(game.getCurrentClub())));
+            game.getMainAuthority().getLeagues().add(league);
+        }
+        String body = WeeklyPaper.build(game, monday).getPlainTextMessage();
+        game.getNationalRecord().removeIf(e -> e.fixtureId().startsWith("ai-"));
+        String h = CallUps.countryName(home);
+        String a = CallUps.countryName(away);
+        assertTrue(body.contains(a + " tour of " + h + ": " + h + " 2, " + a + " 1"), body);
+        assertTrue(body.contains("Friendly: " + a + " 0, " + h + " 3"), body);
+    }
+
+    @Test
     void theWeeklyPaperPrintsTheScoreAndTheScorers() {
         if (!NationalRecord.has(game, fixture.id())) {
             InternationalPlay.daily(game, day.atStartOfDay(), RandomSource.seeded(7L), List.of(fixture));
