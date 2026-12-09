@@ -324,6 +324,11 @@ public class AuthorityScreenTable extends VisTable {
         return t;
     }
 
+    /** ENGREV-04: the name without its article, for texts that already say "the {0}" */
+    public static String bare(String name) {
+        return name != null && name.regionMatches(true, 0, "The ", 0, 4) ? name.substring(4) : name;
+    }
+
     private static String bodyName(String id) {
         com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b = com.rndmodgames.futtoboru.engine.era.Meetings
                 .data().body(id);
@@ -347,9 +352,9 @@ public class AuthorityScreenTable extends VisTable {
         // GB-3: the FA council (the Association route) and the county FA rung below it (ceremonial, D64-8)
         Integer council = Council.FA.since(currentGame);
         if (council != null) {
-            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_seat", bodyName(Council.BODY), council))).row();
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_seat", bare(bodyName(Council.BODY)), council))).row();
         } else {
-            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_none", bodyName(Council.BODY),
+            t.add(WrapLabel.wrapped(LanguageModLoader.format("gb_council_none", bare(bodyName(Council.BODY)),
                     Council.FA.bar(currentGame)))).row();
         }
         Integer county = Council.countySince(currentGame);
