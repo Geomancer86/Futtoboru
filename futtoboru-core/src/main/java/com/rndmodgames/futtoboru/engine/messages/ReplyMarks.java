@@ -128,6 +128,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.club.BoardAsks.MSG_ASK.equals(type)) {
             return com.rndmodgames.futtoboru.engine.club.BoardAsks.answered(game, m); // GP-09a
         }
+        if (com.rndmodgames.futtoboru.engine.internationals.ClubLevers.MSG_ASK.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.internationals.ClubLevers.answered(game, m); // NAT-22
+        }
         if (PressLetters.MSG_REPORTER.equals(type)) {
             return PressLetters.answered(game, m); // DEPTH-PRESS
         }

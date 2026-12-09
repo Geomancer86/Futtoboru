@@ -1377,7 +1377,10 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
         // NAT-07 (D88): today's internationals are played with the men called up; the result goes to the national record
         step("internationals.play", () -> com.rndmodgames.futtoboru.engine.internationals.InternationalPlay.daily(
-                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // NAT-22 (D88): AI clubs ask the selectors to spare their men; a player national manager gets the asks
+        step("internationals.clubLevers", () -> com.rndmodgames.futtoboru.engine.internationals.ClubLevers.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
         // NAT-14b (D88): a national side's post falls vacant, the player is written to or applies, the body picks
         step("internationals.offers", () -> com.rndmodgames.futtoboru.engine.internationals.NationalOffers.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));

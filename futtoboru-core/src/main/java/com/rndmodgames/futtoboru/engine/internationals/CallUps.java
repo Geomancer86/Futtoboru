@@ -390,6 +390,7 @@ public final class CallUps {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("msg_callup_title", fullName(pick.player()), country, date));
         m.setPlainTextMessage(text);
+        m.setActionData("natspare:" + pick.player().getId()); // NAT-22: the inbox offers "ask to spare him"
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
