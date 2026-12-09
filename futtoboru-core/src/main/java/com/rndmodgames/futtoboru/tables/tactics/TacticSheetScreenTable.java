@@ -241,6 +241,9 @@ public class TacticSheetScreenTable extends VisTable {
         com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
         boolean hadFocus = boardHadFocus;
         boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit(), this::rebuild);
+        // TB-06: the instructions strip under the pitch, through the same choose path as the settings column
+        boardPanel.setStrip(new TacticInstructionsStrip(catalogue, t, save, season(), country(), modern(),
+                UiTheme.size("tactics.board.w"), this::choose));
         if (old != null) {
             boardPanel.adopt(old);
         }
