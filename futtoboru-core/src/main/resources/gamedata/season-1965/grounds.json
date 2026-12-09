@@ -241,8 +241,8 @@
   {
     "id": "boca-juniors-ground",
     "name": "Estadio de Boca Juniors",
+    "capacity": 61500,
     "ownedByClub": true,
-    "capacity": 81500,
     "sources": [
       "https://www.rsssf.org/tablesa/arg65.html",
       "https://en.wikipedia.org/wiki/La_Bombonera",
@@ -259,7 +259,7 @@
       ],
       "notes": "lighting completed with the third tier in 1953 (en La Bombonera, read twice; the club decided it in 1949, es: third tier begun 1951)"
     },
-    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'Estadio de Boca Juniors' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed). PR-01b: official name in 1965 was 'Estadio de Boca Juniors' (en infobox 1940-86; 'Camilo Cichero' from 1986, 'Alberto J. Armando' from 27 Dec 2000); known as 'La Bombonera'. No capacity printed for 1960-70; placeholder. H03ARG-DATA: es long form of the name: 'Estadio del Club Atlético Boca Juniors' (es infobox 1940-1986, one read); the pack keeps 'Estadio de Boca Juniors' (en infobox). Opened 25 May 1940. Artificial lighting went in with the 1951-53 third tier (no switch-on date printed: the floodlight date stays the placeholder). Source: grounds_1965_RP-H03ARG.json (RP-H03ARG). GROUNDS-ARG-DATA1: Boca played at the Ferro Carril Oeste ground during the building, 1938-40 (en, two reads). The 49,000 total (37,538 seats, 2,780 boxes, 8,682 standing) and the 57,395 record are undated: unused. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A.json (RES-ARG-GROUNDS). GROUNDS-ARG-DATA2: Floor is the dated 65,134 (25 Sep 1968); the undated infobox 'record 57,395' stays unused. D67 floor: capacity floored from 61500 to 81500 (staged match attendance 65134 on 1968-09-25, not a stated record). Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json (RES-ARG-GROUNDS-A2).",
+    "notes": "Generated ground for boca-juniors 1965 (ARG65-03, D30): capacity 61500 by strength band 1, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. ARG65-SQ-DATA: named 'Estadio de Boca Juniors' as the RP-ARG65G source prints the ground for 1965; capacity stays the band placeholder (no 1965 figure printed). PR-01b: official name in 1965 was 'Estadio de Boca Juniors' (en infobox 1940-86; 'Camilo Cichero' from 1986, 'Alberto J. Armando' from 27 Dec 2000); known as 'La Bombonera'. No capacity printed for 1960-70; placeholder. H03ARG-DATA: es long form of the name: 'Estadio del Club Atlético Boca Juniors' (es infobox 1940-1986, one read); the pack keeps 'Estadio de Boca Juniors' (en infobox). Opened 25 May 1940. Artificial lighting went in with the 1951-53 third tier (no switch-on date printed: the floodlight date stays the placeholder). Source: grounds_1965_RP-H03ARG.json (RP-H03ARG). GROUNDS-ARG-DATA1: Boca played at the Ferro Carril Oeste ground during the building, 1938-40 (en, two reads). The 49,000 total (37,538 seats, 2,780 boxes, 8,682 standing) and the 57,395 record are undated: unused. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A.json (RES-ARG-GROUNDS). GROUNDS-ARG-DATA2: The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which stays 61,500; the undated infobox 'record 57,395' stays unused. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json (RES-ARG-GROUNDS-A2).",
     "opened": 1940,
     "works": [
       {

@@ -217,7 +217,9 @@
           "date": "1968-09-25",
           "match": "Estudiantes 1-0 Manchester United (Intercontinental 1968, 1st leg), La Bombonera",
           "quote": "Asistencia: 65 134 espectadores",
-          "notes": "match attendance, not a stated record"
+          "notes": "conflict: 65,134 (es Intercontinental 1968) v 35,000 (es Estadio Alberto J. Armando), not a floor",
+          "estimate": true,
+          "conflict": true
         },
         {
           "crowd": 45000,
@@ -231,7 +233,9 @@
           "date": "1970-08-25",
           "match": "Estudiantes 2-2 Feyenoord (Intercontinental 1970, 1st leg), La Bombonera",
           "quote": "\"Estadio La Bombonera, Buenos Aires - 50 500 espectadores\"",
-          "notes": "match attendance, not a stated record"
+          "notes": "conflict: 50,500 (es Intercontinental 1970) v 60,000 (es Estadio Alberto J. Armando), not a floor",
+          "estimate": true,
+          "conflict": true
         }
       ],
       "sources": [
@@ -240,7 +244,7 @@
         "https://es.wikipedia.org/wiki/Copa_Intercontinental_1970"
       ],
       "confidence": "medium",
-      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. Floor is the dated 65,134 (25 Sep 1968); the undated infobox 'record 57,395' stays unused."
+      "notes": "GROUNDS-ARG-DATA2 (RES-ARG-GROUNDS-A2, each crowd read twice): match attendance at this ground, a lower bound, not a stated record and not a capacity. The 65,134 (25 Sep 1968) and 50,500 (25 Aug 1970) crowds are in conflict with the stadium page (35,000 and 60,000): not floors. The 45,000 (22 Oct 1969) is below the capacity, which stays 61,500; the undated infobox 'record 57,395' stays unused."
     }
   ]
 }
