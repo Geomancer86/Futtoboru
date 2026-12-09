@@ -282,6 +282,16 @@ public final class EraRules {
         return matchAt(date, competition, homeCountry).getBoolean("rules.goalNets");
     }
 
+    /**
+     * REV65-06: true when the linesmen (the umpires of the first years) are named neutrally by the league or association
+     * on {@code date} ({@code rules.officialsAppointment} NEUTRAL, dated data, a placeholder date); false while each club
+     * names one of its own committee men. A null date is the first season: false.
+     */
+    public static boolean officialsNeutral(LocalDate date, String competition, String homeCountry) {
+        return date != null
+                && "NEUTRAL".equals(matchAt(date, competition, homeCountry).getString("rules.officialsAppointment"));
+    }
+
     /** POL-01: as {@link #refereeOnField(LocalDate, String)}; a friendly takes the era default of {@code homeCountry}. */
     public static boolean refereeOnField(LocalDate date, String competition, String homeCountry) {
         return date != null
