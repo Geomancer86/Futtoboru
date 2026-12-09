@@ -256,13 +256,9 @@ public final class OfficeHolders {
             candidates.add(generated(data, body, office, day, i, rng));
         }
         RandomSource votes = rng.fork("pol:" + body.id() + ":" + office.id() + ":" + day);
-        double[] tally = new double[candidates.size()];
-        for (LivingHistoryData.Voter v : electorate.voters()) {
-            for (int b = 0; b < BALLOTS; b++) {
-                int pick = votes.nextDouble() < 0.5 ? 0 : 1 + votes.nextInt(CHALLENGERS);
-                tally[pick] += v.weight();
-            }
-        }
+        String country = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
+        double[] tally = tally(electorate, candidates.size(), votes,
+                v -> "bloc".equals(v.kind()) ? Blocs.members(game, country, v.of(), day).size() : 1);
         int win = 0;
         for (int i = 1; i < tally.length; i++) {
             if (tally[i] > tally[win]) {
@@ -272,6 +268,24 @@ public final class OfficeHolders {
         Candidate winner = candidates.get(win);
         news.add(newsLine(body, office, day, winner.name(), h.name(), winner.name().equals(h.name()), term.years()));
         return crown(game, data, body, winner, day, end);
+    }
+
+    /**
+     * ASM-03: the weighted tally of an electorate's voter groups, each casting {@link #BALLOTS} ballots by the
+     * placeholder preference; a voter group of kind {@code bloc} weighs by {@code size} (its member clubs), every
+     * other group by 1. The draw order is the voters' order, so a seed gives the same tally.
+     */
+    static double[] tally(Electorate electorate, int candidates, RandomSource votes,
+            java.util.function.ToDoubleFunction<LivingHistoryData.Voter> size) {
+        double[] tally = new double[candidates];
+        for (LivingHistoryData.Voter v : electorate.voters()) {
+            double scale = size.applyAsDouble(v);
+            for (int b = 0; b < BALLOTS; b++) {
+                int pick = votes.nextDouble() < 0.5 ? 0 : 1 + votes.nextInt(candidates - 1);
+                tally[pick] += v.weight() * scale;
+            }
+        }
+        return tally;
     }
 
     private static Message newsLine(Body body, Office office, LocalDate day, String winner, String old, boolean kept,

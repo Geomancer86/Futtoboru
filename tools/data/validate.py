@@ -978,6 +978,11 @@ SPECS = {
     "succession_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-03 (D89): a bloc rule (type bloc: criterion, op, value) or a non-voting stakeholder (type stakeholder: disposition)
+    "bloc_rule": {"id": ("str", True), "type": ("str", True), "bloc": ("str", True), "criterion": ("str", False),
+                  "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
+                  "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1491,6 +1496,7 @@ PACK_FILES = {
     "career/language_use.json": ("language_use", None),
     "career/succession.json": ("succession_rule", None),
     "people/family.json": ("succession_rule", None),
+    "politics/blocs.json": ("bloc_rule", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -4369,7 +4375,7 @@ def check_body_v2(b: dict, w: str, rep: Report):
 
 
 OFFICE_FIELDS = {"id", "seats", "electorate", "terms", "mayHoldWith", "generatedHolderFrom", "holders", "placeholder", "notes"}
-VOTER_KINDS = {"club", "league", "region", "union", "delegate", "council"}
+VOTER_KINDS = {"club", "league", "region", "union", "delegate", "council", "bloc"}
 
 
 def _office_spans(rows, w, rep):

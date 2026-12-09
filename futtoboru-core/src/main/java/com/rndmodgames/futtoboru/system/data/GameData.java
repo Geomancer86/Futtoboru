@@ -837,6 +837,10 @@ public class GameData {
         // SUCC-01 (D83): one succession / family rule number by country and from-year (placeholder, D30)
         spec("succession_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
                 "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ASM-03 (D89): a bloc rule (a club falls in the bloc when every row of that bloc holds) or a non-voting stakeholder
+        spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
+                "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -1074,6 +1078,7 @@ public class GameData {
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/succession.json", new String[] { "succession_rule", null });
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
+        PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -3528,6 +3533,20 @@ public class GameData {
         case "stature_tuning":
         case "difficulty_mod":
         case "language_use":
+        case "bloc_rule":
+            checkSourced(v, where);
+            if ("bloc".equals(v.getString("type", ""))) {
+                if (!v.has("criterion") || !v.has("op") || !v.has("value")) {
+                    report.error(where, "a bloc row needs criterion, op and value");
+                }
+            } else if ("stakeholder".equals(v.getString("type", ""))) {
+                if (!v.has("disposition")) {
+                    report.error(where, "a stakeholder row needs a disposition");
+                }
+            } else {
+                report.error(where, "type is bloc or stakeholder");
+            }
+            return;
         case "succession_rule":
         case "career_background":
         case "charity_tuning":

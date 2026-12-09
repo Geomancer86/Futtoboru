@@ -71,11 +71,31 @@ public class AuthoritiesScreenTable extends VisTable {
             content.add(new BodiesTreeTable(Meetings.data(), today, body -> Meetings.clubsOf(save, body, today),
                     (club, text) -> EntityLink.toClub(menuManager, club, text),
                     (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
-                            body, office, today, Futtoboru.randomOf((Futtoboru) game)))).left().padLeft(UiTheme.space("sm"))
+                            body, office, today, Futtoboru.randomOf((Futtoboru) game)),
+                    body -> blocLines(save, body, today))).left().padLeft(UiTheme.space("sm"))
                 .padTop(UiTheme.space("sm")).row();
         }
         content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
                 (competition, text) -> competitionLink(menuManager, save, competition, text))).grow().left();
+    }
+
+    /** ASM-03: one "bloc id|text" line per bloc of the body's country that has member clubs ("The big clubs: 5 clubs"). */
+    static java.util.List<String> blocLines(SaveGame save,
+            com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, java.time.LocalDate day) {
+        java.util.List<String> out = new java.util.ArrayList<>();
+        if (save == null || body.offices().isEmpty()) {
+            return out;
+        }
+        String country = AuthorityOverview.countryOf(Meetings.data(), body, day,
+                id -> DatabaseLoader.getInstance().getCountryByDataId(id));
+        for (String bloc : com.rndmodgames.futtoboru.engine.era.Blocs.kinds(country, day)) {
+            int n = com.rndmodgames.futtoboru.engine.era.Blocs.members(save, country, bloc, day).size();
+            if (n > 0) {
+                out.add(bloc + "|" + LanguageModLoader.format("asm_bloc_line",
+                        com.rndmodgames.futtoboru.engine.era.OfficeHolders.word("asm_bloc_", bloc), n));
+            }
+        }
+        return out;
     }
 
     /** the game's own object for a data competition: its league or cup, then the competition itself for a cup */
