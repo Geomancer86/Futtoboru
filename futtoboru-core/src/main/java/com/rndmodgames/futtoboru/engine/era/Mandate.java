@@ -247,7 +247,8 @@ public final class Mandate {
         int last = Committee.season(end);
         for (int season = last - Math.max(1, years); season < last; season++) {
             for (Committee.Question q : ExecSeat.QUESTIONS) {
-                boolean yes = rng.fork("mandate:" + bodyId + ":" + name + ":" + season + ":" + q.id()).nextBoolean();
+                boolean yes = Counsel.follow(game, bodyId, name, q.id(), season, rng,
+                        rng.fork("mandate:" + bodyId + ":" + name + ":" + season + ":" + q.id()).nextBoolean()); // ASM-16
                 decide(game, bodyId, name, season, q.id(), q.id() + (yes ? ".yes" : ".no"), end);
             }
         }

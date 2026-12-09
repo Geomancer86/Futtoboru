@@ -348,7 +348,9 @@ public final class Presidency {
             votes.add(d < P_ABSTAIN ? ABSTAIN : d < (1 + P_ABSTAIN) / 2 ? YES : NO);
         }
         String aiCast = president == null || CAST_PLAYER.equals(president) ? ""
-                : rng.fork("pol:" + body.id() + ":" + exec.id() + ":cast:" + season + ":" + q.id()).nextBoolean() ? YES : NO;
+                : Counsel.follow(game, body.id(), president, q.id(), season, rng,
+                        rng.fork("pol:" + body.id() + ":" + exec.id() + ":cast:" + season + ":" + q.id()).nextBoolean())
+                                ? YES : NO; // ASM-16: his advisor's advice, by the man's skill
         s.motions().put(motionKey(body.id(), exec.id(), season, q.id()),
                 today + "|" + String.join(",", votes) + "|" + aiCast + "|" + slot);
         if (member) {
