@@ -53,6 +53,7 @@ class TacticBoardOffsetTest extends ScreenHarness {
                 screen.add(panel).left().top();
                 place(stage, size, screen);
                 String where = where("REV65-11 board", size);
+                assertFits(stage, screen, where);
                 float x0 = panel.board().disc(SLOT).getX();
                 float y0 = panel.board().disc(SLOT).getY();
 
@@ -68,6 +69,7 @@ class TacticBoardOffsetTest extends ScreenHarness {
                 assertTrue(panel.board().disc(SLOT).getY() < y0, where + ": the disc moved down");
                 assertTrue(edit.canUndo(), where);
                 discsInside(stage, panel, where + " moved");
+                assertFits(stage, screen, where + " moved");
 
                 // a long drag stops at the place's bounds
                 panel.nudgeBy(SLOT, 2000f, -2000f);
@@ -88,6 +90,7 @@ class TacticBoardOffsetTest extends ScreenHarness {
                 Actor reset = panel.findActor(TacticBoardPanel.OFFSET_RESET);
                 assertNotNull(reset, where);
                 discsInside(stage, panel, where + " inspector");
+                assertFits(stage, screen, where + " inspector");
 
                 panel.resetOffset(SLOT);
                 settle(stage);

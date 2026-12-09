@@ -223,7 +223,9 @@ public class TacticBoardPanel extends VisTable {
             l.setWrap(true); // FIX-UXWALKER: a long "name (POS) - in the eleven" runs to a second line, never "..."
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
-            row.add(l).growX().minWidth(UiTheme.size("col.short")); // REV65-12: the name ends in "..." beside his stars
+            // REV65-12: the name beside his stars. REV65-11 (D31): the name asks for no width of its own (it wraps in what
+            // the pane gives; its pref is its floor), so the list never wants more than its pane (255 of 182 px at 960x540)
+            row.add(l).growX().prefWidth(UiTheme.size("col.short")).minWidth(UiTheme.size("col.short"));
             TacticBoard.Man known = boardMan(m.id()); // TB-23: his stars where he stands, or where he does best
             if (known != null) {
                 Actor stars = PerceptionCard.stars(known.rating(known.bestSlot()));
