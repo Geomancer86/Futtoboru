@@ -38,6 +38,12 @@ public class ScriptsLoader {
     public static final String LEAGUE_EDITION           = "LEAGUE_EDITION"; // the season's edition runtime id (P2-9)
     /** FIX-COMPANION-SEASON: the script's own season start when it is not the career's (a companion season) */
     public static final String SEASON_START             = "SEASON_START";
+    /**
+     * FIX-ARGREV-07 (D31): Boolean.TRUE when the league was running before the start season (its body was founded in
+     * an earlier year): it joins the game with its fixtures, but no "has been formed with N founding clubs" letter
+     * goes out for it (a 1967 career's Primera, B, C, D and the provincial leagues are decades old)
+     */
+    public static final String LEAGUE_EXISTING          = "LEAGUE_EXISTING";
     
     // Cup Support
     public static final String CUP_NAME                 = "CUP_NAME";
@@ -131,7 +137,10 @@ public class ScriptsLoader {
                 theLeagueCreationScript.getScriptValues().put(LEAGUE_EDITION, edition.getId());
                 theLeagueCreationScript.getScriptValues().put(LEAGUE_FOUNDING_TEAMS, clubIds);
                 theLeagueCreationScript.getScriptValues().put(LEAGUE_RULES, null);
-                
+                if (founded != null && founded.getYear() < year) {
+                    theLeagueCreationScript.getScriptValues().put(LEAGUE_EXISTING, Boolean.TRUE); // FIX-ARGREV-07
+                }
+
                 season.getSeasonScripts().add(theLeagueCreationScript);
                 
             } else if (Competition.COMPETITION_CUP.equals(competition.getCompetitionType())) {

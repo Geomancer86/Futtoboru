@@ -101,6 +101,30 @@ public final class NationalCups {
     }
 
     /**
+     * FIX-ARGREV-07 (D31): true when the game holds cups of the club's country and none of them is played in the season
+     * starting in {@code startYear} ({@link #opens}, {@link #suspended}): the Copa Argentina before its first edition.
+     * A committee then asks for no cup tie. False when the game holds no cup of that country at all (as before).
+     */
+    public static boolean noneOpen(SaveGame game, Club club, int startYear) {
+        String country = club != null && club.getCountry() != null ? club.getCountry().getDataId() : null;
+        if (game == null || country == null || game.getAllCups() == null) {
+            return false;
+        }
+        boolean any = false;
+        for (Competition c : game.getAllCups()) {
+            if (c == null || !Competition.COMPETITION_CUP.equals(c.getCompetitionType()) || CharityCups.isCharity(c)
+                    || !country.equals(countryOf(c))) {
+                continue;
+            }
+            any = true;
+            if (opens(c, startYear) && !suspended(c, startYear)) {
+                return false;
+            }
+        }
+        return any;
+    }
+
+    /**
      * The season (start year) a date belongs to for the cup: its own country's calendar (D80 DC-03a2: a country with
      * no calendar of its own, England's explicit shell entry included, reads the seasons' base calendar)
      */

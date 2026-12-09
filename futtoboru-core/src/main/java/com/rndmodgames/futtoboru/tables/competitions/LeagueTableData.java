@@ -53,7 +53,11 @@ public final class LeagueTableData {
                 : com.rndmodgames.futtoboru.engine.season.LeagueSections.sections(league, now)) {
             League part = com.rndmodgames.futtoboru.engine.season.LeagueSections.part(league,
                     com.rndmodgames.futtoboru.engine.season.LeagueSections.clubsOf(league, s));
-            out.add(new Section(s.getName(), rows(part, own)));
+            // FIX-ARGREV-07: a section with no printed name (the Metropolitano's zones) is "Zone A", "Zone B"
+            String name = s.getName() != null ? s.getName()
+                    : com.rndmodgames.localization.LanguageModLoader.format("league_section_name",
+                            String.valueOf((char) ('A' + Math.max(0, Math.min(25, s.getNumber() - 1)))));
+            out.add(new Section(name, rows(part, own)));
         }
         return out;
     }

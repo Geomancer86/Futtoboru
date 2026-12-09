@@ -509,22 +509,19 @@ public class ScriptsManager {
                 }
             }
 
-            // Create league creation message
-                    com.rndmodgames.futtoboru.data.Message leagueMessage =
-                        messageManager.createLeagueCreationMessage(league, firstLeagueDay);
-                    
-                    // Schedule for current date (will be delivered immediately or next day)
-                    // Use current date so it appears in inbox right away
+            // Create league creation message; FIX-ARGREV-07: none for a league running before the start season
                     java.time.LocalDateTime leagueCreationDate = currentGame.getGameDate();
-                    leagueMessage.setScheduledDate(leagueCreationDate);
-                    messageManager.scheduleMessage(leagueMessage);
-                    
-                    // Also deliver immediately to ensure it appears
-                    messageManager.deliverMessage(leagueMessage);
-                    
-                    Log.info(Log.ENGINE_SCRIPTS, "Created and delivered league creation message for " + leagueCreationDate);
-                    Log.info(Log.ENGINE_SCRIPTS, "Message ID: " + leagueMessage.getId() + ", Title: " + leagueMessage.getTitle());
-                    
+                    if (!Boolean.TRUE.equals(script.getScriptValues().get(
+                            com.rndmodgames.futtoboru.system.loaders.ScriptsLoader.LEAGUE_EXISTING))) {
+                        com.rndmodgames.futtoboru.data.Message leagueMessage =
+                            messageManager.createLeagueCreationMessage(league, firstLeagueDay);
+                        // Schedule for current date so it appears in inbox right away, and deliver it at once
+                        leagueMessage.setScheduledDate(leagueCreationDate);
+                        messageManager.scheduleMessage(leagueMessage);
+                        messageManager.deliverMessage(leagueMessage);
+                        Log.info(Log.ENGINE_SCRIPTS, "Created and delivered league creation message for " + leagueCreationDate);
+                    }
+
                     // Verify message was added
                     int messageCount = (currentGame.getAllMessages() != null) ? currentGame.getAllMessages().size() : 0;
                     Log.info(Log.ENGINE_SCRIPTS, "Total messages in SaveGame after delivery: " + messageCount);
