@@ -28,6 +28,12 @@ public final class ShapeRecords {
 
     /** W, D, L, goals for, goals against */
     public static final int W = 0, D = 1, L = 2, GF = 3, GA = 4;
+    /**
+     * TAC66-18: a step's entry ({@code t:<setting>:<step>=w.d.l.gf.ga.n.m}, packed beside the shapes and books, optional)
+     * adds {@code n}, the count over the ECS matches that counted it ({@link StepCounts}), and {@code m}, how many
+     * those were; an instant match adds none.
+     */
+    public static final int COUNT = 5, COUNTED = 6;
 
     /** One club's records, parsed. */
     public static final class Record {
@@ -38,6 +44,8 @@ public final class ShapeRecords {
         public final Map<String, long[]> shapes = new LinkedHashMap<>();
         public final Map<String, long[]> books = new LinkedHashMap<>();
         public final Map<String, String> bookLabels = new LinkedHashMap<>();
+        /** TAC66-18: by {@code setting:step}, 7 numbers (W D L GF GA count countedMatches) */
+        public final Map<String, long[]> steps = new LinkedHashMap<>();
 
         public static int played(long[] r) {
             return (int) (r[W] + r[D] + r[L]);
@@ -59,6 +67,7 @@ public final class ShapeRecords {
             shapes.forEach((k, v) -> sb.append(";h:").append(k).append('=').append(nums(v)));
             books.forEach((k, v) -> sb.append(";b:").append(k).append('=').append(bookLabels.getOrDefault(k, k))
                     .append('.').append(nums(v)));
+            steps.forEach((k, v) -> sb.append(";t:").append(k).append('=').append(nums(v)));
             return sb.toString();
         }
 
@@ -85,6 +94,8 @@ public final class ShapeRecords {
                         r.sinceBook = parse(v);
                     } else if (k.startsWith("h:")) {
                         r.shapes.put(k.substring(2), parse(v));
+                    } else if (k.startsWith("t:")) {
+                        r.steps.put(k.substring(2), parse(v, 7));
                     } else if (k.startsWith("b:")) {
                         int dot = v.indexOf('.');
                         r.bookLabels.put(k.substring(2), v.substring(0, dot));
@@ -98,13 +109,21 @@ public final class ShapeRecords {
         }
 
         private static String nums(long[] a) {
-            return a[0] + "." + a[1] + "." + a[2] + "." + a[3] + "." + a[4];
+            StringBuilder sb = new StringBuilder();
+            for (int i = 0; i < a.length; i++) {
+                sb.append(i == 0 ? "" : ".").append(a[i]);
+            }
+            return sb.toString();
         }
 
         private static long[] parse(String v) {
+            return parse(v, 5);
+        }
+
+        private static long[] parse(String v, int n) {
             String[] p = v.split("\\.");
-            long[] a = new long[5];
-            for (int i = 0; i < 5 && i < p.length; i++) {
+            long[] a = new long[n];
+            for (int i = 0; i < n && i < p.length; i++) {
                 a[i] = Long.parseLong(p[i]);
             }
             return a;
@@ -137,13 +156,22 @@ public final class ShapeRecords {
                 || match.getAwayGoals() == null) {
             return;
         }
+        com.rndmodgames.futtoboru.match.ecs.events.MatchEventLog log = MatchEvents.of(match);
+        boolean ecs = log != null && log.size() > 0;
         record(game, game.getClubById(match.getHomeClubId()), match.getHomeSheet(), match.getHomeGoals(),
-                match.getAwayGoals());
+                match.getAwayGoals(), StepCounts.of(match, log, true), ecs);
         record(game, game.getClubById(match.getAwayClubId()), match.getAwaySheet(), match.getAwayGoals(),
-                match.getHomeGoals());
+                match.getHomeGoals(), StepCounts.of(match, log, false), ecs);
     }
 
-    private static void record(SaveGame game, Club club, TeamSheet sheet, int gf, int ga) {
+    /** TAC66-18: the club's record with {@code setting:step} (zeros when it never played it). */
+    public static long[] stepOf(SaveGame game, Club club, String ref) {
+        long[] r = of(game, club).steps.get(ref);
+        return r == null ? new long[7] : r;
+    }
+
+    private static void record(SaveGame game, Club club, TeamSheet sheet, int gf, int ga, Map<String, Integer> counts,
+            boolean ecs) {
         if (club == null || club.getId() == null || sheet == null || sheet.getShape() == null) {
             return;
         }
@@ -165,6 +193,21 @@ public final class ShapeRecords {
             r.bookLabels.put(book, book.equals(NO_BOOK) ? "0" : "B" + r.bookLabels.size());
         }
         add(r.books.computeIfAbsent(book, k -> new long[5]), gf, ga);
+        if (sheet.getTactic() != null) { // TAC66-18: each instruction the sheet carried
+            for (Map.Entry<String, String> e : sheet.getTactic().getSettings().entrySet()) {
+                if ("shape".equals(e.getKey())) {
+                    continue;
+                }
+                String ref = e.getKey() + ":" + e.getValue();
+                long[] st = r.steps.computeIfAbsent(ref, k -> new long[7]);
+                add(st, gf, ga);
+                Integer n = counts.get(ref);
+                if (ecs && n != null) {
+                    st[COUNT] += n;
+                    st[COUNTED]++;
+                }
+            }
+        }
         game.getShapeRecords().put(String.valueOf(club.getId()), r.pack());
     }
 

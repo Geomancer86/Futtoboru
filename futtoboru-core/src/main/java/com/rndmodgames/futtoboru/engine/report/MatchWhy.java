@@ -88,8 +88,13 @@ public final class MatchWhy {
     /** The first code of an ECS match's list (no words): its other causes are told "on paper". */
     public static final String PLAYED = "played";
     /** The kinds read from the played match; every other code is "on paper". */
+    /** TAC66-18: {@code step:<setting>:<step>:<count>}, what one instruction on the sheet did in the match. */
+    public static final String STEP = "step";
     public static final Set<String> PLAYED_KINDS = Set.of(PLAYED, GOALS, DECISION, MEN_LOST, CHANCES, POSSESSION,
-            WEATHER, SIGHT);
+            WEATHER, SIGHT, STEP);
+    /** TAC66-18 (D30: placeholder): the count at which an instruction has a clear effect, by its setting. */
+    private static final Map<String, Integer> STEP_CLEAR = Map.of("closing", 5, "backs", 3, "transition", 2,
+            "corners", 2, "freeKicks", 2);
     /** An own goal in a {@code goals:} code. */
     static final String OWN_GOAL = "og";
     /** A {@code decision:} the referee gave (else the umpires). */
@@ -285,6 +290,12 @@ public final class MatchWhy {
         }
         if (!lost.isEmpty()) {
             out.add(MEN_LOST + ":" + lost.size());
+        }
+        for (Map.Entry<String, Integer> e : StepCounts.of(match, log, home).entrySet()) { // TAC66-18
+            String setting = e.getKey().substring(0, e.getKey().indexOf(':'));
+            if (e.getValue() >= STEP_CLEAR.getOrDefault(setting, Integer.MAX_VALUE)) {
+                out.add(STEP + ":" + e.getKey() + ":" + e.getValue());
+            }
         }
         if (stats != null) {
             int my = stats.value(MatchStats.Row.SHOTS, home);
@@ -489,6 +500,8 @@ public final class MatchWhy {
             String minute = GameFormat.integer(parse(arg));
             return REFEREE.equals(parts[2]) ? LanguageModLoader.format("match_why_decision_referee", minute)
                     : LanguageModLoader.format("match_why_decision_umpires", minute);
+        case STEP:
+            return parts.length < 4 ? null : stepText(parts[1], parse(parts[3]));
         case MEN_LOST:
             long n = parse(arg);
             return n <= 0 ? null : n == 1 ? LanguageModLoader.getValue("match_why_men_lost_one")
@@ -539,6 +552,32 @@ public final class MatchWhy {
         default:
             return null;
         }
+    }
+
+    /**
+     * TAC66-18: "the press won the ball back nine times (4 stars)": the instruction named, the count in words (digits
+     * past twelve), and its effect in stars (D46: twice the clear count is four stars, three times five).
+     */
+    static String stepText(String setting, long n) {
+        Integer clear = STEP_CLEAR.get(setting);
+        if (clear == null || n < clear) {
+            return null;
+        }
+        String[] words = { "match_why_count_1", "match_why_count_2", "match_why_count_3", "match_why_count_4",
+                "match_why_count_5", "match_why_count_6", "match_why_count_7", "match_why_count_8", "match_why_count_9",
+                "match_why_count_10", "match_why_count_11", "match_why_count_12" };
+        String count = n >= 1 && n <= 12 ? LanguageModLoader.getValue(words[(int) n - 1]) : GameFormat.integer(n);
+        String key = switch (setting) {
+            case "closing" -> "match_why_step_closing";
+            case "backs" -> "match_why_step_backs";
+            case "transition" -> "match_why_step_transition";
+            case "corners" -> "match_why_step_corners";
+            default -> "match_why_step_freeKicks";
+        };
+        String text = LanguageModLoader.format(key, count);
+        int stars = (int) Math.max(1, Math.min(5, Math.round(2.0 * n / clear)));
+        return com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(text,
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(stars));
     }
 
     /** "goals from Goodall (2), Ross, an own goal" */
