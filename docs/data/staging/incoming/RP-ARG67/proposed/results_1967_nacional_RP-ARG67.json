@@ -1,0 +1,1810 @@
+{
+ "batch": "RP-ARG67",
+ "kind": "reference_results (D17)",
+ "competition": "Campeonato Nacional 1967 (Argentina, first Nacional)",
+ "status": "unverified: RSSSF page read via WebFetch extraction twice (match list, then table); all 120 matches re-summed in Python and reproduce the printed 16-row table exactly (P W D L GF GA Pts). Dates are as printed (year 1967); '?' = printed with a question mark / undated. Round 6, 7, 8, 9 and 14 contain postponed matches dated later than their round.",
+ "source": "https://www.rsssf.org/tablesa/arg67.html",
+ "span": "1967-09-08 to 1967-12-17, 16 clubs, single round-robin (15 rounds, 120 matches)",
+ "matches": [
+  {
+   "round": 1,
+   "date_printed": "Sep 8",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Quilmes",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Chaco For Ever",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "River Plate",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "Vélez Sarsfield",
+   "home_goals": 2,
+   "away_goals": 3
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "Estudiantes LPG",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 1,
+   "date_printed": "Sep 10",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "Independiente",
+   "home_goals": 2,
+   "away_goals": 3
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 15",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "Lanús",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "Racing Club",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "Boca Juniors",
+   "home_goals": 2,
+   "away_goals": 2
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 6,
+   "away_goals": 0
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "Rosario Central",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "Platense",
+   "home_goals": 3,
+   "away_goals": 0
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 1,
+   "away_goals": 3
+  },
+  {
+   "round": 2,
+   "date_printed": "Sep 17",
+   "date_uncertain": false,
+   "home": "Vélez Sarsfield",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 22",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Quilmes",
+   "home_goals": 2,
+   "away_goals": 0
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Vélez Sarsfield",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "River Plate",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "Independiente",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Chaco For Ever",
+   "home_goals": 5,
+   "away_goals": 1
+  },
+  {
+   "round": 3,
+   "date_printed": "Sep 24",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "Estudiantes LPG",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 4,
+   "date_printed": "Sep 29",
+   "date_uncertain": false,
+   "home": "Vélez Sarsfield",
+   "away": "Platense",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 1",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "Rosario Central",
+   "home_goals": 1,
+   "away_goals": 5
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 1",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 1",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 0,
+   "away_goals": 4
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 1",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Lanús",
+   "home_goals": 5,
+   "away_goals": 2
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 1",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 8,
+   "away_goals": 0
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 4",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "Boca Juniors",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 4,
+   "date_printed": "Oct 5",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "Racing Club",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Rosario Central",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "Chaco For Ever",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Quilmes",
+   "home_goals": 4,
+   "away_goals": 2
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "Racing Club",
+   "home_goals": 2,
+   "away_goals": 0
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "Boca Juniors",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 5,
+   "date_printed": "Oct 8",
+   "date_uncertain": false,
+   "home": "Vélez Sarsfield",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 8,
+   "away_goals": 1
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 15",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 15",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "River Plate",
+   "home_goals": 1,
+   "away_goals": 3
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 15",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "Independiente",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 15",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "Vélez Sarsfield",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 15",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "Estudiantes LPG",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 18",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 6,
+   "date_printed": "Oct 18",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Lanús",
+   "home_goals": 5,
+   "away_goals": 2
+  },
+  {
+   "round": 6,
+   "date_printed": "Nov 21",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "Platense",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 20",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "Quilmes",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 22",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Chaco For Ever",
+   "home_goals": 6,
+   "away_goals": 0
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 22",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "Rosario Central",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 22",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 22",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 5,
+   "away_goals": 0
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 22",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "Boca Juniors",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 7,
+   "date_printed": "Oct 22",
+   "date_uncertain": false,
+   "home": "Vélez Sarsfield",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 7,
+   "date_printed": "Dec 5?",
+   "date_uncertain": true,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Racing Club",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 27",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Lanús",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 29",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "Vélez Sarsfield",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 29",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "Estudiantes LPG",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 29",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "River Plate",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 29",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "Platense",
+   "home_goals": 3,
+   "away_goals": 0
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 29",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "Independiente",
+   "home_goals": 0,
+   "away_goals": 3
+  },
+  {
+   "round": 8,
+   "date_printed": "Oct 29",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 4,
+   "away_goals": 1
+  },
+  {
+   "round": 8,
+   "date_printed": "Nov 29",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Estudiantes LPG",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 0,
+   "away_goals": 3
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "Chaco For Ever",
+   "home_goals": 3,
+   "away_goals": 0
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "Rosario Central",
+   "home_goals": 3,
+   "away_goals": 2
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Boca Juniors",
+   "home_goals": 4,
+   "away_goals": 0
+  },
+  {
+   "round": 9,
+   "date_printed": "Nov 5",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "Quilmes",
+   "home_goals": 2,
+   "away_goals": 2
+  },
+  {
+   "round": 9,
+   "date_printed": "Dec 6?",
+   "date_uncertain": true,
+   "home": "Vélez Sarsfield",
+   "away": "Racing Club",
+   "home_goals": 3,
+   "away_goals": 0
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 10",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 12",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Vélez Sarsfield",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 12",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "Lanús",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 12",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 3,
+   "away_goals": 0
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 12",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "River Plate",
+   "home_goals": 2,
+   "away_goals": 4
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 12",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "Independiente",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 12",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 10,
+   "date_printed": "Nov 13",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "Platense",
+   "home_goals": 2,
+   "away_goals": 2
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 15",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 2,
+   "away_goals": 0
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Racing Club",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Vélez Sarsfield",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "Quilmes",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "Estudiantes LPG",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 11,
+   "date_printed": "Nov 19",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "Chaco For Ever",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 24",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "Rosario Central",
+   "home_goals": 2,
+   "away_goals": 2
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 25",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "Lanús",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 26",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 26",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 26",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "Boca Juniors",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 26",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "Platense",
+   "home_goals": 2,
+   "away_goals": 2
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 26",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Independiente",
+   "home_goals": 3,
+   "away_goals": 1
+  },
+  {
+   "round": 12,
+   "date_printed": "Nov 26",
+   "date_uncertain": false,
+   "home": "Vélez Sarsfield",
+   "away": "Estudiantes LPG",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 2",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "Chaco For Ever",
+   "away": "Quilmes",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "Racing Club",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Boca Juniors",
+   "home_goals": 3,
+   "away_goals": 2
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 3,
+   "away_goals": 2
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "Platense",
+   "away": "Central Córdoba (Santiago del Estero)",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Rosario Central",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 13,
+   "date_printed": "Dec 3",
+   "date_uncertain": false,
+   "home": "Vélez Sarsfield",
+   "away": "River Plate",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 14,
+   "date_printed": "Dec 8",
+   "date_uncertain": false,
+   "home": "River Plate",
+   "away": "Independiente",
+   "home_goals": 0,
+   "away_goals": 2
+  },
+  {
+   "round": 14,
+   "date_printed": "Dec 10",
+   "date_uncertain": false,
+   "home": "Boca Juniors",
+   "away": "Estudiantes LPG",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 14,
+   "date_printed": "Dec 10",
+   "date_uncertain": false,
+   "home": "Ferro Carril Oeste",
+   "away": "Chaco For Ever",
+   "home_goals": 5,
+   "away_goals": 1
+  },
+  {
+   "round": 14,
+   "date_printed": "Dec 10",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "San Lorenzo (Mar del Plata)",
+   "home_goals": 1,
+   "away_goals": 0
+  },
+  {
+   "round": 14,
+   "date_printed": "Dec 10",
+   "date_uncertain": false,
+   "home": "Racing Club",
+   "away": "San Lorenzo de Almagro",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 14,
+   "date_printed": "Dec 10",
+   "date_uncertain": false,
+   "home": "San Martín (Mendoza)",
+   "away": "Platense",
+   "home_goals": 1,
+   "away_goals": 4
+  },
+  {
+   "round": 14,
+   "date_printed": "?",
+   "date_uncertain": true,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "Lanús",
+   "home_goals": 1,
+   "away_goals": 2
+  },
+  {
+   "round": 14,
+   "date_printed": "?",
+   "date_uncertain": true,
+   "home": "Rosario Central",
+   "away": "Vélez Sarsfield",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 15",
+   "date_uncertain": false,
+   "home": "Rosario Central",
+   "away": "Boca Juniors",
+   "home_goals": 2,
+   "away_goals": 0
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "Central Córdoba (Santiago del Estero)",
+   "away": "San Martín (Mendoza)",
+   "home_goals": 0,
+   "away_goals": 0
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "Estudiantes LPG",
+   "away": "River Plate",
+   "home_goals": 2,
+   "away_goals": 1
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "Independiente",
+   "away": "Racing Club",
+   "home_goals": 4,
+   "away_goals": 0
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "Lanús",
+   "away": "Platense",
+   "home_goals": 3,
+   "away_goals": 2
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "Quilmes",
+   "away": "Ferro Carril Oeste",
+   "home_goals": 0,
+   "away_goals": 1
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "San Lorenzo (Mar del Plata)",
+   "away": "Chaco For Ever",
+   "home_goals": 1,
+   "away_goals": 1
+  },
+  {
+   "round": 15,
+   "date_printed": "Dec 17",
+   "date_uncertain": false,
+   "home": "San Lorenzo de Almagro",
+   "away": "Vélez Sarsfield",
+   "home_goals": 2,
+   "away_goals": 2
+  }
+ ],
+ "final_table": {
+  "columns": [
+   "pos",
+   "team",
+   "P",
+   "W",
+   "D",
+   "L",
+   "GF",
+   "GA",
+   "Pts"
+  ],
+  "rows": [
+   [
+    1,
+    "Independiente",
+    15,
+    12,
+    2,
+    1,
+    43,
+    14,
+    26
+   ],
+   [
+    2,
+    "Estudiantes LPG",
+    15,
+    9,
+    6,
+    0,
+    19,
+    8,
+    24
+   ],
+   [
+    3,
+    "Vélez Sarsfield",
+    15,
+    8,
+    4,
+    3,
+    28,
+    14,
+    20
+   ],
+   [
+    4,
+    "Rosario Central",
+    15,
+    8,
+    4,
+    3,
+    26,
+    13,
+    20
+   ],
+   [
+    5,
+    "River Plate",
+    15,
+    9,
+    1,
+    5,
+    33,
+    15,
+    19
+   ],
+   [
+    6,
+    "San Lorenzo de Almagro",
+    15,
+    7,
+    4,
+    4,
+    32,
+    15,
+    18
+   ],
+   [
+    7,
+    "Lanús",
+    15,
+    8,
+    0,
+    7,
+    23,
+    26,
+    16
+   ],
+   [
+    8,
+    "Boca Juniors",
+    15,
+    6,
+    4,
+    5,
+    21,
+    20,
+    16
+   ],
+   [
+    9,
+    "Ferro Carril Oeste",
+    15,
+    5,
+    5,
+    5,
+    21,
+    22,
+    15
+   ],
+   [
+    10,
+    "Platense",
+    15,
+    5,
+    5,
+    5,
+    19,
+    20,
+    15
+   ],
+   [
+    11,
+    "Quilmes",
+    15,
+    5,
+    3,
+    7,
+    16,
+    19,
+    13
+   ],
+   [
+    12,
+    "San Martín (Mendoza)",
+    15,
+    3,
+    4,
+    8,
+    17,
+    31,
+    10
+   ],
+   [
+    13,
+    "Racing Club",
+    15,
+    2,
+    6,
+    7,
+    11,
+    23,
+    10
+   ],
+   [
+    14,
+    "Central Córdoba (Santiago del Estero)",
+    15,
+    2,
+    5,
+    8,
+    11,
+    25,
+    9
+   ],
+   [
+    15,
+    "San Lorenzo (Mar del Plata)",
+    15,
+    1,
+    4,
+    10,
+    11,
+    33,
+    6
+   ],
+   [
+    16,
+    "Chaco For Ever",
+    15,
+    1,
+    1,
+    13,
+    11,
+    44,
+    3
+   ]
+  ]
+ },
+ "champion": "Independiente (26 pts); qualified for the 1968 Libertadores with Estudiantes LPG (runner-up) and Racing Club (holder) per the page.",
+ "metropolitano_1967": {
+  "dates": "group rounds 1967-03-03 to 1967-08-05; semifinals 3-4 Aug; final 6 Aug (page notes)",
+  "group_A": {
+   "columns": [
+    "pos",
+    "team",
+    "P",
+    "W",
+    "D",
+    "L",
+    "GF",
+    "GA",
+    "Pts"
+   ],
+   "rows": [
+    [
+     1,
+     "Racing Club",
+     22,
+     10,
+     9,
+     3,
+     30,
+     16,
+     29
+    ],
+    [
+     2,
+     "Estudiantes LPG",
+     22,
+     11,
+     7,
+     4,
+     24,
+     15,
+     29
+    ],
+    [
+     3,
+     "Vélez Sarsfield",
+     22,
+     10,
+     7,
+     5,
+     35,
+     22,
+     27
+    ],
+    [
+     4,
+     "Boca Juniors",
+     22,
+     8,
+     10,
+     4,
+     29,
+     20,
+     26
+    ],
+    [
+     5,
+     "Lanús",
+     22,
+     7,
+     8,
+     7,
+     40,
+     29,
+     22
+    ],
+    [
+     6,
+     "Quilmes",
+     22,
+     6,
+     9,
+     7,
+     27,
+     32,
+     21
+    ],
+    [
+     7,
+     "Huracán",
+     22,
+     5,
+     10,
+     7,
+     30,
+     34,
+     20
+    ],
+    [
+     8,
+     "Colón",
+     22,
+     3,
+     13,
+     6,
+     17,
+     23,
+     19
+    ],
+    [
+     9,
+     "Newell's Old Boys",
+     22,
+     5,
+     7,
+     10,
+     22,
+     27,
+     17
+    ],
+    [
+     10,
+     "Argentinos Juniors",
+     22,
+     4,
+     7,
+     11,
+     21,
+     43,
+     15
+    ],
+    [
+     11,
+     "Atlanta",
+     22,
+     3,
+     8,
+     11,
+     23,
+     35,
+     14
+    ]
+   ]
+  },
+  "group_B": {
+   "columns": [
+    "pos",
+    "team",
+    "P",
+    "W",
+    "D",
+    "L",
+    "GF",
+    "GA",
+    "Pts"
+   ],
+   "rows": [
+    [
+     1,
+     "Platense",
+     22,
+     13,
+     2,
+     7,
+     40,
+     28,
+     28
+    ],
+    [
+     2,
+     "Independiente",
+     22,
+     10,
+     7,
+     5,
+     33,
+     15,
+     27
+    ],
+    [
+     3,
+     "Rosario Central",
+     22,
+     9,
+     8,
+     5,
+     24,
+     22,
+     26
+    ],
+    [
+     4,
+     "San Lorenzo de Almagro",
+     22,
+     10,
+     5,
+     7,
+     32,
+     27,
+     25
+    ],
+    [
+     5,
+     "Ferro Carril Oeste",
+     22,
+     9,
+     6,
+     7,
+     23,
+     21,
+     24
+    ],
+    [
+     6,
+     "River Plate",
+     22,
+     9,
+     5,
+     8,
+     31,
+     23,
+     23
+    ],
+    [
+     7,
+     "Gimnasia y Esgrima La Plata",
+     22,
+     8,
+     5,
+     9,
+     25,
+     32,
+     21
+    ],
+    [
+     8,
+     "Banfield",
+     22,
+     6,
+     8,
+     8,
+     21,
+     22,
+     20
+    ],
+    [
+     9,
+     "Unión (Santa Fe)",
+     22,
+     5,
+     10,
+     7,
+     21,
+     25,
+     20
+    ],
+    [
+     10,
+     "Deportivo Español",
+     22,
+     5,
+     6,
+     11,
+     20,
+     36,
+     16
+    ],
+    [
+     11,
+     "Chacarita Juniors",
+     22,
+     4,
+     7,
+     11,
+     26,
+     47,
+     15
+    ]
+   ]
+  },
+  "semifinals": [
+   {
+    "date": "Aug 3",
+    "home": "Estudiantes LPG",
+    "away": "Platense",
+    "score": "4-3",
+    "venue_printed": "Boca Juniors"
+   },
+   {
+    "date": "Aug 4",
+    "home": "Racing Club",
+    "away": "Independiente",
+    "score": "2-0"
+   }
+  ],
+  "final": {
+   "date": "Aug 6",
+   "home": "Estudiantes LPG",
+   "away": "Racing Club",
+   "score": "3-0",
+   "venue_printed": "San Lorenzo de Almagro",
+   "scorers_printed": "Madero 52', Verón 69', Ribaudo 72' (Estudiantes)"
+  },
+  "champion": "Estudiantes LPG",
+  "promocional": {
+   "columns": [
+    "pos",
+    "team",
+    "P",
+    "W",
+    "D",
+    "L",
+    "GF",
+    "GA",
+    "Pts"
+   ],
+   "rows": [
+    [
+     1,
+     "Gimnasia y Esgrima La Plata",
+     14,
+     10,
+     2,
+     2,
+     35,
+     11,
+     22
+    ],
+    [
+     2,
+     "Huracán",
+     14,
+     9,
+     3,
+     2,
+     36,
+     15,
+     21
+    ],
+    [
+     3,
+     "Colón",
+     14,
+     6,
+     6,
+     2,
+     23,
+     17,
+     18
+    ],
+    [
+     4,
+     "Banfield",
+     14,
+     7,
+     3,
+     4,
+     37,
+     18,
+     17
+    ],
+    [
+     5,
+     "Sportivo Guzmán (Tucumán)",
+     14,
+     4,
+     5,
+     5,
+     20,
+     24,
+     13
+    ],
+    [
+     6,
+     "Olimpo (Bahía Blanca)",
+     14,
+     3,
+     2,
+     9,
+     17,
+     39,
+     8
+    ],
+    [
+     7,
+     "Racing (Córdoba)",
+     14,
+     3,
+     2,
+     9,
+     16,
+     30,
+     8
+    ],
+    [
+     8,
+     "Atlético de la Juventud Alianza (San Juan)",
+     14,
+     2,
+     1,
+     11,
+     18,
+     48,
+     5
+    ]
+   ]
+  },
+  "reclasificatorio": {
+   "columns": [
+    "pos",
+    "team",
+    "P",
+    "W",
+    "D",
+    "L",
+    "GF",
+    "GA",
+    "Pts"
+   ],
+   "rows": [
+    [
+     1,
+     "Newell's Old Boys",
+     18,
+     8,
+     7,
+     3,
+     20,
+     12,
+     23
+    ],
+    [
+     2,
+     "Atlanta",
+     18,
+     9,
+     4,
+     5,
+     27,
+     14,
+     22
+    ],
+    [
+     3,
+     "Tigre",
+     18,
+     6,
+     8,
+     4,
+     15,
+     12,
+     20
+    ],
+    [
+     4,
+     "Los Andes",
+     18,
+     6,
+     7,
+     5,
+     20,
+     16,
+     19
+    ],
+    [
+     5,
+     "Chacarita Juniors",
+     18,
+     6,
+     7,
+     5,
+     18,
+     16,
+     19
+    ],
+    [
+     6,
+     "Argentinos Juniors",
+     18,
+     7,
+     4,
+     7,
+     21,
+     24,
+     18
+    ],
+    [
+     7,
+     "Almagro",
+     18,
+     5,
+     7,
+     6,
+     20,
+     24,
+     17
+    ],
+    [
+     8,
+     "Unión (Santa Fe)",
+     18,
+     6,
+     5,
+     7,
+     17,
+     20,
+     17
+    ],
+    [
+     9,
+     "Deportivo Español",
+     18,
+     5,
+     5,
+     8,
+     15,
+     21,
+     15
+    ],
+    [
+     10,
+     "Defensores de Belgrano",
+     18,
+     3,
+     4,
+     11,
+     9,
+     23,
+     10
+    ]
+   ]
+  },
+  "note": "Group matches not transcribed (tables only). Promocional = 4 Metropolitano clubs (Huracán, Colón, Gimnasia LP, Banfield) + 4 Regional runners-up (Atlético de la Juventud, Olimpo, Racing (Córdoba), Sportivo Guzmán)."
+ }
+}

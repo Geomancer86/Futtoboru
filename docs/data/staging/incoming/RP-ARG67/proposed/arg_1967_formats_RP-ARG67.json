@@ -1,0 +1,254 @@
+{
+ "batch": "RP-ARG67",
+ "status": "unverified; RSSSF pages read via WebFetch extraction (each extraction run once for text, once for tables; tables cross-checked where two pages print the same table: Reclasificatorio 1967 on arg67 and arg2-67 are identical, 1968 Reclasificatorio on arg68 and arg2-68 identical, 1969/1970 Primera A reclassification identical on arg69/arg2-69 and arg70/arg2-70). RSSSF prints NO prose rule text for the Nacional; every qualification statement below is either printed on the page (quoted/paraphrased) or marked 'derived from table labels'. Never inferred beyond that.",
+ "years": [
+  {
+   "metropolitano": {
+    "dates": "3 Mar to 5 Aug 1967 (groups); semifinals 3-4 Aug; final 6 Aug",
+    "teams": 22,
+    "groups": "A and B, 11 each, 22 matches per club; page notes some intergroup matches",
+    "qualification_labels": "places 1-2 of each group = semifinal; 3-6 = Nacional; 7-8 = Promocional; 9-11 = Reclasificatorio",
+    "champion": "Estudiantes LPG (3-0 Racing Club)",
+    "src": "https://www.rsssf.org/tablesa/arg67.html"
+   },
+   "nacional": {
+    "dates": "8 Sep to 17 Dec 1967",
+    "teams": 16,
+    "system": "single round-robin, 15 matches each; page: 'played by the 12 top Metropolitano teams and the 4 winners of the regional tournaments'",
+    "metropolitano_qualifiers_12": [
+     "Group A places 1-6: Racing Club, Estudiantes LPG, Vélez Sarsfield, Boca Juniors, Lanús, Quilmes",
+     "Group B places 1-6: Platense, Independiente, Rosario Central, San Lorenzo de Almagro, Ferro Carril Oeste, River Plate"
+    ],
+    "regional_qualifiers_4": [
+     "Central Córdoba (Santiago del Estero)",
+     "San Martín (Mendoza)",
+     "Chaco For Ever (Chaco)",
+     "San Lorenzo (Mar del Plata)"
+    ],
+    "regional_src": "https://rsssf.org/tablesa/argint67.html",
+    "regional_stage_printed": "Final Stage groups A-D: Central Córdoba v Sportivo Guzmán; San Martín v Atlético de la Juventud Alianza; Racing (Córdoba) v Chaco For Ever; San Lorenzo v Olimpo. Winners to Nacional, losers to Promocional.",
+    "champion": "Independiente 26 pts; Estudiantes LPG 24; no playoff",
+    "tie_rules": "not printed"
+   },
+   "promocional": "4 Metropolitano clubs (Huracán, Colón, Gimnasia LP, Banfield = group places 7-8) + 4 Regional runners-up; 14 matches each (table in results file)",
+   "reclasificatorio": "6 Metropolitano bottom clubs (places 9-11 each group) + 4 top clubs of Primera B (Tigre, Los Andes, Defensores de Belgrano, Almagro): Tigre and Los Andes promoted, Unión (Santa Fe) and Deportivo Español relegated (printed on arg67 and arg2-67)",
+   "primera_B": "two zones (A 10 clubs, B 11): top 2 each to Primera A reclassification, places 3-7 (A)/3-8 (B) to Promotional, bottom 3 each to Primera B reclassification; champion Defensores de Belgrano 2-0 Tigre (29 Jul, at Platense); Liniers promoted from the Primera B reclassification, Talleres (Remedios de Escalada), Central Córdoba (Rosario), El Porvenir relegated (Comunicaciones 2nd but not promoted)",
+   "primera_C": "Liniers promoted to Primera B; Porteño, Luján, Sacachispas relegated to D (arg3hist). Comunicaciones 'gained promotion but resigned' (as printed)",
+   "year": 1967
+  },
+  {
+   "metropolitano": {
+    "dates": "group rounds 1 Mar to 28 Jul 1968; intergroup matches 3 Mar-27 Jul; semifinals 31 Jul-1 Aug; final 4 Aug",
+    "teams": 22,
+    "groups": "A and B, 11 each",
+    "qualification_labels": "1-2 semifinal; 3-6 Nacional; 7-8 Promocional; 9-11 Reclasificatorio (labels printed on the tables)",
+    "semifinals": "San Lorenzo 3-1 River Plate (31 Jul); Estudiantes LPG 1-0 Vélez Sarsfield (1 Aug)",
+    "final": "San Lorenzo 2-1 Estudiantes LPG after extra time (4 Aug, at River Plate)",
+    "champion": "San Lorenzo de Almagro",
+    "note": "Round 16 Newell's v Lanús: original 2-0, awarded after Newell's fielded an ineligible player (page note)",
+    "src": "https://www.rsssf.org/tablesa/arg68.html"
+   },
+   "nacional": {
+    "dates": "6 Sep to 16 Dec 1968; playoffs 19-29 Dec",
+    "teams": 16,
+    "system": "single table, 15 matches each; top three level on 22 pts played a three-team playoff",
+    "metropolitano_qualifiers_12": [
+     "Group A places 3-6 and 1-2: San Lorenzo de Almagro, Estudiantes LPG, Lanús, Racing Club, Boca Juniors, Colón",
+     "Group B places 1-6: Vélez Sarsfield, River Plate, Rosario Central, Huracán, Independiente, Los Andes"
+    ],
+    "regional_qualifiers_4": [
+     "San Martín (Tucumán)",
+     "Belgrano (Córdoba)",
+     "Independiente Rivadavia (Mendoza)",
+     "Huracán (Bahía Blanca) [Nacional table prints 'Huracán (IWh)']"
+    ],
+    "regional_src": "https://rsssf.org/tablesa/argint68.html",
+    "playoff": "19 Dec River Plate 2-0 Racing Club; 22 Dec River Plate 1-1 Vélez Sarsfield; 29 Dec Racing Club 2-4 Vélez Sarsfield (Moreyra 3', Wehbe 55', 81', 89' pen; Racing: Maschio 23', Martinoli 88'); Vélez champion (playoff table: Vélez 3, River 3, Racing 0 - goal difference/points order as printed)",
+    "tie_rules": "not printed on the page"
+   },
+   "promocional": "8 clubs, 14 matches, 26 Aug-1 Dec: Banfield champion; Newell's 2nd; San Martín (UAQ), Chacarita, Argentinos, Central Córdoba (SdE), Huracán (CNQ), San Lorenzo (MdP) (Regional second-stage clubs per arg68; the page does not label how they qualified)",
+   "reclasificatorio": "10 clubs, 18 matches, 2 Aug-7 Dec: Quilmes champion; Unión (SF) and Deportivo Morón promoted (from Primera B), Ferro Carril Oeste and Tigre relegated (arg68)",
+   "primera_B": "19 clubs, first stage: 1-4 to Primera A reclassification, 5-13 Promotional, 14-19 Primera B reclassification; El Porvenir promoted to B from C; Villa Dálmine, Deportivo Italiano, Sarmiento (Junín) relegated per arg2-68 (division not named on the page)",
+   "year": 1968
+  },
+  {
+   "metropolitano": {
+    "dates": "21/23 Feb to 29 Jun 1969 (groups); semifinals 2-3 Jul; final 6 Jul",
+    "teams": 22,
+    "groups": "A and B, 11 each",
+    "qualification_labels": "1-2 semifinal; 3-6 Nacional; 7-8 'Petit'; 9-11 Reclasificatorio",
+    "semifinals": "Chacarita 1-0 Racing (2 Jul); Boca 0-0 River (3 Jul, after extra time; River through - page notes River beat Boca on goal difference 35 to 34 for)",
+    "final": "Chacarita 4-1 River (6 Jul, at Racing; Neumann 2, Marcos, Frassoldati; Trebucq)",
+    "champion": "Chacarita Juniors (first title)",
+    "src": "https://www.rsssf.org/tablesa/arg69.html"
+   },
+   "nacional": {
+    "dates": "5 Sep to 14 Dec 1969",
+    "teams": 18,
+    "system": "single round-robin of 17 rounds; Boca clinched in round 17; second-place playoff River 1-0 and 3-2 San Lorenzo de Almagro (17 and 21 Dec) - table printed 'second-place playoff'",
+    "metropolitano_qualifiers_12": [
+     "Group A places 1-6: Boca Juniors, Chacarita Juniors, Vélez Sarsfield, Independiente, San Lorenzo de Almagro, Lanús",
+     "Group B places 1-6: Racing Club, River Plate, Estudiantes LP, Huracán, Platense, Quilmes"
+    ],
+    "petit_winner": "Unión (Santa Fe) won the 'Petit' (Gimnasia LP 0-3 Unión; Unión 4-3 Newell's aet) and is labelled Nacional",
+    "regional_qualifiers_5": [
+     "San Martín (Tucumán)",
+     "Talleres (Córdoba)",
+     "San Martín (Mendoza)",
+     "San Lorenzo (Mar del Plata)",
+     "Sportivo Desamparados (San Juan)"
+    ],
+    "regional_src": "https://rsssf.org/tablesa/argint69.html",
+    "regional_detail_printed": "Final Stage aggregates as printed: Group 1 San Martín (T) beat Juventud Antoniana (1-2, 1-0 on penalties 3-2); Group 2 Talleres (C) beat Chaco For Ever (0-0, 2-1); Group 3 San Martín (M) beat Sportivo Desamparados (1-1, 2-0); Group 4 San Lorenzo (MdP) v Olimpo (3-1, 1-2); fifth-place round: Chaco For Ever beat Juventud Antoniana, Desamparados beat Olimpo on a coin toss; Regional final Desamparados 3-2 Chaco (0-0 and 3-2). The page lists 5 Nacional qualifiers: San Martín (T), Talleres (C), San Martín (M), San Lorenzo (MdP), Sportivo Desamparados.",
+    "tie_rules": "not printed"
+   },
+   "petit": "4 clubs (Unión SF, Newell's, Rosario Central, Gimnasia LP = Metropolitano places 7-8 of each group), 1-5 Jul; winner to Nacional",
+   "reclasificatorio": "'A': first step 9 clubs 10 Aug-7 Dec (Los Andes, Gimnasia LP, Atlanta, Colón, Argentinos, Newell's, Rosario Central, Deportivo Morón, Banfield), bottom two (Morón, Banfield) to second step with Ferro Carril Oeste and San Telmo (Primera B top two): Banfield stays first level, Deportivo Morón relegated, Ferro and San Telmo stay second (arg69/arg2-69)",
+   "primera_B": "17 clubs, 9 to championship group (Ferro Carril Oeste champion), 8 to relegation group; Comunicaciones promoted to Primera B second stage (printed 'Promoted to Second Division'); Sportivo Dock Sud, El Porvenir, Argentino de Quilmes relegated; Talleres (RE) and Central Córdoba (Rosario) 'third division' as printed",
+   "year": 1969
+  },
+  {
+   "metropolitano": {
+    "dates": "20 Mar to 27 Jul 1970",
+    "teams": 21,
+    "system": "single group, 21 clubs, 20 matches each",
+    "qualification_labels": "1 champion (Independiente, clinched round 21); 2-12 Nacional; 13-16 Petit Torneo; 17-21 Reclasificatorio",
+    "champion": "Independiente (27 pts; River Plate also 27)",
+    "src": "https://www.rsssf.org/tablesa/arg70.html"
+   },
+   "nacional": {
+    "dates": "4 Sep to 23 Dec 1970",
+    "teams": 20,
+    "system": "two groups of 10, intergroup matches in rounds 4 and 14; top 2 of each group to semifinals (19-20 Dec) and final 23 Dec",
+    "metropolitano_qualifiers_14": [
+     "Places 2-12 of Metropolitano (11): River Plate, San Lorenzo, Boca Juniors, Newell's Old Boys, Platense, Atlanta, Banfield, Gimnasia LP, Vélez Sarsfield, Racing Club, Rosario Central (11) ; plus Independiente (champion, place 1, also in Nacional Group B) = 12; plus Petit Torneo top two: Estudiantes LP and Chacarita Juniors = 14"
+    ],
+    "regional_qualifiers_6": [
+     "Gimnasia y Esgrima (Mendoza), Kimberley (Mar del Plata), San Martín (Tucumán), Talleres (Córdoba) - printed 'due to their respective regional leagues performance'",
+     "Gimnasia y Esgrima (Jujuy), San Martín (San Juan) - 'due to Regional tournament'"
+    ],
+    "regional_src": "https://rsssf.org/tablesa/argint70.html",
+    "groups": {
+     "A": [
+      "Chacarita Juniors",
+      "Gimnasia y Esgrima LP",
+      "River Plate",
+      "San Lorenzo",
+      "Gimnasia y Esgrima (Mendoza)",
+      "Racing Club",
+      "Newell's Old Boys",
+      "Talleres (Córdoba)",
+      "San Martín (Tucumán)",
+      "Platense"
+     ],
+     "B": [
+      "Rosario Central",
+      "Boca Juniors",
+      "Vélez Sarsfield",
+      "Independiente",
+      "Estudiantes LP",
+      "Banfield",
+      "Atlanta",
+      "Kimberley (Mar del Plata)",
+      "Gimnasia y Esgrima (Jujuy)",
+      "San Martín (San Juan)"
+     ]
+    },
+    "knockout": "Semifinals: 19 Dec Rosario Central 3-0 Gimnasia LP (at Newell's); 20 Dec Boca Juniors 2-0 Chacarita (at Racing); Final 23 Dec Boca Juniors 2-1 Rosario Central aet (at River Plate). Champion Boca Juniors.",
+    "interior_playoff": "'Mejor equipo del Interior': 20 Dec Kimberley 1-1 Gimnasia y Esgrima (M); 27 Dec Gimnasia (M) 4-1 Kimberley; winner labelled Nacional 1971",
+    "tie_rules": "not printed (Rosario Central and Boca Juniors both 29 pts in Group B; printed order Rosario first)"
+   },
+   "petit": "Petit Torneo 2-16 Aug: Estudiantes LP, Chacarita (to Nacional), Quilmes, Huracán (to Reclasificatorio)",
+   "reclasificatorio": "7 clubs 6 Sep-5 Dec (places 17-21 + Quilmes, Huracán): Los Andes, Huracán, Argentinos stay first level; Colón and Quilmes to 'Reclasificatorio de Primera' (with Ferro Carril Oeste and Almirante Brown from B): Ferro promoted, Colón stays, Quilmes relegated, Almirante Brown stays second; Unión (SF) and Lanús relegated (arg70, arg2-70)",
+   "primera_B": "16 clubs, 8 to championship group (Ferro Carril Oeste top), Tigre relegated; Talleres (RE) promoted to Second Division from reclassification; Argentino de Quilmes 'third division'; Almagro and Liniers relegated (arg2-70)",
+   "year": 1970
+  },
+  {
+   "year": 1971,
+   "metropolitano": {
+    "dates": "5 Mar to early Oct 1971 (some postponed matches to Sep)",
+    "teams": 19,
+    "system": "single round-robin, 36 matches",
+    "champion": "Independiente",
+    "relegated": "Los Andes, Platense",
+    "src": "https://www.rsssf.org/tablesa/arg71.html"
+   },
+   "nacional": {
+    "dates": "8 Oct to 22 Dec 1971",
+    "teams": 28,
+    "system": "two groups of 14, intergroup matches from round 11; top 2 of each group to semifinals (Independiente v San Lorenzo, Rosario Central v Newell's), final Rosario Central v San Lorenzo; Group B second place decided by goal difference (San Lorenzo 18, Boca 17 as printed)",
+    "metropolitano_qualifiers_17": "17 of the 19 Metropolitano clubs (all except relegated Los Andes and Platense) - derived from the group lists; the page prints no qualification text",
+    "interior_qualifiers_11": {
+     "Torneo Regional group winners (7)": [
+      "Guaraní Antonio Franco (Misiones)",
+      "Don Orione (Chaco)",
+      "San Martín (Mendoza)",
+      "Central Córdoba (Santiago del Estero)",
+      "Juventud Antoniana (Salta)",
+      "Huracán (Comodoro Rivadavia)",
+      "Huracán (Bahía Blanca)"
+     ],
+     "by regional league performance (4)": [
+      "Belgrano (Córdoba)",
+      "Gimnasia y Esgrima (Mendoza)",
+      "Kimberley (Mar del Plata)",
+      "San Martín (Tucumán)"
+     ],
+     "src": "https://rsssf.org/tablesa/argint71.html"
+    },
+    "champion": "Rosario Central",
+    "tie_rules": "only the Group B goal-difference note"
+   },
+   "primera_B": "15 clubs, 28 matches: Lanús promoted, Defensores de Belgrano relegated; Nueva Chicago 14 pts deducted",
+   "primera_C": "22 clubs 42 matches: Almagro and Tigre promoted, Liniers and Defensores de Almagro relegated; Primera D: Acassuso promoted after playoff (3-1 Central Argentino)"
+  },
+  {
+   "year": 1972,
+   "metropolitano": {
+    "dates": "25 Feb to 1 Oct 1972",
+    "teams": 18,
+    "system": "single round-robin, 34 rounds; places 13-18 'qualification' for the Torneo Reclasificatorio",
+    "champion": "San Lorenzo de Almagro",
+    "note": "Banfield 21 pts deducted (4-month suspension from 16 Mar), 15 forgiven per page, final entry 0",
+    "src": "https://www.rsssf.org/tablesa/arg72.html"
+   },
+   "nacional": {
+    "title": "Campeonato Nacional 'Año del Turismo en las Américas'",
+    "dates": "13 Oct to 10 Dec 1972 groups; semifinal 13 Dec; final 17 Dec",
+    "teams": 26,
+    "system": "two groups of 13, intergroup matches alongside; Group A winner straight to the final; Group A runner-up v Group B winner semifinal",
+    "metropolitano_qualifiers_18": "all 18 Metropolitano clubs (derived from the group lists)",
+    "interior_qualifiers_8": {
+     "through regional league performance (4)": [
+      "Belgrano (Córdoba)",
+      "San Lorenzo (Mar del Plata)",
+      "San Martín (Mendoza)",
+      "San Martín (Tucumán)"
+     ],
+     "through Torneo Regional (4)": [
+      "Bartolomé Mitre (Posadas)",
+      "Gimnasia y Esgrima (Mendoza)",
+      "Independiente (Trelew)",
+      "Sportivo Desamparados (San Juan)"
+     ],
+     "rule_printed": "Gimnasia y Esgrima (Mendoza) entered the fourth-place final stage because it earned more than 65% of points in the Nacional 1971; stage: All Boys (La Pampa), Unión (Santa Fe), Central Norte (Salta), Gimnasia (M); Gimnasia (M) won it",
+     "group_finals": "G1 Sportivo Desamparados beat Gimnasia y Esgrima (Jujuy); G2 Bartolomé Mitre beat J.M. Estrada (Formosa); G3 Independiente (Trelew) beat All Boys (La Pampa) on penalties 4-2 after 0-1, 1-0",
+     "src": "https://rsssf.org/tablesa/argint72.html"
+    },
+    "champion": "San Lorenzo de Almagro (1-0 River Plate aet)",
+    "tie_rules": "not printed"
+   },
+   "reclasificatorio": "6 clubs = Metropolitano places 13-18 (Estudiantes LP, Atlanta, Gimnasia LP, Ferro Carril Oeste, Lanús, Banfield), as printed, 14-30 Dec; relegation by combined Metropolitano + Reclasificatorio points: Banfield (7) and Lanús (14) relegated"
+  }
+ ],
+ "years_1971_72": "read: see year 1971/1972 entries",
+ "1965_1966": {
+  "1965": "18 clubs, 34 rounds, 18 Apr-19 Dec 1965; relegation not stated on page (es wiki, earlier lanes: suspended); Colón (Santa Fe) and Quilmes promoted from B",
+  "1966": "20 clubs, 38 rounds, 6 Mar-8 Dec 1966; 'last team would be relegated' but relegation annulled after round 37 with Colón last; Unión (Santa Fe) promoted from B, Deportivo Español won a promotion playoff (Jan 1967) as the First Level grew to 24 per arg2-66 text (page says 24; 1967 Metropolitano printed 22 clubs: keep both)",
+  "src": [
+   "https://www.rsssf.org/tablesa/arg65.html",
+   "https://www.rsssf.org/tablesa/arg66.html",
+   "https://rsssf.org/tablesa/arg2-66.html"
+  ]
+ }
+}
