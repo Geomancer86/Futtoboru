@@ -336,6 +336,16 @@ class ScreenSweepTest {
             break;
         case CUP_DRAW:
             // the draw screen opens from the cup's mandatory draw letter (none is due on 18 October)
+            // a cup with an edition (the first cup of a fresh career may have none yet)
+            for (Competition c : game.getAllCups()) {
+                if (c.getEditions() != null && !c.getEditions().isEmpty()) {
+                    cup = c;
+                    break;
+                }
+            }
+            if (cup == null || cup.getEditions() == null || cup.getEditions().isEmpty()) {
+                break; // no cup edition in this career: the screen shows its empty state
+            }
             Message draw = new Message();
             draw.setMessageType("CUP_DRAW");
             draw.setIsMandatory(true);

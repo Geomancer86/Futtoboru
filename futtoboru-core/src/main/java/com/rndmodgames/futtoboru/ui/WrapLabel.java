@@ -30,6 +30,18 @@ public class WrapLabel extends VisLabel {
 
     private static final GlyphLayout MEASURE = new GlyphLayout();
 
+    {
+        // REV65-01 (D31): a label that does not wrap and sits in a cell narrower than its text shows "..." instead of a
+        // silent cut (Challenge the keeper, Defensive Midfielder, Visitors share received); wrapping turns it off
+        setEllipsis(true);
+    }
+
+    @Override
+    public void setWrap(boolean wrap) {
+        super.setWrap(wrap);
+        setEllipsis(!wrap);
+    }
+
     public WrapLabel() {
         super();
     }
