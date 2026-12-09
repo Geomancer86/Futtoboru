@@ -875,6 +875,11 @@ SPECS = {
                         "professionalLevels": ("int", False),
                         # TRF-15: months a man who leaves without his body's leave (a defector) may not play
                         "defectorBarMonths": ("int", False),
+                        # ARGD-07: no signing while an edition of these competitions is in play; the libre day
+                        # (MM-DD) and the compensation (x the offered annual pay); loan limits; who pays the share
+                        "closedDuring": ("strs", False), "libreBy": ("str", False),
+                        "libreCompensation": ("num", False), "loanMaxMonths": ("int", False),
+                        "loansPerSeason": ("int", False), "playerSharePaidBy": ("str", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # ECO-01 (D73, ECONOMY_1965 §2.2): a money, its minor units per main unit (240 pence to the £sd pound, 100
@@ -3348,6 +3353,17 @@ def check_transfer_markets(data, where: str, rep: Report, era_baselines=None):
         deadline = r.get("deadline")
         if isinstance(deadline, str) and not DEADLINE_RE.fullmatch(deadline):
             rep.error(f"{w}.deadline", "must be MM-DD")
+        libre = r.get("libreBy")  # ARGD-07
+        if isinstance(libre, str) and not DEADLINE_RE.fullmatch(libre):
+            rep.error(f"{w}.libreBy", "must be MM-DD")
+        if is_num(r.get("libreCompensation")) and r["libreCompensation"] < 0:
+            rep.error(f"{w}.libreCompensation", "must not be negative")
+        if isinstance(r.get("loanMaxMonths"), int) and r["loanMaxMonths"] < 1:
+            rep.error(f"{w}.loanMaxMonths", "must be at least 1")
+        if isinstance(r.get("loansPerSeason"), int) and r["loansPerSeason"] < 0:
+            rep.error(f"{w}.loansPerSeason", "must not be negative")
+        if r.get("playerSharePaidBy") not in (None, "BUYER", "SELLER"):
+            rep.error(f"{w}.playerSharePaidBy", "must be BUYER or SELLER")
     defaults = [r for r, _w in recs(data, where) if r.get("default")]
     if data and len(defaults) != 1:  # DC-03b: the default market is data, not a country name in the code
         rep.error(where, f"exactly one row must carry `default: true` (the default market), found {len(defaults)}")

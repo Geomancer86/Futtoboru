@@ -51,6 +51,14 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * <p>
  * TRF-15: {@code defectorBarMonths} (absent = {@link StateFootball#DEFAULT_BAR_MONTHS}, placeholder): how long a man
  * who leaves this body without its leave (a defector) may not play, read by {@link StateFootball}.
+ * <p>
+ * ARGD-07 (D87): {@code closedDuring} (competition data ids, absent = none): no signing, approach or loan while an
+ * edition of one of them is in play (its first to its last day, from the competition's own calendar), read by
+ * {@link TransferWindow}; {@code libreBy} (MM-DD) and {@code libreCompensation} (times the offered annual pay): an
+ * engagement not registered by that day after it ends leaves the man free, and a man held by his registered offer
+ * may go to a rival that pays the compensation ({@code engine/contracts/Libre}); {@code loanMaxMonths} (absent = to
+ * the season's end) and {@code loansPerSeason} (absent = the era parameter) for {@link Loans};
+ * {@code playerSharePaidBy} ({@code BUYER} absent / {@code SELLER}) for {@link TransferTerms}.
  */
 public final class TransferMarkets {
 
@@ -63,7 +71,14 @@ public final class TransferMarkets {
             double feeSpan, String deadline, String foreignImport, Integer foreignYears, Integer foreignQuota,
             List<String> foreignCounts, String confidence, int contractYears, Double signingOnMax, double playerShare,
             String exitAllowed, Integer exitAge, boolean outsideFifa, Integer foreignOnField,
-            int professionalLevels, Integer defectorBarMonths, boolean defaultMarket) {
+            int professionalLevels, Integer defectorBarMonths, boolean defaultMarket, List<String> closedDuring,
+            String libreBy, double libreCompensation, Integer loanMaxMonths, Integer loansPerSeason,
+            String playerSharePaidBy) {
+
+        /** @return ARGD-07: true when the man's share of a fee is paid by the selling club (Ley 20.160 Art. 14) */
+        public boolean sellerPaysShare() {
+            return "SELLER".equals(playerSharePaidBy);
+        }
 
         /** @return TRF-04: the longest engagement a club may sign under this row, in seasons (1 = one season) */
         public int maxSeasons() {
@@ -216,7 +231,9 @@ public final class TransferMarkets {
                 str(f, "exitAllowed") != null ? str(f, "exitAllowed") : "OPEN", integer(f, "exitAge"),
                 f.apply("outsideFifa") != null && f.apply("outsideFifa").asBoolean(), integer(f, "foreignOnField"),
                 integer(f, "professionalLevels") != null ? integer(f, "professionalLevels") : 0,
-                integer(f, "defectorBarMonths"), f.apply("default") != null && f.apply("default").asBoolean());
+                integer(f, "defectorBarMonths"), f.apply("default") != null && f.apply("default").asBoolean(),
+                strs(f, "closedDuring"), str(f, "libreBy"), num(f, "libreCompensation"), integer(f, "loanMaxMonths"),
+                integer(f, "loansPerSeason"), str(f, "playerSharePaidBy"));
     }
 
     private static String str(Function<String, JsonValue> f, String field) {

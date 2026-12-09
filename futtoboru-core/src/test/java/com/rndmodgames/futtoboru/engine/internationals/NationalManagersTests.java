@@ -59,6 +59,16 @@ class NationalManagersTests extends BaseTest {
     }
 
     @Test
+    void walesAndNorthernIrelandManagersIn1965AreSourced() {
+        SaveGame g = game();
+        LocalDate day = LocalDate.of(1965, 8, 14);
+        assertEquals("Dave Bowen", NationalManagers.ensure(g, data(), "wales", day).fullName());
+        assertEquals("Bertie Peacock", NationalManagers.ensure(g, data(), "ireland", day).fullName());
+        assertNull(NationalManagers.ensure(game(), data(), "wales", LocalDate.of(1930, 1, 1)), "a committee picks in 1930");
+        assertNull(NationalManagers.ensure(game(), data(), "ireland", LocalDate.of(1950, 1, 1)), "a committee picks in 1950");
+    }
+
+    @Test
     void englandsManagerIn1966IsRamseyAndIsSourced() {
         SaveGame g = game();
         NationalManagers.Post p = NationalManagers.ensure(g, data(), "england", LocalDate.of(1966, 7, 30));

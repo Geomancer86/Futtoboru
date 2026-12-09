@@ -64,9 +64,15 @@ public final class Loans {
         if (league == null || day == null) {
             return 0;
         }
-        return CACHE.computeIfAbsent(EraRules.profile(), p -> new ConcurrentHashMap<>())
+        int era = CACHE.computeIfAbsent(EraRules.profile(), p -> new ConcurrentHashMap<>())
                 .computeIfAbsent(league, l -> new ConcurrentHashMap<>())
                 .computeIfAbsent(day, d -> Math.max(0, PostwarRules.loansPerSeason(EraRules.at(d, null, league))));
+        if (era > 0) {
+            return era;
+        }
+        // ARGD-07: a market whose law allows loans (Argentina's cesion temporaria, 1973) names its own cap
+        Integer market = TransferMarkets.forClub(club, day).loansPerSeason();
+        return market != null ? Math.max(0, market) : 0;
     }
 
     /** The engagement season holding {@code day} for {@code club}. */
@@ -74,9 +80,17 @@ public final class Loans {
         return ContractCalendar.seasonOf(club, day);
     }
 
-    /** The day a loan made on {@code day} ends: the season's end, when the retained lists open. */
+    /**
+     * The day a loan made on {@code day} ends: the season's end, when the retained lists open; ARGD-07: never later
+     * than the lender's market's {@code loanMaxMonths} after the day (Ley 20.160 Art. 15: at most one year).
+     */
     public static LocalDate returnDay(Club lender, LocalDate day) {
-        return ContractCalendar.retainedListOpens(lender, seasonOf(lender, day));
+        LocalDate end = ContractCalendar.retainedListOpens(lender, seasonOf(lender, day));
+        Integer months = day != null ? TransferMarkets.forClub(lender, day).loanMaxMonths() : null;
+        if (months != null && months > 0 && end.isAfter(day.plusMonths(months))) {
+            end = day.plusMonths(months);
+        }
+        return end;
     }
 
     /** How many men {@code club} has taken in this season (running or back). */
@@ -146,6 +160,9 @@ public final class Loans {
         }
         if (TransferDeadline.passed(game, borrower, day)) {
             return "trf07_why_deadline";
+        }
+        if (TransferWindow.closed(game, borrower, lender, day)) {
+            return Signings.WHY_WINDOW; // ARGD-07: no loan while the window is closed (the Nacional)
         }
         PlayerContract c = lender.getContractForPlayer(p.getId());
         if (c == null || !ContractManager.containsSame(lender.getPlayers(), p)) {
