@@ -66,7 +66,7 @@ public class WorldCupScreenTable extends VisTable {
         float pad = UiTheme.space("sm");
         LocalDate day = save == null || save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
         Tournament.Result cup = override != null ? override
-                : save == null ? null : Tournament.featured(save.getSeed() == null ? 0L : save.getSeed(), day);
+                : save == null ? null : Tournament.featured(save, day);
         // H-14d: the period name of the tournament (dated data), the bundle's words when the data has none
         content.add(CompetitionUi.title(cup == null ? LanguageModLoader.getValue("wc_title") : cup.name(day))).padLeft(pad)
                 .padTop(pad).row();

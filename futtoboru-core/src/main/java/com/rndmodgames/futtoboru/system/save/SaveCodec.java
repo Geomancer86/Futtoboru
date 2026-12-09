@@ -94,9 +94,14 @@ public final class SaveCodec {
      * 13: every league, club and domestic competition carries its country ({@code country}, {@code countryId}); an
      * older save's objects without one get England's ({@link SaveMigrations#addCountries}), DC-02;
      * 14: persons have an optional {@code family} (spouse, children, siblings, the marriage letters' state); an older
-     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05).
+     * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05;
+     * 15: the game holds the international tournament editions it plays ({@code game.tournaments}); an older save's
+     * edition under way on its day keeps the seeded model to its end ({@link #TOURNAMENT_STATE_BEFORE}), NAT-08).
      */
-    public static final int SAVE_VERSION = 14;
+    public static final int SAVE_VERSION = 15;
+
+    /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
+    public static final int TOURNAMENT_STATE_BEFORE = 15;
 
     /** SUCC-05: a save older than this version gets its owner's family drawn on load (siblings; marriage, children) */
     public static final int FAMILY_BACKFILL_BEFORE = 14;
@@ -659,6 +664,12 @@ public final class SaveCodec {
                 // save has its own (or none drawn yet), so the load stays idempotent
                 if (parsed.fileVersion < FAMILY_BACKFILL_BEFORE) {
                     com.rndmodgames.futtoboru.engine.career.FamilyLife.backfill(loaded);
+                }
+                // NAT-08 (Q-8): a save from before saved tournaments (v14 or older) keeps the seeded model for an
+                // edition under way on its day; the next editions are played from their fixtures
+                if (parsed.fileVersion < TOURNAMENT_STATE_BEFORE) {
+                    com.rndmodgames.futtoboru.engine.internationals.TournamentState.legacy(loaded,
+                            DatabaseLoader.getInstance().getGameData());
                 }
             }
             return result;

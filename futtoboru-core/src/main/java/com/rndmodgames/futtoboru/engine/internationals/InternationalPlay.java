@@ -87,7 +87,7 @@ public final class InternationalPlay {
         return new NationalSelection.Squad(men);
     }
 
-    private static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
+    static List<String> names(NationalSelection.Squad squad, List<Long> personIds) {
         List<String> out = new ArrayList<>();
         for (Long id : personIds) {
             String name = String.valueOf(id);

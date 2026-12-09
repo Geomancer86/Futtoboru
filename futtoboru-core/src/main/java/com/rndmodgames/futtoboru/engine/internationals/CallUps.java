@@ -117,7 +117,8 @@ public final class CallUps {
             if (date == null || date.length() != 10) {
                 continue;
             }
-            out.add(new Fixture(r.id(), LocalDate.parse(date), r.str("home"), r.str("away"), r.str("venue", ""),
+            // NAT-08 (D31): the data id from the record (an international_match is a kind without ids: r.id() is null)
+            out.add(new Fixture(r.str("id"),LocalDate.parse(date), r.str("home"), r.str("away"), r.str("venue", ""),
                     r.str("competition", "")));
         }
         out.sort(Comparator.comparing(Fixture::date));

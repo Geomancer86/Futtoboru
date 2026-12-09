@@ -9,6 +9,7 @@ import java.util.Map;
 import java.util.function.Function;
 
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
+import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.DataRecord;
 import com.rndmodgames.futtoboru.system.data.GameData;
 import com.rndmodgames.futtoboru.system.data.NationalData;
@@ -21,7 +22,9 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * seeded model from the sides' strengths (placeholder, D30), a pure function of the career seed, so it needs no saved
  * state and the same career always gets the same winner. Real results are never read (D17). No squads yet: H-14b
  * (call-ups from the player's clubs, fame on return) reads {@link Result#finalist} / {@link Result#sides} and
- * {@link Result#opens()} to know the day the men leave.
+ * {@link Result#opens()} to know the day the men leave. NAT-08: a career plays each edition from its fixtures as a
+ * saved {@link TournamentState} ({@link TournamentPlay}, {@link #all(SaveGame)}); the seeded model stays for editions
+ * over before the career began and for one an older save had under way.
  */
 public final class Tournament {
 
@@ -57,9 +60,13 @@ public final class Tournament {
         }
     }
 
-    /** Everything the tournament decided. */
+    /**
+     * Everything the tournament decided so far: the group tables, the matches played (all of them on the seeded
+     * model; those played up to today on a saved edition, NAT-08), the champions (null until the final is played),
+     * and the whole fixture list of the data ({@code schedule}).
+     */
     public record Result(Map<String, List<Row>> tables, List<Played> matches, String winner, String runnerUp,
-            String host, String competition, NationalData.Competition meta) {
+            String host, String competition, NationalData.Competition meta, List<Fixture> schedule) {
         /** The competition's call-up and format rules (the placeholder defaults when its record is missing). */
         public NationalData.Rules rules() {
             return meta == null ? NationalData.Rules.DEFAULT : meta.rules();
@@ -72,7 +79,126 @@ public final class Tournament {
 
         /** H-14b hook: the first day of the tournament. */
         public LocalDate opens() {
-            return matches.get(0).fixture().date();
+            return schedule.get(0).date();
+        }
+
+        /** The day of the last fixture (the final). */
+        public LocalDate closes() {
+            return schedule.get(schedule.size() - 1).date();
+        }
+
+        /** True once every fixture is played. */
+        public boolean complete() {
+            return matches.size() >= schedule.size();
+        }
+
+        /** The played match of a fixture, null while it is not played. */
+        public Played played(String fixtureId) {
+            for (Played p : matches) {
+                if (p.fixture().id().equals(fixtureId)) {
+                    return p;
+                }
+            }
+            return null;
+        }
+
+        /** True when every fixture of {@code stage} (and of {@code group} when not null) is played. */
+        public boolean stageDone(String stage, String group) {
+            for (Fixture f : schedule) {
+                if (f.stage().equals(stage) && (group == null || group.equals(f.group())) && played(f.id()) == null) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        /** The country a knock-out slot names once it is known ("1:A", "2:B", "W:qf1", "L:sf1"), else null. */
+        public String resolve(String slot) {
+            if (slot == null) {
+                return null;
+            }
+            String[] p = slot.split(":");
+            if ("1".equals(p[0]) || "2".equals(p[0])) {
+                List<Row> t = tables.get(p[1]);
+                return t == null || !stageDone("group", p[1]) ? null : t.get("1".equals(p[0]) ? 0 : 1).country();
+            }
+            Played m = byKey(p[1]);
+            if (m == null) {
+                return null;
+            }
+            return "W".equals(p[0]) ? m.winner() : m.winner().equals(m.home()) ? m.away() : m.home();
+        }
+
+        /** The country side of a fixture: its named country (group), else its slot's once known. */
+        public String side(Fixture f, boolean home) {
+            String named = home ? f.home() : f.away();
+            return named != null ? named : resolve(home ? f.homeSlot() : f.awaySlot());
+        }
+
+        /**
+         * H-14b: the day {@code country}'s side goes out: its last match once no fixture still to play can be its
+         * (the final for the finalists); while it is still in, the tournament's last day.
+         */
+        public LocalDate exit(String country) {
+            for (Fixture f : schedule) {
+                if (played(f.id()) == null && (canBe(f, true, country) || canBe(f, false, country))) {
+                    return closes();
+                }
+            }
+            LocalDate last = null;
+            for (Played m : matches) {
+                if (country.equals(m.home()) || country.equals(m.away())) {
+                    LocalDate d = m.fixture().date();
+                    if (last == null || d.isAfter(last)) {
+                        last = d;
+                    }
+                }
+            }
+            return last;
+        }
+
+        private boolean canBe(Fixture f, boolean home, String country) {
+            String named = home ? f.home() : f.away();
+            if (named != null) {
+                return named.equals(country);
+            }
+            String slot = home ? f.homeSlot() : f.awaySlot();
+            String known = resolve(slot);
+            if (known != null) {
+                return known.equals(country);
+            }
+            String[] p = slot.split(":");
+            if ("1".equals(p[0]) || "2".equals(p[0])) {
+                List<Row> t = tables.get(p[1]);
+                return t != null && t.stream().anyMatch(r -> r.country().equals(country));
+            }
+            Fixture before = fixtureByKey(p[1]);
+            if (before == null) {
+                return false;
+            }
+            Played done = played(before.id());
+            if (done != null) {
+                return false; // resolved above when played
+            }
+            return canBe(before, true, country) || canBe(before, false, country);
+        }
+
+        private Played byKey(String key) {
+            for (Played m : matches) {
+                if (key(m.fixture()).equals(key)) {
+                    return m;
+                }
+            }
+            return null;
+        }
+
+        private Fixture fixtureByKey(String key) {
+            for (Fixture f : schedule) {
+                if (key(f).equals(key)) {
+                    return f;
+                }
+            }
+            return null;
         }
 
         /** The sixteen countries, groups in order. */
@@ -153,14 +279,8 @@ public final class Tournament {
 
     /** Plays every tournament the data holds fixtures for. */
     public static List<Result> playAll(GameData data, long seed) {
-        List<String> ids = new ArrayList<>();
-        for (Fixture f : fixtures(data, null)) {
-            if (!ids.contains(f.competition())) {
-                ids.add(f.competition());
-            }
-        }
         List<Result> out = new ArrayList<>();
-        for (String id : ids) {
+        for (String id : competitions(data)) {
             Result r = play(data, id, seed);
             if (r != null) {
                 out.add(r);
@@ -224,15 +344,139 @@ public final class Tournament {
             String away = slot(f.awaySlot(), tables, winners, losers);
             Played p = knockout(host, f, home, away, strength, seed, finalReplay);
             played.add(p);
-            winners.put(f.id().substring(f.id().lastIndexOf('-') + 1), p.winner());
-            losers.put(f.id().substring(f.id().lastIndexOf('-') + 1), p.winner().equals(home) ? away : home);
+            winners.put(key(f), p.winner());
+            losers.put(key(f), p.winner().equals(home) ? away : home);
         }
         // the host is the side of the opening match's first named country (the data's first fixture)
         return new Result(tables, played, winners.get("final"), losers.get("final"), fixtures.get(0).home(), competition,
-                meta);
+                meta, List.copyOf(fixtures));
     }
 
-    private static void tally(Map<String, int[]> acc, String c, int gf, int ga) {
+    /** A knock-out fixture's key in the slots ("qf1", "sf2", "final"): its id after the last dash. */
+    static String key(Fixture f) {
+        return f.id().substring(f.id().lastIndexOf('-') + 1);
+    }
+
+    /**
+     * NAT-08: the tournament as a saved edition holds it: the matches {@code state} played (none when null), the
+     * group tables of those matches (points, goal average, then a seeded draw of lots, as the seeded model ranks them)
+     * and the champions once the final is played. Null when the data holds no fixture of {@code competition}.
+     */
+    public static Result fromState(GameData data, String competition, TournamentState state, long seed) {
+        List<Fixture> fixtures = fixtures(data, competition);
+        if (fixtures.isEmpty()) {
+            return null;
+        }
+        NationalData.Competition meta = NationalData.of(data).competition(competition);
+        List<Played> played = new ArrayList<>();
+        Map<String, Map<String, int[]>> acc = new LinkedHashMap<>();
+        for (Fixture f : fixtures) {
+            if ("group".equals(f.stage())) {
+                Map<String, int[]> g = acc.computeIfAbsent(f.group(), k -> new LinkedHashMap<>());
+                g.computeIfAbsent(f.home(), k -> new int[6]);
+                g.computeIfAbsent(f.away(), k -> new int[6]);
+            }
+        }
+        String winner = null;
+        String runnerUp = null;
+        for (Fixture f : fixtures) {
+            TournamentState.Match m = state == null ? null : state.match(f.id());
+            if (m == null) {
+                continue;
+            }
+            Played p = m.toPlayed(f);
+            played.add(p);
+            if ("group".equals(f.stage())) {
+                tally(acc.get(f.group()), p.home(), p.homeGoals(), p.awayGoals());
+                tally(acc.get(f.group()), p.away(), p.awayGoals(), p.homeGoals());
+            } else if ("final".equals(f.stage())) {
+                winner = p.winner();
+                runnerUp = p.winner().equals(p.home()) ? p.away() : p.home();
+            }
+        }
+        Map<String, List<Row>> tables = new LinkedHashMap<>();
+        for (Map.Entry<String, Map<String, int[]>> g : acc.entrySet()) {
+            List<Row> rows = new ArrayList<>();
+            g.getValue().forEach((c, a) -> rows.add(new Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
+            rows.sort(Comparator.comparingInt(Row::points).reversed()
+                    .thenComparing(Comparator.comparingDouble(Row::goalAverage).reversed())
+                    .thenComparingLong(r -> mix(seed, "lots:" + g.getKey() + ":" + r.country())));
+            tables.put(g.getKey(), rows);
+        }
+        return new Result(tables, played, winner, runnerUp, fixtures.get(0).home(), competition, meta,
+                List.copyOf(fixtures));
+    }
+
+    /** The competitions the data holds fixtures for, in the data's order. */
+    public static List<String> competitions(GameData data) {
+        List<String> ids = new ArrayList<>();
+        for (Fixture f : fixtures(data, null)) {
+            if (!ids.contains(f.competition())) {
+                ids.add(f.competition());
+            }
+        }
+        return ids;
+    }
+
+    /**
+     * NAT-08: every tournament of the loaded game as the career sees it. An edition the career plays is read from its
+     * saved {@link TournamentState}; one an older save had under way keeps the seeded model; one that ended before the
+     * career has no state and is history on the seeded model (D17: never the real scores); one still to come (or
+     * under way before today's step) shows its fixtures with no match played.
+     */
+    public static List<Result> all(SaveGame game) {
+        long seed = game == null || game.getSeed() == null ? 0L : game.getSeed();
+        if (game == null) {
+            return all(seed);
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        GameData data = db != null ? db.getGameData() : null;
+        List<Result> out = new ArrayList<>();
+        if (data == null) {
+            return out;
+        }
+        LocalDate today = game.getGameDate() == null ? null : game.getGameDate().toLocalDate();
+        for (String id : competitions(data)) {
+            TournamentState state = TournamentState.find(game, id);
+            Result r = null;
+            if (state != null && !state.isSeededModel()) {
+                r = fromState(data, id, state, seed);
+            } else {
+                Result empty = state == null ? fromState(data, id, null, seed) : null;
+                if (empty != null && (today == null || !today.isAfter(empty.closes()))) {
+                    r = empty;
+                } else {
+                    for (Result x : all(seed)) {
+                        if (x.competition().equals(id)) {
+                            r = x;
+                        }
+                    }
+                }
+            }
+            if (r != null) {
+                out.add(r);
+            }
+        }
+        return out;
+    }
+
+    /** NAT-08: the career's tournament it is near on {@code today}, else its first; null when none. */
+    public static Result featured(SaveGame game, LocalDate today) {
+        List<Result> all = all(game);
+        for (Result r : all) {
+            if (WorldCupView.offered(r, today)) {
+                return r;
+            }
+        }
+        return all.isEmpty() ? null : all.get(0);
+    }
+
+    /** NAT-08: true when a round of a tournament of the career ended in [from, to). */
+    public static boolean roundEndedIn(SaveGame game, LocalDate from, LocalDate to) {
+        return roundEndedIn(all(game), from, to);
+    }
+
+    static void tally(Map<String, int[]> acc, String c, int gf, int ga) {
         int[] a = acc.computeIfAbsent(c, k -> new int[6]); // played, won, drawn, lost, for, against
         a[0]++;
         a[gf > ga ? 1 : gf == ga ? 2 : 3]++;
@@ -295,6 +539,26 @@ public final class Tournament {
         return new int[] { poisson(mean * share, seed, key + ":h"), poisson(mean * (1 - share), seed, key + ":a") };
     }
 
+    /** NAT-08: goals of a match by the sides' strengths, drawn from {@code random} (a side with no squad, extra time). */
+    static int[] goals(String host, Map<String, Double> strength, String home, String away, double mean,
+            com.rndmodgames.futtoboru.engine.random.RandomSource random) {
+        double h = strength.getOrDefault(home, 0.5) + (home.equals(host) ? HOST_EDGE : 0);
+        double a = strength.getOrDefault(away, 0.5) + (away.equals(host) ? HOST_EDGE : 0);
+        double share = 1.0 / (1.0 + Math.exp(-STRENGTH_SPREAD * (h - a)));
+        return new int[] { poisson(mean * share, random), poisson(mean * (1 - share), random) };
+    }
+
+    private static int poisson(double lambda, com.rndmodgames.futtoboru.engine.random.RandomSource random) {
+        double limit = Math.exp(-lambda);
+        double p = 1;
+        int k = 0;
+        do {
+            k++;
+            p *= random.nextDouble();
+        } while (p > limit && k < 12);
+        return k - 1;
+    }
+
     private static int poisson(double lambda, long seed, String key) {
         double limit = Math.exp(-lambda);
         double p = 1;
@@ -332,11 +596,17 @@ public final class Tournament {
     /** The last day of a round (the final round holds the third-place match), null when the data has none. */
     static LocalDate roundEnd(Result r, String round) {
         LocalDate end = null;
-        for (Played p : r.matches()) {
-            String st = p.fixture().stage();
+        for (Fixture f : r.schedule()) {
+            String st = f.stage();
             boolean in = st.equals(round) || ("final".equals(round) && "third-place".equals(st));
-            if (in && (end == null || p.fixture().date().isAfter(end))) {
-                end = p.fixture().date();
+            if (!in) {
+                continue;
+            }
+            if (r.played(f.id()) == null) {
+                return null; // NAT-08: a saved edition's round ends once all of it is played
+            }
+            if (end == null || f.date().isAfter(end)) {
+                end = f.date();
             }
         }
         return end;
@@ -344,7 +614,11 @@ public final class Tournament {
 
     /** True when a round of the tournament ended in [from, to): the paper prints a number that week. */
     public static boolean roundEndedIn(long seed, LocalDate from, LocalDate to) {
-        for (Result r : all(seed)) {
+        return roundEndedIn(all(seed), from, to);
+    }
+
+    private static boolean roundEndedIn(List<Result> results, LocalDate from, LocalDate to) {
+        for (Result r : results) {
             for (String round : ROUNDS) {
                 LocalDate end = roundEnd(r, round);
                 if (end != null && !end.isBefore(from) && end.isBefore(to)) {

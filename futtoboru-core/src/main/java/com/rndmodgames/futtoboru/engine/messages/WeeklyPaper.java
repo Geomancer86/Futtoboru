@@ -256,8 +256,8 @@ public final class WeeklyPaper {
 
     /** H-14a: true when a round of the 1966 World Cup ended in [from, monday): the summer paper prints it. */
     private static boolean worldCupRound(SaveGame game, LocalDate from, LocalDate monday) {
-        return com.rndmodgames.futtoboru.engine.internationals.Tournament.roundEndedIn(
-                game.getSeed() == null ? 0L : game.getSeed(), from, monday);
+        return com.rndmodgames.futtoboru.engine.internationals.Tournament.roundEndedIn(game,
+                from, monday);
     }
 
     /** TS-02b: true when a trial match was played in [from, monday): the August paper then prints its lines. */
@@ -1636,7 +1636,7 @@ public final class WeeklyPaper {
     private void worldCup(StringBuilder out, LocalDate from) {
         List<String> lines = new java.util.ArrayList<>();
         for (com.rndmodgames.futtoboru.engine.internationals.Tournament.Result cup :
-                com.rndmodgames.futtoboru.engine.internationals.Tournament.all(game.getSeed() == null ? 0L : game.getSeed())) {
+                com.rndmodgames.futtoboru.engine.internationals.Tournament.all(game)) {
             lines.addAll(com.rndmodgames.futtoboru.engine.internationals.Tournament.weekLines(cup, from, monday,
                 id -> {
                     com.rndmodgames.futtoboru.data.Country c = com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance()

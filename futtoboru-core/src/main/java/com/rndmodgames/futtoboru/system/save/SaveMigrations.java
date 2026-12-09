@@ -60,6 +60,9 @@ public final class SaveMigrations {
         // SUCC-05 (D83): v13 -> v14 adds the optional Person.family; the owner's family is backfilled after the load
         // (FamilyLife.backfill, SaveCodec)
         STEPS.put(13, UnaryOperator.identity());
+        // NAT-08 (D88): v14 -> v15 adds the optional game.tournaments; an edition under way on the save's day keeps
+        // the seeded model, marked after the load (TournamentState.legacy, SaveCodec)
+        STEPS.put(14, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

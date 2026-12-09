@@ -45,7 +45,7 @@ public final class TournamentCallUps {
         if (game == null || today == null || game.getSeed() == null) {
             return;
         }
-        for (Tournament.Result cup : Tournament.all(game.getSeed())) {
+        for (Tournament.Result cup : Tournament.all(game)) {
             daily(game, today, messages, cup, CallUps::countryName);
         }
     }
@@ -77,18 +77,12 @@ public final class TournamentCallUps {
         }
     }
 
-    /** The day {@code country}'s side goes out: its last match (the final for the finalists). */
+    /**
+     * The day {@code country}'s side goes out: its last match (the final for the finalists); NAT-08: on a saved
+     * edition, while the side is still in, the tournament's last day.
+     */
     static LocalDate exit(Tournament.Result cup, String country) {
-        LocalDate last = null;
-        for (Tournament.Played m : cup.matches()) {
-            if (country.equals(m.home()) || country.equals(m.away())) {
-                LocalDate d = m.fixture().date();
-                if (last == null || d.isAfter(last)) {
-                    last = d;
-                }
-            }
-        }
-        return last;
+        return cup.exit(country);
     }
 
     private static void choose(SaveGame game, List<Club> clubs, Tournament.Result cup, MessageManager messages,
