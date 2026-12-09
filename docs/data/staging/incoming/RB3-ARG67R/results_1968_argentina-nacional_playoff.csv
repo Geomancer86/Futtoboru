@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1968-12-19,river-plate-buenos-aires,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg68.html,San Lorenzo de Almagro,playoff,,
+1968-12-22,river-plate-buenos-aires,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg68.html,San Lorenzo de Almagro,playoff,,
+1968-12-29,racing-club-avellaneda,velez-sarsfield,2,4,,SRC:https://www.rsssf.org/tablesa/arg68.html,San Lorenzo de Almagro,playoff,,

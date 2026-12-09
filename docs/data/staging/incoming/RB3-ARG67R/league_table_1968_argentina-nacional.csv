@@ -1,0 +1,17 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1968,1,velez-sarsfield,15,10,2,3,39,14,22,"Playoffs; Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,2,river-plate-buenos-aires,15,9,4,2,35,15,22,"Playoffs; Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,3,racing-club-avellaneda,15,8,6,1,29,15,22,"Playoffs; Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,4,rosario-central,15,9,3,3,28,11,21,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,5,boca-juniors,15,8,5,2,25,7,21,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,6,colon-santa-fe,15,8,3,4,26,19,19,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,7,san-lorenzo-de-almagro,15,6,6,3,24,20,18,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,8,club-atletico-los-andes,15,6,5,4,22,15,17,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,9,club-atletico-huracan,15,5,3,7,23,22,13,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,10,club-atletico-belgrano,15,3,7,5,20,27,13,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,11,club-atletico-independiente,15,4,4,7,26,25,12,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,12,club-atletico-lanus,15,2,7,6,15,22,11,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,13,club-sportivo-independiente-rivadavia,15,1,7,7,8,25,9,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,14,estudiantes-la-plata,15,3,1,11,12,26,7,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,15,club-atletico-san-martin-tucuman,15,2,3,10,11,34,7,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html
+1968,16,club-huracan-ingeniero-white,15,2,2,11,11,57,6,"Nacional 1968 first stage (15 rounds, 16 clubs)",SRC:https://www.rsssf.org/tablesa/arg68.html

@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1968-07-31,san-lorenzo-de-almagro,river-plate-buenos-aires,3,1,,SRC:https://www.rsssf.org/tablesa/arg68.html,Racing Club,semifinal,,
+1968-08-01,velez-sarsfield,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg68.html,Racing Club,semifinal,,
+1968-08-04,san-lorenzo-de-almagro,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg68.html,"River Plate, aet",final,,
