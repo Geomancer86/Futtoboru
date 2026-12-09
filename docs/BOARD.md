@@ -113,10 +113,11 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG83SQ | Primera squads 1983 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1983 | merged (research 48866f556) | 32 clubs, 857 new sourced men, 7 same-club merges; validator 0 |
 | RB3-ARG84SQ | Primera squads 1984 (Metropolitano + Nacional clubs) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1984 | merged (research fdb59789c) | 32 clubs, 794 new sourced men, 2 same-club merges; validator 5 = 5 squads on raw 81R -ar-unresolved club ids (fold-order, 81CL maps them) |
 | RB3-ARG85SQ | Primera squads 1985 Nacional + 1985-86 (first European-calendar season) from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-<year> | merged (research 15f50b42e) | Nacional 1985 32 clubs + 1985-86 25 clubs (incl. Liguilla), 1,476 new sourced men, 44 accent merges; validator no errors; Circulo Deportivo id is Mar del Plata vs printed Cdte. Nicanor Otamendi: promotion-gate check |
-| RB3-ARG86SQ | Primera squads 1986-87 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1986-87 | running | `b3/R-RB3-ARG86SQ` |
+| RB3-ARG86SQ | Primera squads 1986-87 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1986-87 | merged (research 3e6818226) | 23 clubs (20 + 3 Liguilla), 599 new sourced men, 1 merge; validator 1 = deportivo-armenio-ar-unresolved (fold-order) |
 | RB3-ARG87SQ | Primera squads 1987-88 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1987-88 | running | `b3/R-RB3-ARG87SQ` |
 | RB3-ARG88SQ | Primera squads 1988-89 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1988-89 | running | `b3/R-RB3-ARG88SQ` |
 | RB3-ARG89SQ | Primera squads 1989-90 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1989-90 | running | `b3/R-RB3-ARG89SQ` |
+| RB3-ARG90SQ | Primera squads 1990-91 from the AFA Cronicas line-ups under the WS identity rule, ids <name>-<club>-1990-91 | running | `b3/R-RB3-ARG90SQ` |
 
 ## WS bug queue: Argentine career review (ARG-REV, 2026-12-10; D31 bugs first; cards in futtoboru-private/review-arg)
 | Card | What | Size |
