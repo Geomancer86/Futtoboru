@@ -128,6 +128,9 @@ final class OffBallRole {
      * and fewer than {@link AiParams#maxRunners} of his side are running. The carrier's facing is what the runner sees
      * of his body shape. No draws.
      */
+    /** TAC66-05 (placeholder D30): share of the run trigger's wait a counter-attacking side's forwards skip. */
+    static final double COUNTER_RUN_SOONER = 0.6;
+
     private boolean runTrigger(int i, long tick) {
         int side = c.side[i];
         com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[side];
@@ -136,8 +139,13 @@ final class OffBallRole {
             return false;
         }
         int s = c.tactics[side].attackSign;
-        if (s * c.body[carrier].fx < p.runFacingCos
-                || tick - ph.carrierSince < c.secondsToTicks(p.runTriggerS * (1.5 - c.senseEff))) {
+        // TAC66-05: on the counter the forwards go sooner, and one more of them (off for a side without the order)
+        boolean counter = c.counterWindow(side);
+        double trigger = p.runTriggerS * (1.5 - c.senseEff);
+        if (counter) {
+            trigger *= 1 - COUNTER_RUN_SOONER;
+        }
+        if (s * c.body[carrier].fx < p.runFacingCos || tick - ph.carrierSince < c.secondsToTicks(trigger)) {
             return false;
         }
         int running = 0;
@@ -146,7 +154,7 @@ final class OffBallRole {
                 running++;
             }
         }
-        return running < p.maxRunners;
+        return running < p.maxRunners + (counter ? 1 : 0);
     }
 
     /**
