@@ -1,0 +1,67 @@
+// Futtoboru Tactics Lab (TAC-LAB-01, D86). Job "Futtoboru Tactics Lab", Pipeline script from SCM, script path
+// "Jenkinsfile.tacticslab". Manual only (no trigger): Build with Parameters. Never run in a lane or on the WORKSTATION
+// desktop; long runs are Jenkins only (CLAUDE.md rule 5). The lab is test code (futtoboru-core/src/test/.../lab):
+// TacticsLabJob plays one club against a fixed field with seeded candidate tactics and writes
+// <Club>_<season>_<style>.tactic.json + readme, summary.csv and dominant.txt (a dominant tactic = a balance bug, D31)
+// into OUT. Output is labelled "uncalibrated" until CAL-66 closes. OUT defaults to <workspace>\tactics, archived with
+// the build; copy the files into <game folder>\tactics\ (and the private repo) by hand. Nothing is written to the repo.
+//
+// Start it: Jenkins -> Futtoboru Tactics Lab -> Build with Parameters (BUILD_NODE=TOSHIBA for a long run).
+pipeline {
+
+    agent none
+
+    parameters {
+        string(name: 'BUILD_BRANCH', defaultValue: 'develop', description: 'Branch to check out')
+        choice(name: 'BUILD_NODE', choices: ['TOSHIBA', 'any'], description: 'Node label; "any" takes any Windows agent')
+        string(name: 'SEASON', defaultValue: '1888-89', description: 'Start season id (1888-89) or a start date (1965-08-14: the latest season starting on or before it)')
+        string(name: 'CLUB', defaultValue: '', description: 'Club name; empty = the first club with players')
+        string(name: 'CANDIDATES', defaultValue: '24', description: 'Candidate tactics (shapes in a grid, the rest seeded)')
+        string(name: 'SEEDS', defaultValue: '10', description: 'Seeded rounds per tactic (each plays the field home and away)')
+        string(name: 'FIELD', defaultValue: '8', description: 'Opponents in the fixed field')
+        choice(name: 'ENGINE', choices: ['instant', 'ecs', 'both'], description: 'Match engine')
+        string(name: 'SEED', defaultValue: '86', description: 'Lab seed (database, candidates and matches derive from it)')
+        string(name: 'OUT', defaultValue: 'tactics', description: 'Output folder (relative to the workspace, or absolute)')
+    }
+
+    options {
+        buildDiscarder(logRotator(numToKeepStr: '20', artifactNumToKeepStr: '10'))
+        timeout(time: 540, unit: 'MINUTES')
+        timestamps()
+        disableConcurrentBuilds()
+    }
+
+    stages {
+        stage('Lab') {
+            steps {
+                script {
+                    node(params.BUILD_NODE == 'any' ? '' : params.BUILD_NODE) {
+                        tool name: 'OpenJDK 17', type: 'jdk'
+                        checkout([
+                            $class: 'GitSCM',
+                            branches: [[name: "*/${params.BUILD_BRANCH}"]],
+                            extensions: [[$class: 'CleanBeforeCheckout']],
+                            userRemoteConfigs: [[
+                                credentialsId: 'GITHUB_GEOMANCER86',
+                                url: 'https://github.com/Geomancer86/Futtoboru.git'
+                            ]]
+                        ])
+                        // -Dtest runs the slow-tagged class by name (pom profile single-test); lab.out unset = skipped. Surefire hands the -D properties to the test JVM.
+                        withEnv(["LAB_OUT=${params.OUT}"]) {
+                            bat '''
+                                mvnw.cmd -B -ntp test -pl futtoboru-core -Dtest=TacticsLabJob -Dsurefire.failIfNoSpecifiedTests=false "-Dlab.out=%LAB_OUT%" "-Dlab.season=%SEASON%" "-Dlab.club=%CLUB%" "-Dlab.candidates=%CANDIDATES%" "-Dlab.rounds=%SEEDS%" "-Dlab.field=%FIELD%" "-Dlab.engine=%ENGINE%" "-Dlab.seed=%SEED%" "-DargLine=-Xmx4g"
+                            '''
+                        }
+                        junit testResults: '**/target/surefire-reports/TEST-*.xml', allowEmptyResults: true
+                        archiveArtifacts artifacts: "${params.OUT}/**", allowEmptyArchive: true
+                        script {
+                            if (fileExists("${params.OUT}/dominant.txt")) {
+                                currentBuild.description = readFile("${params.OUT}/dominant.txt").split('\n')[0..1].join('<br>')
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
