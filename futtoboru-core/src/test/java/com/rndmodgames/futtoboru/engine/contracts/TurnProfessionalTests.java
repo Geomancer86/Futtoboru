@@ -266,6 +266,19 @@ class TurnProfessionalTests extends BaseTest {
     }
 
     @Test
+    void aClubTheSeasonBeingPreparedListsAsAmateursIsNotPutOnWagesInApril() {
+        // FIX-ALLIANCE-AM (D31): Oxford University enters on 1 April 1889 with its 1889-90 squad; in April the closing
+        // season's band does not name it, the 1889-90 band's amateurs do: the AI committee pays none of its men
+        Club oxford = new Club();
+        oxford.setDataId("oxford-university");
+        assertTrue(TurnProfessional.amateurNextSeason(oxford, LocalDate.of(1889, 4, 8)));
+        assertFalse(TurnProfessional.amateurNextSeason(oxford, LocalDate.of(1889, 3, 4)), "not named before April");
+        Club grimsby = new Club();
+        grimsby.setDataId("grimsby-town");
+        assertFalse(TurnProfessional.amateurNextSeason(grimsby, LocalDate.of(1889, 4, 8)));
+    }
+
+    @Test
     void aMansPaidTermsAreTheSameDrawForTheSameSeed() {
         TurnProfessional.Result[] runs = new TurnProfessional.Result[2];
         for (int i = 0; i < 2; i++) {
