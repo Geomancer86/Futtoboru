@@ -28,3 +28,10 @@ Where RB3-ARG-COACH or COACH2 holds the same first name + surname (within one ed
 ## Next
 1. Second reads for the 60 other clubs (annex titles via a non-throttled fetch, RSSSF, club pages).
 2. Births for the new persons from non-Wikidata pages printing a full date.
+
+## Fold (RB3-ARG-COACH3, 2026-12-09)
+- `incoming/RB3-ARG-COACH3/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 317 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_coaches_1981_89_RB3-ARG-COACH3.json`: 379 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): spells stay a proposal (proposed/club_coaches_*_RB3-ARG-COACH3.json, verbatim); coach persons fold into people.json (0 id clashes); possibleSameAs links are not merged (identity rule).

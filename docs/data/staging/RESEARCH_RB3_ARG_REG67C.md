@@ -38,3 +38,11 @@ Used existing ids wherever one exists. Unsure: `alem-villa-maria` for "Alem de V
 1. Neuquén / Alto Valle: the Liga Deportiva Confluencia predecessors (Liga Confluencia de Fútbol, Liga Deportiva Río Negro) and the Neuquén provincial play-off 1967-72 from Neuquén / Río Negro newspapers or club pages (Cipolletti, Independiente).
 2. Read the rest of the long club pages (Central Córdoba SdE, Chaco For Ever, Unión and Colón of Santa Fe) with an offset to reach the palmarés for the not-lifted Santiago / Chaco / Santa Fe rows.
 3. Torneo Regional 1973-76 route pages (same site), and Comodoro runner-ups / the Valle del Chubut runner-ups from the El Chubut honours list.
+
+## Fold (RB3-ARG-REG67C, 2026-12-09)
+- `incoming/RB3-ARG-REG67C/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/new_clubs.json`: 11 new, 0 identical, 2 differing, 0 squads unioned
+- Conflicts (top-level record kept, sources unioned, notes appended):
+  - proposed/new_clubs.json: `tiro-y-gimnasia-centenario-ar-unresolved` differs from the top-level record (top-level kept, sources/notes merged)
+  - proposed/new_clubs.json: `sportivo-urquiza-parana-ar-unresolved` differs from the top-level record (top-level kept, sources/notes merged)
+- Fold note (B3 research PM, RB3-FOLD-1210): second-read CSVs fold beside the REG67/REG67B files (not merged into them), as the WS fold of REG67B did; 13 -ar-unresolved clubs into proposed/new_clubs.json.

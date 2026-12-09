@@ -51,3 +51,9 @@ Not run: validate_staging.py (stalls on this machine); both JSON/CSV files load 
 - 1966 prints no crowd or receipts; Reclasificatorio/Promocional (1967-72) print none or receipts only; ground of home matches is not printed.
 - Dates of matches with no note are the header date (could differ by a day or two); a second read (RSSSF, es.wikipedia fecha tables) would lift `unverified`.
 - Next: the Primera B/C/D and Copa matches are not in these PDFs; a second read of crowds from press (El Grafico) is not online.
+
+## Fold (RB3-ARG-MATCHDAY, 2026-12-09)
+- `incoming/RB3-ARG-MATCHDAY/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 176 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): new kind with no staging target: match facts stay a CSV (match_facts_*_RB3-ARG-MATCHDAY.csv); the referee persons fold into people.json (0 id clashes).

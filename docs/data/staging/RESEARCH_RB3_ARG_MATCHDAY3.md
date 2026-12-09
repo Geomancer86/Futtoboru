@@ -44,3 +44,9 @@ Not run: validate_staging.py (as instructed); both files load with python `json.
 - No receipts anywhere; ground of home matches is not printed; 20 matches of 1986-87 have no printed date; 1988-89 Newell's - Rosario Central prints no score.
 - Dates are the header date unless a "Se jugo" note is printed (may differ by a day or two); a second read (RSSSF, es.wikipedia fecha tables) would lift `unverified`.
 - Next: the 1989-90 and 1990-91 yearbooks (same site) follow the same layout; Primera B/C/D matches are not in these PDFs.
+
+## Fold (RB3-ARG-MATCHDAY3, 2026-12-09)
+- `incoming/RB3-ARG-MATCHDAY3/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 157 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): new kind with no staging target: match facts stay a CSV (match_facts_*_RB3-ARG-MATCHDAY3.csv); the referee persons fold into people.json (0 id clashes).

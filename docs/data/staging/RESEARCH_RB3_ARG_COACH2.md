@@ -42,3 +42,10 @@ Same method, file shape and rules as RB3-ARG-COACH (1965-72). Files: `club_coach
 ## Next
 1. Second reads for the other 54 clubs (other annex titles, RSSSF, club history pages).
 2. Births for the new persons from non-Wikidata pages printing a full date.
+
+## Fold (RB3-ARG-COACH2, 2026-12-09)
+- `incoming/RB3-ARG-COACH2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 410 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/club_coaches_1973_80_RB3-ARG-COACH2.json`: 528 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): spells stay a proposal (proposed/club_coaches_*_RB3-ARG-COACH2.json, verbatim); coach persons fold into people.json (0 id clashes); possibleSameAs links are not merged (identity rule).

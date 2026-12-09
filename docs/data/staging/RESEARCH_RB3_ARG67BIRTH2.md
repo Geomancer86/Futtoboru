@@ -30,3 +30,4 @@ Records 961-1793 (7 starts or fewer) unchecked, and every checked record where n
 - `incoming/RB3-ARG67BIRTH2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
 - `proposed/births_RB3-ARG67BIRTH2.json`: 120 new, 0 identical, 0 differing, 0 squads unioned
 - No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): births stay a proposal (proposed/births_RB3-ARG67BIRTH2.json); not applied to people.

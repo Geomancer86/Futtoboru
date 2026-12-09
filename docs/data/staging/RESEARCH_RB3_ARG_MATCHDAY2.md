@@ -46,3 +46,9 @@ Not run: validate_staging.py (as instructed); both files load with python `json.
 - 1973 prints no crowd; 1974-80 miss a few; no receipts anywhere in 1973-80; ground of home matches is not printed; 76 matches of 1976 have no printed date.
 - Dates are the header date unless a "Se jugo" note is printed (could differ by a day or two); a second read (RSSSF, es.wikipedia fecha tables) would lift `unverified`.
 - Next: Primera B/C/D and Copa matches are not in these PDFs; the 1981-84 yearly PDFs, if the site has them, follow the same layout.
+
+## Fold (RB3-ARG-MATCHDAY2, 2026-12-09)
+- `incoming/RB3-ARG-MATCHDAY2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `people.json`: 194 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): new kind with no staging target: match facts stay a CSV (match_facts_*_RB3-ARG-MATCHDAY2.csv); the referee persons fold into people.json (0 id clashes).

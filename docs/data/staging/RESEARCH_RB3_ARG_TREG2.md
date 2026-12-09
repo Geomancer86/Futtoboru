@@ -38,3 +38,9 @@ Existing ids where staged. Americo Tesorieri: used the staged `americo-tesorieri
 
 ## Not reached
 AdI "reader comments" and es Wikipedia were small-model summaries. 1970 has no es Wikipedia Regional page found; 1972 es page not found (only the Nacional 1972 page and the Torneo Regional overview). AFA "Cronicas y Estadisticas" PDFs (historical-lineups.com) not read. Next: runners-up leagues (second plazas) from provincial league pages; the 1967 plaza rules of each league.
+
+## Fold (RB3-ARG-TREG2, 2026-12-09)
+- `incoming/RB3-ARG-TREG2/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/torneo_regional_corrections_RB3-ARG-TREG2.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): corrections.json applied by hand to results_torneo_regional_1967-72_RB3-ARG-TREG.csv: 1968 Sarmiento v San Martin (Tucuman) 0-3 / 0-0 lifted to sourced (two printed reads); 1967 Policial v Tesorieri stays differs with both readings in the note (no value chosen). The file itself stays as proposed/torneo_regional_corrections_RB3-ARG-TREG2.json; the TREG JSON flags were not edited.

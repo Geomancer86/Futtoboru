@@ -23,3 +23,9 @@ Avallay's quote is the infobox line; his lead also prints 14 de diciembre de 194
 
 ## Not done
 Records not reached (about 490), and every reached record where no es page tied the man to the club and 1969 (about 264 of 344, mostly men with no article).
+
+## Fold (RB3-ARG69BIRTH, 2026-12-09)
+- `incoming/RB3-ARG69BIRTH/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/births_RB3-ARG69BIRTH.json`: 60 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): births stay a proposal (proposed/births_RB3-ARG69BIRTH.json); not applied to people.

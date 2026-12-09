@@ -34,3 +34,9 @@ Dead or unusable: several guessed es/en URLs returned 404 and were dropped (not 
 1. La Rioja, San Luis, La Pampa, Río Negro, Catamarca, Paraná second reads (club pages Américo Tesorieri, Rioja Juniors, Costa Brava, Ferro de Intendente Alvear, Villa Congreso, Sol de Mayo; read at the palmarés offset).
 2. Santa Fe: Colón and Unión pages at the palmarés offset, or El Litoral; Fontana and Don Orione pages for Chaco 1969/70.
 3. Full season pages 1967-72 of Rosario, Santa Fe and Córdoba for member lists (RSSSF "arg-rosario", Liga Santafesina).
+
+## Fold (RB3-ARG-REG67D, 2026-12-09)
+- `incoming/RB3-ARG-REG67D/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/chubut_provincial_route_1971_72_RB3-ARG-REG67D.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
+- Fold note (B3 research PM, RB3-FOLD-1210): second-read and member CSVs fold beside the REG67 files; the Chubut route (corrects REG67C's 1972 line) stays proposed/chubut_provincial_route_1971_72_RB3-ARG-REG67D.json.
