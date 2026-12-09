@@ -213,7 +213,7 @@ public final class OfficeHolders {
         return new Candidate(null, n[0], n[1], day.getYear() - 42 - r.nextInt(20));
     }
 
-    private static Country countryOf(LivingHistoryData data, Body body, LocalDate day) {
+    static Country countryOf(LivingHistoryData data, Body body, LocalDate day) {
         String id = AuthorityOverview.countryOf(data, body, day, c -> DatabaseLoader.getInstance().getCountryByDataId(c));
         return id == null ? null : DatabaseLoader.getInstance().getCountryByDataId(id);
     }
@@ -232,7 +232,7 @@ public final class OfficeHolders {
         return new Holder(p.getId(), c.name(), start, end, true);
     }
 
-    private static Person makePerson(SaveGame game, String first, String last, int birthYear, Country country) {
+    static Person makePerson(SaveGame game, String first, String last, int birthYear, Country country) {
         Person p = new Person();
         p.setName(first);
         p.setLastname(last);

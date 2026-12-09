@@ -527,6 +527,9 @@ public final class Presidency {
                 continue;
             }
             boolean chair = holds(game, body.id(), pres.id());
+            if (chair || president(game, data, body, today, rng) != null) { // ASM-15: the advisors hire and are paid
+                Advisors.daily(game, data, body, chair, today, rng);
+            }
             if (!chair && ExecSeat.seated(game, body, exec)) {
                 LocalDate election = nextElection(game, data, body, pres, today, rng);
                 String sentKey = "invite/" + candidacyKey(body.id(), pres.id(), String.valueOf(election));
