@@ -26,7 +26,7 @@ import com.rndmodgames.futtoboru.engine.cup.Qualification;
 import com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues;
 
 /** ER66-06b: the split year's pure rules (who splits, the Nacional's sixteen, the merged table, a drawn tie). */
-class ArgentineSplitYearTests {
+class SplitYearTests {
 
     private static CupSection zone(int number, long firstId, int clubs) {
         List<Long> ids = new ArrayList<>();
@@ -43,13 +43,13 @@ class ArgentineSplitYearTests {
     @Test
     void onlyThePrimeraSplitsAndOnlyFrom1967() {
         League primera = new League();
-        primera.setDataId(ArgentineSplitYear.PRIMERA);
+        primera.setDataId(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA);
         League b = new League();
         b.setDataId("argentine-primera-b");
-        assertFalse(ArgentineSplitYear.splits(primera, 1966));
-        assertTrue(ArgentineSplitYear.splits(primera, 1967));
-        assertTrue(ArgentineSplitYear.splits(primera, 1970));
-        assertFalse(ArgentineSplitYear.splits(b, 1967));
+        assertFalse(SplitYear.splits(primera, 1966));
+        assertTrue(SplitYear.splits(primera, 1967));
+        assertTrue(SplitYear.splits(primera, 1970));
+        assertFalse(SplitYear.splits(b, 1967));
     }
 
     static final String METRO = "argentine-metropolitano";
@@ -58,7 +58,7 @@ class ArgentineSplitYearTests {
     /** ARG67-01b: the shipped Nacional entry rows (season-1965/qualification.json), by year */
     static Map<Integer, Qualification.Rule> shippedNacionalRows() {
         Map<Integer, Qualification.Rule> out = new HashMap<>();
-        try (InputStream in = ArgentineSplitYearTests.class.getResourceAsStream("/gamedata/season-1965/qualification.json")) {
+        try (InputStream in = SplitYearTests.class.getResourceAsStream("/gamedata/season-1965/qualification.json")) {
             for (JsonValue v = new JsonReader().parse(in).child; v != null; v = v.next) {
                 Qualification.Rule r = Qualification.parse(v);
                 if (NACIONAL.equals(r.to())) {
@@ -92,8 +92,8 @@ class ArgentineSplitYearTests {
     void theNacionalTakesSixOfEachZoneThenTheNextBestToSixteen() {
         CompetitionEdition metro = new CompetitionEdition();
         metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 10)));
-        List<Long> clubs = ArgentineSplitYear.nacionalClubs(metro, METRO, rule(SIX_A_ZONE + "," + FILL, 16), 1967, 16,
-                ArgentineSplitYearTests::testClub);
+        List<Long> clubs = SplitYear.nacionalClubs(metro, METRO, rule(SIX_A_ZONE + "," + FILL, 16), 1967, 16,
+                SplitYearTests::testClub);
         assertEquals(16, clubs.size());
         for (long i = 0; i < 6; i++) {
             assertTrue(clubs.contains(100 + i) && clubs.contains(200 + i), "the first six of each zone");
@@ -104,7 +104,7 @@ class ArgentineSplitYearTests {
 
     @Test
     void theMergedTableRanksBothZonesByPoints() {
-        List<LeagueStandingRow> t = ArgentineSplitYear.merged(List.of(zone(1, 100, 11), zone(2, 200, 10)));
+        List<LeagueStandingRow> t = SplitYear.merged(List.of(zone(1, 100, 11), zone(2, 200, 10)));
         assertEquals(21, t.size());
         assertEquals(1, t.get(0).getPosition());
         assertEquals(30, t.get(0).getPoints());
@@ -116,15 +116,15 @@ class ArgentineSplitYearTests {
 
     @Test
     void aDrawnTieGoesToTheClubHigherInTheTable() {
-        List<LeagueStandingRow> t = ArgentineSplitYear.merged(List.of(zone(1, 100, 11), zone(2, 200, 10)));
+        List<LeagueStandingRow> t = SplitYear.merged(List.of(zone(1, 100, 11), zone(2, 200, 10)));
         Match m = new Match();
         m.setHomeClubId(203L);
         m.setAwayClubId(101L);
         m.setHomeGoals(1);
         m.setAwayGoals(1);
-        assertEquals(101L, ArgentineSplitYear.winner(m, t));
+        assertEquals(101L, SplitYear.winner(m, t));
         m.setHomeGoals(2);
-        assertEquals(203L, ArgentineSplitYear.winner(m, t));
+        assertEquals(203L, SplitYear.winner(m, t));
     }
 
     // ------------------------------------------------------------------------------------------------ ER66-06c
@@ -144,7 +144,7 @@ class ArgentineSplitYearTests {
         for (int z = 0; z < 2; z++) {
             days.add(CupGroups.matchdays(new CupSection(z + 1, zones.get(z), 2, 2)));
         }
-        List<long[]> inter = ArgentineSplitYear.interzonal(zones, days);
+        List<long[]> inter = SplitYear.interzonal(zones, days);
         assertEquals(22, inter.size(), "one a round, 22 rounds (RSSSF arg67)");
         Map<Long, Integer> count = new HashMap<>();
         Map<Long, Long> partner = new HashMap<>();
@@ -174,7 +174,7 @@ class ArgentineSplitYearTests {
         for (int z = 0; z < 2; z++) {
             days.add(CupGroups.matchdays(new CupSection(z + 1, zones.get(z), 2, 2)));
         }
-        assertTrue(ArgentineSplitYear.interzonal(zones, days).isEmpty());
+        assertTrue(SplitYear.interzonal(zones, days).isEmpty());
     }
 
     @Test
@@ -188,7 +188,7 @@ class ArgentineSplitYearTests {
         m.setHomeGoals(0);
         m.setAwayGoals(2);
         m.setIsPlayed(true);
-        ArgentineSplitYear.zoneTables(new com.rndmodgames.futtoboru.system.SaveGame(), List.of(a, b), List.of(m));
+        SplitYear.zoneTables(new com.rndmodgames.futtoboru.system.SaveGame(), List.of(a, b), List.of(m));
         assertEquals(3, a.getRows().size());
         assertEquals(3, b.getRows().size());
         LeagueStandingRow top = b.getRows().get(0);
@@ -206,21 +206,21 @@ class ArgentineSplitYearTests {
         CompetitionEdition metro = new CompetitionEdition();
         metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));
         String four = "{\"source\": \"INVITATION\", \"clubs\": [\"i1\", \"i2\", \"i3\", \"i4\"]}";
-        List<Long> clubs = ArgentineSplitYear.nacionalClubs(metro, METRO, rule(SIX_A_ZONE + "," + four + "," + FILL, 16),
-                1967, 16, ArgentineSplitYearTests::testClub);
+        List<Long> clubs = SplitYear.nacionalClubs(metro, METRO, rule(SIX_A_ZONE + "," + four + "," + FILL, 16),
+                1967, 16, SplitYearTests::testClub);
         assertEquals(16, clubs.size());
         assertTrue(clubs.containsAll(List.of(901L, 902L, 903L, 904L)), "the four interior clubs");
         assertEquals(12, clubs.stream().filter(c -> c < 900).count());
         // a printed interior club missing from the world: the Metropolitano's next best takes its place
         String missing = "{\"source\": \"INVITATION\", \"clubs\": [\"i1\", \"i2\", \"i3\", \"gone\"]}";
-        List<Long> three = ArgentineSplitYear.nacionalClubs(metro, METRO,
-                rule(SIX_A_ZONE + "," + missing + "," + FILL, 16), 1967, 16, ArgentineSplitYearTests::testClub);
+        List<Long> three = SplitYear.nacionalClubs(metro, METRO,
+                rule(SIX_A_ZONE + "," + missing + "," + FILL, 16), 1967, 16, SplitYearTests::testClub);
         assertEquals(16, three.size());
         assertEquals(13, three.stream().filter(c -> c < 900).count());
     }
 
     /**
-     * The Nacional's clubs as ArgentineSplitYear computed them before ARG67-01b (the oracle): six of each zone, the
+     * The Nacional's clubs as SplitYear computed them before ARG67-01b (the oracle): six of each zone, the
      * merged table's next best to {@code metroPlaces}, the interior clubs in the world, the next best to {@code size}.
      */
     private static List<Long> oldNacionalClubs(CompetitionEdition metro, int metroPlaces, List<Long> interior, int size) {
@@ -230,7 +230,7 @@ class ArgentineSplitYearTests {
                 out.add(s.getRows().get(i).getClubId());
             }
         }
-        List<LeagueStandingRow> merged = ArgentineSplitYear.merged(metro.getSections());
+        List<LeagueStandingRow> merged = SplitYear.merged(metro.getSections());
         for (LeagueStandingRow r : merged) {
             if (out.size() < metroPlaces && !out.contains(r.getClubId())) {
                 out.add(r.getClubId());
@@ -249,7 +249,7 @@ class ArgentineSplitYearTests {
         return out;
     }
 
-    /** the old ArgentineSplitYear.INTERIOR lists (the Java the data replaces) */
+    /** the old SplitYear.INTERIOR lists (the Java the data replaces) */
     private static final Map<Integer, List<String>> OLD_INTERIOR = Map.of(
             1967, List.of("club-atletico-central-cordoba-santiago-del-estero", "chaco-for-ever",
                     "san-lorenzo-mar-del-plata-1965", "club-atletico-san-martin-mendoza"),
@@ -307,11 +307,11 @@ class ArgentineSplitYearTests {
                     }
                 }
                 List<Long> want = oldNacionalClubs(metro, metroPlaces, interior, metroPlaces + old.size());
-                assertEquals(want, ArgentineSplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get),
+                assertEquals(want, SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get),
                         year + " (missing " + missing + ")");
             }
         }
-        assertEquals(18, ArgentineSplitYear.nacionalClubs(metro, METRO, rows.get(1969), 1969, 16, d -> 1L + d.length())
+        assertEquals(18, SplitYear.nacionalClubs(metro, METRO, rows.get(1969), 1969, 16, d -> 1L + d.length())
                 .size(), "1969: 13 of the Metropolitano and 5 of the interior");
     }
 
@@ -343,14 +343,14 @@ class ArgentineSplitYearTests {
         CompetitionEdition metro = new CompetitionEdition();
         metro.setSections(List.of(zone(1, 100, 11), zone(2, 200, 11)));
         // no rule at all (no data): the merged table's top secondClubs
-        List<Long> top = ArgentineSplitYear.nacionalClubs(metro, METRO, null, 1973, 16, d -> null);
+        List<Long> top = SplitYear.nacionalClubs(metro, METRO, null, 1973, 16, d -> null);
         assertEquals(16, top.size());
-        assertEquals(ArgentineSplitYear.merged(metro.getSections()).get(0).getClubId(), top.get(0));
+        assertEquals(SplitYear.merged(metro.getSections()).get(0).getClubId(), top.get(0));
     }
 
     @Test
     void eachYearOpensOnItsPrintedDay() {
-        ForeignLeagues.Split split = ForeignLeagues.split(ArgentineSplitYear.PRIMERA, 1967);
+        ForeignLeagues.Split split = ForeignLeagues.split(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1967);
         assertEquals(LocalDate.of(1967, 3, 5), split.firstOpening(1967)); // Friday 3 March -> Sunday
         assertEquals(LocalDate.of(1968, 3, 3), split.firstOpening(1968)); // 1 March 1968
         assertEquals(LocalDate.of(1969, 2, 23), split.firstOpening(1969)); // 21 February 1969
@@ -368,7 +368,7 @@ class ArgentineSplitYearTests {
 
     @Test
     void anOctoberNacionalPlaysTwiceAWeekToEndBeforeChristmas() {
-        ForeignLeagues.Split split = ForeignLeagues.split(ArgentineSplitYear.PRIMERA, 1971);
+        ForeignLeagues.Split split = ForeignLeagues.split(com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.ARGENTINA, 1971);
         assertEquals(split.secondOpening(1967).plusWeeks(14), split.secondRoundDay(1967, 14, 15), "1967 weekly");
         LocalDate last = split.secondRoundDay(1971, 14, 15);
         assertTrue(last.isBefore(LocalDate.of(1971, 12, 23)), last.toString());

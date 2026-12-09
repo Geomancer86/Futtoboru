@@ -205,7 +205,7 @@ public class AuthorityManager {
         checkLeagueCompletion();
         
         // ER66-06b: an Argentine career's split year (Metropolitano zones, semi-finals and final; then the Nacional)
-        com.rndmodgames.futtoboru.engine.season.ArgentineSplitYear.daily(currentGame,
+        com.rndmodgames.futtoboru.engine.season.SplitYear.daily(currentGame,
                 game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
 
         // LG-1892f: the test matches between the divisions, after both tables and before the meetings
@@ -2883,8 +2883,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         // This ensures the league can be played immediately
         // ER66-06b: an Argentine split year opens the Metropolitano's zones instead of one double round robin
         List<com.rndmodgames.futtoboru.data.Match> fixtures = 
-            com.rndmodgames.futtoboru.engine.season.ArgentineSplitYear.splits(league, startYear)
-                ? com.rndmodgames.futtoboru.engine.season.ArgentineSplitYear.open(currentGame, league, nextEdition, startYear)
+            com.rndmodgames.futtoboru.engine.season.SplitYear.splits(league, startYear)
+                ? com.rndmodgames.futtoboru.engine.season.SplitYear.open(currentGame, league, nextEdition, startYear)
                 : fixtureGenerator.generateLeagueFixtures(league, nextEdition.getStartDate(), nextEdition.getEndDate());
         Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Generated " + fixtures.size() + " fixtures for new season: " + nextEdition.getName());
         
