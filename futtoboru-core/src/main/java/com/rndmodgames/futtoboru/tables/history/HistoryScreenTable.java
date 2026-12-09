@@ -71,7 +71,7 @@ public class HistoryScreenTable extends VisTable {
         entries = HistoryProvider.forGame(game.getSession().getGame(), game.getSession().database().getGameData());
         tiers = ConfederationGroups.tiers(game.getSession().database().getGameData());
         if (selected == null || !entries.contains(selected)) {
-            selected = defaultSelection(entries, homeCountry());
+            selected = defaultSelection(entries, homeCountry(), seasonStartYear());
         }
         render();
     }
@@ -95,6 +95,27 @@ public class HistoryScreenTable extends VisTable {
             }
         }
         return cup;
+    }
+
+    /** the start year of the career's current season (0 when there is no game date) */
+    private int seasonStartYear() {
+        SaveGame save = game.getSession().getGame();
+        return save == null || save.getGameDate() == null ? 0
+                : com.rndmodgames.futtoboru.engine.era.LawsPage.seasonStartYear(save.getGameDate().toLocalDate());
+    }
+
+    /**
+     * ENGREV-08: the same, but when the career country's newest table is older than the season before the current one
+     * (a 1965 career whose country has no table since 1925-26), the screen opens on the newest table of any country,
+     * the most recent season there is. {@code currentStartYear} 0 skips this.
+     */
+    public static HistoryEntry defaultSelection(List<HistoryEntry> list, String home, int currentStartYear) {
+        HistoryEntry own = defaultSelection(list, home);
+        if (currentStartYear <= 0 || home == null || (own != null && own.startYear >= currentStartYear - 1)) {
+            return own;
+        }
+        HistoryEntry any = firstWithDetail(list);
+        return any != null && (own == null || any.startYear > own.startYear) ? any : own;
     }
 
     private static HistoryEntry firstWithDetail(List<HistoryEntry> list) {
@@ -133,7 +154,7 @@ public class HistoryScreenTable extends VisTable {
         addFilters();
         shown = HistoryProvider.filter(entries, countryFilter, kindFilter, tierFilter);
         if (selected == null || !shown.contains(selected)) {
-            selected = defaultSelection(shown, homeCountry());
+            selected = defaultSelection(shown, homeCountry(), seasonStartYear());
         }
         // FIX-HISTORY: the detail of the selected row sits above the list, so View shows it without hunting for it
         if (selected != null) {

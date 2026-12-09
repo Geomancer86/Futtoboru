@@ -226,7 +226,7 @@ public class CompetitionsScreenTable extends VisTable {
         // LG-1892g: the test matches between the divisions, once a series exists
         com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series tests =
             com.rndmodgames.futtoboru.engine.season.TestMatchReport.latest(currentGame);
-        if (tests != null) {
+        if (tests != null && testSeriesActive(tests, today)) { // ENGREV-11: a series of an old season is history, not a competition
             this.add(TestMatchCard.build(tests)).padLeft(pad).padTop(UiTheme.space("md")).left().row();
         }
 
@@ -273,6 +273,20 @@ public class CompetitionsScreenTable extends VisTable {
 
         // Add spacing at bottom
         this.add().height(UiTheme.space("lg")).row();
+    }
+
+    /** ENGREV-11: whether the series belongs to the season of {@code today} or the one just played */
+    public static boolean testSeriesActive(com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series tests,
+            java.time.LocalDate today) {
+        Integer year = tests.series() == null ? null : tests.series().getYear();
+        return year == null || today == null
+            || year >= com.rndmodgames.futtoboru.engine.era.LawsPage.seasonStartYear(today) - 1;
+    }
+
+    /** ENGREV-11: a country's name, or "International" for a competition of no country (never "Unknown") */
+    static String countryText(Country country) {
+        return country != null ? AuthorityDirectory.countryName(country)
+            : LanguageModLoader.getValue("competitions_international");
     }
 
     /**
@@ -415,8 +429,7 @@ public class CompetitionsScreenTable extends VisTable {
                 lastConfederation = confederationKey;
             }
             if (grouping && !key.equals(lastKey)) {
-                VisLabel heading = new WrapLabel(row.country() == null ? LanguageModLoader.getValue("unknown")
-                    : AuthorityDirectory.countryName(row.country()));
+                VisLabel heading = new WrapLabel(countryText(row.country()));
                 heading.setName(GROUP_PREFIX + key);
                 heading.setColor(UiTheme.color("text.heading"));
                 String tier = byConfederation ? ConfederationGroups.tierOf(tiers, row.country()) : null;
@@ -455,7 +468,8 @@ public class CompetitionsScreenTable extends VisTable {
 
     /** W65-14: a country's tier as a small badge ("T2"), what the tier means on hover */
     public static VisLabel tierBadge(String tier, String countryKey) {
-        VisLabel badge = new WrapLabel(tier, UiTheme.style("label.small"));
+        VisLabel badge = new WrapLabel(LanguageModLoader.format("competitions_tier_badge", tier.replaceFirst("^T", "")),
+            UiTheme.style("label.small")); // ENGREV-11: "Tier 1", not "T1"
         badge.setWrap(false);
         badge.setName(TIER_PREFIX + countryKey);
         badge.setColor(UiTheme.color("accent"));
@@ -503,8 +517,7 @@ public class CompetitionsScreenTable extends VisTable {
         float gap = UiTheme.space("xs");
         rows.add(link).left().padTop(gap);
         rows.add(new WrapLabel(String.valueOf(row.count()), com.badlogic.gdx.utils.Align.right)).right().padTop(gap);
-        rows.add(new WrapLabel(row.country() != null ? AuthorityDirectory.countryName(row.country())
-            : LanguageModLoader.getValue("unknown"))).left().padLeft(UiTheme.space("lg")).padTop(gap);
+        rows.add(new WrapLabel(countryText(row.country()))).left().padLeft(UiTheme.space("lg")).padTop(gap);
         rows.add(new WrapLabel(row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
             .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
     }

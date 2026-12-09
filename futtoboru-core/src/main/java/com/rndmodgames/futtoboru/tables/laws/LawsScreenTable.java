@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.engine.era.LawsPage;
 import com.rndmodgames.futtoboru.engine.era.LawsPage.Change;
 import com.rndmodgames.futtoboru.engine.era.LawsPage.Laws;
 import com.rndmodgames.futtoboru.engine.era.LawsPage.Line;
+import com.rndmodgames.futtoboru.engine.era.SourceLabel;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -115,8 +116,8 @@ public class LawsScreenTable extends VisTable {
             String none = LanguageModLoader.getValue("season_laws_no_source");
             cupLines.add(LanguageModLoader.format("season_laws_cup_first_round", s[1],
                     GameFormat.mediumDate(first.minusDays(first.getDayOfWeek().getValue() - 1L)),
-                    rules.getRoundDaysSource() == null ? none : rules.getRoundDaysSource(),
-                    rules.getRoundDaysConfidence() == null ? none : rules.getRoundDaysConfidence()));
+                    rules.getRoundDaysSource() == null ? none : SourceLabel.of(rules.getRoundDaysSource()),
+                    confidenceText(rules.getRoundDaysConfidence(), none)));
         }
         if (news.isEmpty() && cupLines.isEmpty()) {
             return;
@@ -129,7 +130,7 @@ public class LawsScreenTable extends VisTable {
         for (LawsPage.NewLaw law : news) {
             VisLabel label = wrapped(LanguageModLoader.format("season_laws_new_line", GameFormat.mediumDate(law.from()),
                     LanguageModLoader.getValue(law.key() + ".title"),
-                    law.source() == null ? LanguageModLoader.getValue("season_laws_no_source") : law.source()));
+                    law.source() == null ? LanguageModLoader.getValue("season_laws_no_source") : SourceLabel.of(law.source())));
             label.setName(NEW_NAME + n++);
             block.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
@@ -140,6 +141,15 @@ public class LawsScreenTable extends VisTable {
             block.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         content.add(block).left().padLeft(pad).padBottom(pad).row();
+    }
+
+    /** ENGREV-10: the confidence of a dated number in words ("checked"), not the data's enum word */
+    static String confidenceText(String confidence, String none) {
+        if (confidence == null) {
+            return none;
+        }
+        String key = "season_laws_confidence_" + confidence;
+        return LanguageModLoader.hasValue(key) ? LanguageModLoader.getValue(key) : confidence;
     }
 
     /** the country of the club's league (the club's own, else the league's) */
