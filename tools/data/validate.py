@@ -990,6 +990,9 @@ SPECS = {
                           "technical": ("int", True), "mental": ("int", True), "keeper": ("int", True),
                           "committee": ("int", True), "press": ("int", True), "players": ("int", True),
                           "network": ("strs", True), "weight": ("int", True),
+                          # REV65-05: era gate (rung secretary|manager, dated, optional country, default of its rung)
+                          "rung": ("str", False), "from": ("date", False), "until": ("date", False),
+                          "country": ("refs:country", False), "default": ("bool", False),
                           "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                           "notes": ("str", False)},
     # CHARITY-01: a local charity cup (its clubs, the month its rounds start) and one tuning number for the cups
