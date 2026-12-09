@@ -165,7 +165,9 @@ class ScottishSeasonBotTest extends BaseTest {
     // FIX-PINS41 re-pin (was ba326f60f208328b/37): the whole run moved (FIX-REQUESTS-FLOOD, see ENGLAND_TO_FOUNDING): 35 ties
     // STAFF-HIRE-2 (8 Dec): every short list now holds a man within the committee band, so AI clubs engage staff sooner and AI play moves
     // batch 42 (8 Dec), FIX-PINS42: all of it is POS-b (see ENGLAND_TO_FOUNDING); the later SUCC merges move nothing
-    static final String SCOTTISH_CUP_1891 = "94192076e6b18c8b/36"; // batch 43: D83 succession day steps
+    // SUCC-15 re-pin (was 94192076e6b18c8b/36): an AI club's succession now draws the old man's family and picks its kind by
+    // the data's weights (heirs among them) instead of the first card, so the Scottish clubs' new managers differ: 34 ties
+    static final String SCOTTISH_CUP_1891 = "a581ef3d72102930/34"; // batch 43: D83 succession day steps
 
     @AfterAll
     static void finish() {

@@ -103,6 +103,27 @@ public final class FamilyLife {
         return f.getSiblings();
     }
 
+    /**
+     * SUCC-15 (D83): an AI man's family, drawn lazily the first time it is wanted (his club's succession), by the same
+     * data and code as the owner's save-14 backfill: brothers and sisters, then a marriage at his country's age and
+     * children by its spacing up to {@code today}. Named forks of the game's seed keyed by his id, so the draw is the
+     * same whenever it is asked; a family already drawn is kept. No letters: nobody reads an AI family.
+     *
+     * @return his family
+     */
+    public static Family ensureAi(SaveGame game, Person man, String country, LocalDate today) {
+        if (game == null || man == null || today == null || man.getBirthDate() == null) {
+            return man != null ? man.getFamily() : null;
+        }
+        if (man.getFamily() != null && man.getFamily().isSiblingsDrawn()) {
+            return man.getFamily();
+        }
+        RandomSource root = root(game);
+        drawSiblings(man, country, today, root);
+        backfillMarriage(man, country, today, root.fork("family:backfill:" + key(man)));
+        return man.getFamily();
+    }
+
     // -------------------------------------------------------------------------------------------- the day
 
     /**

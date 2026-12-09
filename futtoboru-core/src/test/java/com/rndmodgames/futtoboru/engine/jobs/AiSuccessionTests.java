@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNotSame;
+import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.nio.file.Files;
@@ -60,13 +61,60 @@ class AiSuccessionTests extends JobGameTestBase {
         RandomSource rng = root.fork("succession-ai-successor:" + old.getId() + ":" + day.getYear() + "-" + day.getMonthValue());
         List<SuccessionChoices.Choice> cards = SuccessionKinds.candidates(game, club, old, day, rng.fork("kinds"));
         assertFalse(cards.isEmpty());
-        String kind = cards.get(0).kind();
+        String kind = SuccessionKinds.aiPick(cards, com.rndmodgames.futtoboru.engine.country.CountryContext.of(club),
+                com.rndmodgames.futtoboru.engine.committee.CommitteeManager.seasonOf(game, day), rng.fork("ai-pick")).kind();
         assertTrue(Inheritance.isKind(kind));
-        assertFalse(Inheritance.HEIR.equals(kind), "heirs wait for SUCC-15");
+
 
         SecretaryMove line = game.getSecretaryMoves().get(game.getSecretaryMoves().size() - 1);
         assertEquals(old.getId(), line.getSucceeded(), "the paper has its 'X follows Y' line");
         assertEquals(0, new SecretaryMoves(game, staff, null, root).movesInWeekOf(day), "a succession is not a move");
+    }
+
+    /** SUCC-15: an AI man's family is drawn by the data, kept, seeded, and the player's own family is not touched */
+    @Test
+    void anAiManagerGetsAFamilyByTheDataAndHisSonCanBeNamedHeir() {
+        LocalDateTime day = game.getGameDate().withDayOfMonth(1);
+        game.setGameDate(day);
+        RandomSource root = Futtoboru.randomOf(application);
+        Club club = null;
+        for (Club c : new java.util.LinkedHashSet<>(game.getAllClubs())) {
+            if (c != game.getCurrentClub()) {
+                club = c;
+                break;
+            }
+        }
+        Person old = new Person();
+        old.setId(987654L);
+        old.setName("Archibald");
+        old.setLastname("Tester");
+        old.setBirthDate(day.minusYears(60));
+        int ownerSiblings = game.getOwner().family().getSiblings().size();
+        String country = com.rndmodgames.futtoboru.engine.country.CountryContext.of(club);
+
+        com.rndmodgames.futtoboru.data.Family f = com.rndmodgames.futtoboru.engine.career.FamilyLife.ensureAi(game, old,
+                country, day.toLocalDate());
+        assertNotNull(f);
+        assertTrue(f.isSiblingsDrawn());
+        int kids = f.getChildren().size();
+        assertSame(f, com.rndmodgames.futtoboru.engine.career.FamilyLife.ensureAi(game, old, country, day.toLocalDate()));
+        assertEquals(kids, f.getChildren().size(), "drawn once");
+        assertEquals(ownerSiblings, game.getOwner().family().getSiblings().size(), "the player's family is unchanged");
+
+        f.getChildren().add(new com.rndmodgames.futtoboru.data.Kin(com.rndmodgames.futtoboru.data.Kin.CHILD, "Hugh",
+                "Tester", day.toLocalDate().minusYears(30), com.rndmodgames.futtoboru.system.generators.NameSex.MALE));
+        f.getSiblings().clear(); // no nephews: his son is the only heir kin
+        List<SuccessionChoices.Choice> cards = SuccessionKinds.candidates(game, club, old, day, root.fork("c"));
+        SuccessionChoices.Choice heir = cards.stream().filter(c -> Inheritance.HEIR.equals(c.kind())).findFirst().orElse(null);
+        assertNotNull(heir, "his son is an heir card");
+        boolean named = false;
+        for (int i = 0; i < 300 && !named; i++) {
+            SuccessionChoices.Choice pick = SuccessionKinds.aiPick(cards, country,
+                    com.rndmodgames.futtoboru.engine.committee.CommitteeManager.seasonOf(game, day), root.fork("p" + i));
+            named = Inheritance.HEIR.equals(pick.kind());
+        }
+        assertTrue(named, "the data's heir weight lets a son be named");
+        assertTrue(cards.stream().anyMatch(c -> "family_son".equals(SuccessionKinds.heirRelationKey(c))), "his son is on the list");
     }
 
     /** the player's choose() and the AI's nameAiSuccessor() both reach Inheritance.apply through one door */
