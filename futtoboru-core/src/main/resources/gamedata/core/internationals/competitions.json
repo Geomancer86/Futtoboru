@@ -152,7 +152,7 @@
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. The qualifying results do not yet decide the finals field (the field is drawn from the slots, NAT-12).",
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end.",
     "format": [
       {
         "from": "1970-01-01",
@@ -176,6 +176,7 @@
         "qualifyingYearsBefore": 1,
         "qualifyingGroupSize": 4,
         "qualifyingGapDays": 14,
+        "drawDay": "12-01",
         "sources": [
           "docs/design/NATIONAL_SIDES.md"
         ]

@@ -28,14 +28,31 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
  * the data, like a sourced draw), so every career sees the same calendar. No tournament, country or year is named
  * here (D80).
  * <p>
- * Placeholder (D30): the qualifying results do not yet decide the finals field; the field is drawn from the slots
- * (seeded, weighted by the sides' strength) and the qualifying is played beside it (NAT-12).
+ * NAT-11b: in a career the finals field is the hosts, the holders and direct entrants, plus each slot's qualifiers from
+ * the qualifying groups, drawn on a dated draw day ({@code drawDay} of the format, placeholder) after the qualifiers
+ * end, from the career's world seed; the field the data alone shows (no career) is the seeded strength pick.
  */
 public final class TournamentGen {
 
     /** One generated competition: its meta and its fixtures. */
-    record Generated(String id, NationalData.Competition meta, List<Tournament.Fixture> fixtures) {
+    record Generated(String id, NationalData.Competition meta, List<Tournament.Fixture> fixtures, Plan plan) {
     }
+
+    /** One slot of an edition: the qualifying groups that fill it, how many sides they send, the provisional pick. */
+    record Slot(String body, int need, List<String> groups, List<String> provisional) {
+    }
+
+    /**
+     * NAT-11b: what decides a finals field: the sides in outright (hosts, holders, direct entrants, slots with no
+     * qualifying), the slots filled by the qualifying groups, and the dated draw day.
+     */
+    record Plan(String qualifying, String host, List<String> fixed, List<Slot> slots, LocalDate drawDay, int groupCount,
+            NationalData.Competition competition, NationalData.Block format, LocalDate open,
+            NationalData.Edition record, List<NationalData.Side> sides) {
+    }
+
+    /** The draw of a data-only view (no career): the world seed 0. */
+    static final long NO_CAREER = 0L;
 
     private static GameData cachedFor;
     private static Map<String, Generated> cached = Map.of();
@@ -161,6 +178,8 @@ public final class TournamentGen {
             }
         }
         Set<String> field = new LinkedHashSet<>();
+        Set<String> fixed = new LinkedHashSet<>();
+        List<Slot> planSlots = new ArrayList<>();
         List<Tournament.Fixture> qualifying = new ArrayList<>();
         int qualifyingSides = 0;
         int qualifyingGroups = 0;
@@ -190,8 +209,10 @@ public final class TournamentGen {
             List<String> contenders = new ArrayList<>(pool);
             contenders.removeAll(direct);
             field.addAll(direct);
+            fixed.addAll(direct);
             if (contenders.size() <= need) {
                 field.addAll(contenders);
+                fixed.addAll(contenders);
                 continue;
             }
             List<String> through = weighted(contenders, need, strength, rnd.fork("slot:" + body));
@@ -202,42 +223,160 @@ public final class TournamentGen {
                     year - Math.max(0, format.fields().getInt("qualifyingYearsBefore", 1)), "03-01");
             int gap = Math.max(1, format.fields().getInt("qualifyingGapDays", 14));
             qualifyingSides += contenders.size();
+            List<String> names = new ArrayList<>();
             qualifyingGroups += groups(id + "-qualifying", body, contenders, groups, qOpen, gap, true, strength, sides,
-                    rnd.fork("qgroups:" + body), qualifying);
+                    rnd.fork("qgroups:" + body), qualifying, names);
+            planSlots.add(new Slot(body, need, names, through));
         }
         if (hostQualifies) {
             field.add(host);
+            fixed.add(host);
+        }
+        LocalDate drawDay = null;
+        if (!qualifying.isEmpty()) {
+            LocalDate lastQualifier = qualifying.get(qualifying.size() - 1).date();
+            int qYear = year - Math.max(0, format.fields().getInt("qualifyingYearsBefore", 1));
+            drawDay = format.fields().has("drawDay") ? monthDay(format.fields().getString("drawDay"), qYear, "12-01")
+                    : lastQualifier.plusDays(1);
+            if (!drawDay.isAfter(lastQualifier)) {
+                drawDay = lastQualifier.plusDays(1);
+            }
         }
         int groupCount = Math.max(1, format.fields().getInt("groups", 1));
+        Plan plan = new Plan(qualifying.isEmpty() ? null : id + "-qualifying", host, new ArrayList<>(fixed), planSlots,
+                drawDay, groupCount, c, format, open, record, sides);
+        Generated finals = finals(id, plan, new ArrayList<>(field), NO_CAREER, strength);
+        if (finals == null) {
+            return;
+        }
+        out.put(id, finals);
+        if (!qualifying.isEmpty()) {
+            String qid = id + "-qualifying";
+            Integer pts = format.fields().has("pointsForWin") ? format.fields().getInt("pointsForWin") : null;
+            out.put(qid, new Generated(qid, new NationalData.Competition(qid,
+                    finals.meta().name() + " qualifying", "qualifying", year - 1, year - 1, qualifyingSides,
+                    qualifyingGroups, pts == null ? c.pointsForWin() : pts, c.tieBreaks(), List.of(), c.rules(),
+                    c.body(), c.format(), c.entry()), qualifying, null));
+        }
+    }
+
+    /** The finals of an edition for a field (the weakest non-host sides dropped to fill the groups); null if too few. */
+    private static Generated finals(String id, Plan plan, List<String> field, long worldSeed,
+            Map<String, Double> strength) {
+        NationalData.Competition c = plan.competition();
+        int year = plan.open().getYear();
+        int groupCount = plan.groupCount();
         int size = field.size() / groupCount;
         if (size < 2) {
-            return;
+            return null;
         }
         List<String> finalists = new ArrayList<>(field);
         while (finalists.size() > size * groupCount) { // drop the weakest non-host entrant
             String weakest = null;
             for (String x : finalists) {
-                if (!x.equals(host) && (weakest == null || strength.get(x) < strength.get(weakest))) {
+                if (!x.equals(plan.host()) && (weakest == null || strength.get(x) < strength.get(weakest))) {
                     weakest = x;
                 }
             }
             finalists.remove(weakest);
         }
-        List<Tournament.Fixture> finals = new ArrayList<>();
-        finals(id, c, format, finalists, groupCount, host, open, record, strength, sides, rnd.fork("finals"), finals);
-
-        Integer pts = format.fields().has("pointsForWin") ? format.fields().getInt("pointsForWin") : null;
-        out.put(id, new Generated(id, new NationalData.Competition(id, year == c.from() ? c.name()
+        List<Tournament.Fixture> out = new ArrayList<>();
+        finals(id, c, plan.format(), finalists, groupCount, plan.host(), plan.open(), plan.record(), strength,
+                plan.sides(), drawStream(id, worldSeed).fork("finals"), out);
+        Integer pts = plan.format().fields().has("pointsForWin") ? plan.format().fields().getInt("pointsForWin") : null;
+        return new Generated(id, new NationalData.Competition(id, year == c.from() ? c.name()
                 : c.name().replace(String.valueOf(c.from()), String.valueOf(year)), c.kind(), year, year,
                 finalists.size(), groupCount, pts == null ? c.pointsForWin() : pts, c.tieBreaks(), List.of(),
-                c.rules(), c.body(), c.format(), c.entry()), finals));
-        if (!qualifying.isEmpty()) {
-            String qid = id + "-qualifying";
-            out.put(qid, new Generated(qid, new NationalData.Competition(qid,
-                    out.get(id).meta().name() + " qualifying", "qualifying", year - 1, year - 1, qualifyingSides,
-                    qualifyingGroups, pts == null ? c.pointsForWin() : pts, c.tieBreaks(), List.of(), c.rules(),
-                    c.body(), c.format(), c.entry()), qualifying));
+                c.rules(), c.body(), c.format(), c.entry()), out, plan);
+    }
+
+    /** The edition's draw stream: a pure function of its id and the career's world seed (0: no career). */
+    private static RandomSource drawStream(String id, long worldSeed) {
+        return RandomSource.seeded(0x4e41544cL ^ (worldSeed * 0x9E3779B97F4A7C15L)).fork("draw:" + id);
+    }
+
+    private static Plan plan(GameData data, String id) {
+        Generated g = id == null ? null : table(data).get(id);
+        return g == null ? null : g.plan();
+    }
+
+    /** True when a generated finals field is decided by its qualifying (so it is drawn on {@link #drawDay}). */
+    public static boolean decidedByQualifying(GameData data, String id) {
+        Plan p = plan(data, id);
+        return p != null && p.qualifying() != null && p.drawDay() != null;
+    }
+
+    /** The qualifying competition id of a generated finals (null when it has none). */
+    public static String qualifyingOf(GameData data, String id) {
+        Plan p = plan(data, id);
+        return p == null ? null : p.qualifying();
+    }
+
+    /** The day the finals draw is made, after the qualifiers end (null when the edition has no qualifying). */
+    public static LocalDate drawDay(GameData data, String id) {
+        Plan p = plan(data, id);
+        return p == null ? null : p.drawDay();
+    }
+
+    /**
+     * The finals entrants: the sides in outright (hosts, holders, direct entrants) plus each slot's qualifiers, the best
+     * of its qualifying groups' places (winners first, then second places...; points, goal average, then a seeded
+     * draw of lots). {@code qualifying} null (no result of it in the career): the provisional strength pick.
+     */
+    public static List<String> field(GameData data, String id, Tournament.Result qualifying, long worldSeed) {
+        Plan p = plan(data, id);
+        if (p == null) {
+            return List.of();
         }
+        Set<String> field = new LinkedHashSet<>(p.fixed());
+        RandomSource lots = drawStream(id, worldSeed).fork("lots");
+        for (Slot s : p.slots()) {
+            if (qualifying == null) {
+                field.addAll(s.provisional());
+                continue;
+            }
+            List<String> through = new ArrayList<>();
+            for (int place = 0; through.size() < s.need(); place++) {
+                List<Tournament.Row> tier = new ArrayList<>();
+                for (String g : s.groups()) {
+                    List<Tournament.Row> rows = qualifying.tables().get(g);
+                    if (rows != null && rows.size() > place) {
+                        tier.add(rows.get(place));
+                    }
+                }
+                if (tier.isEmpty()) {
+                    break;
+                }
+                Map<String, Double> tie = new LinkedHashMap<>();
+                for (Tournament.Row r : tier) {
+                    tie.put(r.country(), lots.fork(r.country()).nextDouble());
+                }
+                tier.sort(Comparator.comparingInt(Tournament.Row::points).reversed()
+                        .thenComparing(Comparator.comparingDouble(Tournament.Row::goalAverage).reversed())
+                        .thenComparingDouble(r -> tie.get(r.country())));
+                for (Tournament.Row r : tier) {
+                    if (through.size() < s.need()) {
+                        through.add(r.country());
+                    }
+                }
+            }
+            field.addAll(through);
+        }
+        return new ArrayList<>(field);
+    }
+
+    /** The fixtures of a generated finals for a drawn field and the career's world seed (empty if not generated). */
+    public static List<Tournament.Fixture> fixtures(GameData data, String id, List<String> field, long worldSeed) {
+        Plan p = plan(data, id);
+        if (p == null) {
+            return List.of();
+        }
+        Map<String, Double> strength = new LinkedHashMap<>();
+        for (NationalData.Side s : p.sides()) {
+            strength.put(s.country(), s.strength());
+        }
+        Generated g = finals(id, p, field, worldSeed, strength);
+        return g == null ? List.of() : g.fixtures();
     }
 
     /** Efraimidis-Spirakis: {@code n} of {@code pool} by a seeded draw weighted by strength (best key first). */
@@ -299,7 +438,7 @@ public final class TournamentGen {
     /** Deals {@code contenders} into {@code count} groups and adds a double round-robin; returns the groups made. */
     private static int groups(String competition, String label, List<String> contenders, int count, LocalDate open,
             int gap, boolean both, Map<String, Double> strength, List<NationalData.Side> sides, RandomSource rnd,
-            List<Tournament.Fixture> out) {
+            List<Tournament.Fixture> out, List<String> names) {
         List<String> order = new ArrayList<>(contenders);
         order.sort(Comparator.comparingDouble((String c) -> strength.get(c)).reversed().thenComparing(c -> c));
         List<List<String>> groups = new ArrayList<>();
@@ -320,6 +459,7 @@ public final class TournamentGen {
             }
             made++;
             String name = label + "-" + (g + 1);
+            names.add(name);
             List<List<String[]>> legs = rounds(teams);
             int days = legs.size();
             for (int leg = 0; leg < (both ? 2 : 1); leg++) {

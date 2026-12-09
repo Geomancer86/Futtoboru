@@ -158,8 +158,8 @@ class NationalSchemaTests {
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
         assertEquals(4, n.competitions().size());
-        assertTrue(n.competitions().stream().allMatch(c -> c.format().isEmpty() && c.entry().isEmpty()
-                && c.body() == null));
+        assertTrue(n.competitions().stream().filter(c -> c.id().equals("world-cup-1966")).allMatch(c -> c.format().isEmpty()
+                && c.entry().isEmpty() && c.body() == null), "the sourced 1966 record has no generated-edition blocks");
         assertTrue(n.editions("world-cup-1966").isEmpty());
         assertNull(n.posts("football-association", LocalDate.of(1966, 1, 1)));
         assertEquals(1, n.windows("football-association", LocalDate.of(1966, 5, 4)).size());

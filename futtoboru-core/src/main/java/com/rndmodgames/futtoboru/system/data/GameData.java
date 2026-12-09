@@ -872,7 +872,7 @@ public class GameData {
                 // NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; open, qualifyingOpen = MM-DD)
                 "editionsFrom", "int", "editionsUntil", "int", "cycleYears", "int", "open", "str",
                 "matchdayGapDays", "int", "qualifyingOpen", "str", "qualifyingYearsBefore", "int",
-                "qualifyingGroupSize", "int", "qualifyingGapDays", "int");
+                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str");
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country");
