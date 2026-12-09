@@ -4,7 +4,9 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.function.Function;
 
+import com.rndmodgames.futtoboru.engine.era.PostwarRules;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 
 /**
@@ -41,6 +43,22 @@ public final class PyramidRollover {
     }
 
     public static <T> Map<Integer, List<T>> next(List<PyramidSeason.Link> links, int year, Map<Integer, List<T>> tables) {
+        return next(links, year, tables, null);
+    }
+
+    /**
+     * ARGD-12: what the era says about going down when a link's {@code down} holds an {@code averages} mechanism (the
+     * Argentine promedios): {@code relegation} NONE suspends it (1964-66: the system stayed in force, nobody went
+     * down), AVERAGES applies it, PLACES takes the mechanism's count off the bottom places (null: nobody); {@code seasons}
+     * is the era's {@code league.averageSeasons} (null: the mechanism's); {@code history} is a club's seasons at the
+     * level, the season just played first (null: no averaging, the bottom places go).
+     */
+    public record Rules<T>(PostwarRules.Relegation relegation, Integer seasons,
+            Function<T, List<PyramidSeason.SeasonRecord>> history) {
+    }
+
+    public static <T> Map<Integer, List<T>> next(List<PyramidSeason.Link> links, int year, Map<Integer, List<T>> tables,
+            Rules<T> rules) {
         Map<Integer, List<T>> out = new LinkedHashMap<>();
         Map<Integer, List<T>> arrivals = new LinkedHashMap<>();
         Map<Integer, List<T>> leaving = new LinkedHashMap<>();
@@ -50,7 +68,8 @@ public final class PyramidRollover {
         }
         for (PyramidSeason.Link l : links) {
             if (l.upper() == null || l.lower() == null || !l.holdsIn(year) || l.closed()
-                    || (l.up("auto") == null && l.down("auto") == null) || !tables.containsKey(l.upper())
+                    || (l.up("auto") == null && l.down("auto") == null && l.down("averages") == null)
+                    || !tables.containsKey(l.upper())
                     || !tables.containsKey(l.lower())) {
                 continue;
             }
@@ -64,12 +83,17 @@ public final class PyramidRollover {
                 leaving.get(l.lower()).add(lower.get(i));
                 arrivals.get(l.upper()).add(lower.get(i));
             }
+            List<T> goingDown = new ArrayList<>();
             if (l.down("auto") != null) {
                 for (int i = 0; i < downs; i++) {
-                    T row = upper.get(upper.size() - 1 - i);
-                    leaving.get(l.upper()).add(row);
-                    arrivals.get(l.lower()).add(row);
+                    goingDown.add(upper.get(upper.size() - 1 - i));
                 }
+            } else if (l.down("averages") != null) {
+                goingDown = averagesDown(l.down("averages"), upper, rules);
+            }
+            for (T row : goingDown) {
+                leaving.get(l.upper()).add(row);
+                arrivals.get(l.lower()).add(row);
             }
         }
         for (Map.Entry<Integer, List<T>> e : tables.entrySet()) {
@@ -81,6 +105,23 @@ public final class PyramidRollover {
             }
             members.addAll(arrivals.get(e.getKey()));
             out.put(e.getKey(), members);
+        }
+        return out;
+    }
+
+    /** ARGD-12: the clubs an {@code averages} mechanism sends down under the era's word (none while NONE). */
+    private static <T> List<T> averagesDown(PyramidSeason.Mechanism m, List<T> upper, Rules<T> rules) {
+        PostwarRules.Relegation word = rules != null ? rules.relegation() : null;
+        if (word == null || word == PostwarRules.Relegation.NONE) {
+            return new ArrayList<>(); // no era word, or the era suspends going down: nobody moves
+        }
+        if (word == PostwarRules.Relegation.AVERAGES && rules.history() != null) {
+            return PyramidSeason.averagesRelegated(m, upper, rules.history(), rules.seasons());
+        }
+        int n = Math.min(PyramidSeason.count(m, 1), upper.size() / 2);
+        List<T> out = new ArrayList<>();
+        for (int i = 0; i < n; i++) {
+            out.add(upper.get(upper.size() - 1 - i));
         }
         return out;
     }
