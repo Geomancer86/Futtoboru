@@ -17,6 +17,7 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -30,7 +31,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class TacticBoardPanel extends VisTable {
 
     /** Actor names for the headless tests. */
-    public static final String NAME = "tactic-panel", SQUAD = "tactic-squad-", SQUAD_LIST = "tactic-squad-list",
+    public static final String NAME = "tactic-panel", SQUAD = "tactic-squad-", STARS = "tactic-squad-stars-", SQUAD_LIST = "tactic-squad-list",
             STATUS = "tactic-board-status", UNDO = "tactic-undo", INSPECTOR_AREA = "tactic-inspector-area",
             STRIP_AREA = "tactic-strip-area";
 
@@ -138,7 +139,14 @@ public class TacticBoardPanel extends VisTable {
             l.setEllipsis(true);
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
-            row.add(l).growX().minWidth(WrapLabel.narrowest()).row();
+            row.add(l).growX().minWidth(WrapLabel.narrowest());
+            TacticBoard.Man known = boardMan(m.id()); // TB-23: his stars where he stands, or where he does best
+            if (known != null) {
+                Actor stars = PerceptionCard.stars(known.rating(known.bestSlot()));
+                stars.setName(STARS + m.id());
+                row.add(stars).right().padLeft(UiTheme.space("xs"));
+            }
+            row.row();
             rows.add(row);
             squad.add(row).growX().row();
         }
@@ -191,6 +199,7 @@ public class TacticBoardPanel extends VisTable {
             dnd.addSource(new DragAndDrop.Source(rows.get(i)) {
                 @Override
                 public DragAndDrop.Payload dragStart(InputEvent event, float x, float y, int pointer) {
+                    board.focus(boardMan(m.id()));
                     return payload(new Pick(m.id(), -1), m.label());
                 }
             });
@@ -201,12 +210,14 @@ public class TacticBoardPanel extends VisTable {
                 dnd.addSource(new DragAndDrop.Source(disc) {
                     @Override
                     public DragAndDrop.Payload dragStart(InputEvent event, float x, float y, int pointer) {
+                        board.focus(boardMan(s.manId()));
                         return payload(new Pick(s.manId(), s.index()), s.man());
                     }
 
                     @Override
                     public void dragStop(InputEvent event, float x, float y, int pointer, DragAndDrop.Payload payload,
                             DragAndDrop.Target target) {
+                        board.focus(null);
                         Pick pick = (Pick) payload.getObject();
                         if (target == null && !over(board, event.getStageX(), event.getStageY())) {
                             later(() -> TacticBoardPanel.this.drop(pick, -1)); // let go off the pitch: back to the squad
@@ -250,6 +261,19 @@ public class TacticBoardPanel extends VisTable {
             public void reset(DragAndDrop.Source source, DragAndDrop.Payload payload) {
             }
         });
+    }
+
+    /** the board's knowledge of a man of the squad (his band and stars in every place), or null */
+    private TacticBoard.Man boardMan(Long id) {
+        if (id == null) {
+            return null;
+        }
+        for (TacticBoard.Man m : content.model().squad()) {
+            if (id.equals(m.id())) {
+                return m;
+            }
+        }
+        return null;
     }
 
     private static boolean over(Actor a, float stageX, float stageY) {
@@ -427,6 +451,10 @@ public class TacticBoardPanel extends VisTable {
 
     private void showMarks() {
         board.mark(zone == Zone.PITCH ? cursor : -1, held != null ? held.slot() : -1);
+        // TB-23: the board glows for the man picked up, else for the man the squad cursor stands on
+        board.focus(held != null ? boardMan(held.man())
+                : zone == Zone.SQUAD && cursor < content.squad().size() ? boardMan(content.squad().get(cursor).id())
+                        : null);
         for (int i = 0; i < rows.size(); i++) {
             boolean at = zone == Zone.SQUAD && i == cursor;
             boolean isHeld = held != null && held.slot() < 0 && held.man() == content.squad().get(i).id();
