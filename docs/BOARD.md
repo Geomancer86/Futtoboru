@@ -73,8 +73,9 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG00R | Primera 2000-01 to 2002-03 (Apertura/Clausura): tables, results, promedios, relegation and promotion playoffs (RSSSF raw HTML, same shapes as RB3-ARG97R) | merged (research 9b3a577f9) | 1,152 results (1,036 with scorers), 180 table rows, 3 promedios, qualification lists; printed faults flagged; 1 new -ar-unresolved (Huracan Tres Arroyos) |
 | RB3-ARG97B | lower levels 1997-98 to 1999-2000: Nacional B, B Metropolitana, Primera C and D (RSSSF arg2/arg3 + es Wikipedia; same shapes as RB3-ARG91B) | merged (research 2bc0899fe) | B Nacional + B Metro 1997-2000, C + D 1998-99 and 1999-2000 (results, tables, playoffs, promedios); C/D 1997-98 + movements -> RB3-ARG97B2 |
 | RB3-ARG03R | Primera 2003-04 to 2005-06 (Apertura/Clausura): tables, results, promedios, relegation and promotion playoffs (RSSSF raw HTML, same shapes as RB3-ARG00R) | merged (research c9a41293f) | 1,152 results (1,012 with scorers), 160 table rows (all half rows re-sum), 4 promedios, 4 qualification tables; Almagro-Boca 2005 double defeat in the note |
-| RB3-ARG97B2 | finish RB3-ARG97B: Primera C and D 1997-98 (es Wikipedia) + argall movements 1997-98..1999-2000 | running | `b3/R-RB3-ARG97B2` |
+| RB3-ARG97B2 | finish RB3-ARG97B: Primera C and D 1997-98 (es Wikipedia) + argall movements 1997-98..1999-2000 | merged (research 1ecc958ce) | C + D 1997-98: 99 table rows, 33 promedios, 30 playoff rows (all checks pass); 81 movements; 8 new -ar-unresolved (movements only) |
 | RB3-ARG06R | Primera 2006-07 to 2008-09 (Apertura/Clausura): tables, results, promedios, relegation and promotion playoffs (RSSSF raw HTML, same shapes as RB3-ARG03R) | running | `b3/R-RB3-ARG06R` |
+| RB3-ARG00B | lower levels 2000-01 to 2002-03: Nacional B, B Metropolitana, Primera C and D + argall movements (RSSSF arg2/arg3 + es Wikipedia; same shapes as RB3-ARG97B/97B2) | running | `b3/R-RB3-ARG00B` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
