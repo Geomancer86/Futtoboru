@@ -82,10 +82,11 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
       "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
       "https://www.rsssf.org/tablesa/arg67.html",
-      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n"
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "confidence": "high",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza). Places 1-6 of each Metropolitano group of 11 (12; places 1-2 also play the semi-finals) + the 4 Torneo Regional winners = 16 (RSSSF arg67 and en Wikipedia agree: sourced, verified; the schema's top confidence word is `high`). Later cards, not built: the Promocional (Metropolitano places 7-8 + the four Regional runners-up) and the Reclasificatorio (places 9-11 + the Primera B top 4)."
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1967's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. 12 directly affiliated clubs via the Metropolitano 1967 + 4 'que clasificaron por medio del Torneo Regional 1967' (RP-ARG65REG, two reads agree): Central Cordoba (Santiago del Estero), Chaco For Ever, San Lorenzo (Mar del Plata), San Martin (Mendoza). Places 1-6 of each Metropolitano group of 11 (12; places 1-2 also play the semi-finals) + the 4 Torneo Regional winners = 16 (RSSSF arg67 and en Wikipedia agree: sourced, verified; the schema's top confidence word is `high`). Later cards, not built: the Promocional (Metropolitano places 7-8 + the four Regional runners-up) and the Reclasificatorio (places 9-11 + the Primera B top 4). RP-ARG65REG2 second read of the Regional qualifiers (Torneo_Regional_(Argentina)) agrees with the first pass."
   },
   {
     "to": "argentine-nacional",
@@ -135,10 +136,11 @@
     "fallback": "NONE",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
-      "https://www.rsssf.org/tablesa/arg68.html"
+      "https://www.rsssf.org/tablesa/arg68.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1968's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 12 of the Metropolitano + 4 from the Torneo Regional 1968 (es Wikipedia; RP-ARG65REG one read, matches)."
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1968's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 12 of the Metropolitano + 4 from the Torneo Regional 1968 (es Wikipedia; RP-ARG65REG one read, matches). RP-ARG65REG2 second read of the Regional qualifiers (Torneo_Regional_(Argentina)) agrees with the first pass."
   },
   {
     "to": "argentine-nacional",
@@ -198,16 +200,17 @@
     "fallback": "NONE",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
-      "https://www.rsssf.org/tablesa/arg69.html"
+      "https://www.rsssf.org/tablesa/arg69.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1969's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. '13 clasificados en el Metropolitano y 5 a traves del Torneo Regional 1969' (es Wikipedia; RP-ARG65REG one read, matches)."
+    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1969's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. '13 clasificados en el Metropolitano y 5 a traves del Torneo Regional 1969' (es Wikipedia; RP-ARG65REG one read, matches). RP-ARG65REG2 second read of the Regional qualifiers (Torneo_Regional_(Argentina)) agrees with the first pass."
   },
   {
     "to": "argentine-nacional",
     "from": "1970",
     "until": "1970",
-    "count": 16,
+    "count": 18,
     "closed": true,
     "edges": [
       {
@@ -231,9 +234,11 @@
           "gimnasia-y-esgrima-de-mendoza",
           "kimberley-mar-del-plata",
           "club-atletico-san-martin-tucuman",
-          "talleres-cordoba"
+          "talleres-cordoba",
+          "gimnasia-y-esgrima-de-jujuy",
+          "club-atletico-san-martin-san-juan"
         ],
-        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the year's verified interior entrants, plazas fijas first then Regional; route per club in the row notes"
       },
       {
         "source": "LEAGUE_PLACE",
@@ -251,16 +256,18 @@
     "fallback": "NONE",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
+      "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
       "https://www.rsssf.org/tablesa/arg70.html"
     ],
-    "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1970's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): Torneo Regional 1970 qualifiers Gimnasia y Esgrima (Jujuy), San Martin (San Juan); plazas fijas Gimnasia y Esgrima (Mendoza), Kimberley (Mar del Plata), San Martin (Tucuman), Talleres (Cordoba). The 1970 format (zones of 10-14, knock-out) is not modelled."
+    "confidence": "high",
+    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1970 Nacional: 'Los 4 equipos del interior clasificados' (plazas fijas, 'directamente a traves de sus ligas respectivas, sin participar del Regional') + 2 from the Torneo Regional; Anexo Clasificacion 1970: '4 plazas fijas y 2 del Torneo Regional'. RSSSF arg70 lists the same six (third read). Plazas fijas began in 1970 (Anexo plazas fijas). Plaza-fija club is the league's representative, not always its champion. Routes (mechanical, one per club): gimnasia-y-esgrima-de-mendoza: route: plaza fija; kimberley-mar-del-plata: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; talleres-cordoba: route: plaza fija; gimnasia-y-esgrima-de-jujuy: route: Regional qualifier; club-atletico-san-martin-san-juan: route: Regional qualifier. Metropolitano places remain single-source (RSSSF arg70, derived from table labels): placeholder until a second source. The 1970 format (zones, knock-out) is not modelled."
   },
   {
     "to": "argentine-nacional",
     "from": "1971",
     "until": "1971",
-    "count": 16,
+    "count": 23,
     "closed": true,
     "edges": [
       {
@@ -284,9 +291,16 @@
           "club-atletico-belgrano",
           "gimnasia-y-esgrima-de-mendoza",
           "kimberley-mar-del-plata",
-          "club-atletico-san-martin-tucuman"
+          "club-atletico-san-martin-tucuman",
+          "guarani-antonio-franco-posadas",
+          "don-orione-barranqueras",
+          "club-atletico-san-martin-mendoza",
+          "club-atletico-central-cordoba-santiago-del-estero",
+          "juventud-antoniana-salta",
+          "huracan-comodoro-rivadavia",
+          "club-huracan-ingeniero-white"
         ],
-        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the year's verified interior entrants, plazas fijas first then Regional; route per club in the row notes"
       },
       {
         "source": "LEAGUE_PLACE",
@@ -304,16 +318,19 @@
     "fallback": "NONE",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+      "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
       "https://www.rsssf.org/tablesa/arg71.html"
     ],
-    "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1971's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code (the 4 plazas fijas). Research candidates (one read): plazas fijas Belgrano, Gimnasia y Esgrima (Mendoza), Kimberley, San Martin (Tucuman); Torneo Regional 1971 group winners Guarani Antonio Franco, Don Orione, San Martin (Mendoza), Central Cordoba (Santiago del Estero), Juventud Antoniana, Huracan (Comodoro Rivadavia), Huracan (Ingeniero White)."
+    "confidence": "high",
+    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1971 Nacional + Torneo Regional 1971 + Anexo plazas fijas agree: plazas fijas Belgrano, Gimnasia y Esgrima (Mendoza; 'Mejor equipo del Interior del torneo Nacional 1970'), Kimberley, San Martin (Tucuman); seven Regional group winners. RSSSF arg71 lists the same eleven. Plaza-fija club is not always the league champion: Mendoza 1971 plaza Gimnasia (Mendoza) vs Liga champion Andes Talleres, Mar del Plata plaza Kimberley vs Liga champion San Lorenzo; Salta 1971 Regional qualifier Juventud Antoniana vs Liga champion Central Norte (RSSSF: Mendoza's route is a playoff with the Torneo de los 4 winner). No page read mentions a repechaje in 1970 or 1971. Routes (mechanical, one per club): club-atletico-belgrano: route: plaza fija; gimnasia-y-esgrima-de-mendoza: route: plaza fija; kimberley-mar-del-plata: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; guarani-antonio-franco-posadas: route: Regional group winner; don-orione-barranqueras: route: Regional group winner; club-atletico-san-martin-mendoza: route: Regional group winner; club-atletico-central-cordoba-santiago-del-estero: route: Regional group winner; juventud-antoniana-salta: route: Regional group winner; huracan-comodoro-rivadavia: route: Regional group winner; club-huracan-ingeniero-white: route: Regional group winner. Metropolitano places remain single-source (RSSSF arg71, derived from table labels): placeholder until a second source. The 1971 format (zones, knock-out) is not modelled."
   },
   {
     "to": "argentine-nacional",
     "from": "1972",
     "until": "1972",
-    "count": 16,
+    "count": 20,
     "closed": true,
     "edges": [
       {
@@ -337,9 +354,13 @@
           "club-atletico-belgrano",
           "san-lorenzo-mar-del-plata-1965",
           "club-atletico-san-martin-tucuman",
-          "club-atletico-san-martin-mendoza"
+          "club-atletico-san-martin-mendoza",
+          "club-sportivo-desamparados",
+          "bartolome-mitre-posadas",
+          "independiente-trelew",
+          "gimnasia-y-esgrima-de-mendoza"
         ],
-        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the interior clubs the year's page prints, in its order"
+        "notes": "interim edge until the Torneo Regional is played (ARG67-05): the year's verified interior entrants, plazas fijas first then Regional; route per club in the row notes"
       },
       {
         "source": "LEAGUE_PLACE",
@@ -357,9 +378,12 @@
     "fallback": "NONE",
     "sources": [
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+      "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
       "https://www.rsssf.org/tablesa/arg72.html"
     ],
-    "confidence": "placeholder",
-    "notes": "ARG67-01b (D85, ER66-06c): the Nacional 1972's entry, moved from ArgentineSplitYear.INTERIOR/METRO_PLACES. Metropolitano places single-source (RSSSF, derived from table labels): placeholder until a second source. 1970-72 entrants unverified; research RP-ARG65REG2 re-reading. Carried over from the code; research disagrees with this list. Research candidates (one read): Torneo Regional 1972 qualifiers Desamparados (San Juan), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, via the repechaje); plazas fijas not printed for 1972."
+    "confidence": "medium",
+    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1972 Nacional + Anexo plazas fijas + Torneo Regional 1972 agree on the set: plazas fijas Belgrano, San Lorenzo (Mar del Plata), San Martin (Tucuman), San Martin (Mendoza); Regional Desamparados (San Juan, group 1 winner), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, listed as the Repechaje participant). RSSSF arg72 lists the same eight. Confidence medium for the route detail: the Regional 1972 page was read to char 100000 of 205160, so the group 2/3 results and the repechaje match were not read (the route of Bartolome Mitre, Independiente and Gimnasia Mendoza rests on the infobox and participants table). Plaza-fija club is not the Liga champion in Mendoza 1972 (San Martin vs Independiente Rivadavia). Routes (mechanical, one per club): club-atletico-belgrano: route: plaza fija; san-lorenzo-mar-del-plata-1965: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; club-atletico-san-martin-mendoza: route: plaza fija; club-sportivo-desamparados: route: Regional group winner; bartolome-mitre-posadas: route: Regional group winner; independiente-trelew: route: Regional group winner; gimnasia-y-esgrima-de-mendoza: route: repechaje. Metropolitano places remain single-source (RSSSF arg72, derived from table labels): placeholder until a second source. The 1972 format (zones, knock-out) is not modelled."
   }
 ]

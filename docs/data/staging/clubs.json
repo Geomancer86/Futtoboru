@@ -89016,5 +89016,71 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
     ],
     "notes": "ER66-06c: interior club of the Campeonato Nacional 1970, 1971 (es Wikipedia, printed 'Kimberley', city printed \"Mar del Plata\" (not the Buenos Aires Kimberley of 1906-15, kimberley-athletic-club)). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30)."
+  },
+  {
+    "id": "guarani-antonio-franco-posadas",
+    "name": "Guarani Antonio Franco",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Guarani Antonio Franco', city Posadas; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "don-orione-barranqueras",
+    "name": "Don Orione",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Don Orione', city Barranqueras; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "juventud-antoniana-salta",
+    "name": "Juventud Antoniana",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Juventud Antoniana', city Salta; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "huracan-comodoro-rivadavia",
+    "name": "Huracan (Comodoro Rivadavia)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1971 (es Wikipedia, printed 'Huracan', city Comodoro Rivadavia; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "bartolome-mitre-posadas",
+    "name": "Bartolome Mitre",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Bartolome Mitre', city Posadas; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
+  },
+  {
+    "id": "independiente-trelew",
+    "name": "Independiente (Trelew)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+    ],
+    "notes": "ARG67-NAC-DATA: interior club of the Campeonato Nacional 1972 (es Wikipedia, printed 'Independiente', city Trelew; RP-ARG65REG2, two pages agree). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   }
 ]
