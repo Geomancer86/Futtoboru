@@ -14,6 +14,9 @@ import com.rndmodgames.futtoboru.match.ecs.PhysicsParams;
 import com.rndmodgames.futtoboru.match.ecs.SimSystem;
 import com.rndmodgames.futtoboru.match.ecs.SystemPriority;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionCommand;
+import com.rndmodgames.futtoboru.match.ecs.ai.LeadPlay;
+import com.rndmodgames.futtoboru.match.ecs.ai.TacticKnobs;
+import com.rndmodgames.futtoboru.match.ecs.ai.TeamTacticsComponent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionIntent;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionRecord;
 import com.rndmodgames.futtoboru.match.ecs.action.ActionSystem;
@@ -118,6 +121,10 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
     private MatchRoster.Slice players;
     private ImmutableArray<Entity> balls;
     private ImmutableArray<Entity> officialEntities;
+    /** TAC66-08: the sides' tactics (the leading side's slower dead balls); empty in drills without teams. */
+    private ImmutableArray<Entity> teamEntities;
+    /** TAC66-08: whether the referee cautions a time-waster; forked on the first slowed dead ball only. */
+    private RandomSource wasteRandom;
     private int cached = -1;
     private int cachedOfficials = -1;
     private BodyComponent[] body = new BodyComponent[0];
@@ -169,6 +176,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         players = world.roster().slice(LocomotionSystem.family());
         balls = engine.getEntitiesFor(Families.all(BallComponent.class));
         officialEntities = engine.getEntitiesFor(Families.all(OfficialComponent.class));
+        teamEntities = engine.getEntitiesFor(Families.all(TeamTacticsComponent.class));
     }
 
     /** The ground (lines, goal frames, penalty markings). Default: 110 x 70 yd, 1888-89. */
@@ -293,7 +301,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         state.restartY = restart.spot().y();
         state.restartOffside = restart.offsideApplies();
         state.restartGoalDirect = restart.goalDirectAllowed();
-        state.readyTick = readyTick;
+        state.readyTick = restart.type() == RestartType.KICK_OFF ? readyTick : readyTick + leadDelay(restart.team());
         state.directFrom = -1;
         state.directTaker = -1;
         clearSnapshot();
@@ -305,6 +313,53 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
 
     private long delayTicks(double seconds) {
         return Math.round(seconds * pp.tickHz);
+    }
+
+    /**
+     * TAC66-08: the ticks a side ahead adds to its own dead ball ({@link LeadPlay}): {@code keepBall} x
+     * {@link LawsParams#keepBallDelaySeconds} plus {@code restartDelayS}, the time-wasting part cut by each caution.
+     * Where the era takes names ({@link LawsParams#timeWastingCaution}) a slowed dead ball may draw a caution first. The
+     * ticks count toward the half's wasted time (from 1898, {@link #addTime}). 0, with no draw, for every side that is
+     * not ahead or plays the default tactic.
+     */
+    private long leadDelay(Team team) {
+        if (teamEntities == null || teamEntities.size() == 0) {
+            return 0;
+        }
+        TeamTacticsComponent tc = null;
+        for (int k = 0; k < teamEntities.size(); k++) {
+            TeamTacticsComponent t = teamEntities.get(k).getComponent(TeamTacticsComponent.class);
+            if (t.team == team) {
+                tc = t;
+            }
+        }
+        if (tc == null) {
+            return 0;
+        }
+        TacticKnobs tk = tc.knobs();
+        double keep = LeadPlay.keepBall(tk, state, team);
+        double waste = LeadPlay.restartDelayS(tk, state, team);
+        if (keep <= 0 && waste <= 0) {
+            return 0;
+        }
+        int t = team.ordinal();
+        if (waste > 0 && lp.timeWastingCaution && state.wasteCautions[t] < lp.maxWasteCautions) {
+            if (wasteRandom == null) {
+                wasteRandom = world.random().fork("laws:time-wasting");
+            }
+            if (wasteRandom.nextDouble() < lp.wasteCautionChance) {
+                state.wasteCautions[t]++;
+            }
+        }
+        for (int c = 0; c < state.wasteCautions[t]; c++) {
+            waste *= lp.cautionedDelayShare;
+        }
+        long ticks = delayTicks(keep * lp.keepBallDelaySeconds + waste);
+        state.wastedTicks[t] += ticks;
+        if (rules.addedTime()) {
+            state.wastedTicksThisHalf += ticks;
+        }
+        return ticks;
     }
 
     /** At a dead ball: the index of the first action record after a valid take (play is on), or -1. */
@@ -912,6 +967,7 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
             }
             state.addedDecided = false;
             state.deadTicksThisHalf = 0;
+            state.wastedTicksThisHalf = 0;
             halfTime(now);
         } else if (state.half == 2 && now + 1 >= state.fullTimeAt()) {
             if (addTime(now, false)) {
@@ -942,7 +998,10 @@ public final class LawsSystem extends EntitySystem implements SimSystem {
         }
         state.addedDecided = true;
         long cap = Math.round(lp.addedTimeMaxSeconds * pp.tickHz);
-        long added = Math.min(cap, Math.round(state.deadTicksThisHalf * lp.addedTimeShare));
+        long wasted = Math.min(state.wastedTicksThisHalf, state.deadTicksThisHalf);
+        // TAC66-08: of the time a leading side wasted the referee adds back the larger share (none wasted: as before)
+        long added = Math.min(cap, wasted == 0 ? Math.round(state.deadTicksThisHalf * lp.addedTimeShare)
+                : Math.round((state.deadTicksThisHalf - wasted) * lp.addedTimeShare + wasted * lp.wastedTimeShare));
         if (first) {
             state.addedFirst = added;
         } else {

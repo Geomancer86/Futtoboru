@@ -632,6 +632,8 @@ final class OnBallRole {
 
         // TAC66-05: the counter-attack window (off for a side without the order)
         boolean counter = !c.tacticOf(c.side[i]).neutral() && c.counterWindow(c.side[i]);
+        // TAC66-08: a side ahead with "keep the ball" shoots less and keeps it safe (0 for the default, level or behind)
+        double keep = LeadPlay.keepBall(c.tacticOf(c.side[i]), c.play, tc.team);
 
         // shoot
         double wShot = rnd.nextDouble() * p.whim;
@@ -645,6 +647,9 @@ final class OnBallRole {
                     * angle + (dg < 14 ? 0.4 : 0)) * (0.7 + 0.8 * q);
             if (counter) {
                 u *= 1 + COUNTER_SHOT; // TAC66-05: on the counter he shoots before they are back
+            }
+            if (keep > 0) {
+                u *= Math.max(0, 1 - LeadPlay.SHOT_CUT * keep);
             }
             shotU = u + wShot + shoutShot;
             consider(shotU + sticky(brain, stick, ActionIntent.SHOT, -1), ActionIntent.SHOT, -1, gx, shotY, shotZ,
@@ -708,6 +713,9 @@ final class OnBallRole {
                 gain *= progressGain; // TAC66-05: a quick side, or one on the counter, looks forward first
             }
             double progress = AiGeometry.clamp(0.5 + gain / 30, 0.1, 1.5);
+            if (keep > 0) {
+                progress += LeadPlay.PROGRESS_FLATTEN * Math.min(1, keep) * (1 - progress); // TAC66-08: safe, not far
+            }
             double open = AiGeometry.clamp01(r.nearestGathered(mx, my) / 8);
             double tech = 0.6 + 0.4 * sk.technique;
             double len = dp <= shortM ? 1 : shortM / dp;
@@ -731,6 +739,9 @@ final class OnBallRole {
             double mSwitch = switchGain != 0 && by * my < 0 && Math.abs(my - by) > hw ? 1 + switchGain : 1;
             if (tactic) {
                 u *= mPass * mSwitch;
+                if (keep > 0) {
+                    u *= Math.max(0, 1 - LeadPlay.LANE_CARE * keep * (1 - lane)); // TAC66-08: the pass that arrives
+                }
             }
             if (patience > 0) {
                 u *= Math.max(0, 1 + TEMPO_SAFE * patience * (2 * lane * open - 1)); // TAC66-05: the safe ball
@@ -751,6 +762,9 @@ final class OnBallRole {
                         * (believedOnside ? 1 : p.offsidePassFactor) * clarity + (dp > 30 ? simple * clarity : 0);
                 if (tactic) {
                     ul *= mLoft * mSwitch; // TAC-03: pass height, the long game, the switch
+                    if (keep > 0) {
+                        ul *= Math.max(0, 1 - LeadPlay.RISK_CUT * keep); // TAC66-08: no long ball with the lead
+                    }
                 }
                 if (paced) {
                     ul *= mLong; // TAC66-05
@@ -774,6 +788,9 @@ final class OnBallRole {
                             * (dl <= shortM ? 1 : shortM / dl) * pc.clarity(lx, ly); // ENG-SIGHT-b
                     if (tactic) {
                         ut *= mPass;
+                        if (keep > 0) {
+                            ut *= Math.max(0, 1 - LeadPlay.RISK_CUT * keep); // TAC66-08: no through ball either
+                        }
                     }
                     if (paced) {
                         ut *= mThrough; // TAC66-05: quick and the counter play it in behind
