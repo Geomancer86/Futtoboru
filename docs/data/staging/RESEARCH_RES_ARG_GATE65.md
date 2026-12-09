@@ -36,3 +36,8 @@ All 18 names map unambiguously (club name only) to season-1965 pack ids on origi
 | rosario-central | 34 | 38,361,264 | 19,614,214 |
 | san-lorenzo-de-almagro | 34 | 69,248,035 | 32,949,530 |
 | velez-sarsfield | 34 | 44,088,698 | 24,599,710 |
+
+## Fold (RES-ARG-GATE65, 2026-12-09)
+- `incoming/RES-ARG-GATE65/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/arg_gate_receipts_1965_RES-ARG-GATE65.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.

@@ -8,3 +8,8 @@ Bruzzone, Gigan, Mitjans 1973-74; Bracuto 21 Jun 1974-24 Mar 1976, displaced by 
 Grondona continuous president; no page read prints bodies, elections or rule changes for 1980-86: gap.
 ## 1990s-2026
 Grondona to 30 Jul 2014; Segura to 30 Jun 2016; Perez 1 Jul 2016-29 Mar 2017 (FIFA normalisation committee after the 2015 episode); Tapia from 30 Mar 2017. Current offices (statute 24 Feb 2017, mod. 19 May 2020): Asamblea 46 delegates, 1 vote each, quorum >50%, 3/4 for statute change; Comite Ejecutivo president + 3 VPs + 11 + 8 suplentes; president needs >50% of valid votes, 4-year term, 3 immediate re-elections. Superliga 2017, dissolved Mar 2020 (en, once).
+
+## Fold (RES-ARG-GOV, 2026-12-09)
+- `incoming/RES-ARG-GOV/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/afa_governance_RES-ARG-GOV.json`: 1 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
