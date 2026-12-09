@@ -101,7 +101,7 @@ public final class TournamentCallUps {
         List<Club> pool = CallUps.withMen(game, clubs);
         for (String country : cup.sides()) {
             List<Player> side = squad(pool, country, when, cup.rules());
-            side.sort(Comparator.comparingDouble((Player p) -> -CallUps.score(p, country)).thenComparing(Player::getId,
+            side.sort(Comparator.comparingDouble((Player p) -> -CallUps.score(p, country, when.toLocalDate())).thenComparing(Player::getId,
                     Comparator.nullsLast(Comparator.naturalOrder())));
             for (int i = 0; i < side.size(); i++) {
                 side.get(i).setWorldCup(country, i < cup.rules().players());
@@ -140,7 +140,7 @@ public final class TournamentCallUps {
                 }
             }
         }
-        cands.sort(Comparator.comparingDouble((Player p) -> -CallUps.score(p, country)).thenComparing(Player::getId,
+        cands.sort(Comparator.comparingDouble((Player p) -> -CallUps.score(p, country, when.toLocalDate())).thenComparing(Player::getId,
                 Comparator.nullsLast(Comparator.naturalOrder())));
         List<Player> out = new ArrayList<>();
         int[] quota = rules.quota();

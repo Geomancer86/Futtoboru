@@ -876,7 +876,9 @@ public class GameData {
                 // eligibility, may-refuse, match fee, amateurs only
                 "leagueStopKinds", "enums:national_match_kind", "perClub", "int", "squads", "list:selection_squad",
                 "quota", "nums", "eligibility", "enums:eligibility_rule", "playerMayRefuse", "bool",
-                "matchFee", "num", "matchFeeCurrency", "ref:currency", "amateurOnly", "bool");
+                "matchFee", "num", "matchFeeCurrency", "ref:currency", "amateurOnly", "bool",
+                // NAT-03: gentleman amateur favour, SFA ban on men barred for going south
+                "amateurBonus", "num", "sfaBan", "bool");
         // H-14a: a World Cup match: a group match names both sides, a knockout one names slots ("1:A" = winner of group A, "W:qf1")
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",

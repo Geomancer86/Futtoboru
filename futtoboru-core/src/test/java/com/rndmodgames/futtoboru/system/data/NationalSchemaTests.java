@@ -165,7 +165,7 @@ class NationalSchemaTests {
         assertNull(n.posts("football-association", LocalDate.of(1966, 1, 1)));
         assertTrue(n.windows("football-association", LocalDate.of(1966, 5, 1)).isEmpty());
         NationalData.SelectionRules r = n.selection("england", LocalDate.of(1966, 7, 23)).rules();
-        assertEquals(0, r.perClub());
+        assertEquals(3, r.perClub());
         assertNull(r.quota());
         assertFalse(r.playerMayRefuse());
         assertEquals("world-cup-1966", n.competition("world-cup-1966").id());

@@ -1045,7 +1045,9 @@ SPECS = {
                            "squads": ("list:selection_squad", False), "quota": ("nums", False),
                            "eligibility": ("enums:eligibility_rule", False), "playerMayRefuse": ("bool", False),
                            "matchFee": ("num", False), "matchFeeCurrency": ("ref:currency", False),
-                           "amateurOnly": ("bool", False)},
+                           "amateurOnly": ("bool", False),
+                           # NAT-03: gentleman amateur favour, SFA ban on men barred for going south
+                           "amateurBonus": ("num", False), "sfaBan": ("bool", False)},
     # H-14a: a World Cup match (group: home/away; knockout: homeSlot/awaySlot)
     "tournament_fixture": {"id": ("str", True), "competition": ("str", True), "stage": ("str", True),
                            "group": ("str", False), "date": ("date", True), "home": ("ref:country", False),

@@ -80,10 +80,15 @@ public final class NationalData {
      */
     public record SelectionRules(List<String> leagueStopKinds, int perClub, Map<String, Integer> squads, int[] quota,
             List<String> eligibility, boolean playerMayRefuse, double matchFee, String feeCurrency,
-            boolean amateurOnly) {
+            boolean amateurOnly, double amateurBonus, boolean sfaBan) {
 
         public static final SelectionRules NONE = new SelectionRules(List.of(), 0, Map.of(), null, List.of(), false,
-                0, null, false);
+                0, null, false, 0, false);
+
+        /** @return the side size for this match kind, or {@code fallback} when the row names none */
+        public int squad(String kind, int fallback) {
+            return squads.getOrDefault(kind, fallback);
+        }
     }
 
     /** Who selects a country's side from {@code from} (inclusive) to {@code until} (exclusive, null = open). */
@@ -215,7 +220,9 @@ public final class NationalData {
         return new SelectionRules(r.strs("leagueStopKinds"), r.integer("perClub") == null ? 0 : r.integer("perClub"),
                 squads, quota, r.strs("eligibility"), r.bool("playerMayRefuse", false),
                 r.decimal("matchFee") == null ? 0 : r.decimal("matchFee").doubleValue(), r.str("matchFeeCurrency"),
-                r.bool("amateurOnly", false));
+                r.bool("amateurOnly", false),
+                r.decimal("amateurBonus") == null ? 0 : r.decimal("amateurBonus").doubleValue(),
+                r.bool("sfaBan", false));
     }
 
     private static Rules rules(DataRecord r) {
