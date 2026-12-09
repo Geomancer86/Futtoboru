@@ -39,7 +39,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * saw (matches by competition and round, letters, AI contract moves) is kept for the tests to assert.
  * {@link Play1965SliceTest} runs it to 30 September 1965, {@link Season1965BotTest} to the 1 June 1966 rollover.
  */
-final class Career1965 {
+public final class Career1965 {
 
     static final long SEED = 1965L;
     static final String SEASON = "1965-66";
@@ -47,7 +47,7 @@ final class Career1965 {
     static final BigDecimal BALANCE_LIMIT = new BigDecimal("100000000");
 
     final Futtoboru app;
-    final SaveGame game;
+    public final SaveGame game;
     final FuttoboruGameEngine engine;
     /** the problems met, in order (an empty list is a clean run) */
     final List<String> problems = new ArrayList<>();
@@ -110,7 +110,7 @@ final class Career1965 {
     }
 
     /** New Game's 1965-66 start, as Liverpool's manager on the instant result (the slice tests the club's systems) */
-    static Career1965 start() {
+    public static Career1965 start() {
         return start(SEASON, "england", "liverpool", List.of("england", "scotland"), PlayerBot.onEcs());
     }
 
@@ -146,7 +146,7 @@ final class Career1965 {
         return new Career1965(app, game);
     }
 
-    static void finish() {
+    public static void finish() {
         com.rndmodgames.localization.LanguageModLoader.useCountry(null);
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
