@@ -290,6 +290,9 @@ public class HistoryScreenTable extends VisTable {
         VisTextButton b = new VisTextButton(label);
         b.setName(name);
         b.setDisabled(current);
+        // POL-23: a short label ("All", "1", "2") says what it filters on hover (UX-03)
+        com.rndmodgames.futtoboru.ui.UiTooltips.tipText(b, t(name.startsWith(KIND_PREFIX) ? "history_filter_kind"
+                : "history_filter_tier") + " " + label);
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
