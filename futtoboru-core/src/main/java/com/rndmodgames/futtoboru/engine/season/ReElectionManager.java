@@ -1428,6 +1428,10 @@ public class ReElectionManager {
         if (dataId == null || day == null) {
             return null;
         }
+        Integer voted = com.rndmodgames.futtoboru.engine.era.FormatProposal.sizeFor(save(), dataId, day.getYear());
+        if (voted != null) {
+            return voted; // ASM-17: a format the body voted
+        }
         if (SecondDivision.dataId().equals(dataId)) {
             return secondDivisionSize(EraRules.at(day, Leagues.legacyTop()));
         }

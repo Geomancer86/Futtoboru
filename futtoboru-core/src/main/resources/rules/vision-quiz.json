@@ -1,0 +1,13 @@
+{
+  "_comment": "ASM-12 (D89, D30): the president's vision questionnaire (docs/design/AUTHORITY_POLITICS.md 6). Five questions, each a trade-off between two answers; an answer adds its weights to the five vision axes; the top axis (and the second, when within secondWithin of it) is the stated vision. Every weight is a placeholder for review. Question and axis words are language keys vision_q_<id>_text / _a / _b and vision_axis_<axis>.",
+  "confidence": "placeholder",
+  "secondWithin": 1,
+  "axes": ["fair", "competitive", "earning", "fans", "lower"],
+  "questions": [
+    { "id": "wages",   "a": { "lower": 2, "fair": 1 },       "b": { "earning": 2, "competitive": 1 } },
+    { "id": "places",  "a": { "lower": 2, "fans": 1 },       "b": { "competitive": 2, "earning": 1 } },
+    { "id": "gates",   "a": { "fair": 2, "lower": 1 },       "b": { "earning": 2, "fans": 1 } },
+    { "id": "derbies", "a": { "fans": 2, "earning": 1 },     "b": { "fair": 2, "competitive": 1 } },
+    { "id": "nation",  "a": { "competitive": 2, "fair": 1 }, "b": { "fans": 2, "lower": 1 } }
+  ]
+}
