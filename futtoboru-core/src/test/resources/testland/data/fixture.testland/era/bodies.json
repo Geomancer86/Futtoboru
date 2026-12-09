@@ -1,0 +1,54 @@
+{
+ "bodies": [
+  {
+   "id": "testland-fa-body",
+   "name": "Testland Football Association",
+   "meets": "02-15",
+   "from": "1899-01-01",
+   "kind": "league",
+   "country": "testland",
+   "authority": "testland-fa",
+   "memberClubs": "testland-league",
+   "seats": 5,
+   "majority": 0.5,
+   "powers": [
+    {"power": "competition", "from": "1899-01-01", "note": "ASM-25 fictional: the Testland league"}
+   ],
+   "offices": [
+    {
+     "id": "executive",
+     "seats": 4,
+     "electorate": [
+      {"from": "1899-03-01", "majority": 0.5, "voters": [
+       {"kind": "bloc", "of": "big", "weight": 1},
+       {"kind": "bloc", "of": "small-top", "weight": 1},
+       {"kind": "bloc", "of": "lower", "weight": 1},
+       {"kind": "bloc", "of": "regions", "weight": 1}
+      ]}
+     ],
+     "terms": [{"from": "1899-03-01", "years": 1}],
+     "mayHoldWith": [],
+     "generatedHolderFrom": "1899-01-01"
+    },
+    {
+     "id": "president",
+     "seats": 1,
+     "electorate": [
+      {"from": "1899-03-01", "majority": 0.5, "voters": [
+       {"kind": "bloc", "of": "big", "weight": 1},
+       {"kind": "bloc", "of": "small-top", "weight": 1},
+       {"kind": "bloc", "of": "lower", "weight": 1},
+       {"kind": "bloc", "of": "regions", "weight": 1}
+      ]}
+     ],
+     "terms": [{"from": "1899-03-01", "years": 1}],
+     "mayHoldWith": [],
+     "generatedHolderFrom": "1899-01-01"
+    }
+   ],
+   "confidence": "placeholder",
+   "sources": ["fictional: ASM-25 test data"],
+   "notes": "ASM-25 fictional: Testland's authority, a president elected on the bloc vote and a yearly format vote; data only (D80)"
+  }
+ ]
+}
