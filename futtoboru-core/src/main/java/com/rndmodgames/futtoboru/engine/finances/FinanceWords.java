@@ -116,8 +116,19 @@ public final class FinanceWords {
                 }
             }
         }
-        return new Reading(health(balance, weeklyCosts, club.getSeasonIncome(), club.getSeasonExpenditure()),
+        return agree(health(balance, weeklyCosts, club.getSeasonIncome(), club.getSeasonExpenditure()),
                 wageBill(seasonWages, club.getSeasonIncome()));
+    }
+
+    /**
+     * ENGREV-17: the two words must not contradict each other. A club judged Sound or Wealthy (a reserve in hand and
+     * the takings covering the spending) is never read as "Ruinous" in its wage bill: at worst it is Heavy.
+     */
+    public static Reading agree(Health health, WageBill wageBill) {
+        if (health.band() >= 4 && wageBill.band() == 1) {
+            return new Reading(health, new WageBill(2, wageBill.share()));
+        }
+        return new Reading(health, wageBill);
     }
 
     /** the average of the last weekly books' totals; the weekly wage bill when there are none yet */

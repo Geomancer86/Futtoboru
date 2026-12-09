@@ -82,10 +82,15 @@ public final class ClubDetailData {
         if (club != null && club.getCurrentLeague() != null) {
             List<LeagueTableData.Row> rows = LeagueTableData.rows(club.getCurrentLeague(), club);
             size = rows.size();
+            boolean started = false; // ENGREV-19: no place before the first match of the season
             for (LeagueTableData.Row r : rows) {
+                started |= r.played() > 0;
                 if (r.club() == club) {
                     position = r.position();
                 }
+            }
+            if (!started) {
+                position = 0;
             }
         }
         String secretary = null;

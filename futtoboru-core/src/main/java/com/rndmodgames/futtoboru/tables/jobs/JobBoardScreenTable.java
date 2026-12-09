@@ -211,7 +211,7 @@ public class JobBoardScreenTable extends VisTable {
                     Money.format(job.getSalary())))).width(UiTheme.size("col.wide")).minWidth(wageMin());
             jobsListTable.add(cut(LanguageModLoader.format("jobs_months", job.getContractLengthMonths()))).width(UiTheme.size("col.value"));
             jobsListTable.add(cut(job.getApplicationDeadline() != null
-                    ? JobOfferScreenTable.DATE.format(job.getApplicationDeadline())
+                    ? JobOfferScreenTable.date(job.getApplicationDeadline())
                     : LanguageModLoader.getValue("not_available"))).width(UiTheme.size("col.number"));
 
             JobApplication application = owner != null ? jobManager.getApplicationFor(owner, job) : null;
@@ -266,7 +266,7 @@ public class JobBoardScreenTable extends VisTable {
             String name = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(v.country());
             VisLabel line = Cards.prose(LanguageModLoader.format("jobs_national_line", name,
                     LanguageModLoader.getValue(v.reasonKey()),
-                    JobOfferScreenTable.DATE.format(v.deadline().atStartOfDay())), "text.primary");
+                    JobOfferScreenTable.date(v.deadline().atStartOfDay())), "text.primary");
             line.setName(NAME_NATIONAL);
             jobsListTable.row();
             jobsListTable.add(line).colspan(COLUMNS - 1).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())

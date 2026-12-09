@@ -141,8 +141,8 @@ public final class SeasonLaws {
     /** ENGREV-03: "03-17" read as "17 March" (the era's own month-day string, never shown raw) */
     public static String deadlineText(String monthDay) {
         try {
-            return java.time.MonthDay.parse("--" + monthDay).format(
-                    java.time.format.DateTimeFormatter.ofPattern("d MMMM", java.util.Locale.ENGLISH));
+            return com.rndmodgames.localization.GameFormat.formatter("date_monthday_pattern", "d MMMM")
+                    .format(java.time.MonthDay.parse("--" + monthDay));
         } catch (java.time.format.DateTimeParseException e) {
             return monthDay;
         }

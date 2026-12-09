@@ -16,7 +16,7 @@ class EngRevWordsTests extends BaseTest {
 
     @Test
     void deadlineReadsAsADateNotARawMonthDay() {
-        assertEquals("17 March", SeasonLaws.deadlineText("03-17"));
+        assertEquals("March 17", SeasonLaws.deadlineText("03-17")); // ENGREV-18: BaseTest is en_us; en_uk reads "17 March"
         assertEquals("junk", SeasonLaws.deadlineText("junk"));
     }
 
