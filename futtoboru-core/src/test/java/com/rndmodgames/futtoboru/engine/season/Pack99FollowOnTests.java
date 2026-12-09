@@ -65,7 +65,7 @@ class Pack99FollowOnTests extends BaseTest {
         assertEquals(18, data.get(GameData.EDITION, "football-league-second-1899-1900").refs("participants").size());
         // automatic promotion and relegation replaced the Test matches in 1898-99: no Test-match edition
         assertNull(data.get(GameData.EDITION, "football-league-test-matches-1899-1900"));
-        // no sourced 1899-1900 Southern League edition is staged: the AI-run league carries on
+        // no sourced Southern League edition exists for 1898-99 or 1899-1900 (R-407 stops at 1897-98): the AI-run league carries on
         assertNull(data.get(GameData.EDITION, "southern-league-1899-1900"));
     }
 
@@ -76,7 +76,6 @@ class Pack99FollowOnTests extends BaseTest {
         PlayerBot bot = newGame();
         SaveGame g = bot.game();
         LocalDate until = LocalDate.of(1899, 9, 6);
-        // the 1888 career opens on 1 Apr 1888: 6 Sep 1899 is ~4,175 days on, one day per playDay(), so the cap is 5000
         for (int guard = 0; guard < 5000 && g.getGameDate().toLocalDate().isBefore(until); guard++) {
             bot.playDay();
         }
@@ -85,8 +84,8 @@ class Pack99FollowOnTests extends BaseTest {
         League two = Leagues.byDataId(g, "southern-league-second");
         assertNotNull(one, "the Southern League exists");
         assertNotNull(two, "Division Two exists");
-        assertTrue(one.getLeagueClubs().size() >= 10, "Division One carries on, now " + one.getLeagueClubs().size());
-        assertTrue(two.getLeagueClubs().size() >= 10, "Division Two carries on, now " + two.getLeagueClubs().size());
+        assertEquals(12, one.getLeagueClubs().size(), "Division One: the 1897-98 membership carries on (no sourced edition staged; open: R-SL-EDITIONS)");
+        assertTrue(two.getLeagueClubs().size() >= 10, "Division Two carries on (12 in 1897-98), now " + two.getLeagueClubs().size());
         assertTrue(one.getLeagueClubs().stream().mapToInt(Club::getMatchesPlayed).sum() > 0, "its opening day was played");
         assertEquals(18, Leagues.byDataId(g, "football-league").getLeagueClubs().size());
         assertEquals(18, Leagues.byDataId(g, "football-league-second").getLeagueClubs().size());
