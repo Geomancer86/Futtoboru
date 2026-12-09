@@ -1,7 +1,15 @@
 package com.rndmodgames.futtoboru.engine.tactics;
 
+import java.time.LocalDate;
+import java.time.Month;
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+import com.rndmodgames.futtoboru.engine.era.EraRules;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
 
 import com.rndmodgames.futtoboru.data.Season;
 import com.rndmodgames.futtoboru.data.Tactic;
@@ -230,10 +238,10 @@ public final class TacticEra {
         Verdict verdict = Verdict.ALLOWED;
         if (!in) {
             if (!anachronism) {
-                boolean late = step.untilSeason() != null && season > step.untilSeason();
+                boolean late = tooLate(step, season, country);
                 return new Check(setting.id(), step.id(), late ? Verdict.TOO_LATE : Verdict.TOO_EARLY,
                         late ? TacticCompiler.REASON_UNTIL : TacticCompiler.REASON_FROM, step.gateKey(),
-                        late ? step.untilSeason() : step.fromSeason(country), def);
+                        late ? untilSeasonOf(step) : fromSeasonOf(step, country), def);
             }
             verdict = Verdict.ANACHRONISM;
         }
@@ -243,5 +251,97 @@ public final class TacticEra {
         }
         return new Check(setting.id(), step.id(), verdict, null, verdict == Verdict.ALLOWED ? null : step.gateKey(),
                 null, step.id());
+    }
+
+    // ------------------------------------------------------------------------- TAC66-03: gates follow Living History
+
+    /** What one read of the era costs once: the loaded events' own dates, and the game's applied ids on one day. */
+    private record Dates(EraProfile loaded, Map<String, LocalDate> effective) {
+    }
+
+    private record Applied(EraProfile profile, LocalDate day, String country, Set<String> ids) {
+    }
+
+    private static volatile Dates dates;
+    private static volatile Applied applied;
+
+    /**
+     * TAC66-03: true when the laws of the season starting in {@code season} allow {@code step} in {@code country}. A
+     * {@code countryFrom} entry for the country decides its start; else a step with an {@code eraFrom} event is open
+     * once that event is in force in this career ({@link EraRules#matchAt}, which Living History moves or holds back),
+     * and one with an {@code eraUntil} event closes with it; a step with no event (or one the era data does not know)
+     * uses {@code fromSeason}/{@code untilSeason}. The season is open to a rule that comes into force inside it.
+     */
+    public static boolean allowedIn(Step step, int season, String country) {
+        Integer own = country == null ? null : step.countryFrom().get(country);
+        Boolean fromEvent = own == null && step.eraFrom() != null ? inForce(step.eraFrom(), season, country) : null;
+        Integer from = step.fromSeason(country);
+        boolean fromOk = fromEvent != null ? fromEvent : from == null || season >= from;
+        return fromOk && !tooLate(step, season, country);
+    }
+
+    /** TAC66-03: true when the step's last season (its {@code eraUntil} event in force, else {@code untilSeason}) is past. */
+    static boolean tooLate(Step step, int season, String country) {
+        Boolean untilEvent = step.eraUntil() != null ? inForce(step.eraUntil(), season, country) : null;
+        if (untilEvent != null) {
+            return untilEvent;
+        }
+        return step.untilSeason() != null && season > step.untilSeason();
+    }
+
+    /** The first season to name in a "not before" reason: the career's own date of the {@code eraFrom} event, else the data. */
+    private static Integer fromSeasonOf(Step step, String country) {
+        Integer own = country == null ? null : step.countryFrom().get(country);
+        Integer ev = own == null && step.eraFrom() != null ? eventSeason(step.eraFrom()) : null;
+        return ev != null ? ev : step.fromSeason(country);
+    }
+
+    private static Integer untilSeasonOf(Step step) {
+        Integer ev = step.eraUntil() != null ? eventSeason(step.eraUntil()) : null;
+        return ev != null ? ev - 1 : step.untilSeason();
+    }
+
+    /** The season start year the career's profile has {@code event} come into force in; null: not scheduled or unknown. */
+    private static Integer eventSeason(String event) {
+        for (EraProfile.Event e : EraRules.profile().events()) {
+            if (e.id().equals(event)) {
+                LocalDate d = e.effective();
+                return d.getMonthValue() >= Month.JULY.getValue() ? d.getYear() : d.getYear() - 1;
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Whether {@code event} is in force by the end of the season starting in {@code season} in this career, read
+     * through {@link EraRules#matchAt}; null when the era data does not know the event (the caller uses the season
+     * number). An event dated before the era baseline is always in force; one held back (pending) never is.
+     */
+    private static Boolean inForce(String event, int season, String country) {
+        EraProfile loaded = EraRules.loadedProfile();
+        Dates d = dates;
+        if (d == null || d.loaded != loaded) {
+            Map<String, LocalDate> m = new HashMap<>();
+            for (EraProfile.Event e : loaded.events()) {
+                m.put(e.id(), e.effective());
+            }
+            d = new Dates(loaded, m);
+            dates = d;
+        }
+        LocalDate own = d.effective.get(event);
+        if (own == null) {
+            return null;
+        }
+        if (!own.isAfter(loaded.baselineDate())) {
+            return Boolean.TRUE;
+        }
+        LocalDate end = LocalDate.of(season + 1, Month.JUNE, 30);
+        EraProfile profile = EraRules.profile();
+        Applied a = applied;
+        if (a == null || a.profile != profile || !a.day.equals(end) || !java.util.Objects.equals(a.country, country)) {
+            a = new Applied(profile, end, country, Set.copyOf(EraRules.matchAt(end, null, country).appliedEvents()));
+            applied = a;
+        }
+        return a.ids.contains(event);
     }
 }

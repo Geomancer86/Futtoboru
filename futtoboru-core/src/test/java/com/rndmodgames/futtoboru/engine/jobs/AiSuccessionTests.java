@@ -79,11 +79,7 @@ class AiSuccessionTests extends JobGameTestBase {
         int door = src.indexOf("static Inheritance.Preview applyInheritance(Person old, Person man, String kind, Inheritance.Rules rules)");
         assertTrue(ai > 0 && choose > 0 && door > 0);
         assertTrue(src.indexOf("Inheritance.apply(", door) > door, "the one call sits in the door");
-        int aiEnd = src.indexOf("
-    }
-", ai), chooseEnd = src.indexOf("
-    }
-", choose);
+        int aiEnd = src.indexOf("\n    }\n", ai), chooseEnd = src.indexOf("\n    }\n", choose);
         assertTrue(src.substring(ai, aiEnd).contains("applyInheritance("), "the AI path takes the door");
         assertTrue(src.substring(choose, chooseEnd).contains("applyInheritance("), "the player's path takes the door");
     }

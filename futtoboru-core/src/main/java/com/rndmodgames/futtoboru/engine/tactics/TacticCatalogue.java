@@ -91,8 +91,7 @@ public final class TacticCatalogue {
          * {@link #fromSeason} applies), whose own first season in {@code countryFrom} replaces the general one.
          */
         public boolean allowedIn(int seasonStart, String country) {
-            Integer from = fromSeason(country);
-            return (from == null || seasonStart >= from) && (untilSeason == null || seasonStart <= untilSeason);
+            return TacticEra.allowedIn(this, seasonStart, country); // TAC66-03: eraFrom/eraUntil read from the career's era
         }
 
         /** TAC65-03: the first season in {@code country}: its {@code countryFrom} entry, else {@link #fromSeason}. */
