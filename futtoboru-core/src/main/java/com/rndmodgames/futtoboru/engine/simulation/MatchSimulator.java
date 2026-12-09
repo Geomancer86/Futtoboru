@@ -442,8 +442,19 @@ public class MatchSimulator {
      */
     public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub) {
+        return computeAtInterval(p, said, calls, sub, java.util.List.of());
+    }
+
+    /**
+     * TAC66-14 (INST-PAR): as {@link #computeAtInterval(Prepared, com.rndmodgames.futtoboru.data.IntervalWord,
+     * java.util.Map, InstantSubstitutes.Order)} with the secretary's step orders for the second half ({@code steps}:
+     * catalogue step codes, {@code TacticSteps#code}), on the same stream: the first half is the same draw for draw.
+     */
+    public MatchOutcome computeAtInterval(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
+            java.util.List<Integer> steps) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)));
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame), steps));
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }
 
@@ -456,8 +467,15 @@ public class MatchSimulator {
     public MatchOutcome computeStaged(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
             java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
             java.util.Map<Integer, InstantSubstitutes.Order> later) {
+        return computeStaged(p, said, calls, sub, later, java.util.List.of());
+    }
+
+    /** TAC66-14: {@link #computeStaged} with the secretary's step orders given at the interval. */
+    public MatchOutcome computeStaged(Prepared p, com.rndmodgames.futtoboru.data.IntervalWord said,
+            java.util.Map<Long, com.rndmodgames.futtoboru.data.HurtCall> calls, InstantSubstitutes.Order sub,
+            java.util.Map<Integer, InstantSubstitutes.Order> later, java.util.List<Integer> steps) {
         InstantMatchEngine instant = new InstantMatchEngine(
-                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame)))
+                IntervalWords.hook(playerClubIdOf(currentGame), said, calls, sub, roomShift(currentGame), steps))
                 .withStops(p.homeClub.getId().equals(playerClubIdOf(currentGame)), later);
         return instant.play(p.fixture, root.fork("match:" + p.matchKey));
     }

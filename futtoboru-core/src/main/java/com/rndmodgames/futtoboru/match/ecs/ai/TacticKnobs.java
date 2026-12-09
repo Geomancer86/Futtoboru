@@ -29,7 +29,10 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
  *       clearUtility, crossEarly (cross weight and the depth crosses start from);</li>
  *   <li>per man (place notes add to the side's value for his position): every knob through {@link #of};</li>
  *   <li>per slot (TAC66-10, the roles of the tactic's slots, {@link #withSlots}): roleDuty and roleWidth, read by
- *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ.</li>
+ *       {@code TeamTacticsComponent#anchors} as the slot's duty and width; two full backs may differ. TAC66-11, through
+ *       {@code TeamTacticsComponent#slotRole}: chaser (DecisionSystem), outletWeight and targetWeight (OnBallRole's
+ *       pass choice; UnitDefence leaves the playmaker free), freedom (OffBallRole#anchor), wShot, cutInside and the
+ *       slot's crossEarly (OnBallRole).</li>
  * </ul>
  * The toss knobs (tossWindFirst, tossKickOff) are read by the game before kick-off, not here.
  */
@@ -73,7 +76,14 @@ public final class TacticKnobs {
         CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine"),
         // TAC66-07 (appended likewise): the back four's coordinated step-up for offside (D84 Q-4), a share of
         // AiParams#trapStepM; set by the offsideTrap step's backFour form (a back-four shape under the two-opponent law)
-        TRAP_STEP("trapStep");
+        TRAP_STEP("trapStep"),
+        // TAC66-11 (appended likewise): per slot only, the new roles' knobs (each 0 = none): the ball-winner closes
+        // down the man on the ball in his zone (chaser), team-mates look for the playmaker (outletWeight) and he takes
+        // no man, long balls and crosses go to the target man who holds it up (targetWeight), the free role leaves his
+        // spot for the ball side and space (freedom), the wide man who cuts inside shoots more (wShot) and carries the
+        // ball in toward goal (cutInside)
+        CHASER("chaser"), OUTLET_WEIGHT("outletWeight"), TARGET_WEIGHT("targetWeight"), FREEDOM("freedom"),
+        W_SHOT("wShot"), CUT_INSIDE("cutInside");
 
         public final String id;
 
@@ -238,6 +248,23 @@ public final class TacticKnobs {
             c[i] = a[i].clone();
         }
         return c;
+    }
+
+    /**
+     * TAC66-14: named knob deltas as an array by {@link Knob} ordinal (unknown names ignored), the form
+     * {@link #plus} and {@link StepOrders} take.
+     */
+    public static double[] deltas(Map<String, Double> knobs) {
+        double[] out = new double[KNOBS];
+        if (knobs != null) {
+            for (Map.Entry<String, Double> e : knobs.entrySet()) {
+                Knob k = Knob.of(e.getKey());
+                if (k != null && e.getValue() != null) {
+                    out[k.ordinal()] += e.getValue();
+                }
+            }
+        }
+        return out;
     }
 
     /**

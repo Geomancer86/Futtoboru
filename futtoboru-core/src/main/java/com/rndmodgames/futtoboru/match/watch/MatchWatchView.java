@@ -1131,6 +1131,15 @@ public final class MatchWatchView {
         }
         fit(t.add(orderButton(LanguageModLoader.getValue("watch_style_dribbling"), MatchCommand.Kind.STYLE, TeamStyle.DRIBBLING.ordinal()))).colspan(2).growX();
         fit(t.add(orderButton(LanguageModLoader.getValue("watch_style_combination"), MatchCommand.Kind.STYLE, TeamStyle.COMBINATION.ordinal()))).growX().row();
+        stepPanel = stepPanel();
+        if (stepPanel != null) { // TAC66-14: the modern book orders any step the era offers, not the seven 1888 orders
+            fit(t.add(stepPanel)).colspan(ORDER_COLUMNS).growX().row();
+            orderNote.setWrap(true);
+            orderNote.setColor(UiTheme.color("ticker.ink.soft"));
+            fit(t.add(orderNote)).colspan(ORDER_COLUMNS).growX().row();
+            fit(t.add(orderJudgement)).colspan(ORDER_COLUMNS).growX().left();
+            return t;
+        }
         TeamInstruction[] told = { TeamInstruction.PRESS, TeamInstruction.KEEP_TIGHT, TeamInstruction.WINGS,
                 TeamInstruction.BACKS_UP, TeamInstruction.STAY_HOME, TeamInstruction.LONG_KICKS };
         String[] keys = { "watch_order_press", "watch_order_tight", "watch_order_wings", "watch_order_backs_up",
@@ -1147,6 +1156,30 @@ public final class MatchWatchView {
         fit(t.add(orderNote)).colspan(ORDER_COLUMNS).growX().row();
         fit(t.add(orderJudgement)).colspan(ORDER_COLUMNS).growX().left();
         return t;
+    }
+
+    /** TAC66-14: the dock's team instructions on the modern book, null on the classic one (the seven orders). */
+    private StepOrdersPanel stepPanel;
+
+    /** TAC66-14: the modern book's team instructions for the manager's side, null when the match offers no step. */
+    private StepOrdersPanel stepPanel() {
+        com.rndmodgames.futtoboru.match.ecs.ai.StepOrders table = live.stepOrders(managerSide);
+        if (table.isEmpty()) {
+            return null;
+        }
+        Club mine = managerSide == Team.HOME ? homeClub : awayClub;
+        String country = mine.getCountry() == null ? orderCountry : mine.getCountry().getDataId();
+        java.util.List<StepMenu.Row> rows = StepMenu.rows(orderSeason, country, orderAnachronism, table);
+        return rows.isEmpty() ? null
+                : new StepOrdersPanel(rows, "ticker.ink", "ticker.ink.soft",
+                        code -> order(MatchCommand.Kind.STEP, code));
+    }
+
+    /** TAC66-14: the tactic on the manager's frozen sheet (the steps in force before any order), null when none. */
+    private com.rndmodgames.futtoboru.data.Tactic sheetTactic() {
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = managerSide == Team.HOME ? match.getHomeSheet()
+                : match.getAwaySheet();
+        return sheet == null ? null : sheet.getTactic();
     }
 
     /** B-19 V9: the era's bench rule lets shape and style change only at the interval (1888: no touchline orders). */
@@ -1241,6 +1274,9 @@ public final class MatchWatchView {
         }
         if (halfOrders != null) {
             halfOrders.refresh(st);
+        }
+        if (stepPanel != null) {
+            stepPanel.refresh(live.stepsOrdered(managerSide), sheetTactic(), session.readOnly() || live.finished());
         }
         refreshSubstitute();
     }
@@ -2343,6 +2379,8 @@ public final class MatchWatchView {
                         ? LanguageModLoader.getValue("watch_order_book_chasing")
                         : arg == com.rndmodgames.futtoboru.match.ecs.ai.CaptainBook.HOLDING
                                 ? LanguageModLoader.getValue("watch_order_book_holding") : null;
+            case STEP: // TAC66-14: "Tempo: quick"
+                return StepMenu.orderLabel(arg);
             default:
                 return null;
         }
@@ -2621,7 +2659,7 @@ public final class MatchWatchView {
         ordersButton.setText(LanguageModLoader.getValue(ordersButtonKey(ordersView)));
         if (ordersView && statsTalks) { // ECS-CMD: the orders for the second half
             halfOrders = new OrdersGrid(goalDiff(), minuteNow(), intervalOnly(), true, "ticker.ink", "ticker.ink.soft",
-                    this::orderChoice, orderSeason, orderCountry, orderAnachronism);
+                    this::orderChoice, orderSeason, orderCountry, orderAnachronism, stepPanel != null);
             halfOrders.refresh(live.orderState(managerSide));
             statsBody.add(halfOrders);
             menButton.setText(LanguageModLoader.getValue(menButtonKey(menView)));

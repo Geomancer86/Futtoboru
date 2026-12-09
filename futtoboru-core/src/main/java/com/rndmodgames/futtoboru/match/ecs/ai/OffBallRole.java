@@ -28,6 +28,13 @@ final class OffBallRole {
      * full-backs pushed wider").
      */
     static final double THIRD_BACK_WIDEN = 0.8;
+    /**
+     * TAC66-11 (placeholder D30): the free role, per unit of {@code freedom}: the share of the way his spot moves to
+     * the ball's side (across) and toward the ball (along), where along means the ball's depth plus
+     * {@link #FREE_AHEAD_M}, and the step either side he looks at for the spot with the most room.
+     */
+
+    static final double FREE_ACROSS = 0.9, FREE_ALONG = 0.4, FREE_AHEAD_M = 8, FREE_LOOK_M = 7;
 
     private final AiContext c;
     private final AiParams p;
@@ -58,6 +65,7 @@ final class OffBallRole {
                 && dBall < 30;
         com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent ph = c.phases[c.side[i]];
         int spot = backer ? -1 : ph.spotOf(i);
+        boolean free = tc.slotRole(TacticKnobs.Knob.FREEDOM, slot) > 0;
         if (spot >= 0) {
             if (ph.spotKind[spot] == com.rndmodgames.futtoboru.match.ecs.ai.brain.TeamPhaseComponent.SPOT_RUSH) {
                 rush(i, now);
@@ -81,7 +89,8 @@ final class OffBallRole {
             double sideY = c.ay >= pc.ballY ? 1 : -1;
             tx = pc.ballX + s * p.shortOptionM * 0.6;
             ty = c.clampY(pc.ballY + sideY * p.shortOptionM * 0.8);
-        } else if (line == Position.Line.FORWARD && forwardRun(i, dBall)) {
+        } else if (line == Position.Line.FORWARD && !free
+                && forwardRun(i, dBall)) { // TAC66-11: the free role drops off to find space, he makes no run
             // a run in behind the third-last man for a through ball, in his own lane
             tx = s * Math.min(c.onside + p.runBeyondM, c.hl - 8);
             ty = c.clampY(c.ay);
@@ -516,6 +525,34 @@ final class OffBallRole {
         return -1;
     }
 
+    /**
+     * TAC66-11: the free role's lateral (his side's frame): moved {@link #FREE_ACROSS} x freedom of the way to the ball's
+     * lateral, then the one of that spot and a step either side with the most room from the nearest opponent he sees
+     * (ties: the first). No draws.
+     */
+    private double freeLateral(int i, int s, double x, double y, double byT, double freedom) {
+        double w = Math.min(1, FREE_ACROSS * freedom);
+        double base = (1 - w) * y + w * byT;
+        PerceptionComponent pc = c.perception[i];
+        double best = base;
+        double bestRoom = -1;
+        for (int k = -1; k <= 1; k++) {
+            double cy = base + k * FREE_LOOK_M;
+            double room = Double.MAX_VALUE;
+            for (int j = 0; j < c.cached; j++) {
+                if (c.side[j] == c.side[i] || !c.onField(j)) {
+                    continue;
+                }
+                room = Math.min(room, AiGeometry.dist(x, cy, s * pc.x(j), s * pc.y(j)));
+            }
+            if (room > bestRoom) {
+                bestRoom = room;
+                best = cy;
+            }
+        }
+        return best;
+    }
+
     /** TAC-08: the across drift of the anchor being built (a confusion spell), metres. */
     private double confusedDy;
     /** TAC66-07: the man whose anchor was just built is stepping up with the trap (he leaves his man for the line). */
@@ -638,6 +675,12 @@ final class OffBallRole {
         if (attacking && line == Position.Line.FORWARD) {
             x = Math.max(x, onside - p.forwardsUpBehindM); // forwards play up against the backs (E-16b)
         }
+        double freedom = attacking ? tc.slotRole(TacticKnobs.Knob.FREEDOM, slot) : 0;
+        if (freedom > 0) {
+            // TAC66-11: the free role leaves his spot: toward the ball, a little ahead of it, between their lines
+            double w = Math.min(1, FREE_ALONG * freedom);
+            x = (1 - w) * x + w * (bxT + FREE_AHEAD_M);
+        }
         x = AiGeometry.clamp(x, lo, hi);
         if (line == Position.Line.FORWARD && x > onside - p.onsideMarginM) {
             x = Math.max(onside - p.onsideMarginM, lo); // keep onside of the third-last man
@@ -655,6 +698,9 @@ final class OffBallRole {
             spread *= 1 + THIRD_BACK_WIDEN; // ERA-25: with a third back the full backs go out to the wingers
         }
         double y = lateral * hw * spread + k[BrainProfiles.K_LATERAL] * byT + confusedDy;
+        if (freedom > 0) {
+            y = freeLateral(i, s, x, y, byT, freedom);
+        }
         y = AiGeometry.clamp(y, -(hw - 2), hw - 2);
         c.ax = s * x;
         c.ay = s * y;

@@ -159,15 +159,43 @@ public final class IntervalWords {
      */
     public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
             InstantSubstitutes.Order sub, java.util.function.ToDoubleFunction<Club> shift) {
+        return hook(playerClubId, said, calls, sub, shift, List.of());
+    }
+
+    /**
+     * TAC66-14 (INST-PAR): the hook with the secretary's step orders for his side given at the interval
+     * ({@code steps}: catalogue step codes, {@code TacticSteps#code}; empty: none): the second half plays his side's
+     * tactic in force (the book's, else the sheet's) with those steps, as the watched match plays a STEP order.
+     */
+    public static IntervalHook hook(Long playerClubId, IntervalWord said, Map<Long, HurtCall> calls,
+            InstantSubstitutes.Order sub, java.util.function.ToDoubleFunction<Club> shift, List<Integer> steps) {
         return state -> {
             CaptainsBooks.AtInterval home = bookAt(state, true, shift);
             CaptainsBooks.AtInterval away = bookAt(state, false, shift);
             return new IntervalDecisions(wordFor(state, true, playerClubId, said, home),
                     wordFor(state, false, playerClubId, said, away),
                     callsFor(state, true, playerClubId, calls, home.hurtCall()),
-                    callsFor(state, false, playerClubId, calls, away.hurtCall()), home.tactic(), away.tactic(),
+                    callsFor(state, false, playerClubId, calls, away.hurtCall()),
+                    stepped(state, true, playerClubId, home.tactic(), steps),
+                    stepped(state, false, playerClubId, away.tactic(), steps),
                     mine(state, true, playerClubId) ? sub : null, mine(state, false, playerClubId) ? sub : null);
         };
+    }
+
+    /**
+     * TAC66-14: the second half's tactic for one side: the book's ({@code book}, null: unchanged), with the
+     * secretary's interval steps on his own side put in force over it (or over the sheet's tactic).
+     */
+    static com.rndmodgames.futtoboru.data.Tactic stepped(HalfTime state, boolean home, Long playerClubId,
+            com.rndmodgames.futtoboru.data.Tactic book, List<Integer> steps) {
+        if (steps == null || steps.isEmpty() || !mine(state, home, playerClubId)) {
+            return book;
+        }
+        TeamSheet sheet = home ? state.fixture().homeSheet() : state.fixture().awaySheet();
+        com.rndmodgames.futtoboru.data.Tactic base = book != null ? book : sheet != null ? sheet.getTactic() : null;
+        com.rndmodgames.futtoboru.data.Tactic out = com.rndmodgames.futtoboru.engine.tactics.TacticSteps.withSteps(
+                base, com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault(), steps);
+        return out == base ? book : out;
     }
 
     /** SUB-07: true when the side is the secretary's club. */

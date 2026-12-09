@@ -554,9 +554,9 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                 size.lengthM() / 2, size.widthM() / 2, bare);
         return new EcsMatchInput(fixture.matchKey(), ground, 0.0, HALF_MINUTES,
                 new EcsMatchInput.Side(home.sheet, home.style, home.penaltyOrder, home.tactics, home.book,
-                        home.understanding, home.murk, home.takersAgainst(away)),
+                        home.understanding, home.murk, home.takersAgainst(away), home.steps),
                 new EcsMatchInput.Side(away.sheet, away.style, away.penaltyOrder, away.tactics, away.book,
-                        away.understanding, away.murk, away.takersAgainst(home)),
+                        away.understanding, away.murk, away.takersAgainst(home), away.steps),
                 fixture.neutral(), home.attendance).withSlope(slopeGrade(pitch))
                 .withSight(MatchSight.of(fixture, size.lengthM(), size.widthM())); // ENG-SIGHT-a: fog, unlit patches
     }
@@ -835,20 +835,24 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
         /** TAC66-12: the player id the named marker marks (null: none), and the game sheet's player id per slot. */
         final Long markTargetId;
         final List<Long> playerIds;
+        /** TAC66-14: the steps the side may be ordered in play ({@link #stepsOf}). */
+        final com.rndmodgames.futtoboru.match.ecs.ai.StepOrders steps;
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
                 List<Integer> penaltyOrder, List<TacticKnobs> tactics, CaptainBook book,
                 com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
                 com.rndmodgames.futtoboru.data.MurkOrder murk) {
             this(sheet, style, personIds, attendance, penaltyOrder, tactics, book, understanding, murk,
-                    NamedTakers.NONE, null, List.of());
+                    NamedTakers.NONE, null, List.of(),
+                    com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.NONE);
         }
 
         private Eleven(TeamSheet sheet, TeamStyle style, List<Long> personIds, int attendance,
                 List<Integer> penaltyOrder, List<TacticKnobs> tactics, CaptainBook book,
                 com.rndmodgames.futtoboru.match.ecs.ai.TeamUnderstanding understanding,
                 com.rndmodgames.futtoboru.data.MurkOrder murk, NamedTakers takers, Long markTargetId,
-                List<Long> playerIds) {
+                List<Long> playerIds, com.rndmodgames.futtoboru.match.ecs.ai.StepOrders steps) {
+            this.steps = steps;
             this.takers = takers;
             this.markTargetId = markTargetId;
             this.playerIds = playerIds;
@@ -879,10 +883,10 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             return new Eleven[] {
                     new Eleven(d.homeSheet().withBench(home.sheet.bench()), d.homeStyle(), home.personIds, d.attendance(), home.penaltyOrder,
                             home.tactics, home.book, home.understanding, home.murk, home.takers, home.markTargetId,
-                            home.playerIds),
+                            home.playerIds, home.steps),
                     new Eleven(d.awaySheet().withBench(away.sheet.bench()), d.awayStyle(), away.personIds, d.attendance(), away.penaltyOrder,
                             away.tactics, away.book, away.understanding, away.murk, away.takers, away.markTargetId,
-                            away.playerIds) };
+                            away.playerIds, away.steps) };
         }
 
         static Eleven of(com.rndmodgames.futtoboru.data.TeamSheet gameSheet, Club club, MatchFixture fixture) {
@@ -918,7 +922,8 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
                     expectedAttendance(fixture), penaltyOrder(gameSheet, squad, fixture),
                     tacticsOf(gameSheet.getTactic(), effect, TacticCatalogue.loadDefault()),
                     bookOf(gameSheet, club, fixture), understandingOf(gameSheet, fixture), gameSheet.getMurkOrder(),
-                    takersOf(named, playerIds), named != null ? named.getMarkTargetId() : null, playerIds);
+                    takersOf(named, playerIds), named != null ? named.getMarkTargetId() : null, playerIds,
+                    stepsOf(effect, club, fixture));
         }
 
         /**
@@ -933,6 +938,29 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             NamedTakers t = takers.withTarget(target);
             return t.none() ? NamedTakers.NONE : t;
         }
+    }
+
+    /**
+     * TAC66-14: the catalogue steps a side may be ordered in play on the modern sheet, against its compiled tactic
+     * ({@code TacticSteps}); {@code StepOrders.NONE} on the classic sheet, whose orders are the seven instructions.
+     */
+    static com.rndmodgames.futtoboru.match.ecs.ai.StepOrders stepsOf(TacticEffect effect, Club club,
+            MatchFixture fixture) {
+        int season = com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
+                fixture != null ? fixture.kickOff() : null);
+        String country = club == null || club.getCountry() == null ? null : club.getCountry().getDataId();
+        return stepsOf(effect, season, country, fixture != null && fixture.anachronism());
+    }
+
+    /** TAC66-14: {@link #stepsOf(TacticEffect, Club, MatchFixture)} for a match of {@code season} in {@code country}. */
+    static com.rndmodgames.futtoboru.match.ecs.ai.StepOrders stepsOf(TacticEffect effect, int season, String country,
+            boolean anachronism) {
+        if (!com.rndmodgames.futtoboru.engine.tactics.TacticSteps.modernOrders(season, country)) {
+            return com.rndmodgames.futtoboru.match.ecs.ai.StepOrders.NONE;
+        }
+        TacticCatalogue catalogue = TacticCatalogue.loadDefault();
+        return com.rndmodgames.futtoboru.engine.tactics.TacticSteps.orders(effect, catalogue,
+                com.rndmodgames.futtoboru.engine.tactics.TacticSteps.offered(catalogue, season, country, anachronism));
     }
 
     /**

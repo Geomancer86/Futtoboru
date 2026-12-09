@@ -467,6 +467,10 @@ public final class TacticLedger {
             case INSTRUCTION -> {
                 return TacticInstructions.withInstruction(t, TeamInstruction.values()[c.arg()]);
             }
+            case STEP -> { // TAC66-14: the step ordered in play counts under the tactic it makes
+                return com.rndmodgames.futtoboru.engine.tactics.TacticSteps.withSteps(t,
+                        com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.loadDefault(), List.of(c.arg()));
+            }
             default -> {
                 return t;
             }

@@ -90,6 +90,9 @@ final class UnitDefence {
                 if (an != null && an.duty(slot) != null && an.duty(slot).sweeps()) {
                     continue; // TAC66-10: a centre half given the libero's role takes no man (one marker fewer)
                 }
+                if (mine.slotRole(TacticKnobs.Knob.OUTLET_WEIGHT, slot) > 0) {
+                    continue; // TAC66-11: the playmaker takes no man (his man is free going the other way)
+                }
                 int i = man(t, mine, slot);
                 if (i < 0) {
                     continue;
@@ -209,6 +212,11 @@ final class UnitDefence {
             TeamTacticsComponent tc = c.tactics[t];
             k = k * 31 + tc.shape.ordinal();
             k = k * 31 + (tc.knobs().thirdBack() ? 1 : 0); // ERA-25: the third back's duties
+            if (tc.hasSlotRoles()) { // TAC66-11: the playmaker's slot takes no man
+                for (int s = 0; s < TacticKnobs.SLOTS; s++) {
+                    k = k * 31 + (tc.slotRole(TacticKnobs.Knob.OUTLET_WEIGHT, s) > 0 ? s + 1 : 0);
+                }
+            }
             k = k * 31 + tc.offMask;
             k = k * 31 + tc.passengerMask;
             k = k * 31 + tc.replacedMask; // TAC66-12: a named marker or his man replaced

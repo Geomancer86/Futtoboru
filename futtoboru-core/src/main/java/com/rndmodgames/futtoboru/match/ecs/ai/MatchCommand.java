@@ -17,11 +17,12 @@ import com.rndmodgames.futtoboru.match.ecs.pitch.Team;
  *
  * @param arg ordinal of the {@link Shape}, {@link TeamStyle} or {@link TeamInstruction} or {@link TeamTalk} chosen, or
  *            the book slot of a {@link Kind#TACTIC}, or {@code benchPlace * SUB_SLOTS + slot} of a
- *            {@link Kind#SUBSTITUTE} (see {@link #subSlot()}, {@link #subBench()})
+ *            {@link Kind#SUBSTITUTE} (see {@link #subSlot()}, {@link #subBench()}), or the
+ *            step code of a {@link Kind#STEP}
  */
 public record MatchCommand(long tick, Team side, Kind kind, int arg) {
 
-    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK, TACTIC, SUBSTITUTE }
+    public enum Kind { SHAPE, STYLE, INSTRUCTION, TALK, TACTIC, SUBSTITUTE, STEP }
 
     /** TAC65-08: original slots a SUBSTITUTE order can name (its arg packs the slot below this). */
     public static final int SUB_SLOTS = 32;
@@ -39,8 +40,9 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
             case TALK -> TeamTalk.values().length;
             case TACTIC -> CaptainBook.SLOTS;
             case SUBSTITUTE -> SUB_SLOTS * SUB_BENCH;
+            case STEP -> Integer.MAX_VALUE; // TAC66-14: any step code (non-negative)
         };
-        if (arg >= max) {
+        if (kind != Kind.STEP && arg >= max) {
             throw new IllegalArgumentException(kind + " has no choice " + arg);
         }
     }
@@ -76,6 +78,11 @@ public record MatchCommand(long tick, Team side, Kind kind, int arg) {
             throw new IllegalArgumentException("bad substitute " + slot + " " + benchPlace);
         }
         return new MatchCommand(tick, side, Kind.SUBSTITUTE, benchPlace * SUB_SLOTS + slot);
+    }
+
+    /** TAC66-14: the side plays catalogue step {@code stepCode} (its stable code) from the next tick. */
+    public static MatchCommand step(long tick, Team side, int stepCode) {
+        return new MatchCommand(tick, side, Kind.STEP, stepCode);
     }
 
     /** TAC65-08: the original slot a SUBSTITUTE order takes off. */
