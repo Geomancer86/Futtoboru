@@ -97,6 +97,10 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
     public long confusedFrom = Long.MIN_VALUE;
     /** TAC-08: the confusion spells so far. */
     public int spells;
+    /** TAC66-07: the tick the back four's current step-up (offside trap) was called; hashed once one was called. */
+    public long trapFrom = Long.MIN_VALUE;
+    /** TAC66-07: the back four holds the stepped-up line until this tick. */
+    public long trapUntil = Long.MIN_VALUE;
 
     /** ENG-SIGHT-c: how the side adapts to the day's murk (null: a clear day, it never does). Fixed before kick-off. */
     private SightAdaptation sight;
@@ -689,6 +693,10 @@ public final class TeamTacticsComponent implements Component, HashedComponent {
             if (styleOrdered) {
                 h.mix("tac.styleOrdered", 1);
             }
+        }
+        if (trapFrom != Long.MIN_VALUE) { // TAC66-07: a side that never sprang the trap hashes as before
+            h.mix("tac.trapFrom", trapFrom);
+            h.mix("tac.trapUntil", trapUntil);
         }
     }
 }

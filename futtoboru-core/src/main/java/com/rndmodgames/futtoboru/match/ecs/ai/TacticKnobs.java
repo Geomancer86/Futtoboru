@@ -70,7 +70,10 @@ public final class TacticKnobs {
         // TAC66-12 (appended likewise): the set-piece routines, codes picking the side's restart tree (0: the base
         // tree; BtLeaves#CORNER_ROUTINES etc. by index + 1): corners (near post, far post, short), free kicks near
         // goal (shoot, cross, work it), throw-ins (long throw)
-        CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine");
+        CORNER_ROUTINE("cornerRoutine"), FREE_KICK_ROUTINE("freeKickRoutine"), THROW_ROUTINE("throwRoutine"),
+        // TAC66-07 (appended likewise): the back four's coordinated step-up for offside (D84 Q-4), a share of
+        // AiParams#trapStepM; set by the offsideTrap step's backFour form (a back-four shape under the two-opponent law)
+        TRAP_STEP("trapStep");
 
         public final String id;
 
@@ -342,6 +345,14 @@ public final class TacticKnobs {
                         : restart == com.rndmodgames.futtoboru.match.ecs.pitch.RestartType.THROW_IN.ordinal()
                                 ? Knob.THROW_ROUTINE : null;
         return k == null ? 0 : (int) Math.round(team[k.ordinal()]);
+    }
+
+    /**
+     * TAC66-07: the back four's step-up ordered (a share of {@code AiParams#trapStepM}), 0 when none: the static line
+     * and its jitter play as before.
+     */
+    public double trapStep() {
+        return neutral ? 0 : team[Knob.TRAP_STEP.ordinal()];
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

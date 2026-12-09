@@ -668,6 +668,12 @@ public final class EcsMatchEngineAdapter implements MatchEngine {
             for (Map.Entry<String, Double> k : step.ecs().knobs().entrySet()) {
                 team.merge(k.getKey(), k.getValue(), Double::sum);
             }
+            if (step.backFour() != null && effect.backFour(setting.id())) {
+                // TAC66-07: the step's back-four form, as the compiler decided it (the instant result reads the same)
+                for (Map.Entry<String, Double> k : step.backFour().ecs().knobs().entrySet()) {
+                    team.merge(k.getKey(), k.getValue(), Double::sum);
+                }
+            }
         }
         Map<Position, Map<String, Double>> notes = new TreeMap<>();
         if (tactic != null) {

@@ -76,20 +76,23 @@ public final class TacticEffect {
             knobs = Collections.unmodifiableMap(new TreeMap<>(knobs));
         }
     }
+    /** TAC66-07: the settings whose step plays its back-four form (the shape and the dated law allow it). */
+    private final List<String> backFour;
 
     TacticEffect(String tacticId, Map<String, String> steps, List<Fallback> fallbacks, double attack, double defence,
             double variance, Map<String, Factors> conditions, Map<String, Double> ecsKnobs, List<String> ecsPlans,
             List<Counter> counters, double familiarity, double cohesion, double adherence,
             List<String> anachronisms, Understood understood) {
         this(tacticId, steps, fallbacks, attack, defence, variance, conditions, ecsKnobs, ecsPlans, counters,
-                familiarity, cohesion, adherence, anachronisms, understood, List.of());
+                familiarity, cohesion, adherence, anachronisms, understood, List.of(), List.of());
     }
 
     TacticEffect(String tacticId, Map<String, String> steps, List<Fallback> fallbacks, double attack, double defence,
             double variance, Map<String, Factors> conditions, Map<String, Double> ecsKnobs, List<String> ecsPlans,
             List<Counter> counters, double familiarity, double cohesion, double adherence,
-            List<String> anachronisms, Understood understood, List<SlotRole> roles) {
+            List<String> anachronisms, Understood understood, List<SlotRole> roles, List<String> backFour) {
         this.roles = List.copyOf(roles);
+        this.backFour = backFour == null ? List.of() : List.copyOf(backFour);
         this.tacticId = tacticId;
         this.understood = understood != null ? understood : Understood.NEUTRAL;
         this.steps = Collections.unmodifiableMap(new TreeMap<>(steps));
@@ -255,6 +258,15 @@ public final class TacticEffect {
         return null;
     }
 
+    /**
+     * TAC66-07: true when {@code setting}'s step plays its back-four form ({@code backFour} in {@code options.json}):
+     * both engines read it, the instant result through the multipliers already in this effect, the ECS engine through
+     * the form's knobs (INST-PAR).
+     */
+    public boolean backFour(String setting) {
+        return backFour.contains(setting);
+    }
+
     /** TAC66-04: the factors for the second half when the side led at the interval (neutral when none). */
     public Factors ahead() {
         return conditions.getOrDefault(TacticCatalogue.AHEAD, Factors.NEUTRAL);
@@ -293,7 +305,7 @@ public final class TacticEffect {
                 && conditions.equals(e.conditions) && ecsKnobs.equals(e.ecsKnobs)
                 && java.util.Objects.equals(ecsPlans, e.ecsPlans) && Double.compare(familiarity, e.familiarity) == 0
                 && Double.compare(cohesion, e.cohesion) == 0 && Double.compare(adherence, e.adherence) == 0
-                && understood.equals(e.understood) && roles.equals(e.roles);
+                && understood.equals(e.understood) && roles.equals(e.roles) && backFour.equals(e.backFour);
     }
 
     @Override
