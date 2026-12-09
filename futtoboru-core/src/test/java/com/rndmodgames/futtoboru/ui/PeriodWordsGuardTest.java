@@ -56,7 +56,9 @@ public class PeriodWordsGuardTest {
 
     /** A key prefix any key of which may keep a banned word, and why. */
     private static final Map<String, String> EXCEPTION_PREFIXES = Map.ofEntries(
-            Map.entry("watch_board_", "TB-10b: the board pop-out of the substitute picker, which no match before 1965 opens"),
+            Map.entry("nat19_", "NAT-19: the national match day, played only by the holder of a manager-mode national post"),
+            Map.entry("nat_aim_", "NAT-20: the Association's aims, set only for a manager-mode national post"),
+            Map.entry("watch_board_","TB-10b: the board pop-out of the substitute picker, which no match before 1965 opens"),
             Map.entry("nat_post_","NAT-14a: the national post letters, written only for a manager-mode selection row (committee years have no post)"),
             Map.entry("nat_desk_", "NAT-14a: the national desk, shown only to a holder of a manager-mode national post"),
             Map.entry("dashboard_national", "NAT-14a: Home line of a national post holder (manager-mode rows only)"),
