@@ -102,8 +102,9 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG66SQR | redo of held RB3-ARG66SQ (Primera 1966 squads) under the WS identity rule, method of RB3-ARG67SQR | merged (research ffa3e8839) | 20 clubs, 538 new sourced men, 45 same-club merges (one surname-only: Dieguez into Omar Dieguez, Argentinos), validator 0 |
 | RB3-ARG69SQR | redo of held RB3-ARG69SQ (Primera 1969-70 squads) under the WS identity rule | running | `b3/R-RB3-ARG69SQR` |
 | RB3-ARG71SQR | redo of held RB3-ARG71SQ (Primera 1971-72 squads) under the WS identity rule | running | `b3/R-RB3-ARG71SQR` |
-| RB3-ARG73SQR | redo of RB3-ARG73SQ (Primera 1973 squads; name-matched, treat as held) under the WS identity rule | running | `b3/R-RB3-ARG73SQR` |
+| RB3-ARG73SQR | redo of RB3-ARG73SQ (Primera 1973 squads; name-matched, treat as held) under the WS identity rule | merged (research 04e5ecc84) | 30 clubs, 827 new sourced men, 64 same-club merges; 1 fold-order club error (cipolletti); Racing Nacional r6 line-up not printed |
 | RB3-ARG74SQR | redo of RB3-ARG74SQ (Primera 1974 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG74SQR` |
+| RB3-ARG75SQR | redo of RB3-ARG75SQ (Primera 1975 squads; name-matched, treat as held) under the WS identity rule, method of RB3-ARG76SQ | running | `b3/R-RB3-ARG75SQR` |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
