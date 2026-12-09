@@ -1065,9 +1065,8 @@
             "ref": "Modern-game team instructions (tempo, counter-attack, keeping the ball, pressing high, mixed marking, set-piece routines) from the 4-2-4 era on; gate 1958 placeholder (verify, RP-40); TACTICS_MODERN.md section 1"
           },
           "fromSeason": 1958,
-          "needsEngine": true,
           "gateKey": "tac_why_closing_presshigh",
-          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM (TAC66-06).",
+          "note": "TAC66-04: placeholder (D30); ECS knob pressFromM, played by TAC66-06 (the press zone).",
           "instant": {
             "attack": 1.0,
             "defence": 1.03,

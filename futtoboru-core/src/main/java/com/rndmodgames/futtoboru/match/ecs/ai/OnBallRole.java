@@ -200,7 +200,8 @@ final class OnBallRole {
                 < AiGeometry.dist(cx, cy, pc.ballX, pc.ballY);
         boolean danger = c.hl + s * pc.ballX < p.dangerM; // within dangerM of his own goal line: he must go in
         long tick = c.world.tickCount();
-        if (pounce || danger) {
+        // TAC66-06: in his side's press zone he goes in at once (closing down, not jockeying)
+        if (pounce || danger || c.inPressZone(i)) {
             brain.jockeyUntil = 0;
             return false;
         }
