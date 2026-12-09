@@ -83,7 +83,7 @@ class SplitYearCareerTests extends BaseTest {
     static void run() {
         app = new Futtoboru(SEED);
         app.prepareNewGame(SEED, "1965");
-        DatabaseLoader db = DatabaseLoader.getInstance();
+        final DatabaseLoader db = DatabaseLoader.getInstance();
         Season season = db.getSeasonByDataId("1965");
         Country argentina = db.getCountryByDataId("argentina");
         Person owner = new Person();
@@ -104,6 +104,18 @@ class SplitYearCareerTests extends BaseTest {
             rollInto(year + 1);
         }
         for (int year = 1967; year <= 1972; year++) {
+            if (year == 1967) {
+                // ARG67-10b: the board's objectives of 1967, set as the season opens, for a Metropolitano club and the interior
+                for (String d : List.of("boca-juniors", INTERIOR)) {
+                    Club club = db.getClubByDataId(d);
+                    Club inGame = club != null ? game.getClubById(club.getId()) : null;
+                    if (inGame != null) {
+                        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.ensure(game, inGame,
+                                Futtoboru.randomOf(app));
+                        com.rndmodgames.futtoboru.engine.committee.RouteGoals.assign(game, inGame, inGame.getCommittee(), 1967);
+                    }
+                }
+            }
             if (year <= 1969) {
                 years.put(year, playSplitYear(year));
             } else {
@@ -115,6 +127,24 @@ class SplitYearCareerTests extends BaseTest {
             }
         }
         history = HistoryProvider.forGame(game, db.getGameData());
+    }
+
+    private static final String INTERIOR = "club-atletico-san-martin-mendoza";
+
+    /** ARG67-10b: the 1967 objectives of a Metropolitano club and an interior club (a Regional winner) are set and settled */
+    @Test
+    void the1967RouteObjectivesOfAMetropolitanoClubAndAnInteriorClubSettle() {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        for (String d : List.of("boca-juniors", INTERIOR)) {
+            Club c = game.getClubById(db.getClubByDataId(d).getId());
+            com.rndmodgames.futtoboru.data.RouteGoalState s = c.getCommittee().getRoute();
+            assertNotNull(s, d + ": a 1967 objective");
+            assertEquals(SplitYear.nacionalId(ForeignLeagues.ARGENTINA, 1967), s.target, d);
+            assertNotNull(s.result, d + ": settled by its target's entry, not left dangling");
+        }
+        Club inland = game.getClubById(db.getClubByDataId(INTERIOR).getId());
+        assertEquals(com.rndmodgames.futtoboru.engine.committee.RouteGoals.QUALIFIED, inland.getCommittee().getRoute().result,
+                "a group of one's winner enters the Nacional");
     }
 
     @AfterAll

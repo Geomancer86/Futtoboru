@@ -611,6 +611,7 @@ public final class SplitYear {
     private static CompetitionEdition openRegional(SaveGame game, Competition record, Qualification.Rule entry, int year,
             RegionalStage stage, LocalDate by) {
         Map<String, List<Long>> groups = new java.util.TreeMap<>();
+        Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
         for (Qualification.Edge e : entry.edges(Qualification.INVITATION)) {
             if (e.stage() == null || e.stage().length() < 2 || e.clubs() == null) {
                 continue;
@@ -619,9 +620,11 @@ public final class SplitYear {
                 Long c = worldClub(game, d);
                 if (c != null) {
                     groups.computeIfAbsent(e.stage(), k -> new ArrayList<>()).add(c);
+                    picks.putIfAbsent(c, e);
                 }
             }
         }
+        com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, picks); // ARG67-10b
         if (groups.isEmpty()) {
             return null;
         }
@@ -944,13 +947,11 @@ public final class SplitYear {
         Map<String, List<Long>> winners = regionalWinners(game, split.second(), year);
         List<Long> clubs = nacionalClubs(metro, split.first(), entry, year, split.secondClubs(year),
                 d -> worldClub(game, d), petit, winners);
-        // ARG67-10: each club's route objective to this competition is settled by the entry just made
+        // ARG67-10b: each club's route objective to this competition is settled by the entry just made
         if (entry != null) {
-            Map<Long, Qualification.Edge> picks = Qualification.resolve(entry,
+            com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, Qualification.resolve(entry,
                     new MetroOutcomes(metro, split.first(), d -> worldClub(game, d), petit, winners), year,
-                    id -> true, 0).picks();
-            com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, split.second(), year, picks,
-                    game.getGameDate() != null ? game.getGameDate() : split.secondOpening(year).atStartOfDay());
+                    id -> true, 0).picks());
         }
         CompetitionEdition ed = new CompetitionEdition();
         ed.setId(game.getIdAllocator().nextId());

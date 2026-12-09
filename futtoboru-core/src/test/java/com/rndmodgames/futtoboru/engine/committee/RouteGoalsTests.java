@@ -113,6 +113,32 @@ class RouteGoalsTests extends BaseTest {
         assertTrue(news.stream().anyMatch(n -> n.contains("qualified")) && news.stream().anyMatch(n -> n.contains("missed")));
     }
 
+    /** ARG67-10b: a cup-style target (not any Nacional) is settled by the common entry point, the rule's own target */
+    @Test
+    void anObjectiveForAnyTargetIsSettledWhenItsEntryResolves() {
+        Qualification.Rule row = rows().get(0);
+        RouteGoals.assign(game, mine, mine.getCommittee(), 2001, rows());
+        RouteGoals.assign(game, ai, ai.getCommittee(), 2001, rows());
+        Map<Long, Qualification.Edge> picks = new LinkedHashMap<>();
+        picks.put(mine.getId(), row.edges().get(0));
+        RouteGoals.settle(game, row, 2001, picks);
+        assertEquals(RouteGoals.QUALIFIED, mine.getCommittee().getRoute().result);
+        assertEquals(RouteGoals.MISSED, ai.getCommittee().getRoute().result);
+        assertNotNull(mine.getCommittee().getRoute().resultOn);
+    }
+
+    @Test
+    void anObjectiveStillUnsettledWhenTheSeasonTurnsIsMissed() {
+        ClubCommittee c = mine.getCommittee();
+        RouteGoals.assign(game, mine, c, 2001, rows());
+        java.time.LocalDateTime day = game.getGameDate();
+        RouteGoals.closeSeason(game, mine, c, 2001, day, false, null);
+        assertNull(c.getRoute().result, "same season: still open");
+        RouteGoals.closeSeason(game, mine, c, 2002, day, false, null);
+        assertEquals(RouteGoals.MISSED, c.getRoute().result);
+        assertTrue(c.getRoute().announced, "the board reacted once");
+    }
+
     @Test
     void noRowNamingTheClubSetsNoObjective() {
         ClubCommittee c = mine.getCommittee();

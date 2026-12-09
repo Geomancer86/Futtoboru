@@ -180,6 +180,7 @@ public final class CommitteeManager {
         }
 
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
+        RouteGoals.closeSeason(game, club, c, year, today, ours, messages); // ARG67-10b: no dangling objective
         if (newSeason && c.getSeasonYear() != null && !Objects.equals(c.getReviewedYear(), c.getSeasonYear())) {
             if (leagueSeasonPending(league, c.getSeasonYear()) && today.toLocalDate().isBefore(SeasonWindow.leagueWaitEnds(today.getYear()))) {
                 newSeason = false; // the League season runs into April: judge it when its table is final

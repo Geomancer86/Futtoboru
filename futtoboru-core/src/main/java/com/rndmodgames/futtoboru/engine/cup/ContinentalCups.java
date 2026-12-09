@@ -178,6 +178,9 @@ public final class ContinentalCups {
                         edges.put(entrant.getId(), en.edge());
                     }
                 }
+                // ARG67-10b: the board's route objective to this competition is settled by the entry just made
+                com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, c.id(),
+                        ContinentalSeasonKeys.startYear(key), edges, date.atStartOfDay());
                 field(game, c, key, clubs, history, date, random, gameData);
                 made.add(create(game, c, key, clubs, date, random, data, edges));
             }

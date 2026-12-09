@@ -48,9 +48,15 @@ public final class RouteGoals {
 
     static void assign(SaveGame game, Club club, ClubCommittee c, int year, List<Qualification.Rule> rules) {
         League league = CommitteeManager.leagueOf(game, club);
+        String leagueId = league != null ? com.rndmodgames.futtoboru.engine.season.Leagues.declaredIdOf(game, league) : null;
+        java.util.Set<String> entered = RouteGoal.enteredBy(rules, club.getDataId());
+        com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.Split split = leagueId != null
+                ? com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.split(leagueId, year) : null;
+        if (split != null) {
+            entered.add(split.first()); // a split year's league is played as its first competition (the Metropolitano)
+        }
         RouteGoal.Goal g = rules.isEmpty() || club.getDataId() == null ? null
-                : RouteGoal.pick(rules, club.getDataId(), league != null ? com.rndmodgames.futtoboru.engine.season.Leagues.declaredIdOf(game, league) : null,
-                        RouteGoal.enteredBy(rules, club.getDataId()), c.getTargetPosition());
+                : RouteGoal.pick(rules, club.getDataId(), leagueId, entered, c.getTargetPosition());
         c.setRoute(g == null ? null : state(g, year));
     }
 
@@ -129,6 +135,29 @@ public final class RouteGoals {
             s.resultSource = e != null ? e.source() : null;
             s.resultOn = on.toLocalDate();
         }
+    }
+
+    /** ARG67-10b: {@link #settle} for a resolved qualification row, dated by the game's day. */
+    public static void settle(SaveGame game, Qualification.Rule rule, int year, Map<Long, Qualification.Edge> picks) {
+        if (game == null || rule == null) {
+            return;
+        }
+        settle(game, rule.to(), year, picks, game.getGameDate() != null ? game.getGameDate() : LocalDate.of(year, 1, 1).atStartOfDay());
+    }
+
+    /**
+     * ARG67-10b: the season turned: an objective of an earlier year still unsettled never saw its target open with the
+     * club in it, so it is missed (no dangling objectives); the board reacts as for any settled one.
+     */
+    public static void closeSeason(SaveGame game, Club club, ClubCommittee c, int year, LocalDateTime today, boolean ours,
+            MessageManager messages) {
+        RouteGoalState s = c.getRoute();
+        if (s == null || s.result != null || s.year >= year) {
+            return;
+        }
+        s.result = MISSED;
+        s.resultOn = today.toLocalDate();
+        daily(game, club, c, today, ours, messages);
     }
 
     /** Each day: the board reacts to a settled objective once (confidence, and a letter for the player). */
