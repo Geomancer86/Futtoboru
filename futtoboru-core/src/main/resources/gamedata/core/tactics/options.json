@@ -60,7 +60,8 @@
     "tempo",
     "counterS",
     "keepBall",
-    "restartDelayS"
+    "restartDelayS",
+    "trapStep"
   ],
   "groups": [
     {
@@ -901,6 +902,25 @@
             "knobs": {
               "lineBiasM": 10,
               "offsideLineNoise": 0.15
+            }
+          },
+          "backFour": {
+            "note": "TAC66-07 (D84 Q-4): the step's second meaning for a back four (two centre halves between the full backs) under the two-opponent offside law: the four step up together when the ball goes back or square, called by the centre back who leads the line; a man out of step (the backs' cohesion and the side's familiarity) plays the runners on. Replaces the jitter of the static line for that shape; the old shapes keep the 1907 form. Numbers placeholder (D30).",
+            "source": {
+              "tag": "M",
+              "ref": "Offside law of June 1925, two opponents (era/events.json ifab-1925-offside-two); the coordinated offside trap of the flat back four (Wilson, Inverting the Pyramid, 2008, on the 1960s back four; https://en.wikipedia.org/wiki/Offside_trap)"
+            },
+            "eraFrom": "ifab-1925-offside-two",
+            "fromSeason": 1925,
+            "instant": {
+              "attack": 1.0,
+              "defence": 1.01,
+              "variance": 0.02
+            },
+            "ecs": {
+              "knobs": {
+                "trapStep": 1
+              }
             }
           }
         }

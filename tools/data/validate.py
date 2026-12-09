@@ -5197,8 +5197,44 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             for k in p:
                 if k not in ("id", "labelKey", "doesKey", "counterKey", "source", "fromSeason", "untilSeason",
                              "shape", "legacyStyle", "instruction", "note", "instant", "ecs", "eraFrom", "eraUntil",
-                             "gateKey", "needsEngine", "countryFrom"):
+                             "gateKey", "needsEngine", "countryFrom", "backFour"):
                     rep.error(pw, f"unknown field `{k}`")
+            # TAC66-07: a step's second meaning for a flat back four, with its own dated gate, instant and ecs blocks
+            bf = p.get("backFour")
+            if bf is not None:
+                bw = f"{pw}.backFour"
+                if not isinstance(bf, dict):
+                    rep.error(bw, "must be an object")
+                    bf = {}
+                for k in bf:
+                    if k not in ("note", "source", "eraFrom", "fromSeason", "instant", "ecs"):
+                        rep.error(bw, f"unknown field `{k}`")
+                source(bf.get("source"), bw)
+                bfr, bev = bf.get("fromSeason"), bf.get("eraFrom")
+                if not is_int(bfr) or not 1888 <= bfr <= 2100:
+                    rep.error(bw, "`fromSeason` must be a season start year within the data range (1888 on)")
+                elif bev is not None and (era_seasons is None or bev not in era_seasons):
+                    rep.error(bw, f"`eraFrom` `{bev}` is not an era event (core era/events.json)")
+                elif bev is not None and bfr != era_seasons[bev]:
+                    rep.error(bw, f"`fromSeason` {bfr} differs from era event `{bev}` (season {era_seasons[bev]})")
+                bi = bf.get("instant")
+                if not isinstance(bi, dict) or bi.get("conditions"):
+                    rep.error(bw, "needs an `instant` block without conditions")
+                else:
+                    factors(bi, f"{bw}.instant")
+                    bv = bi.get("variance", 0)
+                    if not is_num(bv) or not -0.1 <= bv <= 0.15:
+                        rep.error(f"{bw}.instant", "`variance` must be a number -0.1..0.15")
+                be = bf.get("ecs")
+                bk = be.get("knobs") if isinstance(be, dict) else None
+                if not isinstance(bk, dict) or not bk or any(k != "knobs" for k in be):
+                    rep.error(bw, "needs an `ecs` block with `knobs` only")
+                else:
+                    for k, v in bk.items():
+                        if k not in knobs or not is_num(v) or v == 0:
+                            rep.error(f"{bw}.ecs.knobs", f"`{k}`: a known knob with a non-zero delta")
+                if pid == s.get("default"):
+                    rep.error(bw, "a default step cannot have a back-four form (it must stay neutral)")
             ref = f"{sid}:{pid}"
             if ref in steps:
                 rep.error(pw, "duplicate step")

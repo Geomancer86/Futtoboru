@@ -20,6 +20,8 @@ final class OffBallRole {
     /** TAC-03 (placeholder D30): the offside line's step, metres per unit of noise, and its beat in ticks. */
     static final double LINE_NOISE_M = 10;
     static final long LINE_BEAT_TICKS = 60;
+    /** TAC66-07: places on a sheet. */
+    private static final int SLOTS = 11;
     /**
      * ERA-25 (placeholder D30): with a third back the full backs' width grows by this share (2-3-5 backs at a quarter of
      * half the width go out to about 0.45, toward the wingers they now mark; Herbert Chapman, Wikipedia: "the
@@ -290,7 +292,7 @@ final class OffBallRole {
                 double my = manY + uy / n * goalSide;
                 double w = AiGeometry.clamp01(weight
                         * (1 + p.markingWeightGain * (c.skill[i].marking - 0.5))); // B-14: marking
-                tx = ax + (mx - ax) * w;
+                tx = trapping ? ax : ax + (mx - ax) * w; // TAC66-07: stepping up he leaves his man for the line
                 ty = ay + (my - ay) * w;
             }
         }
@@ -327,7 +329,8 @@ final class OffBallRole {
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         boolean danger = tc.attackSign * pc.ballX < -c.hl + 35;
         double recover = p.positioningRecoverM * (1.5 - c.skill[i].positioning); // B-14: positioning
-        c.go(i, tx, ty, (far > recover || danger) && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+        boolean sharp = far > recover || danger || trapping; // TAC66-07: the step-up is made at speed
+        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
     }
 
     /**
@@ -419,8 +422,96 @@ final class OffBallRole {
         return otherwise;
     }
 
+    /**
+     * TAC66-07: the man who calls side {@code team}'s offside trap: of its two centre halves on the field, the better
+     * leader (the first in slot order on a tie); -1 when the shape is not a flat back four (four in the back line, two
+     * centre halves, no sweeper) or neither centre half is on the field. The old shapes never get here.
+     */
+    int trapLeader(int team, TeamTacticsComponent tc) {
+        int backs = 0;
+        int centre = 0;
+        int leader = -1;
+        for (int s = 0; s < SLOTS; s++) {
+            Position at = tc.slot(s).position();
+            if (at == Position.SWEEPER) {
+                return -1;
+            }
+            if (at.getLine() == Position.Line.BACK) {
+                backs++;
+            }
+            if (at == Position.CENTRE_HALF) {
+                centre++;
+                int k = c.member[team][s];
+                if (k >= 0 && c.onField(k) && (leader < 0 || c.skill[k].leadership > c.skill[leader].leadership)) {
+                    leader = k;
+                }
+            }
+        }
+        return backs == 4 && centre == 2 ? leader : -1;
+    }
+
+    /**
+     * TAC66-07: metres player i steps up with the trap now: the knob's share of {@link AiParams#trapStepM}. The leader
+     * calls it when he sees the ball go back or square ahead of the line, and the four hold the higher line for
+     * {@link AiParams#trapHoldS} after his last call ({@link TeamTacticsComponent#trapUntil}); else 0. On each call one
+     * man may miss it, by a counter hash of the call's tick (no draw) against a chance that grows with the backs'
+     * cohesion and the side's familiarity deficits; he holds his place and plays the runners on.
+     */
+    double trapStep(int i, TeamTacticsComponent tc, TacticKnobs tk, int leader) {
+        PerceptionComponent lp = c.perception[leader];
+        int s = tc.attackSign;
+        double vx = s * lp.ballVx;
+        double vy = lp.ballVy;
+        double speed = Math.sqrt(vx * vx + vy * vy);
+        long now = c.world.tickCount();
+        if (speed >= p.trapTriggerSpeed && vx >= -p.trapSquareShare * speed
+                && s * lp.ballX >= s * c.body[leader].x + p.trapBallAheadM) {
+            if (now >= tc.trapUntil) {
+                tc.trapFrom = now; // a new call
+            }
+            tc.trapUntil = now + c.secondsToTicks(p.trapHoldS);
+        }
+        if (now >= tc.trapUntil) {
+            return 0;
+        }
+        int team = c.side[i];
+        TeamUnderstanding u = tc.understanding();
+        double deficit = Math.max(u.cohesionDeficit(u.backs()), u.familiarityDeficit(u.kickOff()));
+        double chance = p.trapMisstepBase + p.trapMisstepGain * deficit;
+        long h = com.rndmodgames.futtoboru.engine.random.SplittableRandomSource.mix64(tc.trapFrom * 0x9E3779B9L
+                + team * 31L + 0x7A9L);
+        if ((h & 0xFFFF) / 65536.0 < chance && i == misstep(team, tc, leader, h >>> 16)) {
+            return 0;
+        }
+        return p.trapStepM * tk.trapStep();
+    }
+
+    /** TAC66-07: the back-line man (not the leader) who misses the step for hash {@code h}, -1 with none on the field. */
+    private int misstep(int team, TeamTacticsComponent tc, int leader, long h) {
+        int n = 0;
+        for (int pass = 0; pass < 2; pass++) {
+            int pick = pass == 0 ? -1 : (int) Long.remainderUnsigned(h, n);
+            int seen = 0;
+            for (int s = 0; s < SLOTS; s++) {
+                int k = c.member[team][s];
+                if (tc.slot(s).position().getLine() == Position.Line.BACK && k >= 0 && k != leader && c.onField(k)) {
+                    if (seen++ == pick) {
+                        return k;
+                    }
+                }
+            }
+            n = seen;
+            if (n == 0) {
+                return -1;
+            }
+        }
+        return -1;
+    }
+
     /** TAC-08: the across drift of the anchor being built (a confusion spell), metres. */
     private double confusedDy;
+    /** TAC66-07: the man whose anchor was just built is stepping up with the trap (he leaves his man for the line). */
+    private boolean trapping;
 
     void anchor(int i, int slot, boolean attacking, double ballX, double ballY) {
         TeamTacticsComponent tc = c.tactics[c.side[i]];
@@ -488,8 +579,17 @@ final class OffBallRole {
                 x += tk.of(TacticKnobs.Knob.BACK_LINE_M, sl.position()); // ENG-SIGHT-c: the backs hold deeper in fog
             }
         }
+        trapping = false;
         if (line == Position.Line.BACK && !attacking) {
             double noise = tk.neutral() ? 0 : tk.value(TacticKnobs.Knob.OFFSIDE_LINE_NOISE);
+            int leader = tk.trapStep() == 0 || anchors == null ? -1 : trapLeader(c.side[i], tc);
+            if (leader >= 0) {
+                // TAC66-07: the back four steps up together on its leader's call, in place of the static jitter
+                noise = 0;
+                double step = trapStep(i, tc, tk, leader);
+                trapping = step > 0;
+                x += step;
+            }
             TeamUnderstanding u = tc.understanding();
             if (!u.neutral()) {
                 // TAC-08: backs new to each other step up out of time with one another

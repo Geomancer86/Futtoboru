@@ -60,7 +60,10 @@ public final class TacticKnobs {
         // each ECS card TAC66-05..08 reads them): closing down starts past this depth (m), time on the ball before the
         // pass (-1 patient, 1 quick), the counter-attack window, keeping the ball when ahead, slower dead balls (s)
         PRESS_FROM_M("pressFromM"), TEMPO("tempo"), COUNTER_S("counterS"), KEEP_BALL("keepBall"),
-        RESTART_DELAY_S("restartDelayS");
+        RESTART_DELAY_S("restartDelayS"),
+        // TAC66-07 (appended likewise): the back four's coordinated step-up for offside (D84 Q-4), a share of
+        // AiParams#trapStepM; set by the offsideTrap step's backFour form (a back-four shape under the two-opponent law)
+        TRAP_STEP("trapStep");
 
         public final String id;
 
@@ -238,6 +241,14 @@ public final class TacticKnobs {
      */
     public int fullBackDuty() {
         return neutral ? 0 : (int) Math.round(team[Knob.FULL_BACK_DUTY.ordinal()]);
+    }
+
+    /**
+     * TAC66-07: the back four's step-up ordered (a share of {@code AiParams#trapStepM}), 0 when none: the static line
+     * and its jitter play as before.
+     */
+    public double trapStep() {
+        return neutral ? 0 : team[Knob.TRAP_STEP.ordinal()];
     }
 
     /** ERA-25: the side's best free kicker takes every free kick it is given. */

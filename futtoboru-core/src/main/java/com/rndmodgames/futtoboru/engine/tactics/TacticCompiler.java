@@ -9,6 +9,7 @@ import java.util.TreeMap;
 
 import com.rndmodgames.futtoboru.data.Position;
 import com.rndmodgames.futtoboru.data.Tactic;
+import com.rndmodgames.futtoboru.data.TeamShape;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Factors;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.PlaceNote;
 import com.rndmodgames.futtoboru.engine.tactics.TacticCatalogue.Setting;
@@ -64,9 +65,13 @@ public final class TacticCompiler {
         Map<String, Double> knobs = new TreeMap<>();
         Set<String> plans = null;
         List<String> anachronisms = new ArrayList<>();
+        List<Setting> withFour = new ArrayList<>();
         for (Setting setting : catalogue.settings()) {
             Step step = chosen(t, setting, catalogue, ctx, fallbacks, anachronisms);
             steps.put(setting.id(), step.id());
+            if (step.backFour() != null) {
+                withFour.add(setting);
+            }
             TacticCatalogue.Instant in = step.instant();
             attack *= scaled(in.attack(), adherence);
             defence *= scaled(in.defence(), adherence);
@@ -84,6 +89,25 @@ public final class TacticCompiler {
                     plans = new LinkedHashSet<>();
                 }
                 plans.addAll(step.ecs().plans());
+            }
+        }
+        // TAC66-07: a step's back-four form plays on top of it when the shape played is a flat back four and the form's
+        // own dated law is in force (the offside trap's step-up: two-opponent offside, D84 Q-4)
+        List<String> backFour = new ArrayList<>();
+        TeamShape played = playedShape(t, steps, catalogue);
+        for (Setting setting : withFour) {
+            Step four = setting.step(steps.get(setting.id())).backFour();
+            if (played == null || !played.backFour() || !TacticEra.checkStep(setting, four.id(), four, ctx.season(),
+                    ctx.country(), ctx.anachronism()).allowed()) {
+                continue;
+            }
+            backFour.add(setting.id());
+            TacticCatalogue.Instant in = four.instant();
+            attack *= scaled(in.attack(), adherence);
+            defence *= scaled(in.defence(), adherence);
+            variance += adherence == 1.0 ? in.variance() : in.variance() * adherence;
+            for (Map.Entry<String, Double> k : four.ecs().knobs().entrySet()) {
+                knobs.merge(k.getKey(), k.getValue(), Double::sum);
             }
         }
         for (Map.Entry<String, String> n : t.getNotes().entrySet()) {
@@ -113,7 +137,14 @@ public final class TacticCompiler {
         }
         return new TacticEffect(t.getId(), steps, fallbacks, a, d, variance, conds, knobs,
                 plans == null ? null : new ArrayList<>(plans), catalogue.counters(), familiarity, cohesion, adherence,
-                anachronisms, u);
+                anachronisms, u, backFour);
+    }
+
+    /** TAC66-07: the shape the compiled tactic plays (its shape step's, the era fallback included). */
+    private static TeamShape playedShape(Tactic t, Map<String, String> steps, TacticCatalogue catalogue) {
+        String id = steps.get(TacticCatalogue.SHAPE);
+        Step step = id == null ? null : catalogue.step(TacticCatalogue.SHAPE, id);
+        return step != null && step.shape() != null ? step.shape() : t.getShape();
     }
 
     /**
