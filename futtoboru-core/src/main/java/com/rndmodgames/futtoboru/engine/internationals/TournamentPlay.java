@@ -85,7 +85,7 @@ public final class TournamentPlay {
     private static void playDue(SaveGame game, LocalDate day, RandomSource root, GameData data, String competition,
             TournamentState state, Predicate<String> managed, long seed, List<TournamentState.Match> out) {
         NationalData national = NationalData.of(data);
-        NationalData.Competition meta = national.competition(competition);
+        NationalData.Competition meta = Tournament.meta(data, competition);
         boolean finalReplay = meta != null && meta.rules().finalReplay();
         Map<String, Double> strength = new LinkedHashMap<>();
         for (NationalData.Side s : national.sides()) {

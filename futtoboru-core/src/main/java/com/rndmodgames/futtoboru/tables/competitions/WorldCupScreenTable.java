@@ -135,7 +135,7 @@ public class WorldCupScreenTable extends VisTable {
     private void roundRobins(SaveGame save, LocalDate today, float pad) {
         List<Tournament.Result> all = overrideRoundRobins != null ? overrideRoundRobins : Tournament.all(save);
         for (Tournament.Result r : all) {
-            if (!r.roundRobin() || (overrideRoundRobins == null && !WorldCupView.offered(r, today))) {
+            if (!r.roundRobin() || r.qualifying() || (overrideRoundRobins == null && !WorldCupView.offered(r, today))) {
                 continue;
             }
             RoundRobinTable table = RoundRobinTable.of(r, today);

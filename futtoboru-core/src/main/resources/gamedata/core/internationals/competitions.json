@@ -13,12 +13,27 @@
     "format": [
       {
         "from": "1884-01-01",
+        "until": "1966-01-01",
         "pointsForWin": 2,
         "tieBreaks": [
           "shared-title"
         ],
         "sources": [
           "https://en.wikipedia.org/wiki/British_Home_Championship"
+        ]
+      },
+      {
+        "from": "1966-01-01",
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "shared-title"
+        ],
+        "editionsFrom": 1966,
+        "editionsUntil": 1975,
+        "open": "10-02",
+        "matchdayGapDays": 56,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
         ]
       }
     ],
@@ -28,7 +43,27 @@
       "docs/design/NATIONAL_SIDES.md",
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-01 (D30): shape only; the 1889-92 fixtures stay in home_championship.json, which CallUps reads. NAT-10: `format` is the dated table rule (2 points a win; equal points share the title, no goal tie-break; the date a goal tie-break came in is not sourced yet, placeholder); the 1965-66 fixtures are tournament_home_championship_1965_66.json. Round robin of four, title shared on level points (NATIONAL_SIDES 4). NAT-D-ENG/SCO (D88): the 1966-67 and 1967-68 editions double as European Nations' Cup qualifying Group 8 (RES-NAT-ENGSCO, two reads); fixtures bunched at the end of the season, sometimes inside a few days."
+    "notes": "NAT-01 (D30): shape only; the 1889-92 fixtures stay in home_championship.json, which CallUps reads. NAT-10: `format` is the dated table rule (2 points a win; equal points share the title, no goal tie-break; the date a goal tie-break came in is not sourced yet, placeholder); the 1965-66 fixtures are tournament_home_championship_1965_66.json. Round robin of four, title shared on level points (NATIONAL_SIDES 4). NAT-D-ENG/SCO (D88): the 1966-67 and 1967-68 editions double as European Nations' Cup qualifying Group 8 (RES-NAT-ENGSCO, two reads); fixtures bunched at the end of the season, sometimes inside a few days. NAT-11 (D30): editions 1966-67 to 1975-76 are generated (all six matches, three matchdays from 2 October, 56 days apart; placeholder dates) from `format` + `entry`; the sourced 1965-66 file wins.",
+    "entry": [
+      {
+        "from": "1884-01-01",
+        "slots": [
+          {
+            "body": "ifab",
+            "count": 4,
+            "teams": [
+              "england",
+              "scotland",
+              "wales",
+              "ireland"
+            ]
+          }
+        ],
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ]
   },
   {
     "id": "world-cup-1966",
@@ -117,6 +152,91 @@
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it."
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. The qualifying results do not yet decide the finals field (the field is drawn from the slots, NAT-12).",
+    "format": [
+      {
+        "from": "1970-01-01",
+        "sides": 16,
+        "groups": 4,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "stages": [
+          "group",
+          "quarter-final",
+          "semi-final",
+          "final"
+        ],
+        "editionsFrom": 1970,
+        "editionsUntil": 1978,
+        "cycleYears": 4,
+        "open": "05-31",
+        "qualifyingOpen": "03-01",
+        "qualifyingYearsBefore": 1,
+        "qualifyingGroupSize": 4,
+        "qualifyingGapDays": 14,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1970-01-01",
+        "until": "1971-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 8,
+            "teams": [
+              "england"
+            ]
+          },
+          {
+            "body": "conmebol",
+            "count": 3
+          },
+          {
+            "body": "concacaf",
+            "count": 1
+          },
+          {
+            "body": "world",
+            "count": 4
+          }
+        ],
+        "hostQualifies": true,
+        "holderQualifies": true,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      },
+      {
+        "from": "1971-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 8
+          },
+          {
+            "body": "conmebol",
+            "count": 3
+          },
+          {
+            "body": "concacaf",
+            "count": 1
+          },
+          {
+            "body": "world",
+            "count": 4
+          }
+        ],
+        "hostQualifies": true,
+        "sources": [
+          "docs/design/NATIONAL_SIDES.md"
+        ]
+      }
+    ]
   }
 ]

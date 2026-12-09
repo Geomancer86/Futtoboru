@@ -141,7 +141,9 @@ class TournamentDataTests extends BaseTest {
     void aFictionalTournamentPlaysFromDataAlone() {
         GameData data = withTestCup();
         List<Tournament.Result> all = Tournament.playAll(data, 5L);
-        assertEquals(3, all.size(), "the shipped Home Championship and 1966 cup and the test cup, each by its own competition id");
+        List<String> got = all.stream().map(Tournament.Result::competition).toList();
+        assertTrue(got.containsAll(List.of("british-home-championship", "world-cup-1966", ID)),
+                "the shipped Home Championship and 1966 cup and the test cup, each by its own competition id (NAT-11 adds generated editions)");
         Tournament.Result cup = Tournament.play(data, ID, 5L);
         assertNotNull(cup);
         assertEquals(ID, cup.competition());

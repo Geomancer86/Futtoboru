@@ -868,7 +868,11 @@ public class GameData {
                 "body", "str", "format", "list:tournament_format", "entry", "list:tournament_entry",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("tournament_format", "from", "date!", "until", "date", "sides", "int", "groups", "int",
-                "pointsForWin", "int", "tieBreaks", "strs", "stages", "strs", "finalReplay", "bool", "sources", "strs!");
+                "pointsForWin", "int", "tieBreaks", "strs", "stages", "strs", "finalReplay", "bool", "sources", "strs!",
+                // NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; open, qualifyingOpen = MM-DD)
+                "editionsFrom", "int", "editionsUntil", "int", "cycleYears", "int", "open", "str",
+                "matchdayGapDays", "int", "qualifyingOpen", "str", "qualifyingYearsBefore", "int",
+                "qualifyingGroupSize", "int", "qualifyingGapDays", "int");
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country");

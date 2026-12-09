@@ -1019,7 +1019,13 @@ SPECS = {
                                   "sources": ("strs", True), "notes": ("str", False)},
     "tournament_format": {"from": ("date", True), "until": ("date", False), "sides": ("int", False),
                           "groups": ("int", False), "pointsForWin": ("int", False), "tieBreaks": ("strs", False),
-                          "stages": ("strs", False), "finalReplay": ("bool", False), "sources": ("strs", True)},
+                          "stages": ("strs", False), "finalReplay": ("bool", False), "sources": ("strs", True),
+                          # NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; `open` and
+                          # `qualifyingOpen` are MM-DD; the gaps are days between matchdays)
+                          "editionsFrom": ("int", False), "editionsUntil": ("int", False),
+                          "cycleYears": ("int", False), "open": ("str", False), "matchdayGapDays": ("int", False),
+                          "qualifyingOpen": ("str", False), "qualifyingYearsBefore": ("int", False),
+                          "qualifyingGroupSize": ("int", False), "qualifyingGapDays": ("int", False)},
     "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
                          "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
                          "seeded": ("bool", False), "sources": ("strs", True)},
@@ -3118,7 +3124,7 @@ def check_national_refs(bodies, comps, editions, authority_ids: set, rep: Report
                 continue
             for e in r.get("entry") or []:
                 for sl in (e.get("slots") or []) if isinstance(e, dict) else []:
-                    if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids:
+                    if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids | {"world"}:
                         rep.error(f"{where}[{i}].entry", f"slot body `{sl['body']}` is not in authorities.json")
     for rows, where in editions:
         for i, r in enumerate(rows):
@@ -3127,7 +3133,7 @@ def check_national_refs(bodies, comps, editions, authority_ids: set, rep: Report
             if r.get("tournament") not in comp_ids:
                 rep.error(f"{where}[{i}].tournament", f"`{r.get('tournament')}` is not in competitions.json")
             for sl in r.get("qualifying") or []:
-                if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids:
+                if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids | {"world"}:
                     rep.error(f"{where}[{i}].qualifying", f"slot body `{sl['body']}` is not in authorities.json")
 
 

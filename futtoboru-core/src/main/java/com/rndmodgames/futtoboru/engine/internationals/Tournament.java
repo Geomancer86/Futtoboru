@@ -79,7 +79,12 @@ public final class Tournament {
 
         /** NAT-10: a round-robin of the data (the Home Championship): a table and a title, no World Cup rounds or call-ups. */
         public boolean roundRobin() {
-            return meta != null && "round-robin".equals(meta.kind());
+            return meta != null && ("round-robin".equals(meta.kind()) || qualifying());
+        }
+
+        /** NAT-11: the qualifying of an edition (generated): played and kept, no finals squad, no screen of its own yet. */
+        public boolean qualifying() {
+            return meta != null && "qualifying".equals(meta.kind());
         }
 
         /** H-14b hook: the first day of the tournament. */
@@ -235,6 +240,23 @@ public final class Tournament {
 
     /** The fixtures of one competition of the loaded data (null: all), by day then id (none when no data). */
     public static List<Fixture> fixtures(GameData data, String competition) {
+        List<Fixture> out = new ArrayList<>(sourced(data, competition));
+        if (data == null || (competition != null && !out.isEmpty())) {
+            return out; // NAT-11: a sourced file always wins over a generated edition
+        }
+        out.addAll(TournamentGen.fixtures(data, competition));
+        out.sort(Comparator.comparing(Fixture::date).thenComparing(Fixture::id));
+        return out;
+    }
+
+    /** NAT-11: the competition record of an id: the data's, else a generated edition's (null when neither). */
+    static NationalData.Competition meta(GameData data, String competition) {
+        NationalData.Competition c = NationalData.of(data).competition(competition);
+        return c != null ? c : TournamentGen.meta(data, competition);
+    }
+
+    /** The fixtures the data holds as files (the sourced editions), by day then id. */
+    static List<Fixture> sourced(GameData data, String competition) {
         List<Fixture> out = new ArrayList<>();
         if (data == null) {
             return out;
@@ -305,10 +327,9 @@ public final class Tournament {
 
     /** Plays the first tournament of the data; null when it holds none. */
     public static Result play(GameData data, long seed) {
-        NationalData national = NationalData.of(data);
         for (String id : competitions(data)) {
-            NationalData.Competition meta = national.competition(id);
-            if (meta == null || !"round-robin".equals(meta.kind())) {
+            NationalData.Competition meta = meta(data, id);
+            if (meta == null || !("round-robin".equals(meta.kind()) || "qualifying".equals(meta.kind()))) {
                 return play(data, id, seed); // NAT-10: a round-robin is not "the" tournament
             }
         }
@@ -323,7 +344,7 @@ public final class Tournament {
         if (fixtures.isEmpty()) {
             return null;
         }
-        NationalData.Competition meta = national.competition(competition);
+        NationalData.Competition meta = meta(data, competition);
         boolean finalReplay = meta != null && meta.rules().finalReplay();
         Map<String, Double> strength = new LinkedHashMap<>();
         for (NationalData.Side s : national.sides()) {
@@ -388,7 +409,7 @@ public final class Tournament {
         if (fixtures.isEmpty()) {
             return null;
         }
-        NationalData.Competition meta = NationalData.of(data).competition(competition);
+        NationalData.Competition meta = meta(data, competition);
         List<Played> played = new ArrayList<>();
         Map<String, Map<String, int[]>> acc = new LinkedHashMap<>();
         for (Fixture f : fixtures) {
