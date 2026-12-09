@@ -17,3 +17,9 @@ Disagreements kept in notes: Turkey home tie 26 Nov (list) vs 16 Nov 1966 (group
 
 ## 4 Selectors to Meagan 1969, second read
 Team page: "Between 1924 and 1969, a committee of selectors chose the team... Mick Meagan was the first manager to actually select the team." Agrees with Mick_Meagan (earlier). Liam_Tuohy_(footballer) is silent on selection. Meagan's powers wording ("total control") still rests on the Mick_Meagan page alone.
+
+## Fold (RES-NAT-ROI, 2026-12-09)
+- `incoming/RES-NAT-ROI/` folded into the top-level staging files by `tools/data/staging.py fold`; the folder is gone.
+- `proposed/fai_authority_RES-NAT-ROI.json`: 11 new, 0 identical, 0 differing, 0 squads unioned
+- `proposed/roi_matches_1965_72_RES-NAT-ROI.json`: 40 new, 0 identical, 0 differing, 0 squads unioned
+- No conflicts.
