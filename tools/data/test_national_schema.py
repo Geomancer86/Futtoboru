@@ -55,7 +55,7 @@ def pack(tmp_path):
     shutil.copytree(ROOT.parent / "mods" / "language", tmp_path / "mods" / "language")
     manifest = dst / "core" / "pack.json"
     m = json.loads(manifest.read_text(encoding="utf-8"))
-    m["files"] += ["internationals/editions.json", "internationals/windows.json", "internationals/posts.json"]
+    m["files"] += ["internationals/editions.json", "internationals/posts.json"]
     manifest.write_text(json.dumps(m), encoding="utf-8")
     write(dst, "editions", EDITIONS)
     write(dst, "windows", WINDOWS)
@@ -94,7 +94,6 @@ def mutate(root, name, fn, base=None):
 
 def test_shipped_core_validates_unchanged():
     assert validate.validate(ROOT).errors == []
-    assert not (ROOT / "core" / "internationals" / "windows.json").exists()
 
 
 def test_sample_validates(pack):

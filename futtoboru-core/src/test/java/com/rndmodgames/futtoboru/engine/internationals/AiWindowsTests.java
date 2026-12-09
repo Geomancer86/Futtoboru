@@ -14,6 +14,7 @@ import org.junit.jupiter.api.Test;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /**
  * NAT-12 AI-WINDOWS (D88): inside a window an AI side arranges a friendly or a tour with a side whose window is open
@@ -33,8 +34,6 @@ class AiWindowsTests extends BaseTest {
     private static AwayWindows windows() {
         Map<String, String> files = new HashMap<>();
         files.put("core/internationals/windows.json", WINDOWS);
-        files.put("core/pack.json", BASE.read("core/pack.json").replace("\"internationals/sides.json\",",
-                "\"internationals/sides.json\", \"internationals/windows.json\","));
         GameData data = GameData.load(new GameData.Source() {
             @Override
             public String read(String path) {
@@ -84,5 +83,52 @@ class AiWindowsTests extends BaseTest {
         assertEquals(1, a.size());
         assertEquals(a, b);
         assertTrue(AiWindows.on(w, RandomSource.seeded(5L), day, List.of(), 0.0).isEmpty(), "rate zero: none");
+    }
+
+    /** NAT-D-WIN: the shipped windows.json rows, no sourced fixture in the way. */
+    private static AwayWindows shipped() {
+        GameData data = GameData.load(BASE);
+        assertTrue(data.getReport().getErrors().isEmpty(), data.getReport().getErrors().toString());
+        return AwayWindows.of(data);
+    }
+
+    @Test
+    void englandArrangesAFriendlyInsideTheSourced1969HomeChampionshipWindowAndNoneOutside() {
+        AwayWindows w = shipped();
+        RandomSource root = RandomSource.seeded(11L);
+        List<CallUps.Fixture> april = AiWindows.upcoming(w, root, LocalDate.of(1969, 3, 1), 60, List.of(), 1000.0);
+        assertTrue(april.stream().noneMatch(f -> f.home().equals("england") || f.away().equals("england")),
+                "no England match from 1 Mar to 29 Apr 1969: no window is open");
+        List<CallUps.Fixture> may = AiWindows.upcoming(w, root, LocalDate.of(1969, 5, 1), 12, List.of(), 1000.0);
+        List<CallUps.Fixture> england = may.stream().filter(f -> f.home().equals("england") || f.away().equals("england")).toList();
+        assertFalse(england.isEmpty(), "England plays in the 3-10 May window");
+        for (CallUps.Fixture f : england) {
+            assertTrue(!f.date().isBefore(LocalDate.of(1969, 5, 3)) && f.date().isBefore(LocalDate.of(1969, 5, 11)), f.toString());
+        }
+        assertTrue(AiWindows.upcoming(w, root, LocalDate.of(1969, 8, 1), 90, List.of(), 1000.0).stream()
+                .noneMatch(f -> f.home().equals("england") || f.away().equals("england")),
+                "no England window from August to October 1969");
+    }
+
+    @Test
+    void argentinaGetsItsNineteenSixtySixEuropeTourWindow() {
+        AwayWindows w = shipped();
+        NationalData.Window tour = null;
+        for (NationalData.Window x : w.national().windows("argentine-association-football-league", LocalDate.of(1966, 5, 20))) {
+            tour = x;
+        }
+        assertEquals("tour", tour.kind());
+        assertEquals("win-afa-1966-europe-tour", tour.id());
+        List<CallUps.Fixture> may = AiWindows.upcoming(w, RandomSource.seeded(3L), LocalDate.of(1966, 5, 1), 50, List.of(), 1000.0);
+        assertTrue(may.stream().anyMatch(f -> f.home().equals("argentina") || f.away().equals("argentina")),
+                "Argentina plays inside its 1966 tour window");
+        assertTrue(AiWindows.upcoming(w, RandomSource.seeded(3L), LocalDate.of(1966, 9, 1), 100, List.of(), 1000.0).stream()
+                .noneMatch(f -> f.home().equals("argentina") || f.away().equals("argentina")), "none after the tour");
+    }
+
+    @Test
+    void nothingBefore1965() {
+        AwayWindows w = shipped();
+        assertTrue(AiWindows.upcoming(w, RandomSource.seeded(3L), LocalDate.of(1888, 9, 1), 3000, List.of(), 1000.0).isEmpty());
     }
 }
