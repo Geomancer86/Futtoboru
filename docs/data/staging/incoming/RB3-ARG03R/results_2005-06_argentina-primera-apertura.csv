@@ -1,0 +1,191 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+2005-08-05,racing-club-avellaneda,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,
+2005-08-06,quilmes-cricket-club,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,scorers as printed: Caneo; Spolli
+2005-08-06,san-lorenzo-de-almagro,velez-sarsfield,3,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,"scorers as printed: Saja (pen), Bottinelli, García; Castromán, Zárate"
+2005-08-06,rosario-central,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,scorers as printed: Díaz; Maggiolo
+2005-08-07,river-plate-buenos-aires,tiro-federal-rosario,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,"scorers as printed: Gallardo, Farías"
+2005-08-07,gimnasia-y-esgrima-la-plata,colon-santa-fe,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,scorers as printed: Lobos
+2005-08-07,boca-juniors,gimnasia-y-esgrima-de-jujuy,4,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,"scorers as printed: Palacio (2), Palermo, Díaz; Ramón"
+2005-08-07,club-atletico-lanus,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,"scorers as printed: Gioda, Fioretto; Frutos (2), Manrique, Pusineri"
+2005-09-02,instituto-atletico-central-cordoba,estudiantes-la-plata,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,
+2005-09-02,argentinos-juniors,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,1,
+2005-08-12,velez-sarsfield,argentinos-juniors,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,scorers as printed: Córdoba
+2005-08-13,arsenal-de-sarandi,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,scorers as printed: S. González; Goux
+2005-08-13,colon-santa-fe,racing-club-avellaneda,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,"scorers as printed: Estévez, Capria"
+2005-08-13,newells-old-boys,tiro-federal-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,"scorers as printed: Silva, Manso; Iuvalé"
+2005-08-14,banfield-athletic-club,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,
+2005-08-14,boca-juniors,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,"scorers as printed: Bilos, Barros Schelotto; Alemanno, Cardoso (og)"
+2005-08-14,gimnasia-y-esgrima-de-jujuy,river-plate-buenos-aires,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,
+2005-08-14,club-atletico-independiente,instituto-atletico-central-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,"scorers as printed: Agüero (2), Fabro"
+2005-08-14,estudiantes-la-plata,san-lorenzo-de-almagro,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,scorers as printed: Lavezzi
+2005-08-14,club-atletico-olimpo,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,2,scorers as printed: Maggiolo; Gioda
+2005-08-19,argentinos-juniors,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,"scorers as printed: Carrario, Pisculichi; Ortiz"
+2005-08-20,tiro-federal-rosario,banfield-athletic-club,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,scorers as printed: Lujambio
+2005-08-20,gimnasia-y-esgrima-la-plata,velez-sarsfield,0,6,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,"scorers as printed: Gracián (2), Bravo, Somoza, Enría (2)"
+2005-08-20,racing-club-avellaneda,arsenal-de-sarandi,3,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,"scorers as printed: Simeone, Mirosevic, Capria; Hirsig"
+2005-08-21,quilmes-cricket-club,colon-santa-fe,4,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,"scorers as printed: Alessandria, Caneo, Choy, Risso; Ramírez, Moreno y Fabianesi"
+2005-08-21,river-plate-buenos-aires,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,"scorers as printed: Barrado, Santana; Ortega"
+2005-08-21,club-atletico-lanus,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,scorers as printed: Manicero; Bilos
+2005-08-21,rosario-central,gimnasia-y-esgrima-de-jujuy,3,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,"scorers as printed: Villa (3); Davallis, Quinteros"
+2005-08-21,san-lorenzo-de-almagro,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,scorers as printed: Montillo; Frutos
+2005-08-21,instituto-atletico-central-cordoba,club-atletico-olimpo,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,3,
+2005-08-26,rosario-central,club-atletico-lanus,4,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,"scorers as printed: Rubén, Borzani, Villagra, Grabowski"
+2005-08-26,gimnasia-y-esgrima-de-jujuy,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,"scorers as printed: Balvorín, Quinteros"
+2005-08-27,club-atletico-olimpo,san-lorenzo-de-almagro,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,scorers as printed: Costela; Lavezzi
+2005-08-27,club-atletico-independiente,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,scorers as printed: Frutos; Pusineri (og)
+2005-08-28,estudiantes-la-plata,gimnasia-y-esgrima-la-plata,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,scorers as printed: Calderón
+2005-08-28,colon-santa-fe,tiro-federal-rosario,4,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,"scorers as printed: Ramírez, Cangele, Moreno y Fabianesi (2); Cámpora (2), Aquino"
+2005-08-28,banfield-athletic-club,river-plate-buenos-aires,4,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,"scorers as printed: Lujambio (3), Fernández (og); Gallardo"
+2005-08-28,velez-sarsfield,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,scorers as printed: Gracián
+2005-08-28,arsenal-de-sarandi,quilmes-cricket-club,1,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,"scorers as printed: S. González; Risso, Choy (2)"
+2005-08-28,boca-juniors,instituto-atletico-central-cordoba,3,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,4,"scorers as printed: Palermo (2), Cardozo"
+2005-09-06,newells-old-boys,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Silva, Osorio; Lujambio (pen), Civelli"
+2005-09-06,quilmes-cricket-club,velez-sarsfield,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,scorers as printed: Desábato; Enría
+2005-09-06,argentinos-juniors,club-atletico-olimpo,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,scorers as printed: Pisculichi
+2005-09-06,racing-club-avellaneda,estudiantes-la-plata,3,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Capria (2), Mirosevic; Calderón"
+2005-09-07,san-lorenzo-de-almagro,boca-juniors,3,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Bottinelli, Ortiz, Barrientos; Delgado, Palermo"
+2005-09-07,river-plate-buenos-aires,colon-santa-fe,3,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Santana, Gallardo, Oberman; Moreno y Fabianesi, Cangele"
+2005-09-07,club-atletico-lanus,gimnasia-y-esgrima-de-jujuy,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Graf, Velásquez; Romero (og)"
+2005-09-07,gimnasia-y-esgrima-la-plata,club-atletico-independiente,3,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Manrique (og), Goux, González"
+2005-09-07,instituto-atletico-central-cordoba,rosario-central,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,
+2005-09-07,tiro-federal-rosario,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,5,"scorers as printed: Tabares, Piriz Alvez"
+2005-09-09,estudiantes-la-plata,quilmes-cricket-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,"scorers as printed: Fernando Ortiz, José Calderón"
+2005-09-10,rosario-central,san-lorenzo-de-almagro,0,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Ariel Pereyra (2); José Cardozo (2)
+2005-09-10,velez-sarsfield,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Lucas Castromán
+2005-09-10,club-atletico-lanus,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Claudio Graf; Walter Zunino
+2005-09-11,club-atletico-independiente,racing-club-avellaneda,4,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,"scorers as printed: Nicolás Frutos (3), Sergio Agüero"
+2005-09-11,colon-santa-fe,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Rubén Ramírez; Ignacio Scocco
+2005-09-11,gimnasia-y-esgrima-de-jujuy,banfield-athletic-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,"scorers as printed: Hernán Pagés (og); Josemir Lujambio (pen), Jesús Dátolo (pen)"
+2005-09-11,arsenal-de-sarandi,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Ibrahim Sekagya
+2005-09-11,boca-juniors,argentinos-juniors,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Rodrigo Palacio
+2005-09-11,club-atletico-olimpo,gimnasia-y-esgrima-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,6,scorers as printed: Ezequiel Maggiolo (2); Gonzalo Vargas
+2005-09-16,quilmes-cricket-club,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,scorers as printed: Ignacio Risso; Nicolás Frutos
+2005-09-17,san-lorenzo-de-almagro,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,scorers as printed: Ezequiel Lavezzi; Agustín Pelletieri
+2005-09-17,tiro-federal-rosario,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,scorers as printed: Agustín Alayes
+2005-09-18,argentinos-juniors,rosario-central,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,scorers as printed: Gastón Machín
+2005-09-18,gimnasia-y-esgrima-la-plata,boca-juniors,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,"scorers as printed: Rodrigo Palacio, Federico Insúa"
+2005-09-18,racing-club-avellaneda,club-atletico-olimpo,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,"scorers as printed: Diego Crosa, Javier Villarreal; Ezequiel Maggiolo, Leandro Benítez"
+2005-09-18,river-plate-buenos-aires,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,scorers as printed: Claudio Enría
+2005-09-18,newells-old-boys,arsenal-de-sarandi,1,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,"scorers as printed: Santiago Silva; Javier Yacuzzi, Santiago Hirsig, Santiago Raymonda"
+2005-09-18,banfield-athletic-club,colon-santa-fe,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,"scorers as printed: Darío Cvitanich, José Sand (pen)"
+2005-09-18,instituto-atletico-central-cordoba,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,7,
+2005-09-23,velez-sarsfield,newells-old-boys,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: Lucas Castromán
+2005-09-24,club-atletico-independiente,tiro-federal-rosario,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: Nicolás Frutos (pen)
+2005-09-24,rosario-central,gimnasia-y-esgrima-la-plata,0,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: Gonzalo Vargas (3)
+2005-09-25,estudiantes-la-plata,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: José Calderón
+2005-09-25,club-atletico-olimpo,quilmes-cricket-club,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: Ezequiel Maggiolo
+2005-09-25,gimnasia-y-esgrima-de-jujuy,colon-santa-fe,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,"scorers as printed: Juan José Serrizuela (2); Germán Denis, Federico Lussenhoff"
+2005-09-25,boca-juniors,racing-club-avellaneda,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,"scorers as printed: Daniel Díaz, Rodrigo Palacio"
+2005-09-25,club-atletico-lanus,argentinos-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: Rodrigo Archubi; Leonardo Pisculichi
+2005-09-25,instituto-atletico-central-cordoba,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,"scorers as printed: Leonel Pilipauskas, Gustavo Bergessio"
+2005-09-25,arsenal-de-sarandi,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,8,scorers as printed: Víctor Píriz Álvez; Gastón Galván
+2005-09-31,newells-old-boys,estudiantes-la-plata,3,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,"scorers as printed: Fernando Belluschi (2), Ignacio Scocco; Mariano Pavone, José Calderón"
+2005-10-01,argentinos-juniors,instituto-atletico-central-cordoba,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,scorers as printed: Juan Manuel Martínez
+2005-10-01,gimnasia-y-esgrima-la-plata,club-atletico-lanus,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,scorers as printed: Gonzalo Vargas
+2005-10-01,tiro-federal-rosario,club-atletico-olimpo,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,scorers as printed: Daniel Tilger; David Ramírez
+2005-10-01,banfield-athletic-club,velez-sarsfield,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,
+2005-10-01,colon-santa-fe,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,
+2005-10-01,san-lorenzo-de-almagro,gimnasia-y-esgrima-de-jujuy,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,scorers as printed: Ezequiel Lavezzi; Gabriel Ramón
+2005-10-02,racing-club-avellaneda,rosario-central,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,scorers as printed: Marco Rubén
+2005-10-02,quilmes-cricket-club,boca-juniors,0,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,"scorers as printed: Martín Palermo (2), Rodrigo Palacio (2)"
+2005-10-02,river-plate-buenos-aires,club-atletico-independiente,3,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,9,"scorers as printed: Daniel Montenegro, Radamel Falcao García (2); Eduardo Bustos Montoya"
+2005-10-04,velez-sarsfield,colon-santa-fe,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,"scorers as printed: Emanuel Centurión, Leandro Gracián; Iván Moreno y Fabianesi"
+2005-10-04,estudiantes-la-plata,banfield-athletic-club,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,"scorers as printed: José Calderón (pen), Rafael Maceratesi (pen)"
+2005-10-04,club-atletico-lanus,racing-club-avellaneda,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,scorers as printed: Claudio Graf
+2005-10-05,club-atletico-independiente,newells-old-boys,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,scorers as printed: Sergio Agüero (2)
+2005-10-05,club-atletico-olimpo,river-plate-buenos-aires,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,scorers as printed: David Ramírez (2); Radamel Falcao García
+2005-10-05,boca-juniors,tiro-federal-rosario,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,scorers as printed: Daniel Bilos (2); Javier Cámpora
+2005-10-05,rosario-central,quilmes-cricket-club,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,"scorers as printed: Emanuel Villa, Marco Rubén; Gonzalo Choy"
+2005-10-05,san-lorenzo-de-almagro,argentinos-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,"scorers as printed: Hernán Peirone; Silvio Carrario (2), Leonardo Pisculichi (pen)"
+2005-10-07,gimnasia-y-esgrima-de-jujuy,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,scorers as printed: Matías Oyola; Gastón Esmerado
+2005-10-07,instituto-atletico-central-cordoba,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,10,scorers as printed: Gonzalo Vargas
+2005-10-14,argentinos-juniors,gimnasia-y-esgrima-de-jujuy,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,"scorers as printed: Leonardo Pisculichi; Marcelo Quinteros, Héctor Silva"
+2005-10-15,gimnasia-y-esgrima-la-plata,san-lorenzo-de-almagro,3,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,"scorers as printed: Alejandro Delorte (2), Santiago Gentiletti; Ezequiel Lavezzi, Hernán Peirone"
+2005-10-15,racing-club-avellaneda,instituto-atletico-central-cordoba,2,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,"scorers as printed: Cristian Grabinski, Gustavo Cabral; Gustavo Bergessio (2), Pablo Brandán"
+2005-10-16,quilmes-cricket-club,club-atletico-lanus,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,scorers as printed: Leandro Gioda
+2005-10-16,river-plate-buenos-aires,boca-juniors,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,
+2005-10-16,newells-old-boys,club-atletico-olimpo,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,scorers as printed: Leandro Benítez
+2005-10-16,banfield-athletic-club,club-atletico-independiente,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,"scorers as printed: Franco Mendoza, José Sand; Eduardo Bustos Montoya, Sergio Agüero"
+2005-10-16,colon-santa-fe,estudiantes-la-plata,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,"scorers as printed: Germán Denis, Federico Lussenhoff; Juan Cáceres"
+2005-10-16,arsenal-de-sarandi,velez-sarsfield,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,scorers as printed: Leandro Gracián
+2005-10-18,tiro-federal-rosario,rosario-central,4,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,11,"scorers as printed: Rodolfo Aquino, Javier Cámpora (3)"
+2005-10-21,estudiantes-la-plata,arsenal-de-sarandi,3,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: José Calderón (2), José Sosa; Gastón Esmerado"
+2005-10-21,club-atletico-independiente,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,scorers as printed: Sergio Agüero; Esteban Fuertes
+2005-10-21,club-atletico-olimpo,banfield-athletic-club,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: Ezequiel Maggiolo, Julio Barraza (og); Franco Mendoza, Gabriel Paletta"
+2005-10-21,club-atletico-lanus,tiro-federal-rosario,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: Rodolfo Aquino (pen), Javier Cámpora"
+2005-10-28,argentinos-juniors,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,scorers as printed: Leandro Fleitas (og)
+2005-10-29,boca-juniors,newells-old-boys,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: Federico Insúa, Rodrigo Palacio; Fernando Belluschi"
+2005-10-30,gimnasia-y-esgrima-de-jujuy,velez-sarsfield,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: Franco Sosa; Emanuel Centurión (pen), Marcelo Berza (og)"
+2005-10-30,rosario-central,river-plate-buenos-aires,0,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: Marcelo Gallardo (pen), Federico Domínguez, Ernesto Farías (pen)"
+2005-10-30,instituto-atletico-central-cordoba,quilmes-cricket-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,
+2005-10-30,san-lorenzo-de-almagro,racing-club-avellaneda,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,12,"scorers as printed: Ezequiel Lavezzi, Paolo Montero; José Luis Villanueva"
+2005-11-06,velez-sarsfield,estudiantes-la-plata,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Agustín Alayes, Carlos Arano"
+2005-11-06,newells-old-boys,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Ariel Ortega (pen), Ezequiel Garay; Germán Rivarola"
+2005-11-07,banfield-athletic-club,boca-juniors,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,scorers as printed: José Sand; Rodrigo Palacio
+2005-11-08,gimnasia-y-esgrima-la-plata,gimnasia-y-esgrima-de-jujuy,4,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Marcelo Goux, Esteban González, Alejandro Delorte, Gonzalo Vargas; Héctor Silva"
+2005-11-08,colon-santa-fe,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Germán Denis, Esteban Fuertes"
+2005-11-08,arsenal-de-sarandi,club-atletico-independiente,2,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Santiago Raymonda, Juan Pablo Caffa; Emiliano Armenteros, Sergio Orteman, Jeremías Caggiano, Sergio Agüero"
+2005-11-09,racing-club-avellaneda,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: José Luis Villanueva, Cristian Grabinski, Nicolás Pareja (og)"
+2005-11-09,quilmes-cricket-club,san-lorenzo-de-almagro,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,scorers as printed: Mario Turdó (2)
+2005-11-09,tiro-federal-rosario,instituto-atletico-central-cordoba,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Luciano De Bruno, Javier Cámpora; Sebastián Arrieta"
+2005-11-09,river-plate-buenos-aires,club-atletico-lanus,4,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,13,"scorers as printed: Radamel Falcao García (2), Ernesto Farías, Daniel Montenegro; Claudio Graf"
+2005-11-11,rosario-central,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,
+2005-11-12,argentinos-juniors,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,scorers as printed: Iván Kaviedes (pen); Miguel Caneo (2)
+2005-11-12,gimnasia-y-esgrima-la-plata,racing-club-avellaneda,3,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,"scorers as printed: Esteban González, Lucas Lobos, Gonzalo Vargas; Rubén Capria"
+2005-11-12,gimnasia-y-esgrima-de-jujuy,estudiantes-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,scorers as printed: José Calderón
+2005-11-13,club-atletico-independiente,velez-sarsfield,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,scorers as printed: Lucas Pusineri
+2005-11-13,club-atletico-olimpo,arsenal-de-sarandi,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,
+2005-11-13,boca-juniors,colon-santa-fe,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,scorers as printed: Iván Moreno y Fabianesi
+2005-11-13,club-atletico-lanus,newells-old-boys,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,scorers as printed: Rodrigo Archubi; Ignacio Scocco
+2005-11-13,instituto-atletico-central-cordoba,river-plate-buenos-aires,1,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,"scorers as printed: Sebastián Arrieta; Ernesto Farías (3), Marcelo Gallardo"
+2005-11-13,san-lorenzo-de-almagro,tiro-federal-rosario,5,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,14,"scorers as printed: Jonathan Bottinelli, Ezequiel Lavezzi (2), Diego Saja (2); Rodolfo Aquino, Javier Cámpora, Mariano Fermani"
+2005-11-15,racing-club-avellaneda,gimnasia-y-esgrima-de-jujuy,3,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,"scorers as printed: Sebastián Romero, Diego Crosa, Rubén Capria; Héctor Silva (2), Marcelo Quinteros"
+2005-11-15,quilmes-cricket-club,gimnasia-y-esgrima-la-plata,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,scorers as printed: Lucas Lobos (pen)
+2005-11-16,estudiantes-la-plata,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,scorers as printed: Marcelo Carrusca; Eduardo Bustos Montoya
+2005-11-16,newells-old-boys,instituto-atletico-central-cordoba,5,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,"scorers as printed: Fernando Belluschi (3), Ariel Ortega, Ignacio Scocco"
+2005-11-16,banfield-athletic-club,club-atletico-lanus,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,scorers as printed: Franco Mendoza; Rodrigo Archubi
+2005-11-17,arsenal-de-sarandi,boca-juniors,4,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,"scorers as printed: Silvio González (2), Juan Pablo Caffa, Patricio González; Federico Insúa"
+2005-11-17,velez-sarsfield,club-atletico-olimpo,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,"scorers as printed: Leandro Gracián, Rolando Zárate"
+2005-11-17,tiro-federal-rosario,argentinos-juniors,1,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,scorers as printed: Javier Cámpora; Leonardo Pisculichi (4)
+2005-11-17,river-plate-buenos-aires,san-lorenzo-de-almagro,5,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,"scorers as printed: Marcelo Gallardo (2), Leonardo Talamonti, Radamel Falcao García (2); Ariel Pereyra"
+2005-11-17,colon-santa-fe,rosario-central,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,15,"scorers as printed: Iván Moreno y Fabianesi, Giovanni Hernández"
+2005-11-19,gimnasia-y-esgrima-de-jujuy,club-atletico-independiente,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,scorers as printed: Héctor Silva; Juan Eluchans
+2005-11-19,instituto-atletico-central-cordoba,banfield-athletic-club,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,
+2005-11-20,argentinos-juniors,river-plate-buenos-aires,1,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,scorers as printed: Leonardo Pisculichi
+2005-11-20,gimnasia-y-esgrima-la-plata,tiro-federal-rosario,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,scorers as printed: Lucas Lobos (pen); Javier Cámpora
+2005-11-20,racing-club-avellaneda,quilmes-cricket-club,4,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,"scorers as printed: Sebastián Romero, Rubén Capria (pen), José Luis Villanueva (2); Ignacio Riss"
+2005-11-20,club-atletico-olimpo,estudiantes-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,"scorers as printed: Ismael Blanco (2), Gerardo Sola"
+2005-11-20,boca-juniors,velez-sarsfield,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,scorers as printed: Federico Insúa (2)
+2005-11-20,rosario-central,arsenal-de-sarandi,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,scorers as printed: Marco Rubén; Juan Pablo Caffa
+2005-11-20,club-atletico-lanus,colon-santa-fe,3,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,"scorers as printed: Cristian Fabbiani, Marcos Aguirre, Diego Váleri; Juan Manuel Vargas"
+2005-11-21,san-lorenzo-de-almagro,newells-old-boys,4,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,16,"scorers as printed: Walter Montillo, José Saturnino Cardozo (2), Germán Herrera; Luciano Vella, Santiago Silva"
+2005-11-25,banfield-athletic-club,san-lorenzo-de-almagro,5,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,"scorers as printed: Franco Mendoza, Gabriel Paletta, José Sand (pen), Darío Cvitanich (2)"
+2005-11-26,tiro-federal-rosario,racing-club-avellaneda,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,"scorers as printed: Javier Cámpora; José Luis Villanueva, Cristian Grabinski"
+2005-11-26,velez-sarsfield,rosario-central,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,scorers as printed: Marco Rubén (2)
+2005-11-26,arsenal-de-sarandi,club-atletico-lanus,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,scorers as printed: Silvio González; Cristian Fabbiani (2)
+2005-11-26,colon-santa-fe,instituto-atletico-central-cordoba,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,scorers as printed: Esteban Fuertes (pen); Nicolás Castro
+2005-11-27,club-atletico-independiente,club-atletico-olimpo,4,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,"scorers as printed: Lucas Pusineri, Eduardo Domínguez, Sergio Agüero (pen), Eduardo Bustos Montoya"
+2005-11-27,river-plate-buenos-aires,gimnasia-y-esgrima-la-plata,1,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,"scorers as printed: Gastón Fernández; Lucas Lobos, Gonzalo Vargas (2)"
+2005-11-27,estudiantes-la-plata,boca-juniors,1,3,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,"scorers as printed: Adrián Bastía; Pablo Ledesma, Rodrigo Palacio, Guillermo Barros Schelotto"
+2005-11-27,quilmes-cricket-club,gimnasia-y-esgrima-de-jujuy,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,scorers as printed: Miguel Caneo (2); Marcelo Quinteros (2)
+2005-11-27,newells-old-boys,argentinos-juniors,3,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,17,"scorers as printed: Adrián Lucero (2), Hugo Colace"
+2005-12-02,argentinos-juniors,banfield-athletic-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,scorers as printed: Gastón Machín; Darío Cvitanich
+2005-12-03,quilmes-cricket-club,tiro-federal-rosario,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,"scorers as printed: Gonzalo Choy; Javier Cámpora, Daniel Tilger"
+2005-12-03,san-lorenzo-de-almagro,colon-santa-fe,1,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,"scorers as printed: Federico Lussenhoff (og); Iván Moreno y Fabianesi (2), Esteban Fuertes, Federico Lussenhoff"
+2005-12-03,rosario-central,estudiantes-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,scorers as printed: Germán Rivarola; Fernando Ortiz
+2005-12-04,gimnasia-y-esgrima-de-jujuy,club-atletico-olimpo,2,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,scorers as printed: Matías Oyola (2); Cristian Díaz
+2005-12-04,club-atletico-lanus,velez-sarsfield,0,4,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,"scorers as printed: Carlos Bossio (og), Ariel Broggi, Darío Ocampo, Emanuel Fernández Francou"
+2005-12-04,instituto-atletico-central-cordoba,arsenal-de-sarandi,0,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,"scorers as printed: Patricio González, Silvio González"
+2005-12-04,racing-club-avellaneda,river-plate-buenos-aires,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,scorers as printed: José Luis Villanueva; Ernesto Farías
+2005-12-11,gimnasia-y-esgrima-la-plata,newells-old-boys,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,
+2005-12-11,boca-juniors,club-atletico-independiente,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,18,scorers as printed: Martín Palermo; Federico Insúa
+2005-12-09,velez-sarsfield,instituto-atletico-central-cordoba,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,"scorers as printed: Mauro Zárate; Leandro Somoza (pen); Gastón Caprari, Hugo Barrientos"
+2005-12-10,arsenal-de-sarandi,san-lorenzo-de-almagro,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,"scorers as printed: José Tabares; Jonathan Bottinelli, Hernán Peirone"
+2005-12-10,estudiantes-la-plata,club-atletico-lanus,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,"scorers as printed: Marcelo Carrusca, José Calderón; Cristian Fabbiani, Diego Ceballos"
+2005-12-11,tiro-federal-rosario,gimnasia-y-esgrima-de-jujuy,0,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,
+2005-12-11,river-plate-buenos-aires,quilmes-cricket-club,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,scorers as printed: Jonathan Santana; Miguel Caneo (pen)
+2005-12-11,colon-santa-fe,argentinos-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,"scorers as printed: Germán Denis, Esteban Fuertes"
+2005-12-14,club-atletico-independiente,rosario-central,2,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,"scorers as printed: Lucas Pusineri, Martín Fabro; Pablo Vitti, Marco Rubén"
+2005-12-14,club-atletico-olimpo,boca-juniors,1,2,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,"scorers as printed: Ismael Blanco; Daniel Díaz, Federico Insúa"
+2005-12-14,newells-old-boys,racing-club-avellaneda,0,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,scorers as printed: Diego Crosa
+2005-12-14,banfield-athletic-club,gimnasia-y-esgrima-la-plata,1,1,,SRC:https://www.rsssf.org/tablesa/arg06.html,,apertura,19,scorers as printed: José Sand; Alejandro Delorte
