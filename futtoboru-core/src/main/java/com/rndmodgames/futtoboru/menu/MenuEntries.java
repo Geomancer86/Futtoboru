@@ -24,9 +24,18 @@ public final class MenuEntries {
         /** a manager with a club */
         MANAGER,
         /** no club: unemployed or retired player looking for a job */
-        UNEMPLOYED;
+        UNEMPLOYED,
+        /** NAT-14a: the holder of a national post, with or without a club */
+        NATIONAL;
 
         boolean includes(boolean manager) {
+            return includes(manager, false);
+        }
+
+        boolean includes(boolean manager, boolean national) {
+            if (this == NATIONAL) {
+                return national;
+            }
             return this == ALL || (this == MANAGER) == manager;
         }
     }
@@ -45,6 +54,7 @@ public final class MenuEntries {
     private static final int GROUP_MAIN = 0;
     private static final int GROUP_MATCHES = 1;
     private static final int GROUP_CLUB = 2;
+    private static final int GROUP_NATIONAL = 5;
     private static final int GROUP_JOBS = 3;
     private static final int GROUP_PERSON = 4;
 
@@ -67,6 +77,8 @@ public final class MenuEntries {
             new MenuEntry("staff_overview_menu", GameScreenId.STAFF, Audience.MANAGER, GROUP_CLUB), // POL-10
             new MenuEntry("candidates", GameScreenId.CANDIDATES, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("registrations", GameScreenId.REGISTRATIONS, Audience.MANAGER, GROUP_CLUB),
+
+            new MenuEntry("national_desk", GameScreenId.NATIONAL_DESK, Audience.NATIONAL, GROUP_NATIONAL), // NAT-14a
 
             new MenuEntry("club_browser", GameScreenId.CLUB_BROWSER, Audience.UNEMPLOYED, GROUP_JOBS),
             new MenuEntry("job_board", GameScreenId.JOB_BOARD, Audience.UNEMPLOYED, GROUP_JOBS),
@@ -106,9 +118,17 @@ public final class MenuEntries {
 
     /** @return the entries a manager ({@code true}) or a person without a club ({@code false}) sees, in order */
     public static List<MenuEntry> forProfession(boolean manager) {
+        return forPosts(manager, false);
+    }
+
+    /**
+     * NAT-14a: the entries for a man with a club ({@code club}) and/or a national post ({@code national}): the national
+     * desk beside the club menu, or in place of it (with the job-seeker entries) when he has no club.
+     */
+    public static List<MenuEntry> forPosts(boolean club, boolean national) {
         List<MenuEntry> entries = new ArrayList<>();
         for (MenuEntry entry : ALL) {
-            if (entry.audience().includes(manager)) {
+            if (entry.audience().includes(club, national)) {
                 entries.add(entry);
             }
         }
@@ -124,6 +144,11 @@ public final class MenuEntries {
      */
     public static boolean hasClub(SaveGame game) {
         return game != null && game.getCurrentClub() != null;
+    }
+
+    /** NAT-14a: @return true when the owner holds a national post (the national desk entry shows) */
+    public static boolean hasNationalPost(SaveGame game) {
+        return com.rndmodgames.futtoboru.engine.internationals.NationalJob.holds(game);
     }
 
     /** @return the menu entry screen to highlight while {@code screen} is shown (itself for an entry screen) */

@@ -698,6 +698,49 @@ class NewCareerScreenLayoutTest extends BaseTest {
         assertEquals(LocalDate.of(1856, 1, 1), us.getDate()); // first year 1831 + MAX_AGE - DEFAULT_AGE
     }
 
+    /** NAT-24: the club step lists the national sides of the 1965 start with their why lines, and fits at both sizes */
+    @Test
+    void nationalPostListFitsAndSaysWhySourcedSidesAreNotOffered() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            int at = -1;
+            for (int i = 0; i < screen.seasonOptions().size(); i++) {
+                if ("1965-66".equals(screen.seasonOptions().get(i).season().getDataId())) {
+                    at = i;
+                }
+            }
+            assertTrue(at >= 0);
+            screen.pickSeasonAt(at);
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " national posts";
+                assertFits(screen.stage(), size, where, false);
+                Group grid = screen.stage().getRoot().findActor("national-grid");
+                assertNotNull(grid, where + ": the list");
+                int open = 0;
+                int off = 0;
+                Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                for (Actor card : grid.getChildren()) {
+                    assertTrue(card.getWidth() > 0f && card.getHeight() > 0f, where);
+                    assertTrue(left(card) + card.getWidth() <= left(scroll) + scroll.getWidth() + EPS, where);
+                    if (card.getName().startsWith("national:")) {
+                        open++;
+                    } else {
+                        off++;
+                        Actor why = ((Group) card).findActor("national-why");
+                        assertNotNull(why, where);
+                    }
+                }
+                assertTrue(open > 0 && off > 0, where + ": open " + open + ", held back " + off);
+                assertNotNull(grid.findActor("national-off:scotland"), where + ": Stein's side is not offered");
+            }
+        } finally {
+            screen.pickSeasonAt(0);
+            screen.dispose();
+        }
+    }
+
     /** lays the stage out at this size and checks nothing reaches past its right edge or scrolls sideways */
     private static void assertFits(Stage stage, int[] size, String where, boolean form) {
         stage.getViewport().update(size[0], size[1], true);

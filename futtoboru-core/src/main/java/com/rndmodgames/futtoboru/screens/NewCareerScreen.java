@@ -1936,6 +1936,8 @@ public class NewCareerScreen implements Screen {
             }
         }
 
+        buildNationalPost(content);
+
         content.add(caption("newcareer_starting_club")).padBottom(UiTheme.space("xs")).row();
         List<Club> clubs = builder.clubsFor(choices);
         // LD-05 (D73): a level the chosen world makes AI only offers no club; say why where the clubs would be
@@ -1966,6 +1968,9 @@ public class NewCareerScreen implements Screen {
             if (unattached) {
                 choices.club(null);
             } else {
+                if (!clubAllowedWithPost()) {
+                    choices.nationalPost(null); // NAT-24: the body lets no manager hold a club post
+                }
                 fitClub();
             }
             refresh();
@@ -1982,6 +1987,10 @@ public class NewCareerScreen implements Screen {
         for (int i = 0; i < clubs.size(); i++) {
             final Club club = clubs.get(i);
             Button card = card(club, () -> {
+                if (!clubAllowedWithPost()) {
+                    choices.nationalPost(null); // NAT-24: a club and that national post exclude each other
+                    rebuildLater();
+                }
                 choices.club(club);
                 unattached = false;
                 if (unattachedBox != null) {
@@ -2012,6 +2021,84 @@ public class NewCareerScreen implements Screen {
             grid.addActor(card);
         }
         content.add(grid).growX().left().row();
+    }
+
+    /** NAT-24: the national sides of the data with their post on the start day (empty when the data has none) */
+    java.util.List<com.rndmodgames.futtoboru.engine.internationals.NationalStart.Option> nationalOptions() {
+        return com.rndmodgames.futtoboru.engine.internationals.NationalStart.options(
+                com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
+                NewCareerBuilder.startDay(choices.season()));
+    }
+
+    /** NAT-24: the chosen national post is dropped when the start date's row no longer offers it */
+    private void fitNationalPost() {
+        if (choices.nationalPost() != null) {
+            boolean open = false;
+            for (com.rndmodgames.futtoboru.engine.internationals.NationalStart.Option o : nationalOptions()) {
+                open |= o.available() && o.country().equals(choices.nationalPost());
+            }
+            if (!open) {
+                choices.nationalPost(null);
+            }
+        }
+    }
+
+    /** NAT-24: false when the picked national post and a club post exclude each other (the body's dualRole) */
+    boolean clubAllowedWithPost() {
+        return choices.nationalPost() == null || com.rndmodgames.futtoboru.engine.internationals.NationalStart
+                .mayHoldClub(com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
+                        choices.nationalPost(), NewCareerBuilder.startDay(choices.season()));
+    }
+
+    /** NAT-24 (D88 Q-NAT-1 = B): a card per side, the open posts pickable, the others with their why line */
+    private void buildNationalPost(Table content) {
+        fitNationalPost();
+        java.util.List<com.rndmodgames.futtoboru.engine.internationals.NationalStart.Option> options = nationalOptions();
+        if (options.isEmpty()) {
+            return;
+        }
+        content.add(caption("newcareer_national_post")).padBottom(UiTheme.space("xs")).row();
+        Label hint = new WrapLabel(text("newcareer_national_hint"), skin.smallDimStyle);
+        hint.setName("national-hint");
+        hint.setWrap(true);
+        shareWidth(content.add(hint), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
+        FlowGrid grid = new FlowGrid(UiTheme.size("newcareer.club.w"), UiTheme.space("none"), UiTheme.space("xs"));
+        grid.setName("national-grid");
+        for (com.rndmodgames.futtoboru.engine.internationals.NationalStart.Option o : options) {
+            Table body = new Table();
+            Label name = new WrapLabel(o.name(), o.available() ? skin.smallTextStyle : skin.smallDimStyle);
+            body.add(name).growX().left().minWidth(UiTheme.space("none")).row();
+            Label why = new WrapLabel(o.why(), skin.smallDimStyle);
+            why.setName("national-why");
+            why.setWrap(true);
+            body.add(why).growX().left().minWidth(UiTheme.space("none"));
+            if (o.available()) {
+                Button card = new Button(skin.cardStyle);
+                card.setName("national:" + o.country());
+                card.setProgrammaticChangeEvents(false);
+                card.setChecked(o.country().equals(choices.nationalPost()));
+                card.add(body).growX().left().minWidth(UiTheme.space("none"));
+                card.addListener(changed(() -> {
+                    choices.nationalPost(o.country().equals(choices.nationalPost()) ? null : o.country());
+                    if (choices.nationalPost() != null && !clubAllowedWithPost()) {
+                        unattached = true; // NAT-24: this post and a club exclude each other: the club pick goes
+                        choices.club(null);
+                    }
+                    rebuildLater();
+                }));
+                grid.addActor(card);
+            } else {
+                body.setName("national-off:" + o.country());
+                grid.addActor(body);
+            }
+        }
+        if (choices.nationalPost() != null && !clubAllowedWithPost()) {
+            Label excl = new WrapLabel(text("nat_start_exclusive"), skin.smallDimStyle);
+            excl.setName("national-exclusive-why");
+            excl.setWrap(true);
+            shareWidth(content.add(excl), UiTheme.size("newcareer.content.w")).padBottom(UiTheme.space("xs")).row();
+        }
+        content.add(grid).growX().left().padBottom(UiTheme.space("md")).row();
     }
 
     /** a selectable card: {@code onPick} on a click (the checks follow the choices afterwards) */
@@ -2205,6 +2292,10 @@ public class NewCareerScreen implements Screen {
                 ? backgroundName(choices.profession()) : null);
         summaryRow("newcareer_sum_club", !started ? null : choices.club() != null ? choices.club().getName()
                 : text("newcareer_sum_unattached"));
+        if (started && choices.nationalPost() != null) {
+            summaryRow("newcareer_sum_national", com.rndmodgames.futtoboru.engine.internationals.CallUps
+                    .countryName(choices.nationalPost()));
+        }
         // MGR-10 (D73): the post the club's rung on the start day gives him, and its powers in words
         com.rndmodgames.futtoboru.engine.club.StartPost.Card post = started && !unattached
                 ? builder.startPost(choices) : null;
@@ -2379,6 +2470,7 @@ public class NewCareerScreen implements Screen {
         if (!NewCareerBuilder.hasClub(choices.profession()) || unattached) {
             choices.club(null);
         }
+        fitNationalPost(); // NAT-24
         if (!startGuard.tryBegin()) {
             return; // FIX-START-REENTRY: a build is running; a second press must not start another
         }

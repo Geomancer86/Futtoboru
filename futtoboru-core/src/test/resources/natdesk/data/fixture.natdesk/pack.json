@@ -1,0 +1,15 @@
+{
+ "id": "fixture.natdesk",
+ "name": "NAT-14a test fixture: one fictional international for a national-desk career (data only)",
+ "version": 1,
+ "dataVersion": 1,
+ "seasons": [],
+ "sources": [
+  "fictional: NAT-14a test data"
+ ],
+ "notes": "NAT-14a test fixture: a made-up Scotland v England friendly three weeks after the 1965-66 start, so a career that takes the Scotland post sees a call-up and a match in its first 30 days. Not history (D17: no result is kept).",
+ "files": [
+  "internationals/home_championship.json",
+  "ids.json"
+ ]
+}

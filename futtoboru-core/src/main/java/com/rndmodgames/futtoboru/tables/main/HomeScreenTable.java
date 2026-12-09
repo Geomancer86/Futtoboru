@@ -64,7 +64,13 @@ public class HomeScreenTable extends VisTable {
         HomeDashboard dashboard = HomeDashboard.of(((Futtoboru) game).getSession().getGame());
 
         // header: manager, club, date
-        VisLabel title = new WrapLabel(dashboard.hasClub() ? dashboard.getClubName() : LanguageModLoader.getValue("dashboard_unemployed"));
+        // NAT-14a: a man with only a national post is its manager, not out of work
+        String side = com.rndmodgames.futtoboru.engine.internationals.NationalJob.country(
+                ((Futtoboru) game).getSession().getGame());
+        VisLabel title = new WrapLabel(dashboard.hasClub() ? dashboard.getClubName()
+                : side != null ? LanguageModLoader.format("dashboard_national",
+                        com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(side))
+                        : LanguageModLoader.getValue("dashboard_unemployed"));
         title.setFontScale(UiTheme.fontScale("title"));
         add(title).left().colspan(2).padBottom(UiTheme.space("xxs"));
         row();

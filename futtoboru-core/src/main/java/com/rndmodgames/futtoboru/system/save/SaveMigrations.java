@@ -63,6 +63,9 @@ public final class SaveMigrations {
         // NAT-08 (D88): v14 -> v15 adds the optional game.tournaments; an edition under way on the save's day keeps
         // the seeded model, marked after the load (TournamentState.legacy, SaveCodec)
         STEPS.put(14, UnaryOperator.identity());
+        // NAT-14a (D88): v15 -> v16 adds the optional game.nationalPost (the player's national post); an older save
+        // holds none, so nothing changes: its career goes on with its club as before
+        STEPS.put(15, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

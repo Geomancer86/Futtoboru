@@ -1378,6 +1378,9 @@ public class FuttoboruGameEngine {
         // NAT-07 (D88): today's internationals are played with the men called up; the result goes to the national record
         step("internationals.play", () -> com.rndmodgames.futtoboru.engine.internationals.InternationalPlay.daily(
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+        // NAT-14b (D88): a national side's post falls vacant, the player is written to or applies, the body picks
+        step("internationals.offers", () -> com.rndmodgames.futtoboru.engine.internationals.NationalOffers.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);

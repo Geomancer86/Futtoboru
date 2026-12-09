@@ -371,4 +371,16 @@ public final class NewCareerChoices {
         this.club = club;
         return this;
     }
+
+    /** NAT-24: the country data id of the national post the career starts in, or null (a club career as before) */
+    private String nationalPost;
+
+    public String nationalPost() {
+        return nationalPost;
+    }
+
+    public NewCareerChoices nationalPost(String country) {
+        this.nationalPost = country == null || country.isBlank() ? null : country;
+        return this;
+    }
 }

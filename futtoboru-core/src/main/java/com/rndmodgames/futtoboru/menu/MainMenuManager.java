@@ -145,6 +145,7 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.tables.laws.LawsScreenTable lawsScreenTable = null; // POL-06
     private com.rndmodgames.futtoboru.tables.club.StaffScreenTable staffScreenTable = null; // POL-10
     private com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable worldCupScreenTable = null; // H-14c
+    private com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable nationalDeskScreenTable = null; // NAT-14a
     // MC-05: the governing body a link opened (null = the tree of all of them)
     private com.rndmodgames.futtoboru.data.Authority selectedAuthority = null;
     private com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable authoritiesScreenTable = null;
@@ -179,6 +180,7 @@ public class MainMenuManager {
         lawsScreenTable = new com.rndmodgames.futtoboru.tables.laws.LawsScreenTable(game); // POL-06
         staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
+        nationalDeskScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable(game); // NAT-14a
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);
@@ -282,9 +284,10 @@ public class MainMenuManager {
         buttonsMenu.clearChildren();
         entryButtons.clear();
         menuForClub = isManager();
+        menuForNation = MenuEntries.hasNationalPost(currentGame);
 
         int lastGroup = -1;
-        for (final MenuEntry entry : MenuEntries.forProfession(isManager())) {
+        for (final MenuEntry entry : menuEntries()) {
 
             if (lastGroup >= 0 && entry.group() != lastGroup) {
                 // U-20 polish: a hairline between the groups (the walker makes it 1 px) with air around it
@@ -325,6 +328,13 @@ public class MainMenuManager {
 
     /** G-05: whether the left menu was built as the club menu (a dismissal turns it into the job-seeker menu). */
     private boolean menuForClub;
+    /** NAT-14a: whether the left menu was built with the national desk (a post taken or given up rebuilds it) */
+    private boolean menuForNation;
+
+    /** NAT-14a: the left menu's entries for the owner's posts now (club and/or national side) */
+    private java.util.List<MenuEntry> menuEntries() {
+        return MenuEntries.forPosts(isManager(), MenuEntries.hasNationalPost(currentGame));
+    }
 
     /** @return true if the owner works at a club (the club menu), false for the job-seeker menu (J-01) */
     private boolean isManager() {
@@ -848,6 +858,12 @@ public class MainMenuManager {
             parentTable.add(worldCupScreenTable).grow();
             break;
 
+        // NAT-14a: the national desk
+        case NATIONAL_DESK:
+            nationalDeskScreenTable.updateDynamicComponents();
+            parentTable.add(nationalDeskScreenTable).grow();
+            break;
+
         // POL-10: the club's staff posts
         case STAFF:
             if (currentClub == null) {
@@ -1350,9 +1366,9 @@ public class MainMenuManager {
 
         // G-05: the committee dismissed the secretary (or he took a post): the menu follows, and a club screen
         // without a club goes Home
-        if (menuForClub != isManager()) {
+        if (menuForClub != isManager() || menuForNation != MenuEntries.hasNationalPost(currentGame)) {
             setDynamicButtonsMenu();
-            if (!isManager() && MenuEntries.forProfession(false).stream()
+            if (!isManager() && menuEntries().stream()
                     .noneMatch(e -> e.screen() == MenuEntries.entryScreenFor(navigation.current()))) {
                 openMenuEntry(GameScreenId.HOME);
                 return;
@@ -1427,6 +1443,10 @@ public class MainMenuManager {
 
         case WORLD_CUP:
             worldCupScreenTable.updateDynamicComponents(); // H-14c: a new day moves the tournament on
+            break;
+
+        case NATIONAL_DESK:
+            nationalDeskScreenTable.updateDynamicComponents(); // NAT-14a: call-ups and results show on their day
             break;
 
         case STAFF:
@@ -1653,7 +1673,7 @@ public class MainMenuManager {
      * @return true when there is an entry {@code number}
      */
     public boolean openMenuEntryAt(int number) {
-        java.util.List<MenuEntry> entries = MenuEntries.forProfession(isManager());
+        java.util.List<MenuEntry> entries = menuEntries();
         if (number < 1 || number > entries.size()) {
             return false;
         }

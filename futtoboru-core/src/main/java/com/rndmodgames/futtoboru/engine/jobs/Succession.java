@@ -786,7 +786,9 @@ public final class Succession {
             return; // FIX-SUCCESSION-CHOICE: an offer waits on the player; the committee never answers it for him
         }
         // out of work (a dismissal): he stays himself, on the job market; the days are only counted
-        if (owner.getCurrentClubId() == null && !game.isCommitteeInCharge()) {
+        // NAT-14a: a man in a national post is not out of work
+        if (owner.getCurrentClubId() == null && !game.isCommitteeInCharge()
+                && !com.rndmodgames.futtoboru.engine.internationals.NationalJob.holds(game)) {
             if (owner.getJoblessSince() == null) {
                 owner.setJoblessSince(today);
             }
