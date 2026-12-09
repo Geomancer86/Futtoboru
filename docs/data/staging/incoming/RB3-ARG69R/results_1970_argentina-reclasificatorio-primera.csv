@@ -1,0 +1,7 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1970-12-12,club-almirante-brown,quilmes-cricket-club,1,2,,SRC:https://www.rsssf.org/tablesa/arg70.html,Atlanta,reclas-primera,1,
+1970-12-12,colon-santa-fe,ferro-carril-oeste,0,3,,SRC:https://www.rsssf.org/tablesa/arg70.html,Unión (SF),reclas-primera,1,
+1970-12-15,ferro-carril-oeste,club-almirante-brown,3,1,,SRC:https://www.rsssf.org/tablesa/arg70.html,Argentinos Juniors,reclas-primera,2,
+1970-12-15,quilmes-cricket-club,colon-santa-fe,1,1,,SRC:https://www.rsssf.org/tablesa/arg70.html,Atlanta,reclas-primera,2,
+1970-12-19,colon-santa-fe,club-almirante-brown,5,2,,SRC:https://www.rsssf.org/tablesa/arg70.html,Atlanta,reclas-primera,3,
+1970-12-19,quilmes-cricket-club,ferro-carril-oeste,0,4,,SRC:https://www.rsssf.org/tablesa/arg70.html,Huracán (BA),reclas-primera,3,

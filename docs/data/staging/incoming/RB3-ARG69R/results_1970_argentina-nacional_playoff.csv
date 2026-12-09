@@ -1,0 +1,4 @@
+date,home_id,away_id,home_goals,away_goals,attendance,source,venue,stage,round,note
+1970-12-19,rosario-central,gimnasia-y-esgrima-la-plata,3,0,,SRC:https://www.rsssf.org/tablesa/arg70.html,Newell's Old Boys,semifinal,,
+1970-12-20,boca-juniors,chacarita-juniors,2,0,,SRC:https://www.rsssf.org/tablesa/arg70.html,Racing Club,semifinal,,
+1970-12-23,boca-juniors,rosario-central,2,1,,SRC:https://www.rsssf.org/tablesa/arg70.html,River Plate,final,,aet

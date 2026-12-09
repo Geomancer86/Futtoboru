@@ -1,0 +1,15 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1971,1,club-atletico-independiente,14,10,4,0,31,13,24,Qualified; Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,2,newells-old-boys,14,9,5,0,37,10,23,Qualified; Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,3,club-atletico-belgrano,14,9,3,2,28,13,21,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,4,river-plate-buenos-aires,14,8,5,1,26,13,21,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,5,argentinos-juniors,14,7,1,6,22,22,15,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,6,ferro-carril-oeste,14,4,6,4,22,20,14,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,7,banfield-athletic-club,14,4,5,5,23,22,13,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,8,kimberley-mar-del-plata,14,4,5,5,22,21,13,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,9,club-atletico-san-martin-mendoza,14,3,6,5,20,20,12,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,10,gimnasia-y-esgrima-la-plata,14,3,3,8,22,30,9,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,11,club-atletico-huracan,14,3,3,8,19,27,9,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,12,juventud-antoniana-salta-ar-unresolved,14,3,2,9,23,30,8,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,13,don-orione-chaco-ar-unresolved,14,4,0,10,16,34,8,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
+1971,14,huracan-comodoro-rivadavia-ar-unresolved,14,1,1,12,11,55,3,Nacional 1971 Group A,SRC:https://www.rsssf.org/tablesa/arg71.html
