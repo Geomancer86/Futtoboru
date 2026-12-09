@@ -285,7 +285,14 @@ public final class Committee {
 
     /** @return the bundle key of a member's occupation ({@code CommitteeManager.OCCUPATIONS}) */
     public static String occupationKey(String occupation) {
-        return OCCUPATION_KEYS.getOrDefault(occupation, "committee_occupation_merchant");
+        String own = OCCUPATION_KEYS.get(occupation);
+        if (own != null) {
+            return own;
+        }
+        // FIX-ARGREV-01: a country's own trade (trades/<country>.json) has its key committee_occupation_<id>
+        String key = "committee_occupation_" + occupation;
+        return occupation != null && com.rndmodgames.localization.LanguageModLoader.hasValue(key) ? key
+                : "committee_occupation_merchant";
     }
 
     /** @return the bundle key of the confidence in words ({@code committee_confidence_*}) */

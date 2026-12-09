@@ -57,6 +57,24 @@ public class NameGenerator {
     }
 
     /**
+     * FIX-ARGREV-01: a name for a man of a club's or body's country born in {@code birthYear}. A country with a flat
+     * list (England) keeps it, draw for draw; a country with only a pool of its own (Argentina, Scotland) takes its
+     * pool; one with neither takes the default country's flat list. Never an English name for an Argentine body.
+     */
+    public static String [] generateForCountry(Country country, int birthYear, RandomSource rng) {
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        if (country != null && db.getFirstNames(country).size() >= 2 && db.getLastNames(country).size() >= 2) {
+            return generateName(country, rng);
+        }
+        NamePool own = db.getOwnNamePool(country);
+        if (own != null) {
+            return own.draw(birthYear, rng);
+        }
+        Country home = db.getCountryByDataId(com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
+        return generateName(home, rng);
+    }
+
+    /**
      * SUCC-12 (D83 Q-1): the same as {@link #generateName(Country, int, RandomSource)} for a chosen sex. MALE is that
      * method, draw for draw. FEMALE draws her first name from the country's women's list (the default country's when it
      * has none, so a country without women's names still gives a name), her surname from the men's pool.

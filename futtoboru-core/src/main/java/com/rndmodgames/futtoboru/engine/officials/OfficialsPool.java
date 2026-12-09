@@ -30,10 +30,45 @@ public final class OfficialsPool {
 
     private final List<Official> referees;
     private final List<Official> umpires;
+    /** FIX-ARGREV-01: the years an official served ({@code from}/{@code until} in the file); none listed = all years */
+    private final java.util.Map<String, int[]> spans;
 
     private OfficialsPool(List<Official> referees, List<Official> umpires) {
+        this(referees, umpires, java.util.Map.of());
+    }
+
+    private OfficialsPool(List<Official> referees, List<Official> umpires, java.util.Map<String, int[]> spans) {
         this.referees = List.copyOf(referees);
         this.umpires = List.copyOf(umpires);
+        this.spans = spans;
+    }
+
+    /**
+     * FIX-ARGREV-01: the men of the pool who served in {@code year} (an official with no span serves every year); this
+     * pool itself when it has no spans or no man would be left of a side. The 1960s men of Argentina are not the
+     * British community of the 1890s.
+     */
+    public OfficialsPool onYear(int year) {
+        if (spans.isEmpty()) {
+            return this;
+        }
+        List<Official> refs = servingIn(referees, year);
+        List<Official> umps = servingIn(umpires, year);
+        if (refs.size() == referees.size() && umps.size() == umpires.size()) {
+            return this;
+        }
+        return new OfficialsPool(refs.isEmpty() ? referees : refs, umps.isEmpty() ? umpires : umps, spans);
+    }
+
+    private List<Official> servingIn(List<Official> from, int year) {
+        List<Official> out = new ArrayList<>();
+        for (Official o : from) {
+            int[] span = spans.get(o.id());
+            if (span == null || (year >= span[0] && year <= span[1])) {
+                out.add(o);
+            }
+        }
+        return out;
     }
 
     /** a pool of these men (tests); an empty list gets a stand-in */
@@ -101,16 +136,23 @@ public final class OfficialsPool {
     /** parses the pool's JSON text */
     static OfficialsPool parse(String json) {
         JsonValue root = new JsonReader().parse(json);
-        return of(read(root.get("referees"), true), read(root.get("umpires"), false));
+        java.util.Map<String, int[]> spans = new java.util.HashMap<>();
+        List<Official> refs = read(root.get("referees"), true, spans);
+        List<Official> umps = read(root.get("umpires"), false, spans);
+        OfficialsPool plain = of(refs, umps);
+        return spans.isEmpty() ? plain : new OfficialsPool(plain.referees, plain.umpires, spans);
     }
 
-    private static List<Official> read(JsonValue list, boolean referee) {
+    private static List<Official> read(JsonValue list, boolean referee, java.util.Map<String, int[]> spans) {
         List<Official> out = new ArrayList<>();
         for (JsonValue v = list != null ? list.child : null; v != null; v = v.next) {
             String id = v.getString("id", null);
             String name = v.getString("name", null);
             if (id == null || name == null) {
                 continue;
+            }
+            if (v.has("from") || v.has("until")) {
+                spans.put(id, new int[] { v.getInt("from", Integer.MIN_VALUE), v.getInt("until", Integer.MAX_VALUE) });
             }
             out.add(new Official(id, name, referee ? v.getString("town", null) : null, clamp(v.getInt("strictness", 50)),
                     clamp(v.getInt("eye", 50)), null, false));

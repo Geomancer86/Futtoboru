@@ -282,11 +282,12 @@ public class ClubStaffManager {
     /** A person generated for a post: a name of the club's country (English without one), 28 to 57 years old. */
     private Person newCandidate(Club club, Profession profession, RandomSource rng) {
         Country country = club.getCountry();
-        if (DatabaseLoader.getInstance().getFirstNames(country).size() < 2 || DatabaseLoader.getInstance().getLastNames(country).size() < 2) {
+        if (country == null) {
             country = DatabaseLoader.getInstance().getCountryByDataId("england");
         }
         Person person = new Person();
-        String[] name = NameGenerator.generateName(country, rng);
+        int nameYear = (currentGame.getGameDate() != null ? currentGame.getGameDate().getYear() : 1888) - 40;
+        String[] name = NameGenerator.generateForCountry(country, nameYear, rng); // FIX-ARGREV-01: the club's own pool
         person.setName(name[0]);
         person.setLastname(name[1]);
         person.setCountry(country);

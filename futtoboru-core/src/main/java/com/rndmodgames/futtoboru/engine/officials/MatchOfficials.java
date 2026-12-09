@@ -118,6 +118,9 @@ public final class MatchOfficials {
     /** @return the officials of a fixture between these clubs, from {@code pool} */
     public static Crew of(OfficialsPool pool, Match match, Club home, Club away) {
         String key = fixtureKey(match);
+        if (match.getMatchDateTime() != null) {
+            pool = pool.onYear(match.getMatchDateTime().getYear()); // FIX-ARGREV-01: the men of that era
+        }
         List<Official> refs = pool.referees();
         Official referee = refs.get(Math.floorMod(mix("referee:" + key), refs.size()));
         int season = seasonOf(match);

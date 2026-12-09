@@ -2927,6 +2927,11 @@ public class DatabaseLoader {
                 : namePools.get(com.rndmodgames.futtoboru.engine.country.CountryContext.economyDefault());
     }
 
+    /** FIX-ARGREV-01: the country's OWN name pool (core/names/&lt;country&gt;.json), null when it has none (no default fallback) */
+    public com.rndmodgames.futtoboru.system.generators.NamePool getOwnNamePool(Country country) {
+        return country == null ? null : namePools.get(country.getDataId());
+    }
+
     /** @return the last names the generator uses for a country (empty when there are none) */
     public List<String> getLastNames(Country country) {
         List<String> names = country == null ? null : lastNamesByCountry.get(country.getId());
