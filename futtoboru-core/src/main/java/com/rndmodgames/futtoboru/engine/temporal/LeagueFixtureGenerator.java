@@ -352,8 +352,13 @@ public class LeagueFixtureGenerator {
         if (edition.getSections().size() < 2) {
             com.rndmodgames.futtoboru.engine.season.LeagueSections.Plan plan;
             try {
-                plan = com.rndmodgames.futtoboru.engine.season.LeagueSections.forSeason(
+                // ASM-17b: a passed format row's sections replace the data's plan
+                plan = com.rndmodgames.futtoboru.engine.season.LeagueSections.fromFormat(game(), league,
+                        seasonStart.toLocalDate().getYear());
+                if (plan == null) {
+                    plan = com.rndmodgames.futtoboru.engine.season.LeagueSections.forSeason(
                         com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance(), league, seasonStart.toLocalDate());
+                }
             } catch (RuntimeException e) {
                 Log.warn(Log.ENGINE_SCHEDULING, "LeagueFixtureGenerator", "no data sections for " + league.getName() + ": " + e);
                 return null;
