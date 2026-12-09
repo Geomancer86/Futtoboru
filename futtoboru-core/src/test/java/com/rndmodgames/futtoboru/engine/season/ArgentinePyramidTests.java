@@ -13,6 +13,7 @@ import java.util.Map;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.futtoboru.engine.era.PostwarRules.Relegation;
 import com.rndmodgames.futtoboru.engine.temporal.CalendarRulesTestAccess;
 import com.rndmodgames.futtoboru.system.data.GameData;
 
@@ -111,6 +112,57 @@ class ArgentinePyramidTests {
         assertEquals(21, next.get(2).size());
         assertEquals(18, next.get(3).size());
         assertEquals(21, next.get(4).size());
+    }
+
+    /** ARGD-12: the 1965-66 rows carry the promedios as data; the era's NONE spell leaves everybody up */
+    @Test
+    void thePromediosRuleIsDataAndTheEraSuspendsIt() {
+        for (int year : new int[] { 1965, 1966 }) {
+            PyramidSeason.Mechanism m = PyramidSeason.moveLink(afa.links(), 1, 2, year, "averages").down("averages");
+            assertNotNull(m, "averages in the " + year + " row");
+            assertEquals(3, m.seasons());
+            assertEquals(2, m.count());
+        }
+        Map<Integer, List<String>> tables = new LinkedHashMap<>();
+        tables.put(1, table("p", 18));
+        tables.put(2, table("b", 23));
+        PyramidRollover.Rules<String> none = new PyramidRollover.Rules<>(Relegation.NONE, null,
+                c -> List.of(new PyramidSeason.SeasonRecord(10, 10)));
+        Map<Integer, List<String>> next = PyramidRollover.next(afa.links(), 1965, tables, none);
+        assertEquals(20, next.get(1).size());
+        assertTrue(next.get(1).containsAll(table("p", 18)));
+        assertEquals(List.of("b1", "b2"), next.get(1).subList(18, 20));
+        // no era word: nobody moves either
+        assertEquals(20, PyramidRollover.next(afa.links(), 1965, tables, null).get(1).size());
+    }
+
+    /** ARGD-12: the same row under an AVERAGES era sends the two lowest averages down (one rule, AI and player) */
+    @Test
+    void underAnAveragesEraTheLowestPointsAveragesGoDown() {
+        Map<Integer, List<String>> tables = new LinkedHashMap<>();
+        tables.put(1, table("p", 18));
+        tables.put(2, table("b", 23));
+        Map<String, List<PyramidSeason.SeasonRecord>> h = new LinkedHashMap<>();
+        for (String c : tables.get(1)) {
+            h.put(c, rec(30, 30, 30));
+        }
+        h.put("p3", rec(20, 20, 20)); // mid-table this year, worst record over three
+        h.put("p5", rec(25, 25, 25));
+        h.put("p18", rec(10, 50, 50)); // last this year, saved by its past
+        PyramidRollover.Rules<String> avg = new PyramidRollover.Rules<>(Relegation.AVERAGES, 3, h::get);
+        Map<Integer, List<String>> next = PyramidRollover.next(afa.links(), 1965, tables, avg);
+        assertEquals(18, next.get(1).size()); // two up, two down
+        assertTrue(!next.get(1).contains("p3") && !next.get(1).contains("p5"), next.get(1).toString());
+        assertTrue(next.get(1).contains("p18"));
+        assertTrue(next.get(2).containsAll(List.of("p3", "p5")));
+    }
+
+    private static List<PyramidSeason.SeasonRecord> rec(int... points) {
+        List<PyramidSeason.SeasonRecord> out = new ArrayList<>();
+        for (int p : points) {
+            out.add(new PyramidSeason.SeasonRecord(p, 34));
+        }
+        return out;
     }
 
     /** ER66-06c: the printed counts after each Metropolitano (es Wikipedia, Campeonato Metropolitano 1967-72) */

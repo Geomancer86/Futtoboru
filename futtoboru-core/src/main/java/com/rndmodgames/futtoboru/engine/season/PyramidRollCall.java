@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.engine.era.EraRules;
 import com.rndmodgames.futtoboru.engine.era.PostwarRules;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.system.data.EraProfile;
 import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.Log;
@@ -56,10 +57,10 @@ public final class PyramidRollCall {
         List<PyramidSeason.Link> out = new ArrayList<>();
         for (PyramidSeason.Link l : Pyramids.links(pyramidId)) {
             if (l.upper() == null || l.lower() == null || !l.holdsIn(year) || l.closed()
-                    || (l.up("auto") == null && l.down("auto") == null)) {
+                    || (l.up("auto") == null && l.down("auto") == null && l.down("averages") == null)) {
                 continue;
             }
-            if (l.down("auto") != null && !exchangesHere(pyramidId)) {
+            if ((l.down("auto") != null || l.down("averages") != null) && !exchangesHere(pyramidId)) {
                 return null; // an exchange: the game's own votes
             }
             out.add(l);
@@ -138,7 +139,40 @@ public final class PyramidRollCall {
                 tables.put(Leagues.levelOf(save, l), table(e));
             }
         }
-        return PyramidRollover.next(links, startYear - 1, tables);
+        return PyramidRollover.next(links, startYear - 1, tables, rules(save, league, pyramid, startYear));
+    }
+
+    /**
+     * ARGD-12: the era's word on relegation on the day of the roll (data: {@code league.relegation}, the promedios of
+     * 1957, the NONE spell of 1963-67) with each club's seasons at the level, read from the editions' final tables.
+     */
+    static PyramidRollover.Rules<Long> rules(SaveGame save, League league, String pyramid, int startYear) {
+        if (save.getGameDate() == null || league.getCountryDataId() == null) {
+            return null;
+        }
+        EraProfile.Resolved era = EraRules.at(save.getGameDate().toLocalDate(), league.getCountryDataId(), null);
+        List<League> levels = levels(save, pyramid);
+        java.util.function.Function<Long, List<PyramidSeason.SeasonRecord>> history = clubId -> {
+            List<PyramidSeason.SeasonRecord> out = new ArrayList<>();
+            for (int y = startYear - 1; y >= startYear - 1 - 10; y--) {
+                PyramidSeason.SeasonRecord found = null;
+                for (League l : levels) {
+                    CompetitionEdition e = edition(l, y);
+                    for (LeagueStandingRow r : e != null ? e.getFinalStandings() : List.<LeagueStandingRow>of()) {
+                        if (clubId.equals(r.getClubId()) && r.getPoints() != null && r.getPlayed() != null) {
+                            found = new PyramidSeason.SeasonRecord(r.getPoints(), r.getPlayed());
+                        }
+                    }
+                }
+                if (found == null) {
+                    break;
+                }
+                out.add(found);
+            }
+            return out;
+        };
+        int seasons = PostwarRules.averageSeasons(era);
+        return new PyramidRollover.Rules<>(PostwarRules.relegation(era), seasons > 0 ? seasons : null, history);
     }
 
     /**
