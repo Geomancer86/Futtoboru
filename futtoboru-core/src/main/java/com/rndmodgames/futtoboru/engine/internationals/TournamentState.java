@@ -97,6 +97,8 @@ public final class TournamentState {
     private String competition;
     private boolean seededModel;
     private List<Match> played = new ArrayList<>();
+    /** NAT-11b: the finals field of a generated edition, drawn once its qualifying ended (null until then; optional). */
+    private List<String> field;
 
     /** For the save codec. */
     public TournamentState() {
@@ -122,6 +124,15 @@ public final class TournamentState {
             played = new ArrayList<>();
         }
         return played;
+    }
+
+    /** The drawn finals field of a generated edition, null before the draw (or for an edition not drawn from qualifying). */
+    public List<String> getField() {
+        return field;
+    }
+
+    public void setField(List<String> field) {
+        this.field = field == null ? null : new ArrayList<>(field);
     }
 
     /** The match of a fixture, null while it is not played. */

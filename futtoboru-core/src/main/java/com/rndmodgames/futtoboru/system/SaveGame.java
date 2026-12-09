@@ -337,11 +337,21 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.FixtureOffer> fixtureOffers = new ArrayList<>();
     /** NAT-07 (D88): the internationals played, oldest first (optional; absent in older saves). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry> nationalRecord;
+    /** NAT-08 (D88): the international tournament editions the career plays, one per competition (saveVersion 15). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> tournaments;
     /** NAT-13 (D88): each side's manager, and the appointments and dismissals the paper reports (optional). */
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> nationalManagers;
     private List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.News> nationalManagerNews;
-    /** NAT-08 (D88): the international tournament editions the career plays, one per competition (saveVersion 15). */
-    private List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> tournaments;
+    /** NAT-15 (D88): the player's watch list, named squad and XI for his national side (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalSideState> nationalSides;
+    /** NAT-16: the national staff posts, optional (null in older saves) */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalStaff.Slot> nationalStaff;
+    /** NAT-14a (D88): the national post the player holds, with or without a club (saveVersion 16; null: none). */
+    private com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost;
+    /** NAT-18 (D88): the friendlies and tour matches the player's national manager arranged (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> arrangedFriendlies;
+    /** NAT-14b (D88): the national posts open for applications (optional; absent in older saves). */
+    private List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> nationalVacancies;
     /** QOL-12: the secretary's pencil notes, by player id as text (optional; absent in older saves). */
     private java.util.Map<String, String> playerNotes = new java.util.TreeMap<>();
     /** CRAM-WORLD: the world options the career began with (WorldOptions keys; optional, saveVersion 3). */
@@ -373,6 +383,16 @@ public class SaveGame implements Serializable {
      * no meeting has come; optional in saves.
      */
     private java.util.Map<String, String> delegateBook = new java.util.TreeMap<>();
+    /**
+     * ASM-02 (D89): who holds each office with terms, key {@code body/office}, value {@code name|since|termEnd|G or H}
+     * (G generated, H a sourced historical figure). Empty until the first day an office is read; optional in saves.
+     */
+    private java.util.Map<String, String> officeHolders = new java.util.TreeMap<>();
+    /**
+     * ASM-03 (D89): the blocs on the last season start, key {@code country/bloc} = the member club ids, comma separated;
+     * {@code country/@} = the day they were computed. Empty until first read; optional in saves.
+     */
+    private java.util.Map<String, String> blocs = new java.util.TreeMap<>();
     /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
     private Integer delegateStanding;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
@@ -631,6 +651,22 @@ public class SaveGame implements Serializable {
 
     public void setDelegateBook(java.util.Map<String, String> delegateBook) {
         this.delegateBook = delegateBook;
+    }
+
+    /** @return the office-holders of the authorities' bodies (ASM-02; never null, empty in an older save) */
+    public java.util.Map<String, String> getOfficeHolders() {
+        if (officeHolders == null) {
+            officeHolders = new java.util.TreeMap<>();
+        }
+        return officeHolders;
+    }
+
+    /** @return the bloc membership of the last season start (ASM-03, see {@code engine.era.Blocs}; never null) */
+    public java.util.Map<String, String> getBlocs() {
+        if (blocs == null) {
+            blocs = new java.util.TreeMap<>();
+        }
+        return blocs;
     }
 
     /** W-13: the delegate's Standing points, or null when never moved (read through {@code engine.era.Delegate}) */
@@ -1072,12 +1108,28 @@ public class SaveGame implements Serializable {
         return nationalRecord;
     }
 
+    /** @return the tournament editions the career plays or played (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> getTournaments() {
+        if (tournaments == null) {
+            tournaments = new ArrayList<>();
+        }
+        return tournaments;
+    }
+
     /** @return the national managers in post (never null, live list) */
     public List<com.rndmodgames.futtoboru.engine.internationals.NationalManagers.Post> getNationalManagers() {
         if (nationalManagers == null) {
             nationalManagers = new ArrayList<>();
         }
         return nationalManagers;
+    }
+
+    /** @return the national staff slots (never null, live list) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalStaff.Slot> getNationalStaff() {
+        if (nationalStaff == null) {
+            nationalStaff = new ArrayList<>();
+        }
+        return nationalStaff;
     }
 
     /** @return the national managers' appointments and dismissals, oldest first (never null, live list) */
@@ -1088,12 +1140,37 @@ public class SaveGame implements Serializable {
         return nationalManagerNews;
     }
 
-    /** @return the tournament editions the career plays or played (never null, live list) */
-    public List<com.rndmodgames.futtoboru.engine.internationals.TournamentState> getTournaments() {
-        if (tournaments == null) {
-            tournaments = new ArrayList<>();
+    /** @return the national posts open for applications (never null, live list; NAT-14b) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> getNationalVacancies() {
+        if (nationalVacancies == null) {
+            nationalVacancies = new ArrayList<>();
         }
-        return tournaments;
+        return nationalVacancies;
+    }
+
+    /** @return what the player keeps for his national side (never null, live list; NAT-15) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.NationalSideState> getNationalSides() {
+        if (nationalSides == null) {
+            nationalSides = new ArrayList<>();
+        }
+        return nationalSides;
+    }
+
+    /** @return the friendlies the player arranged, oldest first (never null, live list; NAT-18) */
+    public List<com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture> getArrangedFriendlies() {
+        if (arrangedFriendlies == null) {
+            arrangedFriendlies = new ArrayList<>();
+        }
+        return arrangedFriendlies;
+    }
+
+    /** @return the national post the player holds, or null (NAT-14a) */
+    public com.rndmodgames.futtoboru.engine.internationals.NationalPost getNationalPost() {
+        return nationalPost;
+    }
+
+    public void setNationalPost(com.rndmodgames.futtoboru.engine.internationals.NationalPost nationalPost) {
+        this.nationalPost = nationalPost;
     }
 
     /** @return every note, player id (as text) to text; never null, read-only */

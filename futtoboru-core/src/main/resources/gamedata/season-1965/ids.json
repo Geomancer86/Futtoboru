@@ -3,14 +3,23 @@
     210000,
     219999
   ],
-  "next": 213399,
+  "next": 213434,
   "ids": {
     "continent": {},
     "country": {},
     "profession": {},
     "occupation": {},
     "competition": {
-      "copa-argentina": 212915
+      "copa-argentina": 212915,
+      "asociacion-rosarina-primera": 213406,
+      "federacion-tucumana-primera": 213407,
+      "liga-cordobesa-primera": 213408,
+      "liga-del-sur-primera": 213409,
+      "liga-marplatense-primera": 213410,
+      "liga-mendocina-primera": 213411,
+      "liga-saltena-primera": 213412,
+      "liga-sanjuanina-primera": 213413,
+      "liga-santafesina-primera": 213414
     },
     "club": {
       "9-de-julio-merlo-1965": 210000,
@@ -135,7 +144,14 @@
       "rosario-puerto-belgrano": 212911,
       "sarmiento-santiago-del-estero": 212912,
       "sporting-punta-alta": 212913,
-      "sportivo-belgrano-san-francisco": 212914
+      "sportivo-belgrano-san-francisco": 212914,
+      "argentinos-del-norte-salta-1965": 213399,
+      "club-atletico-general-paz-juniors": 213400,
+      "club-atletico-olimpo": 213401,
+      "penarol-san-juan-1965": 213402,
+      "racing-cordoba-1965": 213403,
+      "sporting-bahia-blanca-1965": 213404,
+      "sportivo-guzman-1965": 213405
     },
     "ground": {
       "9-de-julio-merlo-1965-ground": 210080,
@@ -3410,7 +3426,17 @@
       "argentine-primera-division-1966": 212009,
       "argentine-primera-b-1966": 212010,
       "argentine-primera-c-1966": 212011,
-      "argentine-primera-d-1966": 212012
+      "argentine-primera-d-1966": 212012,
+      "liga-cordobesa-primera-1965": 213424,
+      "federacion-tucumana-primera-1965": 213425,
+      "liga-del-sur-primera-1965": 213426,
+      "liga-saltena-primera-1965": 213427,
+      "liga-sanjuanina-primera-1965": 213428,
+      "liga-cordobesa-primera-1966": 213429,
+      "federacion-tucumana-primera-1966": 213430,
+      "liga-del-sur-primera-1966": 213431,
+      "liga-saltena-primera-1966": 213432,
+      "liga-sanjuanina-primera-1966": 213433
     },
     "rule": {},
     "wage": {},
@@ -3451,7 +3477,17 @@
     "place": {},
     "match-official": {},
     "official-season": {},
-    "pyramid": {},
+    "pyramid": {
+      "argentina-liga-cordobesa": 213415,
+      "argentina-federacion-tucumana": 213416,
+      "argentina-liga-mendocina": 213417,
+      "argentina-liga-del-sur": 213418,
+      "argentina-liga-santafesina": 213419,
+      "argentina-asociacion-rosarina": 213420,
+      "argentina-liga-marplatense": 213421,
+      "argentina-liga-saltena": 213422,
+      "argentina-liga-sanjuanina": 213423
+    },
     "currency": {}
   },
   "retired": {

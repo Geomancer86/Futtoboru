@@ -96,9 +96,11 @@ public final class SaveCodec {
      * 14: persons have an optional {@code family} (spouse, children, siblings, the marriage letters' state); an older
      * save's owner gets a seeded family backfilled on load ({@link #FAMILY_BACKFILL_BEFORE}), SUCC-05;
      * 15: the game holds the international tournament editions it plays ({@code game.tournaments}); an older save's
-     * edition under way on its day keeps the seeded model to its end ({@link #TOURNAMENT_STATE_BEFORE}), NAT-08).
+     * edition under way on its day keeps the seeded model to its end ({@link #TOURNAMENT_STATE_BEFORE}), NAT-08;
+     * 16: the game holds the player's optional national post ({@code game.nationalPost}: side and since day), held with
+     * or without a club; an older save has none and loads unchanged, NAT-14a).
      */
-    public static final int SAVE_VERSION = 15;
+    public static final int SAVE_VERSION = 16;
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;

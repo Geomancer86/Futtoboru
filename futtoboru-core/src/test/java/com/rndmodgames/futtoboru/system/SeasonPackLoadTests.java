@@ -58,8 +58,8 @@ class SeasonPackLoadTests extends BaseTest {
         assertEquals("1888-89", data.squadOf("preston-north-end").season(), "a club's squad is its start-season one");
         GameData shipped = GameData.loadDefault();
         // START-89 (producer 4 Dec, D-2 B for 1889-90): the season-1889-90 pack adds its start season after core's
-        assertEquals(List.of("1888-89", "1889-90", "1890-91", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965-66", "1893", "1891", "1965", "1890"), shipped.getStartSeasons(),
-                "core + the season-1889-90, season-1892-93, season-1893-94, season-1898-99, season-1905-06, season-1919-20, season-1925-26, season-1965-66 (START65-07, listed since START65-UNHIDE), season-1893, season-1891, season-1965 and season-1890 startSeasons (PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7, ARG-PLAY-8)");
+        assertEquals(List.of("1888-89", "1889-90", "1890-91", "1892-93", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965-66", "1893", "1891", "1965", "1890", "1967"), shipped.getStartSeasons(),
+                "core + the season-1889-90, season-1892-93, season-1893-94, season-1898-99, season-1905-06, season-1919-20, season-1925-26, season-1965-66 (START65-07, listed since START65-UNHIDE), season-1893, season-1891, season-1965, season-1890 and season-1967 (ARG67-08) startSeasons (PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7, ARG-PLAY-8)");
         assertEquals("1888-89", shipped.startSeason(), "the default start season stays 1888-89");
     }
 
@@ -119,7 +119,15 @@ class SeasonPackLoadTests extends BaseTest {
                 .replace("\nargentine-primera-b:\n", "\n").replace("\nargentine-primera-c:\n", "\n")
                 .replace("\nargentine-primera-d:\n", "\n")
                 // ER66-06: the season-1893 pack's two 1967 Primera tournament records (no edition in 1888-89)
-                .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n"), withPack,
+                .replace("\nargentine-metropolitano:\n", "\n").replace("\nargentine-nacional:\n", "\n")
+                // ARG-RECON: the season-1893 pack's Torneo Regional record (no edition in 1888-89)
+                .replace("\nargentine-torneo-regional:\n", "\n")
+                // ARG67-08: the season-1893 pack's nine regional first-division records (from 1965; no edition in 1888-89)
+                .replace("\nasociacion-rosarina-primera:\n", "\n").replace("\nfederacion-tucumana-primera:\n", "\n")
+                .replace("\nliga-cordobesa-primera:\n", "\n").replace("\nliga-del-sur-primera:\n", "\n")
+                .replace("\nliga-marplatense-primera:\n", "\n").replace("\nliga-mendocina-primera:\n", "\n")
+                .replace("\nliga-saltena-primera:\n", "\n").replace("\nliga-sanjuanina-primera:\n", "\n")
+                .replace("\nliga-santafesina-primera:\n", "\n"), withPack,
                 "same clubs, squads, competitions and editions in the new 1888-89 game");
     }
 

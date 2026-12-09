@@ -31,8 +31,18 @@ public final class GateNote {
     /** how the gate stood against the forecast */
     public enum Verdict { MORE, LESS, ABOUT }
 
-    /** the note: the verdict, how far past the forecast (engine pounds, zero for ABOUT) and the reason id (or null) */
-    public record Note(Verdict verdict, BigDecimal pounds, String reason, ExpectedGate expected) {
+    /** most reasons the assistant names in one note */
+    public static final int MAX_REASONS = 3;
+
+    /**
+     * the note: the verdict, how far past the forecast (engine pounds, zero for ABOUT) and the reason ids, the one
+     * leaning furthest first (FIX-SHEET1888-b: every factor that leaned the way the gate went, not only the strongest)
+     */
+    public record Note(Verdict verdict, BigDecimal pounds, java.util.List<String> reasons, ExpectedGate expected) {
+        /** the strongest reason id, or null */
+        public String reason() {
+            return reasons == null || reasons.isEmpty() ? null : reasons.get(0);
+        }
     }
 
     private GateNote() {
@@ -79,17 +89,28 @@ public final class GateNote {
 
     /** The factor leaning furthest the way the gate went, or null when none does. */
     public static String reasonOf(Map<String, Double> factors, boolean more) {
-        String best = null;
-        double bestLean = 0.02; // below this a factor is noise, not a reason
+        java.util.List<String> all = reasonsOf(factors, more);
+        return all.isEmpty() ? null : all.get(0);
+    }
+
+    /** Every factor leaning the way the gate went (above noise), strongest first, at most {@link #MAX_REASONS}. */
+    public static java.util.List<String> reasonsOf(Map<String, Double> factors, boolean more) {
+        java.util.List<Map.Entry<String, Double>> leaning = new java.util.ArrayList<>();
         for (Map.Entry<String, Double> e : factors.entrySet()) {
             double v = e.getValue() == null || e.getValue() <= 0 ? 1.0 : e.getValue();
             double lean = more ? Math.log(v) : -Math.log(v);
-            if (lean > bestLean) {
-                bestLean = lean;
-                best = e.getKey();
+            if (lean > 0.02) { // below this a factor is noise, not a reason
+                leaning.add(Map.entry(e.getKey(), lean));
             }
         }
-        return best;
+        leaning.sort((a, b) -> Double.compare(b.getValue(), a.getValue()));
+        java.util.List<String> out = new java.util.ArrayList<>();
+        for (Map.Entry<String, Double> e : leaning) {
+            if (out.size() < MAX_REASONS) {
+                out.add(e.getKey());
+            }
+        }
+        return out;
     }
 
     /** The verdict of {@code taken} (engine pounds) against {@code expected}: outside its low..high either way. */
@@ -98,12 +119,12 @@ public final class GateNote {
             return null;
         }
         if (taken.compareTo(expected.getHigh()) > 0) {
-            return new Note(Verdict.MORE, taken.subtract(expected.getHigh()), reasonOf(factors, true), expected);
+            return new Note(Verdict.MORE, taken.subtract(expected.getHigh()), reasonsOf(factors, true), expected);
         }
         if (taken.compareTo(expected.getLow()) < 0) {
-            return new Note(Verdict.LESS, expected.getLow().subtract(taken), reasonOf(factors, false), expected);
+            return new Note(Verdict.LESS, expected.getLow().subtract(taken), reasonsOf(factors, false), expected);
         }
-        return new Note(Verdict.ABOUT, BigDecimal.ZERO, null, expected);
+        return new Note(Verdict.ABOUT, BigDecimal.ZERO, java.util.List.of(), expected);
     }
 
     /** The note for a played home match of {@code home}: the forecast kept on it, else the one at the start of the sale. */
@@ -131,9 +152,10 @@ public final class GateNote {
         boolean more = note.verdict() == Verdict.MORE;
         String by = BookMoney.text(home, BookMoney.toBooks(home, note.pounds()));
         String base = LanguageModLoader.format(more ? "pmg_more" : "pmg_less", by);
-        if (note.reason() == null) {
-            return base;
+        StringBuilder out = new StringBuilder(base);
+        for (String reason : note.reasons()) {
+            out.append(' ').append(LanguageModLoader.getValue((more ? "pmg_more_" : "pmg_less_") + reason));
         }
-        return base + " " + LanguageModLoader.getValue((more ? "pmg_more_" : "pmg_less_") + note.reason());
+        return out.toString();
     }
 }

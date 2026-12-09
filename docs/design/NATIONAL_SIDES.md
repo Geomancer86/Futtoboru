@@ -217,7 +217,7 @@ Order: 02 → 03 → 04; then 05 and 06 in parallel; then 07 → 08; then 09-13;
 **Round 2**
 5. **Q-NAT-5: Perception for the national manager.** A: his own judgment plus his scouts' reports, with the spread
    following the observer (as at clubs). B: every man known exactly to the national manager.
-6. **Q-NAT-6: Budget overspend.** A: a hard cap, with a "request more" letter that the body may grant. B: overspend is
+6. **Q-NAT-6: Budget overspend. ANSWERED A (producer 9 Dec, D88).** A: a hard cap, with a "request more" letter that the body may grant. B: overspend is
    allowed and costs the body's confidence. C: no budget limit (wages only).
 7. **Q-NAT-7: Aims and dismissal.** A: an aim per edition and per window, with confidence like a club board, so
    dismissal is possible mid-contract. B: judged only when the contract ends. C: never dismissed.

@@ -83,6 +83,8 @@ public class FuttoboruGameEngine {
     public static final int DRAW_ACTION = 4;  // Mandatory draw screen (blocks time advancement)
     /** FIX-SUCCESSION-CHOICE: the player's man is going (73, or dead) or his career ended: the full-screen choice */
     public static final int SUCCESSION_ACTION = 5;
+    /** NAT-19: the player's international is today (the national match screen) */
+    public static final int NATIONAL_MATCH_ACTION = 6;
 
     public FuttoboruGameEngine(Game parent,
                                ScriptsManager scriptsManager,
@@ -229,6 +231,9 @@ public class FuttoboruGameEngine {
         }
         // playtest 4 Dec (sitting 3, bug 11): on match day a letter that needs an answer today (the ground call of a
         // frozen or flooded morning) comes before the match: the run stops on the letter, not on "match day"
+        if (action == NATIONAL_MATCH_ACTION) {
+            return AutoAdvanceStop.nationalMatch(gameInstance.getCurrentGame().getGameDate().toLocalDate());
+        }
         if (action != CONTINUE_GAME_ACTION) {
             com.rndmodgames.futtoboru.data.Message call = openGroundCall();
             return call != null ? new AutoAdvanceStop(AutoAdvanceStop.Kind.REPLY_NEEDED, call)
@@ -267,6 +272,12 @@ public class FuttoboruGameEngine {
      */
     private AutoAdvanceStop unpickedSheetStop() {
         com.rndmodgames.futtoboru.system.SaveGame save = gameInstance.getCurrentGame();
+        if (save != null && save.getGameDate() != null && com.rndmodgames.futtoboru.system.GameOptions.stopsFor(
+                com.rndmodgames.futtoboru.system.GameOptions.StopRule.SHEET)
+                && com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay
+                        .unnamedTomorrow(save, save.getGameDate().toLocalDate()) != null) {
+            return AutoAdvanceStop.nationalSheet(save.getGameDate().toLocalDate().plusDays(1)); // NAT-19
+        }
         Club club = save != null ? save.getCurrentClub() : null;
         if (club == null || club.getScheduledMatches() == null || save.getGameDate() == null
                 || !com.rndmodgames.futtoboru.system.GameOptions.stopsFor(
@@ -431,6 +442,13 @@ public class FuttoboruGameEngine {
             }
         }
 
+        // NAT-19: the player's international today (beside or without a club): the national match screen
+        if (currentGame != null && currentGame.getGameDate() != null
+                && com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.today(currentGame,
+                        currentGame.getGameDate().toLocalDate()) != null) {
+            return NATIONAL_MATCH_ACTION;
+        }
+
         return CONTINUE_GAME_ACTION;
     }
     
@@ -445,6 +463,8 @@ public class FuttoboruGameEngine {
         private final boolean readOnly;
         /** ER66-09b: the outcome is applied and recorded (at the whistle for a tie that may go to kicks). */
         private boolean recorded;
+        /** NAT-19: the player's international being watched (null for a club match) */
+        private National national;
 
         private WatchSession(MatchSimulator simulator, MatchSimulator.Prepared prepared, WatchedMatch watched) {
             this(simulator, prepared, watched, false);
@@ -467,6 +487,11 @@ public class FuttoboruGameEngine {
             return prepared;
         }
 
+        /** NAT-19: true when this is the player's international (recorded in the national record, not as a club match). */
+        public boolean isNational() {
+            return national != null;
+        }
+
         public WatchedMatch watched() {
             return watched;
         }
@@ -476,6 +501,10 @@ public class FuttoboruGameEngine {
          * else the gate the result will record (never the tickets sold so far that sit on the match before kick-off).
          */
         public int gate() {
+            if (national != null) {
+                com.rndmodgames.futtoboru.data.Stadium ground = prepared.homeClub().getStadium();
+                return ground != null && ground.getCapacity() != null ? ground.getCapacity() * 8 / 10 : NATIONAL_GATE;
+            }
             Integer recorded = prepared.match().getAttendance();
             if (readOnly && recorded != null && recorded > 0) {
                 return recorded;
@@ -488,8 +517,104 @@ public class FuttoboruGameEngine {
             if (readOnly) {
                 return;
             }
+            if (national != null) {
+                return; // NAT-19: an international writes nothing on a club match; finishWatch records it
+            }
             simulator.apply(prepared, watched.outcome());
         }
+    }
+
+    /** NAT-19: the crowd shown at an international whose ground has no capacity (placeholder, D30) */
+    static final int NATIONAL_GATE = 20000;
+
+    /** NAT-19: what a watched international keeps to be recorded at the whistle */
+    private static final class National {
+        private final com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture fixture;
+        private final com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.Sides sides;
+        private final com.rndmodgames.futtoboru.engine.internationals.InternationalMatch.Staged staged;
+        private final String engineId;
+
+        private National(com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture fixture,
+                com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.Sides sides,
+                com.rndmodgames.futtoboru.engine.internationals.InternationalMatch.Staged staged, String engineId) {
+            this.fixture = fixture;
+            this.sides = sides;
+            this.staged = staged;
+            this.engineId = engineId;
+        }
+    }
+
+    /** NAT-19: the player's international of today, or null. */
+    public com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture nationalMatchToday() {
+        SaveGame g = gameInstance.getCurrentGame();
+        return g == null || g.getGameDate() == null ? null
+                : com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.today(g, g.getGameDate().toLocalDate());
+    }
+
+    /** NAT-19: true when the player's international can be watched (the ECS engine, a match today). */
+    public boolean canWatchNational() {
+        return MatchEngines.watchAvailableIn(gameInstance.getCurrentGame()) && nationalMatchToday() != null;
+    }
+
+    /**
+     * NAT-19: the player's international readied to be watched on the ECS world: its sides as the background would
+     * make them, played on the stream the unwatched match uses. Null when there is nothing to watch. Nothing is
+     * recorded until {@link #finishWatch}.
+     */
+    public WatchSession startNationalWatch() {
+        if (!canWatchNational()) {
+            return null;
+        }
+        SaveGame g = gameInstance.getCurrentGame();
+        com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture f = nationalMatchToday();
+        com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.Sides sides =
+                com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.sides(g, f);
+        com.rndmodgames.futtoboru.engine.random.RandomSource root = com.rndmodgames.futtoboru.game.Futtoboru
+                .randomOf(gameInstance);
+        com.rndmodgames.futtoboru.engine.internationals.InternationalMatch.Staged staged =
+                com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.stage(g, root, f, sides);
+        try {
+            com.rndmodgames.futtoboru.engine.simulation.MatchEngine engine = MatchEngines.watchEngine();
+            MatchSimulator simulator = new MatchSimulator(gameInstance, root, engine);
+            Match match = new Match();
+            match.setHomeClubId(staged.home().getId());
+            match.setAwayClubId(staged.away().getId());
+            match.setMatchDateTime(staged.fixture().kickOff());
+            match.setIsPlayed(false);
+            MatchSimulator.Prepared prepared = MatchSimulator.preparedFor(match, staged.home(), staged.away(),
+                    staged.fixture());
+            WatchedMatch watched = engine.watch(staged.fixture(), root.fork("match:" + staged.fixture().matchKey()));
+            if (watched == null) {
+                staged.vanish();
+                return null;
+            }
+            WatchSession session = new WatchSession(simulator, prepared, watched);
+            session.national = new National(f, sides, staged, engine.id());
+            Log.info(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Watching international " + f.id());
+            return session;
+        } catch (RuntimeException | AssertionError e) {
+            Log.warn(Log.ENGINE_MATCH, "FuttoboruGameEngine", "Cannot watch international " + f.id() + " (" + e + ")");
+            staged.vanish();
+            return null;
+        }
+    }
+
+    /**
+     * NAT-19: plays the player's international unwatched on the game's engine, records it and delivers the paper's
+     * report. Null when there is none today.
+     */
+    public com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry playNational() {
+        com.rndmodgames.futtoboru.engine.internationals.CallUps.Fixture f = nationalMatchToday();
+        if (f == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.engine.internationals.NationalRecord.Entry e =
+                com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.play(gameInstance.getCurrentGame(),
+                        com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance), messageManager, f, null);
+        if (mainMenuManager != null) {
+            mainMenuManager.updateDynamicComponents();
+        }
+        return e;
     }
 
     /**
@@ -571,6 +696,19 @@ public class FuttoboruGameEngine {
         }
         session.recorded = true;
         session.apply();
+        if (session.national != null) { // NAT-19: the international goes to the national record
+            National n = session.national;
+            try {
+                com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.finish(gameInstance.getCurrentGame(),
+                        com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance), messageManager, n.fixture,
+                        n.sides, com.rndmodgames.futtoboru.engine.internationals.InternationalMatch.resultOf(
+                                n.fixture.id(), n.fixture.home(), n.fixture.away(), session.watched().outcome(),
+                                n.engineId));
+            } finally {
+                n.staged.vanish();
+            }
+            return;
+        }
         resultRecorder().record(session.prepared().match());
     }
 
@@ -585,7 +723,8 @@ public class FuttoboruGameEngine {
      * @return true when the match was recorded now
      */
     public boolean recordAtWhistle(WatchSession session) {
-        if (session == null || session.readOnly() || session.recorded || !session.watched().live().finished()) {
+        if (session == null || session.readOnly() || session.recorded || session.national != null
+                || !session.watched().live().finished()) {
             return false;
         }
         com.rndmodgames.futtoboru.data.Match match = session.prepared().match();
@@ -1359,6 +1498,9 @@ public class FuttoboruGameEngine {
         // RULE-91: a levy the League calls from its members (five guineas, 19 Sep 1891) is booked on its day, every club
         step("era.levy", () -> com.rndmodgames.futtoboru.engine.era.LeagueLevy.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate()));
+        // ASM-02: an office whose term ends today is voted by its electorate (AI), the news and the new holder
+        step("era.offices", () -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)
         step("injuries.recover", () -> com.rndmodgames.futtoboru.engine.injuries.InjuryManager.recoverDaily(
@@ -1377,7 +1519,20 @@ public class FuttoboruGameEngine {
                 gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
         // NAT-07 (D88): today's internationals are played with the men called up; the result goes to the national record
         step("internationals.play", () -> com.rndmodgames.futtoboru.engine.internationals.InternationalPlay.daily(
-                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance)));
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // NAT-19 (D88): the player's own international waits for him; the paper's word before it
+        step("internationals.matchday", () -> com.rndmodgames.futtoboru.engine.internationals.NationalMatchDay.announce(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // NAT-22 (D88): AI clubs ask the selectors to spare their men; a player national manager gets the asks
+        step("internationals.clubLevers", () -> com.rndmodgames.futtoboru.engine.internationals.ClubLevers.daily(
+                gameInstance.getCurrentGame(), newDate, Futtoboru.randomOf(gameInstance), messageManager));
+        // NAT-14b (D88): a national side's post falls vacant, the player is written to or applies, the body picks
+        step("internationals.offers", () -> com.rndmodgames.futtoboru.engine.internationals.NationalOffers.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+
+        // NAT-20 (D88): aims per edition, judged when it ends; confidence, reputation, dismissal
+        step("internationals.aims", () -> com.rndmodgames.futtoboru.engine.internationals.NationalAims.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
 
         // Check Game Scripts (may create new scheduled messages)
         step("scripts", scriptsManager::checkGameScripts);

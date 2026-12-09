@@ -157,11 +157,11 @@ class NationalSchemaTests {
         GameData data = GameData.load(BASE);
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(4, n.competitions().size());
-        assertTrue(n.competitions().stream().allMatch(c -> c.format().isEmpty() && c.entry().isEmpty()
-                && c.body() == null));
+        assertEquals(20, n.competitions().size()); // NAT-11c + NAT-D-ARG (11) + NAT-D-ROI (5)
+        assertTrue(n.competitions().stream().filter(c -> c.id().equals("world-cup-1966")).allMatch(c -> c.format().isEmpty()
+                && c.entry().isEmpty() && c.body() == null), "the sourced 1966 record has no generated-edition blocks");
         assertTrue(n.editions("world-cup-1966").isEmpty());
-        assertNull(n.posts("football-association", LocalDate.of(1966, 1, 1)));
+        assertNotNull(n.posts("football-association", LocalDate.of(1966, 1, 1))); // NAT-16: the shipped placeholder staff rows
         assertEquals(1, n.windows("football-association", LocalDate.of(1966, 5, 4)).size());
         assertTrue(n.windows("football-association", LocalDate.of(1966, 5, 1)).isEmpty());
         NationalData.SelectionRules r = n.selection("england", LocalDate.of(1966, 7, 23)).rules();

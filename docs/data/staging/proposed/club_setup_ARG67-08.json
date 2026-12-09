@@ -1,0 +1,3170 @@
+[
+  {
+    "club": "racing-club-avellaneda",
+    "band": 1,
+    "percentileWorld": 96.2,
+    "currency": "ars-mn",
+    "manager": "pedro-garcia-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "tomas-belloni-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "racing-club-avellaneda-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12417000,
+    "wageBill": 36216000,
+    "socios": 62100
+  },
+  {
+    "club": "estudiantes-la-plata",
+    "band": 1,
+    "percentileWorld": 92.4,
+    "currency": "ars-mn",
+    "manager": "sebastian-bagnulo-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "santiago-rial-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "estudiantes-la-plata-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 13011000,
+    "wageBill": 37947000,
+    "socios": 65100
+  },
+  {
+    "club": "velez-sarsfield",
+    "band": 1,
+    "percentileWorld": 97.5,
+    "currency": "ars-mn",
+    "manager": "arnaldo-de-zorzi-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "raul-tossoni-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "velez-sarsfield-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12950000,
+    "wageBill": 37772000,
+    "socios": 64800
+  },
+  {
+    "club": "boca-juniors",
+    "band": 1,
+    "percentileWorld": 100.0,
+    "currency": "ars-mn",
+    "manager": "juan-cervino-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "carmelo-cabillon-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "boca-juniors-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 11646000,
+    "wageBill": 33967000,
+    "socios": 58200
+  },
+  {
+    "club": "club-atletico-lanus",
+    "band": 2,
+    "percentileWorld": 73.4,
+    "currency": "ars-mn",
+    "manager": "angel-ruiz-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "benicio-laferrara-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-lanus-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5421000,
+    "wageBill": 21686000,
+    "socios": 22600
+  },
+  {
+    "club": "quilmes-cricket-club",
+    "band": 1,
+    "percentileWorld": 91.1,
+    "currency": "ars-mn",
+    "manager": "hector-fernandez-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "juan-peucelle-1907",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "quilmes-cricket-club-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12247000,
+    "wageBill": 35719000,
+    "socios": 61200
+  },
+  {
+    "club": "club-atletico-huracan",
+    "band": 1,
+    "percentileWorld": 75.9,
+    "currency": "ars-mn",
+    "manager": "gabino-cesarini-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "oscar-ogando-1920",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-huracan-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 11141000,
+    "wageBill": 32494000,
+    "socios": 55700
+  },
+  {
+    "club": "colon-santa-fe",
+    "band": 1,
+    "percentileWorld": 93.7,
+    "currency": "ars-mn",
+    "manager": "eusebio-pedernera-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jose-varallo-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "colon-santa-fe-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 11798000,
+    "wageBill": 34411000,
+    "socios": 59000
+  },
+  {
+    "club": "newells-old-boys",
+    "band": 1,
+    "percentileWorld": 86.1,
+    "currency": "ars-mn",
+    "manager": "eduardo-vernazza-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "luis-soriva-1925",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "newells-old-boys-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12529000,
+    "wageBill": 36543000,
+    "socios": 62600
+  },
+  {
+    "club": "argentinos-juniors",
+    "band": 2,
+    "percentileWorld": 69.6,
+    "currency": "ars-mn",
+    "manager": "victor-strembel-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "luis-laferrara-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "argentinos-juniors-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6163000,
+    "wageBill": 24651000,
+    "socios": 25700
+  },
+  {
+    "club": "club-atletico-atlanta",
+    "band": 2,
+    "percentileWorld": 74.7,
+    "currency": "ars-mn",
+    "manager": "pedro-colombo-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "mario-sastre-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-atlanta-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6367000,
+    "wageBill": 25466000,
+    "socios": 26500
+  },
+  {
+    "club": "platense",
+    "band": 1,
+    "percentileWorld": 94.9,
+    "currency": "ars-mn",
+    "manager": "felix-pontoni-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "victor-cabillon-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "platense-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12263000,
+    "wageBill": 35766000,
+    "socios": 61300
+  },
+  {
+    "club": "club-atletico-independiente",
+    "band": 1,
+    "percentileWorld": 82.3,
+    "currency": "ars-mn",
+    "manager": "francisco-galateo-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "nicolas-gimenez-1901",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-independiente-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 11635000,
+    "wageBill": 33935000,
+    "socios": 58200
+  },
+  {
+    "club": "rosario-central",
+    "band": 1,
+    "percentileWorld": 79.7,
+    "currency": "ars-mn",
+    "manager": "angel-balay-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "eusebio-de-la-mata-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "rosario-central-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 10979000,
+    "wageBill": 32021000,
+    "socios": 54900
+  },
+  {
+    "club": "san-lorenzo-de-almagro",
+    "band": 1,
+    "percentileWorld": 88.6,
+    "currency": "ars-mn",
+    "manager": "jose-musimessi-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "angel-de-zorzi-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "san-lorenzo-de-almagro-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12333000,
+    "wageBill": 35973000,
+    "socios": 61700
+  },
+  {
+    "club": "ferro-carril-oeste",
+    "band": 1,
+    "percentileWorld": 89.9,
+    "currency": "ars-mn",
+    "manager": "enrique-canteli-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "juan-diaz-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "ferro-carril-oeste-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12913000,
+    "wageBill": 37662000,
+    "socios": 64600
+  },
+  {
+    "club": "river-plate-buenos-aires",
+    "band": 1,
+    "percentileWorld": 98.7,
+    "currency": "ars-mn",
+    "manager": "ernesto-belloni-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "oscar-cabillon-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "river-plate-buenos-aires-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12938000,
+    "wageBill": 37737000,
+    "socios": 60000
+  },
+  {
+    "club": "gimnasia-y-esgrima-la-plata",
+    "band": 2,
+    "percentileWorld": 63.3,
+    "currency": "ars-mn",
+    "manager": "fernando-coletta-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "sabino-torres-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "gimnasia-y-esgrima-la-plata-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6570000,
+    "wageBill": 26279000,
+    "socios": 27400
+  },
+  {
+    "club": "banfield-athletic-club",
+    "band": 1,
+    "percentileWorld": 83.5,
+    "currency": "ars-mn",
+    "manager": "antonio-belloni-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "claudio-tossoni-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "banfield-athletic-club-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12179000,
+    "wageBill": 35520000,
+    "socios": 60900
+  },
+  {
+    "club": "club-atletico-union-santa-fe",
+    "band": 2,
+    "percentileWorld": 58.2,
+    "currency": "ars-mn",
+    "manager": "hector-morales-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "bartolome-pelegrina-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-union-santa-fe-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6592000,
+    "wageBill": 26367000,
+    "socios": 27500
+  },
+  {
+    "club": "deportivo-espanol-buenos-aires",
+    "band": 2,
+    "percentileWorld": 55.7,
+    "currency": "ars-mn",
+    "manager": "gabriel-grillo-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "aristobulo-rodriguez-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "deportivo-espanol-buenos-aires-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6327000,
+    "wageBill": 25310000,
+    "socios": 26400
+  },
+  {
+    "club": "chacarita-juniors",
+    "band": 2,
+    "percentileWorld": 62.0,
+    "currency": "ars-mn",
+    "manager": "arcadio-diano-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jose-deambrossi-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "chacarita-juniors-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6031000,
+    "wageBill": 24124000,
+    "socios": 25100
+  },
+  {
+    "club": "club-atletico-tigre",
+    "band": 3,
+    "percentileWorld": 40.5,
+    "currency": "ars-mn",
+    "manager": "tomas-vacca-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "leon-cancino-1904",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-tigre-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2372000,
+    "wageBill": 8540000,
+    "socios": 7600
+  },
+  {
+    "club": "club-atletico-los-andes",
+    "band": 1,
+    "percentileWorld": 84.8,
+    "currency": "ars-mn",
+    "manager": "ricardo-munoz-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "norberto-rial-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-los-andes-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 11490000,
+    "wageBill": 33512000,
+    "socios": 57400
+  },
+  {
+    "club": "deportivo-italiano-buenos-aires",
+    "band": 3,
+    "percentileWorld": 39.2,
+    "currency": "ars-mn",
+    "manager": "alfredo-gayol-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alfredo-gayol-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "deportivo-italiano-buenos-aires-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2596000,
+    "wageBill": 9347000,
+    "socios": 8300
+  },
+  {
+    "club": "arsenal-de-sarandi",
+    "band": 2,
+    "percentileWorld": 72.2,
+    "currency": "ars-mn",
+    "manager": "atilio-de-la-mata-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "sebastian-yacono-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "arsenal-de-sarandi-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5585000,
+    "wageBill": 22341000,
+    "socios": 23300
+  },
+  {
+    "club": "villa-dalmine",
+    "band": 2,
+    "percentileWorld": 50.6,
+    "currency": "ars-mn",
+    "manager": "manuel-marvezzi-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "pedro-frumento-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "villa-dalmine-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6487000,
+    "wageBill": 25947000,
+    "socios": 27000
+  },
+  {
+    "club": "club-atletico-sarmiento-junin",
+    "band": 2,
+    "percentileWorld": 53.2,
+    "currency": "ars-mn",
+    "manager": "amadeo-lombardo-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "raimundo-cancino-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-sarmiento-junin-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5614000,
+    "wageBill": 22454000,
+    "socios": 23400
+  },
+  {
+    "club": "excursionistas-buenos-aires",
+    "band": 3,
+    "percentileWorld": 30.4,
+    "currency": "ars-mn",
+    "manager": "mario-fogel-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jose-tarrio-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "excursionistas-buenos-aires-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2499000,
+    "wageBill": 8997000,
+    "socios": 8000
+  },
+  {
+    "club": "club-atletico-san-telmo",
+    "band": 2,
+    "percentileWorld": 65.8,
+    "currency": "ars-mn",
+    "manager": "sebastian-gayol-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "pedro-amalfitani-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-san-telmo-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6024000,
+    "wageBill": 24097000,
+    "socios": 25100
+  },
+  {
+    "club": "talleres-remedios-de-escalada",
+    "band": 3,
+    "percentileWorld": 49.4,
+    "currency": "ars-mn",
+    "manager": "arcadio-fonda-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alberto-lazzatti-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "talleres-remedios-de-escalada-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2539000,
+    "wageBill": 9141000,
+    "socios": 8100
+  },
+  {
+    "club": "all-boys",
+    "band": 1,
+    "percentileWorld": 81.0,
+    "currency": "ars-mn",
+    "manager": "eliseo-gimenez-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "norberto-freschi-1911",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "all-boys-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 11615000,
+    "wageBill": 33877000,
+    "socios": 58100
+  },
+  {
+    "club": "club-atletico-defensores-de-belgrano",
+    "band": 2,
+    "percentileWorld": 51.9,
+    "currency": "ars-mn",
+    "manager": "obdulio-tossoni-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "hector-boye-1925",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-defensores-de-belgrano-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6404000,
+    "wageBill": 25614000,
+    "socios": 26700
+  },
+  {
+    "club": "club-almagro",
+    "band": 2,
+    "percentileWorld": 70.9,
+    "currency": "ars-mn",
+    "manager": "hector-castillo-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "segundo-cherro-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-almagro-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5869000,
+    "wageBill": 23474000,
+    "socios": 24500
+  },
+  {
+    "club": "club-deportivo-moron",
+    "band": 1,
+    "percentileWorld": 87.3,
+    "currency": "ars-mn",
+    "manager": "angel-gimenez-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "roberto-yacono-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-deportivo-moron-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 13102000,
+    "wageBill": 38214000,
+    "socios": 65500
+  },
+  {
+    "club": "club-almirante-brown",
+    "band": 2,
+    "percentileWorld": 67.1,
+    "currency": "ars-mn",
+    "manager": "eliseo-balay-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alfredo-casullo-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-almirante-brown-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5498000,
+    "wageBill": 21993000,
+    "socios": 22900
+  },
+  {
+    "club": "argentino-de-quilmes",
+    "band": 4,
+    "percentileWorld": 24.1,
+    "currency": "ars-mn",
+    "manager": "armando-grillo-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jorge-cozzi-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "argentino-de-quilmes-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 790000,
+    "wageBill": 2963000,
+    "socios": 2000
+  },
+  {
+    "club": "estudiantes-buenos-aires",
+    "band": 1,
+    "percentileWorld": 77.2,
+    "currency": "ars-mn",
+    "manager": "roberto-fortunato-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "herminio-faldutti-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "estudiantes-buenos-aires-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 12993000,
+    "wageBill": 37896000,
+    "socios": 65000
+  },
+  {
+    "club": "club-atletico-temperley",
+    "band": 2,
+    "percentileWorld": 64.6,
+    "currency": "ars-mn",
+    "manager": "pedro-torres-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "enrique-ramos-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-temperley-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5644000,
+    "wageBill": 22574000,
+    "socios": 23500
+  },
+  {
+    "club": "sportivo-dock-sud",
+    "band": 3,
+    "percentileWorld": 38.0,
+    "currency": "ars-mn",
+    "manager": "victor-freschi-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "enrique-amalfitani-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sportivo-dock-sud-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2313000,
+    "wageBill": 8327000,
+    "socios": 7400
+  },
+  {
+    "club": "nueva-chicago",
+    "band": 2,
+    "percentileWorld": 68.4,
+    "currency": "ars-mn",
+    "manager": "rene-ricagni-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alfredo-valussi-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "nueva-chicago-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6124000,
+    "wageBill": 24498000,
+    "socios": 25500
+  },
+  {
+    "club": "central-cordoba-rosario",
+    "band": 3,
+    "percentileWorld": 41.8,
+    "currency": "ars-mn",
+    "manager": "alfredo-pelegrina-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "renato-belen-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "central-cordoba-rosario-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2307000,
+    "wageBill": 8305000,
+    "socios": 7400
+  },
+  {
+    "club": "club-el-porvenir",
+    "band": 3,
+    "percentileWorld": 36.7,
+    "currency": "ars-mn",
+    "manager": "santiago-perez-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jorge-infante-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-el-porvenir-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2335000,
+    "wageBill": 8407000,
+    "socios": 7500
+  },
+  {
+    "club": "arsenal-de-llavallol-1965",
+    "band": 3,
+    "percentileWorld": 32.9,
+    "currency": "ars-mn",
+    "manager": "herminio-pescia-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "armando-morales-1925",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "arsenal-de-llavallol-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2315000,
+    "wageBill": 8335000,
+    "socios": 7400
+  },
+  {
+    "club": "barracas-central",
+    "band": 3,
+    "percentileWorld": 31.6,
+    "currency": "ars-mn",
+    "manager": "norberto-ferraro-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "horacio-garcia-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "barracas-central-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2677000,
+    "wageBill": 9638000,
+    "socios": 8600
+  },
+  {
+    "club": "brown-de-adrogue-1965",
+    "band": 3,
+    "percentileWorld": 26.6,
+    "currency": "ars-mn",
+    "manager": "pedro-fogel-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "enrique-belloni-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "brown-de-adrogue-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2712000,
+    "wageBill": 9763000,
+    "socios": 8700
+  },
+  {
+    "club": "club-atletico-colegiales-argentina",
+    "band": 2,
+    "percentileWorld": 60.1,
+    "currency": "ars-mn",
+    "manager": "hermenegildo-pescia-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "pedro-monti-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-colegiales-argentina-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6571000,
+    "wageBill": 26286000,
+    "socios": 27400
+  },
+  {
+    "club": "comunicaciones-buenos-aires-1965",
+    "band": 3,
+    "percentileWorld": 34.2,
+    "currency": "ars-mn",
+    "manager": "alfredo-gimenez-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "manuel-guaita-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "comunicaciones-buenos-aires-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2404000,
+    "wageBill": 8654000,
+    "socios": 7700
+  },
+  {
+    "club": "defensores-de-cambaceres-1965",
+    "band": 3,
+    "percentileWorld": 45.6,
+    "currency": "ars-mn",
+    "manager": "francisco-avila-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "luis-cucchiaroni-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "defensores-de-cambaceres-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2729000,
+    "wageBill": 9824000,
+    "socios": 8700
+  },
+  {
+    "club": "deportivo-riestra",
+    "band": 3,
+    "percentileWorld": 35.4,
+    "currency": "ars-mn",
+    "manager": "ernesto-de-zorzi-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "ricardo-di-stefano-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "deportivo-riestra-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2711000,
+    "wageBill": 9761000,
+    "socios": 8700
+  },
+  {
+    "club": "fenix-buenos-aires-1965",
+    "band": 2,
+    "percentileWorld": 54.4,
+    "currency": "ars-mn",
+    "manager": "norberto-santos-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "gabino-sbarra-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "fenix-buenos-aires-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5867000,
+    "wageBill": 23467000,
+    "socios": 24400
+  },
+  {
+    "club": "flandria-1965",
+    "band": 3,
+    "percentileWorld": 43.0,
+    "currency": "ars-mn",
+    "manager": "eduardo-laferrara-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "victor-arrieta-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "flandria-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "jj-urquiza-1965",
+    "band": 3,
+    "percentileWorld": 27.8,
+    "currency": "ars-mn",
+    "manager": "manuel-chiesa-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "juan-fogel-1912",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "jj-urquiza-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2509000,
+    "wageBill": 9032000,
+    "socios": 8000
+  },
+  {
+    "club": "leandro-n-alem-1965",
+    "band": 2,
+    "percentileWorld": 57.0,
+    "currency": "ars-mn",
+    "manager": "adolfo-marante-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alfredo-masantonio-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "leandro-n-alem-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 6183000,
+    "wageBill": 24732000,
+    "socios": 25800
+  },
+  {
+    "club": "liniers-1965",
+    "band": 3,
+    "percentileWorld": 46.8,
+    "currency": "ars-mn",
+    "manager": "ernesto-perucca-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "ernesto-freschi-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "liniers-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2663000,
+    "wageBill": 9588000,
+    "socios": 8500
+  },
+  {
+    "club": "lujan-1965",
+    "band": 2,
+    "percentileWorld": 60.1,
+    "currency": "ars-mn",
+    "manager": "pedro-giorgi-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "osvaldo-vernazza-1923",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "lujan-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 5673000,
+    "wageBill": 22694000,
+    "socios": 23600
+  },
+  {
+    "club": "luz-y-fuerza-villa-udaondo-1965",
+    "band": 3,
+    "percentileWorld": 25.3,
+    "currency": "ars-mn",
+    "manager": "pedro-balay-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "laureano-alberti-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "luz-y-fuerza-villa-udaondo-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2638000,
+    "wageBill": 9497000,
+    "socios": 8400
+  },
+  {
+    "club": "porteno-ac-1965",
+    "band": 4,
+    "percentileWorld": 21.5,
+    "currency": "ars-mn",
+    "manager": "adolfo-martinez-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alberto-de-la-mata-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "porteno-ac-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 747000,
+    "wageBill": 2800000,
+    "socios": 1900
+  },
+  {
+    "club": "sacachispas-1965",
+    "band": 3,
+    "percentileWorld": 29.1,
+    "currency": "ars-mn",
+    "manager": "eliseo-cozzi-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "santiago-antonio-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sacachispas-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2539000,
+    "wageBill": 9139000,
+    "socios": 8100
+  },
+  {
+    "club": "sportivo-palermo-villa-lynch-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "raul-cabillon-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "antonio-benavidez-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sportivo-palermo-villa-lynch-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 734000,
+    "wageBill": 2753000,
+    "socios": 1800
+  },
+  {
+    "club": "9-de-julio-merlo-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "antonio-gutierrez-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "ernesto-guaita-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "9-de-julio-merlo-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 770000,
+    "wageBill": 2888000,
+    "socios": 1900
+  },
+  {
+    "club": "club-atletico-acassuso",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "manuel-torres-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "vicente-libonatti-1905",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-acassuso-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 849000,
+    "wageBill": 3184000,
+    "socios": 2100
+  },
+  {
+    "club": "atlas-buenos-aires-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "arturo-moreno-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "juan-ongaro-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "atlas-buenos-aires-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 858000,
+    "wageBill": 3218000,
+    "socios": 2100
+  },
+  {
+    "club": "central-argentino-san-martin-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "arcadio-gualco-1917",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "roberto-zozaya-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "central-argentino-san-martin-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 746000,
+    "wageBill": 2797000,
+    "socios": 1900
+  },
+  {
+    "club": "centro-espanol-villa-sarmiento-1965",
+    "band": 3,
+    "percentileWorld": 48.1,
+    "currency": "ars-mn",
+    "manager": "juan-areso-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "gabriel-gutierrez-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "centro-espanol-villa-sarmiento-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2605000,
+    "wageBill": 9378000,
+    "socios": 8300
+  },
+  {
+    "club": "defensores-de-almagro-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "julio-pescia-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "carlos-brennan-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "defensores-de-almagro-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 729000,
+    "wageBill": 2732000,
+    "socios": 1800
+  },
+  {
+    "club": "defensores-de-corrientes-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "manuel-freschi-1913",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "ernesto-belloni-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "defensores-de-corrientes-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 826000,
+    "wageBill": 3096000,
+    "socios": 2100
+  },
+  {
+    "club": "club-atletico-defensores-unidos",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "juan-mourino-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "felix-mantegari-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-defensores-unidos-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 812000,
+    "wageBill": 3047000,
+    "socios": 2000
+  },
+  {
+    "club": "deportivo-paraguayo-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "alejandro-cancino-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "francisco-sued-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "deportivo-paraguayo-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 865000,
+    "wageBill": 3245000,
+    "socios": 2200
+  },
+  {
+    "club": "club-atletico-ferrocarril-midland",
+    "band": 4,
+    "percentileWorld": 22.8,
+    "currency": "ars-mn",
+    "manager": "roberto-rossi-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "eliseo-farro-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-ferrocarril-midland-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 736000,
+    "wageBill": 2760000,
+    "socios": 1800
+  },
+  {
+    "club": "general-lamadrid-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "evaristo-bello-1917",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "angel-chividini-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "general-lamadrid-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 869000,
+    "wageBill": 3260000,
+    "socios": 2200
+  },
+  {
+    "club": "general-san-martin-avellaneda-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "hector-fonda-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jose-fortunato-1905",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "general-san-martin-avellaneda-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 840000,
+    "wageBill": 3149000,
+    "socios": 2100
+  },
+  {
+    "club": "ituzaingo-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "victor-strembel-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "diego-bidoglio-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "ituzaingo-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 848000,
+    "wageBill": 3181000,
+    "socios": 2100
+  },
+  {
+    "club": "juventud-de-bernal-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "carlos-arregui-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "enrique-minella-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "juventud-de-bernal-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 742000,
+    "wageBill": 2783000,
+    "socios": 1900
+  },
+  {
+    "club": "juventud-unida-san-miguel-1965",
+    "band": 4,
+    "percentileWorld": 20.3,
+    "currency": "ars-mn",
+    "manager": "jorge-labruna-1915",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "arcadio-pedernera-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "juventud-unida-san-miguel-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 829000,
+    "wageBill": 3107000,
+    "socios": 2100
+  },
+  {
+    "club": "la-paternal-1965",
+    "band": 4,
+    "percentileWorld": 17.7,
+    "currency": "ars-mn",
+    "manager": "antonio-santos-1926",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alfredo-guaita-1917",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "la-paternal-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 779000,
+    "wageBill": 2920000,
+    "socios": 1900
+  },
+  {
+    "club": "macabi-buenos-aires-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "sabino-fogel-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alejandro-aguirre-1901",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "macabi-buenos-aires-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 790000,
+    "wageBill": 2964000,
+    "socios": 2000
+  },
+  {
+    "club": "pilar-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "ernesto-ogando-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "pedro-santos-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "pilar-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 764000,
+    "wageBill": 2865000,
+    "socios": 1900
+  },
+  {
+    "club": "pirana-buenos-aires-1965",
+    "band": 3,
+    "percentileWorld": 44.3,
+    "currency": "ars-mn",
+    "manager": "vicente-acosta-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "feliciano-demaria-1909",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "pirana-buenos-aires-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2345000,
+    "wageBill": 8440000,
+    "socios": 7500
+  },
+  {
+    "club": "sportivo-barracas",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "jose-diano-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "carlos-emeal-1918",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sportivo-barracas-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 819000,
+    "wageBill": 3073000,
+    "socios": 2000
+  },
+  {
+    "club": "club-tristan-suarez",
+    "band": 4,
+    "percentileWorld": 19.0,
+    "currency": "ars-mn",
+    "manager": "vicente-molinari-1909",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "norberto-gayol-1916",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-tristan-suarez-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 727000,
+    "wageBill": 2728000,
+    "socios": 1800
+  },
+  {
+    "club": "victoriano-arenas-1965",
+    "band": 4,
+    "percentileWorld": 8.9,
+    "currency": "ars-mn",
+    "manager": "arnaldo-musimessi-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "francisco-espinoza-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "victoriano-arenas-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 763000,
+    "wageBill": 2860000,
+    "socios": 1900
+  },
+  {
+    "club": "racing-cordoba-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "alfredo-gimenez-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "mario-nehin-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "racing-cordoba-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 848000,
+    "wageBill": 3181000,
+    "socios": 2100
+  },
+  {
+    "club": "instituto-atletico-central-cordoba",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "rinaldo-ferraro-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "rinaldo-cozzi-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "instituto-atletico-central-cordoba-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "club-atletico-general-paz-juniors",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "fernando-salomon-1914",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "saul-martinez-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-general-paz-juniors-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 873000,
+    "wageBill": 3273000,
+    "socios": 2200
+  },
+  {
+    "club": "talleres-cordoba",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "hector-maldonado-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "jose-urbieta-sosa-1905",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "talleres-cordoba-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "club-atletico-belgrano",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "jorge-colombo-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "roberto-solari-1902",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-belgrano-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "club-atletico-tucuman",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "hector-dellacha-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "alberto-garibaldi-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-tucuman-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "sportivo-guzman-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "vicente-cesarini-1911",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "juan-ferreira-1905",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sportivo-guzman-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 765000,
+    "wageBill": 2868000,
+    "socios": 1900
+  },
+  {
+    "club": "club-atletico-san-martin-tucuman",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "roque-pizzuti-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "roberto-weihmuller-1908",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-san-martin-tucuman-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "club-atletico-olimpo",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "ernesto-giorgi-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "emilio-peucelle-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-olimpo-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 852000,
+    "wageBill": 3195000,
+    "socios": 2100
+  },
+  {
+    "club": "sporting-bahia-blanca-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "roque-maldonado-1921",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "norberto-colman-1923",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "sporting-bahia-blanca-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 799000,
+    "wageBill": 2996000,
+    "socios": 2000
+  },
+  {
+    "club": "club-huracan-ingeniero-white",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "enrique-salomon-1916",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "arnaldo-resquin-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-huracan-ingeniero-white-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "club-atletico-central-norte-salta",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "norberto-leyden-1928",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "claudio-yacono-1914",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-central-norte-salta-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "argentinos-del-norte-salta-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "luis-montanes-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "francisco-damico-1919",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "argentinos-del-norte-salta-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 864000,
+    "wageBill": 3241000,
+    "socios": 2200
+  },
+  {
+    "club": "juventud-antoniana-salta",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "eduardo-marrapodi-1910",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "santiago-zof-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "juventud-antoniana-salta-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "penarol-san-juan-1965",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "osvaldo-gutierrez-1929",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "julio-damico-1910",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "penarol-san-juan-1965-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 727000,
+    "wageBill": 2725000,
+    "socios": 1800
+  },
+  {
+    "club": "club-sportivo-desamparados",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "ernesto-avila-1927",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "arnaldo-rial-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-sportivo-desamparados-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  },
+  {
+    "club": "club-atletico-san-martin-san-juan",
+    "band": 4,
+    "percentileWorld": 0.0,
+    "currency": "ars-mn",
+    "manager": "rinaldo-resquin-1925",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "president": "amadeo-borello-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/arg67.html"
+      ]
+    },
+    "ground": "club-atletico-san-martin-san-juan-ground",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "ARG67-08 generated placeholder (D30): money and ground carried from the season-1965 pack, tools/data/fill_arg67_people.py",
+    "balance": 2645000,
+    "wageBill": 9521000,
+    "socios": 8500
+  }
+]

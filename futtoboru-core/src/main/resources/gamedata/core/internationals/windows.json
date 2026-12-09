@@ -19,11 +19,10 @@
   {
     "id": "win-afa-1966-europe-tour",
     "body": "argentine-association-football-league",
-    "from": "1966-05-01",
-    "until": "1966-06-21",
+    "from": "1966-06-12",
+    "until": "1966-06-30",
     "kind": "tour",
     "months": [
-      5,
       6
     ],
     "assembleDays": 2,
@@ -31,9 +30,11 @@
     "maxMatches": 4,
     "confidence": "placeholder",
     "sources": [
-      "https://es.wikipedia.org/wiki/Argentina_en_la_Copa_Mundial_de_F%C3%BAtbol_de_1966"
+      "https://es.wikipedia.org/wiki/Argentina_en_la_Copa_Mundial_de_F%C3%BAtbol_de_1966",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)"
     ],
-    "notes": "NAT-D-WIN (D88): the 1966 pre-World Cup Europe tour ('desastrosa', 0-3 v Italy; AFA interventor Valentin Suarez travelled; research RES-NAT-ARG 6_tours, single read of es.wikipedia). The tour dates and who arranged it are NOT stated: the May-June span before the World Cup (11 Jul 1966) is a placeholder."
+    "notes": "NAT-D-ARG-FIX (D88): the 1966 pre-World Cup Europe tour ('desastrosa', 0-3 v Italy; AFA interventor Valentin Suarez travelled). Printed dates: Copenhagen 17 Jun (RSSSF unofficial list, one read), Turin 22 Jun v Italy (official, two reads), Vienna 25 Jun (one read), Krems 29 Jun (one read): the tour spans at least 17-29 Jun 1966 (sourced). The start before 17 Jun is not printed: 12 Jun (the day after the 11 Jun friendly v Poland in Buenos Aires) is a placeholder (D30); the old 1 May-21 Jun span was wrong at the end. The World Cup opened 13 Jul. maxMatches 4 = the four printed games."
   },
   {
     "id": "win-afa-1967-friendly",

@@ -662,6 +662,8 @@ public class RetainedListScreenTable extends VisTable {
             });
             stepper.add(summer).padLeft(UiTheme.space("sm"));
             panel.add(stepper).left().colspan(2).row();
+            helpLine(panel, "retained_help_wage");
+            helpLine(panel, "retained_help_summer");
             if (manager.eastham(currentClub)) { // TRF-05: why the stepper stops at his present terms
                 VisLabel floor = new WrapLabel(LanguageModLoader.format("trf05_floor_line",
                         ContractManager.terms(c)));
@@ -727,6 +729,16 @@ public class RetainedListScreenTable extends VisTable {
         term.add(value).width(UiTheme.size("col.value"));
         term.add(longer);
         panel.add(term).left().colspan(2).row();
+        helpLine(panel, "retained_help_term");
+    }
+
+    /** FIX-SHEET1888-b: a muted why line under a term, the same widget as the signing form's (REC-READ) */
+    private static void helpLine(VisTable panel, String key) {
+        VisLabel l = new WrapLabel(text(key));
+        l.setWrap(true);
+        l.setName("terms-help");
+        l.setColor(UiTheme.color("text.muted"));
+        panel.add(l).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
     }
 
     /** "3s a week more than he has now; the wage bill for 1889-90 stands at £14 2s a week." */

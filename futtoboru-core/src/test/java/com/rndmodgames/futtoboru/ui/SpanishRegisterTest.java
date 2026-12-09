@@ -11,12 +11,17 @@ import java.util.regex.Pattern;
 
 import org.junit.jupiter.api.Test;
 
+import com.rndmodgames.localization.BundleFragments;
+
 /**
  * D60 P8 guard: every Spanish string where the game, a letter, the committee, the press, an official, a landlord, a
  * doctor or another club's secretary speaks to the secretary is in "usted" (su, le, "considere", "responda"). "Tu" belongs only
  * between players and in dressing-room talk (voices_*, voice_*), and UI labels stay neutral (infinitive).
  * This flags tu/tus/te/ti, vuestro, the tu past ("aceptaste") and tu imperatives ("Elige", "Pon") in every key
  * (the LABELS set holds bare labels and third-person lines the imperative pattern misreads), in both Spanish bundles (fragments included).
+ * <p>D82: Spanish is translated after the release, so lanes add en_uk-only fragments and the game shows English for those
+ * keys. Only text that exists in a Spanish file (base bundle or sp_* fragment) is checked; a key with no Spanish entry
+ * (the English fallback) is allowed untranslated. English text written into a Spanish file is still checked and fails.
  */
 public class SpanishRegisterTest {
 
@@ -46,6 +51,24 @@ public class SpanishRegisterTest {
         return LABELS.contains(key) || key.startsWith("voices_") || key.startsWith("voice_");
     }
 
+    /** Keys the Spanish files themselves define: the base bundle plus the language's own fragments, not the en_uk fallback. */
+    static java.util.Set<String> spanishOwnKeys(String bundleName) throws IOException {
+        String lang = bundleName.substring("BaseBundle_".length()).toLowerCase(java.util.Locale.ROOT);
+        ClassLoader loader = SpanishRegisterTest.class.getClassLoader();
+        java.util.Set<String> keys = new java.util.HashSet<>();
+        try (java.io.InputStream in = loader.getResourceAsStream(BundleFragments.BASE + lang + ".properties")) {
+            if (in != null) {
+                Properties base = new Properties();
+                base.load(new java.io.InputStreamReader(in, java.nio.charset.StandardCharsets.UTF_8));
+                keys.addAll(base.stringPropertyNames());
+            }
+        }
+        for (BundleFragments.Fragment f : BundleFragments.list(loader, BundleFragments.ROOT, lang, BundleFragments.BASE)) {
+            keys.addAll(f.keys().stringPropertyNames());
+        }
+        return keys;
+    }
+
     @Test
     void formalSpanishUsesUsted() throws IOException {
         List<String> bad = new ArrayList<>();
@@ -53,7 +76,11 @@ public class SpanishRegisterTest {
             if (!bundle.getKey().startsWith("BaseBundle_sp")) {
                 continue;
             }
+            java.util.Set<String> own = spanishOwnKeys(bundle.getKey());
             for (String key : bundle.getValue().stringPropertyNames()) {
+                if (!own.contains(key)) {
+                    continue; // English fallback, not Spanish text (D82)
+                }
                 if (exempt(key) || !FORMAL_KEYS.matcher(key).matches()) {
                     continue;
                 }

@@ -82,27 +82,48 @@ public final class InternationalMatch {
     public static Result play(SaveGame game, RandomSource root, MatchEngine engine, String key, LocalDateTime kickOff,
             Side home, Side away, String venue, boolean neutral) {
         MatchEngine e = engine != null ? engine : MatchEngines.forGame(game);
+        Staged staged = stage(game, root, key, kickOff, home, away, venue, neutral);
+        try {
+            MatchOutcome o = play(e, staged.fixture(), root, "match:" + staged.fixture().matchKey());
+            return resultOf(key, home.country(), away.country(), o, e.id());
+        } finally {
+            staged.vanish();
+        }
+    }
+
+    /** What the engine decided, as a {@link Result} (the key, the two country ids and the engine that played). */
+    public static Result resultOf(String key, String home, String away, MatchOutcome o, String engineId) {
+        return new Result(key, home, away, o.homeGoals(), o.awayGoals(), List.copyOf(o.homeScorerIds()),
+                List.copyOf(o.awayScorerIds()),
+                o.homeGoalMinutes() != null ? List.copyOf(o.homeGoalMinutes()) : List.of(),
+                o.awayGoalMinutes() != null ? List.copyOf(o.awayGoalMinutes()) : List.of(), engineId);
+    }
+
+    /** NAT-19: a match made ready: the two stand-in clubs and the fixture, to play now or to watch; {@link #vanish} after. */
+    public record Staged(Club home, Club away, MatchFixture fixture) {
+
+        /** The stand-ins hold no men and no sheet after the match: nothing can reach them again. */
+        public void vanish() {
+            InternationalMatch.vanish(home);
+            InternationalMatch.vanish(away);
+        }
+    }
+
+    /** The two stand-ins and the fixture of a match (nothing is played or written). */
+    public static Staged stage(SaveGame game, RandomSource root, String key, LocalDateTime kickOff, Side home, Side away,
+            String venue, boolean neutral) {
         Stadium ground = ground(venue);
         Club h = NationalStandIn.of(home.country(), country(home.country()), home.name(), home.squad(), home.tactic(),
                 neutral ? null : ground, kickOff);
         Club a = NationalStandIn.of(away.country(), country(away.country()), away.name(), away.squad(), away.tactic(),
                 null, kickOff);
-        try {
-            String matchKey = "intl:" + key;
-            String groundKey = venue != null && !venue.isBlank() ? venue : "intl:" + home.country();
-            MatchWeather weather = MatchWeather.of(root, kickOff != null ? kickOff.toLocalDate() : null, groundKey);
-            MatchFixture fixture = new MatchFixture(matchKey, h, a, kickOff, weather, neutral, h.getTeamSheet().copy(),
-                    a.getTeamSheet().copy(), List.of(), List.of(), InjuryRules.current(), null, null, 0)
-                    .withAnachronism(WorldOptions.anachronism(game)).withVenue(neutral ? venue : null);
-            MatchOutcome o = play(e, fixture, root, "match:" + matchKey);
-            return new Result(key, home.country(), away.country(), o.homeGoals(), o.awayGoals(),
-                    List.copyOf(o.homeScorerIds()), List.copyOf(o.awayScorerIds()),
-                    o.homeGoalMinutes() != null ? List.copyOf(o.homeGoalMinutes()) : List.of(),
-                    o.awayGoalMinutes() != null ? List.copyOf(o.awayGoalMinutes()) : List.of(), e.id());
-        } finally {
-            vanish(h);
-            vanish(a);
-        }
+        String matchKey = "intl:" + key;
+        String groundKey = venue != null && !venue.isBlank() ? venue : "intl:" + home.country();
+        MatchWeather weather = MatchWeather.of(root, kickOff != null ? kickOff.toLocalDate() : null, groundKey);
+        MatchFixture fixture = new MatchFixture(matchKey, h, a, kickOff, weather, neutral, h.getTeamSheet().copy(),
+                a.getTeamSheet().copy(), List.of(), List.of(), InjuryRules.current(), null, null, 0)
+                .withAnachronism(WorldOptions.anachronism(game)).withVenue(neutral ? venue : null);
+        return new Staged(h, a, fixture);
     }
 
     /** The engine's outcome; a match the ECS engine cannot play is played by the instant result on the same stream. */
@@ -120,7 +141,7 @@ public final class InternationalMatch {
     }
 
     /** The stand-in holds no men and no sheet after the match: nothing can reach it again. */
-    private static void vanish(Club standIn) {
+    static void vanish(Club standIn) {
         standIn.setPlayers(new java.util.ArrayList<>());
         standIn.setTeamSheet(null);
         standIn.setStadium(null);

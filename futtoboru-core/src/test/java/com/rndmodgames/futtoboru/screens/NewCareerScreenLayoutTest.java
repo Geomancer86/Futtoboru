@@ -283,7 +283,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
             for (NewCareerBuilder.SeasonOption o : screen.seasonOptions()) {
                 ids.add(o.season().getDataId());
             }
-            assertEquals(List.of("1888-89", "1889-90", "1890", "1890-91", "1891", "1892-93", "1893", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965", "1965-66"), ids); // ARG-PLAY-8; PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, START65-UNHIDE, PACK-AR93
+            assertEquals(List.of("1888-89", "1889-90", "1890", "1890-91", "1891", "1892-93", "1893", "1893-94", "1898-99", "1905-06", "1919-20", "1925-26", "1965", "1965-66", "1967"), ids); // ARG-PLAY-8; PACK-92, PACK-98, PACK-05, PACK-19, PACK-25, START65-UNHIDE, PACK-AR93
             for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 }, { 2560, 1440 } }) { // START65-UNHIDE: 960x540 too
                 screen.stage().getViewport().update(size[0], size[1], true);
                 screen.buildStepNow(0, false);
@@ -291,7 +291,7 @@ class NewCareerScreenLayoutTest extends BaseTest {
                 assertFits(screen.stage(), size, where, false);
                 assertCardsInsideStep(screen.stage(), where);
                 Group grid = screen.stage().getRoot().findActor("card-grid");
-                assertEquals(11, grid.getChildren().size, where + ": a card per start year"); // FIX-SEASON-YEARS // ARG-PLAY-8: Argentina 1890; ARG65-09: Argentina 1965 listed; START65-UNHIDE: 1965-66 listed // SCOT-PLAY-1 // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
+                assertEquals(12, grid.getChildren().size, where + ": a card per start year"); // ARG67-08: Argentina 1967 listed // FIX-SEASON-YEARS // ARG-PLAY-8: Argentina 1890; ARG65-09: Argentina 1965 listed; START65-UNHIDE: 1965-66 listed // SCOT-PLAY-1 // PACK-98, PACK-05, PACK-19, PACK-25, PACK-AR93, ARG-PLAY-7
                 // ARG-PLAY-5: the Argentine card reads as Buenos Aires in the 1890s (the AAFL, British clubs, amateur)
                 screen.pickSeasonAt(6);
                 screen.buildStepNow(0, false);
@@ -696,6 +696,49 @@ class NewCareerScreenLayoutTest extends BaseTest {
         assertEquals(LocalDate.of(1861, 4, 1), us.getDate());
         us.reset();
         assertEquals(LocalDate.of(1856, 1, 1), us.getDate()); // first year 1831 + MAX_AGE - DEFAULT_AGE
+    }
+
+    /** NAT-24: the club step lists the national sides of the 1965 start with their why lines, and fits at both sizes */
+    @Test
+    void nationalPostListFitsAndSaysWhySourcedSidesAreNotOffered() {
+        NewCareerScreen screen = new NewCareerScreen(application, stage());
+        try {
+            int at = -1;
+            for (int i = 0; i < screen.seasonOptions().size(); i++) {
+                if ("1965-66".equals(screen.seasonOptions().get(i).season().getDataId())) {
+                    at = i;
+                }
+            }
+            assertTrue(at >= 0);
+            screen.pickSeasonAt(at);
+            for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+                screen.stage().getViewport().update(size[0], size[1], true);
+                screen.buildStepNow(NewCareerScreen.START, false);
+                String where = size[0] + "x" + size[1] + " national posts";
+                assertFits(screen.stage(), size, where, false);
+                Group grid = screen.stage().getRoot().findActor("national-grid");
+                assertNotNull(grid, where + ": the list");
+                int open = 0;
+                int off = 0;
+                Actor scroll = screen.stage().getRoot().findActor("step-scroll");
+                for (Actor card : grid.getChildren()) {
+                    assertTrue(card.getWidth() > 0f && card.getHeight() > 0f, where);
+                    assertTrue(left(card) + card.getWidth() <= left(scroll) + scroll.getWidth() + EPS, where);
+                    if (card.getName().startsWith("national:")) {
+                        open++;
+                    } else {
+                        off++;
+                        Actor why = ((Group) card).findActor("national-why");
+                        assertNotNull(why, where);
+                    }
+                }
+                assertTrue(open > 0 && off > 0, where + ": open " + open + ", held back " + off);
+                assertNotNull(grid.findActor("national-off:scotland"), where + ": Stein's side is not offered");
+            }
+        } finally {
+            screen.pickSeasonAt(0);
+            screen.dispose();
+        }
     }
 
     /** lays the stage out at this size and checks nothing reaches past its right edge or scrolls sideways */

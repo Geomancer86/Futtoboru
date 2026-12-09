@@ -67,7 +67,14 @@ public final class NationalData {
 
     /** NAT-02: a body's national job from a day: posts, budget per year ({@code currency} null = none), the rules. */
     public record Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
-            double perYear, List<String> covers, String dualRole, String friendlyRule) {
+            double perYear, List<String> covers, String dualRole, String friendlyRule, double travelNear,
+            double travelFar) {
+
+        /** the row without travel costs (NAT-02 shape) */
+        public Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
+                double perYear, List<String> covers, String dualRole, String friendlyRule) {
+            this(id, body, from, until, posts, currency, perYear, covers, dualRole, friendlyRule, 0, 0);
+        }
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -102,7 +109,18 @@ public final class NationalData {
 
     /** A side: {@code tier} 1 to 4, {@code strength} 0 to 1, the T4 standing squad as person ids. */
     public record Side(String id, String country, int tier, double strength, List<String> colours,
-            List<String> homeGrounds, List<String> standingSquad) {
+            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory, LocalDate from) {
+
+        /** NAT-24b: true when the side had played its first international by {@code day} (no `from`: always). */
+        public boolean existsOn(LocalDate day) {
+            return from == null || day == null || !day.isBefore(from);
+        }
+
+        /** NAT-D-ROI: the name the side bore on a day; null when the record carries no dated names. */
+        public String nameOn(LocalDate day) {
+            return nameHistory == null || nameHistory.isEmpty() || day == null ? null
+                    : CountryName.nameOn(nameHistory, day.toString(), null);
+        }
     }
 
     private final Map<String, Competition> competitions = new LinkedHashMap<>();
@@ -179,13 +197,15 @@ public final class NationalData {
             out.posts.computeIfAbsent(r.str("body"), k -> new ArrayList<>()).add(new Posts(r.str("id"),
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), list,
                     b == null ? null : b.getString("currency"), b == null ? 0 : b.getDouble("perYear", 0), covers,
-                    r.str("dualRole"), r.str("friendlyRule")));
+                    r.str("dualRole"), r.str("friendlyRule"), b == null ? 0 : b.getDouble("travelNear", 0),
+                    b == null ? 0 : b.getDouble("travelFar", 0)));
         }
         for (DataRecord r : data.records("national_side", null)) {
             out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
-                    r.strs("homeGrounds"), r.strs("standingSquad")));
+                    r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r),
+                    r.str("from") == null ? null : day(r.str("from"))));
         }
         return out;
     }

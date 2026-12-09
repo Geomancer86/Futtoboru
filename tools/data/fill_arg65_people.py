@@ -469,13 +469,13 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
     return {r["club"]: r for r in out}
 
 
-def _gen_man(rng, taken: set, pool: dict, notes: str, age: int) -> dict:
+def _gen_man(rng, taken: set, pool: dict, notes: str, age: int, year: int = YEAR, source: str = SOURCE) -> dict:
     while True:
-        first, last = names.draw(pool, YEAR - age, rng)
-        pid = f"{fill_arg65.slug(first)}-{fill_arg65.slug(last)}-{YEAR - age}"
+        first, last = names.draw(pool, year - age, rng)
+        pid = f"{fill_arg65.slug(first)}-{fill_arg65.slug(last)}-{year - age}"
         if pid not in taken:
             break
-    return _new_person(taken, first, last, YEAR - age, notes + " Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.", [SOURCE], True)
+    return _new_person(taken, first, last, year - age, notes + " Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.", [source], True)
 
 
 # ---------------------------------------------------------------------------------------------------------------------

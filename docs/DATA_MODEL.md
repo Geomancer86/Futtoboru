@@ -522,7 +522,7 @@ and dated `format` / `entry` blocks (`from`/`until`, oldest first, no overlap; `
 files `internationals/editions.json` (`tournament_edition`: a sourced draw in `finals`, or `qualifying` slots + `seeded`/`seed`),
 `windows.json` (`national_window`: `body`, dated, `kind` friendly/tour/qualifier/finals, `months` or `dates`, `assembleDays`,
 `releaseDays`, `maxMatches`) and `posts.json` (`national_posts`: `body`, dated, `posts[]` role/count/appointedBy/contractMonths,
-`budget{currency, perYear, covers}`, `dualRole`, `friendlyRule`). `national_selection` gains optional `leagueStopKinds`, `perClub`,
+`budget{currency, perYear, covers, travelNear?, travelFar?}` (NAT-17: the yearly ledger on `NationalSideState` books wages, away trips and the selection row's `matchFee`; a hard cap refuses hires and trips once spent), `dualRole`, `friendlyRule`). `national_selection` gains optional `leagueStopKinds`, `perClub`,
 `squads[]`, `quota`, `eligibility`, `playerMayRefuse`, `matchFee` + `matchFeeCurrency`, `amateurOnly`. `NationalData` reads all of
 them; validators `check_tournament_editions`, `check_national_windows`, `check_national_posts`, `check_national_refs`; tests
 `NationalSchemaTests`, `tools/data/test_national_schema.py`.

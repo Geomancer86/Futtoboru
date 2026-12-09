@@ -274,7 +274,7 @@ public final class CommitteeHoliday {
             }
             FuttoboruGameEngine engine = app.getGameEngine();
             int action = engine.getNextGameAction();
-            if (action == FuttoboruGameEngine.SUCCESSION_ACTION) {
+            if (action == FuttoboruGameEngine.SUCCESSION_ACTION || action == FuttoboruGameEngine.NATIONAL_MATCH_ACTION) {
                 stopWith(End.STUCK); // FIX-SUCCESSION-CHOICE: the holiday never chooses a successor for him
                 return null;
             }

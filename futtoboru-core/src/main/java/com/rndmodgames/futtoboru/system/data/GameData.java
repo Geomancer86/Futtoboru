@@ -104,6 +104,8 @@ public class GameData {
     public static final String SPIRITS_RULE = "spirits-rule";
     // DIS-01 discipline rules
     public static final String DISCIPLINE_RULE = "discipline-rule";
+    // ARGD-11: a country's disciplinary body and its printed sanction formulae
+    public static final String DISCIPLINE_BODY = "discipline-body";
     // CAL-01e club running-cost figures
     public static final String FINANCE_RULE = "finance-rule";
     // RET-02b retained-list advice weights
@@ -124,7 +126,7 @@ public class GameData {
     static final List<String> KINDS = Arrays.asList(CONTINENT, COUNTRY, PROFESSION, OCCUPATION, COMPETITION, CLUB,
             GROUND, PERSON, REGION, SEASON, EDITION, RULE, WAGE, ORIGIN, ORIGIN_CLUB, AREA, LANGUAGE,
             INJURY, POOL_REGION, NEWSPAPER, AGENT, PRESS_PAPER, TRAINING_ACTIVITY, TRAINING_INTENSITY, TRAINING_PLAN,
-            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE,
+            TRAINING_WEEK, TRAINING_RULE, TRAINING_TEMPLATE, FAN_RULE, COMMITTEE_RULE, SPIRITS_RULE, DISCIPLINE_RULE, DISCIPLINE_BODY,
             FINANCE_RULE, ADVICE_RULE, INSTITUTION, CLUB_LINK, PLACE, MATCH_OFFICIAL, OFFICIAL_SEASON, PYRAMID,
             CURRENCY);
 
@@ -732,13 +734,13 @@ public class GameData {
                 "int!", "costPence", "int!", "replies", "num!", "replyMinDays", "int!", "replyMaxDays", "int!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // NP-04: a regional paper (its voice and its look); no region = the fallback paper; ARG-PLAY-5: a country = that country's own press
-        spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs:pool-region!", "tone",
+        spec("press_paper", "id", "str!", "name", "str!", "tagline", "str!", "regions", "refs?:pool-region!", "tone",
                 "enum:paper_tone!", "palette", "enum:paper_palette!", "rule", "enum:paper_rule!", "mastheadScale",
                 "enum:paper_masthead_scale!", "mastheadAlign", "enum:paper_align!", "columns", "int!", "headings",
                 "enum:paper_headings!", "favours", "refs:club!", "needles", "refs:club!", "rumourAppetite", "int!",
                 "phrasesWin", "strs!", "phrasesDraw", "strs!", "phrasesLoss", "strs!", "phrasesNeedleWin", "strs!",
-                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "confidence",
-                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+                "phrasesNeedleLoss", "strs!", "founded", "int", "closed", "int", "country", "ref:country", "from", "int",
+                "until", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("agent", "id", "str!", "name", "str!", "place", "str!", "region", "ref:pool-region!", "feePence",
                 "int!", "names", "int!", "inflate", "int!", "from", "int", "until", "int", "clubCountries",
                 "refs:country", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -783,6 +785,11 @@ public class GameData {
                 "homeRefusePenalty", "num", "interviewMinutes", "num", "perShilling", "num", "declineBelow", "num");
         spec("discipline_rule", "id", "str!", "value", "num!", "confidence", "enum:data_confidence!", "sources",
                 "strs!", "notes", "str");
+        // ARGD-11 (D87): a country's disciplinary body, the years it sat and the formulae its notices printed
+        spec("discipline_body", "id", "str!", "country", "ref:country!", "name", "str!", "from", "int!", "until", "int!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "formulae", "list:discipline_formula!",
+                "notes", "str");
+        spec("discipline_formula", "kind", "str!", "text", "str!", "source", "str");
         // CAL-01e: one record per club running-cost figure (ExpenseCalculator via FinanceRules)
         // ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's base year and money (absent = 1888 pounds)
         spec("finance_rule", "id", "str!", "value", "num!", "baseYear", "int", "currency", "ref:currency",
@@ -830,6 +837,10 @@ public class GameData {
         // SUCC-01 (D83): one succession / family rule number by country and from-year (placeholder, D30)
         spec("succession_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
                 "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ASM-03 (D89): a bloc rule (a club falls in the bloc when every row of that bloc holds) or a non-voting stakeholder
+        spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
+                "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // CAREER-07: a secretary's background (starting differences)
         spec("career_background", "id", "str!", "name", "str!", "fame", "int!", "physical", "int!", "technical", "int!",
                 "mental", "int!", "keeper", "int!", "committee", "int!", "press", "int!", "players", "int!",
@@ -868,10 +879,17 @@ public class GameData {
                 "body", "str", "format", "list:tournament_format", "entry", "list:tournament_entry",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("tournament_format", "from", "date!", "until", "date", "sides", "int", "groups", "int",
-                "pointsForWin", "int", "tieBreaks", "strs", "stages", "strs", "finalReplay", "bool", "sources", "strs!");
+                "pointsForWin", "int", "tieBreaks", "strs", "stages", "strs", "finalReplay", "bool", "sources", "strs!",
+                // NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; open, qualifyingOpen = MM-DD)
+                "editionsFrom", "int", "editionsUntil", "int", "cycleYears", "int", "open", "str",
+                "matchdayGapDays", "int", "qualifyingOpen", "str", "qualifyingYearsBefore", "int",
+                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str");
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
-        spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country");
+        spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",
+                "groups", "list:tournament_slot_group");
+        // NAT-11c: a qualifying group as printed
+        spec("tournament_slot_group", "teams", "refs:country!");
         // NAT-02 (NATIONAL_SIDES 2.2): an edition: a sourced draw, or slots + a seeded draw
         spec("tournament_edition", "id", "str!", "tournament", "str!", "hosts", "refs:country!", "opens", "date!",
                 "closes", "date!", "qualifying", "list:tournament_slot", "finals", "list:edition_group",
@@ -890,7 +908,8 @@ public class GameData {
                 "notes", "str");
         spec("national_post", "id", "enum:national_post_role!", "count", "int!", "appointedBy",
                 "enum:post_appointer!", "contractMonths", "int");
-        spec("national_budget", "currency", "ref:currency!", "perYear", "num!", "covers", "enums:national_post_role");
+        spec("national_budget", "currency", "ref:currency!", "perYear", "num!", "covers", "enums:national_post_role",
+                "travelNear", "num", "travelFar", "num");
         spec("selection_squad", "kind", "enum:national_match_kind!", "size", "int!");
         spec("national_selection", "id", "str!", "country", "ref:country!", "from", "date!", "until", "date",
                 "mode", "str!", "person", "str", "clubMustRelease", "bool!", "leagueStops", "bool!",
@@ -906,8 +925,9 @@ public class GameData {
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        spec("national_side", "id", "str!", "country", "ref:country!", "tier", "int!", "strength", "num!",
+        spec("national_side", "id", "str!", "country", "ref:country!", "from", "date", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
+                "nameHistory", "list:competition_name",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)
@@ -1039,6 +1059,7 @@ public class GameData {
         PACK_FILES.put("inbox/delegation.json", new String[] { "delegation_rule", null });
         PACK_FILES.put("help/letter_help.json", new String[] { "letter_help", null }); // GP-16
         PACK_FILES.put("discipline/rules.json", new String[] { "discipline_rule", DISCIPLINE_RULE });
+        PACK_FILES.put("discipline/bodies.json", new String[] { "discipline_body", DISCIPLINE_BODY });
         PACK_FILES.put("finances/rules.json", new String[] { "finance_rule", FINANCE_RULE });
         PACK_FILES.put("finances/bank_rate.json", new String[] { "bank_rate", null });
         PACK_FILES.put("finances/league_distributions.json", new String[] { "league_distribution", null });
@@ -1058,6 +1079,7 @@ public class GameData {
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
         PACK_FILES.put("career/succession.json", new String[] { "succession_rule", null });
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
+        PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
         PACK_FILES.put("career/backgrounds.json", new String[] { "career_background", null });
         PACK_FILES.put("club/stature.json", new String[] { "stature_tuning", null });
         PACK_FILES.put("club/board_traits.json", new String[] { "stature_tuning", null });
@@ -2182,7 +2204,8 @@ public class GameData {
             if (f.equals("tactics/options.json") || f.equals("tactics/presets.json")
                     || f.equals("tactics/identities.json") || f.equals("tactics/roles.json")
                     || f.equals("tactics/leanings.json") || f.equals("tactics/modern_identities.json")
-                    || f.equals("tactics/eras.json")) {
+                    || f.equals("tactics/eras.json") // TAC66-20: TacticTimeline reads the resource
+                    || f.equals("ui/board_skins.json")) { // TB-11: TacticBoardSkins reads the resource
                 continue; // TAC-01 catalogue (TacticCatalogue), TAC-09 presets (TacticPresets), TAC-11 identities (ClubIdentities), TAC66-09 roles (RoleCatalogue); validate.py
             }
             if (f.equals("youth/intake.json")) {
@@ -3506,6 +3529,20 @@ public class GameData {
             checkSourced(v, where);
             checkTreatmentOption(v, where);
             return;
+        case "bloc_rule": // ASM-03: its own case (it once shared the tuning group above and flagged their rows)
+            checkSourced(v, where);
+            if ("bloc".equals(v.getString("type", ""))) {
+                if (!v.has("criterion") || !v.has("op") || !v.has("value")) {
+                    report.error(where, "a bloc row needs criterion, op and value");
+                }
+            } else if ("stakeholder".equals(v.getString("type", ""))) {
+                if (!v.has("disposition")) {
+                    report.error(where, "a stakeholder row needs a disposition");
+                }
+            } else {
+                report.error(where, "type is bloc or stakeholder");
+            }
+            return;
         case "vice_tuning":
         case "training_tuning":
         case "stature_tuning":
@@ -3750,6 +3787,7 @@ public class GameData {
         case "committee_rule":
         case "spirits_rule":
         case "discipline_rule":
+        case "discipline_body":
         case "finance_rule":
         case "advice_rule":
             checkSourced(v, where);

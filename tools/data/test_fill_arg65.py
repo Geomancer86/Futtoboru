@@ -88,3 +88,30 @@ def test_names_are_spanish_pool_and_ids_ascii():
         if gen_fill.is_generated(p) and p.get("country") == "argentina" and "ARG65-02" in p.get("notes", ""):
             assert p["firstName"] in firsts and p["lastName"] in lasts
             assert p["id"].isascii()
+
+
+# ARG67-08: the same fill by year
+def test_every_argentine_1967_club_has_20_men_and_no_placeholder_birth_man():
+    sdoc = _read(STG / "seasons" / "1967" / "season.json")
+    clubs = fill_arg65.argentine_clubs(sdoc)
+    assert len(clubs) == 82  # Primera A 22 + B 21 + C 17 + D 22
+    squads = {r["club"]: r for r in _read(STG / "seasons" / "1967" / "squads.json")}
+    people = {p["id"]: p for p in _read(STG / "people.json")}
+    assert all(len(squads[c]["players"]) >= 20 for c in clubs)
+    gen67 = [m for c in clubs for m in squads[c]["players"] if "ARG67-08" in people[m].get("notes", "")]
+    assert len(gen67) > 1000
+    for m in gen67:
+        rec = people[m]
+        assert rec["generated"] is True and rec["confidence"] == "placeholder" and rec["country"] == "argentina"
+    assert not any(str(people[m].get("born", "")).startswith("1865") for c in clubs for m in squads[c]["players"])
+
+
+def test_1967_setup_has_a_dt_a_president_and_money_in_pesos_per_club():
+    clubs = fill_arg65.argentine_clubs(_read(STG / "seasons" / "1967" / "season.json"), regional=True)
+    setup = {r["club"]: r for r in _read(STG / "proposed" / "club_setup_ARG67-08.json")}
+    people = {p["id"] for p in _read(STG / "people.json")}
+    assert set(clubs) == set(setup)
+    for c in clubs:
+        r = setup[c]
+        assert r["manager"] in people and r["president"] in people and r["manager"] != r["president"]
+        assert r["currency"] == "ars-mn" and r["balance"] > 0 and r["wageBill"] > 0 and r["socios"] > 0

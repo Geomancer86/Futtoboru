@@ -114,7 +114,11 @@ public class JobBoardScreenTable extends VisTable {
 
         jobsListTable.clear();
 
+        boolean national = nationalPosts();
         List<JobOpening> jobs = jobManager.getAvailableJobs();
+        if (jobs.isEmpty() && national) {
+            return;
+        }
         if (jobs.isEmpty()) {
             com.rndmodgames.futtoboru.ui.EmptyState.into(jobsListTable, new com.rndmodgames.futtoboru.ui.EmptyState(
                     LanguageModLoader.getValue("jobs_no_openings_title"),
@@ -235,6 +239,95 @@ public class JobBoardScreenTable extends VisTable {
         // FIX-FITPANE: the eight fixed columns ran 41 px past the list's pane at 1280x720 (cut off, not scrolled):
         // they shrink with the panel (the club, division and post cut with an ellipsis), as every other data table
         UiFit.fit(jobsListTable);
+    }
+
+    /** the actor name of a national post's row and its why line (NAT-14b) */
+    static final String NAME_NATIONAL = "national-post";
+    static final String NAME_NATIONAL_WHY = "national-why";
+
+    /**
+     * NAT-14b (D88): the national sides whose post is open, above the clubs' adverts: the side, how it fell vacant,
+     * the deadline, the why line when the Association wrote to him, and Apply or Accept.
+     *
+     * @return true when any was drawn
+     */
+    private boolean nationalPosts() {
+        List<com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy> open =
+                com.rndmodgames.futtoboru.engine.internationals.NationalOffers.vacancies(currentGame);
+        Person owner = currentGame.getOwner();
+        if (open.isEmpty() || !com.rndmodgames.futtoboru.engine.internationals.NationalOffers.mayTake(currentGame)) {
+            return false;
+        }
+        java.time.LocalDate today = currentGame.getGameDate().toLocalDate();
+        jobsListTable.row();
+        jobsListTable.add(Cards.heading(LanguageModLoader.getValue("jobs_national_heading"), "subheading"))
+                .colspan(COLUMNS).left().padLeft(UiTheme.space("sm"));
+        for (com.rndmodgames.futtoboru.engine.internationals.NationalOffers.Vacancy v : open) {
+            String name = com.rndmodgames.futtoboru.engine.internationals.CallUps.countryName(v.country());
+            VisLabel line = Cards.prose(LanguageModLoader.format("jobs_national_line", name,
+                    LanguageModLoader.getValue(v.reasonKey()),
+                    JobOfferScreenTable.DATE.format(v.deadline().atStartOfDay())), "text.primary");
+            line.setName(NAME_NATIONAL);
+            jobsListTable.row();
+            jobsListTable.add(line).colspan(COLUMNS - 1).left().width(UiTheme.size("text.wrap"))
+                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm"));
+            if (v.invited()) {
+                VisTextButton accept = new VisTextButton(LanguageModLoader.getValue("jobs_national_accept"));
+                accept.setName("national-accept");
+                final String country = v.country();
+                accept.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        acceptNational(country, name);
+                    }
+                });
+                jobsListTable.add(accept).width(UiTheme.size("col.number"));
+            } else if (v.applied()) {
+                jobsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_status_pending")))
+                        .width(UiTheme.size("col.number"));
+            } else {
+                VisTextButton apply = new VisTextButton(LanguageModLoader.getValue("jobs_apply"));
+                apply.setName("national-apply");
+                final String country = v.country();
+                apply.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        com.rndmodgames.futtoboru.engine.internationals.NationalOffers.apply(currentGame, country,
+                                currentGame.getGameDate().toLocalDate());
+                        Gdx.app.postRunnable(JobBoardScreenTable.this::updateDynamicComponents);
+                    }
+                });
+                jobsListTable.add(apply).width(UiTheme.size("col.number"));
+            }
+            String why = v.invited()
+                    ? LanguageModLoader.format("jobs_national_invited",
+                            com.rndmodgames.futtoboru.engine.internationals.NationalOffers.why(owner, v.country()),
+                            LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.internationals.NationalOffers
+                                    .mayHoldBoth(com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
+                                            com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loadedBodies(),
+                                            v.country(), today) ? "jobs_national_keep_club" : "jobs_national_leave_club"))
+                    : LanguageModLoader.getValue("jobs_national_weighed");
+            VisLabel whyLabel = Cards.prose(why, "text.secondary");
+            whyLabel.setName(NAME_NATIONAL_WHY);
+            jobsListTable.row();
+            jobsListTable.add(whyLabel).colspan(COLUMNS).left().width(UiTheme.size("text.wrap"))
+                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+        }
+        jobsListTable.row();
+        jobsListTable.addSeparator().colspan(COLUMNS);
+        return true;
+    }
+
+    private void acceptNational(String country, String name) {
+        com.rndmodgames.futtoboru.engine.internationals.NationalOffers.accept(currentGame,
+                com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loaded(),
+                com.rndmodgames.futtoboru.engine.internationals.NationalOffers.loadedBodies(), country,
+                currentGame.getGameDate().toLocalDate(),
+                ((Futtoboru) game).getGameEngine() != null ? ((Futtoboru) game).getGameEngine().getMessageManager()
+                        : null);
+        showMessage(LanguageModLoader.format("nat_post_letter_title", name),
+                LanguageModLoader.format("jobs_national_taken", name));
+        Gdx.app.postRunnable(this::updateDynamicComponents);
     }
 
     /**

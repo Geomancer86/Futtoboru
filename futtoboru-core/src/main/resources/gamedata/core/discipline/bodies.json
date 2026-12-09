@@ -1,0 +1,21 @@
+[
+  {
+    "id": "afa-tribunal-de-penas",
+    "country": "argentina",
+    "name": "Tribunal de Penas de la AFA",
+    "from": 1965,
+    "until": 1972,
+    "confidence": "low",
+    "sources": ["docs/data/staging/proposed/afa_tribunal_1965_72_RES-ARG-AFA-TRIB.json#afa-trib-body-penas-1969", "https://historical-lineups.com/wp-content/uploads/2019/11/1969.pdf"],
+    "notes": "ARGD-11 (D87): the body's name is printed once (AFA Cronicas y Estadisticas 1969 p.79); that it sat in 1965-72 is an extension, so confidence low outside 1969. Quotes are ASCII-folded as printed. No fines (none printed), no officers (not printed), no person named (D89).",
+    "formulae": [
+      {"kind": "player-suspension", "text": "el tribunal de disciplina le aplico {n} fechas de suspension a {player}", "source": "afa-trib-formula-07"},
+      {"kind": "player-suspension-matches", "text": "{player} fue suspendido por {n} partidos", "source": "afa-trib-formula-08"},
+      {"kind": "match-awarded", "text": "se le dio por perdido el partido a {loser} y ganado a {winner}, por inclusion antirreglamentaria", "source": "afa-trib-formula-01, afa-trib-formula-02"},
+      {"kind": "points-deducted", "text": "a {club} se le descontaron {n} puntos", "source": "afa-trib-formula-06"},
+      {"kind": "club-suspension", "text": "{club} no se acredito los puntos por cuanto estaba cumpliendo una suspension de {n} dias aplicada por el Tribunal de Penas de la AFA", "source": "afa-trib-formula-05"},
+      {"kind": "ground-closure", "text": "se dispuso la clausura de su cancha por {n} fechas", "source": "afa-trib-formula-04"},
+      {"kind": "match-suspended", "text": "se suspendio el partido por \"falta de garantias\"", "source": "afa-trib-formula-09"}
+    ]
+  }
+]

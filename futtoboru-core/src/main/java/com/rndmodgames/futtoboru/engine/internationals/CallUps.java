@@ -139,11 +139,16 @@ public final class CallUps {
 
     /** NAT-12: the sourced fixtures plus the AI friendlies and tours of the coming weeks (none without window rows). */
     static List<Fixture> withAi(SaveGame game, LocalDate day, List<Fixture> sourced) {
-        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, sourced);
-        if (ai.isEmpty()) {
-            return sourced;
+        List<Fixture> base = sourced;
+        if (game != null && !game.getArrangedFriendlies().isEmpty()) { // NAT-18: the player's arranged matches
+            base = new ArrayList<>(sourced);
+            base.addAll(game.getArrangedFriendlies());
         }
-        List<Fixture> all = new ArrayList<>(sourced);
+        List<Fixture> ai = AiWindows.upcoming(game, day, AiWindows.LOOKAHEAD_DAYS, base);
+        if (ai.isEmpty()) {
+            return base;
+        }
+        List<Fixture> all = new ArrayList<>(base);
         all.addAll(ai);
         return all;
     }
@@ -194,8 +199,8 @@ public final class CallUps {
             }
             pool = pool != null ? pool : withMen(game, clubs);
             NationalData nat = national();
-            List<Pick> picks = new ArrayList<>(choose(pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
-            picks.addAll(choose(pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
+            List<Pick> picks = new ArrayList<>(NationalPool.picks(game, pool, f, f.home(), nat, managerNudge(game, nat, f, f.home())));
+            picks.addAll(NationalPool.picks(game, pool, f, f.away(), nat, managerNudge(game, nat, f, f.away())));
             for (Pick pick : picks) {
                 pick.player().setCallUp(f.date().atStartOfDay(), f.id());
                 AwayWindows.Span span = pick.country().equals(f.home()) ? home : away;
@@ -207,6 +212,10 @@ public final class CallUps {
                 }
             }
             picked.addAll(picks);
+            String mine = NationalJob.country(game);
+            if (messages != null && mine != null && (mine.equals(f.home()) || mine.equals(f.away()))) {
+                messages.deliverMessage(squadLetter(f, mine, picks, countryName)); // NAT-14a: the desk's own letter
+            }
         }
         for (Club club : clubs) {
             for (Player p : squad(club)) {
@@ -348,6 +357,32 @@ public final class CallUps {
                 countryName.apply(opponent), f.venue());
     }
 
+    /** NAT-14a: the player's side's squad for {@code f}, one letter to the national manager naming every man and club. */
+    static Message squadLetter(Fixture f, String country, List<Pick> picks, Function<String, String> countryName) {
+        String opponent = country.equals(f.home()) ? f.away() : f.home();
+        StringBuilder men = new StringBuilder();
+        for (Pick pick : picks) {
+            if (country.equals(pick.country())) {
+                men.append(LanguageModLoader.format("nat_squad_letter_man", fullName(pick.player()),
+                        pick.club() == null || pick.club().getName() == null ? "" : pick.club().getName())).append('\n');
+            }
+        }
+        if (men.length() == 0) {
+            men.append(LanguageModLoader.getValue("nat_squad_letter_none")).append('\n');
+        }
+        Message m = new Message();
+        m.setCategory(MessageCategory.AUTHORITY);
+        m.setMessageType(NationalJob.MSG_SQUAD);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setTitle(LanguageModLoader.format("nat_squad_letter_title", countryName.apply(country),
+                countryName.apply(opponent), GameFormat.mediumDate(f.date())));
+        m.setPlainTextMessage(LanguageModLoader.format("nat_squad_letter_text", countryName.apply(country),
+                countryName.apply(opponent), GameFormat.mediumDate(f.date())) + "\n\n" + men.toString().trim());
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        return m;
+    }
+
     static Message letter(Pick pick, Function<String, String> countryName) {
         Fixture f = pick.fixture();
         String date = GameFormat.mediumDate(f.date());
@@ -360,6 +395,7 @@ public final class CallUps {
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("msg_callup_title", fullName(pick.player()), country, date));
         m.setPlainTextMessage(text);
+        m.setActionData("natspare:" + pick.player().getId()); // NAT-22: the inbox offers "ask to spare him"
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;

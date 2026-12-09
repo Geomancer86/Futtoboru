@@ -172,6 +172,14 @@ public class TeamSheetEditor extends VisTable {
         this.game = game;
     }
 
+    private com.rndmodgames.futtoboru.engine.random.RandomSource random;
+
+    /** TB-09: the dice stream of the game, for the board's next-opponent overlay (null: the overlay says so) */
+    public void setRandom(com.rndmodgames.futtoboru.engine.random.RandomSource random) {
+        this.random = random;
+        this.boardEdit = null;
+    }
+
     /** FILLER-MARK: the game data whose made-up men get a mark; null: no marks */
     private com.rndmodgames.futtoboru.system.data.GameData gameData;
 
@@ -217,12 +225,42 @@ public class TeamSheetEditor extends VisTable {
         }
     }
 
+    /** TB-10: the actor name of the board on the team sheet (tests) */
+    public static final String BOARD_NAME = "team-sheet-board";
+    private com.rndmodgames.futtoboru.ui.TacticBoardPanel boardPanel;
+    private com.rndmodgames.futtoboru.tables.tactics.TacticBoardEdit boardEdit;
+
+    /** TB-10: the shared board (TB-01..05) over the sheet; its undo outlives a rebuild, like on the tactics screen */
+    private void addBoard() {
+        if (boardEdit == null || !boardEdit.isFor(club, game)) {
+            boardEdit = new com.rndmodgames.futtoboru.tables.tactics.TacticBoardEdit(club, () -> sheet,
+                    () -> sheet.getTactic(), game, TeamSheets.isManaged(club, game)).withRandom(random);
+        }
+        com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
+        boolean hadFocus = boardHadFocus;
+        boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit, this::changed);
+        if (old != null) {
+            boardPanel.adopt(old);
+        }
+        VisTable wrap = new VisTable();
+        wrap.setName(BOARD_NAME);
+        wrap.add(boardPanel).left();
+        add(wrap).left().colspan(2).padBottom(UiTheme.space("sm")).row();
+        if (hadFocus && getStage() != null) {
+            getStage().setKeyboardFocus(boardPanel);
+        }
+    }
+
     private void rebuild() {
         build();
         UiFit.fit(this); // QOL2-U2: the columns shrink to the viewport (the tactics card was cut on the right)
     }
 
+    /** TB-10: the board held the keyboard before this rebuild (read before clearChildren takes it off the stage) */
+    private boolean boardHadFocus;
+
     private void build() {
+        boardHadFocus = boardPanel != null && getStage() != null && getStage().getKeyboardFocus() == boardPanel;
         clearChildren();
         top().left();
         if (club == null || sheet == null) {
@@ -465,6 +503,10 @@ public class TeamSheetEditor extends VisTable {
         main.add(eleven).growX().top().left();
         main.row();
         main.add(reserves).growX().top().left().padTop(UiTheme.space("sm"));
+        // TB-10: the graphical board on top of the sheet (drag the men; the rows below follow every move)
+        if (editable) {
+            addBoard();
+        }
         // FIX-FITPANE: the tactics move under the eleven when the panel is too narrow for both (960x540)
         add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
                 .colspan(2);

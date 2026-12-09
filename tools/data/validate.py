@@ -95,6 +95,8 @@ KINDS = ["continent", "country", "profession", "occupation", "competition", "clu
          "spirits-rule",
          # DIS-01 discipline rules
          "discipline-rule",
+         # ARGD-11 a country's disciplinary body
+         "discipline-body",
          # CAL-01e club running-cost figures
          "finance-rule",
          # RET-02b retained-list advice weights
@@ -765,7 +767,7 @@ SPECS = {
     # NP-04: a regional paper: the pool regions it covers (none = the fallback), its voice (tone, house phrases, the
     # clubs it favours and needles, how much gossip it prints) and its look (palette, rule, masthead, columns)
     "press_paper": {"id": ("str", True), "name": ("str", True), "tagline": ("str", True),
-                    "regions": ("refs:pool-region", True), "tone": ("enum:paper_tone", True),
+                    "regions": ("refs?:pool-region", True), "tone": ("enum:paper_tone", True),  # ARGD-06: a season pack may define them (soft)
                     "palette": ("enum:paper_palette", True), "rule": ("enum:paper_rule", True),
                     "mastheadScale": ("enum:paper_masthead_scale", True), "mastheadAlign": ("enum:paper_align", True),
                     "columns": ("int", True), "headings": ("enum:paper_headings", True),
@@ -773,6 +775,7 @@ SPECS = {
                     "phrasesWin": ("strs", True), "phrasesDraw": ("strs", True), "phrasesLoss": ("strs", True),
                     "phrasesNeedleWin": ("strs", True), "phrasesNeedleLoss": ("strs", True),
                     "founded": ("int", False), "closed": ("int", False), "country": ("ref:country", False),
+                    "from": ("int", False), "until": ("int", False),
                     "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "agent": {"id": ("str", True), "name": ("str", True), "place": ("str", True), "region": ("ref:pool-region", True),
               "feePence": ("int", True), "names": ("int", True), "inflate": ("int", True),
@@ -813,6 +816,12 @@ SPECS = {
                      "sources": ("strs", True), "notes": ("str", False)},
     "discipline_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", True), "notes": ("str", False)},
+    # ARGD-11 (D87): a country's disciplinary body and its printed sanction formulae
+    "discipline_body": {"id": ("str", True), "country": ("ref:country", True), "name": ("str", True),
+                        "from": ("int", True), "until": ("int", True),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                        "formulae": ("list:discipline_formula", True), "notes": ("str", False)},
+    "discipline_formula": {"kind": ("str", True), "text": ("str", True), "source": ("str", False)},
     # CAL-01e: club running-cost figures (ExpenseCalculator via FinanceRules)
     # ECO-08 (D73, ECONOMY_1965 §4.1): a money figure's year and money (absent = 1888 pounds); ratios carry neither
     "finance_rule": {"id": ("str", True), "value": ("num", True), "baseYear": ("int", False),
@@ -969,6 +978,11 @@ SPECS = {
     "succession_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-03 (D89): a bloc rule (type bloc: criterion, op, value) or a non-voting stakeholder (type stakeholder: disposition)
+    "bloc_rule": {"id": ("str", True), "type": ("str", True), "bloc": ("str", True), "criterion": ("str", False),
+                  "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
+                  "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1024,11 +1038,21 @@ SPECS = {
                                   "sources": ("strs", True), "notes": ("str", False)},
     "tournament_format": {"from": ("date", True), "until": ("date", False), "sides": ("int", False),
                           "groups": ("int", False), "pointsForWin": ("int", False), "tieBreaks": ("strs", False),
-                          "stages": ("strs", False), "finalReplay": ("bool", False), "sources": ("strs", True)},
+                          "stages": ("strs", False), "finalReplay": ("bool", False), "sources": ("strs", True),
+                          # NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; `open` and
+                          # `qualifyingOpen` are MM-DD; the gaps are days between matchdays)
+                          "editionsFrom": ("int", False), "editionsUntil": ("int", False),
+                          "cycleYears": ("int", False), "open": ("str", False), "matchdayGapDays": ("int", False),
+                          "qualifyingOpen": ("str", False), "qualifyingYearsBefore": ("int", False),
+                          "qualifyingGroupSize": ("int", False), "qualifyingGapDays": ("int", False),
+                          "drawDay": ("str", False)},
     "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
                          "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
                          "seeded": ("bool", False), "sources": ("strs", True)},
-    "tournament_slot": {"body": ("str", True), "count": ("int", True), "teams": ("refs:country", False)},
+    # NAT-11c: `groups` = the qualifying groups as printed (a list of {teams}); count = places (winners only)
+    "tournament_slot": {"body": ("str", True), "count": ("int", True), "teams": ("refs:country", False),
+                        "groups": ("list:tournament_slot_group", False)},
+    "tournament_slot_group": {"teams": ("refs:country", True)},
     # NAT-02 (NATIONAL_SIDES 2.2): one edition: a sourced draw, or slots + a seeded draw
     "tournament_edition": {"id": ("str", True), "tournament": ("str", True), "hosts": ("refs:country", True),
                            "opens": ("date", True), "closes": ("date", True),
@@ -1052,7 +1076,8 @@ SPECS = {
     "national_post": {"id": ("enum:national_post_role", True), "count": ("int", True),
                       "appointedBy": ("enum:post_appointer", True), "contractMonths": ("int", False)},
     "national_budget": {"currency": ("ref:currency", True), "perYear": ("num", True),
-                        "covers": ("enums:national_post_role", False)},
+                        "covers": ("enums:national_post_role", False),
+                        "travelNear": ("num", False), "travelFar": ("num", False)},
     "selection_squad": {"kind": ("enum:national_match_kind", True), "size": ("int", True)},
     "competition_name": {"from": ("date", True), "until": ("date", False), "name": ("str", True),
                          "sources": ("strs", True)},
@@ -1076,9 +1101,12 @@ SPECS = {
                            "away": ("ref:country", False), "homeSlot": ("str", False), "awaySlot": ("str", False),
                            "venue": ("str", True), "confidence": ("enum:data_confidence", True),
                            "sources": ("strs", True), "notes": ("str", False)},
-    "national_side": {"id": ("str", True), "country": ("ref:country", True), "tier": ("int", True),
+    "national_side": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", False),
+                      "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
                       "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
+                      # NAT-D-ROI: the names the side bore by date (Irish Free State, Eire, Republic of Ireland)
+                      "nameHistory": ("list:competition_name", False),
                       "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
@@ -1445,6 +1473,7 @@ PACK_FILES = {
     "inbox/delegation.json": ("delegation_rule", None),
     "help/letter_help.json": ("letter_help", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
+    "discipline/bodies.json": ("discipline_body", "discipline-body"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
     "finances/league_distributions.json": ("league_distribution", None),
@@ -1468,6 +1497,7 @@ PACK_FILES = {
     "career/language_use.json": ("language_use", None),
     "career/succession.json": ("succession_rule", None),
     "people/family.json": ("succession_rule", None),
+    "politics/blocs.json": ("bloc_rule", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -3123,7 +3153,7 @@ def check_national_refs(bodies, comps, editions, authority_ids: set, rep: Report
                 continue
             for e in r.get("entry") or []:
                 for sl in (e.get("slots") or []) if isinstance(e, dict) else []:
-                    if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids:
+                    if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids | {"world"}:
                         rep.error(f"{where}[{i}].entry", f"slot body `{sl['body']}` is not in authorities.json")
     for rows, where in editions:
         for i, r in enumerate(rows):
@@ -3132,7 +3162,7 @@ def check_national_refs(bodies, comps, editions, authority_ids: set, rep: Report
             if r.get("tournament") not in comp_ids:
                 rep.error(f"{where}[{i}].tournament", f"`{r.get('tournament')}` is not in competitions.json")
             for sl in r.get("qualifying") or []:
-                if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids:
+                if isinstance(sl, dict) and isinstance(sl.get("body"), str) and sl["body"] not in authority_ids | {"world"}:
                     rep.error(f"{where}[{i}].qualifying", f"slot body `{sl['body']}` is not in authorities.json")
 
 
@@ -4334,6 +4364,8 @@ def check_body_v2(b: dict, w: str, rep: Report):
     for j, o in enumerate(b.get("offices", [])):
         if not isinstance(o, dict) or not isinstance(o.get("id"), str) or not is_int(o.get("seats")) or o["seats"] < 0:
             rep.error(f"{w}.offices[{j}]", "expected {id, seats 0 or more}")
+        else:
+            check_office_politics(o, f"{w}.offices[{j}]", {x.get("id") for x in b["offices"] if isinstance(x, dict)}, rep)
     check_body_names(b, w, rep)
     if "founding" in b:
         f = b["founding"]
@@ -4341,6 +4373,113 @@ def check_body_v2(b: dict, w: str, rep: Report):
             rep.error(f"{w}.founding", "expected {anchor yyyy-mm-dd, by, pressure}")
         elif start and abs((_body_date(f["anchor"]) - start).days) > 1:
             rep.error(f"{w}.founding.anchor", "differs from `from` by more than a day")
+
+
+OFFICE_FIELDS = {"id", "seats", "electorate", "terms", "mayHoldWith", "generatedHolderFrom", "holders", "placeholder", "notes"}
+VOTER_KINDS = {"club", "league", "region", "union", "delegate", "council", "bloc"}
+
+
+def _office_spans(rows, w, rep):
+    """Dated rows of one office run oldest first and never overlap (`until` null = still)."""
+    last = None
+    for i, r in enumerate(rows):
+        f, u = _body_date(r.get("from")), _body_date(r.get("until"))
+        if f is not None and last is not None and f < last:
+            rep.error(f"{w}[{i}].from", "rows overlap or are not oldest first")
+        last = u if u is not None else date(9999, 12, 31)
+
+
+def check_office_politics(o: dict, w: str, siblings: set, rep: Report):
+    """ASM-01 (AUTHORITY_POLITICS 3, D89): an office's optional `electorate` (dated rows of voters {kind, of, weight}),
+    `terms` (dated {from, until, years}), `mayHoldWith` (office ids of the same body, or `body:office`; never a
+    national-manager post, Q1) and `generatedHolderFrom` (a date, Q5). A `placeholder: true` row needs `notes` (D30)."""
+    for k in o:
+        if k not in OFFICE_FIELDS:
+            rep.error(f"{w}.{k}", "unknown field")
+    if "placeholder" in o and (not isinstance(o["placeholder"], bool) or not isinstance(o.get("notes"), str)
+                               or not o["notes"].strip()):
+        rep.error(f"{w}.placeholder", "expected true, with a `notes` text saying what is unsourced")
+    if "electorate" in o:
+        rows = o["electorate"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.electorate", "expected a non-empty list of {from, until, voters, majority, quorum}")
+            rows = []
+        for i, r in enumerate(rows):
+            rw = f"{w}.electorate[{i}]"
+            if not isinstance(r, dict):
+                rep.error(rw, "expected an object")
+                continue
+            for k in r:
+                if k not in {"from", "until", "voters", "majority", "quorum"}:
+                    rep.error(f"{rw}.{k}", "unknown field")
+            if _body_date(r.get("from")) is None:
+                rep.error(f"{rw}.from", "expected a date yyyy-mm-dd")
+            check_body_span(r, rw, rep)
+            if "majority" in r and (not is_num(r["majority"]) or not 0.5 < r["majority"] <= 1):
+                rep.error(f"{rw}.majority", "expected a share above 0.5 and at most 1")
+            if "quorum" in r and (not is_num(r["quorum"]) or not 0 < r["quorum"] <= 1):
+                rep.error(f"{rw}.quorum", "expected a share above 0 and at most 1")
+            voters = r.get("voters")
+            if not isinstance(voters, list) or not voters:
+                rep.error(f"{rw}.voters", "expected a non-empty list of {kind, of, weight}")
+                continue
+            for j, v in enumerate(voters):
+                vw = f"{rw}.voters[{j}]"
+                if not isinstance(v, dict) or v.get("kind") not in VOTER_KINDS:
+                    rep.error(vw, f"expected {{kind, of, weight}} with a kind from {sorted(VOTER_KINDS)}")
+                    continue
+                if set(v) - {"kind", "of", "weight"}:
+                    rep.error(vw, f"unknown field(s) {sorted(set(v) - {'kind', 'of', 'weight'})}")
+                if "of" in v and (not isinstance(v["of"], str) or not v["of"]):
+                    rep.error(f"{vw}.of", "expected an id")
+                if not is_num(v.get("weight")) or v["weight"] <= 0:
+                    rep.error(f"{vw}.weight", "expected a number above 0")
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.electorate", rep)
+    if "terms" in o:
+        rows = o["terms"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.terms", "expected a non-empty list of {from, until, years}")
+            rows = []
+        for i, r in enumerate(rows):
+            tw = f"{w}.terms[{i}]"
+            if not isinstance(r, dict) or not is_int(r.get("years")) or not 1 <= r["years"] <= 12:
+                rep.error(tw, "expected {from, until, years 1 to 12}")
+                continue
+            if set(r) - {"from", "until", "years"}:
+                rep.error(tw, f"unknown field(s) {sorted(set(r) - {'from', 'until', 'years'})}")
+            check_body_span(r, tw, rep)
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.terms", rep)
+    if "mayHoldWith" in o:
+        mh = o["mayHoldWith"]
+        if not isinstance(mh, list) or any(not isinstance(x, str) or not x for x in mh) or len(set(mh)) != len(mh):
+            rep.error(f"{w}.mayHoldWith", "expected a list of distinct office ids")
+        else:
+            for x in mh:
+                if x == o.get("id"):
+                    rep.error(f"{w}.mayHoldWith", "an office cannot list itself")
+                elif x.split(":")[-1] == "national-manager":
+                    rep.error(f"{w}.mayHoldWith", "a national-manager post is never held with an office of the body (Q1)")
+                elif ":" not in x and x not in siblings:
+                    rep.error(f"{w}.mayHoldWith", f"`{x}` is not an office of this body (use `body:office` for another)")
+    if "generatedHolderFrom" in o and _body_date(o["generatedHolderFrom"]) is None:
+        rep.error(f"{w}.generatedHolderFrom", "expected a date yyyy-mm-dd")
+    if "holders" in o:  # ASM-02: sourced historical holders, older eras only, a name and a span, never past the generated date
+        rows = o["holders"]
+        if not isinstance(rows, list) or not rows:
+            rep.error(f"{w}.holders", "expected a non-empty list of {name, from, until}")
+            rows = []
+        gen = _body_date(o.get("generatedHolderFrom")) if "generatedHolderFrom" in o else None
+        for i, r in enumerate(rows):
+            hw = f"{w}.holders[{i}]"
+            if not isinstance(r, dict) or not isinstance(r.get("name"), str) or not r["name"].strip():
+                rep.error(hw, "expected {name, from, until}")
+                continue
+            if set(r) - {"name", "from", "until", "person"}:
+                rep.error(hw, f"unknown field(s) {sorted(set(r) - {'name', 'from', 'until', 'person'})}")
+            check_body_span(r, hw, rep)
+            if gen is not None and (_body_date(r.get("until")) is None or _body_date(r["until"]) > gen):
+                rep.error(hw, "a sourced holder must end by the generatedHolderFrom date (Q5: modern holders are generated)")
+        _office_spans([r for r in rows if isinstance(r, dict)], f"{w}.holders", rep)
 
 
 def check_body_names(b: dict, w: str, rep: Report):
@@ -6150,6 +6289,79 @@ def check_tactics_roles(data, where: str, rep: Report, root: Path | None = None)
                              f"(season {era_seasons[ev]}: expected {era_seasons[ev] + delta})")
 
 
+def check_board_skins(data, where: str, rep: Report):
+    """TB-11 (D90): ui/board_skins.json, the looks of the tactics board. `skins`: unique kebab `id`, `nameKey`, `status`,
+    `source` and `note` text, colours `ground`, `line`, `discRim`, `labelPlace`, `labelMan`, `labelRole` (#RRGGBB or
+    token:<name>), numbers `groundScale` and `lineAlpha` (0..1), `lineWidth` (> 0), optional `discFill`,
+    `discRounded`, `stripes` {count, color, alpha}. `eras`: unique `id`, `from` date, `skin` an id above, a `source`.
+    Same reading as TacticBoardSkins.java."""
+    if not isinstance(data, dict):
+        rep.error(where, "expected an object")
+        return
+    if data.get("version") != 1:
+        rep.error(where, "`version` must be 1")
+    if data.get("confidence") not in DATA_CONFIDENCE:
+        rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
+    colour = re.compile(r"#[0-9A-Fa-f]{6}|token:[a-z][a-z0-9.]*")
+    ids = set()
+    for i, r in enumerate(data.get("skins") or []):
+        w = f"{where}.skins[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a skin must be an object")
+            continue
+        rid = r.get("id")
+        if not isinstance(rid, str) or not re.fullmatch(r"[a-z][a-z0-9-]*", rid):
+            rep.error(w, "`id` must be lower-case kebab text")
+        elif rid in ids:
+            rep.error(w, f"duplicate skin `{rid}`")
+        else:
+            ids.add(rid)
+        for k in ("nameKey", "status", "source", "note"):
+            if not isinstance(r.get(k), str) or not r[k].strip():
+                rep.error(w, f"`{k}` must be text")
+        for k in ("ground", "line", "discRim", "labelPlace", "labelMan", "labelRole", "discFill"):
+            v = r.get(k)
+            if v is None and k == "discFill":
+                continue
+            if not isinstance(v, str) or not colour.fullmatch(v):
+                rep.error(w, f"`{k}` must be #RRGGBB or token:<name>")
+        for k in ("groundScale", "lineAlpha"):
+            v = r.get(k)
+            if not isinstance(v, (int, float)) or isinstance(v, bool) or not 0 <= v <= 1:
+                rep.error(w, f"`{k}` must be a number 0..1")
+        lw = r.get("lineWidth")
+        if not isinstance(lw, (int, float)) or isinstance(lw, bool) or lw <= 0:
+            rep.error(w, "`lineWidth` must be a number above 0")
+        st = r.get("stripes")
+        if st is not None and not (isinstance(st, dict) and isinstance(st.get("count"), int) and st["count"] > 0
+                                   and isinstance(st.get("color"), str) and colour.fullmatch(st["color"])
+                                   and isinstance(st.get("alpha"), (int, float)) and 0 <= st["alpha"] <= 1):
+            rep.error(w, "`stripes` needs count > 0, a colour and an alpha 0..1")
+    if "pitch" not in ids:
+        rep.error(where, "the `pitch` skin must exist (the fallback)")
+    rows = data.get("eras")
+    if not isinstance(rows, list) or not rows:
+        rep.error(where, "`eras` must be a non-empty list")
+        return
+    seen = set()
+    for i, r in enumerate(rows):
+        w = f"{where}.eras[{i}]"
+        if not isinstance(r, dict):
+            rep.error(w, "a row must be an object")
+            continue
+        if r.get("id") in seen:
+            rep.error(w, f"duplicate row `{r.get('id')}`")
+        seen.add(r.get("id"))
+        try:
+            date.fromisoformat(str(r.get("from")))
+        except ValueError:
+            rep.error(w, "`from` must be a date YYYY-MM-DD")
+        if r.get("skin") not in ids:
+            rep.error(w, f"unknown skin `{r.get('skin')}`")
+        if not isinstance(r.get("source"), str) or not r["source"].strip():
+            rep.error(w, "`source` must be text")
+
+
 def check_tactics_eras(data, where: str, rep: Report, root: Path | None = None):
     """TAC66-20 (D84/D86): tactics/eras.json, the shape-and-role timeline by country. Each row: a unique kebab `id`,
     `kind` shape|role, `ref` an existing step of the shape setting of options.json or a role id of roles.json
@@ -6797,6 +7009,12 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 else:
                     rep.error(where, "unknown tactics file (options.json, presets.json, identities.json, roles.json, "
                                      "leanings.json, modern_identities.json, eras.json)")
+                continue
+            if parts[0] == "ui":
+                if f == "ui/board_skins.json":
+                    check_board_skins(data, where, rep)
+                else:
+                    rep.error(where, "unknown ui file (board_skins.json)")
                 continue
             if parts[0] == "youth":
                 if f == "youth/intake.json":

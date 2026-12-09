@@ -267,6 +267,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Mitre_(Santiago_del_Estero)"
       ]
     },
+    "club-atletico-olimpo": {
+      "hook": "El Aurinegro de Bahía Blanca, fundado en 1910.",
+      "history": [
+        "Olimpo se fundó el 15 de octubre de 1910 en Bahía Blanca por Emilio Cabral, Natalio Reynoso y otros, y viste de amarillo y negro. Juega en el Estadio Roberto Carminatti, inaugurado en 1942.",
+        "Jugó por primera vez en la primera división nacional en 1984, ganó la Primera B Nacional en 2001-02 y fue quinto en el Clausura 2003."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
+      ]
+    },
     "club-atletico-san-martin-san-juan": {
       "hook": "El club verdinegro de San Juan, fundado en una peluquería en 1907.",
       "history": [

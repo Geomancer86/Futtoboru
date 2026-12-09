@@ -1730,6 +1730,55 @@ def test_body_v2_rules_reject(extra, text):
     assert text in _body_errors(_body(**extra))
 
 
+def _office(**kw):
+    o = {"id": "president", "seats": 1,
+         "electorate": [{"from": "1967-01-01", "voters": [{"kind": "club", "of": "x", "weight": 1}], "majority": 0.6}],
+         "terms": [{"from": "1967-01-01", "years": 2}], "mayHoldWith": ["committee"],
+         "generatedHolderFrom": "1990-01-01", "placeholder": True, "notes": "unsourced"}
+    o.update(kw)
+    return _body(offices=[{"id": "committee", "seats": 0}, o])
+
+
+def test_office_politics_good_row_validates():  # ASM-01
+    assert _body_errors(_office()) == ""
+
+
+@pytest.mark.parametrize("extra, text", [
+    ({"electorate": []}, "non-empty"),
+    ({"electorate": [{"from": "1967-01-01", "voters": [{"kind": "alien", "weight": 1}]}]}, "kind"),
+    ({"electorate": [{"from": "1967-01-01", "voters": [{"kind": "club", "weight": 0}]}]}, "weight"),
+    ({"electorate": [{"from": "1967-01-01", "voters": []}]}, "voters"),
+    ({"electorate": [{"from": "1967-01-01", "voters": [{"kind": "club", "weight": 1}], "majority": 0.4}]}, "majority"),
+    ({"electorate": [{"from": "1970-01-01", "until": "1975-01-01", "voters": [{"kind": "club", "weight": 1}]},
+                     {"from": "1972-01-01", "voters": [{"kind": "club", "weight": 1}]}]}, "overlap"),
+    ({"terms": [{"from": "1967-01-01", "years": 0}]}, "terms[0]"),
+    ({"mayHoldWith": ["national-manager"]}, "national-manager"),
+    ({"mayHoldWith": ["ghost"]}, "not an office of this body"),
+    ({"mayHoldWith": ["president"]}, "itself"),
+    ({"generatedHolderFrom": "soon"}, "generatedHolderFrom"),
+    ({"notes": None}, "placeholder"),
+    ({"holder": "someone"}, "unknown field"),
+])
+def test_office_politics_rules_reject(extra, text):  # ASM-01
+    assert text in _body_errors(_office(**extra))
+
+
+def test_office_holders_good_row_validates():  # ASM-02
+    rows = [{"name": "A Sourced", "from": "1960-01-01", "until": "1967-01-01", "person": "a-sourced"},
+            {"name": "B Sourced", "from": "1967-01-01", "until": "1990-01-01"}]
+    assert _body_errors(_office(holders=rows)) == ""
+
+
+@pytest.mark.parametrize("extra, text", [
+    ({"holders": [{"name": "Late", "from": "1980-01-01", "until": "1995-01-01"}]}, "generatedHolderFrom"),
+    ({"holders": [{"name": "Open", "from": "1980-01-01"}]}, "generatedHolderFrom"),
+    ({"holders": [{"name": "", "from": "1960-01-01", "until": "1962-01-01"}]}, "name"),
+    ({"holders": [{"name": "X", "from": "1960-01-01", "until": "1962-01-01", "age": 5}]}, "unknown field"),
+])
+def test_office_holders_rules_reject(extra, text):  # ASM-02
+    assert text in _body_errors(_office(**extra))
+
+
 def test_a_moved_record_keeps_its_pack_number_and_a_real_duplicate_is_an_error(pack):
     """PACK-89: a record moved from a season pack into core keeps the pack's number through core's `moved` (core-only
     and with every pack loaded alike); an id registered twice in core, or a moved number another record holds, is an

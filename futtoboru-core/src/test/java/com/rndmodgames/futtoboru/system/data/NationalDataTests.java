@@ -55,11 +55,11 @@ class NationalDataTests {
         GameData data = shipped();
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(4, n.competitions().size());
+        assertEquals(20, n.competitions().size());
         assertEquals(16, n.competition("world-cup-1966").sides());
         assertEquals(4, n.competition("world-cup-1966").groups());
         assertEquals(8, n.competition("european-nations-cup-1968").groups());
-        assertEquals(19, n.sides().size()); // H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists
+        assertEquals(28, n.sides().size()); // NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
         assertEquals(1, n.side("england").tier());
         assertEquals(3, n.side("uruguay").tier());
         assertEquals(3, n.side("brazil").tier());
@@ -70,7 +70,7 @@ class NationalDataTests {
     void homeChampionshipIsStillRead() {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
-        assertEquals(24, fixtures.size());
+        assertEquals(125, fixtures.size()); // 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 (NAT-D-ROI)
         assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 

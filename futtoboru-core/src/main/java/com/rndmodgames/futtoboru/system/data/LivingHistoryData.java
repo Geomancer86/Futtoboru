@@ -51,7 +51,71 @@ public final class LivingHistoryData {
     }
 
     /** GBH-02: a seat a person can hold in the body ({@code seats} 0 = as many as the body has members). */
-    public record Office(String id, int seats) {
+    public record Office(String id, int seats, List<Electorate> electorate, List<Term> terms, List<String> mayHoldWith,
+            LocalDate generatedHolderFrom, List<Holder> holders) {
+
+        public Office(String id, int seats) {
+            this(id, seats, List.of(), List.of(), List.of(), null, List.of());
+        }
+
+        public Office(String id, int seats, List<Electorate> electorate, List<Term> terms, List<String> mayHoldWith,
+                LocalDate generatedHolderFrom) {
+            this(id, seats, electorate, terms, mayHoldWith, generatedHolderFrom, List.of());
+        }
+
+        /** ASM-02: the sourced holder row in force on a day (null = none), never one from the generated-holder date on. */
+        public Holder holderOn(LocalDate day) {
+            if (generatedOn(day)) {
+                return null;
+            }
+            for (Holder h : holders) {
+                if ((h.from() == null || !day.isBefore(h.from())) && (h.until() == null || day.isBefore(h.until()))) {
+                    return h;
+                }
+            }
+            return null;
+        }
+
+        /** ASM-02: the term row in force on a day (null = none dated). */
+        public Term termOn(LocalDate day) {
+            for (Term t : terms) {
+                if ((t.from() == null || !day.isBefore(t.from())) && (t.until() == null || day.isBefore(t.until()))) {
+                    return t;
+                }
+            }
+            return null;
+        }
+
+        /** ASM-01: the electorate row in force on a day (null = none dated), no behaviour yet. */
+        public Electorate electorateOn(LocalDate day) {
+            for (Electorate e : electorate) {
+                if ((e.from() == null || !day.isBefore(e.from())) && (e.until() == null || day.isBefore(e.until()))) {
+                    return e;
+                }
+            }
+            return null;
+        }
+
+        /** ASM-01: from this date holders are generated, never named (D89 Q5); null = no date given. */
+        public boolean generatedOn(LocalDate day) {
+            return generatedHolderFrom != null && !day.isBefore(generatedHolderFrom);
+        }
+    }
+
+    /** ASM-01: one voter group of an electorate ({@code kind} club/league/region/union/delegate/council, {@code of} a ref or null). */
+    public record Voter(String kind, String of, double weight) {
+    }
+
+    /** ASM-01: who votes for an office between two dates (D89, AUTHORITY_POLITICS 3); majority and quorum 0 = the body's. */
+    public record Electorate(LocalDate from, LocalDate until, List<Voter> voters, double majority, double quorum) {
+    }
+
+    /** ASM-02: a sourced office-holder (a historical figure, older eras only) between two dates; never tied to corruption. */
+    public record Holder(String name, LocalDate from, LocalDate until, String person) {
+    }
+
+    /** ASM-01: a term length in years between two dates (null until = still). */
+    public record Term(LocalDate from, LocalDate until, int years) {
     }
 
     /** GBH-02: how the body came about (read only in Living History); {@code pressure} null = none. */
@@ -323,6 +387,42 @@ public final class LivingHistoryData {
         return s == null || s.isBlank() ? null : LocalDate.parse(s);
     }
 
+    /** ASM-01: an office row with its optional electorate, terms, mayHoldWith and generatedHolderFrom. */
+    private static Office office(JsonValue o) {
+        List<Electorate> electorate = new ArrayList<>();
+        if (o.has("electorate")) {
+            for (JsonValue e = o.get("electorate").child; e != null; e = e.next) {
+                List<Voter> voters = new ArrayList<>();
+                for (JsonValue v = e.get("voters").child; v != null; v = v.next) {
+                    voters.add(new Voter(v.getString("kind"), v.getString("of", null), v.getDouble("weight", 1)));
+                }
+                electorate.add(new Electorate(date(e, "from"), date(e, "until"), voters, e.getDouble("majority", 0),
+                        e.getDouble("quorum", 0)));
+            }
+        }
+        List<Term> terms = new ArrayList<>();
+        if (o.has("terms")) {
+            for (JsonValue t = o.get("terms").child; t != null; t = t.next) {
+                terms.add(new Term(date(t, "from"), date(t, "until"), t.getInt("years")));
+            }
+        }
+        List<String> with = new ArrayList<>();
+        if (o.has("mayHoldWith")) {
+            for (JsonValue w = o.get("mayHoldWith").child; w != null; w = w.next) {
+                with.add(w.asString());
+            }
+        }
+        List<Holder> holders = new ArrayList<>();
+        if (o.has("holders")) {
+            for (JsonValue h = o.get("holders").child; h != null; h = h.next) {
+                holders.add(new Holder(h.getString("name"), date(h, "from"), date(h, "until"),
+                        h.getString("person", null)));
+            }
+        }
+        return new Office(o.getString("id"), o.getInt("seats", 0), electorate, terms, with,
+                date(o, "generatedHolderFrom"), holders);
+    }
+
     private static Body body(JsonValue b) {
         String meets = b.getString("meets", null);
         List<Member> members = new ArrayList<>();
@@ -347,7 +447,7 @@ public final class LivingHistoryData {
         List<Office> offices = new ArrayList<>();
         if (b.has("offices")) {
             for (JsonValue o = b.get("offices").child; o != null; o = o.next) {
-                offices.add(new Office(o.getString("id"), o.getInt("seats", 0)));
+                offices.add(office(o));
             }
         }
         Founding founding = null;

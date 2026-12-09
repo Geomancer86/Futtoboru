@@ -322,6 +322,17 @@ public class Player implements Serializable {
     /** CALL-UP: true on the match day itself (he is away with his country and cannot play). Optional in saves. */
     private Boolean callUpActive;
 
+    /** NAT-22 (D88): the club's ask to spare him for the call-up: asked, granted or refused; null = none. Optional in saves. */
+    private String spareAsk;
+
+    public String getSpareAsk() {
+        return spareAsk;
+    }
+
+    public void setSpareAsk(String spareAsk) {
+        this.spareAsk = spareAsk;
+    }
+
     /** NAT-09 (D88): caps and international goals, one record per country. Optional in saves (null reads as none). */
     private java.util.List<CapRecord> capRecords;
 
@@ -344,6 +355,7 @@ public class Player implements Serializable {
     public void setCallUp(java.time.LocalDateTime date, String match) {
         this.callUpDate = date;
         this.callUpMatch = match;
+        this.spareAsk = null; // NAT-22: every call-up starts with no ask (a granted man keeps his answer, see ClubLevers)
         if (date == null) {
             this.callUpActive = null;
             this.callUpFrom = null;

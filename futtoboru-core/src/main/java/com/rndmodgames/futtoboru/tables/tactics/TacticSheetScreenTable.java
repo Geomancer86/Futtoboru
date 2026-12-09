@@ -212,12 +212,15 @@ public class TacticSheetScreenTable extends VisTable {
     private TacticBoardEdit boardEdit() {
         if (boardEdit == null || !boardEdit.isFor(club, save)) {
             boardEdit = new TacticBoardEdit(club, this::sheet, this::editing, save,
-                    TeamSheets.isManaged(club, save));
+                    TeamSheets.isManaged(club, save)).withRandom(game == null ? null : game.random());
         }
         return boardEdit;
     }
 
     private void rebuild() {
+        // TB-10 (D31): read before clearChildren takes the board off the stage (after it, focus was always lost)
+        boolean boardHadFocus = boardPanel != null && getStage() != null
+                && getStage().getKeyboardFocus() == boardPanel;
         clearChildren();
         top().left();
         if (club == null) {
@@ -236,8 +239,11 @@ public class TacticSheetScreenTable extends VisTable {
                 .padBottom(UiTheme.space("xxs")).row();
         // TB-02: the board is editable: drag or keyboard moves write the standing team sheet
         com.rndmodgames.futtoboru.ui.TacticBoardPanel old = boardPanel;
-        boolean hadFocus = old != null && old.getStage() != null && old.getStage().getKeyboardFocus() == old;
+        boolean hadFocus = boardHadFocus;
         boardPanel = new com.rndmodgames.futtoboru.ui.TacticBoardPanel(boardEdit(), this::rebuild);
+        // TB-06: the instructions strip under the pitch, through the same choose path as the settings column
+        boardPanel.setStrip(new TacticInstructionsStrip(catalogue, t, save, season(), country(), modern(),
+                UiTheme.size("tactics.board.w"), this::choose));
         if (old != null) {
             boardPanel.adopt(old);
         }
@@ -245,6 +251,11 @@ public class TacticSheetScreenTable extends VisTable {
         if (hadFocus && getStage() != null) {
             getStage().setKeyboardFocus(boardPanel);
         }
+        // TB-12: how the shape in force and the passing game have gone this season, under the board
+        VisTable results = new TacticResultsPanel(save, club, sheet(), t, season());
+        results.setBackground(CompetitionUi.card());
+        results.pad(UiTheme.space("xs"));
+        add(results).left().colspan(2).growX().padBottom(UiTheme.space("xs")).row();
         // FIX-SPILL: the side column goes under the settings when the panel is too narrow for both (960x540)
         add(new SideBySide(settings(t), side(t), UiTheme.space("sm"), 0f, false)).top().left().colspan(2);
         row();
