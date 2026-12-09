@@ -18,7 +18,7 @@ import com.rndmodgames.futtoboru.engine.simulation.MatchWeather;
 import com.rndmodgames.futtoboru.engine.team.TeamRatings;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception;
-import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
 /**
@@ -134,6 +134,24 @@ public final class MatchPreviewData {
             return Favourite.EVEN;
         }
         return h > a ? Favourite.HOME : Favourite.AWAY;
+    }
+
+    /**
+     * REV65-15 (D46): how sure the committee is of its forecast, 1 to 5 (0: it has seen too little of a side to say):
+     * the wider of the two views' ranges against the whole scale, so a side seen by few eyes makes a rough guess.
+     */
+    public static int forecastSure(Perception.Range home, Perception.Range away) {
+        if (home == null || away == null || !home.seen() || !away.seen()) {
+            return 0;
+        }
+        double wide = Math.max(home.hi() - home.lo(), away.hi() - away.lo());
+        double share = Math.min(1.0, Math.max(0.0, wide / (Perception.MAX - Perception.MIN)));
+        return Math.max(1, Math.min(5, 5 - (int) Math.floor(share * 5)));
+    }
+
+    /** REV65-15: the bundle key of the words of a forecast's sureness (1 to 5) */
+    public static String forecastSureKey(int sure) {
+        return "preview_forecast_sure_" + Math.max(1, Math.min(5, sure));
     }
 
     /** Bundle keys of the kick-off forecast: sky ("Heavy rain") and ground ("ground soft"). */

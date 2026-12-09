@@ -18,6 +18,7 @@
       "keeperSteps": 2,
       "officials": "UMPIRES_AND_REFEREE",
       "officialsAppointment": "CLUB",
+      "fixtureList": "ARRANGED",
       "refereeActsWithoutAppeal": false,
       "refereeFreeKickWithoutAppeal": false,
       "refereeDecisionFinal": false,
