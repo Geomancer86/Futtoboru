@@ -217668,5 +217668,38 @@
     ],
     "notes": "R-861: birth year now printed by the man's own article",
     "applied": true
+  },
+  {
+    "kind": "event",
+    "id": "afa-1968-field-player-substitute",
+    "field": "sources",
+    "old": [
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "new": [
+      "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf p.105",
+      "https://www.infocielo.com/deportes/la-historia-las-sustiticiones-como-evolucionaron-los-cambios-el-futbol-n293793",
+      "https://laferropedia.com/cambios-ferro-covid-suplentes/",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+    ],
+    "sources": [
+      "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf"
+    ],
+    "notes": "Verbatim, PDF p.105 (Promocional 1968, 1st date, Chacarita Juniors v Central Cordoba): \"N.D.R.: Hasta entonces solamente se autorizaba el reemplazo de un jugador de campo durante el primer tiempo. Días después la AFA emitió una aclaratoria, indicando que estaba permitido realizar modificaciones en el entretiempo.\" AFA Crónicas y Estadísticas 1968, p.105; first-half window for a WS rule parameter. Two text-layer extractions (PyMuPDF text and words) agree.",
+    "applied": false
+  },
+  {
+    "kind": "event",
+    "id": "afa-1968-field-player-substitute",
+    "field": "confidence",
+    "old": "unverified",
+    "new": "high",
+    "sources": [
+      "https://historical-lineups.com/wp-content/uploads/2019/11/1968.pdf"
+    ],
+    "notes": "Verbatim, PDF p.105 (Promocional 1968, 1st date, Chacarita Juniors v Central Cordoba): \"N.D.R.: Hasta entonces solamente se autorizaba el reemplazo de un jugador de campo durante el primer tiempo. Días después la AFA emitió una aclaratoria, indicando que estaba permitido realizar modificaciones en el entretiempo.\" AFA Crónicas y Estadísticas 1968, p.105; first-half window for a WS rule parameter. Two text-layer extractions (PyMuPDF text and words) agree.",
+    "applied": false
   }
 ]
