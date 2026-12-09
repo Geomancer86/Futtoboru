@@ -67,6 +67,21 @@ public final class TrainerHiring {
     public static final int NOTICE_DAYS = 7;
     /** The advert's cost: 3s (placeholder, D30). */
     public static final int ADVERT_PENCE = 36;
+    /**
+     * FIX-ARGREV-20: the advert's cost in engine pence on {@code day}: {@link #ADVERT_PENCE} (1888 pounds) carried to the
+     * game's price level by the money-and-inflation index, so it is no longer a rounding error beside a later wage.
+     */
+    public static int advertPence(SaveGame game, java.time.LocalDate day) {
+        java.math.BigDecimal level = com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game, day);
+        return Math.max(ADVERT_PENCE, level.multiply(java.math.BigDecimal.valueOf(ADVERT_PENCE))
+                .setScale(0, java.math.RoundingMode.HALF_UP).intValue());
+    }
+
+    /** {@link #advertPence(SaveGame, java.time.LocalDate)} on the game's date. */
+    public static int advertPence(SaveGame game) {
+        return advertPence(game, game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null);
+    }
+
     /** Days from the advert to the applicants' letters (placeholder). */
     static final int APPLICANTS_AFTER_DAYS = 3;
     /** Days from the advert, or from the notice, to the committee giving up (placeholder). */
@@ -208,14 +223,14 @@ public final class TrainerHiring {
     /** @return true when the post can be advertised now: a search without an advert, the club can pay for it */
     public static boolean canAdvertise(SaveGame game, Club club) {
         TrainerSearch s = searchOf(game, club);
-        return s != null && s.getAdvertised() == null && CandidateSources.canAfford(club, ADVERT_PENCE);
+        return s != null && s.getAdvertised() == null && CandidateSources.canAfford(club, advertPence(game));
     }
 
     /** MGR-09: true when the post may be advertised now: a search without an advert, or an empty post, and the means */
     public static boolean canAdvertise(SaveGame game, Club club, String post) {
         TrainerSearch s = searchOf(game, club, post);
         boolean open = s != null ? s.getAdvertised() == null : holderOf(game, club, post) == null;
-        return game != null && club != null && open && CandidateSources.canAfford(club, ADVERT_PENCE);
+        return game != null && club != null && open && CandidateSources.canAfford(club, advertPence(game));
     }
 
     /**
@@ -239,10 +254,10 @@ public final class TrainerHiring {
             s.setPost(post);
             game.getTrainerSearches().add(s);
         }
-        if (s == null || s.getAdvertised() != null || !CandidateSources.canAfford(club, ADVERT_PENCE)) {
+        if (s == null || s.getAdvertised() != null || !CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
             return false;
         }
-        Shortlists.book(club, ADVERT_PENCE, today);
+        Shortlists.book(club, advertPence(game, today.toLocalDate()), today);
         s.setAdvertised(today);
         s.setApplicantsDue(today.plusDays(APPLICANTS_AFTER_DAYS));
         LocalDateTime closes = today.plusDays(SEARCH_DAYS);
@@ -356,7 +371,7 @@ public final class TrainerHiring {
             if (s != null) {
                 step(game, club, s, today, root);
             } else if (club != mine && SeasonWindow.isTurnDay(today.toLocalDate())
-                    && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, ADVERT_PENCE)) {
+                    && StaffRoles.trainerOf(game, club) != null && CandidateSources.canAfford(club, advertPence(game, today.toLocalDate()))) {
                 String reason = review(game, club, today, root);
                 if (reason != null) {
                     dismiss(game, club, today, reason);
@@ -831,6 +846,7 @@ public final class TrainerHiring {
         m.setPlainTextMessage(LanguageModLoader.format(key, args));
         m.setActionScreen(GameScreenId.TRAINING);
         game.getAllMessages().add(m);
+        com.rndmodgames.futtoboru.engine.messages.InboxBudget.digestOnly(game, m, now.toLocalDate()); // FIX-ARGREV-10
     }
 
     private static Message message(SaveGame game, String type, MessagePriority priority, LocalDateTime now) {

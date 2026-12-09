@@ -246,7 +246,7 @@ public final class StaffPosts {
         if (game == null || club == null || today == null || !offered(club, post, today.toLocalDate())
                 || TrainerHiring.postOf(post) == null || holderOf(game, club, post) != null
                 || TrainerHiring.searchOf(game, club, post) != null
-                || !CandidateSources.canAfford(club, TrainerHiring.ADVERT_PENCE)) {
+                || !CandidateSources.canAfford(club, TrainerHiring.advertPence(game, today.toLocalDate()))) {
             return false;
         }
         return TrainerHiring.advertise(game, club, post, today);

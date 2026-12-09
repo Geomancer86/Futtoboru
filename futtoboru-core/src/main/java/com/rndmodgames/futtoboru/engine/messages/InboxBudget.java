@@ -159,6 +159,19 @@ public final class InboxBudget {
         return folded;
     }
 
+    /**
+     * FIX-ARGREV-10: a letter that is news only (a rival's trainer change) goes straight to the week's digest: filed,
+     * read and named there, never a letter of its own in the tray.
+     */
+    public static void digestOnly(SaveGame game, Message m, LocalDate today) {
+        Message digest = digestOf(game, weekStart(today), today);
+        m.setFoldedInto(digest.getId());
+        m.setIsFiled(true);
+        m.setIsRead(true);
+        digest.setPlainTextMessage(digestBody(game, digest));
+        digest.setIsRead(false);
+    }
+
     /** The digest of the week starting {@code from}, made the first time a letter folds into it. */
     static Message digestOf(SaveGame game, LocalDate from, LocalDate today) {
         for (Message m : game.getAllMessages()) {
