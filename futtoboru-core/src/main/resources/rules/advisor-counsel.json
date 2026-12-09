@@ -1,0 +1,17 @@
+{
+  "_comment": "ASM-16 (D89, D30): what a president's advisors say before a decision (docs/design/AUTHORITY_POLITICS.md 7). portfolios: the advisor who owns each question (an outsider's skill is lowered by outsider). ethic: the weight a man of that ethic gives each vision axis when he weighs an answer's tags (rules/mandate.json); lawfulVision: the extra weight a man of that law gives the axes his president stated; tie: the answer a man of that law gives when his weights cancel. wrongAtLo/Hi: the chance a man of lowest / highest skill advises the other answer. followAtLo/Hi: the chance an AI president takes the advice of the man of lowest / highest skill. Every number is a placeholder for review. Words: asm16_*.",
+  "confidence": "placeholder",
+  "outsider": 4,
+  "wrongAtLo": 0.35,
+  "wrongAtHi": 0.02,
+  "followAtLo": 0.3,
+  "followAtHi": 0.9,
+  "portfolios": { "fixtures": "competitions", "tv": "treasurer", "referees": "referees", "nationalside": "international" },
+  "ethic": {
+    "good":    { "fair": 2, "lower": 2, "fans": 1, "competitive": 0, "earning": 0 },
+    "neutral": { "fair": 1, "lower": 1, "fans": 1, "competitive": 1, "earning": 1 },
+    "selfish": { "fair": 0, "lower": 0, "fans": 0, "competitive": 1, "earning": 3 }
+  },
+  "lawfulVision": { "lawful": 3, "neutral": 1, "chaotic": 0 },
+  "tie": { "lawful": "no", "neutral": "no", "chaotic": "yes" }
+}
