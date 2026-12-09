@@ -305,16 +305,18 @@
     "id": "selection-wales-1888",
     "country": "wales",
     "from": "1888-09-01",
+    "until": "1954-05-01",
     "mode": "committee",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
-    "confidence": "placeholder",
+    "confidence": "medium",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team",
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). FAW selectors; Dave Bowen part-time in the 1960s (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-D-WALIRL (D88): FAW panel of selectors ran selection until 1954 (list); Barnes's first game 9 May 1954. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
     "perClub": 3,
     "squads": [
       {
@@ -324,9 +326,177 @@
     ]
   },
   {
+    "id": "selection-wales-1954-barnes",
+    "country": "wales",
+    "from": "1954-05-01",
+    "until": "1956-10-20",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Walley_Barnes",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Walley Barnes, the first manager appointed by the FAW, May 1954 to Oct 1956 (list and his article agree: verified). The committee's role alongside managers after 1954: not found, so committee-manager. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Walley Barnes"
+  },
+  {
+    "id": "selection-wales-1956-murphy",
+    "country": "wales",
+    "from": "1956-10-20",
+    "until": "1964-04-15",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Jimmy Murphy, first game 20 Oct 1956; the list shows 1956-64 (last game 20 Nov 1963); the row runs to Morris's game so no gap. One read (tool table), his own article not found. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jimmy Murphy"
+  },
+  {
+    "id": "selection-wales-1964-morris",
+    "country": "wales",
+    "from": "1964-04-15",
+    "until": "1964-10-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Trevor Morris, caretaker, one game on 15 Apr 1964 (one read); the row runs to Bowen's start. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Trevor Morris"
+  },
+  {
+    "id": "selection-wales-1964-bowen",
+    "country": "wales",
+    "from": "1964-10-01",
+    "until": "1974-05-31",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "https://en.wikipedia.org/wiki/Dave_Bowen",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Dave Bowen, manager 1964-74 (list and his article agree on the years: verified). Two date versions: the list says 3 Oct 1964 to 18 May 1974, his article 1 Oct 1964 to 31 May 1974; the article's dates are used. He also managed Northampton Town 1969-72, so the post was not exclusive; part/full-time is not printed. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Dave Bowen"
+  },
+  {
+    "id": "selection-wales-1974-gap",
+    "country": "wales",
+    "from": "1974-05-31",
+    "until": "1974-09-04",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Between Bowen and Smith: no manager (placeholder boundary). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-wales-1974-smith",
+    "country": "wales",
+    "from": "1974-09-04",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Mike Smith, manager from 4 Sep 1974 (the list reads 1974-79; one read, his own article not found); open end, later years not researched. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mike Smith"
+  },
+  {
     "id": "selection-ireland-1888",
     "country": "ireland",
     "from": "1888-09-01",
+    "until": "1951-05-12",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Irish FA Selection Committee, listed as the team's manager until 12 May 1951. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-ireland-1951-gap",
+    "country": "ireland",
+    "from": "1951-05-12",
+    "until": "1951-10-06",
     "mode": "committee",
     "clubMustRelease": false,
     "leagueStops": false,
@@ -334,9 +504,200 @@
     "confidence": "placeholder",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
-      "docs/design/NATIONAL_SIDES.md"
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). IFA selectors; Bertie Peacock part-time in the 1960s (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-D-WALIRL (D88): Between the committee's last game and Doherty's first (placeholder boundary). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-ireland-1951-doherty",
+    "country": "ireland",
+    "from": "1951-10-06",
+    "until": "1962-05-09",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Peter_Doherty_(footballer)",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Peter Doherty, Northern Ireland's first national team manager, Oct 1951 to May 1962 (two articles: verified). Powers against the IFA committee: not found. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Peter Doherty"
+  },
+  {
+    "id": "selection-ireland-1962-gap",
+    "country": "ireland",
+    "from": "1962-05-09",
+    "until": "1962-10-10",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Between Doherty and Peacock (placeholder boundary). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-ireland-1962-peacock",
+    "country": "ireland",
+    "from": "1962-10-10",
+    "until": "1967-04-12",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bertie_Peacock",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Bertie Peacock, manager from 1962, a year after retiring as a player (two articles: verified); first game 10 Oct 1962, last 12 Apr 1967 per the team table. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Bertie Peacock"
+  },
+  {
+    "id": "selection-ireland-1967-gap",
+    "country": "ireland",
+    "from": "1967-04-12",
+    "until": "1967-10-21",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Between Peacock and Bingham (placeholder boundary). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-ireland-1967-bingham",
+    "country": "ireland",
+    "from": "1967-10-21",
+    "until": "1971-05-22",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Billy_Bingham",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Billy Bingham. Three date versions kept: text Oct 1967 to May 1971; his table 1 Feb 1967 to 4 Aug 1971; team table 21 Oct 1967 to 22 May 1971 (used). Managed Plymouth Argyle (Feb 1968) and Linfield (Aug 1970) while NI boss, 'not a taxing' post; part-time not printed. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Billy Bingham"
+  },
+  {
+    "id": "selection-ireland-1971-gap",
+    "country": "ireland",
+    "from": "1971-05-22",
+    "until": "1971-09-22",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Between Bingham and Neill (placeholder boundary). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-ireland-1971-neill",
+    "country": "ireland",
+    "from": "1971-09-22",
+    "until": "1974-10-30",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Terry_Neill",
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): Terry Neill, player-manager of Hull City from July 1970 and of his country as well. Date versions: infobox 1971-74, list 1971-75; team table 22 Sep 1971 to 30 Oct 1974 (used). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Terry Neill"
+  },
+  {
+    "id": "selection-ireland-1974-after",
+    "country": "ireland",
+    "from": "1974-10-30",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
+      "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
+    ],
+    "notes": "NAT-D-WALIRL (D88): After Neill: not researched, placeholder open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
     "perClub": 3,
     "squads": [
       {
