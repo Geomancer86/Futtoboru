@@ -116,10 +116,11 @@ public final class NationalMatchDay {
         NationalData nat = CallUps.national();
         NationalManagers.Post hm = NationalManagers.ensure(game, nat, f.home(), f.date());
         NationalManagers.Post am = NationalManagers.ensure(game, nat, f.away(), f.date());
-        NationalSelection.Squad home = NationalPool.order(game, f.home(),
-                InternationalPlay.squad(clubs, f, f.home(), NationalManagers.nudge(hm, f.home())));
-        NationalSelection.Squad away = NationalPool.order(game, f.away(),
-                InternationalPlay.squad(clubs, f, f.away(), NationalManagers.nudge(am, f.away())));
+        // NAT-21 (Q-NAT-4 A): a side short of men is made up with generated men, so the player's match is always played
+        NationalSelection.Squad home = NationalPool.order(game, f.home(), NationalGenerated.topUp(game, f.home(), f.date(),
+                InternationalPlay.squad(clubs, f, f.home(), NationalManagers.nudge(hm, f.home()))));
+        NationalSelection.Squad away = NationalPool.order(game, f.away(), NationalGenerated.topUp(game, f.away(), f.date(),
+                InternationalPlay.squad(clubs, f, f.away(), NationalManagers.nudge(am, f.away()))));
         if (home.men().size() < CallUps.SIDE || away.men().size() < CallUps.SIDE) {
             return null;
         }
@@ -129,7 +130,7 @@ public final class NationalMatchDay {
     /**
      * NAT-21: the two squads of a tournament match: the men called up for the finals (the player's in the order he
      * named his XI, NAT-15); a qualifier, or a side of the player with too few men called, takes his eligible men.
-     * Null when a side cannot field a team (the match is then played by strength in the background).
+     * A side short of men is made up with generated men (Q-NAT-4 A), so this is null only without data.
      */
     static Sides tournamentSides(SaveGame game, CallUps.Fixture f) {
         List<Club> clubs = ContractManager.uniqueClubs(game);
@@ -148,7 +149,7 @@ public final class NationalMatchDay {
         if (squad.men().size() < CallUps.SIDE && country.equals(NationalJob.country(game))) {
             squad = new NationalSelection.Squad(NationalPool.eligible(game, country, day));
         }
-        return NationalPool.order(game, country, squad);
+        return NationalPool.order(game, country, NationalGenerated.topUp(game, country, day, squad));
     }
 
     /** The player's own tactic for his side (NAT-19), else the manager's style, else null (the era's pick). */
