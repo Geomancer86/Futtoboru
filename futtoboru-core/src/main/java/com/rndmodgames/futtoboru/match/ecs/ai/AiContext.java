@@ -231,6 +231,29 @@ final class AiContext {
         return teamChasers[side[i]][phaseOf(i)];
     }
 
+    /**
+     * TAC66-06: the press zone's change to player i's chasers (0 for a side without a zone, so every other tactic
+     * plays as before): with the ball (as he reads it) in the zone, {@link TacticKnobs#PRESS_ZONE_CHASERS} more;
+     * short of it the tactic's own extra chasers of his phase hold back (the side waits until the ball comes up).
+     */
+    int pressZoneOf(int i) {
+        TacticKnobs tk = tactics[side[i]].knobs();
+        if (tk.pressFromM() <= 0) {
+            return 0;
+        }
+        if (inPressZone(i)) {
+            return TacticKnobs.PRESS_ZONE_CHASERS;
+        }
+        int ph = phaseOf(i);
+        return extraChasers[ph] - teamChasers[side[i]][ph];
+    }
+
+    /** TAC66-06: the ball, as player i reads it, is in his side's press zone (false without a zone). */
+    boolean inPressZone(int i) {
+        TeamTacticsComponent tc = tactics[side[i]];
+        return tc.knobs().inPressZone(tc.attackSign * perception[i].ballX, hl);
+    }
+
     /** TAC-03: side {@code team}'s tactic in force (its orders' step included). */
     TacticKnobs tacticOf(int team) {
         return tactics[team].knobs();

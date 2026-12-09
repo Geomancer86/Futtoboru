@@ -270,6 +270,30 @@ public final class TacticKnobs {
         return extraChasers;
     }
 
+    /**
+     * placeholder (D30), TAC66-06: the further chasers a side with a press zone sends while the ball is in the zone,
+     * on top of its phase's chasers.
+     */
+    public static final int PRESS_ZONE_CHASERS = 1;
+
+    /**
+     * TAC66-06: the press zone's depth, metres out from the goal the side attacks: closing down starts once the ball
+     * is this near their goal line ({@code attackSign * ballX >= halfLength - pressFromM}). 0 (every tactic without a
+     * press step): no zone, the chasers close down anywhere, as before.
+     */
+    public double pressFromM() {
+        return neutral ? 0 : Math.max(0, team[Knob.PRESS_FROM_M.ordinal()]);
+    }
+
+    /**
+     * TAC66-06: whether the ball at {@code fwd} metres toward the goal attacked (from halfway) is in the press zone of
+     * a pitch {@code halfLength} long each way. False without a zone.
+     */
+    public boolean inPressZone(double fwd, double halfLength) {
+        double from = pressFromM();
+        return from > 0 && fwd >= halfLength - from;
+    }
+
     /** Mixes every value that can change play (call only for a tactic that is not {@link #neutral()}). */
     public void hashInto(StateHash h) {
         for (int k = 0; k < KNOBS; k++) {

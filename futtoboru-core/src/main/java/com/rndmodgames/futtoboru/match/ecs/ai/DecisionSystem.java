@@ -433,7 +433,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         AiParams p = c.p;
         int chasers = (tc.style == TeamStyle.DRIBBLING ? p.chasersDribbling : p.chasersCombination)
                 + tc.instruction.extraChasers() + tc.talkEffect.extraChasers()
-                + c.chasersOf(i); // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
+                + c.chasersOf(i) // S1-03: the phase's chasers; B-19 V8: as the relay told him; TAC-03 the tactic's
+                + c.pressZoneOf(i); // TAC66-06: the press zone (0 without one)
         if (!ourBall && c.rank < chasers && !passenger) {
             return Role.COVER.ordinal();
         }
