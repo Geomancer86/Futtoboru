@@ -14,7 +14,9 @@ import com.rndmodgames.components.FlowGrid;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.career.CareerLanguages;
+import com.rndmodgames.futtoboru.engine.career.CareerLevels;
 import com.rndmodgames.futtoboru.engine.career.CraftLearning;
+import com.rndmodgames.futtoboru.ui.XpBar;
 import com.rndmodgames.futtoboru.engine.committee.Committee;
 import com.rndmodgames.futtoboru.engine.inbox.WhyLine;
 import com.rndmodgames.futtoboru.engine.finances.Money;
@@ -392,6 +394,9 @@ public class PersonDetailsScreenTable extends VisTable {
                     PerceptionStars.around(level, CRAFT_CUTS, ManagerDetailsData.SELF_SPREAD),
                     GameFormat.integer(level), false));
         }
+        if (owner != null && p == owner) { // SUCC-18 (D83 Q-11): his own XP and levels; other men keep words + stars
+            xpBlock(card, p);
+        }
         java.util.List<String> why = CraftLearning.whyLines(p, CRAFT_LINES);
         if (why.isEmpty()) {
             Cards.paragraph(card, LanguageModLoader.getValue("craft_why_none"), paragraph()).colspan(2);
@@ -402,6 +407,44 @@ public class PersonDetailsScreenTable extends VisTable {
             card.row();
         }
         return card;
+    }
+
+    /** SUCC-18: the manager XP bar and a level with a small bar per skill, for the player's own man only. */
+    private void xpBlock(VisTable card, Person p) {
+        java.util.Map<String, CareerLevels.SkillLevel> levels = CareerLevels.levels(p);
+        if (levels.isEmpty()) {
+            return;
+        }
+        card.add(Cards.titleLabel(LanguageModLoader.getValue("xp_title"))).left().colspan(2).padTop(UiTheme.space("sm"));
+        card.row();
+        int total = 0;
+        int cap = 0;
+        int nearest = Integer.MAX_VALUE;
+        for (CareerLevels.SkillLevel s : levels.values()) {
+            total += s.xp();
+            cap += CareerLevels.xpOf(com.rndmodgames.futtoboru.data.StaffJudgement.MAX, 0);
+            if (!s.top()) {
+                nearest = Math.min(nearest, s.toNext());
+            }
+        }
+        VisTable manager = new VisTable(true);
+        manager.add(new XpBar(cap <= 0 ? 0 : total / (double) cap)).left().growX();
+        manager.row();
+        manager.add(Cards.dim(nearest == Integer.MAX_VALUE ? LanguageModLoader.getValue("xp_manager_top")
+                : LanguageModLoader.format("xp_manager_text", GameFormat.integer(total), GameFormat.integer(nearest))))
+                .left().growX();
+        Cards.pair(card, LanguageModLoader.getValue("xp_manager"), manager);
+        for (CareerLevels.SkillLevel s : levels.values()) {
+            VisTable row = new VisTable(true);
+            row.add(Cards.dim(LanguageModLoader.format("xp_level", "" + s.level()))).left().growX();
+            row.row();
+            row.add(new XpBar(s.fraction())).left().growX();
+            row.row();
+            row.add(Cards.dim(s.top() ? LanguageModLoader.getValue("xp_progress_top")
+                    : LanguageModLoader.format("xp_progress", GameFormat.integer(s.into()),
+                            GameFormat.integer(s.nextXp() - s.levelXp()), "" + (s.level() + 1)))).left().growX();
+            Cards.pair(card, LanguageModLoader.getValue(CraftLearning.skillKey(s.skill())), row);
+        }
     }
 
     /** CAREER-11: his languages (words and stars, D46) and the evening classes lever (a weekly fee, off by default) */
