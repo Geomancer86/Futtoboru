@@ -47,6 +47,8 @@ public final class FamilyLife {
 
     public static final String MSG_MARRIAGE = "FAMILY_MARRIAGE";
     public static final String MSG_BIRTH = "FAMILY_BIRTH";
+    /** SUCC-06: the schooling letter of a child at the leaving age (ground staff / grammar / a trade) */
+    public static final String MSG_SCHOOLING = "FAMILY_SCHOOLING";
 
     public static final String PENDING = "pending";
     public static final String NOT_YET = "not-yet";
@@ -130,7 +132,132 @@ public final class FamilyLife {
             deliver(game, birth(owner, country, today, root(game)), messages);
             written++;
         }
+        written += schoolingDaily(game, owner, country, now, messages);
         return written;
+    }
+
+    // -------------------------------------------------------------------------------------------- schooling (SUCC-06)
+
+    /**
+     * SUCC-06 (3.1): a child who reaches the country's school leaving age gets one letter offering the paths of
+     * {@link Heirs#PATHS}; an unanswered letter lapses to the club's ground staff at its reply-by day.
+     *
+     * @return the letters written today
+     */
+    static int schoolingDaily(SaveGame game, Person man, String country, LocalDateTime now, MessageManager messages) {
+        Family f = man.getFamily();
+        if (f == null || f.getChildren().isEmpty()) {
+            return 0;
+        }
+        LocalDate today = now.toLocalDate();
+        int written = 0;
+        for (Kin child : f.getChildren()) {
+            if (!child.isAlive() || child.getBirthDate() == null || child.getSchooling() != null) {
+                continue;
+            }
+            if (child.getSchoolingLetterId() != null) {
+                if (child.getSchoolingReplyBy() != null && today.isAfter(child.getSchoolingReplyBy())) {
+                    child.setSchooling(Heirs.GROUND_STAFF); // the default: the boy goes to the club's ground staff
+                }
+                continue;
+            }
+            if (child.ageOn(today) >= FamilyRules.leaveSchoolAge(country, today.getYear())) {
+                deliver(game, writeSchooling(game, man, child, country, now), messages);
+                written++;
+            }
+        }
+        return written;
+    }
+
+    /** Writes the schooling letter of a child (why line and what each path seeds) and marks him asked. */
+    static Message writeSchooling(SaveGame game, Person man, Kin child, String country, LocalDateTime now) {
+        LocalDate today = now.toLocalDate();
+        int year = today.getYear();
+        LocalDate replyBy = today.plusDays(Math.max(1, FamilyRules.marriageReplyDays(country, year)));
+        String word = LanguageModLoader.getValue(child.getSex() == NameSex.FEMALE ? "family_daughter" : "family_son");
+        StringBuilder paths = new StringBuilder();
+        for (String path : Heirs.PATHS) {
+            paths.append("\n").append(LanguageModLoader.getValue(schoolingButtonKey(path))).append(": ")
+                    .append(seedLine(path, country, year));
+        }
+        Message m = new Message();
+        m.setId(game.nextLetterId());
+        m.setCategory(MessageCategory.SYSTEM);
+        m.setMessageType(MSG_SCHOOLING);
+        m.setPriority(MessagePriority.NORMAL);
+        m.setMessageTime(now);
+        m.setActionData(man.getId());
+        m.setTitle(LanguageModLoader.format("family_schooling_title", child.fullName()));
+        m.setPlainTextMessage(LanguageModLoader.format("family_schooling_body", child.fullName(), word,
+                child.ageOn(today), GameFormat.mediumDate(replyBy), paths.toString())
+                + "\n\n" + LanguageModLoader.format("family_schooling_why", countryName(country, today),
+                        FamilyRules.leaveSchoolAge(country, year)));
+        m.setIsRead(false);
+        m.setIsDeleted(false);
+        ReplyMarks.mark(m, replyBy);
+        child.setSchoolingLetterId(m.getId());
+        child.setSchoolingReplyBy(replyBy);
+        Log.info(Log.ENGINE_JOBS, "FamilyLife", "schooling letter: " + child.fullName());
+        return m;
+    }
+
+    /** @return what a path seeds, in words (from the data), for the letter and the family screen */
+    public static String seedLine(String path, String country, int year) {
+        String key = switch (path) {
+        case Heirs.GRAMMAR -> "family_schooling_seed_grammar";
+        case Heirs.TRADE -> "family_schooling_seed_trade";
+        default -> "family_schooling_seed_ground_staff";
+        };
+        return LanguageModLoader.format(key,
+                FamilyRules.schoolingSeed(path, "judging", country, year),
+                FamilyRules.schoolingSeed(path, "dressing-room", country, year),
+                FamilyRules.schoolingSeed(path, "committee", country, year),
+                FamilyRules.schoolingSeed(path, "fan-tiers", country, year),
+                FamilyRules.schoolingSeed(path, "press", country, year),
+                FamilyRules.schoolingSeed(path, "administration", country, year),
+                FamilyRules.schoolingSeed(path, "negotiating", country, year));
+    }
+
+    /** @return the bundle key of a schooling path's button */
+    public static String schoolingButtonKey(String path) {
+        return "family_schooling_" + path.replace('-', '_');
+    }
+
+    /** @return the child a schooling letter asks about, or null */
+    public static Kin schoolingChild(SaveGame game, Message letter) {
+        Person owner = game != null ? game.getOwner() : null;
+        if (owner == null || owner.getFamily() == null || letter == null || letter.getId() == null
+                || !MSG_SCHOOLING.equals(letter.getMessageType())) {
+            return null;
+        }
+        for (Kin k : owner.getFamily().getChildren()) {
+            if (letter.getId().equals(k.getSchoolingLetterId())) {
+                return k;
+            }
+        }
+        return null;
+    }
+
+    /** @return true once the child's path is chosen (or the letter lapsed), or the child is not on the list */
+    public static boolean schoolingAnswered(SaveGame game, Message letter) {
+        Kin k = schoolingChild(game, letter);
+        return k == null || k.getSchooling() != null;
+    }
+
+    /**
+     * The player chooses a child's schooling path. The choice seeds the child's skills when he becomes an heir.
+     *
+     * @return true when the choice was taken (the letter was waiting and the path is one of {@link Heirs#PATHS})
+     */
+    public static boolean chooseSchooling(SaveGame game, Message letter, String path) {
+        Kin k = schoolingChild(game, letter);
+        if (k == null || k.getSchooling() != null || !Heirs.PATHS.contains(path)) {
+            return false;
+        }
+        k.setSchooling(path);
+        letter.setIsRead(true);
+        letter.setAnsweredChoice(LanguageModLoader.getValue(schoolingButtonKey(path)));
+        return true;
     }
 
     /** @return true when the man is owed this year's marriage letter today */

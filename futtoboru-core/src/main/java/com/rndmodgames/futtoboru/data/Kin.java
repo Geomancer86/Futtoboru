@@ -26,6 +26,10 @@ public class Kin implements Serializable {
     /** null reads as alive */
     private Boolean alive;
     private Long personId;
+    /** SUCC-06: a child's schooling path once chosen (null: not yet), the letter that asked and its reply-by day */
+    private String schooling;
+    private Long schoolingLetterId;
+    private LocalDate schoolingReplyBy;
 
     public Kin() {
     }
@@ -97,6 +101,30 @@ public class Kin implements Serializable {
 
     public void setPersonId(Long personId) {
         this.personId = personId;
+    }
+
+    public String getSchooling() {
+        return schooling;
+    }
+
+    public void setSchooling(String schooling) {
+        this.schooling = schooling;
+    }
+
+    public Long getSchoolingLetterId() {
+        return schoolingLetterId;
+    }
+
+    public void setSchoolingLetterId(Long schoolingLetterId) {
+        this.schoolingLetterId = schoolingLetterId;
+    }
+
+    public LocalDate getSchoolingReplyBy() {
+        return schoolingReplyBy;
+    }
+
+    public void setSchoolingReplyBy(LocalDate schoolingReplyBy) {
+        this.schoolingReplyBy = schoolingReplyBy;
     }
 
     /** @return his or her age in whole years on {@code day} (0 with no birth day) */

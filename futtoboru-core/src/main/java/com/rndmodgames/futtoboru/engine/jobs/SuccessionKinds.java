@@ -11,10 +11,14 @@ import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Kin;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.Profession;
 import com.rndmodgames.futtoboru.data.jobs.SuccessionOffer;
+import com.rndmodgames.futtoboru.engine.career.FamilyLife;
+import com.rndmodgames.futtoboru.engine.career.FamilyRules;
+import com.rndmodgames.futtoboru.engine.career.Heirs;
 import com.rndmodgames.futtoboru.engine.career.Inheritance;
 import com.rndmodgames.futtoboru.engine.career.SuccessionRules;
 import com.rndmodgames.futtoboru.engine.committee.CommitteeManager;
@@ -23,7 +27,10 @@ import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.generators.NameGenerator;
+import com.rndmodgames.futtoboru.system.generators.NameSex;
 import com.rndmodgames.futtoboru.system.newgame.Backgrounds;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -34,7 +41,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  * {@code succession.json} for the club's country and season (no country or year in Java, D80); the extra men repeat
  * a kind with another man. Every draw is a seeded fork, so the same offer lists the same men.
  *
- * <p>The heir is SUCC-06's (it needs families): see {@link #HEIR_HOOK}. {@link #candidates} takes the club and the old
+ * <p>SUCC-06: the heirs (the old man's sons, daughters and nephews, {@link Heirs}) come first, up to {@link #MAX_HEIRS},
+ * outside the draw: see {@link #HEIR_HOOK}. {@link #candidates} takes the club and the old
  * man as arguments, so an AI club's succession (SUCC-10) calls the same function. Ages and counts are placeholders (D30).
  * Not yet in the {@link SuccessionChoices#PROVIDERS} list: SUCC-04 puts the cards on the screen.
  */
@@ -53,9 +61,10 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
     /** a real man is picked among this many of the best-known */
     static final int TOP = 3;
 
-    /** SUCC-06: the heir's source (the old man's family) is added in candidates(); nothing here draws a family. */
-    // TODO(SUCC-06): offer Inheritance.HEIR from the old man's family as one more kind in candidates().
+    /** SUCC-06: the heir's source is the old man's family ({@link Heirs}): every son, daughter and nephew, before the draw. */
     public static final String HEIR_HOOK = Inheritance.HEIR;
+    /** the most heir cards offered (the eldest first) */
+    public static final int MAX_HEIRS = 3;
 
     private static final String CAPTAIN = "captain";
 
@@ -86,6 +95,13 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
         Sources src = new Sources(save, club, old, day, seed, club != null && club.getCountry() != null ? club.getCountry()
                 : old.getCountry());
 
+        for (Kin kin : heirKin(old, countryId, year, day, seed)) {
+            if (out.size() >= MAX_HEIRS) {
+                break;
+            }
+            out.add(src.heir(kin, countryId, year, out.size()));
+        }
+        int heirs = out.size();
         List<String> pool = new ArrayList<>();
         for (String kind : Inheritance.KINDS) {
             if (!Inheritance.HEIR.equals(kind) && SuccessionRules.kindWeight(kind, countryId, year) > 0) {
@@ -97,7 +113,7 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
         }
         int want = MIN_MEN + seed.fork("count").nextInt(MAX_MEN - MIN_MEN + 1);
         List<String> left = new ArrayList<>(pool);
-        for (int draw = 0; out.size() < want && draw < 40; draw++) {
+        for (int draw = 0; out.size() < want + heirs && draw < 40; draw++) {
             if (left.isEmpty()) {
                 left = new ArrayList<>(pool);
             }
@@ -113,6 +129,13 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
             out.add(new KindChoice(kind + "-" + out.size(), man, kind, src.whyOf(man)));
         }
         return out;
+    }
+
+    /** the old man's family who may be heirs today: the eldest first (a stable order) */
+    private static List<Kin> heirKin(Person old, String country, int year, LocalDateTime day, RandomSource seed) {
+        List<Kin> kin = new ArrayList<>(Heirs.kin(old, country, year, day.toLocalDate(), seed.fork("heirs")));
+        kin.sort(Comparator.comparing(Kin::getBirthDate).thenComparing(Kin::fullName));
+        return kin;
     }
 
     private static String weighed(List<String> kinds, String country, int year, RandomSource rng) {
@@ -222,6 +245,18 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
             default:
                 return stranger();
             }
+        }
+
+        /** an heir card of one of the old man's family: his schooling seeds his start profile (3.1) */
+        SuccessionChoices.Choice heir(Kin kin, String countryId, int year, int index) {
+            Person man = madeUp(kin.getName(), kin.getLastname(), kin.getBirthDate().getYear(), "gentleman-amateur");
+            man.setBirthDate(kin.getBirthDate().atStartOfDay());
+            Heirs.seed(man, kin.getSchooling(), countryId, year);
+            usedMen.add(man);
+            boolean notHistorical = kin.getSex() == NameSex.FEMALE
+                    && WorldOptions.worldMode(save) == WorldMode.HISTORICAL
+                    && year < FamilyRules.womenInPostFrom(countryId, year);
+            return new HeirChoice(Inheritance.HEIR + "-" + index, man, kin, countryId, year, notHistorical);
         }
 
         private Person protege() {
@@ -418,6 +453,60 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
         @Override
         public Person take(SaveGame save, RandomSource root, MessageManager messages) {
             return Succession.choose(save, root, man, kind, messages);
+        }
+    }
+
+    /** one heir card: a son, a daughter or a nephew of the old man, taken as the {@code heir} kind */
+    private record HeirChoice(String id, Person man, Kin kin, String country, int year, boolean notHistorical)
+            implements SuccessionChoices.Choice {
+
+        private String relation() {
+            return LanguageModLoader.getValue(Heirs.NEPHEW.equals(kin.getRelation()) ? "succession_heir_nephew"
+                    : kin.getSex() == NameSex.FEMALE ? "family_daughter" : "family_son");
+        }
+
+        @Override
+        public String title(SaveGame save) {
+            return Succession.fullName(man) + ": " + relation()
+                    + (notHistorical ? " (" + LanguageModLoader.getValue("succession_heir_not_historical") + ")" : "")
+                    + ". " + LanguageModLoader.format("succession_candidate_age", Succession.age(man, save.getGameDate()));
+        }
+
+        @Override
+        public String why(SaveGame save) {
+            Person old = save.getOwner();
+            return LanguageModLoader.format("succession_heir_why", relation(), old != null ? Succession.fullName(old) : "-");
+        }
+
+        @Override
+        public List<String> details(SaveGame save) {
+            List<String> lines = new ArrayList<>();
+            String path = man.getSchooling();
+            lines.add(path != null ? LanguageModLoader.format("succession_heir_school", LanguageModLoader.getValue(
+                    FamilyLife.schoolingButtonKey(path)), FamilyLife.seedLine(path, country, year))
+                    : LanguageModLoader.getValue("succession_heir_school_none"));
+            String young = Succession.youngHeirLine(save, man, Inheritance.HEIR);
+            if (young != null) {
+                lines.add(young);
+            }
+            if (notHistorical) {
+                lines.add(LanguageModLoader.getValue("succession_heir_not_historical_why"));
+            }
+            return lines;
+        }
+
+        @Override
+        public String kind() {
+            return Inheritance.HEIR;
+        }
+
+        @Override
+        public Person take(SaveGame save, RandomSource root, MessageManager messages) {
+            Person taken = Succession.choose(save, root, man, Inheritance.HEIR, messages);
+            if (taken != null) {
+                kin.setPersonId(taken.getId());
+            }
+            return taken;
         }
     }
 }
