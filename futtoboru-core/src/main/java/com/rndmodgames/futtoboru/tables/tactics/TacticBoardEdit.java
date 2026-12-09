@@ -12,6 +12,8 @@ import java.util.function.Supplier;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.data.SetPieceTakers;
 import com.rndmodgames.futtoboru.data.Tactic;
 import com.rndmodgames.futtoboru.data.TeamSheet;
 import com.rndmodgames.futtoboru.data.TeamShape;
@@ -19,6 +21,7 @@ import com.rndmodgames.futtoboru.engine.injuries.Availability;
 import com.rndmodgames.futtoboru.engine.positions.PlaceWords;
 import com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet;
 import com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline;
+import com.rndmodgames.futtoboru.engine.tactics.RoleCatalogue;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
@@ -104,6 +107,138 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
                 : !sameShape() ? LanguageModLoader.getValue("tac_board_readonly_shape") : null;
         return new TacticBoardPanel.Content(TacticBoardModel.of(tactic.get(), s, club, day()), rows, readOnly == null,
                 readOnly);
+    }
+
+    // ------------------------------------------------------------------------------------------- the inspector
+
+    private static final String CORNER = "corner", FREE_KICK = "freekick", LONG_THROW = "longthrow",
+            PENALTY = "penalty";
+
+    private int season() {
+        return com.rndmodgames.futtoboru.engine.tactics.TacticContext.seasonOf(
+                save != null ? save.getGameDate() : null);
+    }
+
+    private String country() {
+        return club.getCountry() == null ? null : club.getCountry().getDataId();
+    }
+
+    /** the sheet as the board shows it: the standing sheet, moved to the shape being edited when they differ */
+    private TeamSheet shown() {
+        TeamSheet s = sheet.get();
+        if (s != null && s.getShape() != tactic.get().getShape()) {
+            s = s.copy();
+            s.reshape(tactic.get().getShape());
+        }
+        return s;
+    }
+
+    @Override
+    public TacticBoardPanel.Inspect inspect(int slot) {
+        Tactic t = tactic.get();
+        TeamSheet s = shown();
+        LocalDate day = day();
+        Position position = t.getShape().slot(slot);
+        String placeWord = LanguageModLoader.getValue(PlaceWords
+                .slots(t.getShape().slots(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day)
+                .get(slot).labelKey(day));
+        // the role and its duties in words (RoleCatalogue, dated)
+        RoleCatalogue roles = RoleCatalogue.loadDefault();
+        RoleCatalogue.Role role = t.getRole(slot) == null ? null : roles.role(t.getRole(slot));
+        String roleLine;
+        String duties;
+        if (role != null) {
+            roleLine = LanguageModLoader.format("tb_inspect_role", LanguageModLoader.getValue(role.labelKey()));
+            duties = LanguageModLoader.format("tac_m_does_why", LanguageModLoader.getValue(role.doesKey()),
+                    LanguageModLoader.getValue(role.whyKey()));
+        } else {
+            roleLine = LanguageModLoader.format("tb_inspect_role", LanguageModLoader.getValue("tac_m_role_own"));
+            duties = LanguageModLoader.getValue(roles.offered(position, season(), country()).isEmpty()
+                    ? "tac_m_role_none" : "tac_m_role_own_does");
+        }
+        Map<Long, Player> squad = TeamSheets.squadById(club);
+        Long id = s == null ? null : s.getPlayerId(slot);
+        Player man = id == null ? null : squad.get(id);
+        String manLine = man == null ? LanguageModLoader.getValue("tac_board_no_man")
+                : LanguageModLoader.format("tb_inspect_man", TeamSheets.nameOf(man));
+        // his individual orders: the set-piece takers, where the era's book has them
+        List<TacticBoardPanel.Order> orders = new ArrayList<>();
+        String ordersNote = null;
+        if (man != null) {
+            boolean open = com.rndmodgames.futtoboru.engine.tactics.TacticWords.modern(season(), country());
+            String closed = closed();
+            String grey = !open ? "x" : closed;
+            SetPieceTakers named = sheet.get() == null || sheet.get().getSetPieceTakers() == null ? new SetPieceTakers()
+                    : sheet.get().getSetPieceTakers();
+            orders.add(order(CORNER, "tac_m_taker_corner", id.equals(named.getCornerTakerId()), grey));
+            orders.add(order(FREE_KICK, "tac_m_taker_freekick", id.equals(named.getFreeKickTakerId()), grey));
+            orders.add(order(LONG_THROW, "tac_m_taker_longthrow", id.equals(named.getLongThrowTakerId()), grey));
+            orders.add(order(PENALTY, "tac_m_taker_penalty",
+                    sheet.get() != null && id.equals(sheet.get().getPenaltyTakerId()), grey));
+            ordersNote = !open
+                    ? LanguageModLoader.format("tb_inspect_orders_from", TacticBoardInspector.modernFrom())
+                    : closed;
+        }
+        // the best men for this place, by the squad depth chart's own fit; only men who may play there
+        List<Player> men = new ArrayList<>(squad.values());
+        List<TacticBoardPanel.Candidate> best = new ArrayList<>();
+        for (TacticBoardInspector.Fit f : TacticBoardInspector.best(men, position,
+                p -> !p.getId().equals(id) && refusal(p, slot) == null)) {
+            int at = -1;
+            for (int i = 0; s != null && i < TeamShape.SLOTS; i++) {
+                if (f.man().getId().equals(s.getPlayerId(i))) {
+                    at = i;
+                }
+            }
+            String note = at < 0 ? null : LanguageModLoader.format("tb_inspect_plays",
+                    LanguageModLoader.getValue(PlaceWords.slots(t.getShape().slots(),
+                            com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), day).get(at)
+                            .labelKey(day)));
+            best.add(new TacticBoardPanel.Candidate(f.man().getId(), TeamSheets.nameOf(f.man()),
+                    TacticBoardInspector.word(f.value()), TacticBoardInspector.stars(f.value()), at, note));
+        }
+        // committee years (D90 Q5): the committee's own pick beside the player's choice
+        String committee = null;
+        if (day != null && com.rndmodgames.futtoboru.engine.committee.CommitteeSelection.committeeSelects(save, club,
+                day)) {
+            TeamSheet pick = com.rndmodgames.futtoboru.engine.team.TeamSelector.pick(club.getId(), t.getShape(),
+                    com.rndmodgames.futtoboru.data.ClubStyle.COMBINATION, TeamSheets.available(club), null);
+            Long pid = pick.getPlayerId(slot);
+            Player picked = pid == null ? null : squad.get(pid);
+            committee = LanguageModLoader.format("tb_inspect_committee",
+                    picked == null ? LanguageModLoader.getValue("tac_board_no_man") : TeamSheets.nameOf(picked));
+        }
+        return new TacticBoardPanel.Inspect(slot, placeWord, roleLine, duties, manLine, orders, ordersNote, best,
+                committee);
+    }
+
+    private static TacticBoardPanel.Order order(String id, String labelKey, boolean on, String greyedWhy) {
+        return new TacticBoardPanel.Order(id, LanguageModLoader.getValue(labelKey), on, greyedWhy);
+    }
+
+    @Override
+    public String toggleOrder(int slot, String orderId) {
+        String closed = closed();
+        if (closed != null) {
+            return closed;
+        }
+        TeamSheet s = sheet.get();
+        Long id = s == null ? null : s.getPlayerId(slot);
+        if (id == null) {
+            return LanguageModLoader.getValue("tac_board_empty_place");
+        }
+        SetPieceTakers named = s.getSetPieceTakers() == null ? new SetPieceTakers() : s.getSetPieceTakers().copy();
+        switch (orderId) {
+        case CORNER -> named.setCornerTakerId(id.equals(named.getCornerTakerId()) ? null : id);
+        case FREE_KICK -> named.setFreeKickTakerId(id.equals(named.getFreeKickTakerId()) ? null : id);
+        case LONG_THROW -> named.setLongThrowTakerId(id.equals(named.getLongThrowTakerId()) ? null : id);
+        case PENALTY -> s.setPenaltyTakerId(id.equals(s.getPenaltyTakerId()) ? null : id);
+        default -> {
+            return null;
+        }
+        }
+        s.setSetPieceTakers(named);
+        return null;
     }
 
     // --------------------------------------------------------------------------------------------- the moves
