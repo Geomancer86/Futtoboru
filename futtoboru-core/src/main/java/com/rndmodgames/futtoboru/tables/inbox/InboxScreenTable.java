@@ -1087,6 +1087,12 @@ public class InboxScreenTable extends VisTable {
             replyBox.add(optIn).left().pad(UiTheme.space("xs")).row();
         }
 
+        // ASM-08c: a president's choice after his own comision's vote (Stay / Hand the side over)
+        VisTable presidentChoice = PresidentChoiceLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
+        if (presidentChoice != null) {
+            replyBox.add(presidentChoice).left().pad(UiTheme.space("xs")).row();
+        }
+
         // TS-02a: the August trial match (Hold / Decline, then the trialists and their sides)
         VisTable trialMatch = TrialMatchLetterActions.of(currentGame, message, () -> displayMessageDetail(message));
         if (trialMatch != null) {
