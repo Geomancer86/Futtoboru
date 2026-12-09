@@ -1,0 +1,4 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1976,1,club-almagro,1,1,0,0,2,0,2,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,2,club-atletico-los-andes,2,1,0,1,2,2,2,Promotion Tournament,SRC:https://www.rsssf.org/tablesa/arg2-76.html
+1976,3,central-cordoba-rosario,1,0,0,1,0,2,0,,SRC:https://www.rsssf.org/tablesa/arg2-76.html

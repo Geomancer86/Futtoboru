@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1975,1,rosario-central,16,10,5,1,21,8,25,Final Tournament; Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,2,gimnasia-y-esgrima-de-jujuy,16,8,5,3,20,12,21,Final Tournament; Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,3,club-atletico-independiente,16,6,7,3,30,20,19,Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,4,club-atletico-belgrano,16,7,3,6,26,23,17,Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,5,club-atletico-union-santa-fe,16,5,6,5,23,19,16,Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,6,chacarita-juniors,16,3,4,9,16,33,10,Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,7,jorge-newbery-junin-ar-unresolved,16,3,3,10,14,24,9,Nacional 1975 Group C,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,8,banfield-athletic-club,16,3,3,10,20,30,7,"Nacional 1975 Group C; RSSSF note: 2 points deducted (results re-sum 9, printed 7)",SRC:https://www.rsssf.org/tablesa/arg75.html

@@ -1,0 +1,9 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1975,1,river-plate-buenos-aires,7,5,2,0,13,8,12,Champion; Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,2,estudiantes-la-plata,7,5,1,1,8,2,11,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,3,san-lorenzo-de-almagro,7,3,3,1,18,11,9,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,4,gimnasia-y-esgrima-de-jujuy,7,2,2,3,10,13,6,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,5,rosario-central,7,1,3,3,8,9,5,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,6,talleres-cordoba,7,1,3,3,9,11,5,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,7,club-atletico-tucuman,7,1,3,3,7,13,5,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
+1975,8,club-atletico-temperley,7,1,1,5,9,15,3,Nacional 1975 Final Tournament,SRC:https://www.rsssf.org/tablesa/arg75.html
