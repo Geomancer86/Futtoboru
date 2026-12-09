@@ -675,6 +675,9 @@ SPECS = {
                         "weights": ("obj:delegation_weights", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
+    # GP-16: the one-time help line of a letter kind (`letter` = the message type, `text` = a bundle key)
+    "letter_help": {"id": ("str", True), "letter": ("str", True), "text": ("str", True),
+                    "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # DEL-01a: a delegation scorer's placeholder weights (discipline; supporters' petition)
     "delegation_weights": {"absence": ("num", False), "lateTrain": ("num", False), "drink": ("num", False),
                            "repeat": ("num", False), "faPending": ("num", False), "worthScale": ("num", False),
@@ -1328,6 +1331,7 @@ PACK_FILES = {
     "committee/rules.json": ("committee_rule", "committee-rule"),
     "morale/rules.json": ("spirits_rule", "spirits-rule"),
     "inbox/delegation.json": ("delegation_rule", None),
+    "help/letter_help.json": ("letter_help", None),
     "discipline/rules.json": ("discipline_rule", "discipline-rule"),
     "finances/rules.json": ("finance_rule", "finance-rule"),
     "finances/bank_rate.json": ("bank_rate", None),
@@ -2494,6 +2498,52 @@ def check_detail_presets(data, where: str, rep: Report):
 def check_charity_tuning(data, where: str, rep: Report):
     """CHARITY-01: as check_vice_tuning, for the charity cup and season-ticket groups."""
     check_vice_tuning(data, where, rep, CHARITY_TUNING_GROUPS)
+
+
+def letter_kinds(root: Path) -> set[str]:
+    """GP-16: every quoted UPPER_CASE literal in the main Java (a letter kind is a message-type constant there)."""
+    found: set[str] = set()
+    java = root.parent.parent / "java"
+    if java.is_dir():
+        for f in java.rglob("*.java"):
+            found.update(re.findall(r'"([A-Z][A-Z0-9_]+)"', f.read_text(encoding="utf-8", errors="replace")))
+    return found
+
+
+def check_letter_help(data, where: str, rep: Report, root: Path | None):
+    """GP-16: one help line per letter kind: unique id and kind, `letter` a message-type constant of the main Java,
+    `text` a key present in the en_uk bundles (fragments included) whose line says what the game does if the letter
+    is left alone ("If you do nothing:") and runs to two sentences at most."""
+    if not isinstance(data, list):
+        return
+    bundles = read_bundle_values(root) if root is not None else None
+    english = bundles.get("BaseBundle_en_uk") if bundles else None
+    kinds = letter_kinds(root) if root is not None else set()
+    seen_ids: set = set()
+    seen_kinds: set = set()
+    for i, rec in enumerate(data):
+        if not isinstance(rec, dict):
+            continue
+        w = f"{where}[{i}]"
+        if rec.get("id") in seen_ids:
+            rep.error(w, f"duplicate id `{rec.get('id')}`")
+        seen_ids.add(rec.get("id"))
+        kind = rec.get("letter")
+        if kind in seen_kinds:
+            rep.error(w, f"letter kind `{kind}` has two help lines")
+        seen_kinds.add(kind)
+        if kinds and isinstance(kind, str) and kind not in kinds:
+            rep.error(w, f"`letter` `{kind}` is not a message type in the main Java")
+        key = rec.get("text")
+        if english is not None and isinstance(key, str):
+            line = english.get(key)
+            if line is None:
+                rep.error(w, f"`text` `{key}` is not in the language bundles")
+            else:
+                if "If you do nothing:" not in line:
+                    rep.error(w, f"`{key}` must say what happens \"If you do nothing:\"")
+                if len(re.findall(r"[.!?](?:\s|$)", line.strip())) > 2:
+                    rep.error(w, f"`{key}` runs past two sentences")
 
 
 def check_charity_cups(data, where: str, rep: Report):
@@ -5947,6 +5997,8 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
                 check_transfer_markets(data, where, rep, era_baselines)
             if f in FILE_CHECKS:
                 FILE_CHECKS[f](data, where, rep)
+            if spec_name == "letter_help":
+                check_letter_help(data, where, rep, root)
         for sid in manifest.get("seasons", []):
             if not (pdir / "seasons" / sid / "season.json").exists():
                 rep.error(f"{pack}/pack.json", f"season `{sid}` has no seasons/{sid}/season.json")

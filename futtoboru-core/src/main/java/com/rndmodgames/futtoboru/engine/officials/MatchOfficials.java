@@ -237,6 +237,27 @@ public final class MatchOfficials {
     }
 
     /**
+     * POL-25: as {@link #exposure(SaveGame, Club)} but only the observer's played matches in the football year of
+     * {@code current}: the "matches taken this season" of an official's card.
+     */
+    public static Map<String, Integer> exposureInSeasonOf(SaveGame game, Club observer, Match current) {
+        Map<String, Integer> out = new HashMap<>();
+        if (game == null || observer == null || current == null || observer.getPlayedMatches() == null) {
+            return out;
+        }
+        int season = seasonOf(current);
+        for (Match m : observer.getPlayedMatches()) {
+            if (m == null || m.getHomeClubId() == null || m.getAwayClubId() == null || seasonOf(m) != season) {
+                continue;
+            }
+            for (Official o : of(game, m).all()) {
+                out.merge(o.id(), 1, Integer::sum);
+            }
+        }
+        return out;
+    }
+
+    /**
      * The secretary's view of a man's eye (0-100): exact for his own club's umpire, else the hearsay spread narrowed by
      * each match the man stood at for his club ({@code matches}).
      */

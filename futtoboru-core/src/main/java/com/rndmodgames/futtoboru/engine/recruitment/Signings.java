@@ -1168,6 +1168,15 @@ public final class Signings {
                 .intValue();
     }
 
+    /** POL-25: as {@link #post}, recording the man and the club the letter is about so the inbox links their names */
+    public static Message postAbout(SaveGame game, Club club, LocalDateTime now, String type, String title, String body,
+            Player man, Club other) {
+        Message m = post(game, club, now, type, title, body);
+        com.rndmodgames.futtoboru.engine.messages.Mentions.club(
+                com.rndmodgames.futtoboru.engine.messages.Mentions.player(m, man), other);
+        return m;
+    }
+
     /** an inbox letter (recruitment) for the player's club, opening the Shortlist */
     public static Message post(SaveGame game, Club club, LocalDateTime now, String type, String title, String body) {
         Message m = new Message();

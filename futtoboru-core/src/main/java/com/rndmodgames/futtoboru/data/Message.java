@@ -59,6 +59,7 @@ public class Message implements Serializable {
     private Boolean isPushing;  // GP-10: the week's digest carries the trainer's pushing-for-a-place lines
     private String answeredChoice;  // POL-26: the reply button the secretary pressed (its words), null when none recorded
     private Long foldedInto;  // NP-03: the id of the week's digest letter this notice was folded into (null: not folded)
+    private List<String> mentions;  // POL-25: the men and clubs the letter names, as "P:<id>" / "C:<id>" / "N:<id>" (see Mentions); null = none
 
     public Long getId() {
         return id;
@@ -189,6 +190,15 @@ public class Message implements Serializable {
         return expirationDate != null && currentDate.isAfter(expirationDate);
     }
     
+    /** POL-25: the people and clubs the letter names, as {@code kind:id} references; null when it names none */
+    public List<String> getMentions() {
+        return mentions;
+    }
+
+    public void setMentions(List<String> mentions) {
+        this.mentions = mentions;
+    }
+
     public String getSender() {
         return sender;
     }
