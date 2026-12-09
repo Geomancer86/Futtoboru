@@ -6572,6 +6572,22 @@ def check_engine_brains(data, where: str, rep: Report):
                 for k in marking:
                     if k in extra:
                         num(marking[k], *extra[k], w, k)
+                    elif k == "manMarking" and block == "markingSweeper":
+                        # TAC66-24: dated man-marking strength rows {from, strength}
+                        rows = marking[k]
+                        last = None
+                        if not isinstance(rows, list):
+                            rep.error(w, "`manMarking` must be a list of {from, strength}")
+                            rows = []
+                        for j, row in enumerate(rows):
+                            if not isinstance(row, dict) or set(row) != {"from", "strength"}:
+                                rep.error(f"{w}.manMarking[{j}]", "a row is {from: season year, strength}")
+                                continue
+                            if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                                rep.error(f"{w}.manMarking[{j}]", "`from` must be a year, ascending")
+                            else:
+                                last = row["from"]
+                            num(row["strength"], 0, 1, f"{w}.manMarking[{j}]", "strength")
                     elif k == "sweeperCarry" and block == "markingSweeper":
                         rows = marking[k]
                         last = None

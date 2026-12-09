@@ -17,6 +17,14 @@ final class OffBallRole {
     static final double CENTRE_LATERAL = 0.15;
     /** TAC-03 (placeholder D30): the duty radius grows by this share per unit of marking weight ordered. */
     static final double COMBINED_DUTY_GAIN = 2.0;
+    /** TAC66-24 (placeholder D30): a man-marker further than this (metres) from his spot on his man runs to it. */
+    static final double MAN_MARK_CLOSE_M = 2.0;
+    /** TAC66-24 (placeholder D30): the share of his top speed a man-marker runs at to get back on his man. */
+    static final double MAN_MARK_PACE = 1.0;
+    /** TAC66-24 (placeholder D30): a man-marker stands this share nearer his man than the stopper's goal-side gap. */
+    static final double MAN_MARK_TIGHTEN = 0.5;
+    /** TAC66-24 (placeholder D30): a man-marker goes with his man no further up than this many metres short of halfway. */
+    static final double MAN_MARK_HOME_M = 5.0;
     /** TAC-03 (placeholder D30): the offside line's step, metres per unit of noise, and its beat in ticks. */
     static final double LINE_NOISE_M = 10;
     static final long LINE_BEAT_TICKS = 60;
@@ -244,6 +252,7 @@ final class OffBallRole {
         Position.Line line = tc.slot(slot).position().getLine();
         Shape.Anchors anchors = tc.anchors();
         Shape.Duty slotDuty = anchors == null ? null : anchors.duty(slot);
+        boolean following = false; // TAC66-24: a man-marker on his man this tick
         if (slotDuty != null && slotDuty.sweeps()) {
             sweep(i, tc); // TAC65-06: the libero takes no man; he covers behind the line
             tx = c.ax;
@@ -283,7 +292,10 @@ final class OffBallRole {
             if (stopper) {
                 dutyRadius *= p.brains.sweeper().stopperRadiusGain(); // TAC65-06: a stopper follows his man further
             }
-            if (duty >= 0 && c.onField(duty) && AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= dutyRadius) {
+            // TAC66-24: a man-marker (a MARK slot from the season's manMarking row) drops his zone: no leash
+            double manMark = stopper && duty >= 0 ? c.manMarking(i) : 0;
+            if (duty >= 0 && c.onField(duty)
+                    && (manMark > 0 || AiGeometry.dist(ax, ay, pc.x(duty), pc.y(duty)) <= dutyRadius)) {
                 mark = duty; // B-08: his duty man, followed while he stays within the duty radius of the anchor
                 weight = stopper ? p.brains.sweeper().stopperWeight() : p.dutyWeight; // TAC65-06: and tighter
                 c.brain[i].roleTarget = duty;
@@ -300,7 +312,8 @@ final class OffBallRole {
                     double lead = p.throughLeadS * p.brains.sweeper().stopperLeadShare();
                     manX = c.clampX(manX + pc.vx(mark) * lead);
                     manY = c.clampY(manY + pc.vy(mark) * lead);
-                    goalSide = p.brains.sweeper().stopperGoalSideM();
+                    goalSide = p.brains.sweeper().stopperGoalSideM()
+                            * (1 - MAN_MARK_TIGHTEN * manMark); // TAC66-24: the man-marker stands tighter
                 }
                 double ux = gx - manX;
                 double uy = -manY;
@@ -309,8 +322,15 @@ final class OffBallRole {
                 double my = manY + uy / n * goalSide;
                 double w = AiGeometry.clamp01(weight
                         * (1 + p.markingWeightGain * (c.skill[i].marking - 0.5))); // B-14: marking
+                if (manMark > 0 && mark == duty) {
+                    w = Math.max(w, manMark); // TAC66-24: on his man whatever his marking
+                    following = !trapping;
+                }
                 tx = trapping ? ax : ax + (mx - ax) * w; // TAC66-07: stepping up he leaves his man for the line
                 ty = ay + (my - ay) * w;
+                if (following && tc.attackSign * tx > -MAN_MARK_HOME_M) {
+                    tx = -tc.attackSign * MAN_MARK_HOME_M; // TAC66-24: he lets his man go into their own half
+                }
             }
         }
         if (line == Position.Line.FORWARD) {
@@ -346,8 +366,10 @@ final class OffBallRole {
         double far = AiGeometry.dist(b.x, b.y, tx, ty);
         boolean danger = tc.attackSign * pc.ballX < -c.hl + 35;
         double recover = p.positioningRecoverM * (1.5 - c.skill[i].positioning); // B-14: positioning
-        boolean sharp = far > recover || danger || trapping; // TAC66-07: the step-up is made at speed
-        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 ? 0.85 * c.athlete[i].topSpeed : c.cruise(i));
+        boolean sharp = far > recover || danger || trapping // TAC66-07: the step-up is made at speed
+                || following && far > MAN_MARK_CLOSE_M; // TAC66-24: he goes with his man, not at a jog
+        double pace = following && far > MAN_MARK_CLOSE_M ? MAN_MARK_PACE : 0.85; // TAC66-24: he races his man
+        c.go(i, tx, ty, sharp && c.athlete[i].stamina > 0.4 ? pace * c.athlete[i].topSpeed : c.cruise(i));
     }
 
     /**

@@ -436,6 +436,62 @@ final class AiContext {
         return s != TeamTacticsComponent.NO_SLOT && s > 0 && an.duty(s) != null && an.duty(s).sweeps();
     }
 
+    /** TAC66-24: the season's man-marking strength (brains.json {@code manMarking} rows), read once. */
+    private double markStrength = Double.NaN;
+
+    /** TAC66-24: how wholly a MARK slot plays man for man this season (0: the TAC65-06 stopper). */
+    double markStrength() {
+        if (Double.isNaN(markStrength)) {
+            markStrength = p.brains.sweeper().markStrength(world.params().rules.seasonStartYear());
+        }
+        return markStrength;
+    }
+
+    /** TAC66-24: true when player j plays a MARK slot ({@code Shape.Duty#marksTight}: stopper, the bolt's markers). */
+    boolean markSlot(int j) {
+        TeamTacticsComponent tc = tactics[side[j]];
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Anchors an = tc.anchors();
+        if (an == null) {
+            return false;
+        }
+        int s = tc.slotOf[body[j].slot];
+        return s != TeamTacticsComponent.NO_SLOT && s > 0 && an.duty(s) != null && an.duty(s).marksTight();
+    }
+
+    /**
+     * TAC66-24: the strength with which player j marks his man this tick: the season's {@link #markStrength()} when he
+     * plays a MARK slot and has a duty man on the field, else 0 (he plays his zone as before). No draws.
+     */
+    double manMarking(int j) {
+        double s = markStrength();
+        if (s <= 0 || j >= duty.length || duty[j] < 0 || !onField(duty[j]) || !markSlot(j)) {
+            return 0;
+        }
+        return s;
+    }
+
+    /**
+     * TAC66-24: true when the man player j marks has the ball at his feet (he touched it last and it is within
+     * {@link #MAN_ON_BALL_M} of him): the marker closes him down. No draws.
+     */
+    boolean manOnBall(int j) {
+        int m = j < duty.length ? duty[j] : -1;
+        return m >= 0 && poss.lastTouchIndex == index[m]
+                && AiGeometry.dist(body[m].x, body[m].y, ball.x, ball.y) < MAN_ON_BALL_M;
+    }
+
+    /** TAC66-24 (placeholder D30): the ball is at a man's feet within this many metres of him. */
+    static final double MAN_ON_BALL_M = 3.0;
+
+    /** TAC66-24: true when the ball is within {@link #MAN_NEAR_BALL_M} of the man player j marks (he may help). */
+    boolean manNearBall(int j) {
+        int m = j < duty.length ? duty[j] : -1;
+        return m >= 0 && AiGeometry.dist(body[m].x, body[m].y, ball.x, ball.y) < MAN_NEAR_BALL_M;
+    }
+
+    /** TAC66-24 (placeholder D30): a man-marker is a second man to the ball only this near his own man. */
+    static final double MAN_NEAR_BALL_M = 12.0;
+
     /**
      * TAC66-23: the libero's head start, in seconds of time-to-ball, in his side's ranking: {@code sweeperClaimS}
      * (brains.json) while the ball is the other side's or loose from it, not in a keeper's hands, in his half and
