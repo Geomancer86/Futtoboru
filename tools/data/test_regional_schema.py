@@ -99,3 +99,27 @@ def test_season_is_current_or_previous_on_a_league_place_edge(pack):
     shutil.copytree(ROOT.parent / "mods" / "language", write_pack / "mods" / "language")
     write(write_pack / "gamedata", edge={"source": "HOLDER", "season": "previous"})
     assert "`season` is a `LEAGUE_PLACE` edge's" in errors(write_pack / "gamedata")
+
+
+def add_body_calendar(root, body):
+    """ARG67-04: a regional body's own calendar, as a `countryCalendars` entry of the 1888-89 season"""
+    path = root / "core" / "seasons" / "1888-89" / "season.json"
+    season = json.loads(path.read_text(encoding="utf-8"))
+    rule = {"weekday": "saturday", "confidence": "placeholder"}
+    season.setdefault("countryCalendars", []).append(
+        {"body": body, "country": "england", "inverted": False,
+         "league": {"opens": {**rule, "onOrAfter": "09-01"}, "closes": {**rule, "onOrBefore": "04-30"},
+                    "sources": ["sample (test fixture)"]}})
+    path.write_text(json.dumps(season, ensure_ascii=False), encoding="utf-8")
+
+
+def test_a_regional_body_may_have_its_own_calendar(pack):
+    write(pack)
+    add_body_calendar(pack, "sample-regional-body")
+    assert errors(pack) == ""
+
+
+def test_a_calendar_body_must_be_a_regional_body(pack):
+    write(pack)
+    add_body_calendar(pack, "football-league")
+    assert "is not a regional body" in errors(pack)

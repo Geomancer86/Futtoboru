@@ -884,13 +884,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      */
     private LocalDateTime getSeasonEndDate(League league, LocalDateTime seasonStart) {
         // P2-11: the league's last match day of the era calendar (mid-April); SCO-1890: its own country's calendar
-        return SeasonCalendar.forDate(seasonStart.toLocalDate(), league.getCountryDataId()).leagueEnd();
+        return SeasonCalendar.forDate(seasonStart.toLocalDate(), league.calendarKey()).leagueEnd();
     }
 
     /** SCO-1890: true when the league plays on a calendar of its own country (Scotland), not England's. */
     private static boolean ownCalendar(League league) {
         return league != null
-                && com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(league.getCountryDataId());
+                && com.rndmodgames.futtoboru.engine.temporal.CalendarRules.hasOwn(league.calendarKey()); // ARG67-04
     }
 
     /**
@@ -899,13 +899,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
      */
     private static int nextSeasonYear(League league, LocalDateTime currentDate) {
         return ownCalendar(league)
-                ? SeasonCalendar.startYearOf(currentDate.toLocalDate(), league.getCountryDataId())
+                ? SeasonCalendar.startYearOf(currentDate.toLocalDate(), league.calendarKey())
                 : currentDate.getYear();
     }
 
     /** SCO-1890: the name fragment of a season of the league ("1891-92"; a calendar-year country's "1891"). */
     private static String seasonLabel(League league, int startYear) {
-        return ownCalendar(league) ? SeasonCalendar.forSeason(startYear, league.getCountryDataId()).label()
+        return ownCalendar(league) ? SeasonCalendar.forSeason(startYear, league.calendarKey()).label()
                 : com.rndmodgames.futtoboru.data.Season.label(startYear);
     }
     
@@ -2801,7 +2801,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
     private boolean voteWaits(League league, LocalDateTime currentDate) {
         int startYear = nextSeasonYear(league, currentDate);
         LocalDateTime opening = ownCalendar(league)
-                ? SeasonCalendar.forSeason(startYear, league.getCountryDataId()).leagueOpening().atStartOfDay()
+                ? SeasonCalendar.forSeason(startYear, league.calendarKey()).leagueOpening().atStartOfDay()
                 : nextSeasonStart(startYear);
         if (!currentDate.isBefore(opening.minusDays(VOTE_WAIT_LIMIT_DAYS))) {
             return false;
@@ -2815,7 +2815,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         String nextSeasonNameFragment = seasonLabel(league, nextYear); // "1899-00", not "1899-0"
         // SCO-1890: a league on its own calendar rolls over on its own day (Scotland: 1 June), not England's
         if (ownCalendar(league) && currentDate.toLocalDate().isBefore(
-                SeasonCalendar.forSeason(nextYear - 1, league.getCountryDataId()).rolloverDay())) {
+                SeasonCalendar.forSeason(nextYear - 1, league.calendarKey()).rolloverDay())) {
             return false;
         }
         // ARG65-07: every level of a promotion-only pyramid has its final table first
@@ -2845,7 +2845,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         nextEdition.setName(league.getName() + " " + seasonLabel(league, startYear));
 
         if (ownCalendar(league)) { // SCO-1890: the season on its country's calendar (Scotland: August to May)
-            SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.getCountryDataId());
+            SeasonCalendar own = SeasonCalendar.forSeason(startYear, league.calendarKey());
             nextEdition.setStartDate(own.leagueOpening().atStartOfDay());
             nextEdition.setEndDate(own.leagueEnd());
         } else {

@@ -612,7 +612,9 @@ public class GameData {
         // P2-14 (D30 A9): the season calendar (engine/temporal/CalendarRules) and a cup's neutral grounds
         // (engine/cup/NeutralVenues); a date rule needs exactly one anchor (checkRules), as in validate.py
         spec("calendar", "league", "obj:calendar_league", "cups", "list:calendar_cup", "notes", "str",
-                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday");
+                "country", "ref:country", "inverted", "bool", "seasonTurns", "monthday", "rollover", "monthday",
+                // ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' own calendar
+                "body", "str");
         spec("calendar_league", "opens", "obj:day_rule!", "closes", "obj:day_rule!", "midweek", "enum:weekday",
                 "noMatchOn", "monthdays", "extraDays", "monthdays", "breakFrom", "monthday", "breakTo", "monthday", "founding", "monthday", "sources", "strs!", "notes", "str");
         spec("calendar_cup", "competition", "ref:competition!", "opens", "obj:day_rule!", "firstDraw", "obj:day_rule!",

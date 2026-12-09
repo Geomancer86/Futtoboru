@@ -154,7 +154,7 @@ public final class Leagues {
         if (league == null) {
             return CountryContext.LEGACY_COUNTRY;
         }
-        return league.getCountryDataId() != null ? league.getCountryDataId() : CountryContext.of(league);
+        return league.calendarKey() != null ? league.calendarKey() : CountryContext.of(league); // ARG67-04: a body's own
     }
 
     // ------------------------------------------------------------------------------------------ pyramids (C2-05a)

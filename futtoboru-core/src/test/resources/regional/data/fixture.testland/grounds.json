@@ -1,0 +1,110 @@
+[
+ {
+  "id": "testland-ashby-ground",
+  "name": "Ashby Town ground",
+  "capacity": 4000,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-barlow-ground",
+  "name": "Barlow Rovers ground",
+  "capacity": 4500,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-crook-ground",
+  "name": "Crook United ground",
+  "capacity": 5000,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-dixon-ground",
+  "name": "Dixon Athletic ground",
+  "capacity": 5500,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-eccles-ground",
+  "name": "Eccles City ground",
+  "capacity": 6000,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-fenton-ground",
+  "name": "Fenton Wanderers ground",
+  "capacity": 6500,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-gill-ground",
+  "name": "Gill Albion ground",
+  "capacity": 7000,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-hulme-ground",
+  "name": "Hulme Rangers ground",
+  "capacity": 7500,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-ivy-ground",
+  "name": "Ivy Park ground",
+  "capacity": 2000,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-jarrow-ground",
+  "name": "Jarrow Thistle ground",
+  "capacity": 2500,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-kirk-ground",
+  "name": "Kirk Harriers ground",
+  "capacity": 3000,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-lowe-ground",
+  "name": "Lowe Celtic ground",
+  "capacity": 3500,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ }
+]

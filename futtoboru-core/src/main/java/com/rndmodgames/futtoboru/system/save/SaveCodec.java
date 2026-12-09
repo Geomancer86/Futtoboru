@@ -602,6 +602,11 @@ public final class SaveCodec {
                             new com.rndmodgames.futtoboru.engine.season.ClubArrivals.Context(loaded,
                                     DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()),
                                     com.rndmodgames.futtoboru.engine.season.ClubArrivals.intoGame(loaded)));
+                    // ARG67-04: a save made before its data had regional pyramids gains their full divisions (their
+                    // clubs arrive, a creation script makes each league for its next season); a save that has them,
+                    // and every save while the data has no regional pyramid, is left as it was
+                    com.rndmodgames.futtoboru.engine.season.RegionalLeagues.joinOnLoad(loaded,
+                            DatabaseLoader.getInstance(), RandomSource.seeded(loaded.getSeed()).fork("regional-join"));
                 }
                 // ECO-05: a club the save gives no book money (none should: the v9 step tags them) gets its country's.
                 // FIX-REDDEV: after the arrivals, so a club the catch-up just took in opens its books on the loaded
