@@ -1,0 +1,5 @@
+season,pos,club_id,played,won,drawn,lost,gf,ga,points,note,source
+1984,1,newells-old-boys,6,3,2,1,9,8,8,"Qualified; Nacional 1984 Group A; printed note: Second place was defined by goal difference: Talleres(Cba.) 3, Boca Juniors 2.",SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,2,talleres-cordoba,6,3,1,2,14,11,7,"Qualified; Nacional 1984 Group A; printed note: Second place was defined by goal difference: Talleres(Cba.) 3, Boca Juniors 2.",SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,3,boca-juniors,6,2,3,1,7,5,7,"Nacional 1984 Group A; printed note: Second place was defined by goal difference: Talleres(Cba.) 3, Boca Juniors 2.",SRC:https://www.rsssf.org/tablesa/arg84.html
+1984,4,ferro-carril-oeste-general-pico-ar-unresolved,6,0,2,4,6,12,2,"Nacional 1984 Group A; printed note: Second place was defined by goal difference: Talleres(Cba.) 3, Boca Juniors 2.",SRC:https://www.rsssf.org/tablesa/arg84.html
