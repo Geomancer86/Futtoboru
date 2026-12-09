@@ -904,7 +904,8 @@ public class GameData {
                 "notes", "str");
         spec("national_post", "id", "enum:national_post_role!", "count", "int!", "appointedBy",
                 "enum:post_appointer!", "contractMonths", "int");
-        spec("national_budget", "currency", "ref:currency!", "perYear", "num!", "covers", "enums:national_post_role");
+        spec("national_budget", "currency", "ref:currency!", "perYear", "num!", "covers", "enums:national_post_role",
+                "travelNear", "num", "travelFar", "num");
         spec("selection_squad", "kind", "enum:national_match_kind!", "size", "int!");
         spec("national_selection", "id", "str!", "country", "ref:country!", "from", "date!", "until", "date",
                 "mode", "str!", "person", "str", "clubMustRelease", "bool!", "leagueStops", "bool!",

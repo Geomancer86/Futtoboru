@@ -67,7 +67,14 @@ public final class NationalData {
 
     /** NAT-02: a body's national job from a day: posts, budget per year ({@code currency} null = none), the rules. */
     public record Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
-            double perYear, List<String> covers, String dualRole, String friendlyRule) {
+            double perYear, List<String> covers, String dualRole, String friendlyRule, double travelNear,
+            double travelFar) {
+
+        /** the row without travel costs (NAT-02 shape) */
+        public Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
+                double perYear, List<String> covers, String dualRole, String friendlyRule) {
+            this(id, body, from, until, posts, currency, perYear, covers, dualRole, friendlyRule, 0, 0);
+        }
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -190,7 +197,8 @@ public final class NationalData {
             out.posts.computeIfAbsent(r.str("body"), k -> new ArrayList<>()).add(new Posts(r.str("id"),
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), list,
                     b == null ? null : b.getString("currency"), b == null ? 0 : b.getDouble("perYear", 0), covers,
-                    r.str("dualRole"), r.str("friendlyRule")));
+                    r.str("dualRole"), r.str("friendlyRule"), b == null ? 0 : b.getDouble("travelNear", 0),
+                    b == null ? 0 : b.getDouble("travelFar", 0)));
         }
         for (DataRecord r : data.records("national_side", null)) {
             out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),

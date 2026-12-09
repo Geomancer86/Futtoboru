@@ -23,6 +23,7 @@ public final class NationalSideState implements Serializable {
     private com.rndmodgames.futtoboru.data.Tactic tactic;
     /** NAT-19: the fixtures whose unnamed XI already stopped a run (once each); optional in the save */
     private List<String> stopped = new ArrayList<>();
+    private List<NationalBudget.Entry> ledger = new ArrayList<>();
 
     /** For the save codec. */
     public NationalSideState() {
@@ -81,6 +82,62 @@ public final class NationalSideState implements Serializable {
             xi = new ArrayList<>();
         }
         return xi;
+    }
+
+    private String askDay;
+    private double askUnits;
+    private int askYear;
+    private String answer;
+    private double answerUnits;
+    private String answerDay;
+
+    /** NAT-17: the request for more money: the day asked ({@code null} = none pending) and the sum in the row's money */
+    public String askDay() {
+        return askDay;
+    }
+
+    public double askUnits() {
+        return askUnits;
+    }
+
+    /** @return the year the side last asked in (0 = never) */
+    public int askYear() {
+        return askYear;
+    }
+
+    /** @return the last answer ({@code granted|part|refused}) or null */
+    public String answer() {
+        return answer;
+    }
+
+    public double answerUnits() {
+        return answerUnits;
+    }
+
+    public String answerDay() {
+        return answerDay;
+    }
+
+    void ask(String day, double units, int year) {
+        askDay = day;
+        askUnits = units;
+        askYear = year;
+    }
+
+    void answered(String how, double units, String day) {
+        answer = how;
+        answerUnits = units;
+        answerDay = day;
+        askDay = null;
+        askUnits = 0;
+    }
+
+    /** NAT-17: the Association's yearly ledger for the side, live (never null) */
+    public List<NationalBudget.Entry> ledger() {
+        if (ledger == null) {
+            ledger = new ArrayList<>();
+        }
+        return ledger;
     }
 
     /** @return true when the player has named a squad */

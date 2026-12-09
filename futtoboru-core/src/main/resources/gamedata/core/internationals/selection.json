@@ -63,7 +63,7 @@
       "https://en.wikipedia.org/wiki/England_national_football_team",
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): Ramsey agreed to take charge on 25 Oct 1962 and began formally on 1 May 1963; he demanded complete control of squad selection, previously a committee matter. The word 'sole' is not printed in either article (gap kept); the pages differ on the start year (1962 vs 1963), so the row starts 1 May 1963 and the agreement date lives here. Mode manager: he picks. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). clubMustRelease true is still the old placeholder.",
+    "notes": "NAT-D-ENG/SCO (D88): Ramsey agreed to take charge on 25 Oct 1962 and began formally on 1 May 1963; he demanded complete control of squad selection, previously a committee matter. The word 'sole' is not printed in either article (gap kept); the pages differ on the start year (1962 vs 1963), so the row starts 1 May 1963 and the agreement date lives here. Mode manager: he picks. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). clubMustRelease true is still the old placeholder. NAT-17 (D30): matchFee 60 gbp a man in the XI is a placeholder, not researched; the Association's ledger charges it.",
     "perClub": 3,
     "squads": [
       {
@@ -72,7 +72,9 @@
       }
     ],
     "amateurBonus": 0.05,
-    "person": "Alf Ramsey"
+    "person": "Alf Ramsey",
+    "matchFee": 60,
+    "matchFeeCurrency": "gbp"
   },
   {
     "id": "selection-scotland-1888",
