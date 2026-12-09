@@ -66,6 +66,9 @@ public final class SaveMigrations {
         // NAT-14a (D88): v15 -> v16 adds the optional game.nationalPost (the player's national post); an older save
         // holds none, so nothing changes: its career goes on with its club as before
         STEPS.put(15, UnaryOperator.identity());
+        // ASM-10 (D89): v16 -> v17 adds the optional game.politics (presidency, agenda, executive motions); an older
+        // save holds none and plays on: the state is made when the player first stands for a presidency
+        STEPS.put(16, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

@@ -143,7 +143,7 @@ public class ReserveFriendliesCard extends VisTable {
     }
 
     private void addForm(Item keepDay) {
-        VisTable form = new VisTable(true);
+        com.rndmodgames.futtoboru.ui.WrapRow form = new com.rndmodgames.futtoboru.ui.WrapRow(UiTheme.space("xs"), UiTheme.space("xxs")); // REV65-12: wraps at 960x540
         form.setName("reserveFriendliesForm");
         List<LocalDate> days = ReserveFriendlies.freeDays(game, club, today);
         if (days.isEmpty()) {
@@ -185,12 +185,12 @@ public class ReserveFriendliesCard extends VisTable {
         groundBox.setItems(grounds);
         fillOpponents();
 
-        form.add(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_day"))).left();
-        form.add(dayBox).left();
-        form.add(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_against"))).left();
-        form.add(opponentBox).left();
-        form.add(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_ground"))).left();
-        form.add(groundBox).left();
+        form.addActor(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_day")));
+        form.addActor(dayBox);
+        form.addActor(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_against")));
+        form.addActor(opponentBox);
+        form.addActor(new WrapLabel(LanguageModLoader.getValue("reserve_friendly_ground")));
+        form.addActor(groundBox);
         VisTextButton arrange = new VisTextButton(LanguageModLoader.getValue("reserve_friendly_arrange"));
         arrange.setName("reserveFriendlyArrange");
         UiTooltips.tip(arrange, "tip_reserve_friendly_arrange");
@@ -200,7 +200,7 @@ public class ReserveFriendliesCard extends VisTable {
                 arrangeSelected();
             }
         });
-        form.add(arrange).left();
+        form.addActor(arrange);
         add(form).left().padTop(UiTheme.space("xs"));
         row();
         if (note != null) {

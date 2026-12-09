@@ -150,7 +150,8 @@ public class CompetitionsScreenTable extends VisTable {
             Competition record = dataCompetition(Leagues.dataIdOf(currentGame, league));
             Country country = league.getCountry() != null ? league.getCountry() : countryOf(record);
             leagueRows.add(new CompetitionListing.Row(
-                league.getName() != null ? league.getName() : LanguageModLoader.getValue("competitions_unnamed_league"),
+                league.getName() != null ? Leagues.shownTitle(currentGame, league) // FIX-ARGREV-07
+                        : LanguageModLoader.getValue("competitions_unnamed_league"),
                 clubCount, country, authorityOf(record), () -> {
                     if (menuManager != null) {
                         menuManager.setSelectedLeague(leagueForClick);

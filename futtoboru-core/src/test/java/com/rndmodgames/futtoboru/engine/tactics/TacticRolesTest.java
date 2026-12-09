@@ -47,7 +47,7 @@ class TacticRolesTest {
                 assertTrue(compile(t, 1888).roles().isEmpty());
             }
         }
-        assertEquals(14, SaveCodec.SAVE_VERSION);
+        assertTrue(SaveCodec.SAVE_VERSION >= 14, "roles arrived in save version 14; later versions still load old saves");
     }
 
     @Test
@@ -76,9 +76,9 @@ class TacticRolesTest {
         assertNull(e.roleOf(4)); // no role: the shape's own duty
         assertEquals(1, e.fallbacks().size());
         assertEquals("role:5", e.fallbacks().get(0).setting());
-        // TAC66-10: the instant reads the kept roles' multipliers (overlap; the others have none); team knobs unchanged
+        // TAC66-10/11: the instant reads the kept roles' multipliers (overlap 1.01/0.99, target man attack 1.005); team knobs unchanged
         TacticEffect plain = compile(new Tactic("t", null, TeamShape.FOUR_TWO_FOUR, null), 1965);
-        assertEquals(plain.attack() * 1.01, e.attack(), 1e-12);
+        assertEquals(plain.attack() * 1.01 * 1.005, e.attack(), 1e-12);
         assertEquals(plain.defence() * 0.99, e.defence(), 1e-12);
         assertEquals(plain.ecsKnobs(), e.ecsKnobs());
     }

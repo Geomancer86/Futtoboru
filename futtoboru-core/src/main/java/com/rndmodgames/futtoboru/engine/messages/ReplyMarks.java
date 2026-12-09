@@ -75,6 +75,9 @@ public final class ReplyMarks {
         if (com.rndmodgames.futtoboru.engine.cup.CupOptIn.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.cup.CupOptIn.answered(game, m); // START65-12: enter / decline
         }
+        if (com.rndmodgames.futtoboru.engine.committee.PresidentChoice.MSG.equals(type)) {
+            return com.rndmodgames.futtoboru.engine.committee.PresidentChoice.answered(game, m); // ASM-08c: stay / hand over
+        }
         if (com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.MSG_OFFER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.recruitment.TrialMatches.answered(game, m); // TS-02a: hold / decline
         }
@@ -149,6 +152,12 @@ public final class ReplyMarks {
         }
         if (com.rndmodgames.futtoboru.engine.era.Council.owns(m)) {
             return com.rndmodgames.futtoboru.engine.era.Council.FA.answered(game, m); // GB-3: stood / answered
+        }
+        if (com.rndmodgames.futtoboru.engine.era.ExecSeat.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.ExecSeat.answered(game, m); // ASM-09: stood / answered
+        }
+        if (com.rndmodgames.futtoboru.engine.era.Presidency.owns(m)) {
+            return com.rndmodgames.futtoboru.engine.era.Presidency.answered(game, m); // ASM-10: stood / agenda / cast
         }
         if (com.rndmodgames.futtoboru.engine.era.PenaltyVote.MSG_LETTER.equals(type)) {
             return com.rndmodgames.futtoboru.engine.era.PenaltyVote.answered(game); // VOTE-91: a position taken

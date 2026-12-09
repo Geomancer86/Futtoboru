@@ -1339,6 +1339,46 @@ public final class SplitYear {
         return null;
     }
 
+    /**
+     * FIX-ARGREV-07 (D31): the name of the tournament the league is playing on {@code today} in a split year (the
+     * Metropolitano until the Nacional opens, then the Nacional), or null in a year played as one table. The table,
+     * the Home card and the matches then carry the same name.
+     */
+    public static String playingName(SaveGame game, League league, LocalDate today) {
+        if (game == null || league == null || today == null || league.getDataId() == null) {
+            return null;
+        }
+        int year = today.getYear();
+        ForeignLeagues.Split split = ForeignLeagues.split(league.getDataId(), year);
+        if (split == null) {
+            return null;
+        }
+        for (Competition c : game.getAllLeagues() != null ? game.getAllLeagues() : List.<Competition>of()) {
+            if (c == null || !split.second().equals(c.getDataId()) || c.getEditions() == null) {
+                continue; // the Nacional's record, only when the game holds it (a screen never adds one)
+            }
+            for (CompetitionEdition e : c.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == year
+                        && !today.isBefore(e.getStartDate().toLocalDate())) {
+                    return competitionName(game, split.second());
+                }
+            }
+        }
+        return metropolitanoOf(game, league.getDataId(), year) != null ? competitionName(game, split.first()) : null;
+    }
+
+    /** the game's name of a competition, else the database's; never adds a record (read by the screens) */
+    private static String competitionName(SaveGame game, String dataId) {
+        for (Competition c : game.getAllLeagues() != null ? game.getAllLeagues() : List.<Competition>of()) {
+            if (c != null && dataId.equals(c.getDataId()) && c.getName() != null) {
+                return c.getName();
+            }
+        }
+        DatabaseLoader db = DatabaseLoader.getInstance();
+        Competition data = db != null ? db.getCompetitionByDataId(dataId) : null;
+        return data != null ? data.getName() : null;
+    }
+
     /** @return the Primera's (Metropolitano's) edition of {@code year}, or null */
     public static CompetitionEdition metropolitanoOf(SaveGame game, String league, int year) {
         League primera = Leagues.byDataId(game, league);

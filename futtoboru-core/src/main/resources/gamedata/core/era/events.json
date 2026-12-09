@@ -2572,6 +2572,58 @@
     "notes": "FU-FLOODLIT placeholder (D30): Argentine clubs play under lights well before 1965 (no source gives the first AFA night match; the year is a stand-in until research finds it), so a ground whose data says its lights are up (grounds.json floodlights) is lit for the viewer and evening matches there."
   },
   {
+    "id": "rule-linesmen-neutral-appointed",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1950-01-01",
+    "effective": "1950-07-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.officialsAppointment",
+        "op": "set",
+        "value": "NEUTRAL"
+      }
+    ],
+    "message": {
+      "key": "era.rule-linesmen-neutral-appointed",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Assistant_referee_(association_football)"
+    ],
+    "notes": "REV65-06 placeholder (D30): the date linesmen (the umpires of 1888-91) stopped being club men and were named neutrally by the league or association. Not sourced; unscoped, so every country reads it. Before it each club names a committee man (tagged on the officials card); from it both linesmen come from the pool of neutral officials, untagged."
+  },
+  {
+    "id": "rule-fixture-list-drawn",
+    "kind": "rule",
+    "authority": "unknown",
+    "announced": "1950-01-01",
+    "effective": "1950-07-01",
+    "dateCertainty": "year",
+    "effects": [
+      {
+        "param": "rules.fixtureList",
+        "op": "set",
+        "value": "DRAWN"
+      }
+    ],
+    "message": {
+      "key": "era.rule-fixture-list-drawn",
+      "newsOnly": true
+    },
+    "confidence": "placeholder",
+    "activation": "E",
+    "coded": true,
+    "sources": [
+      "https://en.wikipedia.org/wiki/Football_League"
+    ],
+    "notes": "REV65-14 placeholder (D30): the date the league's own committee drew up the fixture list, in place of the clubs arranging it between themselves (1888). Not sourced; unscoped, so every country reads it. Words only: the game lays the list out the same way; the Fixtures screen says who drew it."
+  },
+  {
     "id": "league-1950-ninety-two-clubs",
     "kind": "authority",
     "authority": "football-league",

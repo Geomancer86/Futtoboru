@@ -308,11 +308,11 @@ public final class AiTactics {
         if (best == null) {
             best = new TeamSheet(club.getId(), bestShape, played.legacyStyle());
         }
-        AiModern.roles(played, best, squad, season, country); // TAC66-16: a role only where a man's skills fit
+        AiModern.roles(played, best, squad, season, country, modernIdentity); // TAC66-16: a role only where a man's skills fit
         best.applyTactic(played);
         best.setClubId(club.getId());
         AiModern.marker(game, club, opponent, modernIdentity, best, squad, season, country); // TAC66-16
-        AiModern.book(club, played, best, season, country); // TAC66-17: the captain's book, chasing and holding steps
+        AiModern.book(club, played, best, season, country, modernIdentity); // TAC66-17: the captain's book, chasing and holding steps
         return new Choice(best, played.getId(), newPassing, counter);
     }
 

@@ -2994,10 +2994,11 @@ public final class MatchWatchView {
         keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule.heavy")).row();
         keysOverlay.add(title).colspan(2).center().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         keysOverlay.add(rule()).colspan(2).growX().height(UiTheme.size("ticker.rule")).padBottom(UiTheme.space("xs")).row();
+        String orders = deadBallOrders();
         for (KeysOverlay.Binding b : KeysOverlay.BINDINGS) {
             VisLabel keys = new WrapLabel(b.keys());
             keys.setColor(UiTheme.color("ticker.ink"));
-            VisLabel words = new WrapLabel(LanguageModLoader.getValue(b.wordsKey()));
+            VisLabel words = new WrapLabel(KeysOverlay.wordsOf(b, LanguageModLoader::getValue, orders));
             words.setColor(UiTheme.color("ticker.ink"));
             keysOverlay.add(keys).left().padRight(UiTheme.space("md")).padBottom(UiTheme.space("xxs"));
             keysOverlay.add(words).left().growX().padBottom(UiTheme.space("xxs")).row();
@@ -3007,6 +3008,27 @@ public final class MatchWatchView {
         }
         keysOverlay.setVisible(true);
         layoutKeys();
+    }
+
+    /** REV65-15: the dead-ball orders on the manager's sheet in words (null: no sheet, the row keeps its fixed words) */
+    String deadBallOrders() {
+        com.rndmodgames.futtoboru.data.TeamSheet sheet = managerSide == Team.HOME ? match.getHomeSheet()
+                : match.getAwaySheet();
+        Club club = managerSide == Team.HOME ? homeClub : awayClub;
+        if (sheet == null || club == null) {
+            return null;
+        }
+        java.util.Map<Long, com.rndmodgames.futtoboru.data.Player> squad =
+                com.rndmodgames.futtoboru.engine.team.TeamSheets.squadById(club);
+        java.time.LocalDate day = match.getMatchDateTime() != null ? match.getMatchDateTime().toLocalDate() : null;
+        boolean penalties = com.rndmodgames.futtoboru.engine.simulation.PenaltyKicks.inForce(day,
+                com.rndmodgames.futtoboru.engine.era.EraRules.competitionOf(match),
+                com.rndmodgames.futtoboru.engine.era.EraRules.countryOf(homeClub));
+        return KeysOverlay.ordersWords(LanguageModLoader::getValue, sheet.getSetPieceTakers(),
+                sheet.getPenaltyTakerId(), penalties, id -> {
+                    com.rndmodgames.futtoboru.data.Player p = squad.get(id);
+                    return p == null ? null : com.rndmodgames.futtoboru.engine.team.TeamSheets.nameOf(p);
+                });
     }
 
     public void closeKeys() {

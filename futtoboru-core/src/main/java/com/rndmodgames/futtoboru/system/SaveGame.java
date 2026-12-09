@@ -393,6 +393,8 @@ public class SaveGame implements Serializable {
      * {@code country/@} = the day they were computed. Empty until first read; optional in saves.
      */
     private java.util.Map<String, String> blocs = new java.util.TreeMap<>();
+    /** ASM-10 (D89): the presidency's politics state (saveVersion 17; null in an older save or until first written). */
+    private com.rndmodgames.futtoboru.engine.era.PoliticsState politics;
     /** W-13: the delegate's Standing points (0-100); null until a vote or a tabled motion first moves it. Optional. */
     private Integer delegateStanding;
     /** DELEG-01: the standing delegation policies of every club (engine/inbox/InboxDelegate). Optional in saves. */
@@ -667,6 +669,15 @@ public class SaveGame implements Serializable {
             blocs = new java.util.TreeMap<>();
         }
         return blocs;
+    }
+
+    /** @return the politics state (ASM-10), or null; write through {@code PoliticsState.of} */
+    public com.rndmodgames.futtoboru.engine.era.PoliticsState getPolitics() {
+        return politics;
+    }
+
+    public void setPolitics(com.rndmodgames.futtoboru.engine.era.PoliticsState politics) {
+        this.politics = politics;
     }
 
     /** W-13: the delegate's Standing points, or null when never moved (read through {@code engine.era.Delegate}) */

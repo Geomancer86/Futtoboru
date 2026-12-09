@@ -174,13 +174,14 @@ public final class CommitteeManager {
             }
         }
 
+        // ASM-08 (D31): the player's stand (and every AI club's slates) at the club's election, on its dated day; first,
+        // so that the same day's confidence vote below cannot dismiss him before his own vote is held and answered
+        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.day(game, club, today, root);
+
         // MGR-12: a comision directiva's socios vote on its election day (may seat a new comision, dismiss the top post)
         if (ComisionElections.day(game, club, c, today, root, staff)) {
             holder = judgedId(game, club);
         }
-
-        // ASM-08: the player's stand (and every AI club's slates) at the club's election, on its dated day
-        com.rndmodgames.futtoboru.engine.era.ClubBoardElection.day(game, club, today, root);
 
         boolean newSeason = c.getSeasonYear() == null || c.getSeasonYear() < year;
         RouteGoals.closeSeason(game, club, c, year, today, ours, messages); // ARG67-10b: no dangling objective
@@ -387,7 +388,10 @@ public final class CommitteeManager {
         c.setKeepBalancePositive(balance.signum() >= 0);
 
         League league = leagueOf(game, club);
-        List<Club> members = league != null && league.getLeagueClubs() != null ? league.getLeagueClubs() : List.of();
+        // FIX-ARGREV-07b: a division in sections is decided in the club's own zone: its size, rank and place
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone = com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, today);
+        List<Club> members = zone != null ? zone.view().getLeagueClubs()
+                : league != null && league.getLeagueClubs() != null ? league.getLeagueClubs() : List.of();
         if (league == null) {
             c.setTargetPosition(null);
             c.setLeagueSize(null);
@@ -401,7 +405,9 @@ public final class CommitteeManager {
             c.setTargetPosition(target(game, club, league, n, base, sizeRank));
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
-            c.setCupTiesExpected("leading".equals(c.getStanding()) ? 1 : 0);
+            // FIX-ARGREV-07: no cup tie asked in a season with no cup of the club's country (Copa Argentina 1965-68)
+            c.setCupTiesExpected("leading".equals(c.getStanding())
+                    && !com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 1 : 0);
         }
         // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
@@ -478,8 +484,10 @@ public final class CommitteeManager {
         if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()) {
             return null;
         }
-        int n = league.getLeagueClubs().size();
-        int sizeRank = sizeRank(club, league.getLeagueClubs());
+        com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone = com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, game.getGameDate());
+        List<Club> members = zone != null ? zone.view().getLeagueClubs() : league.getLeagueClubs();
+        int n = members.size();
+        int sizeRank = sizeRank(club, members);
         int base = place != null ? (int) Math.round((sizeRank + place) / 2.0) : sizeRank;
         return target(game, club, league, n, base, sizeRank);
     }
@@ -695,8 +703,10 @@ public final class CommitteeManager {
         // the League place against the target
         if (c.getTargetPosition() != null && league != null && club.getMatchesPlayed() != null
                 && club.getMatchesPlayed() >= LEAGUE_GAMES_BEFORE_PLACE_COUNTS) {
-            List<Club> table = tables.computeIfAbsent(league.getId(),
-                    id -> new LeagueStandingsManager().calculateStandings(league));
+            com.rndmodgames.futtoboru.engine.season.LeagueSections.Zone zone = com.rndmodgames.futtoboru.engine.season.LeagueSections.zoneOf(league, club, to);
+            List<Club> table = zone != null ? new LeagueStandingsManager().calculateStandings(zone.view())
+                    : tables.computeIfAbsent(league.getId(),
+                            id -> new LeagueStandingsManager().calculateStandings(league));
             int place = 0;
             for (int i = 0; i < table.size(); i++) {
                 if (club.getId().equals(table.get(i).getId())) {
@@ -1030,7 +1040,7 @@ public final class CommitteeManager {
         Log.info(Log.ENGINE_GAME, "CommitteeManager", club.getName() + " " + Season.label(year) + " judged: "
                 + delta + ", confidence " + c.getConfidence() + ", balance " + c.getStartBalance() + " -> " + balance);
         if (ours && messages != null) {
-            Message m = letter(game, club, c, MSG_REVIEW, today, "msg_committee_review_title", "msg_committee_review_text", Season.label(year),
+            Message m = letter(game, club, c, MSG_REVIEW, today, "msg_committee_review_title", "msg_committee_review_text", Season.shown(year),
                     lines.toString().trim(), LanguageModLoader.getValue(Committee.confidenceKey(c.getConfidence())));
             messages.deliverMessage(m);
         }
@@ -1102,6 +1112,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.addAll(RouteGoals.lines(game, c)); // ARG67-10
+        lines.addAll(RouteGoals.feederLines(game, club, c, c.getSeasonYear())); // FIX-ARGREV-07: the league's road on
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
         if (ours(game, club) && c.getTargetPosition() != null) {
@@ -1120,7 +1131,7 @@ public final class CommitteeManager {
         }
         Person secretary = person(game, c.getSecretaryId());
         return letter(game, club, c, MSG_EXPECTATIONS, today, "msg_committee_expectations_title", "msg_committee_expectations_text",
-                secretary != null ? fullName(secretary) : "", Season.label(c.getSeasonYear()),
+                secretary != null ? fullName(secretary) : "", Season.shown(c.getSeasonYear()),
                 lines.toString().trim());
     }
 

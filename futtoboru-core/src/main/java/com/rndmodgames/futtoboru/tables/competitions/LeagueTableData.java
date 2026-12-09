@@ -53,7 +53,8 @@ public final class LeagueTableData {
                 : com.rndmodgames.futtoboru.engine.season.LeagueSections.sections(league, now)) {
             League part = com.rndmodgames.futtoboru.engine.season.LeagueSections.part(league,
                     com.rndmodgames.futtoboru.engine.season.LeagueSections.clubsOf(league, s));
-            out.add(new Section(s.getName(), rows(part, own)));
+            String name = com.rndmodgames.futtoboru.engine.season.LeagueSections.nameOf(s);
+            out.add(new Section(name, rows(part, own)));
         }
         return out;
     }

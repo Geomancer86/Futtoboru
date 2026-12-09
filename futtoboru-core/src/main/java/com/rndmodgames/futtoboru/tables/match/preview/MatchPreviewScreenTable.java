@@ -399,6 +399,8 @@ public class MatchPreviewScreenTable extends VisTable {
     /** CONT-12: the line saying the competition's own rules allow no substitute (tests). */
     public static final String BENCH_RULE_NAME = "preview-bench-rule";
     public static final String HUB_STEP_NAME = "hub-step-";
+    /** REV65-15: the line saying how sure the committee's forecast is (tests) */
+    public static final String FORECAST_SURE = "preview-forecast-sure", FORECAST_LEAD = "preview-forecast-lead";
     /** Prefix of the names of the hub's step state words (the step's enum name follows). */
     public static final String HUB_STATE_NAME = "hub-state-";
     /** Name of the opposition card, and of its "Back to the match" button. */
@@ -1406,12 +1408,27 @@ public class MatchPreviewScreenTable extends VisTable {
             case EVEN -> LanguageModLoader.getValue("preview_committee_thinks_even");
             case UNKNOWN -> LanguageModLoader.getValue("preview_committee_thinks_unknown");
         };
+        // REV65-15 (D46): a forecast, not the result: how sure the committee is, in words and stars
+        int sure = MatchPreviewData.forecastSure(hv, av);
         VisTable card = new VisTable(true);
         card.setBackground(CompetitionUi.card());
         card.pad(UiTheme.space("sm"));
+        VisLabel lead = new WrapLabel(LanguageModLoader.getValue("preview_forecast_lead"));
+        lead.setName(FORECAST_LEAD);
+        lead.setColor(UiTheme.color("text.muted"));
+        card.add(lead).colspan(3).center().row();
         VisLabel heading = new WrapLabel(view);
         heading.setColor(UiTheme.color("text.heading"));
         card.add(heading).colspan(3).center().row();
+        if (sure > 0) {
+            VisLabel sureLine = new WrapLabel(com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.withText(
+                    LanguageModLoader.format("preview_forecast_sure", LanguageModLoader
+                            .getValue(MatchPreviewData.forecastSureKey(sure))),
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.whole(sure)));
+            sureLine.setName(FORECAST_SURE);
+            sureLine.setColor(UiTheme.color("text.muted"));
+            card.add(sureLine).colspan(3).center().row();
+        }
         strengthRow(card, home, hv, home == mine ? TeamStrength.of(homeSheet, TeamSheets.squadById(home)) : null);
         strengthRow(card, away, av, away == mine ? TeamStrength.of(awaySheet, TeamSheets.squadById(away)) : null);
         this.row();

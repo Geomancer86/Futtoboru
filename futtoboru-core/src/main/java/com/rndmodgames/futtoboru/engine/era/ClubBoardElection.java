@@ -99,6 +99,15 @@ public final class ClubBoardElection {
         }
     }
 
+    /** ASM-08c: the mean trust (0..1) of the socios blocs in the player's chair at this club, for the confidence vote */
+    public static double seatTrust(SaveGame game, Club club) {
+        double sum = 0;
+        for (String bloc : BLOCS.keySet()) {
+            sum += BlocVote.trust(game, bodyId(club), bloc);
+        }
+        return sum / BLOCS.size();
+    }
+
     /** the office and platform the player stands on, or null */
     public static String[] standing(SaveGame game, Club club) {
         String s = game.getBlocs().get("clubboard/stand/" + bodyId(club));

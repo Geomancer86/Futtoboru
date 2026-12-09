@@ -45,6 +45,7 @@ import com.rndmodgames.futtoboru.ui.UiDialogs;
 import com.rndmodgames.futtoboru.ui.UiFit;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.futtoboru.ui.WrapRow;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -465,10 +466,8 @@ public class TacticSheetScreenTable extends VisTable {
     /** a setting's steps as toggle buttons, wrapped into rows no wider than {@code maxRow} */
     private VisTable notches(Tactic t, Setting s, int season, float maxRow) {
         VisTable rows = new VisTable();
-        VisTable row = new VisTable(true);
-        float width = 0;
+        WrapRow row = new WrapRow(UiTheme.space("xs"), UiTheme.space("xxs")); // REV65-12: wraps at its width at layout
         Step current = TacticSheetView.stepOf(t, s, catalogue);
-        float gap = UiTheme.space("xs");
         boolean modern = modern();
         String country = country();
         boolean anachronism = TacticEra.anachronism(save);
@@ -514,16 +513,9 @@ public class TacticSheetScreenTable extends VisTable {
                     choose(step);
                 }
             });
-            float w = b.getPrefWidth();
-            if (width > 0 && width + gap + w > maxRow) {
-                rows.add(row).left().row();
-                row = new VisTable(true);
-                width = 0;
-            }
-            row.add(b).left();
-            width += (width > 0 ? gap : 0) + w;
+            row.addActor(b);
         }
-        rows.add(row).left();
+        rows.add(row).left().maxWidth(maxRow);
         return rows;
     }
 

@@ -28,6 +28,7 @@ class AiModernTests {
 
     private static final LocalDateTime D1968 = LocalDateTime.of(1968, 3, 10, 15, 0);
     private static final LocalDateTime D1966 = LocalDateTime.of(1966, 3, 10, 15, 0);
+    private static final LocalDateTime D1967 = LocalDateTime.of(1967, 10, 10, 15, 0);
     private static final LocalDateTime D1971 = LocalDateTime.of(1971, 3, 10, 15, 0);
     private static final LocalDateTime D1890 = LocalDateTime.of(1890, 10, 4, 15, 0);
 
@@ -148,6 +149,56 @@ class AiModernTests {
         assertNull(played(leeds, null, D1890).getStep("leadPlay"), "no leadPlay before the modern sheet");
         assertNull(choose(club(903, "x", "england", "cautious"), club(904, "y", "england", null), D1890).sheet()
                 .getSetPieceTakers());
+    }
+
+    @Test
+    void tac66_21_aSourcedSideKeepsItsShapeRolesAndTraitInItsSpanOnly() {
+        AiLeanings.Identity celtic = AiLeanings.loadDefault().identity("celtic", java.time.LocalDate.of(1967, 5, 1));
+        assertNotNull(celtic);
+        assertEquals(TeamShape.FOUR_TWO_FOUR, celtic.shape());
+        assertEquals("overlap", celtic.settings().get("fullBacks"));
+        assertEquals("attacking", celtic.trait());
+        assertTrue(celtic.roles().contains("overlap"));
+        assertTrue(celtic.tags().contains("attack first"));
+        assertNull(AiLeanings.loadDefault().identity("celtic", java.time.LocalDate.of(1969, 5, 1)), "outside its span");
+
+        // the identity's trait leads, whatever the club's own manager: Celtic plays the attacking lean
+                Tactic cautious = played(club(1000, "celtic", "scotland", "cautious"), null, D1967);
+        assertEquals("overlap", cautious.getStep("fullBacks"));
+        assertEquals(played(club(1001, "celtic", "scotland", "attacking"), null, D1967), cautious,
+                "the identity's trait replaces the club's own manager's");
+        Tactic outside = played(club(1100, "celtic", "scotland", "cautious"), null, LocalDateTime.of(1971, 3, 10, 15, 0));
+        assertNull(outside.getStep("fullBacks"), "outside the span it falls back to today's logic");
+
+        // the identity's role goes to the best-fitting man even below the skill minimum; same seed, same choice
+        Club c = club(1200, "celtic", "scotland", null);
+        Tactic a = played(c, null, D1967);
+        assertTrue(a.getRoles().containsValue("overlap"), a.getRoles().toString());
+        assertEquals(a, played(club(1201, "celtic", "scotland", null), null, D1967));
+    }
+
+    @Test
+    void tac66_21_everyIdentityRowHasASourceAndKnownRolesAndTraits() {
+        AiLeanings data = AiLeanings.loadDefault();
+        com.rndmodgames.futtoboru.engine.tactics.RoleCatalogue roles =
+                com.rndmodgames.futtoboru.engine.tactics.RoleCatalogue.loadDefault();
+        int rows = 0;
+        for (String club : List.of("racing-club-avellaneda", "estudiantes-la-plata", "internazionale-milano", "leeds-united",
+                "liverpool", "celtic", "san-lorenzo-de-almagro", "club-atletico-independiente",
+                "river-plate-buenos-aires", "boca-juniors", "tottenham-hotspur", "everton", "derby-county", "benfica")) {
+            assertTrue(!data.rows(club).isEmpty(), club);
+            for (AiLeanings.Row r : data.rows(club)) {
+                rows++;
+                assertTrue(!r.sourceRef().isBlank() && List.of("H", "M", "L").contains(r.sourceTag()), club);
+                for (String role : r.roles()) {
+                    assertNotNull(roles.role(role), club + " role " + role);
+                }
+                if (r.trait() != null) {
+                    assertNotNull(data.trait(r.trait()), club + " trait " + r.trait());
+                }
+            }
+        }
+        assertTrue(rows >= 20, "rows: " + rows);
     }
 
     // ---------------------------------------------------------------------------------------------- helpers

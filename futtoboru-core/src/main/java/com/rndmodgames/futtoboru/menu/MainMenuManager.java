@@ -128,6 +128,7 @@ public class MainMenuManager {
     private com.rndmodgames.futtoboru.tables.recruitment.ShortlistScreenTable shortlistScreenTable = null;
     // UI-REG registrations and approaches
     private com.rndmodgames.futtoboru.tables.recruitment.RegistrationsScreenTable registrationsScreenTable = null;
+    private com.rndmodgames.futtoboru.tables.recruitment.TransfersScreenTable transfersScreenTable = null;
     /** screen numbers already reported as having no screen (logged once each) */
     private final java.util.Set<GameScreenId> unsetScreensLogged = new java.util.HashSet<>();
 
@@ -267,6 +268,8 @@ public class MainMenuManager {
         shortlistScreenTable.setMenuManager(this);
         registrationsScreenTable = new com.rndmodgames.futtoboru.tables.recruitment.RegistrationsScreenTable(game);
         registrationsScreenTable.setMenuManager(this);
+        transfersScreenTable = new com.rndmodgames.futtoboru.tables.recruitment.TransfersScreenTable(game);
+        transfersScreenTable.setMenuManager(this);
 
         // Set menu manager references
         clubBrowserScreenTable.setMenuManager(this);
@@ -278,7 +281,7 @@ public class MainMenuManager {
         
         
         // set the current screen by default; a drill-down (e.g. back from Settings) can still go Back to its entry
-        history.reset(MenuEntries.entryScreenFor(navigation.current()));
+        history.reset(MenuEntries.entryScreenFor(navigation.current(), menuHub));
         setActiveMainScreen(navigation.current());
         
         /**
@@ -297,6 +300,7 @@ public class MainMenuManager {
         entryButtons.clear();
         menuForClub = isManager();
         menuForNation = MenuEntries.hasNationalPost(currentGame);
+        menuHub = hubRung();
 
         int lastGroup = -1;
         for (final MenuEntry entry : menuEntries()) {
@@ -342,10 +346,22 @@ public class MainMenuManager {
     private boolean menuForClub;
     /** NAT-14a: whether the left menu was built with the national desk (a post taken or given up rebuilds it) */
     private boolean menuForNation;
+    /** REV65-13: whether the left menu was built with the Transfers hub (a role rung above the base one) */
+    private boolean menuHub;
+
+    /** REV65-13: true when the owner's club runs on a role rung above the base one (the rung is data, never a name here) */
+    private boolean hubRung() {
+        if (currentGame == null || !isManager()) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.data.Club club = currentGame.getCurrentClub();
+        String rung = com.rndmodgames.futtoboru.engine.club.RoleTitles.rungOf(currentGame, club);
+        return !com.rndmodgames.futtoboru.engine.club.ClubRoles.BASE.equals(rung);
+    }
 
     /** NAT-14a: the left menu's entries for the owner's posts now (club and/or national side) */
     private java.util.List<MenuEntry> menuEntries() {
-        return MenuEntries.forPosts(isManager(), MenuEntries.hasNationalPost(currentGame));
+        return MenuEntries.forPosts(isManager(), MenuEntries.hasNationalPost(currentGame), hubRung());
     }
 
     /** @return true if the owner works at a club (the club menu), false for the job-seeker menu (J-01) */
@@ -594,7 +610,7 @@ public class MainMenuManager {
 
     /** Highlights the menu entry of the current screen and shows or hides the Back button. */
     private void syncMenuState() {
-        GameScreenId active = MenuEntries.entryScreenFor(navigation.current());
+        GameScreenId active = MenuEntries.entryScreenFor(navigation.current(), menuHub);
         for (Map.Entry<GameScreenId, VisTextButton> e : entryButtons.entrySet()) {
             e.getValue().setChecked(e.getKey() == active);
         }
@@ -1017,6 +1033,17 @@ public class MainMenuManager {
             parentTable.add(shortlistScreenTable).grow();
             break;
 
+        case TRANSFERS:
+            // REV65-13: the hub of buying and selling
+            if (currentClub == null) {
+                redirectTo(GameScreenId.HOME);
+                return;
+            }
+            transfersScreenTable.setCurrentClub(currentClub);
+            transfersScreenTable.updateDynamicComponents();
+            parentTable.add(transfersScreenTable).grow();
+            break;
+
         case REGISTRATIONS:
             // UI-REG: read-only list of registrations, approaches, offers and watch trips
             if (currentClub == null) {
@@ -1030,11 +1057,7 @@ public class MainMenuManager {
 
         case SCHEDULE:
 
-            /**
-             * TODO: fix the calendar/fixtures screen not filling the complete width until we click or do continue game.
-             *  NOTE: issue seems related to the scrollbars
-             */
-            
+            // REV65-14: the page reserves its scroll bar's lane (MonthView.page), so its width is right on the first frame
             // Set the Club for the Schedule Screen
             // NOTE: Redirect to home if unemployed (no club)
             if (currentClub == null) {
@@ -1405,10 +1428,10 @@ public class MainMenuManager {
 
         // G-05: the committee dismissed the secretary (or he took a post): the menu follows, and a club screen
         // without a club goes Home
-        if (menuForClub != isManager() || menuForNation != MenuEntries.hasNationalPost(currentGame)) {
+        if (menuForClub != isManager() || menuForNation != MenuEntries.hasNationalPost(currentGame) || menuHub != hubRung()) {
             setDynamicButtonsMenu();
             if (!isManager() && menuEntries().stream()
-                    .noneMatch(e -> e.screen() == MenuEntries.entryScreenFor(navigation.current()))) {
+                    .noneMatch(e -> e.screen() == MenuEntries.entryScreenFor(navigation.current(), menuHub))) {
                 openMenuEntry(GameScreenId.HOME);
                 return;
             }
@@ -1454,6 +1477,10 @@ public class MainMenuManager {
 
         case REGISTRATIONS:
             registrationsScreenTable.updateDynamicComponents();
+            break;
+
+        case TRANSFERS:
+            transfersScreenTable.updateDynamicComponents(); // REV65-13: a bid answered shows at once
             break;
         
         case AUTHORITY:

@@ -67,7 +67,15 @@ public enum TeamShape {
     /** TAC65-02: catenaccio (1-4-3-2): a sweeper behind a back four, three in midfield, two strikers. */
     CATENACCIO("1-4-3-2", Position.GOALKEEPER, Position.SWEEPER, Position.FULL_BACK, Position.CENTRE_HALF,
             Position.CENTRE_HALF, Position.FULL_BACK, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF,
-            Position.STRIKER, Position.STRIKER);
+            Position.STRIKER, Position.STRIKER),
+
+    /**
+     * TAC66-22: the libero line (1-3-3-3): a sweeper behind three markers, three in midfield, a winger, a striker
+     * and a winger. Italy's catenaccio of the early 1960s as the design table writes it (TACTICS_MODERN.md 10.1).
+     */
+    ONE_THREE_THREE_THREE("1-3-3-3", Position.GOALKEEPER, Position.SWEEPER, Position.FULL_BACK,
+            Position.CENTRE_HALF, Position.FULL_BACK, Position.WING_HALF, Position.WING_HALF, Position.WING_HALF,
+            Position.RIGHT_WING, Position.STRIKER, Position.LEFT_WING);
 
     /** Places on a team sheet. */
     public static final int SLOTS = 11;

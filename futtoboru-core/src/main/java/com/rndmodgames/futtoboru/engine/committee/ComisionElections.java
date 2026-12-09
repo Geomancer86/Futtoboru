@@ -13,6 +13,7 @@ import com.rndmodgames.futtoboru.data.MessageCategory;
 import com.rndmodgames.futtoboru.data.MessagePriority;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.club.ClubPowers;
+import com.rndmodgames.futtoboru.engine.era.ClubBoardElection;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -63,6 +64,10 @@ public final class ComisionElections {
     static final double DISMISS_SLOPE = 0.01;
     static final double DISMISS_MIN = 0.25;
     static final double DISMISS_MAX = 0.9;
+    /** ASM-08c: a board seat takes this off the dismissal chance, and his blocs' mean trust takes {@link #SEAT_TRUST} of it more */
+    static final double SEAT_RELIEF = 0.1;
+    static final double SEAT_TRUST = 0.3;
+    static final double SEAT_MIN = 0.05;
     /** a re-elected comision's confidence lifts by this; a new comision starts at {@link #NEW_CONFIDENCE} */
     static final int KEPT_BONUS = 3;
     static final int NEW_CONFIDENCE = 45;
@@ -131,6 +136,19 @@ public final class ComisionElections {
         return Math.max(DISMISS_MIN, Math.min(DISMISS_MAX, DISMISS_BASE + (50 - confidence) * DISMISS_SLOPE));
     }
 
+    /**
+     * ASM-08c: the same chance for the man judged at {@code club}: a player who holds a board seat is judged by the
+     * comision his own blocs helped seat, so his trust in them counts (placeholder weights, D30).
+     */
+    public static double dismissChance(SaveGame game, Club club, int confidence) {
+        double base = dismissChance(confidence);
+        if (game == null || club != game.getCurrentClub()
+                || ClubBoardElection.NONE.equals(ClubBoardElection.held(game, club))) {
+            return base;
+        }
+        return Math.max(SEAT_MIN, base - SEAT_RELIEF - SEAT_TRUST * ClubBoardElection.seatTrust(game, club));
+    }
+
     // ------------------------------------------------------------------------------------------------ the day
 
     /**
@@ -188,11 +206,19 @@ public final class ComisionElections {
             c.setConfidence(NEW_CONFIDENCE);
             c.setWarnings(0);
             c.setLastWarning(null);
-            if (top != null && !grace && draw < dismissChance(confidence)) {
-                e.setWhy(confidence < CommitteeManager.WARNING_BELOW ? "comision_why_results" : "comision_why_own_man");
-                e.setDismissed(CommitteeManager.fullName(top));
-                c.setSecretaryId(topId);
-                CommitteeManager.dismiss(game, club, c, today, ours, staff, top, null);
+            String office = ours ? ClubBoardElection.held(game, club) : ClubBoardElection.NONE;
+            if (top != null && !grace && draw < dismissChance(game, club, confidence)) {
+                if (ClubBoardElection.PRESIDENT.equals(office)) {
+                    // ASM-08c: a president is never dismissed by his own comision: he chooses, by one inbox letter
+                    e.setWhy("comision_why_president");
+                    PresidentChoice.ask(game, club, today);
+                } else {
+                    e.setWhy(!ClubBoardElection.NONE.equals(office) ? "comision_why_seat_board"
+                            : confidence < CommitteeManager.WARNING_BELOW ? "comision_why_results" : "comision_why_own_man");
+                    e.setDismissed(CommitteeManager.fullName(top));
+                    c.setSecretaryId(topId);
+                    CommitteeManager.dismiss(game, club, c, today, ours, staff, top, null);
+                }
             } else {
                 e.setWhy(top == null ? "comision_why_empty" : grace ? "comision_why_grace" : "comision_why_spared");
             }

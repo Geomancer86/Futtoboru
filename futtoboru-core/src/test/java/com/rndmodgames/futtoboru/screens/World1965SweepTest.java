@@ -62,6 +62,11 @@ class World1965SweepTest {
     private static final float[][] SIZES = { { UiScale.AUTO, 1f, 1280, 720 }, { UiScale.AUTO, 1f, 1920, 1080 },
             { UiScale.AUTO, 1f, 2560, 1440 } };
 
+    /** REV65-12: the sizes of the extra screens: the smallest window the game supports and its double-density half */
+    private static final float[][] SMALL_SIZES = { { UiScale.AUTO, 1f, 1280, 720 }, { UiScale.AUTO, 1f, 960, 540 } };
+    /** REV65-12: when set, only the targets whose name matches are swept */
+    private static java.util.function.Predicate<String> only;
+
     private static final HeadlessGl.SizedGraphics graphics = new HeadlessGl.SizedGraphics();
     private static GL20 previousGl;
     private static Graphics previousGraphics;
@@ -109,8 +114,183 @@ class World1965SweepTest {
         }
     }
 
+
+    /**
+     * REV65-12: the tactics board, the team sheet and the match hub of a 1965 club whose whole squad has long names, at
+     * 1280x720 and 960x540: nothing cut, past the edge or sideways.
+     */
+    @Test
+    void tacticsWithAFullXiAndLongNamesFit() throws Exception {
+        ScreenSweepTest.loadBundle();
+        List<String> findings = new ArrayList<>();
+        for (String[] career : new String[][] { { "1965-66", "england", "liverpool" }, { "1965", "argentina", "boca-juniors" } }) {
+            SaveGame game = startCareer(career[0], career[1], career[2],
+                    career[1].equals("england") ? List.of("england", "scotland") : List.of(career[1]), false);
+            int n = 0;
+            for (Player p : game.getCurrentClub().getPlayers()) {
+                if (p.getPerson() != null) {
+                    p.getPerson().setName("Bartholomew Cuthbert");
+                    p.getPerson().setLastname("Featherstonehaugh-Wolverhampton " + (++n));
+                }
+            }
+            only = name -> {
+                String lower = name.toLowerCase();
+                return lower.contains("tactic") || lower.contains("team sheet") || lower.contains("match hub")
+                        || lower.contains("squad");
+            };
+            try {
+                for (float[] size : SMALL_SIZES) {
+                    sweep(application, game, career[0] + " long names", size, false, findings);
+                }
+            } finally {
+                only = null;
+            }
+        }
+        if (!findings.isEmpty()) {
+            fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+        }
+    }
+
+    /** REV65-12: New Career (every step, the 1965 starts) at 1280x720 and 960x540 */
+    @Test
+    void newCareerStepsFitForThe1965Starts() throws Exception {
+        ScreenSweepTest.loadBundle();
+        List<String> findings = new ArrayList<>();
+        startCareer("1965-66", "england", "liverpool", List.of("england", "scotland"), false); // the headless application
+        com.badlogic.gdx.graphics.g2d.Batch batch = (com.badlogic.gdx.graphics.g2d.Batch) java.lang.reflect.Proxy
+                .newProxyInstance(com.badlogic.gdx.graphics.g2d.Batch.class.getClassLoader(),
+                        new Class<?>[] { com.badlogic.gdx.graphics.g2d.Batch.class },
+                        (proxy, method, args) -> method.getReturnType() == boolean.class ? false
+                                : method.getReturnType() == int.class ? 0
+                                        : method.getReturnType() == float.class ? 0f : null);
+        for (float[] size : SMALL_SIZES) {
+            UiScale.setSetting(size[0]);
+            UiScale.setSystemScale(size[1]);
+            graphics.set((int) size[2], (int) size[3]);
+            NewCareerScreen screen = new NewCareerScreen(application,
+                    new com.badlogic.gdx.scenes.scene2d.Stage(new com.badlogic.gdx.utils.viewport.ScreenViewport(), batch));
+            try {
+                screen.stage().getViewport().update((int) size[2], (int) size[3], true);
+                Set<String> seen = new LinkedHashSet<>();
+                for (int pick : new int[] { 12, 13 }) { // the 1965 and the 1965-66 starts
+                    screen.pickSeasonAt(pick);
+                    for (int step = 0; step < NewCareerScreen.STEPS; step++) {
+                        screen.buildStepNow(step, step == NewCareerScreen.MANAGER);
+                        String where = "new career " + (int) size[2] + "x" + (int) size[3] + " start " + pick + " step "
+                                + step;
+                        settle(screen.stage().getRoot());
+                        ScreenSweepTest.check(screen.stage(), where, findings);
+                        clipped(screen.stage().getRoot(), where, findings, seen);
+                    }
+                }
+            } finally {
+                screen.dispose();
+            }
+        }
+        if (!findings.isEmpty()) {
+            fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+        }
+    }
+
+    /**
+     * REV65-12: the watch screen (ECS) of a 1965 career's first match at 1280x720 and 960x540: the pre-match card,
+     * kick-off, the orders pop-out, the live team sheets, the keys overlay and the full-time panel.
+     */
+    @Test
+    void watchScreenFitsAt1280And960() throws Exception {
+        ScreenSweepTest.loadBundle();
+        List<String> findings = new ArrayList<>();
+        SaveGame game = startCareer("1965-66", "england", "liverpool", List.of("england", "scotland"), true);
+        FuttoboruGameEngine engine = application.getGameEngine();
+        for (int days = 0; days < 400 && engine.getNextGameAction() != FuttoboruGameEngine.MATCH_PREVIEW_ACTION; days++) {
+            for (Message m : game.getAllMessages()) {
+                if (m != null && Boolean.TRUE.equals(m.getIsMandatory()) && !Boolean.TRUE.equals(m.getIsRead())) {
+                    m.setIsRead(true);
+                    m.setIsMandatory(false);
+                }
+            }
+            engine.continueGame();
+        }
+        if (!com.rndmodgames.futtoboru.ui.UiTheme.isLoaded()) {
+            com.rndmodgames.futtoboru.ui.UiTheme.loadDefault();
+        }
+        FuttoboruGameEngine.WatchSession session = application.getGameEngine().startWatch();
+        if (session == null) {
+            fail("the first match of 1965-66 cannot be watched");
+        }
+        com.rndmodgames.futtoboru.match.watch.MatchWatchView view = new com.rndmodgames.futtoboru.match.watch.MatchWatchView(
+                application, session, () -> {
+                });
+        try {
+            com.badlogic.gdx.scenes.scene2d.Stage stage = watchStage(view);
+            Set<String> seen = new LinkedHashSet<>();
+            watchMoment(view, stage, "pre-match", 3, findings, seen);
+            view.skipIntro();
+            watchMoment(view, stage, "kick-off", 30, findings, seen);
+            view.openOrders();
+            watchMoment(view, stage, "orders pop-out", 3, findings, seen);
+            view.closeOrders();
+            view.toggleSheets();
+            watchMoment(view, stage, "team sheets", 3, findings, seen);
+            view.toggleSheets();
+            view.openKeys();
+            watchMoment(view, stage, "keys overlay", 3, findings, seen);
+            view.closeKeys();
+            view.skip();
+            for (int i = 0; i < 20000 && !session.watched().live().finished(); i++) {
+                view.render(1f / 30f);
+            }
+            view.skipOutro();
+            watchMoment(view, stage, "full time", 10, findings, seen);
+        } finally {
+            view.dispose();
+        }
+        if (!findings.isEmpty()) {
+            fail(findings.size() + " finding(s):\n  " + String.join("\n  ", findings));
+        }
+    }
+
+    private static com.badlogic.gdx.scenes.scene2d.Stage watchStage(
+            com.rndmodgames.futtoboru.match.watch.MatchWatchView view) throws ReflectiveOperationException {
+        Field f = com.rndmodgames.futtoboru.match.watch.MatchWatchView.class.getDeclaredField("stage");
+        f.setAccessible(true);
+        return (com.badlogic.gdx.scenes.scene2d.Stage) f.get(view);
+    }
+
+    private static void watchMoment(com.rndmodgames.futtoboru.match.watch.MatchWatchView view,
+            com.badlogic.gdx.scenes.scene2d.Stage stage, String moment, int frames, List<String> findings,
+            Set<String> seen) {
+        for (float[] size : SMALL_SIZES) {
+            UiScale.setSetting(size[0]);
+            UiScale.setSystemScale(size[1]);
+            graphics.set((int) size[2], (int) size[3]);
+            view.resize((int) size[2], (int) size[3]);
+            for (int i = 0; i < frames; i++) {
+                view.render(1f / 30f);
+            }
+            String where = "watch " + (int) size[2] + "x" + (int) size[3] + " " + moment;
+            settle(stage.getRoot());
+            ScreenSweepTest.check(stage, where, findings);
+            clipped(stage.getRoot(), where, findings, seen);
+        }
+    }
+
     private void sweepCareer(String seasonId, String country, String club, List<String> countries, boolean midSeason,
             List<String> findings) throws Exception {
+        SaveGame game = startCareer(seasonId, country, club, countries, false);
+        Futtoboru app = application;
+        if (midSeason) {
+            playForward(app, game);
+        }
+        addLongLetter(game);
+        for (float[] size : SIZES) {
+            sweep(app, game, seasonId + (midSeason ? " mid-season" : ""), size, midSeason, findings);
+        }
+    }
+
+    /** the headless application, a sized no-op GL, VisUI and a new career of the choices (REV65-12: ECS or instant) */
+    private SaveGame startCareer(String seasonId, String country, String club, List<String> countries, boolean ecs)
+            throws Exception {
         DatabaseLoader.chooseStartSeason(null);
         DatabaseLoader.resetDatabaseLoaderInstance();
         if (application == null) {
@@ -150,15 +330,9 @@ class World1965SweepTest {
         SaveGame game = new NewCareerBuilder(app).start(new NewCareerChoices().season(season).manager(owner)
                 .countries(selected).startingCountry(home)
                 .profession(db.getProfessionByDataId(Profession.MANAGER)).club(db.getClubByDataId(club))
-                .ecsEngine(false).seed(SEED));
+                .ecsEngine(ecs).seed(SEED));
         app.getSession().navigation().reset();
-        if (midSeason) {
-            playForward(app, game);
-        }
-        addLongLetter(game);
-        for (float[] size : SIZES) {
-            sweep(app, game, seasonId + (midSeason ? " mid-season" : ""), size, midSeason, findings);
-        }
+        return game;
     }
 
     /** the Continue button day by day (letters read, the club's match played from its preview) until a few weeks in */
@@ -324,6 +498,9 @@ class World1965SweepTest {
             }, GameScreenId.INBOX));
             Set<String> seen = new LinkedHashSet<>();
             for (ScreenSweepTest.Target target : targets) {
+                if (only != null && !only.test(target.name())) {
+                    continue;
+                }
                 String where = config + " " + target.name();
                 try {
                     target.open().accept(screen.menuManager);

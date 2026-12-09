@@ -416,7 +416,7 @@ public final class AnnualMeeting {
         m.setCategory(MessageCategory.JOB);
         m.setMessageType(MSG_MEETING);
         m.setPriority(MessagePriority.URGENT);
-        m.setTitle(LanguageModLoader.format("agm_letter_title", Season.label(r.getSeasonYear())));
+        m.setTitle(LanguageModLoader.format("agm_letter_title", Season.shown(r.getSeasonYear())));
         String text = LanguageModLoader.format("agm_letter_text", club.getName(), GameFormat.mediumDate(now.toLocalDate()));
         String motion = companyMotionText(r, r.getHeld() != null ? r.getHeld() : now);
         if (motion != null) { // GRD-03c: the minutes record the motion
@@ -542,7 +542,7 @@ public final class AnnualMeeting {
                 m.setCategory(MessageCategory.JOB);
                 m.setMessageType(MSG_SILENCE);
                 m.setPriority(MessagePriority.NORMAL);
-                m.setTitle(LanguageModLoader.format("agm_silence_title", Season.label(r.getSeasonYear())));
+                m.setTitle(LanguageModLoader.format("agm_silence_title", Season.shown(r.getSeasonYear())));
                 m.setPlainTextMessage(accept ? LanguageModLoader.format("agm_silence_consent", club != null ? club.getName() : "")
                         : LanguageModLoader.format("agm_silence_resigned", club != null ? club.getName() : ""));
                 m.setActionData(r.getClubId());

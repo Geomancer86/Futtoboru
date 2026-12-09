@@ -90,7 +90,7 @@ public class HomeScreenTable extends VisTable {
             // QOL2-U7: three columns and two rows under the desk card, so every widget shows above the fold at 1280x720
             cards.add(businessCard(dashboard)).colspan(3); // QOL-01: the first card, across the columns
             cards.row();
-            VisTable week = managerWeekCard(dashboard); // GP-06: the manager rung only; 1888 keeps its layout
+            VisTable week = managerWeekCard(dashboard); // GP-06 / REV65-10: the manager rung only; 1888 keeps its layout
             if (week != null) {
                 cards.add(week).colspan(3);
                 cards.row();
@@ -387,12 +387,18 @@ public class HomeScreenTable extends VisTable {
 
     private VisTable messagesCard(HomeDashboard dashboard) {
         VisTable card = card("dashboard_messages");
-        line(card, format("dashboard_unread", dashboard.getUnreadMessages()),
-                dashboard.getUnreadMessages() > 0 ? "text.primary" : "text.muted");
+        // FIX-ARGREV-19: the headline is what waits for an answer (as the Inbox entry counts it), the unread total second
+        int toAnswer = dashboard.getToAnswer();
+        if (toAnswer > 0) {
+            line(card, format("dashboard_to_answer", toAnswer), "state.warning");
+        } else {
+            line(card, text("dashboard_unread_none_answer"), "text.muted");
+        }
+        if (dashboard.getUnreadMessages() > 0) {
+            line(card, format("dashboard_unread", dashboard.getUnreadMessages()), "text.secondary");
+        }
         if (dashboard.getUnreadNeedingAction() > 0) {
             line(card, format("dashboard_action_needed", dashboard.getUnreadNeedingAction()), "state.warning");
-        } else if (dashboard.getUnreadMessages() > 0) {
-            line(card, text("dashboard_unread_none_answer"), "text.secondary"); // QOL2-U7: agrees with the desk's "nothing"
         }
         link(card, "inbox", GameScreenId.INBOX);
         return card;

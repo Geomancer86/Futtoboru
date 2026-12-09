@@ -1129,6 +1129,7 @@ public class MatchResultScreenTable extends VisTable {
         groundLine.setWrap(true);
         groundLine.setAlignment(Align.center);
         card.add(groundLine).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
+        addStrip(card, match);
         this.row().padTop(UiTheme.space("md"));
         this.add(card).width(column).row();
         this.add(nextButton()).width(column).padTop(UiTheme.space("sm")).row(); // POL-27: the one primary click
@@ -1264,6 +1265,29 @@ public class MatchResultScreenTable extends VisTable {
         officials.setAlignment(Align.left);
         reportTable.add(officials).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /** REV65-09: the name of the "what it means" strip (tests) */
+    public static final String STRIP_NAME = "result-strip";
+
+    /** REV65-09: where the result leaves the secretary's club and what comes next, under the card's ground line */
+    private void addStrip(VisTable card, Match match) {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        ResultStrip.Lines lines = ResultStrip.of(save, save == null ? null : save.getCurrentClub(), match,
+                Futtoboru.randomOf(game));
+        List<String> all = lines.all();
+        if (all.isEmpty()) {
+            return;
+        }
+        VisTable strip = new VisTable();
+        strip.setName(STRIP_NAME);
+        strip.add(CompetitionUi.dim(LanguageModLoader.getValue("result_strip_heading"))).center().row();
+        for (String line : all) {
+            VisLabel label = new WrapLabel(line, Align.center);
+            label.setWrap(true);
+            strip.add(label).width(cardInner()).center().padTop(UiTheme.space("xxs")).row();
+        }
+        card.add(strip).width(cardInner()).center().padTop(UiTheme.space("sm")).row();
     }
 
     /** POL-27: the name of the a.e.t. tag under the scoreboard (tests) */

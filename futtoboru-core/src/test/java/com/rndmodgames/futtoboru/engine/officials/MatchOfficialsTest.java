@@ -120,6 +120,24 @@ class MatchOfficialsTest {
         assertEquals(own.id(), MatchOfficials.of(match(c, a, DAY.plusWeeks(1)), c, a).awayUmpire().id());
     }
 
+    /** REV65-06: 1888 keeps the club's committee man tagged; 1965 the linesmen are neutral pool men, no tag. */
+    @Test
+    void linesmenAreNeutralAfterTheDatedSwitch() {
+        Club a = club(1, "Preston North End");
+        Club b = club(2, "Everton");
+        ClubCommittee committee = new ClubCommittee();
+        committee.getMembers().add(man("Robert", "Holmes", CommitteeMember.MEMBER));
+        a.setCommittee(committee);
+        assertTrue(MatchOfficials.of(match(a, b, DAY), a, b).homeUmpire().fromClub(), "1888: a committee man");
+        LocalDateTime saturday1965 = LocalDateTime.of(1965, 8, 28, 15, 0);
+        MatchOfficials.Crew crew = MatchOfficials.of(match(a, b, saturday1965), a, b);
+        assertFalse(crew.homeUmpire().fromClub(), "1965: no club tag");
+        assertFalse(crew.awayUmpire().fromClub(), "1965: no club tag");
+        assertNotEquals(crew.homeUmpire().id(), crew.awayUmpire().id());
+        assertTrue(OfficialsPool.standard().umpires().stream().anyMatch(o -> o.id().equals(crew.homeUmpire().id())));
+        assertEquals(crew.homeUmpire().id(), MatchOfficials.of(match(a, b, saturday1965), a, b).homeUmpire().id());
+    }
+
     @Test
     void theEyeNarrowsWithEachMatchHeStoodAtAndHisOwnUmpireIsExact() {
         Official o = new Official("ref-x", "J. Test", "Bolton", 70, 70, null, false);

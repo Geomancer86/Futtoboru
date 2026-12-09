@@ -154,7 +154,7 @@ public class SecondElevenCard extends VisTable {
                 if (p == null && !onTrial) {
                     man.setColor(UiTheme.color("text.muted"));
                 }
-                places.add(man).left();
+                places.add(man).left().width(UiTheme.size("col.wide")); // REV65-12: a long name ends in "..." like the box of his own XI
             }
             places.add(TeamSheetEditor.condition(p)).left();
             double sharp = p != null ? MatchFitness.of(p, saturday) : 0;

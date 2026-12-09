@@ -1473,6 +1473,9 @@ public class FuttoboruGameEngine {
         // GB-3: the FA council: the invitation, the election at the FA's annual meeting, the council questions
         step("era.council", () -> com.rndmodgames.futtoboru.engine.era.Council.daily(
                 gameInstance.getCurrentGame(), newDate.toLocalDate(), messageManager));
+        // ASM-09: an executive seat on an authority: the invitation, the bloc vote, the body's questions as letters
+        step("era.exec", () -> com.rndmodgames.futtoboru.engine.era.ExecSeat.daily(
+                gameInstance.getCurrentGame(), newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
         // VOTE-91: the spring 1891 penalty-kick letter and the vote's result (a special meeting in April, the Board in June)
         step("era.penaltyVote", () -> {
             SaveGame g = gameInstance.getCurrentGame();
@@ -1500,6 +1503,9 @@ public class FuttoboruGameEngine {
                 newDate.toLocalDate()));
         // ASM-02: an office whose term ends today is voted by its electorate (AI), the news and the new holder
         step("era.offices", () -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
+        // ASM-10: the presidency: the invitation to stand, the agenda letter, the executive's questions settled (casting vote)
+        step("era.presidency", () -> com.rndmodgames.futtoboru.engine.era.Presidency.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
 
         // G-02: the day's injury recovery, every club (a man fit again is available for today's matches)

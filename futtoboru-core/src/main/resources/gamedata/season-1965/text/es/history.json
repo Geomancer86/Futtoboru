@@ -277,6 +277,16 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Olimpo"
       ]
     },
+    "club-atletico-patronato": {
+      "hook": "El club rojinegro de Paraná, fundado por un sacerdote en 1914.",
+      "history": [
+        "Patronato de la Juventud Católica se fundó el 1 de febrero de 1914 por el padre Bartolomé Grella. Juega de rojo y negro en el Estadio Presbítero Bartolomé Grella de Paraná (capacidad 22.000, inaugurado el 30 de mayo de 1956). Su rival es Paraná, en el Clásico Paranaense.",
+        "Ganó el Torneo Regional de 1978, que le dio acceso a Primera División, volvió a la máxima categoría por los playoffs de la Primera B Nacional 2015 y ganó la Copa Argentina el 30 de octubre de 2022, con lo que se clasificó a la Copa Libertadores 2023."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Patronato_de_la_Juventud_Cat%C3%B3lica"
+      ]
+    },
     "club-atletico-san-martin-san-juan": {
       "hook": "El club verdinegro de San Juan, fundado en una peluquería en 1907.",
       "history": [
@@ -408,6 +418,17 @@
         "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Col%C3%B3n"
       ]
     },
+    "deportivo-mandiyu": {
+      "hook": "El club algodonero de Corrientes que llegó a primera división en 1988.",
+      "history": [
+        "El Club Deportivo Mandiyú se fundó en Corrientes el 14 de diciembre de 1952 por obreros textiles de la fábrica Tipoiti y se llamó primero Deportivo Tipoiti. Pasó a llamarse Mandiyú, algodón en guaraní, cuando la AFA no aceptó nombres de empresas.",
+        "Ganó el Torneo del Interior en 1986, ascendió en 1987-88 y jugó en primera división hasta el descenso tras el Clausura de 1995, con un tercer puesto en el Clausura de 1991. Tras la venta de 1995 dejó la Liga Correntina; en 1998 se formó un club distinto, el Textil Mandiyú."
+      ],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Deportivo_Mandiyú",
+        "https://en.wikipedia.org/wiki/1989%E2%80%9390_Argentine_Primera_Divisi%C3%B3n"
+      ]
+    },
     "deportivo-riestra": {
       "hook": "El club blanquinegro de Nueva Pompeya, fundado en 1931 y en Primera División desde 2024.",
       "history": [
@@ -428,6 +449,16 @@
         "https://es.wikipedia.org/wiki/Estudiantes_de_Buenos_Aires",
         "https://www.rsssf.org/tablesa/arg1905.html",
         "https://www.rsssf.org/tablesa/arg1907.html"
+      ]
+    },
+    "estudiantes-de-rio-cuarto": {
+      "hook": "El club celeste de Río Cuarto, nacido de una sociedad estudiantil en 1912 y ascendido a Primera División en 2025.",
+      "history": [
+        "Estudiantes de Río Cuarto nació de una sociedad de estudiantes del Colegio Nacional, fundada el 21 de septiembre de 1912 en Río Cuarto, Córdoba. Su sección deportiva pasó a ser la Asociación Atlética Estudiantes en 1918; viste de celeste, color adoptado en 1917, y juega en el estadio Antonio Candini, inaugurado el 12 de octubre de 1938.",
+        "Disputó los torneos Nacional de 1983 a 1985, ganó el Torneo Federal A el 5 de mayo de 2019 para llegar a la segunda categoría y el 30 de noviembre de 2025 ganó el reducido de la Primera Nacional que lo llevó a la Primera División."
+      ],
+      "sources": [
+        "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
       ]
     },
     "estudiantes-la-plata": {

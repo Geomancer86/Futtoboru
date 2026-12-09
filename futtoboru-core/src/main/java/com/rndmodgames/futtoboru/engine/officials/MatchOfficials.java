@@ -121,8 +121,15 @@ public final class MatchOfficials {
         List<Official> refs = pool.referees();
         Official referee = refs.get(Math.floorMod(mix("referee:" + key), refs.size()));
         int season = seasonOf(match);
-        Official homeUmpire = clubUmpire(pool, home, match.getHomeClubId(), season, null);
-        Official awayUmpire = clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
+        // REV65-06: from the dated switch the linesmen are neutral men of the pool, no club tag (the same for AI matches)
+        boolean neutral = match.getMatchDateTime() != null
+                && EraRules.officialsNeutral(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match),
+                        EraRules.countryOf(home));
+        Official homeUmpire = neutral ? neutralUmpire(pool, fixtureKey(match), "home", match.getHomeClubId(), null)
+                : clubUmpire(pool, home, match.getHomeClubId(), season, null);
+        Official awayUmpire = neutral
+                ? neutralUmpire(pool, fixtureKey(match), "away", match.getAwayClubId(), homeUmpire.id())
+                : clubUmpire(pool, away, match.getAwayClubId(), season, homeUmpire.id());
         boolean linesmen = match.getMatchDateTime() != null
                 && EraRules.refereeOnField(match.getMatchDateTime().toLocalDate(), EraRules.competitionOf(match),
                         EraRules.countryOf(home)); // POL-01: a friendly reads the home club's default
@@ -183,6 +190,16 @@ public final class MatchOfficials {
 
     private static String clean(String s) {
         return s == null ? "" : s.replace(SEP, " ").trim();
+    }
+
+    /** REV65-06: a neutral linesman of the pool for one fixture (not a club man), never the man {@code avoid}. */
+    static Official neutralUmpire(OfficialsPool pool, String fixtureKey, String side, Long clubId, String avoid) {
+        List<Official> pooled = pool.umpires();
+        int i = Math.floorMod(mix("linesman:" + side + ":" + fixtureKey), pooled.size());
+        if (pooled.size() > 1 && pooled.get(i).id().equals(avoid)) {
+            i = (i + 1) % pooled.size();
+        }
+        return pooled.get(i).asUmpireOf(clubId, false);
     }
 
     /**

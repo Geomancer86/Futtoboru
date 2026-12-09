@@ -26,7 +26,9 @@ public final class MenuEntries {
         /** no club: unemployed or retired player looking for a job */
         UNEMPLOYED,
         /** NAT-14a: the holder of a national post, with or without a club */
-        NATIONAL;
+        NATIONAL,
+        /** REV65-13: the Transfers hub: only a man with a club on a role rung above the base one (see {@link #forPosts(boolean, boolean, boolean)}) */
+        HUB;
 
         boolean includes(boolean manager) {
             return includes(manager, false);
@@ -35,6 +37,9 @@ public final class MenuEntries {
         boolean includes(boolean manager, boolean national) {
             if (this == NATIONAL) {
                 return national;
+            }
+            if (this == HUB) {
+                return false;
             }
             return this == ALL || (this == MANAGER) == manager;
         }
@@ -76,6 +81,7 @@ public final class MenuEntries {
             new MenuEntry("committee", GameScreenId.COMMITTEE, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("training", GameScreenId.TRAINING, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("staff_overview_menu", GameScreenId.STAFF, Audience.MANAGER, GROUP_CLUB), // POL-10
+            new MenuEntry("transfers_menu", GameScreenId.TRANSFERS, Audience.HUB, GROUP_CLUB), // REV65-13: one entry for buying and selling
             new MenuEntry("candidates", GameScreenId.CANDIDATES, Audience.MANAGER, GROUP_CLUB),
             new MenuEntry("registrations", GameScreenId.REGISTRATIONS, Audience.MANAGER, GROUP_CLUB),
 
@@ -129,9 +135,23 @@ public final class MenuEntries {
      * desk beside the club menu, or in place of it (with the job-seeker entries) when he has no club.
      */
     public static List<MenuEntry> forPosts(boolean club, boolean national) {
+        return forPosts(club, national, false);
+    }
+
+    /** REV65-13: the screens the Transfers hub groups (the menu shows the hub instead of them on a role rung above the base) */
+    public static final List<GameScreenId> TRANSFER_CHILDREN = List.of(GameScreenId.CANDIDATES, GameScreenId.SHORTLIST,
+            GameScreenId.REGISTRATIONS);
+
+    /**
+     * REV65-13: as {@link #forPosts(boolean, boolean)}; with {@code hub} (a man with a club on a role rung above the base
+     * one, {@code RoleTitles.rungOf}) one "Transfers" entry stands in for Candidates and Registrations.
+     */
+    public static List<MenuEntry> forPosts(boolean club, boolean national, boolean hub) {
+        boolean grouped = club && hub;
         List<MenuEntry> entries = new ArrayList<>();
         for (MenuEntry entry : ALL) {
-            if (entry.audience().includes(club, national)) {
+            if (entry.audience() == Audience.HUB ? grouped
+                    : entry.audience().includes(club, national) && !(grouped && TRANSFER_CHILDREN.contains(entry.screen()))) {
                 entries.add(entry);
             }
         }
@@ -157,5 +177,11 @@ public final class MenuEntries {
     /** @return the menu entry screen to highlight while {@code screen} is shown (itself for an entry screen) */
     public static GameScreenId entryScreenFor(GameScreenId screen) {
         return DRILL_DOWNS.getOrDefault(screen, screen);
+    }
+
+    /** REV65-13: as {@link #entryScreenFor(GameScreenId)}; with the Transfers hub in the menu its children highlight it */
+    public static GameScreenId entryScreenFor(GameScreenId screen, boolean hub) {
+        GameScreenId entry = entryScreenFor(screen);
+        return hub && (entry == GameScreenId.TRANSFERS || TRANSFER_CHILDREN.contains(entry)) ? GameScreenId.TRANSFERS : entry;
     }
 }

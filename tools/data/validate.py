@@ -5531,7 +5531,7 @@ BRAIN_POSITIONS = ["GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE
 TACTIC_POSITIONS = ("GOALKEEPER", "FULL_BACK", "HALF_BACK", "RIGHT_WING", "INSIDE_RIGHT", "CENTRE_FORWARD",
                     "INSIDE_LEFT", "LEFT_WING", "CENTRE_HALF", "SWEEPER", "WING_HALF", "STRIKER")
 TACTIC_SHAPES = ("TWO_THREE_FIVE", "TWO_TWO_SIX", "ONE_TWO_SEVEN", "ONE_THREE_SIX", "W_M",
-                 "FOUR_TWO_FOUR", "FOUR_THREE_THREE", "FOUR_FOUR_TWO", "CATENACCIO")  # TAC65-03: Shapes v2
+                 "FOUR_TWO_FOUR", "FOUR_THREE_THREE", "FOUR_FOUR_TWO", "CATENACCIO", "ONE_THREE_THREE_THREE")  # TAC65-03: Shapes v2; TAC66-22: libero line
 TACTIC_INSTRUCTIONS = ("PRESS", "KEEP_TIGHT", "WINGS", "BACKS_UP", "STAY_HOME", "LONG_KICKS", "MAN_FOR_MAN")
 TACTIC_CONDITIONS = ("mud", "frost", "wind", "secondHalf", "ahead")
 TACTIC_ECS_PLANS = ("receive-turn-pass", "one-two", "channel-run-cross", "carry-cutback")
@@ -5701,6 +5701,12 @@ def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
     if data.get("confidence") not in DATA_CONFIDENCE:
         rep.error(where, f"`confidence` must be one of {sorted(DATA_CONFIDENCE)}")
     steps = _tactic_step_ids(pdir)
+    known_roles = known_traits = None
+    try:
+        known_roles = {r["id"] for r in json.loads((pdir / "tactics" / "roles.json").read_text(encoding="utf-8"))["roles"]}
+        known_traits = set(json.loads((pdir / "tactics" / "leanings.json").read_text(encoding="utf-8"))["traits"])
+    except (OSError, ValueError, KeyError, TypeError):
+        pass
     rows = data.get("rows")
     if not isinstance(rows, list) or not rows:
         rep.error(where, "`rows` must be a non-empty list")
@@ -5711,8 +5717,19 @@ def check_tactics_modern_identities(data, where: str, rep: Report, pdir: Path):
             rep.error(w, "a row needs a `club` id")
             continue
         for k in c:
-            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source"):
+            if k not in ("club", "from", "until", "shape", "settings", "markDanger", "source", "tags", "roles", "trait"):
                 rep.error(w, f"unknown field `{k}`")
+        # TAC66-21: style words, role ids and the manager trait of those years (all optional)
+        for k in ("tags", "roles"):
+            v = c.get(k, [])
+            if not isinstance(v, list) or not all(isinstance(x, str) and x.strip() for x in v):
+                rep.error(w, f"`{k}` must be a list of words")
+        if known_roles is not None:
+            for r in c.get("roles", []) if isinstance(c.get("roles", []), list) else []:
+                if r not in known_roles:
+                    rep.error(w, f"`roles` names `{r}`, not a role of tactics/roles.json")
+        if "trait" in c and known_traits is not None and c["trait"] not in known_traits:
+            rep.error(w, f"`trait` must be a manager trait of tactics/leanings.json: {sorted(known_traits)}")
         for k in ("from", "until"):
             if not isinstance(c.get(k), str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[k]):
                 rep.error(w, f"`{k}` must be a day YYYY-MM-DD")
@@ -5893,7 +5910,7 @@ def check_tactics_options(data, where: str, rep: Report, root: Path | None = Non
             rep.error(w, f"unknown group `{s.get('group')}`")
         text_key(s.get("labelKey"), w, "labelKey")
         st = s.get("steps")
-        most = 9 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations (TAC65-03: nine)
+        most = 10 if sid == "shape" else 4  # TAC-03: the shapes are a list of formations (TAC66-22: ten)
         if not isinstance(st, list) or not 2 <= len(st) <= most:
             rep.error(w, f"`steps` must list 2 to {most} steps")
             st = st if isinstance(st, list) else []
@@ -6540,7 +6557,10 @@ def check_engine_brains(data, where: str, rep: Report):
     # TAC65-05: markingModern, same form; TAC65-06: markingSweeper, same form plus the libero/stopper knobs
     sweeper_knobs = {"sweeperBehindM": (0, 30), "sweeperBallPull": (0, 1), "sweeperGoalSideM": (0, 20),
                      "stopperRadiusGain": (0.5, 4), "stopperWeight": (0, 1), "blockDropM": (0, 20),
-                     "stopperGoalSideM": (0, 10), "stopperLeadShare": (0, 2)}
+                     "stopperGoalSideM": (0, 10), "stopperLeadShare": (0, 2),
+                     # TAC66-23: the libero's claim behind the line and his carry into midfield
+                     "sweeperClaimS": (0, 2), "sweeperClaimLeadS": (0, 3), "sweeperCarryUtility": (0, 3),
+                     "sweeperCarryToM": (-30, 40)}
     for block in ("marking", "markingThirdBack", "markingModern", "markingSweeper"):
         marking = data.get(block)
         if marking is not None:
@@ -6552,6 +6572,21 @@ def check_engine_brains(data, where: str, rep: Report):
                 for k in marking:
                     if k in extra:
                         num(marking[k], *extra[k], w, k)
+                    elif k == "sweeperCarry" and block == "markingSweeper":
+                        rows = marking[k]
+                        last = None
+                        if not isinstance(rows, list):
+                            rep.error(w, "`sweeperCarry` must be a list of {from, freeM}")
+                            rows = []
+                        for j, row in enumerate(rows):
+                            if not isinstance(row, dict) or set(row) != {"from", "freeM"}:
+                                rep.error(f"{w}.sweeperCarry[{j}]", "a row is {from: season year, freeM}")
+                                continue
+                            if not isinstance(row["from"], int) or (last is not None and row["from"] <= last):
+                                rep.error(f"{w}.sweeperCarry[{j}]", "`from` must be a year, ascending")
+                            else:
+                                last = row["from"]
+                            num(row["freeM"], 0, 40, f"{w}.sweeperCarry[{j}]", "freeM")
                     elif k not in ("lateralShare", "duties", "confidence", "sources", "notes"):
                         rep.error(w, f"unknown field `{k}`")
                 if "lateralShare" in marking:

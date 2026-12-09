@@ -202,34 +202,47 @@
         "stage": "GA",
         "clubs": [
           "club-atletico-central-cordoba-santiago-del-estero",
-          "gimnasia-y-esgrima-de-jujuy"
+          "gimnasia-y-esgrima-de-jujuy",
+          "club-atletico-central-norte-salta"
         ],
-        "notes": "group A: Central Cordoba (Santiago del Estero, Liga Santiaguena) and Gimnasia y Esgrima (Jujuy, Liga Jujena) of the 4 printed (also Central Norte of Salta and Sportivo Guzman of Tucuman, not in the world)"
+        "notes": "group A: Central Cordoba (Santiago del Estero, Liga Santiaguena) and Gimnasia y Esgrima (Jujuy, Liga Jujena) of the 4 printed (also Central Norte of Salta and Sportivo Guzman of Tucuman, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GB",
         "clubs": [
-          "club-atletico-san-martin-mendoza"
+          "club-atletico-san-martin-mendoza",
+          "atletico-de-la-juventud-alianza-san-juan",
+          "atletico-policial-catamarca",
+          "estudiantes-san-luis"
         ],
-        "notes": "group B: San Martin (Mendoza, Liga Mendocina) of the 5 printed (also Americo Tesorieri of La Rioja, Juventud Alianza of San Juan, Policial of Catamarca, Estudiantes of San Luis, not in the world)"
+        "notes": "group B: San Martin (Mendoza, Liga Mendocina) of the 5 printed (also Americo Tesorieri of La Rioja, Juventud Alianza of San Juan, Policial of Catamarca, Estudiantes of San Luis, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
           "chaco-for-ever",
-          "guarani-antonio-franco-posadas"
+          "guarani-antonio-franco-posadas",
+          "huracan-corrientes",
+          "instituto-atletico-central-cordoba",
+          "racing-cordoba-1965",
+          "sportivo-patria-formosa"
         ],
-        "notes": "group C: Chaco For Ever (Resistencia, Liga Chaquena) and Guarani Antonio Franco (Posadas, Liga Posadena) of the 6 printed (also Huracan of Corrientes, Instituto and Racing of Cordoba, Sportivo Patria of Formosa, not in the world)"
+        "notes": "group C: Chaco For Ever (Resistencia, Liga Chaquena) and Guarani Antonio Franco (Posadas, Liga Posadena) of the 6 printed (also Huracan of Corrientes, Instituto and Racing of Cordoba, Sportivo Patria of Formosa, not in the world) ARG67-17: 4 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GD",
         "clubs": [
-          "san-lorenzo-mar-del-plata-1965"
+          "san-lorenzo-mar-del-plata-1965",
+          "all-boys-santa-rosa",
+          "germinal-rawson",
+          "independiente-neuquen",
+          "club-atletico-olimpo",
+          "villa-congreso-viedma"
         ],
-        "notes": "group D: San Lorenzo (Mar del Plata, Liga Marplatense) of the 6 printed (also All Boys of Santa Rosa, Germinal of Rawson, Independiente of Neuquen, Olimpo of Bahia Blanca, Villa Congreso of Viedma, not in the world)"
+        "notes": "group D: San Lorenzo (Mar del Plata, Liga Marplatense) of the 6 printed (also All Boys of Santa Rosa, Germinal of Rawson, Independiente of Neuquen, Olimpo of Bahia Blanca, Villa Congreso of Viedma, not in the world) ARG67-17: 5 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       }
     ],
     "fallback": "NONE",
@@ -238,7 +251,7 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05a (D85): the 21 league winners of the Torneo Regional 1967 in 4 groups (RP-ARG65REG, es Wikipedia Torneo_Regional_1967_(Argentina); the four qualifiers agree with the second read in Torneo_Regional_(Argentina)). The regional leagues are not in the world until ARG67-07, so each edge names the printed clubs that ARE in the world, by name, with the group (`stage` G<letter>); a club outside the world simply is not there, and its group is played by those that are. Groups B and D have one club in the world and are won by it; groups A and C have two and are played, so history is not forced there. The clubs are placed in the printed group, the league each represents is in the note. Placeholder: home-and-away legs, the dates (the Sundays before the Nacional qualification day) and the venues, none printed for 1967."
+    "notes": "ARG67-05a (D85): the 21 league winners of the Torneo Regional 1967 in 4 groups (RP-ARG65REG, es Wikipedia Torneo_Regional_1967_(Argentina); the four qualifiers agree with the second read in Torneo_Regional_(Argentina)). The regional leagues are not in the world until ARG67-07, so each edge names the printed clubs that ARE in the world, by name, with the group (`stage` G<letter>); a club outside the world simply is not there, and its group is played by those that are. Groups B and D have one club in the world and are won by it; groups A and C have two and are played, so history is not forced there. The clubs are placed in the printed group, the league each represents is in the note. Placeholder: home-and-away legs, the dates (the Sundays before the Nacional qualification day) and the venues, none printed for 1967. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Guzman (Tucuman) (group GA): the club is in the 1967 world only: in the 1965 world it would complete the 3-club Federacion Tucumana edition and play a partial league as a full one (ARG67-07 keeps editions without a club list names only); the Tucuman league's club list comes first; Americo Tesorieri (La Rioja) (group GB): two records disagree on the town: staged tesorieri-la-rioja (La Rioja, RB3-ARG67F) and pack americo-tesorieri-catamarca (Catamarca, ARG67-19, a Copa Argentina invitee); one club or two is not settled by a source read."
   },
   {
     "to": "argentine-torneo-regional",
@@ -253,36 +266,44 @@
           "club-atletico-central-cordoba-santiago-del-estero",
           "juventud-antoniana-salta",
           "gimnasia-y-esgrima-de-jujuy",
-          "club-atletico-san-martin-tucuman"
+          "club-atletico-san-martin-tucuman",
+          "sarmiento-catamarca"
         ],
-        "notes": "Central Cordoba (Santiago del Estero), Juventud Antoniana (Salta), Gimnasia y Esgrima (Jujuy), San Martin (Tucuman) of the 5 printed (also Sarmiento of Catamarca, not in the world)"
+        "notes": "Central Cordoba (Santiago del Estero), Juventud Antoniana (Salta), Gimnasia y Esgrima (Jujuy), San Martin (Tucuman) of the 5 printed (also Sarmiento of Catamarca, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GB",
         "clubs": [
           "club-atletico-belgrano",
-          "guarani-antonio-franco-posadas"
+          "guarani-antonio-franco-posadas",
+          "1-de-mayo-formosa",
+          "huracan-corrientes",
+          "sarmiento-resistencia"
         ],
-        "notes": "Belgrano (Cordoba) and Guarani Antonio Franco (Posadas) of the 6 printed (also Primero de Mayo of Formosa, Huracan of Corrientes, Sarmiento of Resistencia, Sportivo Urquiza of Parana, not in the world)"
+        "notes": "Belgrano (Cordoba) and Guarani Antonio Franco (Posadas) of the 6 printed (also Primero de Mayo of Formosa, Huracan of Corrientes, Sarmiento of Resistencia, Sportivo Urquiza of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
           "club-sportivo-independiente-rivadavia",
-          "club-atletico-san-martin-san-juan"
+          "club-atletico-san-martin-san-juan",
+          "union-la-rioja"
         ],
-        "notes": "Independiente Rivadavia (Mendoza) and San Martin (San Juan) of the 5 printed (also Lafinur of San Luis, Tiro y Gimnasia of Centenario, Union of La Rioja, not in the world)"
+        "notes": "Independiente Rivadavia (Mendoza) and San Martin (San Juan) of the 5 printed (also Lafinur of San Luis, Tiro y Gimnasia of Centenario, Union of La Rioja, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GD",
         "clubs": [
           "club-huracan-ingeniero-white",
-          "san-lorenzo-mar-del-plata-1965"
+          "san-lorenzo-mar-del-plata-1965",
+          "all-boys-santa-rosa",
+          "conferpet-chubut",
+          "el-ciclon-carmen-de-patagones"
         ],
-        "notes": "Huracan (Ingeniero White) and San Lorenzo (Mar del Plata) of the 5 printed (also All Boys of Santa Rosa, Comferpet of Comodoro Rivadavia, El Ciclon of Carmen de Patagones, not in the world)"
+        "notes": "Huracan (Ingeniero White) and San Lorenzo (Mar del Plata) of the 5 printed (also All Boys of Santa Rosa, Comferpet of Comodoro Rivadavia, El Ciclon of Carmen de Patagones, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       }
     ],
     "fallback": "NONE",
@@ -292,7 +313,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85, RP-ARG65REG): the 21 league winners of the Torneo Regional 1968 by the printed groups A-D (es Wikipedia Torneo_Regional_1968_(Argentina)); the four group winners (San Martin Tucuman A, Belgrano B, Independiente Rivadavia C, Huracan Ingeniero White D) enter the Nacional, the losing finalists (Central Cordoba SdE, Huracan Corrientes, San Martin San Juan, San Lorenzo MdP) the Promocional (not built). Each edge names the printed clubs that are in the world; a club outside it is simply not there and its group is played by those present, so history's winner is not forced. Placeholder (D30): the legs, dates and venues are not printed."
+    "notes": "ARG67-05b (D85, RP-ARG65REG): the 21 league winners of the Torneo Regional 1968 by the printed groups A-D (es Wikipedia Torneo_Regional_1968_(Argentina)); the four group winners (San Martin Tucuman A, Belgrano B, Independiente Rivadavia C, Huracan Ingeniero White D) enter the Nacional, the losing finalists (Central Cordoba SdE, Huracan Corrientes, San Martin San Juan, San Lorenzo MdP) the Promocional (not built). Each edge names the printed clubs that are in the world; a club outside it is simply not there and its group is played by those present, so history's winner is not forced. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Urquiza (Parana) (group GB): no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read; Lafinur (San Luis) (group GC): no club record in staging or the pack; Tiro y Gimnasia (Centenario) (group GC): no club record in staging or the pack."
   },
   {
     "to": "argentine-torneo-regional",
@@ -305,9 +326,12 @@
         "stage": "GA",
         "clubs": [
           "juventud-antoniana-salta",
-          "club-atletico-san-martin-tucuman"
+          "club-atletico-san-martin-tucuman",
+          "club-atletico-mitre-santiago-del-estero",
+          "independiente-jujuy",
+          "villa-cubas-catamarca"
         ],
-        "notes": "Juventud Antoniana (Salta) and San Martin (Tucuman) of the 5 printed (also Mitre of Santiago del Estero, Independiente of Jujuy, Villa Cubas of Catamarca, not in the world)"
+        "notes": "Juventud Antoniana (Salta) and San Martin (Tucuman) of the 5 printed (also Mitre of Santiago del Estero, Independiente of Jujuy, Villa Cubas of Catamarca, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
@@ -315,26 +339,35 @@
         "clubs": [
           "guarani-antonio-franco-posadas",
           "chaco-for-ever",
-          "talleres-cordoba"
+          "talleres-cordoba",
+          "luis-jorge-fontana-formosa",
+          "huracan-corrientes",
+          "club-atletico-patronato"
         ],
-        "notes": "Guarani Antonio Franco (Posadas), Chaco For Ever (Resistencia) and Talleres (Cordoba) of the 6 printed (also Fontana of Formosa, Huracan of Corrientes, Patronato of Parana, not in the world)"
+        "notes": "Guarani Antonio Franco (Posadas), Chaco For Ever (Resistencia) and Talleres (Cordoba) of the 6 printed (also Fontana of Formosa, Huracan of Corrientes, Patronato of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
           "club-sportivo-desamparados",
-          "club-atletico-san-martin-mendoza"
+          "club-atletico-san-martin-mendoza",
+          "rioja-juniors-la-rioja"
         ],
-        "notes": "Sportivo Desamparados (San Juan) and San Martin (Mendoza) of the 5 printed (also Rioja Juniors, Pacifico of Mendoza, Juventud Unida of San Luis, not in the world)"
+        "notes": "Sportivo Desamparados (San Juan) and San Martin (Mendoza) of the 5 printed (also Rioja Juniors, Pacifico of Mendoza, Juventud Unida of San Luis, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GD",
         "clubs": [
-          "san-lorenzo-mar-del-plata-1965"
+          "san-lorenzo-mar-del-plata-1965",
+          "talleres-juniors-comodoro-rivadavia",
+          "racing-trelew",
+          "villa-congreso-viedma",
+          "all-boys-santa-rosa",
+          "club-atletico-olimpo"
         ],
-        "notes": "San Lorenzo (Mar del Plata) of the 6 printed (also Talleres Juniors, Racing, Villa Congreso, All Boys, Olimpo, not in the world)"
+        "notes": "San Lorenzo (Mar del Plata) of the 6 printed (also Talleres Juniors, Racing, Villa Congreso, All Boys, Olimpo, not in the world) ARG67-17: 5 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       }
     ],
     "fallback": "NONE",
@@ -344,7 +377,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85): the 22 league winners of the Torneo Regional 1969 by the printed groups A-D (es Wikipedia Torneo_Regional_1969_(Argentina)); 5 qualified for the Nacional (San Martin Tucuman A, Talleres B, San Martin Mendoza C, San Lorenzo MdP D, and the fifth, Desamparados, by the fifth-place phase among the losing finalists because the Promocional was no longer played). Each edge names the printed clubs that are in the world; the groups are played by those present. Placeholder (D30): the legs, dates and venues are not printed."
+    "notes": "ARG67-05b (D85): the 22 league winners of the Torneo Regional 1969 by the printed groups A-D (es Wikipedia Torneo_Regional_1969_(Argentina)); 5 qualified for the Nacional (San Martin Tucuman A, Talleres B, San Martin Mendoza C, San Lorenzo MdP D, and the fifth, Desamparados, by the fifth-place phase among the losing finalists because the Promocional was no longer played). Each edge names the printed clubs that are in the world; the groups are played by those present. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Pacifico (group GC): the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts; Juventud Unida (San Luis) (group GC): RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis)."
   },
   {
     "to": "argentine-torneo-regional",
@@ -388,59 +421,71 @@
         "source": "INVITATION",
         "stage": "GA",
         "clubs": [
-          "guarani-antonio-franco-posadas"
+          "guarani-antonio-franco-posadas",
+          "atletico-uruguay-concepcion-del-uruguay",
+          "coronel-aguirre-rosario"
         ],
-        "notes": "group 1: Guarani Antonio Franco (Posadas) of Atletico Uruguay, Coronel Aguirre, Guarani"
+        "notes": "group 1: Guarani Antonio Franco (Posadas) of Atletico Uruguay, Coronel Aguirre, Guarani ARG67-17: 2 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GB",
         "clubs": [
-          "don-orione-barranqueras"
+          "don-orione-barranqueras",
+          "1-de-mayo-formosa"
         ],
-        "notes": "group 2: Don Orione (Barranqueras) of 1 de Mayo, Don Orione, Union of Santa Fe"
+        "notes": "group 2: Don Orione (Barranqueras) of 1 de Mayo, Don Orione, Union of Santa Fe ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
-          "club-atletico-san-martin-mendoza"
+          "club-atletico-san-martin-mendoza",
+          "all-boys-santa-rosa"
         ],
-        "notes": "group 3: San Martin (Mendoza) of All Boys, Petrolero Argentino, San Martin"
+        "notes": "group 3: San Martin (Mendoza) of All Boys, Petrolero Argentino, San Martin ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GD",
         "clubs": [
           "club-atletico-central-cordoba-santiago-del-estero",
-          "club-sportivo-desamparados"
+          "club-sportivo-desamparados",
+          "defensores-del-oeste-san-luis",
+          "union-la-rioja"
         ],
-        "notes": "group 4: Central Cordoba (Santiago del Estero) and Desamparados (San Juan) of the 4 printed (also Defensores del Oeste of San Luis, Union of La Rioja)"
+        "notes": "group 4: Central Cordoba (Santiago del Estero) and Desamparados (San Juan) of the 4 printed (also Defensores del Oeste of San Luis, Union of La Rioja) ARG67-17: 2 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GE",
         "clubs": [
           "gimnasia-y-esgrima-de-jujuy",
-          "juventud-antoniana-salta"
+          "juventud-antoniana-salta",
+          "sarmiento-catamarca"
         ],
-        "notes": "group 5: Gimnasia y Esgrima (Jujuy) and Juventud Antoniana (Salta) of Gimnasia, Juventud Antoniana, Sarmiento of Catamarca"
+        "notes": "group 5: Gimnasia y Esgrima (Jujuy) and Juventud Antoniana (Salta) of Gimnasia, Juventud Antoniana, Sarmiento of Catamarca ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GF",
         "clubs": [
-          "huracan-comodoro-rivadavia"
+          "huracan-comodoro-rivadavia",
+          "cipolletti",
+          "talleres-canadon-seco-santa-cruz"
         ],
-        "notes": "group 6: Huracan (Comodoro Rivadavia) of Cipolletti, Huracan, Talleres of Canadon Seco"
+        "notes": "group 6: Huracan (Comodoro Rivadavia) of Cipolletti, Huracan, Talleres of Canadon Seco ARG67-17: 2 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GG",
         "clubs": [
-          "club-huracan-ingeniero-white"
+          "club-huracan-ingeniero-white",
+          "del-progreso-mercedes",
+          "rivadavia-estacion-america",
+          "estrella-berisso"
         ],
-        "notes": "group 7: Huracan (Ingeniero White) of the 4 printed (also Del Progreso of Mercedes, Rivadavia of America, Estrella of Berisso)"
+        "notes": "group 7: Huracan (Ingeniero White) of the 4 printed (also Del Progreso of Mercedes, Rivadavia of America, Estrella of Berisso) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       }
     ],
     "fallback": "NONE",
@@ -450,7 +495,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85): the 23 league winners of the Torneo Regional 1971 in 7 groups, two of four and five of three (es Wikipedia Torneo_Regional_1971, two reads); a group letter A-G stands for the printed group number 1-7. Each edge names the printed clubs that are in the world; the groups are played by those present. The seven group winners enter the Nacional (Guarani A. Franco, Don Orione, San Martin Mendoza, Central Cordoba SdE, Juventud Antoniana, Huracan Comodoro Rivadavia, Huracan Ingeniero White). Placeholder (D30): the legs, dates and venues are not printed."
+    "notes": "ARG67-05b (D85): the 23 league winners of the Torneo Regional 1971 in 7 groups, two of four and five of three (es Wikipedia Torneo_Regional_1971, two reads); a group letter A-G stands for the printed group number 1-7. Each edge names the printed clubs that are in the world; the groups are played by those present. The seven group winners enter the Nacional (Guarani A. Franco, Don Orione, San Martin Mendoza, Central Cordoba SdE, Juventud Antoniana, Huracan Comodoro Rivadavia, Huracan Ingeniero White). Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Union (Santa Fe) (group GB): a club of the AFA pyramid in the world (club-atletico-union-santa-fe): a second competition on its calendar is not modelled; Petrolero Argentino (group GC): no club record in staging or the pack."
   },
   {
     "to": "argentine-torneo-regional",
@@ -464,27 +509,43 @@
         "clubs": [
           "club-atletico-central-cordoba-santiago-del-estero",
           "gimnasia-y-esgrima-de-jujuy",
-          "club-sportivo-desamparados"
+          "club-sportivo-desamparados",
+          "club-atletico-central-norte-salta",
+          "estudiantes-la-rioja",
+          "estudiantes-de-rio-cuarto",
+          "juventud-unida-universitario-san-luis",
+          "velez-sarsfield-catamarca"
         ],
-        "notes": "group 1: Central Cordoba (Santiago del Estero), Gimnasia y Esgrima (Jujuy), Desamparados (San Juan) of the 8 printed (also Central Norte, Estudiantes of La Rioja, Estudiantes of Rio Cuarto, Juventud Unida Universitario of San Luis, Velez Sarsfield of Catamarca, not in the world)"
+        "notes": "group 1: Central Cordoba (Santiago del Estero), Gimnasia y Esgrima (Jujuy), Desamparados (San Juan) of the 8 printed (also Central Norte, Estudiantes of La Rioja, Estudiantes of Rio Cuarto, Juventud Unida Universitario of San Luis, Velez Sarsfield of Catamarca, not in the world) ARG67-17: 5 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GB",
         "clubs": [
           "bartolome-mitre-posadas",
-          "chaco-for-ever"
+          "chaco-for-ever",
+          "j-m-estrada-formosa",
+          "atletico-parana",
+          "juventud-unida-concordia",
+          "comunicaciones-paso-de-los-libres",
+          "deportivo-mandiyu"
         ],
-        "notes": "group 2: Bartolome Mitre (Posadas) and Chaco For Ever (Resistencia) of the 8 printed (also Jose Manuel Estrada of Formosa, Atletico Parana, Juventud Unida of Concordia, Comunicaciones, Mandiyu, Union of Santa Fe, not in the world)"
+        "notes": "group 2: Bartolome Mitre (Posadas) and Chaco For Ever (Resistencia) of the 8 printed (also Jose Manuel Estrada of Formosa, Atletico Parana, Juventud Unida of Concordia, Comunicaciones, Mandiyu, Union of Santa Fe, not in the world) ARG67-17: 5 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
           "independiente-trelew",
-          "huracan-comodoro-rivadavia"
+          "huracan-comodoro-rivadavia",
+          "all-boys-santa-rosa",
+          "el-chocon-neuquen",
+          "cipolletti",
+          "villa-congreso-viedma",
+          "ferrocarril-ycf-rio-gallegos",
+          "rosario-puerto-belgrano-punta-alta"
         ],
-        "notes": "group 3: Independiente (Trelew) and Huracan (Comodoro Rivadavia) of the 8 printed (also All Boys, Chocon Lauquen, Cipolletti, Villa Congreso, Ferrocarril YCF, Rosario Puerto Belgrano, not in the world)"
+        "notes": "group 3: Independiente (Trelew) and Huracan (Comodoro Rivadavia) of the 8 printed (also All Boys, Chocon Lauquen, Cipolletti, Villa Congreso, Ferrocarril YCF, Rosario Puerto Belgrano, not in the world) ARG67-17: 6 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       }
     ],
     "fallback": "NONE",
@@ -494,7 +555,7 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1972_(Argentina)"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85): the 24 league winners of the Torneo Regional 1972 in 3 groups of 8, group letters A-C for the printed groups 1-3 (es Wikipedia Torneo_Regional_1972, one read to char 100000 of 205160). Each edge names the printed clubs that are in the world; the groups are played by those present. Group winners in history: Desamparados (1), Bartolome Mitre (2), Independiente Trelew (3); the fourth place is the repechaje (see the Nacional row). Placeholder (D30): the legs, dates and venues are not printed."
+    "notes": "ARG67-05b (D85): the 24 league winners of the Torneo Regional 1972 in 3 groups of 8, group letters A-C for the printed groups 1-3 (es Wikipedia Torneo_Regional_1972, one read to char 100000 of 205160). Each edge names the printed clubs that are in the world; the groups are played by those present. Group winners in history: Desamparados (1), Bartolome Mitre (2), Independiente Trelew (3); the fourth place is the repechaje (see the Nacional row). Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Union (Santa Fe) (group GB): same as 1971: a club of the AFA pyramid."
   },
   {
     "to": "argentine-nacional",

@@ -132,14 +132,14 @@ final class StaffPostsCard {
     private static void advertise(VisTable body, SaveGame game, Club club, String post, String label, Actor owner,
             Runnable refresh, LocalDateTime today) {
         VisTextButton advertise = new VisTextButton(LanguageModLoader.format("staff_posts_advertise", label,
-                Money.format(Shortlists.pounds(TrainerHiring.ADVERT_PENCE))));
-        String whyNot = SpendConfirm.whyNot(club, TrainerHiring.ADVERT_PENCE);
+                Money.format(Shortlists.pounds(TrainerHiring.advertPence(game, today.toLocalDate())))));
+        String whyNot = SpendConfirm.whyNot(club, TrainerHiring.advertPence(game, today.toLocalDate()));
         advertise.setDisabled(whyNot != null);
         advertise.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 if (!advertise.isDisabled()) {
-                    SpendConfirm.spend(owner.getStage(), club, TrainerHiring.ADVERT_PENCE, () -> {
+                    SpendConfirm.spend(owner.getStage(), club, TrainerHiring.advertPence(game, today.toLocalDate()), () -> {
                         TrainerHiring.advertise(game, club, post, today);
                         refresh.run();
                     });

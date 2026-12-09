@@ -87,7 +87,10 @@ public enum GameScreenId {
     // NAT-23: one national side's history (results, caps leaders, scorers, honours; from the national desk, no menu entry)
     NATIONAL_HISTORY(50008),
     // NAT-19: the player's international on its match day (sheet, tactics, watch or play, press, result; from the bar)
-    NATIONAL_MATCH(50009);
+    NATIONAL_MATCH(50009),
+
+    // REV65-13: the Transfers hub (Targets, Shortlist, Registrations, open bids; a menu entry on a role rung above the base)
+    TRANSFERS(50010);
 
     private final int id;
 

@@ -86,7 +86,7 @@ public final class TacticEra {
             }
             TacticCatalogue.Step played = TacticCatalogue.loadDefault().step(setting, playedAs);
             String playedLabel = played != null ? TacticWords.text(played.labelKey(), modern) : String.valueOf(playedAs);
-            return LanguageModLoader.format(reasonKey, gateSeason == null ? "" : Season.label(gateSeason), playedLabel);
+            return LanguageModLoader.format(reasonKey, gateSeason == null ? "" : Season.shown(gateSeason), playedLabel);
         }
     }
 

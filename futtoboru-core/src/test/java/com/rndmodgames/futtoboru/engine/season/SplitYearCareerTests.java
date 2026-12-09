@@ -199,8 +199,10 @@ class SplitYearCareerTests extends BaseTest {
             assertNotNull(s.result, d + ": settled by its target's entry, not left dangling");
         }
         Club inland = game.getClubById(db.getClubByDataId(INTERIOR).getId());
-        assertEquals(com.rndmodgames.futtoboru.engine.committee.RouteGoals.QUALIFIED, inland.getCommittee().getRoute().result,
-                "a group of one's winner enters the Nacional");
+        boolean in = SplitYear.nacionalOf(game, ForeignLeagues.ARGENTINA, 1967).getParticipantClubsIds().contains(inland.getId());
+        assertEquals(in ? com.rndmodgames.futtoboru.engine.committee.RouteGoals.QUALIFIED
+                : com.rndmodgames.futtoboru.engine.committee.RouteGoals.MISSED, inland.getCommittee().getRoute().result,
+                "ARG67-17: the group is played by every printed entrant, so the goal settles by the club's place in the Nacional");
     }
 
     @AfterAll
@@ -622,12 +624,14 @@ class SplitYearCareerTests extends BaseTest {
                 losers.add(s.getRows().get(i).getClubId());
             }
         }
-        assertEquals(List.of(2, 1, 2, 1), sizes, "groups A to D: the sourced clubs that are in the world");
-        assertEquals(4, regional1967.size(), "two groups of two, home and away");
+        // ARG67-17: the printed entrants that have a sourced club record are in the world: groups of 3, 4, 6 and 6
+        // (Sportivo Guzman and Tesorieri are held out, see the row's note)
+        assertEquals(List.of(3, 4, 6, 6), sizes, "groups A to D: the sourced clubs that are in the world");
+        assertEquals(3 * 2 + 4 * 3 + 6 * 5 + 6 * 5, regional1967.size(), "every group home and away");
         for (Match m : regional1967) {
             assertEquals(java.time.DayOfWeek.SUNDAY, m.getMatchDateTime().getDayOfWeek());
             assertTrue(m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1967, 8, 20)), "before the 20 August");
-            assertTrue(m.getBracketPath().startsWith(SplitYear.REGIONAL + "A") || m.getBracketPath().startsWith(SplitYear.REGIONAL + "C"));
+            assertTrue(m.getBracketPath().startsWith(SplitYear.REGIONAL));
         }
         assertEquals(4, new HashSet<>(winners).size());
         assertFalse(rg.getFinalStandings().isEmpty(), "done once every group is played");
@@ -637,9 +641,6 @@ class SplitYearCareerTests extends BaseTest {
         assertEquals(winners, nacional.subList(12, 16), "the group winners, group A first, after the twelve");
         for (Long loser : losers) {
             assertFalse(nacional.contains(loser), "a club that lost its group is out of the Nacional");
-        }
-        for (String d : List.of("club-atletico-san-martin-mendoza", "san-lorenzo-mar-del-plata-1965")) {
-            assertTrue(nacional.contains(db.getClubByDataId(d).getId()), d + " won its group of one");
         }
     }
 

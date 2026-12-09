@@ -50,6 +50,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 public class CommitteeScreenTable extends VisTable {
 
     private final Futtoboru game;
+    /** ASM-08b: kept across rebuilds so the chosen platform stays */
+    private ClubElectionCard electionCard;
 
     public CommitteeScreenTable(Game parent) {
         super(true);
@@ -112,7 +114,7 @@ public class CommitteeScreenTable extends VisTable {
 
         // the season's expectations (and the wage band that needs a vote)
         VisTable expectations = Cards.card();
-        Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.label(c.getSeasonYear())), 1);
+        Cards.section(expectations, LanguageModLoader.format("committee_expectations", Season.shown(c.getSeasonYear())), 1);
         for (String line : CommitteeManager.expectationLines(currentGame, c, club, balanceOf(club))) {
             expectations.add(Cards.prose("- " + line, "text.primary")).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest())
                     .row();
@@ -147,6 +149,15 @@ public class CommitteeScreenTable extends VisTable {
                 club.getSupporters() != null ? club.getSupporters() : new com.rndmodgames.futtoboru.data.SupportersMood(),
                 3), "text.primary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         add(supporters).colspan(2).top().left().growX().pad(gap).row();
+
+        // ASM-08b: the club's election (stand for the board / presidency, how the blocs lean)
+        if (ClubElectionCard.shown(currentGame, club)) {
+            if (electionCard == null || !electionCard.isFor(currentGame, club)) {
+                electionCard = new ClubElectionCard(currentGame, club, Futtoboru.randomOf(game),
+                        this::updateDynamicComponents);
+            }
+            add(electionCard.build()).colspan(2).top().left().growX().pad(gap).row();
+        }
 
         // AN-02: the secretary's career record
         add(ClubRecordsPanel.career(currentGame)).colspan(2).top().left().growX().pad(gap).row();

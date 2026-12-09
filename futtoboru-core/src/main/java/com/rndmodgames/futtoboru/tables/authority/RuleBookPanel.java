@@ -385,9 +385,9 @@ public final class RuleBookPanel extends VisTable {
                 for (PyramidSeason.Mechanism m : SandboxScope.editable(link)) {
                     String key = SandboxScope.linkKey(pyramid, link, m.kind());
                     int data = SandboxScope.dataCount(m);
-                    String seasons = com.rndmodgames.futtoboru.data.Season.label(link.from())
+                    String seasons = com.rndmodgames.futtoboru.data.Season.shown(link.from())
                             + (link.until() == Integer.MAX_VALUE ? "" : " - "
-                                    + com.rndmodgames.futtoboru.data.Season.label(link.until()));
+                                    + com.rndmodgames.futtoboru.data.Season.shown(link.until()));
                     WrapLabel name = new WrapLabel(LanguageModLoader.format("sandbox_link_row", pyramid, link.upper(),
                             link.lower(), seasons, linkKindWords(m.kind())), skin.smallDimStyle);
                     name.setWrap(true);

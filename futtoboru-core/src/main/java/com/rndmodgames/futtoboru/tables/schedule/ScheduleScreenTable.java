@@ -22,6 +22,13 @@ public class ScheduleScreenTable extends VisTable {
 
     /** POL-05: the name of the deadline line over the upcoming card (tests) */
     public static final String DEADLINE_STRIP = "pol05.fixtures.strip";
+    /** REV65-14: the name of the line saying who drew the fixture list (tests) */
+    public static final String WHY_LINE = "rev65-14.fixtures.why";
+
+    /** REV65-14: the bundle key of the why line: the clubs' own arrangement (1888) or the League's drawn list */
+    static String whyKey(boolean drawn) {
+        return drawn ? "fixtures_why_drawn" : "fixtures_why_arranged";
+    }
 
     private final Futtoboru game;
     private Club currentClub;
@@ -68,6 +75,17 @@ public class ScheduleScreenTable extends VisTable {
         right.top();
         // POL-05: the league's transfer deadline (days to it) and why, once the rule exists
         LocalDate today = save.getGameDate().toLocalDate();
+        // REV65-14: why the list is what it is, in the period's words (the dated era data says who drew it)
+        com.kotcrab.vis.ui.widget.VisLabel why = new com.rndmodgames.futtoboru.ui.WrapLabel(
+                com.rndmodgames.localization.LanguageModLoader.getValue(whyKey(com.rndmodgames.futtoboru.engine.era.EraRules
+                        .fixturesDrawn(today, currentClub != null
+                                ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.leagueOf(save, currentClub)
+                                : null))));
+        why.setName(WHY_LINE);
+        why.setWrap(true);
+        why.setColor(UiTheme.color("text.muted"));
+        right.add(why).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"))
+                .padBottom(UiTheme.space("sm")).row();
         String strip = currentClub != null
                 ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.stripLine(save, currentClub, today) : null;
         com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.Marker marker = currentClub != null

@@ -707,6 +707,51 @@
           "seats": 0
         },
         {
+          "id": "executive",
+          "seats": 6,
+          "electorate": [
+            {
+              "from": "1967-01-01",
+              "voters": [
+                {
+                  "kind": "bloc",
+                  "of": "big",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "small-top",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "lower",
+                  "weight": 1
+                },
+                {
+                  "kind": "bloc",
+                  "of": "regions",
+                  "weight": 1
+                }
+              ],
+              "majority": 0.51
+            }
+          ],
+          "terms": [
+            {
+              "from": "1967-01-01",
+              "years": 2
+            }
+          ],
+          "mayHoldWith": [
+            "club:board",
+            "club:president"
+          ],
+          "generatedHolderFrom": "1990-01-01",
+          "placeholder": true,
+          "notes": "ASM-09 (D89, D30): sample executive seat of the AFA, unsourced: six seats on the bloc vote, a two-year term and a club presidency allowed beside it. Seats, term and the club-office rule wait for RES-ARG-GOV. Holders are generated people, never named."
+        },
+        {
           "id": "president",
           "seats": 1,
           "electorate": [

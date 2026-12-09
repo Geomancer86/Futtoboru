@@ -421,6 +421,66 @@ final class AiContext {
         return r == Role.FIRST_DEFENDER.ordinal() ? tuning(j).firstLead : 0;
     }
 
+    /** TAC66-23: per side, the tick the claim below was last judged on and its answer (derived, not hashed). */
+    private final long[] claimTick = {-1, -1};
+    private final boolean[] claimOn = new boolean[2];
+
+    /** TAC66-23: true when player j plays his slot as the libero ({@code Shape.Duty#sweeps}). */
+    boolean sweeper(int j) {
+        TeamTacticsComponent tc = tactics[side[j]];
+        com.rndmodgames.futtoboru.match.ecs.body.Shape.Anchors an = tc.anchors();
+        if (an == null) {
+            return false;
+        }
+        int s = tc.slotOf[body[j].slot];
+        return s != TeamTacticsComponent.NO_SLOT && s > 0 && an.duty(s) != null && an.duty(s).sweeps();
+    }
+
+    /**
+     * TAC66-23: the libero's head start, in seconds of time-to-ball, in his side's ranking: {@code sweeperClaimS}
+     * (brains.json) while the ball is the other side's or loose from it, not in a keeper's hands, in his half and
+     * behind his side's back line now or within {@code sweeperClaimLeadS} at its speed (a through ball into the space
+     * behind); else 0, and 0 for every man who is not a libero. Judged once per side and tick on the true ball (the
+     * same answer for every team-mate's ranking). No draws.
+     */
+    double sweeperClaim(int j) {
+        com.rndmodgames.futtoboru.match.ecs.ai.brain.SweeperKnobs k = p.brains.sweeper();
+        if (k.claimS() <= 0 || !sweeper(j)) {
+            return 0;
+        }
+        int t = side[j];
+        long now = world.tickCount();
+        if (claimTick[t] != now) {
+            claimTick[t] = now;
+            claimOn[t] = claimNow(t, j, k);
+        }
+        return claimOn[t] ? k.claimS() : 0;
+    }
+
+    private boolean claimNow(int t, int libero, com.rndmodgames.futtoboru.match.ecs.ai.brain.SweeperKnobs k) {
+        if (poss.held || poss.lastTouchTeam == t || !play.inPlay()) {
+            return false;
+        }
+        TeamTacticsComponent tc = tactics[t];
+        int s = tc.attackSign;
+        double bx = s * ball.x;
+        double lead = s * (ball.x + ball.vx * k.claimLeadS());
+        if (Math.min(bx, lead) >= 0) {
+            return false; // not in his half
+        }
+        double line = Double.POSITIVE_INFINITY;
+        for (int q = 0; q < cached; q++) {
+            if (q == libero || side[q] != t || !onField(q) || athlete[q].isKeeper()) {
+                continue;
+            }
+            int sq = tc.slotOf[body[q].slot];
+            if (sq != TeamTacticsComponent.NO_SLOT && lineOf(t, sq) == com.rndmodgames.futtoboru.data.Position.Line.BACK) {
+                line = Math.min(line, s * body[q].x);
+            }
+        }
+        return line != Double.POSITIVE_INFINITY && Math.min(bx, lead) < line;
+    }
+
     /** Player j has played the ball since his current role began. */
     boolean kicked(int j) {
         return poss.lastTouchIndex == index[j] && poss.lastTouchTick >= brain[j].roleSince;

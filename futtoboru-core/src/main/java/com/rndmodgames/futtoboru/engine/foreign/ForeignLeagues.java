@@ -1096,6 +1096,24 @@ public final class ForeignLeagues {
     }
 
     /**
+     * FIX-ARGREV-07 (D31): the league whose split year plays this competition (the Primera for the Metropolitano and
+     * the Nacional), or null when the competition is no split tournament. A split tournament is played inside its
+     * league's edition, never as a league of its own (no founding, no empty table).
+     */
+    public static String splitLeagueOf(String competitionDataId) {
+        if (competitionDataId == null) {
+            return null;
+        }
+        for (ForeignLeagueManifest.Entry e : ForeignLeagueManifest.entries()) {
+            Split s = e.split();
+            if (s != null && (competitionDataId.equals(s.first()) || competitionDataId.equals(s.second()))) {
+                return e.id();
+            }
+        }
+        return null;
+    }
+
+    /**
      * ER66-06: the competitions of {@code league}'s year: one edition (the league's own id) in a single-tournament year;
      * from a split year, the first (Metropolitano, the year's {@link #season}) and the second (Nacional), each crowned.
      * A split year inside the real data (research not yet split) keeps its real season as the first.

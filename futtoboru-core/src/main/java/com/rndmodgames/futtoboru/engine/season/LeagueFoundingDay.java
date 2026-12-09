@@ -74,6 +74,7 @@ public final class LeagueFoundingDay {
             if (now.isBefore(f.founded()) || !f.founded().isAfter(ctx.game().getGameStartDate())
                     || !selected(ctx.game(), f.countryDataId()) // DC-03c: a country the career did not tick has no league
                     || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || splitTournament(f) // FIX-ARGREV-07: played inside its league's year, never founded empty
                     || opensByEdition(ctx.database(), f.competitionDataId()) // FIX-ARG-DOUBLE: started with it
                     || replacedBy(ctx.database(), f.competitionDataId(), now) // FOUND-DIV3: taken over
                     || dissolvedBy(ctx.database(), f.competitionDataId(), now)) { // ARG-PLAY-8: its body is gone
@@ -92,6 +93,16 @@ public final class LeagueFoundingDay {
     }
 
     /**
+     * FIX-ARGREV-07 (D31): a split year's tournament (the Metropolitano, the Nacional: the manifest's split block) has
+     * a founding day in its record but is played inside its league's edition ({@link SplitYear}); founding it made a
+     * second, empty league ("formed today by 0 clubs") that the Competitions page listed beside the real table.
+     */
+    static boolean splitTournament(FoundedLeague f) {
+        return f.founders().isEmpty()
+                && com.rndmodgames.futtoboru.engine.foreign.ForeignLeagues.splitLeagueOf(f.competitionDataId()) != null;
+    }
+
+    /**
      * START-1892 (D31, the Scotland gap): at a new career's start, every league the data founded on or before the start
      * day (the Scottish League of 30 April 1890 in an 1892-93 start) that the start season does not open by its own
      * edition: it exists from the start, with its founders and its edition for the start season. No letter (it is
@@ -107,6 +118,7 @@ public final class LeagueFoundingDay {
         LocalDateTime start = ctx.game().getGameStartDate();
         for (FoundedLeague f : ctx.database().getFoundedLeagues()) {
             if (f.founded().isAfter(start) || Leagues.byDataId(ctx.game(), f.competitionDataId()) != null
+                    || splitTournament(f) // FIX-ARGREV-07
                     || !selected(ctx.game(), f.countryDataId()) // DC-03c
                     || opensByEdition(ctx.database(), f.competitionDataId())
                     || replacedBy(ctx.database(), f.competitionDataId(), start)

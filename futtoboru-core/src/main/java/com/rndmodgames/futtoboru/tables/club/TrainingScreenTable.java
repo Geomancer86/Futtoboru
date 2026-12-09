@@ -901,14 +901,14 @@ public class TrainingScreenTable extends VisTable {
 
     private void advertiseButton(VisTable body, SaveGame current, Club club, LocalDateTime today) {
         VisTextButton advertise = new VisTextButton(LanguageModLoader.format("training_trainer_advertise",
-                Money.format(Shortlists.pounds(TrainerHiring.ADVERT_PENCE))));
-        String whyNot = SpendConfirm.whyNot(club, TrainerHiring.ADVERT_PENCE);
+                Money.format(Shortlists.pounds(TrainerHiring.advertPence(current, today.toLocalDate())))));
+        String whyNot = SpendConfirm.whyNot(club, TrainerHiring.advertPence(current, today.toLocalDate()));
         advertise.setDisabled(whyNot != null);
         advertise.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 if (!advertise.isDisabled()) {
-                    SpendConfirm.spend(getStage(), club, TrainerHiring.ADVERT_PENCE, () -> {
+                    SpendConfirm.spend(getStage(), club, TrainerHiring.advertPence(current, today.toLocalDate()), () -> {
                         TrainerHiring.advertise(current, club, today);
                         updateDynamicComponents();
                     });

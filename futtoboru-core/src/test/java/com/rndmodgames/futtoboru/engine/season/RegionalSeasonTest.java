@@ -148,7 +148,9 @@ class RegionalSeasonTest {
         SaveGame game = start(app);
         LocalDateTime at = game.getGameDate();
         String before = SaveCodec.encode(game, "plain", at);
-        assertEquals(List.of(), RegionalLeagues.divisions(DatabaseLoader.getInstance().getGameData()));
+        // the shipped core holds other countries' regional leagues (Argentina's, ARG67-07): none is this country's
+        assertEquals(List.of(), RegionalLeagues.divisions(DatabaseLoader.getInstance().getGameData()).stream()
+                .filter(d -> "testland".equals(d.country())).toList());
         assertEquals(0, RegionalLeagues.joinOnLoad(game, DatabaseLoader.getInstance(), RandomSource.seeded(SEED)));
         assertEquals(before, SaveCodec.encode(game, "plain", at), "the save is byte-identical");
         for (League l : Leagues.all(game)) {

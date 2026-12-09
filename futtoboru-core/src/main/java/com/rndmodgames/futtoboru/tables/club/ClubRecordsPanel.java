@@ -48,7 +48,7 @@ public final class ClubRecordsPanel {
                         clubName(game, r.getRecordGateOpponentId()), day(r.getRecordGateDate())));
         Cards.fact(card, LanguageModLoader.getValue("records_season_goals"), r.getBestSeasonGoals() == null ? none
                 : LanguageModLoader.format("records_season_goals_value", r.getBestSeasonGoals(),
-                        Season.label(r.getBestSeasonYear())));
+                        Season.shown(r.getBestSeasonYear())));
         String run = r.getUnbeatenBest() == null ? none
                 : r.getUnbeatenNow() > 0 && r.getUnbeatenNow() >= r.getUnbeatenBest()
                         ? LanguageModLoader.format("records_unbeaten_now", r.getUnbeatenBest())

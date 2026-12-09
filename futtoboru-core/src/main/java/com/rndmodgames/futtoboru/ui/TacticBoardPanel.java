@@ -194,7 +194,7 @@ public class TacticBoardPanel extends VisTable {
             l.setEllipsis(true);
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
-            row.add(l).growX().minWidth(WrapLabel.narrowest());
+            row.add(l).growX().minWidth(UiTheme.size("col.short")); // REV65-12: the name ends in "..." beside his stars
             TacticBoard.Man known = boardMan(m.id()); // TB-23: his stars where he stands, or where he does best
             if (known != null) {
                 Actor stars = PerceptionCard.stars(known.rating(known.bestSlot()));
@@ -731,8 +731,7 @@ public class TacticBoardPanel extends VisTable {
                 .padBottom(UiTheme.space("xs")).row();
         if (!in.orders().isEmpty()) {
             inspector.add(CompetitionUi.dim(LanguageModLoader.getValue("tb_inspect_orders"))).left().row();
-            VisTable orders = new VisTable(true);
-            int n = 0;
+            WrapRow orders = new WrapRow(UiTheme.space("xs"), UiTheme.space("xxs")); // REV65-12: wraps in a narrow inspector
             for (Order o : in.orders()) {
                 VisTextButton b = new VisTextButton(o.label(), UiTheme.style("button.toggle"));
                 b.setName(ORDER + o.id());
@@ -746,10 +745,7 @@ public class TacticBoardPanel extends VisTable {
                         }
                     }
                 });
-                orders.add(b).left().growX().uniformX();
-                if (++n % 2 == 0) {
-                    orders.row();
-                }
+                orders.addActor(b);
             }
             inspector.add(orders).left().growX().row();
             if (in.ordersNote() != null) {

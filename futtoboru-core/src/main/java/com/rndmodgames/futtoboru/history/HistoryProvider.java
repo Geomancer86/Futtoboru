@@ -318,7 +318,7 @@ public final class HistoryProvider {
             return year.group(1); // PACK-AR93: a calendar-year season ("1893")
         }
         int y = startYear(ed);
-        return com.rndmodgames.futtoboru.data.Season.label(y);
+        return com.rndmodgames.futtoboru.data.Season.shown(y);
     }
 
     static int startYear(CompetitionEdition ed) {
