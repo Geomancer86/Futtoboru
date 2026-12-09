@@ -333,8 +333,24 @@ public final class Succession {
         String fate = offer.getFate();
         boolean handover = SuccessionOffer.HANDOVER.equals(offer.getReason());
 
-        game.assignId(man);
-        game.getAllPersons().add(man);
+        // SUCC-03: a real man (a staff man, an old player, a man out of work) is already in the world and leaves his post
+        boolean inWorld = man.getId() != null && game.getAllPersons().contains(man);
+        if (inWorld) {
+            for (Club c : game.getAllClubs()) {
+                for (Long post : new ArrayList<>(c.getStaff().keySet())) {
+                    if (man.getId().equals(c.getStaffId(post))) {
+                        c.setStaffId(post, null);
+                    }
+                }
+            }
+            man.setRetiredSeason(null);
+            if (old.getPrimaryProfession() != null) {
+                man.setPrimaryProfession(old.getPrimaryProfession());
+            }
+        } else {
+            game.assignId(man);
+            game.getAllPersons().add(man);
+        }
         if (man.getJudgement() == null) {
             man.setJudgement(StaffRoles.judgementOf(man, Profession.SECRETARY, new ArrayList<>(),
                     root.fork("succession-judge:" + man.getId())));
