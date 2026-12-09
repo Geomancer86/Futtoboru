@@ -1040,6 +1040,11 @@ public class DatabaseLoader {
             int n = 0;
             for (com.badlogic.gdx.utils.JsonValue c = own == null ? null : own.child; c != null; c = c.next, n++) {
                 String country = first(r.refs("countryCalendars[" + n + "].country"));
+                // ARG67-04: a regional body's own calendar (`body`, an authority id) is keyed by the body
+                String body = c.getString("body", null);
+                if (body != null) {
+                    country = body;
+                }
                 if (country == null) {
                     continue; // unknown country (reported by GameData)
                 }
@@ -1348,6 +1353,9 @@ public class DatabaseLoader {
                         continue;
                     }
                     edition.getParticipantClubsIds().add(club.getId());
+                }
+                if (namesOnlyRegional(data, competition, leftOut, e, season.getDataId())) {
+                    continue; // ARG67-04: a regional division whose clubs are not all in the world: names only
                 }
                 logLeftOut(e, season.getDataId(), leftOut);
                 sourcedQualifying(e, edition);
@@ -1721,6 +1729,9 @@ public class DatabaseLoader {
                     continue;
                 }
                 edition.getParticipantClubsIds().add(club.getId());
+            }
+            if (namesOnlyRegional(data, competition, leftOut, e, r.id())) {
+                continue; // ARG67-04: names only
             }
             logLeftOut(e, r.id(), leftOut);
             sourcedQualifying(e, edition);
@@ -2938,6 +2949,22 @@ public class DatabaseLoader {
 
     public void setMainAuthority(Authority mainAuthority) {
         this.mainAuthority = mainAuthority;
+    }
+
+    /**
+     * ARG67-04: true for the edition of a regional division (a {@code kind: regional} body's pyramid) that lists a
+     * club the world does not hold (no squad): the division is names only that season (a seeded table, no league), so
+     * the edition is neither played nor scripted (logged once, not as an error)
+     */
+    private static boolean namesOnlyRegional(GameData data, Competition competition, List<String> leftOut,
+            DataRecord edition, String season) {
+        if (leftOut.isEmpty() || competition == null || !com.rndmodgames.futtoboru.engine.season.RegionalLeagues
+                .isRegionalDivision(data, competition.getDataId())) {
+            return false;
+        }
+        Log.info(Log.DATA_LOADING, edition.where() + ": regional division " + competition.getDataId() + " is names only in "
+                + season + " (" + leftOut.size() + " clubs without a squad)");
+        return true;
     }
 
     /** POL-29: clubs with no squad in a season are left out of its edition: one summary line (log file), never stderr */

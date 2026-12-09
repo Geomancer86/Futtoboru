@@ -1,0 +1,90 @@
+[
+ {
+  "id": "testland-pyramid",
+  "name": "Testland pyramid",
+  "body": "testland-fa",
+  "country": "testland",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "confidence": "placeholder",
+  "levels": [
+   {
+    "from": "1900",
+    "level": 1,
+    "divisions": [
+     "testland-league"
+    ]
+   },
+   {
+    "from": "1900",
+    "level": 2,
+    "divisions": [
+     "testland-league-two"
+    ]
+   }
+  ],
+  "links": [
+   {
+    "from": "1900",
+    "upper": 1,
+    "lower": 2,
+    "up": [
+     {
+      "kind": "auto",
+      "count": 1
+     }
+    ],
+    "down": [
+     {
+      "kind": "auto",
+      "count": 1
+     }
+    ],
+    "sources": [
+     "fictional: DC-01 test data"
+    ],
+    "confidence": "placeholder",
+    "notes": "DC-01 fictional"
+   }
+  ]
+ },
+ {
+  "id": "testland-north",
+  "name": "testland-north pyramid",
+  "body": "testland-north-fa",
+  "country": "testland",
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "confidence": "placeholder",
+  "levels": [
+   {
+    "from": "1900",
+    "level": 1,
+    "divisions": [
+     "testland-north-league"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "testland-south",
+  "name": "testland-south pyramid",
+  "body": "testland-south-fa",
+  "country": "testland",
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "confidence": "placeholder",
+  "levels": [
+   {
+    "from": "1900",
+    "level": 1,
+    "divisions": [
+     "testland-south-league"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "testland-league",
+  "name": "Testland League",
+  "longName": "The Testland League",
+  "type": "LEAGUE",
+  "country": "testland",
+  "authority": "testland-fa",
+  "level": 1,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-league-two",
+  "name": "Testland League Two",
+  "longName": "The Testland League Two",
+  "type": "LEAGUE",
+  "country": "testland",
+  "authority": "testland-fa",
+  "level": 2,
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-cup",
+  "name": "Testland Cup",
+  "longName": "The Testland Challenge Cup",
+  "type": "CUP",
+  "country": "testland",
+  "authority": "testland-fa",
+  "sources": [
+   "fictional: DC-01 test data"
+  ],
+  "notes": "DC-01 fictional"
+ },
+ {
+  "id": "testland-north-league",
+  "name": "Testland North League",
+  "longName": "The Testland North League",
+  "type": "LEAGUE",
+  "country": "testland",
+  "authority": "testland-north-fa",
+  "level": 1,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ },
+ {
+  "id": "testland-south-league",
+  "name": "Testland South League",
+  "longName": "The Testland South League",
+  "type": "LEAGUE",
+  "country": "testland",
+  "authority": "testland-south-fa",
+  "level": 1,
+  "sources": [
+   "fictional: ARG67-04 test data"
+  ],
+  "notes": "ARG67-04 fictional"
+ }
+]

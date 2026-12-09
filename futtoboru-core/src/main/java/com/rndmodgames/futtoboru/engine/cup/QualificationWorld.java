@@ -17,6 +17,8 @@ import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.LeagueStandingRow;
 import com.rndmodgames.futtoboru.data.Match;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.engine.season.RegionalLeagues;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
@@ -90,6 +92,68 @@ public final class QualificationWorld implements Qualification.Outcomes {
             }
         }
         return List.of();
+    }
+
+    /**
+     * ARG67-04: the final table of the league's season starting in {@code seasonYear} (its edition of that year on the
+     * league's own calendar); for a regional division the save does not hold as a league (names only), its seeded
+     * table ({@link RegionalLeagues#namesOnlyTable}) with the clubs the save holds. Empty when neither is known.
+     */
+    @Override
+    public List<Long> seasonTable(String competition, String pyramid, int level, int seasonYear) {
+        League league = null;
+        String division = competition;
+        if (pyramid != null) {
+            league = level <= 1 ? Leagues.topOf(game, pyramid) : null;
+            for (League l : Leagues.all(game)) {
+                if (league == null && pyramid.equals(Leagues.pyramidOf(game, l)) && Leagues.levelOf(game, l) == level) {
+                    league = l;
+                }
+            }
+            if (league == null) {
+                division = divisionAt(pyramid, level, seasonYear);
+            }
+        } else {
+            league = isTarget(competition) ? targetLeague : Leagues.byDataId(game, competition);
+        }
+        List<Long> out = new ArrayList<>();
+        if (league != null) {
+            for (CompetitionEdition e : league.getEditions() != null ? league.getEditions() : List.<CompetitionEdition>of()) {
+                if (e != null && e.getStartDate() != null && !e.getFinalStandings().isEmpty()
+                        && SeasonCalendar.startYearOf(e.getStartDate().toLocalDate(), league.calendarKey()) == seasonYear) {
+                    List<LeagueStandingRow> rows = new ArrayList<>(e.getFinalStandings());
+                    rows.sort(Comparator.comparing(r -> r.getPosition() == null ? Integer.MAX_VALUE : r.getPosition()));
+                    for (LeagueStandingRow r : rows) {
+                        if (r.getClubId() != null) {
+                            out.add(r.getClubId());
+                        }
+                    }
+                    return out;
+                }
+            }
+            return out;
+        }
+        for (RegionalLeagues.Row r : RegionalLeagues.namesOnlyTable(game, division, seasonYear)) {
+            Long id = club(r.club());
+            if (id != null) {
+                out.add(id);
+            }
+        }
+        return out;
+    }
+
+    /** ARG67-04: the regional division at a level of a pyramid in a season (data order), or null */
+    private static String divisionAt(String pyramid, int level, int seasonYear) {
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+        if (db == null) {
+            return null;
+        }
+        for (RegionalLeagues.Division d : RegionalLeagues.divisions(db.getGameData(), seasonYear)) {
+            if (pyramid.equals(d.pyramid()) && d.level() == level) {
+                return d.competition();
+            }
+        }
+        return null;
     }
 
     @Override

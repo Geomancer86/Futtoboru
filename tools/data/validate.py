@@ -574,7 +574,9 @@ SPECS = {
     # months from July on fall in the season's first year, January to June in the next.
     "calendar": {"league": ("obj:calendar_league", False), "cups": ("list:calendar_cup", False),
                  "notes": ("str", False), "country": ("ref:country", False), "inverted": ("bool", False),
-                 "seasonTurns": ("monthday", False), "rollover": ("monthday", False)},
+                 "seasonTurns": ("monthday", False), "rollover": ("monthday", False),
+                 # ARG67-04: a `countryCalendars` entry of a regional body (an authority id): its divisions' calendar
+                 "body": ("str", False)},
     "calendar_league": {"opens": ("obj:day_rule", True), "closes": ("obj:day_rule", True),
                         "midweek": ("enum:weekday", False), "noMatchOn": ("monthdays", False), "extraDays": ("monthdays", False), "breakFrom": ("monthday", False), "breakTo": ("monthday", False), "founding": ("monthday", False),
                         "sources": ("strs", True), "notes": ("str", False)},
@@ -1828,6 +1830,23 @@ def _table_entrants(rec) -> bool:
     if not rec.get("places") or (rec.get("competition") is None) == (rec.get("pyramid") is None):
         return False
     return rec.get("pyramid") is None or rec.get("level") is not None
+
+
+def check_calendar_bodies(seasons: dict, authority_rows, rep: Report):
+    """ARG67-04: a `countryCalendars` entry's `body` names a regional body (authorities.json, `kind: regional`) of
+    the entry's country; its divisions play on that calendar (cross-file, so here and not in GameData)."""
+    rows = {r["id"]: r for r in authority_rows if isinstance(r, dict) and isinstance(r.get("id"), str)}
+    for sid, season in seasons.items():
+        for i, cal in enumerate((season or {}).get("countryCalendars") or []):
+            body = cal.get("body") if isinstance(cal, dict) else None
+            if body is None:
+                continue
+            where = f"seasons/{sid}/season.json.countryCalendars[{i}].body"
+            row = rows.get(body)
+            if row is None or row.get("kind") != "regional":
+                rep.error(where, f"`{body}` is not a regional body of authorities.json")
+            elif cal.get("country") is not None and cal.get("country") != row.get("country"):
+                rep.error(where, f"`{body}` is not a body of `{cal.get('country')}`")
 
 
 def check_pyramid_bodies(pyramids, authority_ids: set, rep: Report, authority_rows=()):
@@ -6350,6 +6369,7 @@ def scan(root: Path = DEFAULT_ROOT, mods=()) -> Scan:
     check_body_links(era_bodies, authority_ids, rep)
     check_continental_organisers(continental, era_bodies, rep)
     check_pyramid_bodies(pyramid_files, authority_ids, rep, authority_rows)
+    check_calendar_bodies(seasons, authority_rows, rep)
     check_membership_bodies(country_files, authority_rows, rep)
     check_club_state_countries(s.clubs, country_files, rep)
     season_rules.check_season_packs(rep, seasons, manifests, squads_by_season, results, era_baselines, era_events,

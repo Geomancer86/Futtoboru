@@ -602,6 +602,11 @@ on the League divisions; `football-league-second` moved into core (number kept v
   county, regional, federation) and a dated `nameHistory` [{from, until?, name}] (oldest first, inside `founded`..`dissolved`);
   a `regional` body has its own pyramid (one pyramid per body, the body's country, levels dated inside its life); a
   `LEAGUE_PLACE` edge may carry `season` (`current` | `previous`: which season of the league feeds the entry).
+  ARG67-04 (`engine/season/RegionalLeagues`): a regional division is **full** in a season when its season-pack
+  edition lists only clubs with squads (a league of the world, AI matches on the instant result unless its `depth`
+  says otherwise), else **names only** (no league, a seeded table of the edition's club names); it runs only where its
+  country has a national league in the career. A `countryCalendars` entry may carry `body` (a regional authority id
+  of that country): the body's divisions play on that calendar. An older save gains the full divisions on load.
 
 - ER66-04: a `continental/<id>.json` competition may carry `names` (`from` season key, `name`, optional `organiser` body,
   `confidence`, `sources`): the same id under a dated name and organiser (`fairs-cup` is the "UEFA Cup" run by `uefa`

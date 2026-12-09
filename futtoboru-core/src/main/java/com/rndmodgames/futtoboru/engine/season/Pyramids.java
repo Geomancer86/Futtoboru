@@ -24,7 +24,7 @@ public final class Pyramids {
     record Pyramid(String id, Map<String, Integer> levels, List<String> tops, List<String> feeders,
             List<PyramidSeason.Link> links, Map<String, PyramidSeason.Formation> formations,
             List<PyramidSeason.Lapse> lapses, boolean movesByTable, String country, String body,
-            String nationalCup) {
+            String nationalCup, boolean regional) {
     }
 
     private static GameData cachedFor;
@@ -42,7 +42,7 @@ public final class Pyramids {
 
     private static synchronized Map<String, Pyramid> of(GameData data) {
         if (data != cachedFor) {
-            cache = read(data.all(GameData.PYRAMID));
+            cache = read(data.all(GameData.PYRAMID), RegionalLeagues.bodies(data)); // ARG67-04
             cachedFor = data;
         }
         return cache;
@@ -50,6 +50,11 @@ public final class Pyramids {
 
     /** The pyramids of these records (package-private for tests). */
     static Map<String, Pyramid> read(List<DataRecord> records) {
+        return read(records, java.util.Set.of());
+    }
+
+    /** ARG67-04: the same, a pyramid run by one of {@code regionalBodies} marked regional (never a country's pyramid) */
+    static Map<String, Pyramid> read(List<DataRecord> records, java.util.Set<String> regionalBodies) {
         Map<String, Pyramid> out = new HashMap<>();
         if (records == null) {
             return out;
@@ -93,7 +98,8 @@ public final class Pyramids {
             out.put(r.id(), new Pyramid(r.id(), levels, tops, feeders != null ? feeders : List.of(),
                     List.copyOf(links), formations, List.copyOf(lapses), r.raw("movesByTable") != null
                             && r.raw("movesByTable").asBoolean(), r.str("country", null), r.str("body", null),
-                    r.str("nationalCup", null)));
+                    r.str("nationalCup", null), r.str("body", null) != null
+                            && regionalBodies.contains(r.str("body", null))));
         }
         return out;
     }
@@ -173,7 +179,8 @@ public final class Pyramids {
         }
         String best = null;
         for (Pyramid p : pyramids.values()) {
-            if (country.equals(p.country()) && (best == null || p.id().compareTo(best) < 0)) {
+            // ARG67-04: a regional body's pyramid is never its country's league pyramid
+            if (!p.regional() && country.equals(p.country()) && (best == null || p.id().compareTo(best) < 0)) {
                 best = p.id();
             }
         }
@@ -240,7 +247,8 @@ public final class Pyramids {
             return of(data);
         }
         if (defaultPyramids == null) {
-            defaultPyramids = read(GameData.loadDefault().all(GameData.PYRAMID));
+            GameData shipped = GameData.loadDefault();
+            defaultPyramids = read(shipped.all(GameData.PYRAMID), RegionalLeagues.bodies(shipped));
         }
         return defaultPyramids;
     }

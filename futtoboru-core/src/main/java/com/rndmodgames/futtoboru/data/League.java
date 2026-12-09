@@ -42,6 +42,12 @@ public class League implements Serializable {
      * country only: the league's country is {@link #getCountry()} (DC-02, {@code CountryContext.of(League)}).
      */
     private String countryDataId;
+    /**
+     * ARG67-04: the regional body (an {@code authorities.json} id of kind {@code regional}) whose own season calendar
+     * the league plays on, when the data gives that body one; null for every other league (then
+     * {@link #getCountryDataId()} is its calendar). Additive save field.
+     */
+    private String calendarBody;
     private String sourceLink;
     
     private List<Club> leagueClubs;
@@ -78,6 +84,23 @@ public class League implements Serializable {
 
     public void setCountryDataId(String countryDataId) {
         this.countryDataId = countryDataId;
+    }
+
+    /** ARG67-04: the regional body whose own calendar the league plays on, or null */
+    public String getCalendarBody() {
+        return calendarBody;
+    }
+
+    public void setCalendarBody(String calendarBody) {
+        this.calendarBody = calendarBody;
+    }
+
+    /**
+     * ARG67-04: the key of the season calendar the league's fixtures, seasons and rollover follow: its regional body's
+     * own calendar when it has one, else its calendar country ({@link #getCountryDataId()}, null = England's).
+     */
+    public String calendarKey() {
+        return calendarBody != null ? calendarBody : countryDataId;
     }
 
     public void setId(Long id) {

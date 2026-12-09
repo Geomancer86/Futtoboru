@@ -721,7 +721,7 @@ public final class ForeignLeagues {
             for (Row r : firstRows) {
                 ids.add(r.club());
             }
-            int zones = Math.max(1, split.firstZones());
+            int zones = Math.max(1, split.firstZones(year));
             Qualification.Outcomes world = new Qualification.Outcomes() {
                 @Override
                 public Long holder(String competition, LocalDate by) {
