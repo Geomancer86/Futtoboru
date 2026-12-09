@@ -92,7 +92,9 @@
     "1968": "Club Sportivo Belgrano",
     "1969": "Club Atlético Talleres",
     "1970": "Club Atlético Belgrano",
-    "_note": "es league page champions table, 1 read for 1967-70 (1965-66 rows verified 2 reads); Racing page also says 1967 title (3rd)"
+    "_note": "es league page champions table, 1 read for 1967-70 (1965-66 rows verified 2 reads); Racing page also says 1967 title (3rd); 1971-72 1 read (second column 1971 Racing, 1972 Belgrano)",
+    "1971": "Club Atlético Belgrano",
+    "1972": "Instituto Atlético Central Córdoba"
    },
    "first_division_list_1966_1970": "not printed on any page read"
   },
@@ -158,7 +160,9 @@
     "1968": "Sportivo Guzmán",
     "1969": "San Martín de Tucumán",
     "1970": "San Martín de Tucumán",
-    "_note": "champions list, 1 read for 1967-70; Sportivo Guzmán page confirms 1968 in its honours list"
+    "_note": "champions list, 1 read for 1967-70; Sportivo Guzmán page confirms 1968 in its honours list; 1971-72 1 read",
+    "1971": "San Martín de Tucumán",
+    "1972": "Atlético Tucumán"
    },
    "first_division_list_1966_1970": "not printed on any page read"
   },
@@ -637,5 +641,747 @@
    }
   },
   "note_1968_70": "Tournament formats/results belong to lane RP-ARG67; only the regional-club lists are recorded here. Each year single read except 1967."
- }
+ },
+ "torneo_regional": {
+  "note": "Leagues listed with clubs as printed on each year's Torneo Regional page (club = that league's representative that year). 1970 page es Torneo_Regional_1970_(Argentina) 404 dead, never retried; not sourced beyond Nacional 1970 page (2 Regional qualifiers, plazas fijas 4). All single reads.",
+  "1967": {
+   "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+   "format": "21 league winners in 4 groups (A-D); group winners to Nacional, losing finalists to Promocional",
+   "participants": [
+    [
+     "A",
+     "Central Córdoba",
+     "Santiago del Estero",
+     "Liga Santiagueña de Fútbol"
+    ],
+    [
+     "A",
+     "Central Norte",
+     "Salta",
+     "Liga Salteña de Fútbol"
+    ],
+    [
+     "A",
+     "Gimnasia y Esgrima",
+     "San Salvador de Jujuy",
+     "Liga Jujeña de Fútbol"
+    ],
+    [
+     "A",
+     "Sportivo Guzmán",
+     "San Miguel de Tucumán",
+     "Liga Tucumana de fútbol"
+    ],
+    [
+     "B",
+     "Américo Tesorieri",
+     "La Rioja",
+     "Liga Riojana de Fútbol"
+    ],
+    [
+     "B",
+     "Juventud Alianza",
+     "Santa Lucía",
+     "Liga Sanjuanina de Fútbol"
+    ],
+    [
+     "B",
+     "Policial",
+     "San Fernando del Valle de Catamarca",
+     "Liga Catamarqueña de Fútbol"
+    ],
+    [
+     "B",
+     "San Martín",
+     "Mendoza",
+     "Liga Mendocina de Fútbol"
+    ],
+    [
+     "B",
+     "Estudiantes",
+     "San Luis",
+     "Liga Sanluiseña de fútbol"
+    ],
+    [
+     "C",
+     "Chaco For Ever",
+     "Resistencia",
+     "Liga Chaqueña de fútbol"
+    ],
+    [
+     "C",
+     "Guaraní A. Franco",
+     "Posadas",
+     "Liga Posadeña de Fútbol"
+    ],
+    [
+     "C",
+     "Huracán",
+     "Corrientes",
+     "Liga Correntina de Fútbol"
+    ],
+    [
+     "C",
+     "Instituto",
+     "Córdoba",
+     "Liga Cordobesa de Fútbol"
+    ],
+    [
+     "C",
+     "Racing",
+     "Córdoba",
+     "Liga Cordobesa de Fútbol"
+    ],
+    [
+     "C",
+     "Sportivo Patria",
+     "Formosa",
+     "Liga Formoseña de Fútbol"
+    ],
+    [
+     "D",
+     "All Boys",
+     "Santa Rosa",
+     "Liga Cultural de Fútbol"
+    ],
+    [
+     "D",
+     "Germinal",
+     "Rawson",
+     "Liga de Fútbol Valle del Chubut"
+    ],
+    [
+     "D",
+     "Independiente",
+     "Neuquén",
+     "Liga de Fútbol del Neuquén"
+    ],
+    [
+     "D",
+     "Club Olimpo",
+     "Bahía Blanca",
+     "Liga del Sur (Bahía Blanca)"
+    ],
+    [
+     "D",
+     "San Lorenzo",
+     "Mar del Plata",
+     "Liga Marplatense de fútbol"
+    ],
+    [
+     "D",
+     "Villa Congreso",
+     "Viedma",
+     "Liga Rionegrina de Fútbol"
+    ]
+   ],
+   "qualified_nacional": [
+    "Central Córdoba (Santiago del Estero)",
+    "San Martín (Mendoza)",
+    "Chaco For Ever",
+    "San Lorenzo (Mar del Plata)"
+   ]
+  },
+  "1968": {
+   "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+   "format": "'el formato del certamen anterior'; Etapa preliminar 1 and 7 July (Compañía Ferrocarrilera de Petróleo beat Guillermo Brown); Primera etapa 14 and 21 July two-legged; Segunda etapa 28 Jul-4 Aug four groups A-D of four, home and away; Etapa final 11-17 Aug four groups of two. Venues not printed ('Sede: Argentina').",
+   "qualified_nacional": [
+    "San Martín (Tucumán)",
+    "Belgrano (Córdoba)",
+    "Independiente Rivadavia (Mendoza)",
+    "Huracán (Ingeniero White)"
+   ],
+   "qualified_promocional": [
+    "Central Córdoba (Santiago del Estero)",
+    "Huracán (Corrientes)",
+    "San Lorenzo (Mar del Plata)",
+    "San Martín (San Juan)"
+   ],
+   "participants": [
+    [
+     "A",
+     "Central Córdoba (Santiago del Estero)",
+     "Santiago del Estero",
+     "Liga Santiagueña de Fútbol"
+    ],
+    [
+     "A",
+     "Juventud Antoniana",
+     "Salta",
+     "Liga Salteña de Fútbol"
+    ],
+    [
+     "A",
+     "Gimnasia y Esgrima (Jujuy)",
+     "San Salvador de Jujuy",
+     "Liga Jujeña de Fútbol"
+    ],
+    [
+     "A",
+     "San Martín (Tucumán)",
+     "San Miguel de Tucumán",
+     "Liga Tucumana de fútbol"
+    ],
+    [
+     "A",
+     "Sarmiento (Catamarca)",
+     "San Fernando del Valle de Catamarca",
+     "Liga Catamarqueña de Fútbol"
+    ],
+    [
+     "B",
+     "Primero de Mayo",
+     "Formosa",
+     "Liga Formoseña de Fútbol"
+    ],
+    [
+     "B",
+     "Belgrano (Córdoba)",
+     "Córdoba",
+     "Liga cordobesa de fútbol"
+    ],
+    [
+     "B",
+     "Guaraní Antonio Franco",
+     "Posadas",
+     "Liga Posadeña de Fútbol"
+    ],
+    [
+     "B",
+     "Huracán Corrientes",
+     "Corrientes",
+     "Liga Correntina de Fútbol"
+    ],
+    [
+     "B",
+     "Sarmiento (Resistencia)",
+     "Resistencia",
+     "Liga Chaqueña de fútbol"
+    ],
+    [
+     "B",
+     "Sportivo Urquiza",
+     "Paraná",
+     "Liga Paranaense de Fútbol"
+    ],
+    [
+     "C",
+     "Independiente Rivadavia",
+     "Mendoza",
+     "Liga Mendocina de Fútbol"
+    ],
+    [
+     "C",
+     "Lafinur",
+     "San Luis",
+     "Liga Sanluiseña de fútbol"
+    ],
+    [
+     "C",
+     "San Martín (San Juan)",
+     "San Juan",
+     "Liga Sanjuanina de Fútbol"
+    ],
+    [
+     "C",
+     "Tiro y Gimnasia (Centenario)",
+     "Centenario",
+     "Liga de Fútbol del Neuquén"
+    ],
+    [
+     "C",
+     "Unión (La Rioja)",
+     "La Rioja",
+     "Liga Riojana de Fútbol"
+    ],
+    [
+     "D",
+     "All Boys (Santa Rosa)",
+     "Santa Rosa",
+     "Liga Cultural de Fútbol"
+    ],
+    [
+     "D",
+     "Comferpet",
+     "Comodoro Rivadavia",
+     "Liga de Fútbol Valle del Chubut"
+    ],
+    [
+     "D",
+     "El Ciclón",
+     "Carmen de Patagones",
+     "Liga Rionegrina de Fútbol"
+    ],
+    [
+     "D",
+     "Huracán (Ingeniero White)",
+     "Ingeniero White",
+     "Liga del Sur (Bahía Blanca)"
+    ],
+    [
+     "D",
+     "San Lorenzo (Mar del Plata)",
+     "Mar del Plata",
+     "Liga Marplatense de fútbol"
+    ]
+   ]
+  },
+  "1969": {
+   "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+   "format": "stages: Primera, Segunda, Tercera fase (Ligas regionales + Fase de grupos), Fase final, Fase por la quinta plaza, Final; 22 participants; 5 qualified; because the Torneo Promocional 'dejó de disputarse, se disputaron un quinto cupo' among losing finalists",
+   "qualified_nacional": [
+    "San Martín (Tucumán)",
+    "Talleres (Córdoba)",
+    "San Martín (Mendoza)",
+    "San Lorenzo (Mar del Plata)",
+    "Sportivo Desamparados (San Juan)"
+   ],
+   "participants": [
+    [
+     "A",
+     "Club Atlético Mitre",
+     "Santiago del Estero",
+     "Liga Santiagueña de Fútbol"
+    ],
+    [
+     "A",
+     "Independiente",
+     "San Salvador de Jujuy",
+     "Liga Jujeña de Fútbol"
+    ],
+    [
+     "A",
+     "Villa Cubas",
+     "Catamarca",
+     "Liga Catamarqueña de Fútbol"
+    ],
+    [
+     "A",
+     "Juventud Antoniana",
+     "Salta",
+     "Liga Salteña de Fútbol"
+    ],
+    [
+     "A",
+     "San Martín",
+     "San Miguel de Tucumán",
+     "Liga Tucumana de Fútbol"
+    ],
+    [
+     "B",
+     "Guaraní Antonio Franco",
+     "Posadas",
+     "Liga Posadeña de Fútbol"
+    ],
+    [
+     "B",
+     "Club Social y Deportivo Luis Jorge Fontana",
+     "Formosa",
+     "Liga Formoseña de Fútbol"
+    ],
+    [
+     "B",
+     "Club Atlético Huracán",
+     "Corrientes",
+     "Liga Correntina de Fútbol"
+    ],
+    [
+     "B",
+     "Club Atlético Patronato",
+     "Paraná",
+     "Liga Paranaense de Fútbol"
+    ],
+    [
+     "B",
+     "Chaco For Ever",
+     "Resistencia",
+     "Liga Chaqueña de Fútbol"
+    ],
+    [
+     "B",
+     "Club Atlético Talleres",
+     "Córdoba",
+     "Liga Cordobesa de Fútbol"
+    ],
+    [
+     "C",
+     "Rioja Juniors",
+     "La Rioja",
+     "Liga Riojana de Fútbol"
+    ],
+    [
+     "C",
+     "Club Sportivo Desamparados",
+     "San Juan",
+     "Liga Sanjuanina de Fútbol"
+    ],
+    [
+     "C",
+     "Club Atlético Pacífico",
+     "Neuquén",
+     "Liga de Fútbol del Neuquén"
+    ],
+    [
+     "C",
+     "Juventud Unida",
+     "San Luis",
+     "Liga Sanluiseña de Fútbol"
+    ],
+    [
+     "C",
+     "San Martín",
+     "San Martín (Mendoza)",
+     "Liga Mendocina de Fútbol"
+    ],
+    [
+     "D",
+     "Talleres Juniors",
+     "Comodoro Rivadavia",
+     "Liga de Fútbol de Comodoro Rivadavia"
+    ],
+    [
+     "D",
+     "Racing",
+     "Trelew",
+     "Liga de Fútbol Valle del Chubut"
+    ],
+    [
+     "D",
+     "Villa Congreso",
+     "Viedma",
+     "Liga Rionegrina de Fútbol"
+    ],
+    [
+     "D",
+     "Club Atlético All Boys",
+     "Santa Rosa",
+     "Liga Cultural de Fútbol"
+    ],
+    [
+     "D",
+     "Club Atlético San Lorenzo",
+     "Mar del Plata",
+     "Liga Marplatense de Fútbol"
+    ],
+    [
+     "D",
+     "Club Olimpo",
+     "Bahía Blanca",
+     "Liga del Sur (Bahía Blanca)"
+    ]
+   ]
+  },
+  "1970": {
+   "source": "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
+   "format": "Torneo_Regional_1970_(Argentina) page 404 dead; Nacional 1970 page: 20 participants incl. '2 del Torneo Regional' ('Los 2 equipos ganadores de la edición 1970') and 4 plazas fijas",
+   "qualified_nacional": [
+    "Gimnasia y Esgrima (San Salvador de Jujuy)",
+    "San Martín (San Juan)"
+   ],
+   "plazas_fijas": [
+    "Gimnasia y Esgrima (Mendoza)",
+    "Kimberley (Mar del Plata)",
+    "San Martín (San Miguel de Tucumán)",
+    "Talleres (Córdoba)"
+   ],
+   "participants": "not sourced"
+  },
+  "1971": {
+   "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+   "format": "23 participants, 7 groups (two of four, five of three), round-robin home and away; group winners to the Nacional (7 places); 4 plazas fijas to the champions of Córdoba, Tucumán, Gran Mendoza and Mar del Plata leagues",
+   "plazas_fijas": [
+    "Belgrano",
+    "Gimnasia y Esgrima (Mendoza)",
+    "Kimberley",
+    "San Martín (Tucumán)"
+   ],
+   "qualified_nacional": [
+    "Guaraní Antonio Franco",
+    "Don Orione",
+    "San Martín (Mendoza)",
+    "Central Córdoba (Santiago del Estero)",
+    "Juventud Antoniana",
+    "Huracán (Comodoro Rivadavia)",
+    "Huracán (Ingeniero White)"
+   ],
+   "participants": [
+    [
+     "1",
+     "Atlético Uruguay",
+     "Concepción del Uruguay",
+     "Liga de Fútbol de Concepción del Uruguay"
+    ],
+    [
+     "1",
+     "Coronel Aguirre",
+     "Villa Gobernador Gálvez",
+     "Asociación Rosarina de Fútbol"
+    ],
+    [
+     "1",
+     "Guaraní Antonio Franco",
+     "Posadas",
+     "Liga Posadeña de Fútbol"
+    ],
+    [
+     "2",
+     "1º de Mayo",
+     "Formosa",
+     "Liga Formoseña de Fútbol"
+    ],
+    [
+     "2",
+     "Don Orione Atletic Club",
+     "Barranqueras",
+     "Liga Chaqueña de Fútbol"
+    ],
+    [
+     "2",
+     "Unión",
+     "Santa Fe",
+     "Liga Santafesina de Fútbol"
+    ],
+    [
+     "3",
+     "All Boys",
+     "Santa Rosa",
+     "printed 'Liga Chaqueña de Fútbol' (page error)"
+    ],
+    [
+     "3",
+     "Petrolero Argentino",
+     "Plaza Huincul",
+     "Liga de Fútbol de Neuquén"
+    ],
+    [
+     "3",
+     "Atlético Club San Martín",
+     "San Martín (Mendoza)",
+     "Liga Mendocina de Fútbol"
+    ],
+    [
+     "4",
+     "Central Córdoba",
+     "Santiago del Estero",
+     "Liga Santiagueña de Fútbol"
+    ],
+    [
+     "4",
+     "Defensores del Oeste",
+     "San Luis",
+     "Liga Sanluiseña de Fútbol"
+    ],
+    [
+     "4",
+     "Sportivo Desamparados",
+     "San Juan",
+     "Liga Sanjuanina de Fútbol"
+    ],
+    [
+     "4",
+     "Unión",
+     "La Rioja",
+     "Liga Riojana de Fútbol"
+    ],
+    [
+     "5",
+     "Gimnasia y Esgrima",
+     "San Salvador de Jujuy",
+     "Liga Jujeña de Fútbol"
+    ],
+    [
+     "5",
+     "Juventud Antoniana",
+     "Salta",
+     "Liga Salteña de Fútbol"
+    ],
+    [
+     "5",
+     "Sarmiento",
+     "Catamarca",
+     "Liga Catamarqueña de Fútbol"
+    ],
+    [
+     "6",
+     "Cipolletti",
+     "Cipolletti",
+     "Liga Deportiva Confluencia"
+    ],
+    [
+     "6",
+     "Huracán",
+     "Comodoro Rivadavia",
+     "Liga de Fútbol de Comodoro Rivadavia"
+    ],
+    [
+     "6",
+     "Talleres Cañadón Seco",
+     "Caleta Olivia",
+     "Liga de Fútbol Norte de Santa Cruz"
+    ],
+    [
+     "7",
+     "Del Progreso",
+     "Mercedes",
+     "Liga Mercedina de Fútbol"
+    ],
+    [
+     "7",
+     "Huracán",
+     "Ingeniero White",
+     "Liga del Sur (Bahía Blanca)"
+    ],
+    [
+     "7",
+     "Rivadavia",
+     "América",
+     "Liga de Fútbol del Oeste"
+    ],
+    [
+     "7",
+     "Estrella de Berisso",
+     "Berisso",
+     "Liga Amateur Platense de Fútbol"
+    ]
+   ]
+  },
+  "1972": {
+   "source": "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+   "format": "24 regional-league winners in 3 groups of 8 (primera ronda quarter-finals two-legged, segunda ronda), each group winner promoted directly to the Nacional 1972 (3) + a 4th place from a final repechaje among group repechaje winners and Gimnasia y Esgrima (Mendoza) (entered on its 1971 Nacional performance); plazas fijas text as 1971 (not stated who held them in 1972). Page cut at 100000 chars; group 2-3 winners not confirmed on the page, palmarés lists Desamparados, Bartolomé Mitre, Independiente (T), Gimnasia y Esgrima (M). No league column printed.",
+   "qualified_nacional": [
+    "Desamparados (San Juan)",
+    "Bartolomé Mitre (Posadas)",
+    "Independiente (Trelew)",
+    "Gimnasia y Esgrima (Mendoza)"
+   ],
+   "participants": [
+    [
+     1,
+     "Central Córdoba",
+     "Santiago del Estero"
+    ],
+    [
+     1,
+     "Central Norte",
+     "Salta"
+    ],
+    [
+     1,
+     "Estudiantes La Rioja",
+     "La Rioja"
+    ],
+    [
+     1,
+     "Estudiantes",
+     "Río Cuarto (Córdoba)"
+    ],
+    [
+     1,
+     "Gimnasia y Esgrima",
+     "San Salvador de Jujuy"
+    ],
+    [
+     1,
+     "Juventud Unida Universitario",
+     "San Luis"
+    ],
+    [
+     1,
+     "Desamparados",
+     "San Juan"
+    ],
+    [
+     1,
+     "Vélez Sarsfield",
+     "Catamarca"
+    ],
+    [
+     2,
+     "José Manuel Estrada",
+     "Formosa"
+    ],
+    [
+     2,
+     "Atlético Paraná",
+     "Paraná"
+    ],
+    [
+     2,
+     "Juventud Unida",
+     "Concordia"
+    ],
+    [
+     2,
+     "Bartolomé Mitre",
+     "Posadas"
+    ],
+    [
+     2,
+     "Chaco For Ever",
+     "Resistencia"
+    ],
+    [
+     2,
+     "Comunicaciones",
+     "Paso de los Libres"
+    ],
+    [
+     2,
+     "Mandiyú",
+     "Corrientes"
+    ],
+    [
+     2,
+     "Unión",
+     "Santa Fe"
+    ],
+    [
+     3,
+     "All Boys",
+     "Santa Rosa"
+    ],
+    [
+     3,
+     "Chocón Lauquén",
+     "Villa El Chocón"
+    ],
+    [
+     3,
+     "Cipolletti",
+     "Cipolletti"
+    ],
+    [
+     3,
+     "Villa Congreso",
+     "Viedma"
+    ],
+    [
+     3,
+     "Ferrocarril YCF",
+     "Río Gallegos"
+    ],
+    [
+     3,
+     "Huracán",
+     "Comodoro Rivadavia"
+    ],
+    [
+     3,
+     "Independiente",
+     "Trelew"
+    ],
+    [
+     3,
+     "Rosario Puerto Belgrano",
+     "Punta Alta"
+    ],
+    [
+     "repechaje",
+     "Gimnasia y Esgrima",
+     "Mendoza"
+    ]
+   ]
+  }
+ },
+ "reserve_teams_in_interior_leagues": "Sourced for ONE case only: Liga Santafesina 1963-66 champion printed 'Unión (Reserva)' (titles 17-20) and 1967 'Unión II' (21) (es league page, 1 read). Nothing else sourced; elsewhere 'not sourced'. 1971 and 1972 Torneo Regional tables list 'Unión (Santa Fe)' for Liga Santafesina (as printed, reserve status not stated there)."
 }

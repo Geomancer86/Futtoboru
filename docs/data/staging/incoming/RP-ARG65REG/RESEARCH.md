@@ -15,6 +15,11 @@ Output: proposed/leagues_1965_RP-ARG65REG.json. Scope reached: Córdoba, Tucumá
 - JSON key champions_1966_1970 per league (what the same pages printed; 1 read unless the _note says more). No page printed a 1966-70 first-division club list.
 - Regional clubs in the Nacional (regional_qualifiers_by_year; each from that year's es Nacional page; 1967 2 reads, others 1): 1967 Central Córdoba SdE, Chaco For Ever, San Lorenzo MdP, San Martín Mendoza; 1968 Belgrano, Huracán I. White, Independiente Rivadavia, San Martín Tucumán; 1969 Desamparados, San Lorenzo MdP, San Martín Tucumán, San Martín (San Martín), Talleres; 1970 Gimnasia Jujuy, San Martín San Juan via Regional, plus plazas fijas (not Regional) Gimnasia Mendoza, Kimberley, San Martín Tucumán, Talleres.
 
+## D85 widened scope: Torneo Regional 1967-72
+- JSON key torneo_regional: per year format, every league that fed it with the club as printed, qualifiers. Pages: 1967, 1968, 1969 `Torneo_Regional_YYYY_(Argentina)`, 1971 and 1972 `Torneo_Regional_YYYY`; 1970 page 404 dead (Nacional 1970 page gives 2 Regional qualifiers + 4 plazas fijas). Formats: 1967 21 clubs, 4 groups, 4 to Nacional; 1968 preliminary + 2 two-legged rounds + 4 groups of 4 + final groups of 2, 4 to Nacional + 4 to Promocional, venues not printed; 1969 22 clubs, 5 to Nacional (fifth via a playoff since the Promocional stopped); 1971 23 clubs, 7 groups, 7 group winners + 4 plazas fijas (Córdoba, Tucumán, Gran Mendoza, Mar del Plata champions); 1972 24 clubs, 3 groups of 8, 3 direct + 1 repechaje place.
+- Not sourced: venues for any year, Regional results, 1970 participant list, reserve/third teams except Unión (Reserva) in Liga Santafesina 1963-66.
+- Córdoba champions 1971 Belgrano, 1972 Instituto; Tucumán 1971 San Martín, 1972 Atlético Tucumán (1 read each).
+
 ## Not reached
 Liga Paranaense, Chaqueña, Correntina, Santiagueña pages; Rosario/Santa Fe non-AFA clubs; Talleres/Belgrano/other club articles; non-Wikipedia sources; RSSSF. Second read of Santafesina, Rosarina, Marplatense, Salteña, Sanjuanina tables.
 
