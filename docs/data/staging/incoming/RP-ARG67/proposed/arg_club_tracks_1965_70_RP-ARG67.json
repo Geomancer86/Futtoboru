@@ -1,0 +1,570 @@
+{
+ "batch": "RP-ARG67",
+ "status": "unverified; built only from lists that print the club; position = table position within that competition (Primera B first stage etc). Absence of a competition does NOT mean the club played nowhere: Córdoba/Tucumán/Mendoza/Santa Fe regional leagues are not read yet (other lane RP-ARG65REG).",
+ "clubs": {
+  "Talleres (Córdoba)": [
+   {
+    "year": 1969,
+    "competition": "Nacional",
+    "position": 11,
+    "points": 14,
+    "printed_as": "Talleres (Córdoba)"
+   },
+   {
+    "year": 1969,
+    "competition": "Torneo Regional (Nacional qualifier)",
+    "position": null,
+    "printed_as": "Talleres (Córdoba)"
+   },
+   {
+    "year": 1970,
+    "competition": "Nacional group A",
+    "position": 8,
+    "points": 15,
+    "printed_as": "Talleres (Córdoba)"
+   }
+  ],
+  "Belgrano (Córdoba)": [
+   {
+    "year": 1968,
+    "competition": "Nacional",
+    "position": 10,
+    "points": 13,
+    "printed_as": "Belgrano (Córdoba)"
+   },
+   {
+    "year": 1968,
+    "competition": "Torneo Regional (final stage winner, Nacional)",
+    "position": null,
+    "printed_as": "Belgrano (Córdoba)"
+   },
+   {
+    "year": 1970,
+    "competition": "Regional league zone Córdoba (printed: Belgrano 0-2 Talleres 2 Aug; Talleres 1-0 Belgrano 9 Aug, suspended 73rd min; Talleres qualified, Belgrano not listed)",
+    "position": null,
+    "printed_as": "Belgrano (Córdoba)"
+   }
+  ],
+  "Instituto (Córdoba)": [
+   {
+    "year": 1967,
+    "competition": "Torneo Regional (first stage, lost to Racing (Córdoba) 0-1 second leg printed)",
+    "position": null,
+    "printed_as": "Instituto (Córdoba)"
+   }
+  ],
+  "Newell's Old Boys": [
+   {
+    "year": 1965,
+    "competition": "Primera A",
+    "position": 10,
+    "points": 32,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1966,
+    "competition": "Primera A",
+    "position": 11,
+    "points": 38,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1967,
+    "competition": "Metropolitano group A",
+    "position": 9,
+    "points": 17,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1967,
+    "competition": "Reclasificatorio",
+    "position": 1,
+    "points": 23,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1968,
+    "competition": "Metropolitano group A",
+    "position": 7,
+    "points": 20,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1968,
+    "competition": "Promocional",
+    "position": 2,
+    "points": 21,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1969,
+    "competition": "Metropolitano group B",
+    "position": 7,
+    "points": 21,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1970,
+    "competition": "Metropolitano",
+    "position": 5,
+    "points": 25,
+    "printed_as": "Newell's Old Boys"
+   },
+   {
+    "year": 1970,
+    "competition": "Nacional group A",
+    "position": 7,
+    "points": 15,
+    "printed_as": "Newell's Old Boys"
+   }
+  ],
+  "Rosario Central": [
+   {
+    "year": 1965,
+    "competition": "Primera A",
+    "position": 11,
+    "points": 32,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1966,
+    "competition": "Primera A",
+    "position": 12,
+    "points": 37,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1967,
+    "competition": "Metropolitano group B",
+    "position": 3,
+    "points": 26,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1967,
+    "competition": "Nacional",
+    "position": 4,
+    "points": 20,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1968,
+    "competition": "Metropolitano group B",
+    "position": 3,
+    "points": 27,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1968,
+    "competition": "Nacional",
+    "position": 4,
+    "points": 21,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1969,
+    "competition": "Metropolitano group A",
+    "position": 8,
+    "points": 21,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1970,
+    "competition": "Metropolitano",
+    "position": 12,
+    "points": 21,
+    "printed_as": "Rosario Central"
+   },
+   {
+    "year": 1970,
+    "competition": "Nacional group B",
+    "position": 1,
+    "points": 29,
+    "printed_as": "Rosario Central"
+   }
+  ],
+  "Colón (Santa Fe)": [
+   {
+    "year": 1965,
+    "competition": "Primera B",
+    "position": 1,
+    "points": 62,
+    "printed_as": "Colón (Santa Fe)"
+   },
+   {
+    "year": 1966,
+    "competition": "Primera A",
+    "position": 18,
+    "points": 27,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1967,
+    "competition": "Metropolitano group A",
+    "position": 8,
+    "points": 19,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1967,
+    "competition": "Promocional",
+    "position": 3,
+    "points": 18,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1968,
+    "competition": "Metropolitano group A",
+    "position": 6,
+    "points": 21,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1968,
+    "competition": "Nacional",
+    "position": 6,
+    "points": 19,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1969,
+    "competition": "Metropolitano group A",
+    "position": 10,
+    "points": 14,
+    "printed_as": "Colón"
+   },
+   {
+    "year": 1970,
+    "competition": "Metropolitano",
+    "position": 20,
+    "points": 11,
+    "printed_as": "Colón"
+   }
+  ],
+  "Unión (Santa Fe)": [
+   {
+    "year": 1965,
+    "competition": "Primera B",
+    "position": 10,
+    "points": 49,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1966,
+    "competition": "Primera B",
+    "position": 1,
+    "points": 58,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1967,
+    "competition": "Metropolitano group B",
+    "position": 9,
+    "points": 20,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1967,
+    "competition": "Reclasificatorio",
+    "position": 8,
+    "points": 17,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1968,
+    "competition": "Reclasificatorio",
+    "position": 5,
+    "points": 20,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1968,
+    "competition": "Primera B first stage",
+    "position": 3,
+    "points": 25,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1969,
+    "competition": "Metropolitano group B",
+    "position": 8,
+    "points": 19,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1969,
+    "competition": "Nacional",
+    "position": 16,
+    "points": 10,
+    "printed_as": "Unión (Santa Fe)"
+   },
+   {
+    "year": 1970,
+    "competition": "Metropolitano",
+    "position": 18,
+    "points": 16,
+    "printed_as": "Unión (Santa Fe)"
+   }
+  ],
+  "San Martín (Tucumán)": [
+   {
+    "year": 1968,
+    "competition": "Nacional",
+    "position": 15,
+    "points": 7,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1968,
+    "competition": "Torneo Regional (final stage winner, Nacional)",
+    "position": null,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1969,
+    "competition": "Nacional",
+    "position": 17,
+    "points": 9,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1969,
+    "competition": "Torneo Regional (Nacional qualifier)",
+    "position": null,
+    "printed_as": "San Martín (Tucumán)"
+   },
+   {
+    "year": 1970,
+    "competition": "Nacional group A",
+    "position": 9,
+    "points": 14,
+    "printed_as": "San Martín (Tucumán)"
+   }
+  ],
+  "Atlético Tucumán": [
+   {
+    "note": "not printed in any list read so far (RSSSF first-level, second-level, third-level 1965-70, Torneo Regional 1967-70)"
+   }
+  ],
+  "Independiente Rivadavia (Mendoza)": [
+   {
+    "year": 1968,
+    "competition": "Nacional",
+    "position": 13,
+    "points": 9,
+    "printed_as": "Independiente Rivadavia (Mendoza)"
+   },
+   {
+    "year": 1968,
+    "competition": "Torneo Regional (final stage winner, Nacional)",
+    "position": null,
+    "printed_as": "Independiente Rivadavia (Mendoza)"
+   }
+  ],
+  "Gimnasia y Esgrima (Mendoza)": [
+   {
+    "year": 1970,
+    "competition": "Nacional group A",
+    "position": 5,
+    "points": 23,
+    "printed_as": "Gimnasia y Esgrima (Mendoza)"
+   }
+  ],
+  "Chaco For Ever": [
+   {
+    "year": 1967,
+    "competition": "Nacional",
+    "position": 16,
+    "points": 3,
+    "printed_as": "Chaco For Ever"
+   },
+   {
+    "year": 1967,
+    "competition": "Torneo Regional (to final stage, qualified Nacional)",
+    "position": null,
+    "printed_as": "Chaco For Ever"
+   },
+   {
+    "year": 1969,
+    "competition": "Torneo Regional (final: Sportivo Desamparados 3-2 Chaco For Ever; Chaco not in Nacional per page)",
+    "position": null,
+    "printed_as": "Chaco For Ever"
+   }
+  ],
+  "Estudiantes (Río Cuarto)": [
+   {
+    "note": "not printed in any list read so far (RSSSF first-level, second-level, third-level 1965-70, Torneo Regional 1967-70)"
+   }
+  ],
+  "San Martín (Mendoza)": [
+   {
+    "year": 1967,
+    "competition": "Nacional",
+    "position": 12,
+    "points": 10,
+    "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1967,
+    "competition": "Torneo Regional (to final stage, qualified Nacional)",
+    "position": null,
+    "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1969,
+    "competition": "Nacional",
+    "position": 12,
+    "points": 14,
+    "printed_as": "San Martín (Mendoza)"
+   },
+   {
+    "year": 1969,
+    "competition": "Torneo Regional (Nacional qualifier)",
+    "position": null,
+    "printed_as": "San Martín (Mendoza)"
+   }
+  ],
+  "Central Córdoba (Santiago del Estero)": [
+   {
+    "year": 1967,
+    "competition": "Nacional",
+    "position": 14,
+    "points": 9,
+    "printed_as": "Central Córdoba (Santiago del Estero)"
+   },
+   {
+    "year": 1967,
+    "competition": "Torneo Regional (to final stage, qualified Nacional)",
+    "position": null,
+    "printed_as": "Central Córdoba (Santiago del Estero)"
+   },
+   {
+    "year": 1968,
+    "competition": "Promocional",
+    "position": 6,
+    "points": 9,
+    "printed_as": "Central Córdoba (Santiago del Estero)"
+   }
+  ],
+  "San Martín (San Juan)": [
+   {
+    "year": 1967,
+    "competition": "Promocional",
+    "position": 8,
+    "points": 5,
+    "printed_as": "Atlético de la Juventud Alianza (San Juan)"
+   },
+   {
+    "year": 1970,
+    "competition": "Nacional group B",
+    "position": 10,
+    "points": 13,
+    "printed_as": "San Martín (San Juan)"
+   }
+  ],
+  "Sportivo Desamparados (San Juan)": [
+   {
+    "year": 1969,
+    "competition": "Nacional",
+    "position": 13,
+    "points": 13,
+    "printed_as": "Sportivo Desamparados (San Juan)"
+   },
+   {
+    "year": 1969,
+    "competition": "Torneo Regional (Nacional qualifier)",
+    "position": null,
+    "printed_as": "Sportivo Desamparados (San Juan)"
+   }
+  ],
+  "Gimnasia y Esgrima (Jujuy)": [
+   {
+    "year": 1970,
+    "competition": "Nacional group B",
+    "position": 9,
+    "points": 14,
+    "printed_as": "Gimnasia y Esgrima (Jujuy)"
+   }
+  ],
+  "Kimberley (Mar del Plata)": [
+   {
+    "year": 1970,
+    "competition": "Nacional group B",
+    "position": 8,
+    "points": 15,
+    "printed_as": "Kimberley (Mar del Plata)"
+   }
+  ],
+  "San Lorenzo (Mar del Plata)": [
+   {
+    "year": 1967,
+    "competition": "Nacional",
+    "position": 15,
+    "points": 6,
+    "printed_as": "San Lorenzo (Mar del Plata)"
+   },
+   {
+    "year": 1967,
+    "competition": "Torneo Regional (to final stage, qualified Nacional)",
+    "position": null,
+    "printed_as": "San Lorenzo (Mar del Plata)"
+   },
+   {
+    "year": 1968,
+    "competition": "Promocional",
+    "position": 8,
+    "points": 4,
+    "printed_as": "San Lorenzo (Mar del Plata)"
+   },
+   {
+    "year": 1969,
+    "competition": "Nacional",
+    "position": 18,
+    "points": 8,
+    "printed_as": "San Lorenzo (Mar del Plata)"
+   },
+   {
+    "year": 1969,
+    "competition": "Torneo Regional (Nacional qualifier)",
+    "position": null,
+    "printed_as": "San Lorenzo (Mar del Plata)"
+   }
+  ],
+  "Huracán (Bahía Blanca)": [
+   {
+    "year": 1968,
+    "competition": "Nacional",
+    "position": 16,
+    "points": 6,
+    "printed_as": "Huracán (IWh, as printed; Regional 1968 prints Huracán (Bahía Blanca))"
+   }
+  ],
+  "Racing (Córdoba)": [
+   {
+    "year": 1967,
+    "competition": "Promocional",
+    "position": 7,
+    "points": 8,
+    "printed_as": "Racing (Córdoba)"
+   }
+  ],
+  "Sportivo Guzmán (Tucumán)": [
+   {
+    "year": 1967,
+    "competition": "Promocional",
+    "position": 5,
+    "points": 13,
+    "printed_as": "Sportivo Guzmán (Tucumán)"
+   }
+  ],
+  "Olimpo (Bahía Blanca)": [
+   {
+    "year": 1967,
+    "competition": "Promocional",
+    "position": 6,
+    "points": 8,
+    "printed_as": "Olimpo (Bahía Blanca)"
+   }
+  ]
+ }
+}
