@@ -155,7 +155,7 @@ public class ShortlistScreenTable extends VisTable {
         if (signing != null) { // SIGN-UX-01: the Signing view for the man whose Offer was pressed (every route)
             Player man = Shortlists.manOrClub(save, signing);
             VisTable view = man != null ? SigningView.view(save, currentClub, man, today, game.random(),
-                    this::updateDynamicComponents) : null;
+                    this::updateDynamicComponents, menuManager) : null;
             if (view == null) {
                 signing = null;
             } else {

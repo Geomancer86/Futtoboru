@@ -18,6 +18,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.SellWilling;
 import com.rndmodgames.futtoboru.engine.recruitment.StateFootball;
 import com.rndmodgames.futtoboru.engine.recruitment.TransferMoney;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -61,6 +62,12 @@ public final class AbroadCard {
     /** POL-08: the card; {@code willingOnly} leaves out the men whose club would not sell */
     public static VisTable card(SaveGame save, Club club, LocalDateTime today, RandomSource root, boolean willingOnly,
             Runnable refresh) {
+        return card(save, club, today, root, willingOnly, refresh, null);
+    }
+
+    /** SIGN-FOLLOW: the card with each man, his club and its country as links through {@code menu} (null: plain) */
+    public static VisTable card(SaveGame save, Club club, LocalDateTime today, RandomSource root, boolean willingOnly,
+            Runnable refresh, com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
         VisTable t = new VisTable(true);
         t.setName(NAME);
         VisLabel title = new WrapLabel(text("trf11_abroad_title"));
@@ -107,25 +114,26 @@ public final class AbroadCard {
         t.add(head("trf11_abroad_col_country")).left();
         t.add().row();
         for (Poaching.AbroadMan m : men) {
-            row(t, save, club, m, today, root, refresh);
+            row(t, save, club, m, today, root, refresh, menu);
         }
         return t;
     }
 
     private static void row(VisTable t, SaveGame save, Club club, Poaching.AbroadMan m, LocalDateTime today,
-            RandomSource root, Runnable refresh) {
+            RandomSource root, Runnable refresh, com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
         Player p = m.man();
         String name = CandidateSourcesText.name(p.getPerson());
-        VisLabel who = new WrapLabel(name);
+        VisLabel who = EntityLink.toPlayer(menu, p, name); // SIGN-FOLLOW: the man, his club and its country are links
         who.setEllipsis(true);
         who.setName(ROW);
         t.add(who).left().width(UiTheme.size("col.club"));
-        VisLabel at = new WrapLabel(m.club().getName());
+        String clubName = m.club().getName();
+        VisLabel at = EntityLink.toClub(menu, m.club(), clubName);
         at.setEllipsis(true);
         t.add(at).left().width(UiTheme.size("col.club"));
         String country = m.club().getCountry() != null && m.club().getCountry().getCommonName() != null
                 ? m.club().getCountry().getCommonName() : m.country();
-        t.add(new WrapLabel(country)).left();
+        t.add(EntityLink.toCountry(menu, m.club().getCountry(), country)).left();
         VisTextButton go = new VisTextButton(text("trf11_abroad_approach"));
         go.setName(APPROACH);
         go.addListener(new ChangeListener() {

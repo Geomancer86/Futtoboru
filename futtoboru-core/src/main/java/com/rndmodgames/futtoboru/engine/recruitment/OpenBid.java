@@ -178,7 +178,8 @@ public final class OpenBid {
         if (agreed != null && !buyer.getId().equals(agreed.getClub())) {
             Club other = game.getClubById(agreed.getClub());
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.GONE, null, null,
-                    LanguageModLoader.format(KEY + "agreed_elsewhere", name, other != null ? other.getName() : "?")));
+                    LanguageModLoader.format(KEY + "agreed_elsewhere", LetterTokens.player(man, name),
+                            other != null ? LetterTokens.club(other) : "?"))); // SIGN-FOLLOW: links
         }
         AskingPrice.Ask ask = AskingPrice.answer(game, seller, man, now);
         if (ask.pence() == null) {

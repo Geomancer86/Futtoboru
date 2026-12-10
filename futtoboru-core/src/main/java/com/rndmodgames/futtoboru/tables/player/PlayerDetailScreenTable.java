@@ -127,7 +127,7 @@ public class PlayerDetailScreenTable extends VisTable {
         signingCard = null;
         if (!own) {
             VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.SigningView.view(save, save.getCurrentClub(), shown,
-                    save.getGameDate(), futtoboru.random(), () -> updateDynamicComponents(shown)); // SIGN-UX-01
+                    save.getGameDate(), futtoboru.random(), () -> updateDynamicComponents(shown), menuManager); // SIGN-UX-01
             if (bid != null) {
                 signingCard = Cards.wrap(bid);
                 signingCard.setName(SIGNING_CARD);

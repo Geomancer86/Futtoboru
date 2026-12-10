@@ -81,6 +81,9 @@ public final class SaveMigrations {
         // SIGN-FIX-04: v20 -> v21 adds the optional game.bidTalks (bid forms and agreed fees awaiting terms, once
         // static memory); an older save holds none and its forms open fresh
         STEPS.put(20, UnaryOperator.identity());
+        // SIGN-FOLLOW: v21 -> v22 adds the optional game.signingSteps (the Signing views' steps and drafts, once static
+        // memory); an older save holds none and its views open at the Target step
+        STEPS.put(21, UnaryOperator.identity());
     }
 
     private SaveMigrations() {
