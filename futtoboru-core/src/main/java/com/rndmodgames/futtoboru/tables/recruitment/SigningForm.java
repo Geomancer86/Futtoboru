@@ -164,6 +164,7 @@ public final class SigningForm {
                     .colspan(2).row();
             help(t, "rec_read_help_expenses");
         }
+        fairOffer(t, save, club, man, draft, today, root, refresh);
         talks(t, save, club, man, draft, refresh);
         VisLabel terms = new WrapLabel(Signings.terms(draft));
         terms.setWrap(true);
@@ -473,8 +474,29 @@ public final class SigningForm {
             line.append(' ').append(LanguageModLoader.format("signing_band_votes", GameFormat.integer(f.yes()),
                     GameFormat.integer(f.no())));
         }
-        line.append(' ').append(text(f.likelyKey()));
-        return line.toString();
+        return line.toString(); // SIGN-UX-02: his likely answer is the fair-offer band under the terms (FairOffer)
+    }
+
+    /**
+     * SIGN-UX-02: "Make a fair offer" (his usual wage held to the committee's band, or the usual expenses), the length
+     * of the engagement the game gives him, and the likely answer to the terms on the form in words and stars.
+     */
+    static void fairOffer(VisTable t, SaveGame save, Club club, Player man, Offer draft, LocalDateTime today,
+            RandomSource root, Runnable refresh) {
+        LocalDate day = today.toLocalDate();
+        t.add(FairOfferView.button(() -> com.rndmodgames.futtoboru.engine.recruitment.FairOffer.fairTerms(save, club,
+                man, draft, day), refresh)).left().colspan(4).row();
+        if (draft.isPaid()) {
+            int seasons = com.rndmodgames.futtoboru.engine.recruitment.FairOffer.fairSeasons(club, man, day);
+            VisLabel length = new WrapLabel(LanguageModLoader.format("signux02_length_line", LanguageModLoader.format(
+                    seasons == 1 ? "signux02_season_one" : "signux02_season_many", seasons)));
+            length.setName("fair-length");
+            length.setWrap(true);
+            length.setColor(UiTheme.color("text.secondary"));
+            t.add(length).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        }
+        t.add(FairOfferView.odds(com.rndmodgames.futtoboru.engine.recruitment.FairOffer.termsRead(save, club, man, draft,
+                day, root))).left().colspan(4).row();
     }
 
     /** REC-READ: a short muted help line under a term's row, the width of the form */

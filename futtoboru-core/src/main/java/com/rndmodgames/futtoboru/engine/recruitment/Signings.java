@@ -197,10 +197,14 @@ public final class Signings {
 
     /** @return the weekly wage (whole shillings) he wants from this club for the season */
     public static int wantedShillings(SaveGame game, Club club, Player p, LocalDate day, RandomSource root) {
+        return wantedShillings(game, club, p, day, wants(p, root));
+    }
+
+    /** SIGN-UX-02: {@link #wantedShillings} for given wants (the fair-offer band tries the extremes of his hidden wants) */
+    static int wantedShillings(SaveGame game, Club club, Player p, LocalDate day, Wants w) {
         int season = CandidatePools.poolSeason(game, day);
         ContractBand band = ContractManager.bandOf(game, club, season);
         int asking = Math.max(MIN_ASK_SHILLINGS, ContractBand.shillings(ContractTerms.askingWage(p, band, day)));
-        Wants w = wants(p, root);
         int wanted = (int) Math.ceil(asking * w.greed() * standing(game, club, season) * distance(game, club, p, w));
         // RULE-WAGE: no man asks a League club for more than it may pay him
         return WageCap.clampShillings(wanted, WageCap.forClub(game, club, season));
