@@ -281,8 +281,10 @@ public class MainMenuManager {
         
         
         // set the current screen by default; a drill-down (e.g. back from Settings) can still go Back to its entry
-        history.reset(MenuEntries.entryScreenFor(navigation.current(), menuHub));
-        setActiveMainScreen(navigation.current());
+        // FIX-PERC-NAV: a page whose subject this manager does not hold (a man, a club...) opens on Home instead
+        GameScreenId opening = MenuEntries.openingScreen(navigation.current());
+        history.reset(MenuEntries.entryScreenFor(opening, menuHub));
+        setActiveMainScreen(opening);
         
         /**
          * Dynamic Buttons Menu depending on the CURRENT_JOB
