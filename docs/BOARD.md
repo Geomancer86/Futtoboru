@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-RED-1210b (D31: WrapLabelGuard SquadRow + EconomySeasonTests) | BOOK3PRO | `b3/FIX-RED-1210b` | 2026-12-10 |
+| SIGN-FOLLOW (SigningView state saved, where-line links) | BOOK3PRO | `b3/SIGN-FOLLOW` | 2026-12-10 |
 | RES-04 (1440p pass) | BOOK3PRO | `b3/RES-04` | 2026-12-10 |
 | RES-03d (match hub to 80%, ticker flap, SpillLayoutTest) | BOOK3PRO | `b3/RES-03d` | 2026-12-10 |
 
