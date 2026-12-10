@@ -256,8 +256,18 @@ public class TacticBoardPanel extends VisTable {
         squadPane.setFadeScrollBars(false);
         squadPane.setScrollingDisabled(true, false);
         // TB-05 (D31): the side columns give way to their minimums, so the panel fits a 960x540 window
+        // FIX-RED-1210b (D31): the pane never goes under what its rows need (the place column is as wide as its
+        // longest word since RES-02, read as the type stands now), else a narrower host clips the list
+        VisTable list = squad;
         add(squadPane).top().left().prefWidth(UiTheme.size("tactics.squad.w"))
-                .minWidth(UiTheme.size("tactics.squad.min.w")).height(UiTheme.size("tactics.board.h"))
+                .minWidth(new com.badlogic.gdx.scenes.scene2d.ui.Value() {
+                    @Override
+                    public float get(Actor context) {
+                        return Math.max(UiTheme.size("tactics.squad.min.w"),
+                                list.getMinWidth() + squadPane.getScrollBarWidth());
+                    }
+                })
+                .height(UiTheme.size("tactics.board.h"))
                 .padRight(UiTheme.space("g1"));
 
         TacticBoard previous = board;
