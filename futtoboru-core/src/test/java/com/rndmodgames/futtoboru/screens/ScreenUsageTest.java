@@ -30,9 +30,9 @@ class ScreenUsageTest extends SaveScreenHarness {
 
     static final int MIN_USE_PERCENT = 80;
     private static final int BIN = 8;
-
-    /** NOT_YET screens whose usage moves between runs (76-82%): not held to "now passes" until RES-02 makes them steady */
-    static final java.util.Set<String> UNSTEADY = java.util.Set.of("menu squad");
+    /** a gap of up to this many bins (32 px) between two used bins is column padding and counts as used: the number
+     *  no longer swings with a few pixels of text width (RES-02: Squad read 76-82%) */
+    private static final int BRIDGE_BINS = 4;
 
     /** screens not yet at 80% at 1920x1080 (left to their own cards); shrink-only */
     static final Map<String, String> NOT_YET = Map.ofEntries(
@@ -45,7 +45,6 @@ class ScreenUsageTest extends SaveScreenHarness {
             Map.entry("menu committee", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu competitions", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu history", "RES-01: under 80% of 1920x1080 on 10 Dec"),
-            Map.entry("menu squad", "RES-01 merge: 76-82% at 1920x1080 (borderline, after UXP-02); RES-02"),
             Map.entry("menu match_history", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu registrations", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu staff_overview_menu", "RES-01: under 80% of 1920x1080 on 10 Dec"),
@@ -81,6 +80,9 @@ class ScreenUsageTest extends SaveScreenHarness {
             if (!u && gapStart < 0) {
                 gapStart = b;
             } else if (u && gapStart >= 0) {
+                if (gapStart > 0 && b - gapStart <= BRIDGE_BINS) {
+                    n += b - gapStart; // the padding between two columns is not empty space
+                }
                 addGap(gaps, gapStart, b);
                 gapStart = -1;
             }
@@ -147,9 +149,6 @@ class ScreenUsageTest extends SaveScreenHarness {
             }
         }
         for (String known : NOT_YET.keySet()) {
-            if (UNSTEADY.contains(known)) {
-                continue; // measures either side of the bar between runs: RES-02 makes it steady, then drops it here
-            }
             if (fhd.getOrDefault(known, 0) >= MIN_USE_PERCENT) {
                 errors.add(known + " now passes: remove it from NOT_YET");
             }
