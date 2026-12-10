@@ -11,9 +11,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| SIGN-E2E (+SIGN-FIX-01..04 split out if over 45 min) (B3 next, QOL_SIGNINGS_1210) | BOOK3PRO | `b3/SIGN-E2E` | 2026-12-10 |
 | LINK-ALL-03 (B3 next, QOL_SIGNINGS_1210) | BOOK3PRO | `b3/LINK-ALL-03` | 2026-12-10 |
 | HELP-CTX-02 (B3 next, QOL_SIGNINGS_1210) | BOOK3PRO | `b3/HELP-CTX-02` | 2026-12-10 |
+| FIX-RED-SLOW-1210 (D31) | BOOK3PRO | `b3/FIX-RED-SLOW-1210` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -25,7 +25,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2b | SIGN-E2E (D31, M) | Headless flow tests: the player signs a man end to end (1965 England, 1967 Argentina, 1888 committee route): search -> club talks -> fee -> personal terms -> registered -> in squad/team sheet, money + letters; AI rival bid. Fix every break in the lane | Opus (saves + money) | docs/design/QOL_SIGNINGS_1210.md §1; producer: "we never signed a player" |
+| 2c | SIGN-FIX-01..04 (M) | From SIGN-E2E: 01 offer form from Candidates for another club's man; 02 Offer disabled for another club's man with "bid for him on his page"; 03 pending-answer line; 04 BidForm state (counter, walked away) saved, not static; plus decision 7: after an agreed fee a personal-terms step with a fair default (no silent 1.15x) | Sonnet | QOL_SIGNINGS_1210 §2, SIGN-E2E merge line |
 | 6c | BRIEF-02 (M) | The recruitment desk works a brief with the AI clubs' logic (AiOffers, TransferMarkets, Signings): search, rank, negotiate inside the caps; shortlist letter (up to 3, stars + why), approve in one click or auto-sign; DelegateTrust judges it | Sonnet | §3, after BRIEF-01 + SIGN-E2E |
 | 6d | SIGN-UX-01 (M) | One Signing view as a stepper (Target, Club talks, Player talks, Done), words + stars, why lines, era gates greyed with a why | Sonnet | §2, after SIGN-E2E |
 | 6h | HELP-CTX-02 (M) | HELP-CTX-01 merged the shared "?" HelpPanel + 9 screens + HelpCoverageGuardTest (help-allowlist.txt, 39 left, shrink-only). Now: UiTooltips on every column header, gauge and greyed action (with a why) on the 9 covered screens, then help text for the next screens in playtest order (Home, Candidates, Shortlist, Registrations, Committee, Training, Competitions, Cup, Match preview/result) | Sonnet | §4 |
