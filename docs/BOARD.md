@@ -22,9 +22,11 @@ merges a card deletes its row (CLAUDE.md "Before you start"). Old rows ECO-16, C
 MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: drop it). Sources: the 1965 review gaps
 (open bugs, QoL, UI/UX per area) and MATCH_VIEWER_PLAN / MATCH_ERA_ATMOSPHERE. Numbers are `placeholder` (D30); every
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
+**Producer 10 Dec (resolution): the UI targets 1920x1080 and up (producer machines: 4K and 1440p). UiScale is integer (1x/2x), so the real logical layouts are 1920x1080 (1080p at 1x, 4K at 2x) and 2560x1440 (1440p at 1x). Every screen card designs for 1920x1080 and tests 1920x1080, 2560x1440, 3840x2160; 1280x720 is a no-clip smoke check only; 960x540 is not a target. RES-01 goes first.**
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| 1 | RES-01 (M, first) | UI at 1080p and up: audit every main screen at logical 1920x1080 and 2560x1440 (headless, real careers); fix at the root: panels/tables capped near 1280 that leave empty space, type that reads tiny at 1x on 1080p, lists that hide columns they now have room for (e.g. Inbox sender, squad attributes); check Auto scale picks well on 1080p/1440p/4K monitors; a guard/layout test that main screens use >= ~80% of a 1920x1080 stage; layout tests move to 1920/2560/3840 (+1280 smoke) | Sonnet | producer 10 Dec resolution line above |
 | 6d | SIGN-UX-01 (M) | One Signing view as a stepper (Target, Club talks, Player talks, Done), words + stars, why lines, era gates greyed with a why | Sonnet | §2, after SIGN-E2E |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad, Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
