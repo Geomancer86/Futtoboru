@@ -34,21 +34,14 @@ class ScreenUsageTest extends SaveScreenHarness {
      *  no longer swings with a few pixels of text width (RES-02: Squad read 76-82%) */
     private static final int BRIDGE_BINS = 4;
 
-    /** screens not yet at 80% at 1920x1080 (left to their own cards); shrink-only */
-    static final Map<String, String> NOT_YET = Map.ofEntries(
-            Map.entry("match hub", "RES-03c: 76% of 1920x1080 (the hub, elevens and cards leave 1616-1920 empty); was 83% at RES-03a"));
+    /** screens not yet at 80% at 1920x1080 (left to their own cards); shrink-only; empty since RES-03d */
+    static final Map<String, String> NOT_YET = Map.of();
 
     /** RES-04: the same at 2560x1440 (1440p at 1x): at least this share */
     static final int MIN_USE_PERCENT_1440 = 75;
 
     /** screens not yet at 75% at 2560x1440 (few cards, so a third column has nothing to fill it); shrink-only */
     static final Map<String, String> NOT_YET_1440 = Map.ofEntries(
-            Map.entry("menu candidates", "65%: the table ends at 1456, nothing beside it"),
-            Map.entry("menu competitions", "67%: three sections, two columns of cards"),
-            Map.entry("menu registrations", "72%: sections narrower than the stage"),
-            Map.entry("menu season_laws_menu", "66%: two or three law cards only"),
-            Map.entry("menu staff_overview_menu", "64%: two or three staff cards only"),
-            Map.entry("team sheet", "70%: XI and bench end at 1856 (FIX-RED-1210b owns the board)"),
             Map.entry("match result with ticker", "66%: RES-03d"));
 
     private static final Set<String> EXTRA = Set.of("match hub", "match result with ticker", "team sheet",

@@ -76,9 +76,12 @@ public class LawsScreenTable extends VisTable {
                 GameFormat.longDate(today)));
         intro.setWrap(true);
         content.add(intro).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(pad).padBottom(pad).row();
-        addNewThisSeason(save, today, pad);
         int index = 0;
         com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(pad); // RES-01: side by side when wide
+        VisTable fresh = newThisSeason(save, today); // RES-04b: the new-this-season block is one of the cards
+        if (fresh != null) {
+            flow.with(fresh);
+        }
         for (Group group : groups(save, today)) {
             VisTable card = card(group, index);
             card.setName(CARD_NAME + index);
@@ -94,7 +97,7 @@ public class LawsScreenTable extends VisTable {
     public static final String CUP_LINE_NAME = "laws-cup-first-round-";
 
     /** LAWS-65 (PR-12, GP-13): what is new this season (era events that take effect in it) and each cup's first-round week */
-    private void addNewThisSeason(SaveGame save, LocalDate today, float pad) {
+    private VisTable newThisSeason(SaveGame save, LocalDate today) {
         String country = countryOf(save);
         List<String[]> scopes = scopes(save);
         List<String> ids = new ArrayList<>();
@@ -122,7 +125,7 @@ public class LawsScreenTable extends VisTable {
                     confidenceText(rules.getRoundDaysConfidence(), none)));
         }
         if (news.isEmpty() && cupLines.isEmpty()) {
-            return;
+            return null;
         }
         VisTable block = Cards.card();
         block.setName(NEW_NAME + "block");
@@ -142,7 +145,7 @@ public class LawsScreenTable extends VisTable {
             label.setName(CUP_LINE_NAME + n++);
             block.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
-        content.add(block).left().padLeft(pad).padBottom(pad).row();
+        return block;
     }
 
     /** ENGREV-10: the confidence of a dated number in words ("checked"), not the data's enum word */

@@ -30,8 +30,11 @@ import com.rndmodgames.localization.LanguageModLoader;
 @Tag("slow")
 class SpillLayoutTest extends SaveScreenHarness {
 
-    private static final int[][] SPILL_SIZES = { { 960, 540 }, { 1280, 720 }, { 2560, 1440 } };
+    private static final int[][] SPILL_SIZES = { { 1280, 720 }, { 1920, 1080 }, { 2560, 1440 } }; // RES-03d: 960x540 is no target
     private static final String SPILL = "content wider than its cell";
+    /** RES-03d: the sweep's names today: the result (ticker), the tactics sheet (its menu entry) and the match hub */
+    private static final java.util.Set<String> SPILL_VIEWS = java.util.Set.of("match result with ticker",
+            "menu tactics_menu", "match hub");
 
     @TempDir
     Path folder;
@@ -42,8 +45,7 @@ class SpillLayoutTest extends SaveScreenHarness {
         int opened = 0;
         for (int[] size : SPILL_SIZES) {
             for (ScreenSweepTest.Target target : ScreenSweepTest.targets(game)) {
-                if (!target.name().equals("MATCH_RESULT") && !target.name().equals("TACTICS")
-                        && !target.name().equals("match result with ticker")) {
+                if (!SPILL_VIEWS.contains(target.name())) {
                     continue;
                 }
                 openScreen(size[0], size[1]);
@@ -54,7 +56,8 @@ class SpillLayoutTest extends SaveScreenHarness {
                 UiDialogs.closeOpen();
             }
         }
-        assertTrue(opened == 3 * SPILL_SIZES.length, "opened " + opened + " views");
+        assertTrue(opened == SPILL_VIEWS.size() * SPILL_SIZES.length, "opened " + opened + " views of "
+                + SPILL_VIEWS.size() * SPILL_SIZES.length);
         // FIX-TOPBAR: the game shell's top bar fits too (the Find box and the date give way at 960)
         findings.removeIf(f -> !f.contains(SPILL));
         assertTrue(findings.isEmpty(), String.join("\n", findings));

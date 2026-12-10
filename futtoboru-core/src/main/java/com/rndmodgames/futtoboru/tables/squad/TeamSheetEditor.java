@@ -294,6 +294,37 @@ public class TeamSheetEditor extends VisTable {
 
     /** the actor name of the opponent card (tests) */
     public static final String OPPONENT_NAME = "team-sheet-opponent";
+    /** RES-04b: the actor name of our own side's card (from a 2000 px stage, beside the opponent's) */
+    public static final String OURS_NAME = "team-sheet-ours";
+
+    /** RES-04b: our side as the committee's sheet reads today (shape and style, form, results, men out) */
+    private VisTable oursCard() {
+        if (com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() < 2000 || !editable || benchMatch == null || game == null
+                || random == null || club == null || sheet == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Card c =
+                com.rndmodgames.futtoboru.tables.match.preview.OppositionData.of(
+                        com.rndmodgames.futtoboru.engine.recruitment.ClubJudges.of(game, club, random), benchMatch, club,
+                        sheet, id -> {
+                            Club x = game.getClubById(id);
+                            return x != null ? x.getName() : null;
+                        }, p -> com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club));
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        card.setName(OURS_NAME);
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(
+                LanguageModLoader.format("team_sheet_ours_title", c.clubName()), "subheading")).left().row();
+        float w = UiTheme.size("text.wrap.narrow");
+        if (c.shape() != null) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(LanguageModLoader.format("team_sheet_ours_shape",
+                    com.rndmodgames.futtoboru.tables.match.preview.MatchHub.shapeWord(c.shape()),
+                    LanguageModLoader.getValue(c.style().labelKey())), "text.primary")).left().width(w)
+                    .minWidth(WrapLabel.narrowest()).row();
+        }
+        oppSection(card, "opp_form", w, c.form(), c.results());
+        oppSection(card, "opp_out", w, null, c.out());
+        return card;
+    }
 
     private static void oppSection(VisTable card, String headKey, float w,
             com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text first,
@@ -597,7 +628,16 @@ public class TeamSheetEditor extends VisTable {
             }
         }
         if (stack != null) { // RES-03b: the pitch and the cards in one column, the next opponent beside them
-            add(new com.rndmodgames.futtoboru.ui.SideBySide(stack, opponent, UiTheme.space("md"), 0, false)).top().left()
+            VisTable ours = oursCard(); // RES-04b: at 1440p our side's card stands beside the opponent's
+            Actor beside = opponent;
+            if (ours != null) {
+                VisTable both = new VisTable(true);
+                both.top().left();
+                both.add(opponent).top().left();
+                both.add(ours).top().left();
+                beside = both;
+            }
+            add(new com.rndmodgames.futtoboru.ui.SideBySide(stack, beside, UiTheme.space("md"), 0, false)).top().left()
                     .colspan(2);
         }
     }

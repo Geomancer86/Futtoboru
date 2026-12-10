@@ -332,6 +332,11 @@ public class CandidatesScreenTable extends VisTable {
             }
         }
         list.add(rows).left().top();
+        if (ShortlistSideCard.fits()) { // RES-04b: at 1440p the short list sits beside the candidates
+            list.add(ShortlistSideCard.card(game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null
+                    ? ((Futtoboru) game).getGameEngine().getMainMenuManager() : null, save, currentClub,
+                    today.toLocalDate())).left().top().padLeft(UiTheme.space("lg"));
+        }
         UiFit.fit(list); // QOL2-U2: the columns shrink to the viewport, never outside it
         VisScrollPane scroll = UiScroll.vertical(list);
         UiFit.open(scroll);

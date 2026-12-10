@@ -264,6 +264,11 @@ public class CompetitionsScreenTable extends VisTable {
             addRows(cupTable, shownCups, grouping);
         }
 
+        VisTable leaders = leadersCard(leagues); // RES-04b: who leads each league now
+        if (leaders != null) {
+            cards.with(leaders);
+        }
+
         // GP-12: Europe history, the club's European record and the past finals (once a final is in the past)
         VisTable europe = europeCard();
         if (europe != null) {
@@ -352,6 +357,49 @@ public class CompetitionsScreenTable extends VisTable {
     }
 
     /** GP-12: the Europe history card, or null when there is no data or no final before the game's day */
+    /** the name of the leaders card, for the headless tests */
+    public static final String LEADERS_CARD = "competitions-leaders";
+    /** most leagues the leaders card lists */
+    private static final int LEADERS_MAX = 8;
+
+    /** RES-04b: each league's leader on the game's day (club link, points, games played); null while no game is played */
+    private VisTable leadersCard(List<League> leagues) {
+        VisTable card = null;
+        int shown = 0;
+        for (League league : leagues) {
+            if (league == null || league.getLeagueClubs() == null || league.getLeagueClubs().isEmpty()
+                    || shown >= LEADERS_MAX) {
+                continue;
+            }
+            List<LeagueTableData.Row> table = LeagueTableData.rows(league, currentGame.getCurrentClub());
+            if (table.isEmpty()) {
+                continue;
+            }
+            LeagueTableData.Row top = table.get(0);
+            boolean begun = top.played() > 0;
+            if (card == null) {
+                card = new VisTable();
+                card.setName(LEADERS_CARD);
+                card.top().left();
+                card.add(CompetitionUi.heading(LanguageModLoader.getValue("competitions_leaders"))).growX().colspan(3)
+                    .padBottom(UiTheme.space("xs")).row();
+            }
+            card.add(CompetitionUi.dim(Leagues.shownTitle(currentGame, league))).left().width(UiTheme.size("col.wide"))
+                .padRight(UiTheme.space("md"));
+            if (begun) {
+                card.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, top.club(),
+                    top.club().getName())).left().width(UiTheme.size("col.wide")).padRight(UiTheme.space("md"));
+                card.add(CompetitionUi.dim(LanguageModLoader.format("competitions_leader_line", top.points(),
+                    top.played()))).left().row();
+            } else {
+                card.add(CompetitionUi.dim(LanguageModLoader.format("competitions_leader_none", table.size())))
+                    .left().colspan(2).row();
+            }
+            shown++;
+        }
+        return card;
+    }
+
     private VisTable europeCard() {
         DatabaseLoader db = DatabaseLoader.getInstance();
         if (db == null || db.getGameData() == null || currentGame.getGameDate() == null) {
