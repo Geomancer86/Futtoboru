@@ -11,9 +11,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| LINK-ALL-03 (B3 next, QOL_SIGNINGS_1210) | BOOK3PRO | `b3/LINK-ALL-03` | 2026-12-10 |
 | FIX-RED-SLOW-1210 (D31) | BOOK3PRO | `b3/FIX-RED-SLOW-1210` | 2026-12-10 |
 | SIGN-FIX-01..04 (B3 next 2c) | BOOK3PRO | `b3/SIGN-FIX` | 2026-12-10 |
+| BRIEF-02 (B3 next 6c) | BOOK3PRO | `b3/BRIEF-02` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
