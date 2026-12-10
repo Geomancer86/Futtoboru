@@ -2,6 +2,7 @@ package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import com.rndmodgames.futtoboru.ui.CardFlow;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -75,6 +76,10 @@ public class CompetitionsScreenTable extends VisTable {
     /** the names of the filter's buttons and of the country headings, for the headless tests */
     /** H-14c: the name of the World Cup link, for the headless tests */
     public static final String WORLD_CUP_LINK = "competitions-world-cup";
+    /** UXP-06: the primary action's name (layout tests) */
+    public static final String OPEN_MINE = "competitions-open-mine";
+    /** UXP-06: the cards (leagues, cups, history...) lay out side by side where the window is wide */
+    private CardFlow cards;
     public static final String FILTER_ALL = "competitions-filter-all";
     public static final String FILTER_PREFIX = "competitions-filter-";
     public static final String GROUP_PREFIX = "competitions-group-";
@@ -138,6 +143,23 @@ public class CompetitionsScreenTable extends VisTable {
         if (yours != null && yours.getName() != null && leagues.size() > 1) { // ALL-01f: which of the leagues is his
             this.add(CompetitionUi.dim(LanguageModLoader.format("competitions_your_league", yours.getName())))
                 .padLeft(pad).row();
+        }
+        if (yours != null && yours.getName() != null) { // UXP-06: the one obvious action, the table of his own league
+            VisTextButton open = new VisTextButton(LanguageModLoader.format("uxp_comp_open_mine",
+                Leagues.shownTitle(currentGame, yours)), CompetitionUi.PRIMARY);
+            open.setName(OPEN_MINE);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_uxp_comp_open_mine");
+            final League mine = yours;
+            open.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (menuManager != null) {
+                        menuManager.setSelectedLeague(mine);
+                        menuManager.setActiveMainScreen(GameScreenId.LEAGUE_DETAIL);
+                    }
+                }
+            });
+            this.add(open).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
         }
         // MC-05: the rows of both sections first, so the country filter knows every country
         List<CompetitionListing.Row> leagueRows = new ArrayList<>();
@@ -211,6 +233,9 @@ public class CompetitionsScreenTable extends VisTable {
         // FIX-ARG-WORLD: the player's own country's competitions first (his club's country)
         Country home = currentGame.getCurrentClub() == null ? null : currentGame.getCurrentClub().getCountry();
 
+        cards = new CardFlow(UiTheme.space("lg")); // UXP-06: the sections as cards, in columns where the window is wide
+        this.add(cards).growX().padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+
         // --- LEAGUES SECTION ---
         VisTable leagueTable = section(LanguageModLoader.getValue("competitions_leagues"),
             LanguageModLoader.getValue("competitions_league_name"), LanguageModLoader.getValue("competitions_clubs"),
@@ -219,7 +244,7 @@ public class CompetitionsScreenTable extends VisTable {
 
         for (java.util.Map.Entry<String, Country> e : abroad.entrySet()) {
             if (foreignOpen.contains(e.getKey()) && (filter == null || CompetitionListing.sameCountry(e.getValue(), filter))) {
-                this.add(foreignCard(e.getKey())).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+                cards.with(foreignCard(e.getKey()));
             }
         }
 
@@ -227,7 +252,7 @@ public class CompetitionsScreenTable extends VisTable {
         com.rndmodgames.futtoboru.engine.season.TestMatchReport.Series tests =
             com.rndmodgames.futtoboru.engine.season.TestMatchReport.latest(currentGame);
         if (tests != null && testSeriesActive(tests, today)) { // ENGREV-11: a series of an old season is history, not a competition
-            this.add(TestMatchCard.build(tests)).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            cards.with(TestMatchCard.build(tests));
         }
 
         // --- CUPS SECTION ---
@@ -242,7 +267,7 @@ public class CompetitionsScreenTable extends VisTable {
         // GP-12: Europe history, the club's European record and the past finals (once a final is in the past)
         VisTable europe = europeCard();
         if (europe != null) {
-            this.add(europe).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            cards.with(europe);
         }
 
         // H-14c: the World Cup, when the tournament is in the game's data
@@ -251,8 +276,10 @@ public class CompetitionsScreenTable extends VisTable {
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         if (com.rndmodgames.futtoboru.engine.internationals.WorldCupView.offered(cup,
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate())) {
-            this.add(CompetitionUi.heading(LanguageModLoader.getValue("wc_competitions_heading"))).growX()
-                .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+            VisTable wcCard = new VisTable();
+            wcCard.top().left();
+            wcCard.add(CompetitionUi.heading(LanguageModLoader.getValue("wc_competitions_heading"))).growX()
+                .padBottom(UiTheme.space("xs")).row();
             com.kotcrab.vis.ui.widget.LinkLabel wc = new com.kotcrab.vis.ui.widget.LinkLabel(
                 cup.name(currentGame.getGameDate().toLocalDate()));
             wc.setName(WORLD_CUP_LINK);
@@ -261,14 +288,15 @@ public class CompetitionsScreenTable extends VisTable {
                     menuManager.setActiveMainScreen(GameScreenId.WORLD_CUP);
                 }
             });
-            this.add(wc).padLeft(pad).left().row();
+            wcCard.add(wc).left().row();
+            cards.with(wcCard);
         }
 
         // RES-03b: the reserve competitions of the season (second elevens and local sides)
         VisTable reserves = ReserveTableCard.section(currentGame,
             currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null);
         if (reserves != null) {
-            this.add(reserves).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            cards.with(reserves);
         }
 
         // Add spacing at bottom
@@ -349,16 +377,18 @@ public class CompetitionsScreenTable extends VisTable {
 
     /** a section: its heading over a hairline, then a table with the header row; returns the table for the rows */
     private VisTable section(String title, String nameHeader, String countHeader, String countryHeader) {
-        float pad = UiTheme.space("sm");
-        this.add(CompetitionUi.heading(title)).growX().pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
+        VisTable card = new VisTable();
+        card.top().left();
+        card.add(CompetitionUi.heading(title)).growX().padBottom(UiTheme.space("xs")).row();
         VisTable rows = new VisTable();
-        rows.add(CompetitionUi.header(nameHeader, com.badlogic.gdx.utils.Align.left)).width(UiTheme.size("col.xwide")).left();
+        rows.add(CompetitionUi.header(nameHeader, com.badlogic.gdx.utils.Align.left)).width(UiTheme.size("col.club")).left();
         rows.add(CompetitionUi.header(countHeader, com.badlogic.gdx.utils.Align.right)).width(UiTheme.size("col.mid")).right();
         rows.add(CompetitionUi.header(countryHeader, com.badlogic.gdx.utils.Align.left)).width(UiTheme.size("col.label"))
             .padLeft(UiTheme.space("lg")).left();
         rows.add(CompetitionUi.header(LanguageModLoader.getValue("competitions_authority"), com.badlogic.gdx.utils.Align.left))
-            .width(UiTheme.size("col.xwide")).padLeft(UiTheme.space("lg")).left().row();
-        this.add(rows).padLeft(pad).row();
+            .width(UiTheme.size("col.club")).padLeft(UiTheme.space("lg")).left().row();
+        card.add(rows).left().row();
+        cards.with(card);
         return rows;
     }
 
