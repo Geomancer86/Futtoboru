@@ -575,6 +575,7 @@ public class FinancesScreenTable extends VisTable {
             VisTextButton ask = new VisTextButton(askText);
             ask.setName(money ? ASK_MONEY_NAME : ASK_GROUND_NAME);
             ask.setDisabled(done);
+            com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(ask, "tip_help_board_ask_done", null); // HELP-CTX-02
             ask.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
@@ -687,7 +688,7 @@ public class FinancesScreenTable extends VisTable {
                 LanguageModLoader.format(key, com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, com.rndmodgames.futtoboru.engine.finances.BookMoney.toBooks(club, pence(perMan)))));
         button.setName(name);
         button.setDisabled(policy.equals(current));
-        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tipKey);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(button, "tip_help_policy_in_force", tipKey); // HELP-CTX-02
         button.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {

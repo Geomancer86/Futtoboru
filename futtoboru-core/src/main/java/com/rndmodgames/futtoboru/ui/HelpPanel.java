@@ -26,7 +26,11 @@ public final class HelpPanel {
     /** the screens that have their help text so far (the guard lists every other screen in its allowlist) */
     public static final Set<GameScreenId> COVERED = EnumSet.of(GameScreenId.INBOX, GameScreenId.MAIN_SQUAD,
             GameScreenId.PLAYER_DETAIL, GameScreenId.TRANSFERS, GameScreenId.CLUB_INFO, GameScreenId.LEAGUE_DETAIL,
-            GameScreenId.SCHEDULE, GameScreenId.FINANCES, GameScreenId.TACTICS);
+            GameScreenId.SCHEDULE, GameScreenId.FINANCES, GameScreenId.TACTICS,
+            // HELP-CTX-02
+            GameScreenId.HOME, GameScreenId.CANDIDATES, GameScreenId.SHORTLIST, GameScreenId.REGISTRATIONS,
+            GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.COMPETITIONS, GameScreenId.CUP_DETAIL,
+            GameScreenId.MATCH_PREVIEW, GameScreenId.MATCH_RESULT);
 
     /** names of the actors, for the tests */
     public static final String BUTTON_NAME = "help-button";

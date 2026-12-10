@@ -42,6 +42,9 @@ final class GateLeakCard {
                 Money.format(Shortlists.pounds(GateLeakage.CHANGE_PENCE))));
         change.setName("gatemen-change");
         change.setDisabled(refresh == null || changeWhy != null);
+        if (changeWhy != null) {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(change, changeWhy); // HELP-CTX-02: the reason itself
+        }
         change.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
             @Override
             public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {

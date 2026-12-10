@@ -115,11 +115,9 @@ public class PlayersListTable extends VisTable {
         this.add(controls.heading("squad_col_age", Column.AGE, refresh)).width(UiTheme.size("table.squad.age"));
         this.add(controls.heading("squad_col_country", Column.COUNTRY, refresh)).left()
                 .width(UiTheme.size("table.squad.country"));
-        this.add(UiTooltips.tip(controls.heading("squad_col_position", Column.POSITION, refresh),
-                "tip_squad_col_position")).left().width(UiTheme.size("col.score"));
+        this.add(controls.heading("squad_col_position", Column.POSITION, refresh)).left().width(UiTheme.size("col.score"));
         this.add(controls.heading("squad_col_wage", Column.WAGE, refresh)).left().width(UiTheme.size("col.value"));
-        this.add(UiTooltips.tip(controls.heading("squad_col_contract", Column.CONTRACT, refresh),
-                "tip_squad_col_contract")).left().width(UiTheme.size("col.long"));
+        this.add(controls.heading("squad_col_contract", Column.CONTRACT, refresh)).left().width(UiTheme.size("col.long"));
         this.add(UiTooltips.tip(controls.heading("squad_col_condition", Column.CONDITION, refresh),
                 "tip_team_sheet_condition")).left().width(UiTheme.size("col.value"));
         // U-20: injury then fans, the order of the cells in the rows

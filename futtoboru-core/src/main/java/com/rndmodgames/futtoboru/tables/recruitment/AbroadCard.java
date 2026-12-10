@@ -185,6 +185,8 @@ public final class AbroadCard {
     private static VisLabel head(String key) {
         VisLabel l = new WrapLabel(text(key));
         l.setColor(UiTheme.color("text.secondary"));
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(l,
+                com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(key)); // HELP-CTX-02
         return l;
     }
 

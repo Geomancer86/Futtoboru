@@ -159,9 +159,11 @@ public class LeagueDetailScreenTable extends VisTable {
         VisTextButton tableButton = new VisTextButton(LanguageModLoader.getValue("stats_view_table"));
         tableButton.setName(VIEW_TABLE_NAME);
         tableButton.setDisabled(!statsView);
+        UiTooltips.whyOff(tableButton, "tip_help_view_shown", null); // HELP-CTX-02
         VisTextButton statsButton = new VisTextButton(LanguageModLoader.getValue("stats_view_stats"));
         statsButton.setName(VIEW_STATS_NAME);
         statsButton.setDisabled(statsView);
+        UiTooltips.whyOff(statsButton, "tip_help_view_shown", null);
         tableButton.addListener(new ClickListener() {
             @Override
             public void clicked(InputEvent event, float x, float y) {
