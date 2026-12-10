@@ -98,6 +98,7 @@ public final class ListControls<C> {
     public VisLabel heading(String key, C c, Runnable refresh) {
         String arrow = sorts(c) ? (descending ? " v" : " ^") : "";
         VisLabel label = new WrapLabel(LanguageModLoader.getValue(key) + arrow);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(label, com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(key));
         if (c != null) {
             label.setName("sort-" + c.toString().toLowerCase(java.util.Locale.ROOT)); // QOL-13: tests click it
             label.addListener(new ClickListener() {

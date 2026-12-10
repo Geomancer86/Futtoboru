@@ -72,12 +72,15 @@ final class MonthView {
         bar.add().expandX();
         VisTextButton today = button("calendar_today", () -> go.accept(thisMonth));
         today.setDisabled(month.equals(thisMonth));
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(today, "tip_help_calendar_today_off", null); // HELP-CTX-02
         bar.add(today).right().padRight(UiTheme.space("md"));
         // QOL2-U4: the Month / List toggle; the shown one is the disabled one
         VisTextButton monthButton = button("cal4_view_month", () -> onView.accept(false));
         monthButton.setDisabled(!listMode);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(monthButton, "tip_help_view_shown", null);
         VisTextButton listButton = button("cal4_view_list", () -> onView.accept(true));
         listButton.setDisabled(listMode);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(listButton, "tip_help_view_shown", null);
         bar.add(monthButton).right();
         bar.add(listButton).right();
         return bar;

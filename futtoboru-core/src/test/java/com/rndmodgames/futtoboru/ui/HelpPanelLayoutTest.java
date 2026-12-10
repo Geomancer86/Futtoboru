@@ -31,7 +31,8 @@ class HelpPanelLayoutTest extends ScreenHarness {
 
     @Test
     void theButtonOpensThePanelAndItFitsTheWindow() {
-        for (GameScreenId screen : new GameScreenId[] { GameScreenId.INBOX, GameScreenId.TACTICS }) {
+        for (GameScreenId screen : new GameScreenId[] { GameScreenId.INBOX, GameScreenId.TACTICS, GameScreenId.CANDIDATES,
+                GameScreenId.MATCH_PREVIEW }) {
             for (float[] size : HELP_SIZES) {
                 Stage stage = stage();
                 try {

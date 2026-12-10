@@ -66,14 +66,16 @@ final class GateBookCard {
                 GatePrice.step(save, club, kind, -1, today);
                 refresh.run();
             });
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(less, "tip_ux_gate_price_less");
             less.setDisabled(refresh == null || committeePrices || pence <= steps[0]);
+            com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(less, committeePrices ? "tip_help_gate_committee_prices"
+                    : "tip_help_gate_price_lowest", "tip_ux_gate_price_less"); // HELP-CTX-02
             VisTextButton more = MonthView.button("gate_price_more", () -> {
                 GatePrice.step(save, club, kind, 1, today);
                 refresh.run();
             });
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(more, "tip_ux_gate_price_more");
             more.setDisabled(refresh == null || committeePrices || pence >= steps[steps.length - 1]);
+            com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(more, committeePrices ? "tip_help_gate_committee_prices"
+                    : "tip_help_gate_price_highest", "tip_ux_gate_price_more"); // HELP-CTX-02
             line.add(less).padRight(UiTheme.space("xs"));
             line.add(more).padRight(UiTheme.space("xs"));
             String price = priceText(club, economy, kind, false, today, pence);
