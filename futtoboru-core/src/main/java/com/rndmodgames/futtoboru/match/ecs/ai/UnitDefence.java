@@ -246,7 +246,7 @@ final class UnitDefence {
 
     /** The AI player order of the man playing shape slot {@code slot} of side {@code t}, -1 when none can mark. */
     private int man(int t, TeamTacticsComponent tc, int slot) {
-        int k = tc.playerIn(slot);
+        int k = tc.playerIn(c.interchangeOwnOf(t, slot)); // TAC66-26: the man who plays the place now
         if (k < 0) {
             return -1;
         }
@@ -279,6 +279,7 @@ final class UnitDefence {
             k = k * 31 + tc.offMask;
             k = k * 31 + tc.passengerMask;
             k = k * 31 + tc.replacedMask; // TAC66-12: a named marker or his man replaced
+            k = k * 31 + c.interchangeKey(t); // TAC66-26: places swapped for good (0 without the interchange)
             for (int s = 0; s < tc.size; s++) {
                 k = k * 31 + tc.slotOf[s];
             }

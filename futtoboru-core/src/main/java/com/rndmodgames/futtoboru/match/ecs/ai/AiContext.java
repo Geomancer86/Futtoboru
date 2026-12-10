@@ -687,8 +687,10 @@ final class AiContext {
             if (cover >= 0) {
                 if (d <= k.returnM()) {
                     interCover[t][s] = -1; // he is back: the coverer goes home
-                } else if (now - interCoverSince[t][s] >= secondsToTicks(k.swapS())) {
-                    // a swap for good: the coverer plays this place, the man who left the coverer's
+                } else if (now - interCoverSince[t][s] >= secondsToTicks(k.swapS())
+                        && placeDist(away, away) <= k.returnM()) {
+                    // a swap for good once the man who left has settled in the coverer's place: the coverer plays
+                    // this place, the man who left the coverer's (a man still off chasing or carrying keeps the cover)
                     int coverOwn = tc.slotOf[body[cover].slot];
                     int awayOwn = tc.slotOf[body[away].slot];
                     if (coverOwn != TeamTacticsComponent.NO_SLOT && awayOwn != TeamTacticsComponent.NO_SLOT) {
@@ -703,8 +705,8 @@ final class AiContext {
                 }
                 continue;
             }
-            if (d <= k.leaveM()) {
-                continue;
+            if (d <= k.leaveM() || onBall(away)) {
+                continue; // at his place, or carrying it: the cover starts once he lets the ball go
             }
             // the team-mate whose place he has run into (inside the zone) steps across into his: a rotation
             int best = -1;
@@ -762,6 +764,35 @@ final class AiContext {
     /** TAC66-26: scratch, who plays each place this tick. */
     private final int[] interHolder = new int[INTER_SLOTS];
 
+    /**
+     * TAC66-26: the own shape slot of the man who plays shape slot s of side t for good (after the swaps), so marking
+     * duties follow the place, not the man who left it; s itself for a side without the interchange. Covers are left
+     * out (they are short spells; the duties would churn). No draws.
+     */
+    int interchangeOwnOf(int t, int s) {
+        if (!interOn[t] || s < 0 || s >= INTER_SLOTS) {
+            return s;
+        }
+        for (int o = 0; o < INTER_SLOTS; o++) {
+            if (interPlays[t][o] == s) {
+                return o;
+            }
+        }
+        return s;
+    }
+
+    /** TAC66-26: a hash of side t's swaps for good (0 without the interchange), for the marking duties' key. */
+    long interchangeKey(int t) {
+        if (!interOn[t]) {
+            return 0;
+        }
+        long k = 1;
+        for (int o = 0; o < INTER_SLOTS; o++) {
+            k = k * 31 + interPlays[t][o];
+        }
+        return k;
+    }
+
     /** TAC66-26: whether AI player q covers an empty place of side t. */
     private boolean covering(int t, int q) {
         for (int s = 0; s < INTER_SLOTS; s++) {
@@ -801,6 +832,12 @@ final class AiContext {
             }
         }
         return -1;
+    }
+
+    /** TAC66-26: whether AI player q has the ball at his feet (he touched it last, within {@link #MAN_ON_BALL_M}). */
+    private boolean onBall(int q) {
+        return poss != null && poss.lastTouchIndex == index[q]
+                && AiGeometry.dist(body[q].x, body[q].y, ball.x, ball.y) < MAN_ON_BALL_M;
     }
 
     /**
