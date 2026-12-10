@@ -16389,7 +16389,7 @@
       "nestor-mena-1941",
       "miguel-menutti-1942"
     ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-12-17, unverified); the president stays generated.",
     "positions": {
       "oscar-maldonado-1941": {
         "position": "goalkeeper",
@@ -16578,7 +16578,7 @@
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
-    "manager": "julio-pizzuti-1923",
+    "manager": "antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach",
     "president": "leon-batagliero-1910",
     "ground": "club-atletico-central-cordoba-santiago-del-estero-ground"
   },
@@ -16606,7 +16606,7 @@
       "enrique-moretti-1939",
       "horacio-luis-acosta-1945"
     ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-11-05, unverified); the president stays generated.",
     "positions": {
       "fermin-perez-1945": {
         "position": "goalkeeper",
@@ -16795,7 +16795,7 @@
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
-    "manager": "alberto-aguirre-1907",
+    "manager": "hector-gamarra-chaco-for-ever-coach",
     "president": "mario-orlandini-1902",
     "ground": "chaco-for-ever-ground"
   },
@@ -16823,7 +16823,7 @@
       "ruben-cabrera-1940",
       "ricardo-daniel-gutierrez-1944"
     ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1968-12-01, unverified); the president stays generated.",
     "positions": {
       "mario-ayala-1940": {
         "position": "goalkeeper",
@@ -17012,7 +17012,7 @@
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
-    "manager": "alfredo-anton-1923",
+    "manager": "jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach",
     "president": "bartolome-lopez-1915",
     "ground": "san-lorenzo-mar-del-plata-1965-ground"
   },
@@ -17040,7 +17040,7 @@
       "raul-viberti-irazoki-1942",
       "ubaldo-perez-1943"
     ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 2645000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-12-17, unverified); the president stays generated.",
     "positions": {
       "sergio-pons-1943": {
         "position": "full-back",
@@ -17229,7 +17229,7 @@
     "balance": 2645000,
     "wageBill": 9521000,
     "socios": 8500,
-    "manager": "antonio-moreno-1915",
+    "manager": "raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach",
     "president": "angel-strembel-1914",
     "ground": "club-atletico-san-martin-mendoza-ground"
   },
@@ -27022,7 +27022,7 @@
       "beny-bonczuk-1938",
       "juan-bilardo-digiano-1939"
     ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 855000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 855000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a). ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle 1967-09-10 to 1967-09-17, unverified); the president stays generated.",
     "positions": {
       "teodoro-bravo-1941": {
         "position": "goalkeeper",
@@ -27211,7 +27211,7 @@
     "balance": 855000,
     "wageBill": 3207000,
     "socios": 2100,
-    "manager": "manuel-cabillon-1917",
+    "manager": "antonio-garcia-club-atletico-olimpo-coach",
     "president": "nicolas-yacono-1913",
     "ground": "club-atletico-olimpo-ground"
   },

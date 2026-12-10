@@ -142,19 +142,6 @@
     "notes": "Generated filler for club-atletico-defensores-unidos 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "alberto-aguirre-1907",
-    "firstName": "Alberto",
-    "lastName": "Aguirre",
-    "born": "1907",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-    ],
-    "notes": "Generated director tecnico of chaco-for-ever 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "alberto-avila-1937",
     "firstName": "Alberto",
     "lastName": "Ávila",
@@ -846,19 +833,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg. DEDUPE-XSEASON: merged the same man alfio-ruben-basile-1943 (placed at racing-club-avellaneda in 1965): same name (names differ in print: 'Alfio Rubén' / 'Alfio', same surname), same full birth date 1943-11-01. Birth source: https://es.wikipedia.org/wiki/Alfio_Basile (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Alfio Basile' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Alfio_Basile: full name as on the article 'Alfio Rubén Basile', born 1943-11-01 at Bahía Blanca, Buenos Aires, position as printed 'defensa central', club span quoted 'Racing Club | Argentina | 1964-1970'. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Alfio Basile', 13 starts and 0 substitute appearances as printed; PDF pages 19, 20, 22, 24, 25, 27; RP-ARG65S)."
-  },
-  {
-    "id": "alfredo-anton-1923",
-    "firstName": "Alfredo",
-    "lastName": "Antón",
-    "born": "1923",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-    ],
-    "notes": "Generated director tecnico of san-lorenzo-mar-del-plata-1965 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "alfredo-arias-1939",
@@ -2360,6 +2334,19 @@
     "notes": "Generated filler for club-tristan-suarez 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 19.0 (START65-02)."
   },
   {
+    "id": "antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach",
+    "firstName": "Antonio Enrique",
+    "lastName": "Collado",
+    "born": "1923-04-08",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-central-cordoba-santiago-del-estero, printed \"DT: Antonio Enrique Collado\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach."
+  },
+  {
     "id": "antonio-faldutti-u",
     "firstName": "Antonio",
     "lastName": "Faldutti",
@@ -2370,6 +2357,21 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Director tecnico of platense in post at the 1965 start as printed by https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf Printed in round 1, 18 Apr 1965 (Jan-Apr unprinted): the man in post at the first league round (RP-ARG65M2). ('Antonio Faldutti', 18 de abril de 1965 to 19 de diciembre de 1965); new person by name as printed, never matched to an existing man on name + year (MGR65-DATA, RP-ARG65M). Birth year estimated 1926: placeholder (D30). VERIFY-STAFF65b: identity NOT confirmed (the es Independiente Anexo prints a Faldutti for 1966-67 as a red link: no article); the birth year 1926 is a seeded PLACEHOLDER (D30), not a source: the id drops the year (antonio-faldutti-1926 -> -u). ARG-DEDUPE65 note: club-page evidence (cap.org.ar / El Gráfico 1965): at Platense from 22 Aug 1964, aged 36 in 1965; the birth year is NOT computed from that, the placeholder birth stays and the id stays -u."
+  },
+  {
+    "id": "antonio-garcia-club-atletico-olimpo-coach",
+    "firstName": "Antonio",
+    "lastName": "García",
+    "born": "1923-10-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=100",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=107",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=112"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-olimpo, printed \"DT: Antonio García\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder antonio-garcia-club-atletico-olimpo-coach."
   },
   {
     "id": "antonio-giordano-1938",
@@ -2473,19 +2475,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated director tecnico of villa-dalmine 1965 (ARG65-03, D30): not a real man; no RP-17a/b row covers the 1965 start. Name from the Rioplatense 1960s pool; birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "antonio-moreno-1915",
-    "firstName": "Antonio",
-    "lastName": "Moreno",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-    ],
-    "notes": "Generated director tecnico of club-atletico-san-martin-mendoza 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -9292,6 +9281,19 @@
     "notes": "Generated filler for sacachispas-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 29.1 (START65-02)."
   },
   {
+    "id": "hector-gamarra-chaco-for-ever-coach",
+    "firstName": "Héctor",
+    "lastName": "Gamarra",
+    "born": "1915-10-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of chaco-for-ever, printed \"DT: Héctor Gamarra\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder hector-gamarra-chaco-for-ever-coach."
+  },
+  {
     "id": "hector-gomez-1940",
     "firstName": "Héctor",
     "lastName": "Gómez",
@@ -12719,6 +12721,19 @@
     "notes": "Printed 'José Malleo' in the AFA 1965 first-division line-ups of argentinos-juniors (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Jos%C3%A9_Malleo: full name as on the article 'José Malleo', born 1944-01-29 at Rosario, Argentina, position as printed 'delantero', club span quoted 'Argentinos Juniors infobox 1965-1968, clubs table 1965-1969; text \"en cuatro temporadas (1965-1968)\"'. Research note: URL from es Argentinos Juniors category ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (argentinos-juniors, printed 'José Malleo', 18 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 9, 11; RP-ARG65S)."
   },
   {
+    "id": "jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach",
+    "firstName": "José María",
+    "lastName": "Barreiro",
+    "born": "1917-06-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=118"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of san-lorenzo-mar-del-plata-1965, printed \"DT: José María Barreiro\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach."
+  },
+  {
     "id": "jose-maria-casullo-u",
     "firstName": "José María",
     "lastName": "Casullo",
@@ -14144,19 +14159,6 @@
     "notes": "Generated filler for defensores-de-almagro-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "julio-pizzuti-1923",
-    "firstName": "Julio",
-    "lastName": "Pizzuti",
-    "born": "1923",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
-    ],
-    "notes": "Generated director tecnico of club-atletico-central-cordoba-santiago-del-estero 1965 (ER66-06c, D30): not a real man; an interior club of the Nacional, in the 1965 world. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "julio-san-lorenzo-1934",
     "firstName": "Julio",
     "lastName": "San Lorenzo",
@@ -15402,19 +15404,6 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated president of the comision directiva of instituto-atletico-central-cordoba 1965 (ARG67-19, D30): not a real man. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "manuel-cabillon-1917",
-    "firstName": "Manuel",
-    "lastName": "Cabillón",
-    "born": "1917",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
-    ],
-    "notes": "Generated director tecnico of club-atletico-olimpo (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -20392,6 +20381,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for estudiantes-buenos-aires 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 77.2 (START65-02)."
+  },
+  {
+    "id": "raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach",
+    "firstName": "Raimundo Bibiani",
+    "lastName": "Orsi",
+    "born": "1920-03-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-san-martin-mendoza, printed \"DT: Raimundo Bibiani Orsi\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1965 (placeholder, D30), id renamed from the staging placeholder raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach."
   },
   {
     "id": "raimundo-iribarren-1908",

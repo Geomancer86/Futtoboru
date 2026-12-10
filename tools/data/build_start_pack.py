@@ -1016,11 +1016,12 @@ BUILT_FILE = re.compile(r"^(?:(?:clubs|grounds|people|competitions|ids|pack|alia
 PLACEHOLDER_ERA = 1925
 
 
-def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set) -> dict:
+def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set, staff: set = frozenset()) -> dict:
     """old id -> new id for the pack's `-1865` placeholder ids (FOLD65): the sourced birth year where staging has one
     (`stem-1936`), else `stem-u` (promote_season's rule). An id renamed by an earlier build keeps its new id (the pack's
     aliases.json), so a rebuild never renames twice. A placeholder `born` gets a generated date (gen_fill.birth_for,
-    seeded by the old id), confidence `placeholder` and a note."""
+    seeded by the old id), confidence `placeholder` and a note; a `staff` man (a club's director tecnico or president)
+    is drawn from gen_fill.STAFF_AGES, not the player band (FIX-DATA-1210)."""
     if not re.match(r"\d{4}", season) or int(season[:4]) < PLACEHOLDER_ERA:
         return {}
     olds = [r["id"] for r in people if promote_season.PLACEHOLDER_ID.match(r["id"])]
@@ -1029,10 +1030,13 @@ def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set
     out.update(promote_season._plan_renames({r["id"]: r for r in people}, [o for o in olds if o not in out], taken))
     for r in people:
         if r.get("possibleSameAs"):  # ARG67-COACH: a staging hint, not a pack field; kept as words, never as a link
-            r["notes"] = (str(r.get("notes") or "") + f" Possibly the same man as {r.pop('possibleSameAs')} "
+            same = r.pop("possibleSameAs")
+            same = " or ".join(same) if isinstance(same, list) else same  # COACH2/3 rows may name several men
+            r["notes"] = (str(r.get("notes") or "") + f" Possibly the same man as {same} "
                           f"(not linked: no source prints the link).").strip()
         if str(r.get("born") or "")[:4] == "1865":
-            r["born"] = gen_fill.birth_for({**r, "born": "1865"}, season)
+            r["born"] = gen_fill.birth_for({**r, "born": "1865"}, season,
+                                           gen_fill.STAFF_AGES if r["id"] in staff else (gen_fill.MIN_AGE, gen_fill.MAX_AGE))
             r["confidence"] = "placeholder"
             r["notes"] = (str(r.get("notes") or "") + f" FOLD65: no source prints his birth; date generated for {season} "
                           f"(placeholder, D30), id renamed from the staging placeholder {r['id']}.").strip()
@@ -1575,7 +1579,8 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
     people = sorted(added["person"], key=lambda r: r["id"]) + generated
     renames = placeholder_people(people, season, logged,
                                  {r.get("id") for q in root.iterdir() if q.is_dir() and q.name != pack
-                                  for r in _read(q / "people.json") or [] if isinstance(r, dict)} | {r["id"] for r in people})
+                                  for r in _read(q / "people.json") or [] if isinstance(r, dict)} | {r["id"] for r in people},
+                                 {row[k] for row in setup.values() for k in ("manager", "president", "chairman") if row.get(k)})
     if people:
         put("people.json", people)
     if added["competition"]:

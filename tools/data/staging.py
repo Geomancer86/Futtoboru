@@ -861,7 +861,12 @@ def merge_list(core: list, staged: list, where: str, errors: list, plan: dict, f
             continue
         key = rec_key(rec)
         replaces = rec.get("replaces") is True
-        rec = {k: v for k, v in rec.items() if k != "replaces"}
+        # `possibleSameAs` (ARG67-COACH): a staging hint on a person, never a core field; build_start_pack turns it into
+        # words in the notes. Checked here (an id or a list of ids), then kept out of the merged core (FIX-DATA-1210).
+        hint = rec.get("possibleSameAs")
+        if hint is not None and not (isinstance(hint, str) or isinstance(hint, list) and all(isinstance(x, str) for x in hint)):
+            errors.append(f"{where}: `{key}`.possibleSameAs: expected an id or a list of ids")
+        rec = {k: v for k, v in rec.items() if k not in ("replaces", "possibleSameAs")}
         if key in index and key in founding and not replaces:
             entry.setdefault("reference", []).append(key)
             continue
