@@ -52,7 +52,7 @@ public class PlayerProfessionAssigner {
         player.setPlayerProfession(profession);
         
         if (profession != null) {
-            Log.debug(Log.DATA_GENERATION, "PlayerProfessionAssigner", 
+            Log.each(Log.DATA_GENERATION, "PlayerProfessionAssigner", () ->
                 "Assigned profession " + profession.getName() + " to player " + 
                 (player.getPerson() != null ? player.getPerson().getName() : "Unknown"));
         }
