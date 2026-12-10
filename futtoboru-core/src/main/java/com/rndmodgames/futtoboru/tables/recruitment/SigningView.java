@@ -116,14 +116,14 @@ public final class SigningView {
         String name = CandidateSourcesText.name(man.getPerson());
         VisTable t = new VisTable(true);
         t.setName(NAME);
-        VisLabel head = new WrapLabel(LanguageModLoader.format("signux01_title", name));
+        VisLabel head = WrapLabel.wrapped(LanguageModLoader.format("signux01_title", name));
         head.setColor(UiTheme.color("text.heading"));
         t.add(head).left().growX().row();
-        VisLabel steps = new WrapLabel(stepsLine(step, seller == null));
+        VisLabel steps = WrapLabel.wrapped(stepsLine(step, seller == null));
         steps.setName(STEPS);
         steps.setColor(UiTheme.color("accent"));
         t.add(steps).left().growX().row();
-        VisLabel where = new WrapLabel(where(save, buyer, seller, man, step, name));
+        VisLabel where = WrapLabel.wrapped(where(save, buyer, seller, man, step, name));
         where.setName(WHERE);
         where.setColor(UiTheme.color("text.secondary"));
         t.add(where).left().growX().row();
@@ -165,7 +165,7 @@ public final class SigningView {
                         t.add(done).left().growX().row();
                     }
                 } else {
-                    VisLabel done = new WrapLabel(LanguageModLoader.getValue("signux01_done_free"));
+                    VisLabel done = WrapLabel.wrapped(LanguageModLoader.getValue("signux01_done_free"));
                     done.setName(DONE);
                     done.setColor(UiTheme.color("state.positive"));
                     t.add(done).left().growX().row();
@@ -306,7 +306,7 @@ public final class SigningView {
     }
 
     private static VisLabel line(String text, String color) {
-        VisLabel l = new WrapLabel(text);
+        VisLabel l = WrapLabel.wrapped(text);
         l.setColor(UiTheme.color(color));
         return l;
     }
