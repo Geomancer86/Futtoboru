@@ -87,7 +87,7 @@ class AmateurismoMarronTests extends BaseTest {
         return c;
     }
 
-    private static SaveGame game(Club mine, Club... others) {
+    static SaveGame game(Club mine, Club... others) {
         SaveGame g = new SaveGame();
         Person owner = new Person();
         owner.setId(1L);

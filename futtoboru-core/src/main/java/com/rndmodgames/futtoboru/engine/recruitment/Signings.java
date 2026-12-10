@@ -410,11 +410,11 @@ public final class Signings {
             if (vote.voted() && Shortlists.isHuman(game, club)) {
                 String body = vote.shortOfMoney()
                         ? LanguageModLoader.format(vote.approved() ? "signing_vote_money_yes_body" : "signing_vote_money_no_body",
-                                CandidateSources.name(p.getPerson()), money(club.getId(), offer.getWeeklyPence()),
+                                LetterTokens.player(p, CandidateSources.name(p.getPerson())), money(club.getId(), offer.getWeeklyPence()),
                                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO),
                                 vote.yes(), vote.no(), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, needed(club, weekly)))
                         : LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                                CandidateSources.name(p.getPerson()), money(club.getId(), offer.getWeeklyPence()),
+                                LetterTokens.player(p, CandidateSources.name(p.getPerson())), money(club.getId(), offer.getWeeklyPence()),
                                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, vote.bandWeekly()), vote.yes(), vote.no());
                 post(game, club, now, MSG_VOTE, LanguageModLoader.format("signing_vote_title",
                         CandidateSources.name(p.getPerson())), body);

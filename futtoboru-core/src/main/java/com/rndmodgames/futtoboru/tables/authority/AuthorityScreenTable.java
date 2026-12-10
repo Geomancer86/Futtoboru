@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.authority;
 
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import java.time.LocalDate;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.util.ArrayList;
@@ -612,7 +613,7 @@ public class AuthorityScreenTable extends VisTable {
             League league = leagues.get(i);
             leaguesListTable.add(CompetitionUi.dim(text(league == top ? "top_level_league" : "authority_other_league")))
                     .width(UiTheme.size("col.label"));
-            VisLabel name = new WrapLabel(league.getName());
+            VisLabel name = EntityLink.toLeague(menuManager, league, league.getName()); // LINK-ALL-02
             name.setName(LEAGUE_ROW_NAME + i);
             leaguesListTable.add(name).row();
         }

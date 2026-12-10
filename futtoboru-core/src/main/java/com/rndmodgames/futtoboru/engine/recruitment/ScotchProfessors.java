@@ -9,6 +9,7 @@ import java.util.Comparator;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Player;
@@ -286,7 +287,8 @@ public final class ScotchProfessors {
             String name = CandidateSources.name(p.getPerson());
             Message m = Signings.post(game, scot, now, MSG_NOTICE,
                     LanguageModLoader.format("scotpro_notice_title", name, club.getName()),
-                    LanguageModLoader.format("scotpro_notice_body", name, club.getName(), Signings.money(offered),
+                    LanguageModLoader.format("scotpro_notice_body", LetterTokens.player(p, name),
+                            LetterTokens.club(club), Signings.money(offered),
                             GameFormat.mediumDate(a.getDue().toLocalDate()), Signings.money(JOB_PENCE))
                             + "\n\n" + noticeWhy(game, scot, p, offered, now.toLocalDate()));
             a.setLetter(m.getId());
@@ -511,19 +513,19 @@ public final class ScotchProfessors {
         String body;
         if (fear < fearChance) {
             a.setStatus(ScotchApproach.REFUSED);
-            body = LanguageModLoader.format(plea ? "scotplay_refused_plea_body" : "scotpro_refused_body", name,
-                    scot.getName());
+            body = LanguageModLoader.format(plea ? "scotplay_refused_plea_body" : "scotpro_refused_body",
+                    LetterTokens.player(p, name), LetterTokens.club(scot));
         } else if (countered && (keepDraw < KEEP_IF_COUNTERED || (!humanScot && !Poaching.canLose(scot, p)))) {
             a.setStatus(ScotchApproach.KEPT);
             if (!humanScot) {
                 Shortlists.book(scot, JOB_PENCE, now); // the "job" his club found him
             }
-            body = LanguageModLoader.format("scotpro_kept_body", name, scot.getName())
+            body = LanguageModLoader.format("scotpro_kept_body", LetterTokens.player(p, name), LetterTokens.club(scot))
                     + " " + LanguageModLoader.getValue(PRESS_KEPT[pressLine % PRESS_KEPT.length]);
         } else {
             a.setStatus(ScotchApproach.SIGNED);
             sign(game, a, club, scot, p, now);
-            body = LanguageModLoader.format("scotpro_signed_body", name, club.getName(), Signings.money(a.getOfferedPence()))
+            body = LanguageModLoader.format("scotpro_signed_body", LetterTokens.player(p, name), LetterTokens.club(club), Signings.money(a.getOfferedPence()))
                     + " " + LanguageModLoader.getValue(PRESS_SIGNED[pressLine % PRESS_SIGNED.length]);
         }
         String title = LanguageModLoader.format("scotpro_outcome_title", name);

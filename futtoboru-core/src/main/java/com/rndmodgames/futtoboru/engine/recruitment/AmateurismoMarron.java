@@ -11,6 +11,7 @@ import java.util.List;
 import java.util.Objects;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Player;
@@ -244,8 +245,8 @@ public final class AmateurismoMarron {
             String name = CandidateSources.name(p.getPerson());
             Message m = Signings.post(game, his, now, MSG_NOTICE,
                     LanguageModLoader.format("marron_notice_title", name, club.getName()),
-                    LanguageModLoader.format(c.isJob() ? "marron_notice_body_job" : "marron_notice_body_money", name,
-                            club.getName(), GameFormat.mediumDate(c.getDue().toLocalDate()),
+                    LanguageModLoader.format(c.isJob() ? "marron_notice_body_job" : "marron_notice_body_money",
+                            LetterTokens.player(p, name), LetterTokens.club(club), GameFormat.mediumDate(c.getDue().toLocalDate()),
                             Signings.money(MONEY_PENCE), Signings.money(JOB_PENCE)));
             c.setLetter(m.getId());
         }
@@ -417,15 +418,15 @@ public final class AmateurismoMarron {
         String body;
         if (kept != null && keepDraw < (kept.isJob() ? KEEP_JOB : KEEP_MONEY)) {
             c.setStatus(UnderTheTable.KEPT);
-            body = LanguageModLoader.format("marron_kept_body", name, his.getName());
+            body = LanguageModLoader.format("marron_kept_body", LetterTokens.player(p, name), LetterTokens.club(his));
         } else if (comeDraw < (c.isJob() ? COMES_JOB : COMES_MONEY)) {
             c.setStatus(UnderTheTable.JOINED);
             join(game, club, his, p, now);
-            body = LanguageModLoader.format(c.isJob() ? "marron_joined_body_job" : "marron_joined_body_money", name,
-                    club.getName(), his.getName());
+            body = LanguageModLoader.format(c.isJob() ? "marron_joined_body_job" : "marron_joined_body_money",
+                    LetterTokens.player(p, name), LetterTokens.club(club), LetterTokens.club(his));
         } else {
             c.setStatus(UnderTheTable.REFUSED);
-            body = LanguageModLoader.format("marron_refused_body", name, his.getName());
+            body = LanguageModLoader.format("marron_refused_body", LetterTokens.player(p, name), LetterTokens.club(his));
         }
         String title = LanguageModLoader.format("marron_outcome_title", name);
         if (Shortlists.isHuman(game, club)) {
@@ -520,7 +521,8 @@ public final class AmateurismoMarron {
         }
         if (Shortlists.isHuman(game, club)) {
             Signings.post(game, club, now, MSG_INQUIRY, LanguageModLoader.format("marron_inquiry_title", bodyName),
-                    LanguageModLoader.format(key, bodyName, club.getName(), name, Signings.money(FINE_PENCE),
+                    LanguageModLoader.format(key, bodyName, LetterTokens.club(club),
+                            p != null ? LetterTokens.player(p, name) : name, Signings.money(FINE_PENCE),
                             POINTS_OFF));
         }
     }

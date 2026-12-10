@@ -5,6 +5,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Approach;
@@ -65,6 +66,16 @@ public final class OpenBid {
      * @param why     the line saying it, in period words
      */
     public record Answer(Outcome outcome, Integer counter, Integer fee, String why) {
+        /** the line as plain text (LINK-ALL-02: the builder may mark names in it; the letter keeps the marks) */
+        @Override
+        public String why() {
+            return LetterTokens.strip(why);
+        }
+
+        /** the line with its link marks, for {@link LetterTokens#set} */
+        public String marked() {
+            return why;
+        }
     }
 
     private OpenBid() {
@@ -174,7 +185,7 @@ public final class OpenBid {
         }
         if (!Poaching.canLose(seller, man) && !Shortlists.isHuman(game, seller)) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.WILL_NOT_SELL, null, null,
-                    LanguageModLoader.format(KEY + "cannot_spare", seller.getName())));
+                    LanguageModLoader.format(KEY + "cannot_spare", LetterTokens.club(seller))));
         }
         if (TransferFees.overCap(buyer, seller, offerPence, day)) {
             String cap = TransferFees.capLine(day);
@@ -185,15 +196,17 @@ public final class OpenBid {
         int offered = TransferMoney.shillings(seller, buyer, (int) Math.ceil(Math.max(1, wage) * Poaching.RAISE_MIN));
         if (!Poaching.canPay(game, buyer, offered, day) || !TransferFees.affords(buyer, offered * 12, offerPence)) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.CANNOT_PAY, null, null,
-                    LanguageModLoader.format(KEY + "cannot_pay", name)));
+                    LanguageModLoader.format(KEY + "cannot_pay", LetterTokens.player(man, name))));
         }
         // GP-09b: the chairman holds the purse; a bid far past it is not made (an accepted counter is settled the same way)
         GameData budgetData = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
         if (TransferBudget.verdict(game, buyer, Shortlists.pounds(offerPence), budgetData) == TransferBudget.Verdict.REFUSE) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.OVER_BUDGET, null, null,
-                    LanguageModLoader.format(KEY + "over_budget", buyer.getName(), name)));
+                    LanguageModLoader.format(KEY + "over_budget", LetterTokens.club(buyer), LetterTokens.player(man, name))));
         }
         String money = TransferMoney.sellerText(buyer, seller, offerPence, day);
+        String sellerT = LetterTokens.club(seller); // LINK-ALL-02
+        String manT = LetterTokens.player(man, name);
         int[] counter = new int[1];
         Outcome o;
         if (counterPence != null) {
@@ -204,13 +217,13 @@ public final class OpenBid {
         Answer a;
         if (o == Outcome.ACCEPTED) {
             complete(game, buyer, seller, man, offered * 12, offerPence, now);
-            a = new Answer(o, null, offerPence, LanguageModLoader.format(KEY + "accepted", seller.getName(), name, money));
+            a = new Answer(o, null, offerPence, LanguageModLoader.format(KEY + "accepted", sellerT, manT, money));
         } else if (o == Outcome.COUNTER) {
-            a = new Answer(o, counter[0], null, LanguageModLoader.format(KEY + "counter", seller.getName(), name, money,
+            a = new Answer(o, counter[0], null, LanguageModLoader.format(KEY + "counter", sellerT, manT, money,
                     TransferMoney.sellerText(buyer, seller, counter[0], day)));
         } else {
             a = new Answer(o, null, null, LanguageModLoader.format(
-                    counterPence != null ? KEY + "refused_after_counter" : KEY + "refused", seller.getName(), name, money));
+                    counterPence != null ? KEY + "refused_after_counter" : KEY + "refused", sellerT, manT, money));
         }
         return reply(game, buyer, seller, man, now, name, a);
     }
@@ -221,7 +234,7 @@ public final class OpenBid {
         if (Shortlists.isHuman(game, buyer)) {
             Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME,
                     LanguageModLoader.format(KEY + "title_" + a.outcome().name().toLowerCase(java.util.Locale.ROOT), name),
-                    a.why(), man, seller);
+                    a.marked(), man, seller);
         }
         return a;
     }

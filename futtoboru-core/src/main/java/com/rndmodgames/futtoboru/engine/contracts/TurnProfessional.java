@@ -7,6 +7,7 @@ import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
 import com.rndmodgames.futtoboru.data.Player;
@@ -203,7 +204,7 @@ public final class TurnProfessional {
             Signings.post(game, club, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
                     LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                            CandidateSources.name(p.getPerson()), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(t.weekly()),
+                            LetterTokens.player(p, CandidateSources.name(p.getPerson())), com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(t.weekly()),
                             com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {
@@ -234,7 +235,7 @@ public final class TurnProfessional {
         if (Shortlists.isHuman(game, club)) {
             Signings.post(game, club, now, Signings.MSG_OFFER,
                     LanguageModLoader.format("turnpro_letter_title", CandidateSources.name(p.getPerson())),
-                    LanguageModLoader.format("turnpro_letter_body", CandidateSources.name(p.getPerson()),
+                    LanguageModLoader.format("turnpro_letter_body", LetterTokens.player(p, CandidateSources.name(p.getPerson())),
                             terms(t)));
         }
     }
