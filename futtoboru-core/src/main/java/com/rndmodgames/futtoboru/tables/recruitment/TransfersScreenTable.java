@@ -72,6 +72,8 @@ public class TransfersScreenTable extends VisTable {
         door("registrations", "registrations", LanguageModLoader.getValue("transfers_door_registrations"),
                 GameScreenId.REGISTRATIONS);
         door("bids", "transfers_btn_bids", bidsLine, GameScreenId.REGISTRATIONS);
+        add(BriefsPanel.panel(save, currentClub, this::updateDynamicComponents)).left()
+                .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("lg")).row();
     }
 
     private void door(String name, String labelKey, String why, GameScreenId screen) {

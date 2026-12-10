@@ -401,6 +401,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegationPolicy> delegationPolicies = new ArrayList<>();
     /** DEL-01d: the secretary's record of each delegate's picks, per club and kind of letter (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
+    /** BRIEF-01 (save v20): the signing briefs filed with the clubs' transfer-fees holders (optional; older saves have none) */
+    private List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs = new ArrayList<>();
     /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
     /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
@@ -759,6 +761,18 @@ public class SaveGame implements Serializable {
 
     public void setDelegateRecords(List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords) {
         this.delegateRecords = delegateRecords;
+    }
+
+    /** BRIEF-01: the signing briefs, every club's (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.SigningBrief> getSigningBriefs() {
+        if (signingBriefs == null) {
+            signingBriefs = new ArrayList<>();
+        }
+        return signingBriefs;
+    }
+
+    public void setSigningBriefs(List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs) {
+        this.signingBriefs = signingBriefs;
     }
 
     /** W65-10: the saved squads of AI-only clubs (never null; empty in older saves) */
