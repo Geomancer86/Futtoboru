@@ -116,7 +116,8 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
                 label += " - " + LanguageModLoader.getValue("tac_board_in_xi");
             }
             rows.add(new TacticBoardPanel.Man(p.getId(), label, in,
-                    why != Availability.Reason.AVAILABLE ? LanguageModLoader.getValue(why.labelKey()) : null));
+                    why != Availability.Reason.AVAILABLE ? LanguageModLoader.getValue(why.labelKey()) : null,
+                    TeamSheets.nameOf(p)));
         }
         String readOnly = !managed ? LanguageModLoader.getValue("tac_board_readonly_committee")
                 : !sameShape() ? LanguageModLoader.getValue("tac_board_readonly_shape") : null;

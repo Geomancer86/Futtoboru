@@ -245,6 +245,7 @@ public class TacticSheetScreenTable extends VisTable {
             dirty = !editing.equals(TacticLibrary.find(club, selectedId)); // REV65-11: a disc moved is an edit
             rebuild();
         });
+        boardPanel.setSaveAction(this::save); // TB-R3: Save on the inspector card too
         // TB-06: the instructions strip under the pitch, through the same choose path as the settings column
         boardPanel.setStrip(new TacticInstructionsStrip(catalogue, t, save, season(), country(), modern(),
                 UiTheme.size("tactics.board.w"), this::choose));
