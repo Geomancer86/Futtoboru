@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.ToDoubleFunction;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
@@ -1224,7 +1225,7 @@ public final class Signings {
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(title);
-        m.setPlainTextMessage(body);
+        LetterTokens.set(m, body); // LINK-ALL-01: marked names become links
         m.setMessageTime(now);
         m.setActionData(club.getId());
         m.setActionScreen(GameScreenId.SHORTLIST);

@@ -5,13 +5,17 @@ import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.badlogic.gdx.utils.Align;
 import com.kotcrab.vis.ui.VisUI;
+import com.kotcrab.vis.ui.layout.HorizontalFlowGroup;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.engine.messages.Mentions;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
@@ -53,6 +57,14 @@ final class MessageView {
         void person(Person p);
 
         void authority(Authority a);
+
+        /** LINK-ALL-01: a league named in a letter's text (default: nothing opens) */
+        default void league(League l) {
+        }
+
+        /** LINK-ALL-01: a cup named in a letter's text (default: nothing opens) */
+        default void cup(Competition c) {
+        }
     }
 
     /** the opener that shows the page through the game's menu; null for a null menu (names stay plain text) */
@@ -80,6 +92,16 @@ final class MessageView {
             public void authority(Authority a) {
                 EntityLink.openAuthority(menu, a);
             }
+
+            @Override
+            public void league(League l) {
+                EntityLink.openLeague(menu, l);
+            }
+
+            @Override
+            public void cup(Competition c) {
+                EntityLink.openCup(menu, c);
+            }
         };
     }
 
@@ -87,6 +109,10 @@ final class MessageView {
     static final String NAMES_ROW = "letter-names";
     /** POL-25: name of a link in that row (and of a linked signature) */
     static final String NAME_LINK = "letter-name-link";
+    /** LINK-ALL-01: name of the body paragraph that carries links the letter builder marked in its text */
+    static final String BODY_LINKS = "letter-body-links";
+    /** LINK-ALL-01: name of a link the builder marked inside the body text */
+    static final String TEXT_LINK = "letter-text-link";
 
     static VisTable of(Message message, InboxData.Kind kind, String dateText) {
         return of(message, kind, dateText, null, null);
@@ -111,7 +137,7 @@ final class MessageView {
         case TELEGRAM:
             head(paper, LanguageModLoader.getValue("inbox_telegram_header"), "subheading");
             line(paper, title.toUpperCase(Locale.ROOT), "ticker.ink", true);
-            line(paper, body.toUpperCase(Locale.ROOT), "ticker.ink", true);
+            bodyLine(paper, message, body, "ticker.ink", true, menu, game);
             paper.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).row();
             line(paper, sender.toUpperCase(Locale.ROOT), "ticker.ink.soft", false);
             break;
@@ -123,7 +149,7 @@ final class MessageView {
             t.setWrap(true);
             paper.add(t).growX().padBottom(UiTheme.space("xs")).row();
             line(paper, dateText, "ticker.ink.soft", false);
-            line(paper, body, "ticker.ink", true);
+            bodyLine(paper, message, body, "ticker.ink", false, menu, game);
             paper.add(rule()).growX().height(UiTheme.size("ticker.rule")).padTop(UiTheme.space("xs")).row();
             line(paper, LanguageModLoader.format("inbox_from", sender), "ticker.ink.soft", false);
             break;
@@ -133,7 +159,7 @@ final class MessageView {
             date.setColor(UiTheme.color("ticker.ink.soft"));
             paper.add(date).right().padBottom(UiTheme.space("sm")).row();
             line(paper, LanguageModLoader.getValue("inbox_letter_salutation"), "ticker.ink", false);
-            line(paper, body, "ticker.ink", true);
+            bodyLine(paper, message, body, "ticker.ink", false, menu, game);
             line(paper, LanguageModLoader.getValue("inbox_letter_closing"), "ticker.ink", true);
             VisLabel signature = senderLink(message, sender, menu, game);
             if (signature == null) {
@@ -148,6 +174,84 @@ final class MessageView {
             paper.add(names).left().growX().padTop(UiTheme.space("xs")).row();
         }
         return paper;
+    }
+
+    /**
+     * LINK-ALL-01: the body text; when the builder marked names in it ({@link LetterTokens}) and there is a menu to open
+     * pages through, the text is a flow of words with each marked name an EntityLink, else one plain wrapped label.
+     */
+    private static void bodyLine(VisTable paper, Message message, String body, String ink, boolean upper, Opener menu,
+            SaveGame game) {
+        List<LetterTokens.Span> spans = menu == null ? List.of() : LetterTokens.resolve(game, message);
+        if (spans.isEmpty() || message.getPlainTextMessage() == null) {
+            line(paper, upper ? body.toUpperCase(Locale.ROOT) : body, ink, true);
+            return;
+        }
+        VisTable column = new VisTable();
+        column.setName(BODY_LINKS);
+        column.defaults().left().growX();
+        HorizontalFlowGroup flow = null;
+        int pos = 0;
+        for (LetterTokens.Span sp : spans) {
+            if (sp.start() < pos) {
+                continue;
+            }
+            flow = words(column, flow, body.substring(pos, sp.start()), ink, upper);
+            if (flow == null) {
+                flow = newFlow(column);
+            }
+            String shown = body.substring(sp.start(), sp.end());
+            if (shown.indexOf('\n') < 0) {
+                EntityLink link = new EntityLink(upper ? shown.toUpperCase(Locale.ROOT) : shown, opener(menu, sp.target()),
+                        ink);
+                link.setName(TEXT_LINK);
+                flow.addActor(link);
+            } else {
+                flow = words(column, flow, shown, ink, upper);
+            }
+            pos = sp.end();
+        }
+        words(column, flow, body.substring(pos), ink, upper);
+        paper.add(column).growX().left().padBottom(UiTheme.space("xxs")).row();
+    }
+
+    private static HorizontalFlowGroup newFlow(VisTable column) {
+        HorizontalFlowGroup flow = new HorizontalFlowGroup(UiTheme.space("xxs"));
+        column.add(flow).row();
+        return flow;
+    }
+
+    /** adds the plain words of {@code text} to the flow, starting a new flow at each newline; returns the last flow */
+    private static HorizontalFlowGroup words(VisTable column, HorizontalFlowGroup flow, String text, String ink, boolean upper) {
+        String[] lines = text.split("\n", -1);
+        for (int i = 0; i < lines.length; i++) {
+            if (i > 0 || flow == null) {
+                flow = newFlow(column);
+            }
+            for (String w : lines[i].split("\\s+")) {
+                if (!w.isEmpty()) {
+                    VisLabel word = new WrapLabel(upper ? w.toUpperCase(Locale.ROOT) : w);
+                    word.setColor(UiTheme.color(ink));
+                    flow.addActor(word);
+                }
+            }
+        }
+        return flow;
+    }
+
+    private static Runnable opener(Opener menu, LetterTokens.Target t) {
+        if (t.player() != null) {
+            return () -> menu.player(t.player());
+        } else if (t.club() != null) {
+            return () -> menu.club(t.club());
+        } else if (t.person() != null) {
+            return () -> menu.person(t.person());
+        } else if (t.league() != null) {
+            return () -> menu.league(t.league());
+        } else if (t.cup() != null) {
+            return () -> menu.cup(t.cup());
+        }
+        return () -> menu.authority(t.body());
     }
 
     /** the sender as a link: a person's page, else his governing body's; null when he has none (or no menu) */

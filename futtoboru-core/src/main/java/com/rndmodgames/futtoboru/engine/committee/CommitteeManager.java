@@ -9,6 +9,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
@@ -1149,7 +1150,7 @@ public final class CommitteeManager {
             String titleKey, String textKey, Object... args) {
         CommitteeMember president = c.member(CommitteeMember.PRESIDENT);
         Object[] all = new Object[args.length + 2];
-        all[0] = club.getName();
+        all[0] = LetterTokens.club(club); // LINK-ALL-01: the club in the text is a link
         all[1] = president != null ? president.getFullName() : "";
         System.arraycopy(args, 0, all, 2, args.length);
         Message m = new Message();
@@ -1157,7 +1158,7 @@ public final class CommitteeManager {
         m.setMessageType(type);
         m.setPriority(MessageType.isWarning(type) ? MessagePriority.URGENT : MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format(titleKey, club.getName(), GameFormat.mediumDate(today.toLocalDate())));
-        m.setPlainTextMessage(LanguageModLoader.format(textKey, all));
+        LetterTokens.set(m, LanguageModLoader.format(textKey, all));
         m.setActionData(club.getId());
         m.setIsRead(false);
         m.setIsDeleted(false);
