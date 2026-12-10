@@ -157,13 +157,13 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-ARG-SEG | Argentine second tier 1965-89 (Primera B, from 1986 Nacional B; Primera C/D only for promotion edges): per season clubs, champion, promoted and relegated clubs with route, format, as printed (RSSSF, es Wikipedia); grep staged second-tier data first; stop on 403; no Wikidata | merged (research f31cfdf96) | second tier already staged 1965-89; added 1965-72 movements ledger (57 rows, 55 sourced) |
 | RB3-ARG-LIB2 | Libertadores follow-up: the 1976/1977/1979/1980 runners-up play-offs (who, date, score, rule), why 1969 Argentina sent no league entrants, the 1968 Primera-vs-Nacional wording, and es Wikipedia edition pages as second read for RB3-ARG-LIBs 249 one-read ties; stop on 403; no Wikidata | merged (research 7b1a92d6a) | 243 of 249 ties lifted to sourced; play-offs 1976/77/80; 1969 Velez + River declined |
 | RB3-ARG-CAP2 | Argentine grounds 1973-89 (Primera + Nacional clubs): dated capacities, openings, rebuilds (1978 World Cup works), ground moves and shared grounds as printed, with largest dated crowds from the MATCHDAY files as lower bounds; RB3-ARG-CAP shape; stop on 403; no Wikidata | merged (research c920a1446) | 32 grounds researched, 21 capacities (4 differs), 1978 works, ground moves 1973-89 |
-| RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | running | `b3/R-RB3-FOLD-1210` |
+| RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
 | ENGREV-13/21 | Liverpool 1965 ground rented £100/yr, "Vast", stand £600 / floodlights £12,000, "Mr Duckworth" lease; £100 wage band and cup-tie aim are 1888 scale | M · claimed B3 `b3/ENGREV-13-21` |
-| ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M |
+| ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M · claimed B3 `b3/ARG67-08c` |
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
