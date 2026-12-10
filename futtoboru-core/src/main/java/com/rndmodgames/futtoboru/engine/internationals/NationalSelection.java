@@ -110,6 +110,7 @@ public final class NationalSelection {
         Map<Player, Double> scores = new IdentityHashMap<>();
         Set<Player> seen = Collections.newSetFromMap(new IdentityHashMap<>());
         NationalData.SelectionRules rules = params.rules();
+        Set<String> sourced = NationalCapped.pooled(country, day); // NAT-ARG67: the men the sourced line-ups name
         for (Club club : clubs) {
             if (club == null || club.getPlayers() == null) {
                 continue;
@@ -131,7 +132,9 @@ public final class NationalSelection {
                 if (StateFootball.lostTo(p, country)) {
                     continue; // TRF-15: a strict amateur who turned professional abroad is lost to his side
                 }
-                double s = score(p, rules) + (nudge == null ? 0 : nudge.applyAsDouble(new Chosen(p, club)));
+                double s = score(p, rules) + (nudge == null ? 0 : nudge.applyAsDouble(new Chosen(p, club)))
+                        + (sourced.contains(p.getPerson() == null ? null : p.getPerson().getDataId())
+                                ? NationalCapped.SOURCED_BONUS : 0);
                 if (s >= params.minScore()) {
                     scores.put(p, s);
                     cands.add(new Chosen(p, club));
@@ -170,7 +173,8 @@ public final class NationalSelection {
     }
 
     private static boolean room(Map<Club, Integer> used, Club club, Params params) {
-        return params.perClub() < 1 || used.getOrDefault(club, 0) < params.perClub();
+        // NAT-ARG67: the sourced capped men of no club are not one club: no per-club cap on them
+        return params.perClub() < 1 || NationalCapped.isHolder(club) || used.getOrDefault(club, 0) < params.perClub();
     }
 
     private static int line(Player p) {

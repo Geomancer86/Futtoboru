@@ -72,6 +72,9 @@ public final class SaveMigrations {
         // ASM-22 (D89): v17 -> v18 adds the optional exposure ledger to game.politics (temptations, exposure,
         // exposureDue, exposed, advisorMoods); an older save holds none, so its president starts with a clean ledger
         STEPS.put(17, UnaryOperator.identity());
+        // NAT-ARG67 (D88): v18 -> v19 adds the optional game.cappedHolder (the holding club of the sourced capped men);
+        // an older save holds none and the holder is made lazily the first day a side's sourced pool needs it
+        STEPS.put(18, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

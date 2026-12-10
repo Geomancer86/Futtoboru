@@ -65,7 +65,7 @@ public final class InternationalPlay {
         if (todays.isEmpty()) {
             return played;
         }
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, todays.get(0).date());
         for (CallUps.Fixture f : todays) {
             NationalData nat = CallUps.national();
             NationalManagers.Post homeManager = NationalManagers.ensure(game, nat, f.home(), f.date());

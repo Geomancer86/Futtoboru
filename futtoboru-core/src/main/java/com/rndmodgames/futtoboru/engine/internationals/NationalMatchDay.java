@@ -112,7 +112,7 @@ public final class NationalMatchDay {
         if (TournamentPlay.isTournament(game, f)) {
             return tournamentSides(game, f);
         }
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, f.date());
         NationalData nat = CallUps.national();
         NationalManagers.Post hm = NationalManagers.ensure(game, nat, f.home(), f.date());
         NationalManagers.Post am = NationalManagers.ensure(game, nat, f.away(), f.date());
@@ -133,7 +133,7 @@ public final class NationalMatchDay {
      * A side short of men is made up with generated men (Q-NAT-4 A), so this is null only without data.
      */
     static Sides tournamentSides(SaveGame game, CallUps.Fixture f) {
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, f.date());
         NationalData nat = CallUps.national();
         NationalSelection.Squad home = tournamentSquad(game, clubs, f.home(), f.date());
         NationalSelection.Squad away = tournamentSquad(game, clubs, f.away(), f.date());

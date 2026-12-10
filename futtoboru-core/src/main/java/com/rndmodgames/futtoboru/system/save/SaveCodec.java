@@ -103,9 +103,11 @@ public final class SaveCodec {
      * presidencies, the president's agenda, the executive's motions and outcomes); an older save has none and plays on,
      * the state is made the first time the player stands for a presidency, ASM-10);
      * 18: the politics state holds the exposure ledger (temptations offered, exposure per channel, favours waiting to
-     * return, what came out, the advisors' moods); an older save has none and its presidents start clean, ASM-22).
+     * return, what came out, the advisors' moods); an older save has none and its presidents start clean, ASM-22);
+     * 19: the game holds its optional {@code cappedHolder} (the holding club of the sourced capped men of no club);
+     * an older save has none and the holder is made lazily on the first day a side's sourced pool needs it, NAT-ARG67).
      */
-    public static final int SAVE_VERSION = 18;
+    public static final int SAVE_VERSION = 19;
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;

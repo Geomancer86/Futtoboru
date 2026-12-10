@@ -90,6 +90,8 @@
     "internationals/competitions.json",
     "internationals/selection.json",
     "internationals/sides.json",
+    "internationals/capped.json",
+    "internationals/lineups.json",
     "internationals/windows.json",
     "internationals/posts.json",
     "internationals/tournament_home_championship_1965_66.json",

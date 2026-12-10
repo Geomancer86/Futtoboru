@@ -948,6 +948,13 @@ public class GameData {
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "nameHistory", "list:competition_name",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // NAT-ARG67 (D88): a man the sourced line-ups printed (his pool span) and a printed line-up (history only, D17)
+        spec("national_capped", "id", "str!", "country", "ref:country!", "person", "ref:person!", "link", "str",
+                "club", "str", "from", "date!", "until", "date!", "caps", "int!", "firstCap", "date!", "lastCap", "date!",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_lineup", "id", "str!", "country", "ref:country!", "date", "date!", "opponent", "str!",
+                "competition", "str!", "venue", "str", "xi", "strs!", "subs", "strs",
+                "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // FIN-OD: Bank Rate in per cent from a day (the overdraft's interest is Bank Rate + a margin)
         // ECO-16 (D73): `country` names a country's own series (absent: the Bank of England's, used where none)
         spec("bank_rate", "id", "str!", "country", "ref:country", "date", "date!", "rate", "num!", "reason", "str",
@@ -1116,6 +1123,8 @@ public class GameData {
         PACK_FILES.put("internationals/competitions.json", new String[] { "international_competition", null });
         PACK_FILES.put("internationals/selection.json", new String[] { "national_selection", null });
         PACK_FILES.put("internationals/sides.json", new String[] { "national_side", null });
+        PACK_FILES.put("internationals/capped.json", new String[] { "national_capped", null }); // NAT-ARG67
+        PACK_FILES.put("internationals/lineups.json", new String[] { "national_lineup", null });
         PACK_FILES.put("internationals/editions.json", new String[] { "tournament_edition", null }); // NAT-02
         PACK_FILES.put("internationals/windows.json", new String[] { "national_window", null });
         PACK_FILES.put("internationals/posts.json", new String[] { "national_posts", null });
@@ -3734,6 +3743,10 @@ public class GameData {
             if (v.has("until") && v.getString("until", "").compareTo(v.getString("from", "")) <= 0) {
                 report.error(where, "`until` is not after `from`");
             }
+            return;
+        case "national_capped":
+        case "national_lineup":
+            checkSourced(v, where);
             return;
         case "national_side":
             checkSourced(v, where);

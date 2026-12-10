@@ -131,6 +131,26 @@ public final class NationalData {
         }
     }
 
+    /**
+     * NAT-ARG67: a man the sourced line-ups of a side printed. {@code person} is his own record; {@code link} (may be
+     * null) the club man's data id the research LINKED him to by a printed link (never by name). He is in the call-up
+     * pool from {@code from} to {@code until}; {@code firstCap}/{@code lastCap} are the printed caps.
+     */
+    public record Capped(String id, String country, String person, String link, String club, LocalDate from,
+            LocalDate until, int caps, LocalDate firstCap, LocalDate lastCap) {
+
+        public boolean activeOn(LocalDate day) {
+            return day != null && !day.isBefore(from) && !day.isAfter(until);
+        }
+    }
+
+    /** NAT-ARG67: a printed line-up, history only (no result is kept, D17): its men are {@link Capped} ids. */
+    public record Lineup(String id, String country, LocalDate date, String opponent, String competition, String venue,
+            List<String> xi, List<String> subs) {
+    }
+
+    private final Map<String, List<Capped>> capped = new LinkedHashMap<>();
+    private final Map<String, List<Lineup>> lineups = new LinkedHashMap<>();
     private final Map<String, Competition> competitions = new LinkedHashMap<>();
     private final Map<String, List<Selection>> selections = new LinkedHashMap<>();
     private final Map<String, Side> sides = new LinkedHashMap<>();
@@ -215,6 +235,50 @@ public final class NationalData {
                     r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r),
                     r.str("from") == null ? null : day(r.str("from"))));
         }
+        for (DataRecord r : data.records("national_capped", null)) {
+            out.capped.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Capped(r.str("id"),
+                    r.str("country"), r.ref("person"), r.str("link"), r.str("club"), day(r.str("from")),
+                    day(r.str("until")), r.integer("caps") == null ? 0 : r.integer("caps"), day(r.str("firstCap")),
+                    day(r.str("lastCap"))));
+        }
+        for (DataRecord r : data.records("national_lineup", null)) {
+            out.lineups.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Lineup(r.str("id"),
+                    r.str("country"), day(r.str("date")), r.str("opponent"), r.str("competition"), r.str("venue"),
+                    r.strs("xi"), r.strs("subs")));
+        }
+        return out;
+    }
+
+    /** NAT-ARG67: the men of {@code country}'s sourced line-ups in the pool on {@code day} (empty when none). */
+    public List<Capped> cappedOn(String country, LocalDate day) {
+        List<Capped> out = new ArrayList<>();
+        for (Capped c : capped.getOrDefault(country, List.of())) {
+            if (c.activeOn(day)) {
+                out.add(c);
+            }
+        }
+        return out;
+    }
+
+    /** NAT-ARG67: the countries with sourced capped men. */
+    public java.util.Set<String> cappedCountries() {
+        return Collections.unmodifiableSet(capped.keySet());
+    }
+
+    /** NAT-ARG67: every sourced capped man of {@code country} (the data order). */
+    public List<Capped> capped(String country) {
+        return Collections.unmodifiableList(capped.getOrDefault(country, List.of()));
+    }
+
+    /** NAT-ARG67: the printed line-ups of {@code country} up to and including {@code day}, newest first. */
+    public List<Lineup> lineupsUpTo(String country, LocalDate day) {
+        List<Lineup> out = new ArrayList<>();
+        for (Lineup l : lineups.getOrDefault(country, List.of())) {
+            if (day == null || !l.date().isAfter(day)) {
+                out.add(l);
+            }
+        }
+        out.sort((a, b) -> b.date().compareTo(a.date()));
         return out;
     }
 

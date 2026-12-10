@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.national;
 
+import java.util.List;
+
 import com.badlogic.gdx.Game;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisScrollPane;
@@ -29,6 +31,7 @@ public class NationalHistoryScreenTable extends VisTable {
     public static final String CAPS_NAME = "nat-hist-caps";
     public static final String SCORERS_NAME = "nat-hist-scorers";
     public static final String HONOURS_NAME = "nat-hist-honours";
+    public static final String PRINTED_NAME = "nat-hist-printed";
 
     private static final String[] FORM_KEYS = { "nat23_form_1", "nat23_form_2", "nat23_form_3", "nat23_form_4",
             "nat23_form_5" };
@@ -106,6 +109,19 @@ public class NationalHistoryScreenTable extends VisTable {
                     "text.primary");
         }
         add(honours, pad);
+
+        // NAT-ARG67: the sourced line-ups printed before today, as history (read-only; no result is kept, D17)
+        java.time.LocalDate today = save == null || save.getGameDate() == null ? null : save.getGameDate().toLocalDate();
+        List<NationalHistory.Printed> printed = today == null ? List.of() : NationalHistory.printed(country, today);
+        if (!printed.isEmpty()) {
+            VisTable lineups = card(PRINTED_NAME, LanguageModLoader.getValue("nat67_printed"));
+            line(lineups, LanguageModLoader.getValue("nat67_printed_note"), "text.secondary");
+            for (NationalHistory.Printed p : printed) {
+                line(lineups, LanguageModLoader.format("nat67_printed_line", GameFormat.mediumDate(p.date()),
+                        p.opponent(), competition(p.competition()), String.join(", ", p.xi())), "text.primary");
+            }
+            add(lineups, pad);
+        }
         content.add().height(UiTheme.space("lg")).row();
     }
 
