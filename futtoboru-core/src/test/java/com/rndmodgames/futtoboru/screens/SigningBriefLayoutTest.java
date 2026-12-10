@@ -112,6 +112,39 @@ class SigningBriefLayoutTest extends SaveScreenHarness {
         assertTrue(found, where + ": a letter says the brief is filed");
     }
 
+    /** BRIEF-02: a brief with the desk's shortlist shows each man, his why and one Approve, and fits both sizes */
+    @Test
+    void aShortlistShowsEachManWithHisWhyAndAnApproveButton() {
+        for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+            String where = "shortlist " + size[0] + "x" + size[1];
+            loadTheSave();
+            Club club = game.getCurrentClub();
+            LocalDateTime now = game.getGameDate();
+            SigningBrief wish = SigningBriefs.draft(game, club, now.toLocalDate());
+            wish.getPositions().add("CENTRE_FORWARD");
+            SigningBrief brief = SigningBriefs.file(game, club, wish, now).brief();
+            java.util.List<Long> men = new java.util.ArrayList<>();
+            java.util.List<String> whys = new java.util.ArrayList<>();
+            for (int i = 0; i < 3; i++) {
+                men.add(club.getPlayers().get(i).getId());
+                whys.add("Somebody Number" + i + " (4 stars), aged 24, a Centre Forward, at a rival club. Fee 100, wage a week 5.");
+            }
+            brief.setShortlistIds(men);
+            brief.setShortlistWhy(whys);
+            openScreen(size[0], size[1]);
+            open(GameScreenId.TRANSFERS);
+            String page = text(stage().getRoot());
+            assertTrue(page.contains("Somebody Number0") && page.contains("Somebody Number2"), where + "\n" + page);
+            assertFalse(page.contains("brief_"), where + ": a raw key\n" + page);
+            for (Long man : men) {
+                assertNotNull(find(BriefsPanel.APPROVE_PREFIX + brief.getId() + "-" + man), where + ": Approve for " + man);
+                assertNotNull(find(BriefsPanel.MAN_PREFIX + brief.getId() + "-" + man), where + ": the why line");
+            }
+            assertFits(where);
+            assertSound(where);
+        }
+    }
+
     @Test
     void capsStayInsideTheBudgetsAndAnOldDeadlineIsRefused() {
         Club club = game.getCurrentClub();
@@ -153,6 +186,11 @@ class SigningBriefLayoutTest extends SaveScreenHarness {
         wish.setStars("passing", 4);
         wish.setAutoSign(true);
         assertTrue(SigningBriefs.file(game, club, wish, now).filed());
+        wish.setShortlistIds(java.util.List.of(11L, 12L)); // BRIEF-02: the desk's fields ride the save (optional, no bump)
+        wish.setShortlistWhy(java.util.List.of("one", "two"));
+        wish.pass(13L);
+        wish.setChosen(14L);
+        wish.setLastSearch("1888-10-20");
         String text = SaveCodec.encode(game, "BRIEF-01", now);
         JsonValue root = new JsonReader().parse(text);
         assertEquals(SaveCodec.SAVE_VERSION, root.getInt("saveVersion"));
@@ -171,6 +209,11 @@ class SigningBriefLayoutTest extends SaveScreenHarness {
         assertEquals(wish.getDeadline(), b.getDeadline());
         assertEquals("committee", b.getHolder());
         assertTrue(b.isAutoSign() && b.isOpen());
+        assertEquals(java.util.List.of(11L, 12L), b.shortlistIds());
+        assertEquals(java.util.List.of("one", "two"), b.getShortlistWhy());
+        assertEquals(java.util.List.of(13L), b.passedIds());
+        assertEquals(Long.valueOf(14L), b.getChosen());
+        assertEquals("1888-10-20", b.getLastSearch());
 
         // an older save: no briefs, and it climbs the v19 step
         game.getSigningBriefs().clear();
