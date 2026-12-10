@@ -69,6 +69,25 @@ public class CardFlow extends WidgetGroup {
         return Math.max(1, (int) Math.floor((width + gap + 0.01f) / (columnWidth + gap)));
     }
 
+    /** RES-04: from this stage width a page may use a third (and, from 3000, a fourth) column */
+    static final float WIDE_FROM = 2000f;
+    static final float FOUR_FROM = 3000f;
+    /** the narrowest column the extra columns may shrink the cards to (their own minimum applies too) */
+    static final float NARROW_COLUMN = 560f;
+
+    private int moreColumns(float width, int cols, float gap) {
+        if (width < WIDE_FROM) {
+            return cols;
+        }
+        int max = width >= FOUR_FROM ? 4 : 3;
+        float floor = Math.max(getMinWidth(), NARROW_COLUMN);
+        int more = cols;
+        while (more < max && (width - more * gap) / (more + 1) >= floor) {
+            more++;
+        }
+        return more;
+    }
+
     @Override
     public float getPrefWidth() {
         return columnWidth();
@@ -97,7 +116,11 @@ public class CardFlow extends WidgetGroup {
         SnapshotArray<Actor> children = getChildren();
         float colW = columnWidth();
         int cols = columnsFor(width, colW, gap);
-        if (cols > 1) { // UXP-05: the columns share the whole width, so the page has no empty strip on its right
+        int fit = cols;
+        cols = moreColumns(width, cols, gap);
+        if (cols > fit) { // RES-04: extra columns narrow the cards to an equal share of the width
+            colW = (width - (cols - 1) * gap) / cols;
+        } else if (cols > 1) { // UXP-05: the columns share the whole width, so the page has no empty strip on its right
             colW = Math.max(colW, (width - (cols - 1) * gap) / cols);
         }
         // a lone column may be as wide as the cards want (a card wider than the others keeps its own width)
