@@ -162,7 +162,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
-| ENGREV-21b | 1965 cup-tie aim still at 1888 scale (a count with no dated source): add a dated aims rules file read through CountryContext; remaining from ENGREV-13/21 | S |
+| ENGREV-21b | 1965 cup-tie aim still at 1888 scale (a count with no dated source): add a dated aims rules file read through CountryContext; remaining from ENGREV-13/21 | S · claimed B3 `b3/ENGREV-21b` |
 | ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M · claimed B3 `b3/ARG67-08c` |
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
 
