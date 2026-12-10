@@ -121,6 +121,20 @@
     "notes": "RB3-ARG67SQR: printed \"Adolfo Alberto BIELLI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club rosario-central, printed pages 5, 7, 9, 11, 13, 15 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder adolfo-alberto-bielli-rosario-central-1967."
   },
   {
+    "id": "adolfo-alfredo-pedernera-boca-juniors-coach",
+    "firstName": "Adolfo Alfredo",
+    "lastName": "Pedernera",
+    "born": "1947-09-12",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=48",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=61",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of boca-juniors, printed \"DT: Adolfo Alfredo Pedernera\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder adolfo-alfredo-pedernera-boca-juniors-coach."
+  },
+  {
     "id": "adolfo-bielli-rosario-central-1967",
     "firstName": "Adolfo",
     "lastName": "Bielli",
@@ -193,6 +207,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=80"
     ],
     "notes": "RB3-ARG67SQR: printed \"Adolfo Rubén LABRUT\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club deportivo-espanol-buenos-aires, printed pages 80, 83; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder adolfo-ruben-labrut-deportivo-espanol-buenos-aires-1967."
+  },
+  {
+    "id": "adolfo-santiago-morello-club-almagro-coach",
+    "firstName": "Adolfo Santiago",
+    "lastName": "Morello",
+    "born": "1945-04-20",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=94"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-almagro, printed \"DT: Adolfo Santiago Morello\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder adolfo-santiago-morello-club-almagro-coach."
   },
   {
     "id": "adolfo-schmidt-1942",
@@ -1163,6 +1190,19 @@
     ],
     "notes": "Generated director tecnico of deportivo-paraguayo-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "alejandro-jim-lopes-galan-club-atletico-los-andes-coach",
+    "firstName": "Alejandro",
+    "lastName": "Galán",
+    "born": "1945-10-05",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=94"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-los-andes, printed \"DT: Alejandro \"Jim Lópes\" Galán\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder alejandro-jim-lopes-galan-club-atletico-los-andes-coach."
   },
   {
     "id": "alejo-aguirre-1941",
@@ -2137,6 +2177,19 @@
     "notes": "RB3-ARG67SQR: printed \"Ángel Alberto MARCOS\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chacarita-juniors, printed pages 21, 23, 25, 27, 29, 31 ...; 30 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder angel-alberto-marcos-chacarita-juniors-1967."
   },
   {
+    "id": "angel-amadeo-labruna-platense-coach",
+    "firstName": "Ángel Amadeo",
+    "lastName": "Labruna",
+    "born": "1939-04-15",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of platense, printed \"DT: Ángel Amadeo Labruna\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder angel-amadeo-labruna-platense-coach."
+  },
+  {
     "id": "angel-antonio-basile-1946",
     "firstName": "Ángel Antonio",
     "lastName": "Basile",
@@ -2239,19 +2292,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-sportivo-desamparados 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "angel-balay-1921",
-    "firstName": "Ángel",
-    "lastName": "Balay",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of rosario-central 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "angel-chaldu-1945",
@@ -2570,19 +2610,6 @@
     "notes": "Generated filler for 9-de-julio-merlo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
   },
   {
-    "id": "angel-ruiz-1915",
-    "firstName": "Ángel",
-    "lastName": "Ruiz",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-lanus 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "angel-sandoval-1941",
     "firstName": "Ángel",
     "lastName": "Sandoval",
@@ -2620,6 +2647,22 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for arsenal-de-llavallol-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 32.9 (START65-02)."
+  },
+  {
+    "id": "angel-tulio-zof-newells-old-boys-coach",
+    "firstName": "Angel Tulio",
+    "lastName": "Zof",
+    "born": "1940-11-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=18",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=42",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=33",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=5"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of newells-old-boys, printed \"DT: Angel Tulio Zof\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club. possibleSameAs angel-tulio-zof-1928 (develop): same club, same printed name; not linked: no printed link. Possibly the same man as angel-tulio-zof-1928 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder angel-tulio-zof-newells-old-boys-coach."
   },
   {
     "id": "angel-zarich-1942",
@@ -2815,19 +2858,6 @@
     "notes": "Generated filler for club-atletico-san-martin-tucuman 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "antonio-belloni-1914",
-    "firstName": "Antonio",
-    "lastName": "Belloni",
-    "born": "1914",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of banfield-athletic-club 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "antonio-benavidez-1924",
     "firstName": "Antonio",
     "lastName": "Benavídez",
@@ -2930,6 +2960,19 @@
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
+    "id": "antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach",
+    "firstName": "Antonio Enrique",
+    "lastName": "Collado",
+    "born": "1947-04-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-central-cordoba-santiago-del-estero, printed \"DT: Antonio Enrique Collado\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-enrique-collado-club-atletico-central-cordoba-santiago-del-estero-coach."
+  },
+  {
     "id": "antonio-escos-1940",
     "firstName": "Antonio",
     "lastName": "Escos",
@@ -2955,6 +2998,21 @@
     "notes": "RB3-ARG67SQR: printed \"Antonio GARCIA AMEIJENDA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club san-lorenzo-de-almagro, printed pages 67, 68, 69, 70, 71; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-garcia-ameijenda-san-lorenzo-de-almagro-1967."
   },
   {
+    "id": "antonio-garcia-club-atletico-olimpo-coach",
+    "firstName": "Antonio",
+    "lastName": "García",
+    "born": "1940-11-16",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=100",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=107",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=112"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-olimpo, printed \"DT: Antonio García\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-garcia-club-atletico-olimpo-coach."
+  },
+  {
     "id": "antonio-gaspar-mellit-colon-santa-fe-1967",
     "firstName": "Antonio Gaspar",
     "lastName": "Mellit",
@@ -2978,6 +3036,21 @@
     ],
     "notes": "Generated director tecnico of 9-de-julio-merlo-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "antonio-hector-garabal-ferro-carril-oeste-coach",
+    "firstName": "Antonio Héctor",
+    "lastName": "Garabal",
+    "born": "1942-03-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=85",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=130"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of ferro-carril-oeste, printed \"DT: Antonio Héctor Garabal\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-hector-garabal-ferro-carril-oeste-coach."
   },
   {
     "id": "antonio-laginestra-quilmes-cricket-club-1967",
@@ -3332,19 +3405,6 @@
     "notes": "RB3-ARG67SQR: printed \"Antonio Ubaldo RATTIN\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club boca-juniors, printed pages 4, 19, 20, 22, 28, 30 ...; 20 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder antonio-ubaldo-rattin-boca-juniors-1967."
   },
   {
-    "id": "arcadio-diano-1919",
-    "firstName": "Arcadio",
-    "lastName": "Diano",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of chacarita-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "arcadio-fonda-1911",
     "firstName": "Arcadio",
     "lastName": "Fonda",
@@ -3625,19 +3685,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=100"
     ],
     "notes": "RB3-ARG67SQR: printed \"Armando SALOMON\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club racing-cordoba-1965, printed pages 100, 101, 102, 103, 107, 108 ...; 10 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder armando-salomon-racing-cordoba-1965-1967."
-  },
-  {
-    "id": "arnaldo-de-zorzi-1924",
-    "firstName": "Arnaldo",
-    "lastName": "de Zorzi",
-    "born": "1924",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of velez-sarsfield 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "arnaldo-musimessi-1923",
@@ -7181,19 +7228,6 @@
     "notes": "Generated filler for juventud-unida-san-miguel-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 20.3 (START65-02)."
   },
   {
-    "id": "eduardo-vernazza-1929",
-    "firstName": "Eduardo",
-    "lastName": "Vernazza",
-    "born": "1929",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of newells-old-boys 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "eduardo-vicente-cassarino-deportivo-espanol-buenos-aires-1967",
     "firstName": "Eduardo Vicente",
     "lastName": "Cassarino",
@@ -7535,19 +7569,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for atlas-buenos-aires-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "enrique-canteli-1915",
-    "firstName": "Enrique",
-    "lastName": "Canteli",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of ferro-carril-oeste 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "enrique-carone-1941",
@@ -8047,19 +8068,6 @@
     "notes": "Generated filler for sportivo-palermo-villa-lynch-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "ernesto-belloni-1910",
-    "firstName": "Ernesto",
-    "lastName": "Belloni",
-    "born": "1910",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of river-plate-buenos-aires 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ernesto-belloni-1914",
     "firstName": "Ernesto",
     "lastName": "Belloni",
@@ -8393,19 +8401,6 @@
     "generated": true
   },
   {
-    "id": "eusebio-pedernera-1919",
-    "firstName": "Eusebio",
-    "lastName": "Pedernera",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of colon-santa-fe 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "evaristo-bello-1917",
     "firstName": "Evaristo",
     "lastName": "Bello",
@@ -8700,19 +8695,6 @@
     "generated": true
   },
   {
-    "id": "felix-pontoni-1921",
-    "firstName": "Félix",
-    "lastName": "Pontoni",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of platense 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "fermin-biaggio-1941",
     "firstName": "Fermín",
     "lastName": "Biaggio",
@@ -8763,19 +8745,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for ituzaingo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "fernando-coletta-1918",
-    "firstName": "Fernando",
-    "lastName": "Coletta",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of gimnasia-y-esgrima-la-plata 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "fernando-conti-1944",
@@ -9066,19 +9035,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for ituzaingo-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 8.9 (START65-02)."
-  },
-  {
-    "id": "francisco-galateo-1919",
-    "firstName": "Francisco",
-    "lastName": "Galateo",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-independiente 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "francisco-gatti-1945",
@@ -9376,19 +9332,6 @@
     "notes": "RB3-ARG67SQR: printed \"Franco FRASSOLDATTI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club chacarita-juniors, printed pages 13, 15, 17, 19, 21, 23 ...; 26 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder franco-frassoldatti-chacarita-juniors-1967."
   },
   {
-    "id": "gabino-cesarini-1913",
-    "firstName": "Gabino",
-    "lastName": "Cesarini",
-    "born": "1913",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-huracan 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "gabino-sbarra-1916",
     "firstName": "Gabino",
     "lastName": "Sbarra",
@@ -9413,19 +9356,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-san-telmo 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 65.8 (START65-02)."
-  },
-  {
-    "id": "gabriel-grillo-1924",
-    "firstName": "Gabriel",
-    "lastName": "Grillo",
-    "born": "1924",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of deportivo-espanol-buenos-aires 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "gabriel-gutierrez-1924",
@@ -9722,6 +9652,25 @@
     "notes": "RB3-ARG67SQR: printed \"Héctor Alberto OSTUA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-lanus, printed pages 4, 6, 8, 11, 12, 14 ...; 33 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-alberto-ostua-club-atletico-lanus-1967."
   },
   {
+    "id": "hector-alfredo-d-angelo-banfield-athletic-club-coach",
+    "firstName": "Héctor Alfredo D'",
+    "lastName": "Ángelo",
+    "born": "1945-12-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=25",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=108",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=20",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=104",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=118",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=124",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1971.pdf#page=127"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of banfield-athletic-club, printed \"DT: Héctor Alfredo D' Ángelo\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-alfredo-d-angelo-banfield-athletic-club-coach."
+  },
+  {
     "id": "hector-alfredo-llorente-club-atletico-olimpo-1967",
     "firstName": "Héctor Alfredo",
     "lastName": "Llorente",
@@ -9861,19 +9810,6 @@
     "notes": "RB3-ARG67SQR: printed \"Héctor Casimiro YAZALDE\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-independiente, printed pages 41, 57, 58, 60, 61, 63 ...; 8 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-casimiro-yazalde-club-atletico-independiente-1967."
   },
   {
-    "id": "hector-castillo-1924",
-    "firstName": "Héctor",
-    "lastName": "Castillo",
-    "born": "1924",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-almagro 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "hector-cielinski-1942",
     "firstName": "Héctor",
     "lastName": "Cielinski",
@@ -9911,6 +9847,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for talleres-cordoba 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
+    "firstName": "Héctor Edelmiro",
+    "lastName": "Antonio",
+    "born": "1946-04-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=41",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=23"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of gimnasia-y-esgrima-la-plata, printed \"DT: Héctor Edelmiro Antonio\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach."
   },
   {
     "id": "hector-emilio-lazzarini-club-atletico-atlanta-1967",
@@ -9986,6 +9935,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-huracan-ingeniero-white 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "hector-gamarra-chaco-for-ever-coach",
+    "firstName": "Héctor",
+    "lastName": "Gamarra",
+    "born": "1940-10-17",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of chaco-for-ever, printed \"DT: Héctor Gamarra\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-gamarra-chaco-for-ever-coach."
   },
   {
     "id": "hector-garro-1940",
@@ -10200,19 +10162,6 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=25"
     ],
     "notes": "RB3-ARG67SQR: printed \"Héctor Moisés SILES\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club ferro-carril-oeste, printed pages 25, 35, 45, 47, 55, 66 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder hector-moises-siles-ferro-carril-oeste-1967."
-  },
-  {
-    "id": "hector-morales-1924",
-    "firstName": "Héctor",
-    "lastName": "Morales",
-    "born": "1924",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-union-santa-fe 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "hector-oscar-perez-velez-sarsfield-1967",
@@ -10779,6 +10728,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5"
     ],
     "notes": "RB3-ARG67SQR: printed \"Horacio Alberto ROSELLI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club deportivo-espanol-buenos-aires, printed pages 5, 85, 86, 87, 93; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder horacio-alberto-roselli-deportivo-espanol-buenos-aires-1967."
+  },
+  {
+    "id": "horacio-amable-torres-club-atletico-atlanta-coach",
+    "firstName": "Horacio Amable",
+    "lastName": "Torres",
+    "born": "1942-08-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=4",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-atlanta, printed \"DT: Horacio Amable Torres\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder horacio-amable-torres-club-atletico-atlanta-coach."
   },
   {
     "id": "horacio-atela-1946",
@@ -12257,6 +12219,19 @@
     "notes": "RB3-ARG67SQR: printed \"Jorge Alberto GOMEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-union-santa-fe, printed pages 13, 15, 17, 19, 21, 23 ...; 36 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jorge-alberto-gomez-club-atletico-union-santa-fe-1967."
   },
   {
+    "id": "jorge-alberto-maldonado-club-atletico-tigre-coach",
+    "firstName": "Jorge Alberto",
+    "lastName": "Maldonado",
+    "born": "1942-12-23",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=25"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-tigre, printed \"DT: Jorge Alberto Maldonado\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jorge-alberto-maldonado-club-atletico-tigre-coach."
+  },
+  {
     "id": "jorge-alberto-pepe-racing-club-avellaneda-1967",
     "firstName": "Jorge Alberto",
     "lastName": "Pepe",
@@ -13287,6 +13262,19 @@
     "notes": "RB3-ARG67SQR: printed \"José Andrés SOLARI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-almagro, printed pages 77, 78, 79, 80, 81, 82 ...; 12 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-andres-solari-club-almagro-1967."
   },
   {
+    "id": "jose-arce-gomez-club-atletico-defensores-de-belgrano-coach",
+    "firstName": "José Arce",
+    "lastName": "Gómez",
+    "born": "1947-06-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=93"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-defensores-de-belgrano, printed \"DT: José Arce Gómez\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-arce-gomez-club-atletico-defensores-de-belgrano-coach."
+  },
+  {
     "id": "jose-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967",
     "firstName": "José",
     "lastName": "Ayunta",
@@ -13297,6 +13285,20 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=65"
     ],
     "notes": "RB3-ARG67SQR: printed \"José AYUNTA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-central-cordoba-santiago-del-estero, printed pages 65; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-ayunta-club-atletico-central-cordoba-santiago-del-estero-1967."
+  },
+  {
+    "id": "jose-barreiro-san-lorenzo-de-almagro-coach",
+    "firstName": "José",
+    "lastName": "Barreiro",
+    "born": "1939-02-22",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=20",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=41",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of san-lorenzo-de-almagro, printed \"DT: José Barreiro\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-barreiro-san-lorenzo-de-almagro-coach."
   },
   {
     "id": "jose-barrionuevo-1945",
@@ -13624,6 +13626,23 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=8"
     ],
     "notes": "RB3-ARG67SQR: printed \"José Enrique OCAÑO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 8, 18, 81, 87; 4 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-enrique-ocano-argentinos-juniors-1967."
+  },
+  {
+    "id": "jose-etchegoyen-colon-santa-fe-coach",
+    "firstName": "José",
+    "lastName": "Etchegoyen",
+    "born": "1946-03-09",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=31",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=18",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=36",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=105",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=4",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=16"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of colon-santa-fe, printed \"DT: José Etchegoyen\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-etchegoyen-colon-santa-fe-coach."
   },
   {
     "id": "jose-fortunato-1905",
@@ -13987,6 +14006,19 @@
     "notes": "RB3-ARG67SQR: printed \"José MALLEO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 6, 14, 18, 20, 82, 83 ...; 11 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-malleo-argentinos-juniors-1967."
   },
   {
+    "id": "jose-manuel-garcia-perez-deportivo-espanol-buenos-aires-coach",
+    "firstName": "José Manuel García",
+    "lastName": "Pérez",
+    "born": "1943-01-21",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of deportivo-espanol-buenos-aires, printed \"DT: José Manuel García Pérez\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-manuel-garcia-perez-deportivo-espanol-buenos-aires-coach."
+  },
+  {
     "id": "jose-manuel-ramos-delgado-banfield-athletic-club-1967",
     "firstName": "José Manuel",
     "lastName": "Ramos Delgado",
@@ -13997,6 +14029,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5"
     ],
     "notes": "RB3-ARG67SQR: printed \"José Manuel RAMOS DELGADO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club banfield-athletic-club, printed pages 5, 7, 9, 11, 13, 15 ...; 21 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-manuel-ramos-delgado-banfield-athletic-club-1967."
+  },
+  {
+    "id": "jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach",
+    "firstName": "José María",
+    "lastName": "Barreiro",
+    "born": "1940-04-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=118"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of san-lorenzo-mar-del-plata-1965, printed \"DT: José María Barreiro\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-maria-barreiro-san-lorenzo-mar-del-plata-1965-coach."
   },
   {
     "id": "jose-maria-gatti-platense-1967",
@@ -14097,6 +14142,20 @@
     "notes": "RB3-ARG67SQR: printed \"José Miguel MARIN\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club velez-sarsfield, printed pages 5, 6, 8, 10, 12, 14 ...; 27 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-miguel-marin-velez-sarsfield-1967."
   },
   {
+    "id": "jose-minni-rosario-central-coach",
+    "firstName": "José",
+    "lastName": "Minni",
+    "born": "1944-06-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=32",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of rosario-central, printed \"DT: José Minni\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder jose-minni-rosario-central-coach."
+  },
+  {
     "id": "jose-moraes-1946",
     "firstName": "José",
     "lastName": "Moraes",
@@ -14121,19 +14180,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for centro-espanol-villa-sarmiento-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 48.1 (START65-02)."
-  },
-  {
-    "id": "jose-musimessi-1921",
-    "firstName": "José",
-    "lastName": "Musimessi",
-    "born": "1921",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of san-lorenzo-de-almagro 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "jose-nardiello-1944",
@@ -14996,6 +15042,20 @@
     "notes": "RB3-ARG67SQR: printed \"Juan Carlos LAPALMA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-union-santa-fe, printed pages 88, 89, 90, 91, 92, 93 ...; 7 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-carlos-lapalma-club-atletico-union-santa-fe-1967."
   },
   {
+    "id": "juan-carlos-lorenzo-river-plate-buenos-aires-coach",
+    "firstName": "Juan Carlos",
+    "lastName": "Lorenzo",
+    "born": "1946-07-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=31",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of river-plate-buenos-aires, printed \"DT: Juan Carlos Lorenzo\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-carlos-lorenzo-river-plate-buenos-aires-coach."
+  },
+  {
     "id": "juan-carlos-mainente-club-almagro-1967",
     "firstName": "Juan Carlos",
     "lastName": "Mainente",
@@ -15274,19 +15334,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-san-martin-tucuman 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "juan-cervino-1925",
-    "firstName": "Juan",
-    "lastName": "Cerviño",
-    "born": "1925",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of boca-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "juan-cisneros-1946",
@@ -15679,6 +15726,20 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=102"
     ],
     "notes": "RB3-ARG67SQR: printed \"Juan José LOPEZ\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club banfield-athletic-club, printed pages 102; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-jose-lopez-banfield-athletic-club-1967."
+  },
+  {
+    "id": "juan-jose-pizzuti-racing-club-avellaneda-coach",
+    "firstName": "Juan José",
+    "lastName": "Pizzuti",
+    "born": "1944-10-11",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=28",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=87"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of racing-club-avellaneda, printed \"DT: Juan José Pizzuti\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club. possibleSameAs juan-jose-pizzuti-1927 (develop): same club, same printed name; not linked: no printed link. Possibly the same man as juan-jose-pizzuti-1927 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder juan-jose-pizzuti-racing-club-avellaneda-coach."
   },
   {
     "id": "juan-jose-rodriguez-racing-club-avellaneda-1967",
@@ -16542,6 +16603,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for sportivo-dock-sud 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 38.0 (START65-02)."
+  },
+  {
+    "id": "julio-cesar-rodriguez-parrilla-chacarita-juniors-coach",
+    "firstName": "Julio César Rodríguez",
+    "lastName": "Parrilla",
+    "born": "1941-03-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of chacarita-juniors, printed \"DT: Julio César Rodríguez Parrilla\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder julio-cesar-rodriguez-parrilla-chacarita-juniors-coach."
   },
   {
     "id": "julio-cesar-russo-1943",
@@ -19586,6 +19660,19 @@
     "notes": "RB3-ARG67SQR: printed \"Miguel Angel COBIAN\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-los-andes, printed pages 77, 78, 79, 80, 82, 83 ...; 11 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder miguel-angel-cobian-club-atletico-los-andes-1967."
   },
   {
+    "id": "miguel-angel-converti-club-atletico-union-santa-fe-coach",
+    "firstName": "Miguel Ángel",
+    "lastName": "Converti",
+    "born": "1941-09-07",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-union-santa-fe, printed \"DT: Miguel Ángel Converti\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder miguel-angel-converti-club-atletico-union-santa-fe-coach."
+  },
+  {
     "id": "miguel-angel-cotton-quilmes-cricket-club-1967",
     "firstName": "Miguel Angel",
     "lastName": "Cotton",
@@ -21943,19 +22030,6 @@
     "notes": "Generated filler for flandria-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 43.0 (START65-02)."
   },
   {
-    "id": "obdulio-tossoni-1916",
-    "firstName": "Obdulio",
-    "lastName": "Tossoni",
-    "born": "1916",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-defensores-de-belgrano 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "odilio-antonio-reynoso-club-atletico-lanus-1967",
     "firstName": "Odilio Antonio",
     "lastName": "Reynoso",
@@ -23545,6 +23619,22 @@
     "notes": "RB3-ARG67SQR: printed \"Osvaldo José LOVERDE\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-olimpo, printed pages 100, 101, 102, 103, 105, 108 ...; 9 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-jose-loverde-club-atletico-olimpo-1967."
   },
   {
+    "id": "osvaldo-juan-zubeldia-estudiantes-la-plata-coach",
+    "firstName": "Osvaldo Juan",
+    "lastName": "Zubeldía",
+    "born": "1942-09-28",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=3",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=61",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=73",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1970.pdf#page=92"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of estudiantes-la-plata, printed \"DT: Osvaldo Juan Zubeldía\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club. possibleSameAs osvaldo-zubeldia-1926 (develop): same club, same printed name; not linked: no printed link. Possibly the same man as osvaldo-zubeldia-1926 (not linked: no source prints the link). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder osvaldo-juan-zubeldia-estudiantes-la-plata-coach."
+  },
+  {
     "id": "osvaldo-lamelza-club-atletico-san-martin-mendoza-1967",
     "firstName": "Osvaldo",
     "lastName": "Lamelza",
@@ -23780,6 +23870,20 @@
     ],
     "notes": "Generated president of the comision directiva of lujan-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "oswaldo-brandao-club-atletico-independiente-coach",
+    "firstName": "Oswaldo",
+    "lastName": "Brandao",
+    "born": "1945-10-04",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=42",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-independiente, printed \"DT: Oswaldo Brandao\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder oswaldo-brandao-club-atletico-independiente-coach."
   },
   {
     "id": "otto-coch-recalde-1947",
@@ -24037,19 +24141,6 @@
     "notes": "RB3-ARG67SQR: printed \"Pedro CAMBARERI\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-tigre, printed pages 77, 78, 79, 80, 81, 82 ...; 18 bench GK (A.S.). NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pedro-cambareri-club-atletico-tigre-1967."
   },
   {
-    "id": "pedro-colombo-1918",
-    "firstName": "Pedro",
-    "lastName": "Colombo",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-atlanta 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "pedro-crocci-1944",
     "firstName": "Pedro",
     "lastName": "Crocci",
@@ -24122,19 +24213,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated president of the comision directiva of villa-dalmine 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "pedro-garcia-1915",
-    "firstName": "Pedro",
-    "lastName": "García",
-    "born": "1915",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of racing-club-avellaneda 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -24324,6 +24402,23 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4"
     ],
     "notes": "RB3-ARG67SQR: printed \"Pedro Roberto ORNAD\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club argentinos-juniors, printed pages 4, 12, 18, 20, 22, 24 ...; 23 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pedro-roberto-ornad-argentinos-juniors-1967."
+  },
+  {
+    "id": "pedro-rodolfo-dellacha-club-atletico-lanus-coach",
+    "firstName": "Pedro Rodolfo",
+    "lastName": "Dellacha",
+    "born": "1939-06-13",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=9",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=14",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=63",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=75",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-lanus, printed \"DT: Pedro Rodolfo Dellacha\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder pedro-rodolfo-dellacha-club-atletico-lanus-coach."
   },
   {
     "id": "pedro-santos-1921",
@@ -24576,6 +24671,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=108"
     ],
     "notes": "RB3-ARG67SQR: printed \"Rady LEZCANO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-olimpo, printed pages 108, 109, 110, 111, 112; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder rady-lezcano-club-atletico-olimpo-1967."
+  },
+  {
+    "id": "raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach",
+    "firstName": "Raimundo Bibiani",
+    "lastName": "Orsi",
+    "born": "1939-11-27",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=55",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-san-martin-mendoza, printed \"DT: Raimundo Bibiani Orsi\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder raimundo-bibiani-orsi-club-atletico-san-martin-mendoza-coach."
   },
   {
     "id": "raimundo-cancino-1902",
@@ -26220,19 +26328,6 @@
     "notes": "RB3-ARG67SQR: printed \"Ricardo MONTIVERO\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club river-plate-buenos-aires, printed pages 57, 65; 2 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder ricardo-montivero-river-plate-buenos-aires-1967."
   },
   {
-    "id": "ricardo-munoz-1910",
-    "firstName": "Ricardo",
-    "lastName": "Muñoz",
-    "born": "1910",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-los-andes 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "ricardo-ojeda-1939",
     "firstName": "Ricardo",
     "lastName": "Ojeda",
@@ -27536,6 +27631,22 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for defensores-de-cambaceres-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 45.6 (START65-02)."
+  },
+  {
+    "id": "roberto-resquin-argentinos-juniors-coach",
+    "firstName": "Roberto",
+    "lastName": "Resquín",
+    "born": "1945-02-14",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=12",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=14",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=31",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=47",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=112"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of argentinos-juniors, printed \"DT: Roberto Resquín\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder roberto-resquin-argentinos-juniors-coach."
   },
   {
     "id": "roberto-ribaudo-1943",
@@ -29868,19 +29979,6 @@
     "generated": true
   },
   {
-    "id": "sebastian-bagnulo-1918",
-    "firstName": "Sebastián",
-    "lastName": "Bagnulo",
-    "born": "1918",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of estudiantes-la-plata 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "sebastian-cano-1942",
     "firstName": "Sebastián",
     "lastName": "Cano",
@@ -30570,19 +30668,6 @@
     "notes": "RB3-ARG67SQR: printed \"Tomás Rodolfo CUELLAR\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club racing-cordoba-1965, printed pages 101, 102, 103, 105, 106; 5 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder tomas-rodolfo-cuellar-racing-cordoba-1965-1967."
   },
   {
-    "id": "tomas-vacca-1919",
-    "firstName": "Tomás",
-    "lastName": "Vacca",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of club-atletico-tigre 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "toribio-ramon-adorno-club-atletico-huracan-1967",
     "firstName": "Toribio Ramón",
     "lastName": "Adorno",
@@ -31173,6 +31258,19 @@
     "notes": "RB3-ARG67SQR: printed \"Victor PEREYRA\" in the AFA Cronicas y Estadisticas 1a Division 1967 line-ups (historical-lineups.com PDF), club club-atletico-central-cordoba-santiago-del-estero, printed pages 65; 1 start. NEW record per season and club (no link to any other record). Birth unprinted: 1865 is the staging placeholder. Country = the club's country (nationality not printed). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder victor-pereyra-club-atletico-central-cordoba-santiago-del-estero-1967."
   },
   {
+    "id": "victor-rodolfo-rodriguez-club-atletico-huracan-coach",
+    "firstName": "Víctor Rodolfo",
+    "lastName": "Rodríguez",
+    "born": "1941-05-19",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=12"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of club-atletico-huracan, printed \"DT: Víctor Rodolfo Rodríguez\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder victor-rodolfo-rodriguez-club-atletico-huracan-coach."
+  },
+  {
     "id": "victor-strembel-1910",
     "firstName": "Víctor",
     "lastName": "Strembel",
@@ -31183,19 +31281,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated director tecnico of ituzaingo-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
-    "id": "victor-strembel-1919",
-    "firstName": "Víctor",
-    "lastName": "Strembel",
-    "born": "1919",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of argentinos-juniors 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
   },
   {
@@ -31236,6 +31321,19 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-colegiales-argentina 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 60.1 (START65-02)."
+  },
+  {
+    "id": "victorio-luis-spinetto-velez-sarsfield-coach",
+    "firstName": "Victorio Luis",
+    "lastName": "Spinetto",
+    "born": "1939-10-24",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=19",
+      "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=61"
+    ],
+    "notes": "RB3-ARG-COACH: director tecnico of velez-sarsfield, printed \"DT: Victorio Luis Spinetto\" in the AFA Cronicas y Estadisticas. Birth unprinted: year 1865 is the staging placeholder (D30). New record per club (identity rule: no name matching across clubs). FOLD65: no source prints his birth; date generated for 1967 (placeholder, D30), id renamed from the staging placeholder victorio-luis-spinetto-velez-sarsfield-coach."
   },
   {
     "id": "victorio-nicolas-cocco-club-atletico-union-santa-fe-1967",

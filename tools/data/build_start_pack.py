@@ -1028,6 +1028,9 @@ def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set
     taken = set(taken) | set(out.values())
     out.update(promote_season._plan_renames({r["id"]: r for r in people}, [o for o in olds if o not in out], taken))
     for r in people:
+        if r.get("possibleSameAs"):  # ARG67-COACH: a staging hint, not a pack field; kept as words, never as a link
+            r["notes"] = (str(r.get("notes") or "") + f" Possibly the same man as {r.pop('possibleSameAs')} "
+                          f"(not linked: no source prints the link).").strip()
         if str(r.get("born") or "")[:4] == "1865":
             r["born"] = gen_fill.birth_for({**r, "born": "1865"}, season)
             r["confidence"] = "placeholder"
@@ -1474,6 +1477,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
                 sq["president"] = row["chairman"]
             sq["notes"] = (str(sq.get("notes", "")) + " " + setup_money_note(row)).strip()
+            ms = row.get("managerSource")
+            if isinstance(ms, dict) and ms.get("kind") == "sourced" and ms.get("note") == "ARG67-COACH":
+                sq["notes"] += (f" ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle "
+                                f"{ms.get('from')} to {ms.get('to')}, {ms.get('confidence')}); the president stays generated.")
             continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "
