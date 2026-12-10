@@ -1515,6 +1515,9 @@ public class FuttoboruGameEngine {
         // ASM-10: the presidency: the invitation to stand, the agenda letter, the executive's questions settled (casting vote)
         step("era.presidency", () -> com.rndmodgames.futtoboru.engine.era.Presidency.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
+        // ASM-19: Historical: a sourced size change goes to the vote the day before the meeting where the player holds a blocking seat
+        step("era.histBlock", () -> com.rndmodgames.futtoboru.engine.era.HistBlock.daily(gameInstance.getCurrentGame(),
+                newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
         // ASM-17: an AI president tables a format on his body's meeting day; the vote writes next season's row
         step("era.formats", () -> com.rndmodgames.futtoboru.engine.era.FormatProposal.daily(gameInstance.getCurrentGame(),
                 newDate.toLocalDate(), Futtoboru.randomOf(gameInstance), messageManager));
