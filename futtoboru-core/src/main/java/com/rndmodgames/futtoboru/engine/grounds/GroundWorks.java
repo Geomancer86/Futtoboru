@@ -21,7 +21,7 @@ import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.team.TeamSheets;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.GameFormat;
-import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.localization.LanguageModLoader;
 
 import com.rndmodgames.futtoboru.engine.contracts.SeasonWindow;
 
@@ -68,7 +68,8 @@ public final class GroundWorks {
             // WEATHER-01: drains and cover (placeholder price, D30); adds no room
             new Work(DRAINAGE, 120 * 240, 0, 4),
             // ECO-14: floodlights (placeholder price, D30: "tens of thousands of pounds" in the 1950s, verify); no room
-            new Work(FLOODLIGHTS, 12000 * 240, 0, 12));
+            // (1888 pounds: about 12,000 at the 1960s price level, "tens of thousands" in the 1950s, verify)
+            new Work(FLOODLIGHTS, 1900 * 240, 0, 12));
     public static final List<String> KINDS = List.of(STAND, BANKING, FENCING, PRESS, TURNSTILES, DRAINAGE, FLOODLIGHTS);
 
     /** a ground is not built past this many people (placeholder) */
@@ -117,6 +118,40 @@ public final class GroundWorks {
         return null;
     }
 
+    /**
+     * ENGREV-13/21: the work of a kind at the game's price level: the list above is in 1888 pounds, carried to the
+     * career's season by the money-and-inflation index ({@code Inflation.costFactor}); 1.0 in 1888-89 and with no
+     * game. Places and weeks do not change.
+     */
+    public static Work priced(SaveGame game, String kind) {
+        Work w = of(kind);
+        if (w == null) {
+            return null;
+        }
+        java.math.BigDecimal f = levelOf(game);
+        return f.compareTo(java.math.BigDecimal.ONE) == 0 ? w
+                : new Work(w.kind(), scaled(w.costPence(), f), w.places(), w.weeks());
+    }
+
+    /** {@link #priced(SaveGame, String)} for the game being played. */
+    public static Work priced(String kind) {
+        return priced(com.rndmodgames.futtoboru.engine.era.EraRules.currentGame(), kind);
+    }
+
+    /** the committee's loan cap at the game's price level, in pence */
+    public static int loanCapPence() {
+        return scaled(LOAN_CAP_PENCE, levelOf(com.rndmodgames.futtoboru.engine.era.EraRules.currentGame()));
+    }
+
+    private static java.math.BigDecimal levelOf(SaveGame game) {
+        return game == null || game.getGameDate() == null ? java.math.BigDecimal.ONE
+                : com.rndmodgames.futtoboru.system.newgame.Inflation.costFactor(game, game.getGameDate().toLocalDate());
+    }
+
+    private static int scaled(int pence, java.math.BigDecimal factor) {
+        return (int) Math.min(Integer.MAX_VALUE, Math.round(pence * factor.doubleValue()));
+    }
+
     public static boolean closeSeason(LocalDateTime now) {
         return now != null && SeasonWindow.isCloseSeason(now.toLocalDate()); // ARG-PLAY-2
     }
@@ -129,7 +164,7 @@ public final class GroundWorks {
 
     /** @return the bundle key of why this work cannot be put now, or null when it can (the month's motion is checked by Motions) */
     public static String whyNot(Club club, String kind, LocalDateTime now) {
-        Work w = of(kind);
+        Work w = priced(kind);
         Stadium ground = club != null ? club.getStadium() : null;
         if (w == null || ground == null || ground.getCapacity() == null) {
             return "motion_ground_none";
@@ -192,7 +227,7 @@ public final class GroundWorks {
      *         0 when the purse meets the cost or the sum is past {@link #LOAN_CAP_PENCE}
      */
     public static int loanFor(Club club, String kind) {
-        Work w = of(kind);
+        Work w = priced(kind);
         if (w == null || club == null) {
             return 0;
         }
@@ -203,7 +238,7 @@ public final class GroundWorks {
         }
         int pence = short1.multiply(java.math.BigDecimal.valueOf(240)).setScale(0, java.math.RoundingMode.CEILING).intValue()
                 + (int) Math.round(w.costPence() * LOAN_RESERVE);
-        return pence <= LOAN_CAP_PENCE ? pence : 0;
+        return pence <= loanCapPence() ? pence : 0;
     }
 
     /** @return the loan the club still owes, or null */
@@ -312,7 +347,7 @@ public final class GroundWorks {
 
     /** A carried work: pays from the balance and puts the work under way. @return false when it cannot be done */
     public static boolean start(Club club, String kind, LocalDateTime now) {
-        Work w = of(kind);
+        Work w = priced(kind);
         if (w == null || whyNot(club, kind, now) != null) {
             return false;
         }
@@ -483,7 +518,7 @@ public final class GroundWorks {
                 if (whyNot(club, w.kind(), now) != null || Motions.whyNot(game, club, w.kind(), now) != null) {
                     continue;
                 }
-                boolean rich = balance.compareTo(Shortlists.pounds(w.costPence()).multiply(
+                boolean rich = balance.compareTo(Shortlists.pounds(priced(w.kind()).costPence()).multiply(
                         java.math.BigDecimal.valueOf(AI_PURSE_TIMES))) >= 0;
                 // GRD-01b: or a loan its home gates can clear within the year
                 int loan = loanFor(club, w.kind());

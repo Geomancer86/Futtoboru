@@ -523,7 +523,12 @@ SPECS = {
                "capacityHistory": ("list:ground_capacity", False), "works": ("list:ground_work", False),
                "recordGate": ("obj:ground_record", False), "closed": ("obj:ground_closed", False),
                # FU-FLOODLIT: the day the floodlights were switched on
-               "floodlights": ("obj:ground_floodlights", False)},
+               "floodlights": ("obj:ground_floodlights", False),
+               # ENGREV-13/21: who owned the ground and what it cost, by season
+               "tenureHistory": ("list:ground_tenure", False)},
+    "ground_tenure": {"from": ("int", True), "owned": ("bool", False), "annualRent": ("num", False),
+                      "value": ("num", False), "landValue": ("num", False),
+                      "confidence": ("enum:data_confidence", True), "sources": ("strs", False), "notes": ("str", False)},
     "ground_capacity": {"from": ("int", True), "capacity": ("int", True), "confidence": ("enum:data_confidence", True),
                         "sources": ("strs", False), "notes": ("str", False)},
     "ground_work": {"date": ("date", True), "kind": ("str", False), "name": ("str", False), "places": ("int", False),
@@ -1708,7 +1713,7 @@ def check_link_sources(rec: dict, where: str, rep: Report):
 
 
 GROUND_FACTS = {"ground_capacity": "capacity", "ground_work": "places", "ground_record": "attendance",
-                "ground_closed": None, "ground_floodlights": None}
+                "ground_closed": None, "ground_floodlights": None, "ground_tenure": None}
 
 
 def check_ground_fact(rec: dict, spec_name: str, where: str, rep: Report):
