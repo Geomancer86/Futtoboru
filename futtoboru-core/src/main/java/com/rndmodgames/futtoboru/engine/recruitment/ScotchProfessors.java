@@ -180,6 +180,20 @@ public final class ScotchProfessors {
         return pence;
     }
 
+    /**
+     * FIX-RED-SLOW-1210 (D31): what an AI club sends north: {@link #offerPence}, but no more than its committee's wage
+     * band (the wage its members pass without a vote), never under 30s. Since FIX-START-LEAGUES (222b51a2e) a League
+     * club has its League band from a 1890-91 start's first day, whose top (£5) every committee voted down (bands of
+     * £2-3), so no English AI club approached a Scot all season.
+     */
+    static int aiOfferPence(SaveGame game, Club club, LocalDate day) {
+        int top = offerPence(game, club, day);
+        BigDecimal bandPounds = com.rndmodgames.futtoboru.engine.finances.BookMoney.toPounds(club,
+                com.rndmodgames.futtoboru.engine.committee.Committee.bandWeekly(club), day);
+        int band = bandPounds != null ? Signings.pence(bandPounds) : top;
+        return Math.max(MIN_OFFER_PENCE, Math.min(top, band));
+    }
+
     /** @return the open approach to this man, or null */
     public static ScotchApproach openFor(SaveGame game, Player p) {
         for (ScotchApproach a : game.getScotchApproaches()) {
@@ -456,7 +470,7 @@ public final class ScotchProfessors {
             if (club.getPlayers().size() >= band.getSquadSize() + Signings.AI_IMPROVE_ROOM) {
                 continue;
             }
-            int offered = offerPence(game, club, day);
+            int offered = aiOfferPence(game, club, day);
             if (!Poaching.canPay(game, club, (offered + 11) / 12, day)
                     || !CandidateSources.canAfford(club, EXPENSES_PENCE)) {
                 continue;
