@@ -42,6 +42,13 @@ public final class UiScale {
     public static final int MIN_LOGICAL_WIDTH = MIN_WIDTH;
     public static final int MIN_LOGICAL_HEIGHT = MIN_HEIGHT;
 
+    /** RES-01: the logical size the screens are designed for (1080p at 1x, 4K at 2x) */
+    public static final int TARGET_LOGICAL_WIDTH = 1920;
+    public static final int TARGET_LOGICAL_HEIGHT = 1080;
+
+    /** RES-01: from this logical width a list shows the extra columns it has room for (1280 collapses back) */
+    public static final int WIDE_LOGICAL_WIDTH = 1600;
+
     /** the saved setting: {@link #AUTO} or one of {@link #PRESET_SCALES} */
     private static float setting = AUTO;
 
@@ -108,6 +115,19 @@ public final class UiScale {
         return Math.min(scale, fitting);
     }
 
+    /** RES-01: the window's width in design pixels at the scale in use (the design floor without a window) */
+    public static int logicalWidth() {
+        if (Gdx.graphics == null || Gdx.graphics.getWidth() <= 0) {
+            return MIN_LOGICAL_WIDTH;
+        }
+        return Math.round(Gdx.graphics.getWidth() / currentScale());
+    }
+
+    /** RES-01: true when the window leaves {@value #WIDE_LOGICAL_WIDTH} design pixels or more: lists add their wide columns */
+    public static boolean isWide() {
+        return logicalWidth() >= WIDE_LOGICAL_WIDTH;
+    }
+
     /** what Auto picks for this monitor and window right now (1 without a window, e.g. headless tests) */
     public static float currentAutoScale() {
         if (Gdx.graphics == null || Gdx.graphics.getWidth() <= 0 || Gdx.graphics.getHeight() <= 0) {
@@ -119,7 +139,7 @@ public final class UiScale {
 
     /**
      * Auto: the monitor's OS scale rounded to 1 or 2 (a 2880x1800 laptop at Windows 200% gives 2x); on a 100% monitor
-     * 2x when the window is large. Either way 2x only when the window keeps {@value #MIN_LOGICAL_WIDTH}x
+     * 2x only when the window is 3840x2160 or more (RES-01: 1080p and 1440p keep 1x). A monitor scale of 2 or more gives 2x when the window keeps {@value #MIN_LOGICAL_WIDTH}x
      * {@value #MIN_LOGICAL_HEIGHT} logical pixels at 2x, else 1x (PT1-03: {@link #fitToWindow}).
      *
      * @param systemScale     the monitor's OS content scale (1 = 100%)
@@ -133,7 +153,9 @@ public final class UiScale {
         if (Math.round(notYetApplied) >= 2) {
             return fitToWindow(2f, width, height);
         }
-        return width / 2 >= MIN_LOGICAL_WIDTH && height / 2 >= MIN_LOGICAL_HEIGHT ? 2f : 1f;
+        // RES-01: on a 100% monitor 2x only when it still leaves the 1920x1080 target (a 4K window), so a 2560x1440 monitor
+        // at 100% keeps 1x (2560x1440 logical) instead of a 1280x720 layout
+        return width / 2 >= TARGET_LOGICAL_WIDTH && height / 2 >= TARGET_LOGICAL_HEIGHT ? 2f : 1f;
     }
 
     /** a {@link ScreenViewport} at the current scale; use for every UI stage */

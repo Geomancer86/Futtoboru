@@ -443,19 +443,19 @@ public class HistoryScreenTable extends VisTable {
 
     /** FIX-HISTORY: column widths that sum to less than a 960x540 window's pane (the theme's widths, capped) */
     private static float club() {
-        return Math.min(UiTheme.size("col.club"), 140f);
+        return Math.min(UiTheme.size("col.club"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 260f : 140f) /* RES-01: room at 1600+ */;
     }
 
     private static float wide() {
-        return Math.min(UiTheme.size("col.wide"), 130f);
+        return Math.min(UiTheme.size("col.wide"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 240f : 130f);
     }
 
     private static float venue() {
-        return Math.min(UiTheme.size("col.wide"), 130f);
+        return Math.min(UiTheme.size("col.wide"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 240f : 130f);
     }
 
     private static float source() {
-        return Math.max(UiTheme.size("col.short"), 80f);
+        return Math.max(UiTheme.size("col.short"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 140f : 80f);
     }
 
     private static String sourceLabel(HistoryEntry e) {

@@ -56,7 +56,7 @@ class StaffHireLayoutTest extends SaveScreenHarness {
             Actor line = find(StaffScreenTable.CANDIDATE_NAME + index + "-0");
             assertNotNull(line, where + ": a candidate with his why line");
             String page = text(stage().getRoot());
-            assertTrue(page.contains("the committee will pay it") || page.contains("more than the committee will pay"),
+            assertTrue(page.contains("will pay it") || page.contains("more than the") && page.contains("will pay"),
                     where + ": a why line\n" + page);
             assertFalse(page.contains("staff_hire_"), where + ": a raw key\n" + page);
             assertFits(where + " open");

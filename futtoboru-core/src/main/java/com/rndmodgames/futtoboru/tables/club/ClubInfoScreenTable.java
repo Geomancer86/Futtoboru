@@ -98,19 +98,16 @@ public class ClubInfoScreenTable extends VisTable {
         VisTable stadiumCard = ClubFacts.stadiumCard(club, club,
                 game.getSession().database() == null ? null : game.getSession().database().getGameData(),
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
+        // RES-01: the cards side by side in as many columns as the width holds (one column at 1280x720)
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(gap);
+        flow.with(clubCard);
         if (stadiumCard != null) {
-            this.add(clubCard).top().left().growX().uniformX().fillY().pad(gap);
-            this.add(stadiumCard).top().left().growX().uniformX().fillY().pad(gap);
-        } else {
-            this.add(clubCard).colspan(2).top().left().growX().pad(gap);
+            flow.with(stadiumCard);
         }
-        this.row();
-
         VisTable story = ClubFacts.stadiumStory(club);
         if (story != null) {
             story.setName(HISTORY_CARD); // history text: a test may skip it when it hunts stale live data
-            this.add(story).colspan(2).left().growX().pad(gap);
-            this.row();
+            flow.with(story);
         }
         // G-10: the club's History panel
         VisTable historyPanel = ClubHistoryPanel.build(club, game.getSession(), game.getGameEngine().getMainMenuManager());
@@ -118,13 +115,13 @@ public class ClubInfoScreenTable extends VisTable {
             VisTable card = Cards.card();
             card.setName(HISTORY_CARD);
             card.add(historyPanel).left().growX();
-            this.add(card).colspan(2).left().growX().pad(gap);
-            this.row();
+            flow.with(card);
         }
         // AN-02: the club's record book, from the matches played
         VisTable records = ClubRecordsPanel.records(currentGame, club);
         records.setName(HISTORY_CARD); // the club's all-time records name their seasons
-        this.add(records).colspan(2).left().growX().pad(gap);
+        flow.with(records);
+        this.add(flow).colspan(2).growX().top().left().pad(gap);
         this.row();
     }
 

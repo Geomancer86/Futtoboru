@@ -78,12 +78,14 @@ public class LawsScreenTable extends VisTable {
         content.add(intro).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(pad).padBottom(pad).row();
         addNewThisSeason(save, today, pad);
         int index = 0;
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(pad); // RES-01: side by side when wide
         for (Group group : groups(save, today)) {
             VisTable card = card(group, index);
             card.setName(CARD_NAME + index);
-            content.add(card).left().padLeft(pad).padBottom(pad).row();
+            flow.with(card);
             index++;
         }
+        content.add(flow).growX().left().padLeft(pad).padRight(pad).padBottom(pad).row();
         content.add().height(UiTheme.space("lg")).row();
     }
 

@@ -92,7 +92,7 @@ public class InboxScreenTable extends VisTable {
         // U-21: the letter on a page of a readable width, centred in the content area (its one scroll)
         VisTable letterPage = new VisTable();
         letterPage.top();
-        letterPage.add(messageDetailTable).growX().top().maxWidth(UiTheme.size("inbox.letter.w"))
+        letterPage.add(messageDetailTable).growX().top().maxWidth(UiTheme.size("inbox.letter.w") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 4f / 3f : 1f))
                 .pad(UiTheme.space("xs"));
         messageDetailScrollPane = UiScroll.vertical(letterPage);
         messageDetailScrollPane.setFadeScrollBars(false);
@@ -626,6 +626,14 @@ public class InboxScreenTable extends VisTable {
         if (currentGame != null && currentGame.getGameDate() != null && com.rndmodgames.futtoboru.engine.messages
                 .ReplyMarks.awaiting(currentGame, message, today())) {
             messageRow.add(label(LanguageModLoader.getValue("inbox_row_answer"), "state.warning", true))
+                    .padLeft(UiTheme.space("xs"));
+        }
+
+        // RES-01: from 1600 design pixels the list has room for the sender (it did not fit at 1280x720)
+        if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) {
+            VisLabel from = label(MessageView.senderName(message), "text.secondary", true);
+            from.setEllipsis(true);
+            messageRow.add(from).width(UiTheme.size("inbox.sender.w") * 1.5f).minWidth(UiTheme.space("none"))
                     .padLeft(UiTheme.space("xs"));
         }
 
