@@ -96,8 +96,11 @@ public class CandidatesScreenTable extends VisTable {
     private static final float[] COL_W = { 36f, 126f, 30f, 46f, 166f, 88f, 72f, 66f };
     /** RES-03b: from 1600 design px the list adds the club and where he comes from, and a wider name (the cells of the
      *  columns after the position move two to the right) */
-    private static final float[] COL_W_WIDE = { 36f, 170f, 30f, 46f, 180f, 270f, 166f, 88f, 72f, 66f };
+    private static final float[] COL_W_WIDE = { 36f, 150f, 30f, 46f, 180f, 270f, 166f, 92f, 76f, 72f, 66f };
+    /** RES-04c: from 2000 design px (1440p) the list also has the stands-out column, after the asks */
+    private static final float[] COL_W_WIDER = { 36f, 150f, 30f, 46f, 180f, 270f, 166f, 92f, 76f, 140f, 72f, 66f };
     private boolean wideList;
+    private boolean standCol;
 
     /** QOL2-U8: the "?" help block is open */
     private boolean helpOpen;
@@ -444,7 +447,17 @@ public class CandidatesScreenTable extends VisTable {
 
     /** One man of the list with the staff's verdict. */
     record Row(Candidate c, Perception.Report report, CandidateOpinions.Verdict v, ShortlistEntry entry,
-            List<CandidateOpinions.Judge> judges, boolean favoured) {
+            List<CandidateOpinions.Judge> judges, boolean favoured, int asked) {
+    }
+
+    /** RES-04c: the first thing the trainer's view picks out of him ("a rare turn of speed"), "-" when he has seen none */
+    static String standsOut(Row r) {
+        if (!r.v().trainer().seen()) {
+            return "-";
+        }
+        boolean keeper = r.c().getPlayer().getPosition() == Position.GOALKEEPER;
+        List<String> keys = Perception.phraseKeys(CandidateOpinions.trainerRanges(r.report()), keeper);
+        return keys.isEmpty() || "perceive_not_seen".equals(keys.get(0)) ? "-" : text(keys.get(0));
     }
 
     /** QOL-CANDIDATES-HELP: the verdicts of the last build, for the help block */
@@ -486,12 +499,20 @@ public class CandidatesScreenTable extends VisTable {
     }
 
     private <T extends Actor> void put(T cell, int col) {
-        rows.add(cell).left().top().width((wideList ? COL_W_WIDE : COL_W)[col]);
+        rows.add(cell).left().top().width(colW()[col]);
     }
 
-    /** the list index of the column that is {@code col} in the narrow list */
+    /** the list index of the column that is {@code col} in the narrow list (RES-04c: the wide list also has asks and
+     *  stands-out columns after the committee's) */
     private int at(int col) {
-        return wideList && col >= 4 ? col + 2 : col;
+        if (!wideList || col < 4) {
+            return col;
+        }
+        return col < 6 ? col + 2 : col + (standCol ? 4 : 3);
+    }
+
+    private float[] colW() {
+        return standCol ? COL_W_WIDER : wideList ? COL_W_WIDE : COL_W;
     }
 
     /** @return the men in the order shown; the rows (one line each) are in {@link #rows} */
@@ -503,6 +524,7 @@ public class CandidatesScreenTable extends VisTable {
         rows.setName("cand-rows");
         verdictRows = new ArrayList<>();
         wideList = com.rndmodgames.futtoboru.ui.UiScale.isWide();
+        standCol = com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= 2000;
         String[] headers = { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
                 "candidates_col_position", "candidates_col_trainer", "candidates_col_committee",
                 "candidates_col_tip", "shortlist_col_action" };
@@ -512,11 +534,19 @@ public class CandidatesScreenTable extends VisTable {
         if (wideList) {
             headers = new String[] { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
                     "candidates_col_position", "table_club", "candidates_col_origin", "candidates_col_trainer",
-                    "candidates_col_committee", "candidates_col_tip", "shortlist_col_action" };
+                    "candidates_col_committee", "candidates_col_asks", "candidates_col_tip", "shortlist_col_action" };
             sorts = new CandidateListData.Column[] { CandidateListData.Column.PICK, CandidateListData.Column.NAME,
                     CandidateListData.Column.AGE, CandidateListData.Column.POSITION, null, null,
-                    CandidateListData.Column.TRAINER, CandidateListData.Column.COMMITTEE,
+                    CandidateListData.Column.TRAINER, CandidateListData.Column.COMMITTEE, null,
                     CandidateListData.Column.TIP, null };
+            if (standCol) { // the stands-out column sits after the asks
+                java.util.List<String> h = new ArrayList<>(java.util.Arrays.asList(headers));
+                h.add(9, "candidates_col_standout");
+                headers = h.toArray(new String[0]);
+                java.util.List<CandidateListData.Column> sl = new ArrayList<>(java.util.Arrays.asList(sorts));
+                sl.add(9, null);
+                sorts = sl.toArray(new CandidateListData.Column[0]);
+            }
         }
         for (int h = 0; h < headers.length; h++) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
@@ -602,9 +632,10 @@ public class CandidatesScreenTable extends VisTable {
                 club.setColor(UiTheme.color("text.secondary"));
                 clickToOpen(club, p);
                 put(club, 4);
-                VisLabel from = oneLine(origin(c, person));
+                // FIX-FONT-LEAK: the origin wraps in its column (at the real fonts the longest needs 342 of 270 px)
+                VisLabel from = new WrapLabel(origin(c, person));
+                from.setWrap(true);
                 from.setColor(UiTheme.color("text.secondary"));
-                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(from, origin(c, person));
                 clickToOpen(from, p);
                 put(from, 5);
             }
@@ -615,6 +646,22 @@ public class CandidatesScreenTable extends VisTable {
                     : r.favoured() ? "state.positive" : "text.secondary"));
             clickToOpen(committee, p);
             put(committee, at(5));
+            if (wideList) { // RES-04c: what he asks (stored in the row when the list was built) and what stands out in him
+                VisLabel asks = oneLine(com.rndmodgames.localization.GameFormat.money(
+                        com.rndmodgames.futtoboru.data.ContractBand.ofShillings(r.asked())));
+                asks.setColor(UiTheme.color(v.committee().wage() == CandidateOpinions.Wage.OVER ? "state.warning"
+                        : "text.secondary"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tip(asks, "tip_candidates_col_asks");
+                clickToOpen(asks, p);
+                put(asks, 8);
+                if (standCol) {
+                    VisLabel stands = oneLine(standsOut(r));
+                    stands.setColor(UiTheme.color("text.secondary"));
+                    com.rndmodgames.futtoboru.ui.UiTooltips.tipText(stands, standsOut(r));
+                    clickToOpen(stands, p);
+                    put(stands, 9);
+                }
+            }
             // R-05: who tipped him
             ShortlistEntry entry = r.entry();
             boolean tippedBy = v.tipped() && entry != null;
@@ -643,7 +690,7 @@ public class CandidatesScreenTable extends VisTable {
                         updateDynamicComponents();
                     }
                 });
-                rows.add(add).left().top().width((wideList ? COL_W_WIDE : COL_W)[at(7)]);
+                rows.add(add).left().top().width(colW()[at(7)]);
             }
             rows.row();
         }
@@ -830,7 +877,7 @@ public class CandidatesScreenTable extends VisTable {
             out.add(new Row(c, report, new CandidateOpinions.Verdict(trainer, favour, tipped,
                     CandidateOpinions.score(trainer, favour, tipped,
                             CandidateOpinions.talk(save, currentClub, p, c, game.random())), false), entry,
-                    CandidateOpinions.judges(report, keeper), false));
+                    CandidateOpinions.judges(report, keeper), false, wanted));
         }
         double[] scores = new double[out.size()];
         int[] levels = new int[out.size()];
@@ -842,7 +889,7 @@ public class CandidatesScreenTable extends VisTable {
             Row r = out.get(i);
             CandidateOpinions.Verdict v = r.v();
             out.set(i, new Row(r.c(), r.report(), new CandidateOpinions.Verdict(v.trainer(), v.committee(),
-                    v.tipped(), v.score(), true), r.entry(), r.judges(), false));
+                    v.tipped(), v.score(), true), r.entry(), r.judges(), false, r.asked()));
         }
         boolean[] eligible = new boolean[out.size()];
         for (int i = 0; i < out.size(); i++) {
@@ -852,7 +899,7 @@ public class CandidatesScreenTable extends VisTable {
         int fav = CandidateOpinions.favoured(scores, eligible);
         if (fav >= 0) {
             Row r = out.get(fav);
-            out.set(fav, new Row(r.c(), r.report(), r.v(), r.entry(), r.judges(), true));
+            out.set(fav, new Row(r.c(), r.report(), r.v(), r.entry(), r.judges(), true, r.asked()));
         }
         return out;
     }

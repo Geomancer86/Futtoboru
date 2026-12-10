@@ -169,6 +169,9 @@ public class StaffScreenTable extends VisTable {
         VisTable who = new VisTable(true);
         who.add(Cards.prose(row.holder() != null ? row.holder() : LanguageModLoader.getValue("staff_overview_vacant"),
                 row.vacant() ? "state.warning" : "text.primary")).left();
+        if (beside) {
+            who.row(); // FIX-FONT-LEAK: name and verdict side by side need 271 of the 240 px column at the real fonts
+        }
         if (row.skillWords() != null) {
             who.add(PerceptionCard.verdict(row.skillWords(), row.stars(), null, false)).left();
         }
