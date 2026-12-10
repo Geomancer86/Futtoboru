@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.preseason;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
 import java.util.ArrayList;
@@ -129,7 +130,7 @@ public final class Preseason {
                 "msg_preseason_welcome_text", owner(game), members.toString().trim(), ground,
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance() != null ? club.getClubBalance() : java.math.BigDecimal.ZERO),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club))); // FIX-WAGEBAND65
-        m.setPlainTextMessage(m.getPlainTextMessage() + practiceParagraph(game, club, today));
+        LetterTokens.append(m, practiceParagraph(game, club, today)); // LINK-ALL-03: keeps the letter's spans
         m.setActionScreen(GameScreenId.COMMITTEE);
         return m;
     }
@@ -256,8 +257,8 @@ public final class Preseason {
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.getValue(KEYS.get(item.id())[0]));
-        m.setPlainTextMessage(LanguageModLoader.format(KEYS.get(item.id())[1],
-                GameFormat.mediumDate(firstMatch.toLocalDate()), club.getName()));
+        LetterTokens.set(m, LanguageModLoader.format(KEYS.get(item.id())[1],
+                GameFormat.mediumDate(firstMatch.toLocalDate()), LetterTokens.club(club)));
         m.setActionScreen(item.screen());
         m.setActionData(club.getId());
         m.setIsRead(false);

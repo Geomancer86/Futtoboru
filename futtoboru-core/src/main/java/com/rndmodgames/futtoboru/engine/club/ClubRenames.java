@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.club;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -56,23 +57,23 @@ public final class ClubRenames {
             boolean own = club == mine;
             boolean sameCountry = mine != null && mine.getCountry() != null && club.getCountry() == mine.getCountry();
             if (out != null && (own || sameCountry)) {
-                out.accept(message(own, old, inForce));
+                out.accept(message(own, club, old, inForce));
             }
         }
         return renamed;
     }
 
-    private static Message message(boolean own, String old, String now) {
+    private static Message message(boolean own, Club club, String old, String now) {
         Message m = new Message();
         m.setCategory(MessageCategory.LEAGUE);
         m.setMessageType(MSG_TYPE);
         m.setPriority(own ? MessagePriority.URGENT : MessagePriority.NORMAL);
         if (own) {
             m.setTitle(LanguageModLoader.getValue("club_renamed_own_title"));
-            m.setPlainTextMessage(LanguageModLoader.format("club_renamed_own_body", old, now));
+            LetterTokens.set(m, LanguageModLoader.format("club_renamed_own_body", old, LetterTokens.club(club, now)));
         } else {
             m.setTitle(LanguageModLoader.getValue("club_renamed_title"));
-            m.setPlainTextMessage(LanguageModLoader.format("club_renamed_body", old, now));
+            LetterTokens.set(m, LanguageModLoader.format("club_renamed_body", old, LetterTokens.club(club, now)));
         }
         m.setIsRead(false);
         m.setIsDeleted(false);

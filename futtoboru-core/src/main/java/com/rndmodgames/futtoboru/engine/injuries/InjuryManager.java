@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.injuries;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.List;
@@ -105,7 +106,7 @@ public final class InjuryManager {
         if (messages != null && human && !lines.isEmpty()) {
             Message letter = injuryLetter(game, match, club, lines, day);
             if (!open.isEmpty()) {
-                letter.setPlainTextMessage(letter.getPlainTextMessage() + "\n\n" + LanguageModLoader.format(
+                LetterTokens.append(letter, "\n\n" + LanguageModLoader.format(
                         "treat_letter_ask", GameFormat.mediumDate(open.get(0).getDecideBy().toLocalDate())));
                 ReplyMarks.mark(letter, open.get(0).getDecideBy().toLocalDate());
             }
@@ -120,9 +121,9 @@ public final class InjuryManager {
         String name = nameOf(p);
         String kind = LanguageModLoader.getValue(i.getKindEnum().labelKey());
         if (days <= 0) {
-            return LanguageModLoader.format("msg_injury_line_fit", name, kind, i.getMinute());
+            return LanguageModLoader.format("msg_injury_line_fit", LetterTokens.player(p, name), kind, i.getMinute());
         }
-        return LanguageModLoader.format("msg_injury_line", name, kind, i.getMinute(), days,
+        return LanguageModLoader.format("msg_injury_line", LetterTokens.player(p, name), kind, i.getMinute(), days,
                 GameFormat.mediumDate(day.toLocalDate().plusDays(days)));
     }
 
@@ -132,7 +133,7 @@ public final class InjuryManager {
         Club opponent = game.getClubById(opponentId);
         String against = opponent != null ? opponent.getName() : "";
         StringBuilder text = new StringBuilder(
-                LanguageModLoader.format("msg_injury_text", against, GameFormat.mediumDate(day.toLocalDate())));
+                LanguageModLoader.format("msg_injury_text", LetterTokens.club(opponent), GameFormat.mediumDate(day.toLocalDate())));
         text.append("\n\n");
         for (String l : lines) {
             text.append(l).append("\n");
@@ -178,7 +179,8 @@ public final class InjuryManager {
                     messages.deliverMessage(letter(MSG_FIT_AGAIN,
                             LanguageModLoader.format("msg_injury_fit_title", nameOf(p),
                                     GameFormat.mediumDate(today.toLocalDate())),
-                            LanguageModLoader.format(ill ? "msg_flu_fit_text" : "msg_injury_fit_text", nameOf(p),
+                            LanguageModLoader.format(ill ? "msg_flu_fit_text" : "msg_injury_fit_text",
+                                    LetterTokens.player(p, nameOf(p)),
                                     injury.getDaysOut() != null ? injury.getDaysOut() : 0)));
                 }
             }
@@ -208,7 +210,7 @@ public final class InjuryManager {
         m.setMessageType(type);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(title);
-        m.setPlainTextMessage(text);
+        LetterTokens.set(m, text); // LINK-ALL-03: the builders mark the names
         m.setIsRead(false);
         m.setIsDeleted(false);
         return m;
