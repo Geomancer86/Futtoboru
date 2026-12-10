@@ -27,12 +27,12 @@ import com.rndmodgames.futtoboru.ui.TacticBoardPanel;
 
 /**
  * REV65-11: a disc dragged off its spot on the board moves within its place's bounds, the tactic keeps the offset, the
- * inspector says why in words, Shift+arrow and the reset button work, the keeper stays home; it fits 1280x720 and
- * 960x540.
+ * inspector says why in words, Shift+arrow and the reset button work, the keeper stays home; it fits 1280x720, 1920x1080 and
+ * 2560x1440.
  */
 class TacticBoardOffsetTest extends ScreenHarness {
 
-    private static final float[][] SIZES_2 = { { 1280, 720, 1 }, { 960, 540, 1 } };
+    private static final float[][] SIZES_2 = { { 1280, 720, 1 }, { 1920, 1080, 1 }, { 2560, 1440, 1 } };
     private static final int SLOT = 7; // inside right of the 2-3-5
 
     @Test
