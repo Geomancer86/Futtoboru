@@ -15,8 +15,9 @@
     "https://www.rsssf.org/tablesa/arg67.html",
     "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
   ],
-  "notes": "ARG67-08 (D85, ARGENTINA_1967): the 1967 start, Primera A 22 (the Metropolitano's two zones) + B 21 + C 17 + D 22 of the AFA pyramid, the 1965 pack's clubs and grounds carried (a club new since 1965 comes from staging), the interior clubs of the Nacional in the world, in no league; the regional leagues of 1967 as names-only editions; every squad 20+ men (ARG67-08c: 29 Primera and regional clubs carry every man printed in their 1967 AFA line-ups, each a new sourced record under the identity rule; the other clubs keep carried and generated men, D65), director tecnico and comision president generated per club, money in m$n carried from the 1965 pack as placeholders (D30). The calendar opens on the Metropolitano's printed day, 3 March 1967; the Nacional follows on 8 September.",
+  "notes": "ARG67-08 (D85, ARGENTINA_1967): the 1967 start, Primera A 22 (the Metropolitano's two zones) + B 21 + C 17 + D 22 of the AFA pyramid, the 1965 pack's clubs and grounds carried (a club new since 1965 comes from staging), the interior clubs of the Nacional in the world, in no league; the regional leagues of 1967 as names-only editions; every squad 20+ men (generated men, D65: no 1967 squad is sourced under the identity rule), director tecnico and comision president generated per club, money in m$n carried from the 1965 pack as placeholders (D30). The calendar opens on the Metropolitano's printed day, 3 March 1967; the Nacional follows on 8 September.",
   "files": [
+    "aliases.json",
     "clubs.json",
     "grounds.json",
     "people.json",
