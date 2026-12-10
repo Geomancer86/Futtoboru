@@ -82,6 +82,19 @@ public final class ListControls<C> {
         return line;
     }
 
+    /** UXP-02: the modern place filtered on (its id), null = every place or an era with lines only */
+    public String placeId() {
+        return placeId;
+    }
+
+    /** UXP-02: clears every filter (the "show everyone" a list offers when its filter leaves nothing) */
+    public void clearFilters() {
+        line = null;
+        place = null;
+        placeId = null;
+        favouredOnly = false;
+    }
+
     public boolean sorts(C c) {
         return c != null && c == column;
     }
