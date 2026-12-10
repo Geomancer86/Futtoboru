@@ -147,6 +147,13 @@ public class HistoryScreenTable extends VisTable {
             none.setWrap(true);
             none.setColor(UiTheme.color("text.secondary"));
             content.add(none).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm")).row();
+            // RES-03c: a club's first season has its own record, founding, ground and results to show
+            SaveGame first = game.getSession().getGame();
+            com.rndmodgames.futtoboru.ui.CardFlow own = com.rndmodgames.futtoboru.tables.club.FirstSeasonCards.build(
+                    game.getSession(), first != null ? first.getCurrentClub() : null, menuManager);
+            if (own != null) {
+                content.add(own).left().growX().pad(UiTheme.space("sm")).row();
+            }
             addMeetings(); // LG-1892g: a meeting is on the record before the first table is final
             return;
         }
