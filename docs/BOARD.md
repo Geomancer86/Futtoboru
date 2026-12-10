@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| SIGN-FOLLOW (SigningView state saved, where-line links) | BOOK3PRO | `b3/SIGN-FOLLOW` | 2026-12-10 |
+| UXP-10 Tactics (B3 next 6i) | BOOK3PRO | `b3/UXP-10` | 2026-12-10 |
 | UXP-09 Home (B3 next 6i) | BOOK3PRO | `b3/UXP-09` | 2026-12-10 |
 | SP-REGISTER (sp_sp/sp_la to usted: 366 SpanishRegisterTest keys) | BOOK3PRO | `b3/SP-REGISTER` | 2026-12-10 |
 
