@@ -5,6 +5,7 @@ import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Authority;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Message;
@@ -12,6 +13,7 @@ import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
 import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
 
 /**
@@ -35,12 +37,17 @@ public final class LetterTokens {
     private static final String LEAGUE = "L";
     private static final String CUP = "K";
     private static final String BODY = "A";
+    private static final String COUNTRY = "Y";
 
     private LetterTokens() {
     }
 
     /** what a span points at: exactly one field is set */
-    public record Target(Player player, Club club, Person person, League league, Competition cup, Authority body) {
+    public record Target(Player player, Club club, Person person, League league, Competition cup, Authority body,
+            Country country) {
+        public Target(Player player, Club club, Person person, League league, Competition cup, Authority body) {
+            this(player, club, person, league, cup, body, null);
+        }
     }
 
     /** a resolved span of the text: {@code [start, end)} */
@@ -75,6 +82,11 @@ public final class LetterTokens {
 
     public static String authority(Authority a, String shown) {
         return token(BODY, a != null ? a.getDataId() : null, shown);
+    }
+
+    /** LINK-ALL-02: a country named in a letter (opens the country page); a country without a data id stays plain */
+    public static String country(Country c, String shown) {
+        return token(COUNTRY, c != null ? c.getDataId() : null, shown);
     }
 
     private static String token(String kind, Object id, String shown) {
@@ -174,6 +186,11 @@ public final class LetterTokens {
         if (BODY.equals(kind)) {
             Authority a = Mentions.authorityOf(game, id);
             return a == null ? null : new Target(null, null, null, null, null, a);
+        }
+        if (COUNTRY.equals(kind)) {
+            DatabaseLoader db = DatabaseLoader.getInstance();
+            Country c = db != null ? db.getCountryByDataId(id) : null;
+            return c == null ? null : new Target(null, null, null, null, null, null, c);
         }
         long n = Long.parseLong(id);
         switch (kind) {

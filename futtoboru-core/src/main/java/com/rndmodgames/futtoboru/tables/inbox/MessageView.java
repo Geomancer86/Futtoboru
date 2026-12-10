@@ -65,6 +65,10 @@ final class MessageView {
         /** LINK-ALL-01: a cup named in a letter's text (default: nothing opens) */
         default void cup(Competition c) {
         }
+
+        /** LINK-ALL-02: a country named in a letter's text (default: nothing opens) */
+        default void country(com.rndmodgames.futtoboru.data.Country c) {
+        }
     }
 
     /** the opener that shows the page through the game's menu; null for a null menu (names stay plain text) */
@@ -101,6 +105,11 @@ final class MessageView {
             @Override
             public void cup(Competition c) {
                 EntityLink.openCup(menu, c);
+            }
+
+            @Override
+            public void country(com.rndmodgames.futtoboru.data.Country c) {
+                EntityLink.openCountry(menu, c);
             }
         };
     }
@@ -250,6 +259,8 @@ final class MessageView {
             return () -> menu.league(t.league());
         } else if (t.cup() != null) {
             return () -> menu.cup(t.cup());
+        } else if (t.country() != null) {
+            return () -> menu.country(t.country());
         }
         return () -> menu.authority(t.body());
     }

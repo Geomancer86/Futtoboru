@@ -452,7 +452,7 @@ public final class Poaching {
             Signings.post(game, own, now, Signings.MSG_VOTE,
                     LanguageModLoader.format("signing_vote_title", CandidateSources.name(p.getPerson())),
                     LanguageModLoader.format(vote.approved() ? "signing_vote_yes_body" : "signing_vote_no_body",
-                            CandidateSources.name(p.getPerson()), Signings.money(weeklyPence),
+                            LetterTokens.player(p, CandidateSources.name(p.getPerson())), Signings.money(weeklyPence),
                             com.rndmodgames.futtoboru.engine.finances.BookMoney.text(own, vote.bandWeekly()), vote.yes(), vote.no()));
         }
         if (!vote.approved()) {

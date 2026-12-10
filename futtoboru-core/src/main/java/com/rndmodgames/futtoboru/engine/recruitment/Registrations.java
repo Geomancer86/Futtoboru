@@ -7,6 +7,7 @@ import java.util.Comparator;
 import java.util.List;
 
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.recruitment.Candidate;
 import com.rndmodgames.futtoboru.data.recruitment.PoolRegion;
@@ -345,7 +346,8 @@ public final class Registrations {
     public static void councilLetter(SaveGame game, Club club, Club from, Player p, String why, LocalDateTime now) {
         String name = CandidateSources.name(p.getPerson());
         String key = why == null ? "signing_council_yes_body" : "signing_council_no_body";
-        String body = LanguageModLoader.format(key, name, club.getName(), from != null ? from.getName() : "-");
+        String body = LanguageModLoader.format(key, LetterTokens.player(p, name), LetterTokens.club(club),
+                from != null ? LetterTokens.club(from) : "-");
         if (why != null) {
             body += " " + LanguageModLoader.getValue(why);
         }

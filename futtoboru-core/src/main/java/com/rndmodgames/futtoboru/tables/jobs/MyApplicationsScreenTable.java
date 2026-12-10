@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.tables.jobs;
 
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
@@ -112,7 +113,7 @@ public class MyApplicationsScreenTable extends VisTable {
             }
             
             applicationsListTable.row();
-            applicationsListTable.add(new WrapLabel(club.getName())).width(UiTheme.size("col.wide"));
+            applicationsListTable.add(EntityLink.toClub(menuManager, club, club.getName())).width(UiTheme.size("col.wide"));
             applicationsListTable.add(new WrapLabel(
                     com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession))).width(UiTheme.size("col.label"));
             
