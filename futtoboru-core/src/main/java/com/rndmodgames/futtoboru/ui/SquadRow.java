@@ -47,9 +47,11 @@ public class SquadRow extends VisTable {
 
     /** RES-02: the width a place word needs on the board's small type (the column is as wide as the longest word) */
     public static float placeWordWidth(String placeWord) {
-        VisLabel probe = new VisLabel(""); // the font of a label, measured whole (a WrapLabel's preferred width is capped)
+        // the label font measured whole with a GlyphLayout (a WrapLabel's preferred width is capped), no label built
+        com.badlogic.gdx.graphics.g2d.BitmapFont font = VisUI.getSkin()
+                .get(com.badlogic.gdx.scenes.scene2d.ui.Label.LabelStyle.class).font;
         com.badlogic.gdx.graphics.g2d.GlyphLayout layout = new com.badlogic.gdx.graphics.g2d.GlyphLayout(
-                probe.getStyle().font, placeWord == null ? "" : placeWord);
+                font, placeWord == null ? "" : placeWord);
         float w = layout.width * UiTheme.fontScale("board.small");
         return Math.max(UiTheme.size("board.place.w"), w + UiTheme.space("g1"));
     }
