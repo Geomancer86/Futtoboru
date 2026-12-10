@@ -160,6 +160,7 @@ public class MainGameScreen implements Screen {
         }
         contentPanel.add(contentScroll).grow();
         gameWindowTable.add(contentPanel).grow();
+        mainGameMenu.setTickerHost(contentPanel); // CT-02: the Continue ticker covers the main area
 
         // Initialize Toast Manager
         toastManager = new ToastManager(stage);
@@ -186,6 +187,11 @@ public class MainGameScreen implements Screen {
     /** UX-01: the trail of pages under the top bar */
     private com.rndmodgames.futtoboru.ui.BreadcrumbBar breadcrumbBar;
     private VisTable contentPanel;
+
+    /** CT-02 tests: the main area the Continue ticker covers */
+    com.badlogic.gdx.scenes.scene2d.Actor contentPanel() {
+        return contentPanel;
+    }
 
     /** U-20h: the theme of the front end, held while the screen lives; a new theme or UI scale builds a new screen */
     private ShellSkin skin;

@@ -74,6 +74,7 @@ public class PreferencesManager {
 	/** FIN-WORDS: "enabled" shows today's value of a sum on hover (an anachronism); off by default */
 	public static final String GAME_TODAY_VALUE_PREF = "game.today_value";
 	public static final String GAME_RESULTS_DIGEST_PREF = "game.results_digest";
+	public static final String GAME_CONTINUE_FEED_PREF = "game.continue_feed";
 	/** ARG-PLAY-4: "disabled" hides the "(about £X)" line of a non-£ career; on by default */
 	public static final String GAME_POUND_LINE_PREF = "game.pound_line";
 	/** QM-01 (D82 Q-7): "disabled" hides the quiet record marks (estimated, N of M from the record ...); on by default */
@@ -464,6 +465,19 @@ public class PreferencesManager {
 
 		com.rndmodgames.futtoboru.system.GameOptions.setResultsDigest(on);
 		updateUserPreference(GAME_RESULTS_DIGEST_PREF, on ? ENABLED : DISABLED);
+	}
+
+	/** CT-02: the live feed of the Continue ticker; on by default */
+	public boolean getContinueFeed() {
+
+		return !DISABLED.equals(prefs.getString(GAME_CONTINUE_FEED_PREF, null));
+	}
+
+	/** CT-02: saves the feed choice and applies it at once */
+	public void updateContinueFeed(boolean on) {
+
+		com.rndmodgames.futtoboru.system.GameOptions.setContinueFeed(on);
+		updateUserPreference(GAME_CONTINUE_FEED_PREF, on ? ENABLED : DISABLED);
 	}
 
 	/** DESK-01d (kept): true in the figures mode */

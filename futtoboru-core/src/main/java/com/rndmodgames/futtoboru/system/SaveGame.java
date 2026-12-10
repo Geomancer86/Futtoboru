@@ -936,6 +936,11 @@ public class SaveGame implements Serializable {
         return offers;
     }
 
+    /** @return CT-02: the registrations, or null when none were ever filed (does not create the list) */
+    public List<com.rndmodgames.futtoboru.data.recruitment.Registration> peekRegistrations() {
+        return registrations;
+    }
+
     /** @return the R-07 registrations (never null) */
     public List<com.rndmodgames.futtoboru.data.recruitment.Registration> getRegistrations() {
         if (registrations == null) {

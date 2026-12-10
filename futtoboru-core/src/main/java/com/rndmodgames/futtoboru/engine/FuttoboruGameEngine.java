@@ -1398,6 +1398,7 @@ public class FuttoboruGameEngine {
         progress.dayStarted(current.toLocalDate());
         day.messagesAtStart = messageCount();
         day.injuredAtStart = injuredCount();
+        day.registrationsAtStart = progress == ContinueProgress.NONE ? 0 : registrationCount();
         if (player != null) {
             // PERF-2: the player's match is the day's first task; not collected again (recorded first in finishDay)
             day.player = player;
@@ -2275,6 +2276,7 @@ public class FuttoboruGameEngine {
         ContinueProgress progress = ContinueProgress.NONE;
         int messagesAtStart;
         int injuredAtStart;
+        int registrationsAtStart;
         int matchesFound;
         int matchesSimulated;
 
@@ -2319,6 +2321,41 @@ public class FuttoboruGameEngine {
         return all == null ? 0 : all.size();
     }
 
+    /** CT-02: registrations filed so far (a signing is one); read without creating the list. */
+    private int registrationCount() {
+        List<com.rndmodgames.futtoboru.data.recruitment.Registration> all = gameInstance.getCurrentGame().peekRegistrations();
+        return all == null ? 0 : all.size();
+    }
+
+    /** CT-02: the day's new signings (any club, not refused) to the sink as TRANSFER entries: "Name (Club)". */
+    private void postTransfers(DayAdvance day) {
+        SaveGame game = gameInstance.getCurrentGame();
+        List<com.rndmodgames.futtoboru.data.recruitment.Registration> all = game.peekRegistrations();
+        if (all == null) {
+            return;
+        }
+        for (int i = Math.max(0, day.registrationsAtStart); i < all.size(); i++) {
+            com.rndmodgames.futtoboru.data.recruitment.Registration r = all.get(i);
+            if (r == null || com.rndmodgames.futtoboru.data.recruitment.Registration.REFUSED.equals(r.getStatus())) {
+                continue;
+            }
+            Club club = r.getClub() != null ? game.getClubById(r.getClub()) : null;
+            String man = "";
+            if (club != null && club.getPlayers() != null) {
+                for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+                    if (p != null && p.getId() != null && p.getId().equals(r.getPlayer())) {
+                        com.rndmodgames.futtoboru.data.Person who = p.getPerson();
+                        man = who == null ? "" : ((who.getName() == null ? "" : who.getName()) + " "
+                                + (who.getLastname() == null ? "" : who.getLastname())).trim();
+                        break;
+                    }
+                }
+            }
+            day.progress.event(ContinueProgress.Kind.TRANSFER, 1,
+                    club != null && club.getName() != null ? man + " (" + club.getName() + ")" : man);
+        }
+    }
+
     /** The men of the secretary's club out injured now. */
     private int injuredCount() {
         Club mine = gameInstance.getCurrentGame().getCurrentClub();
@@ -2340,6 +2377,7 @@ public class FuttoboruGameEngine {
         }
         day.progress.event(ContinueProgress.Kind.MESSAGES, messageCount() - day.messagesAtStart, "");
         day.progress.event(ContinueProgress.Kind.INJURY, injuredCount() - day.injuredAtStart, "");
+        postTransfers(day);
         day.progress.dayEnded();
     }
 
