@@ -24,7 +24,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 |---|---|---|---|---|
 | 1 | LOAD-H1 (D31, M) | Start-up never freezes: the splash/save-load build steps (people, seasons, clubs) run off the render thread or in <=50 ms sub-steps; the bar names the step + counts; seeded build unchanged | Opus (threads + determinism) | docs/design/PLAYTEST_70816602.md §1; producer playtest bugs 1-2 · claimed B3 `b3/LOAD-H1-H2` |
 | 2 | LOAD-H2 (D31, S) | Per-man DEBUG lines of data.generation off by default; one INFO line per load step with count + ms | Sonnet | same §1 · claimed B3 `b3/LOAD-H1-H2` |
-| 3 | TB-R0 (M) | Static mock of the final tactics board look (layout A; drawn pitch, round tokens, glow sprites, panel styling) for producer sign-off before TB-R1..R3 | Opus | §3; futtoboru-private/tactics-ui/ |
+| 3 | TB-R0 (M) | Static mock of the final tactics board look (layout A; drawn pitch, round tokens, glow sprites, panel styling) for producer sign-off before TB-R1..R3 | Opus | §3; futtoboru-private/tactics-ui/ · claimed B3 `b3/TB-R0` |
 | 4 | TB-R1 (M) | Pitch drawn into a cached texture per skin (full markings), replaces the rectangle lines in TacticBoard.draw | Sonnet | §3, after TB-R0 sign-off |
 | 5 | TB-R2 (M) | Round player tokens (club colours, place word, name plate, role pill), selected ring/shadow, drag ghost, radial fit-glow sprite, swap tween; replaces the VisTable discs | Sonnet | §3, after TB-R1 |
 | 6 | TB-R3 (M) | Panels to the mock: squad rows, inspector card, slim gauges, spacing grid + type sizes; headless screenshots at 3 sizes + layout tests | Sonnet | §3, after TB-R2 |
