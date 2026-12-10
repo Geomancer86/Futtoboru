@@ -37,8 +37,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | 6g | LINK-ALL-02 (M) | Guard test: no screen shows a known entity name as a plain label; convert the offenders it finds | Sonnet | §4, fix-UI-classes-at-root |
 | 6h | HELP-CTX-01 (M) | "?" panel per screen (what / what you can do / why) from language fragments + tooltips on every column header, gauge and greyed action | Sonnet | §4 |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox, Squad, Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
-| 7 | CT-01 (M) | Continue progress sink: the day loop posts day/fixtures planned/fixture done (result)/events, AI fixtures too; estimate = days and fixtures | Sonnet | §2; producer bug 3 · claimed B3 `b3/CT-01` |
-| 8 | CT-02 (M) | Continue ticker panel: target line, estimated bar, live feed (results, events) at a readable pace that skips to the end; preference to hide | Sonnet | §2, after CT-01 |
+| 8 | CT-02 (M) | Continue ticker panel: target line, estimated bar, live feed (results, events) at a readable pace that skips to the end; preference to hide | Sonnet | §2, after CT-01 · claimed B3 `b3/CT-02` |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
