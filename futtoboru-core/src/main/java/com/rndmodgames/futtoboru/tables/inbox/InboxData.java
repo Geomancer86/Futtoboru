@@ -170,6 +170,40 @@ public final class InboxData {
         return out;
     }
 
+    /** UXP-01: the letters of one kind (null: every kind), in the order given. */
+    public static List<Message> ofKind(List<Message> shown, Kind kind) {
+        if (kind == null) {
+            return shown;
+        }
+        List<Message> out = new ArrayList<>();
+        for (Message m : shown) {
+            if (kindOf(m) == kind) {
+                out.add(m);
+            }
+        }
+        return out;
+    }
+
+    /**
+     * UXP-01: the letters that wait on the secretary's answer first (read or not), the rest after them, each part in the
+     * order it came in (a stable split).
+     */
+    public static List<Message> answersFirst(SaveGame game, List<Message> shown, LocalDate today) {
+        if (game == null || today == null) {
+            return shown;
+        }
+        List<Message> asking = new ArrayList<>();
+        List<Message> rest = new ArrayList<>();
+        for (Message m : shown) {
+            (ReplyMarks.awaiting(game, m, today) ? asking : rest).add(m);
+        }
+        if (asking.isEmpty()) {
+            return shown;
+        }
+        asking.addAll(rest);
+        return asking;
+    }
+
     /** QOL-14: the filed letters, newest first (ties: highest id first). */
     public static List<Message> filed(List<Message> all) {
         List<Message> out = new ArrayList<>();
