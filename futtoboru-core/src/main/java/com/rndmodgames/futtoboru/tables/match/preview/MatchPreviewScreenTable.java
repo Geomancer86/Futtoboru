@@ -249,14 +249,20 @@ public class MatchPreviewScreenTable extends VisTable {
         buildStrength(home, homeSheet, away, awaySheet);
 
         // REF-01 (D46): the referee and the two umpires, each in words and stars as the secretary knows them
-        page.row();
-        page.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
+        // RES-03c: at 1900+ the officials and the scout's cards take a third pane (the hub and the elevens fill 1500)
+        VisTable extra = left != null && com.rndmodgames.futtoboru.ui.UiScale.isWide() ? new VisTable() : null;
+        VisTable cards = extra != null ? extra : page;
+        if (extra != null) {
+            extra.top().left();
+        }
+        cards.row();
+        cards.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
 
         // GP-03a: the chief scout's order and his reports on the other side
         VisTable scoutCard = ScoutCard.card(save, match, Futtoboru.randomOf(game), this::updateDynamicComponents);
         if (scoutCard != null) {
-            page.row();
-            page.add(scoutCard).center().padTop(UiTheme.space("sm"));
+            cards.row();
+            cards.add(scoutCard).center().padTop(UiTheme.space("sm"));
         }
 
         // TAC65-13: the two elevens side by side where the panel has room, the away eleven under the home one where
@@ -271,7 +277,8 @@ public class MatchPreviewScreenTable extends VisTable {
             elevens.top().left();
             elevens.add(homeColumn).top().left().padRight(UiTheme.space("md"));
             elevens.add(awayColumn).top().left();
-            this.add(new com.rndmodgames.futtoboru.ui.SideBySide(left, elevens, UiTheme.space("md"), 0f, false))
+            Actor main = new com.rndmodgames.futtoboru.ui.SideBySide(left, elevens, UiTheme.space("md"), 0f, false);
+            this.add(extra != null ? new com.rndmodgames.futtoboru.ui.SideBySide(main, extra, UiTheme.space("md"), 0f, false) : main)
                     .top().left().growX().padTop(UiTheme.space("sm"));
             page = this;
             return;
@@ -1577,7 +1584,7 @@ public class MatchPreviewScreenTable extends VisTable {
                 }
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
-            column.add(man).left().fillX().width(UiTheme.size("preview.col.name") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 1.7f : 1f)); // RES-03a: room at 1600+
+            column.add(man).left().fillX().width(UiTheme.size("preview.col.name") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 1.35f : 1f)); // RES-03a: room at 1600+; RES-03c: less, so a third pane of cards fits at 1920
             VisLabel pos = new WrapLabel(slotShort.get(slot)); // TAC65-13, POS-c: the day's place, REV65-01b short
             UiTooltips.tipText(pos, slotNames.get(slot));
             pos.setColor(UiTheme.color("text.secondary"));
