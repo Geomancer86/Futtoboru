@@ -31,7 +31,18 @@
         "https://en.wikipedia.org/wiki/Deepdale_(stadium)"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Preston North End v Arsenal, First Division. Quote: \"The record league attendance for Preston North End at Deepdale is 42,684 v Arsenal in the First Division, 23 April 1938.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 32000,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "wellington-road",
@@ -43,13 +54,27 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["capacity", "annualRent"],
+    "estimates": [
+      "capacity",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Wellington_Road_(Perry_Barr)",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Aston_Villa_F.C._season",
       "https://avdb.co.uk/game/40"
     ],
-    "notes": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd)."
+    "notes": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): 26,849 (Ultimate Directory) is the record crowd for the FA Cup tie with Preston on 7 Jan 1888, estimated at 20,000 to 30,000 by AVDB, when the crowd overran the ground; it is not a capacity. Capacity set to 20,000 (game estimate: the low end of that crowd).",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 38400,
+        "landValue": 16000,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "dudley-road",
@@ -61,10 +86,23 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Dudley_Road",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Wolverhampton_Wanderers_F.C._season"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 25600,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -77,7 +115,9 @@
     "landValue": 3000,
     "ownedByClub": false,
     "annualRent": 250,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Ewood_Park",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Blackburn_Rovers_F.C._season"
@@ -92,6 +132,17 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 2) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 48000,
+        "landValue": 19200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -104,11 +155,26 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["value", "landValue", "annualRent"],
+    "estimates": [
+      "value",
+      "landValue",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Leamington_Road"
     ],
-    "notes": "Capacity set to the record crowd; value, landValue and annualRent are game estimates (not sourced), in line with the other grounds of the period."
+    "notes": "Capacity set to the record crowd; value, landValue and annualRent are game estimates (not sourced), in line with the other grounds of the period.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 32000,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "pikes-lane",
@@ -120,10 +186,23 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Pike%27s_Lane",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Bolton_Wanderers_F.C._season"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 25600,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -139,6 +218,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Stoney_Lane",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 32000,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -151,10 +241,23 @@
     "landValue": 1500,
     "ownedByClub": false,
     "annualRent": 150,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Thorneyholme_Road",
       "https://en.wikipedia.org/wiki/Accrington_F.C."
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 19200,
+        "landValue": 9600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -167,7 +270,9 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 100,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Anfield",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Everton_F.C._season",
@@ -192,7 +297,18 @@
         "https://en.wikipedia.org/wiki/Anfield"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Liverpool v Wolverhampton Wanderers. Quote: \"61,905 (Liverpool v Wolverhampton Wanderers, 2 February 1952)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 38400,
+        "landValue": 16000,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "turf-moor",
@@ -204,7 +320,9 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Turf_Moor",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Burnley_F.C._season"
@@ -228,7 +346,18 @@
         "https://en.wikipedia.org/wiki/Turf_Moor"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Burnley v Huddersfield Town, FA Cup 3rd round. Quote: \"54,775 (Burnley vs Huddersfield Town, 23 February 1924)\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 28800,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "racecourse-ground",
@@ -240,14 +369,27 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/County_Cricket_Ground,_Derby",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Derby_County_F.C._season",
       "https://derbyshireccc.com/history-of-the-county-ground/",
       "https://en.wikipedia.org/wiki/Derby_Racecourse"
     ],
-    "notes": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds; docs/data/history/clubs/derby-county.md): the old description told the Baseball Ground's story; replaced with the County Ground's."
+    "notes": "H-01b (docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds; docs/data/history/clubs/derby-county.md): the old description told the Baseball Ground's story; replaced with the County Ground's.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 25600,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "trent-bridge",
@@ -259,10 +401,23 @@
     "landValue": 2500,
     "ownedByClub": false,
     "annualRent": 300,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Trent_Bridge",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Notts_County_F.C._season"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 32000,
+        "landValue": 16000,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -275,7 +430,10 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 50,
-    "estimates": ["landValue", "annualRent"],
+    "estimates": [
+      "landValue",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Victoria_Ground",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Stoke_F.C._season",
@@ -292,6 +450,17 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 16000,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -304,10 +473,23 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Vincent_Square",
       "https://en.wikipedia.org/wiki/Old_Westminsters_F.C."
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -320,10 +502,23 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Slough_Town_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Swifts_F.C."
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 5100,
+        "landValue": 2600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -336,10 +531,23 @@
     "landValue": 300,
     "ownedByClub": false,
     "annualRent": 30,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Brighton_College",
       "https://en.wikipedia.org/wiki/Old_Brightonians_F.C."
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 3200,
+        "landValue": 1900,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -365,6 +573,17 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 16000,
+        "landValue": 6400,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -377,9 +596,22 @@
     "landValue": 1000,
     "ownedByClub": false,
     "annualRent": 100,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Nottingham_Forest_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 12800,
+        "landValue": 6400,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -392,12 +624,25 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
-    "notes": "H-01b (docs/data/history/clubs/linfield.md): Linfield moved here in 1889 (in 1888-89 they were at the Meadow, `the-meadow-belfast`); was opened 1886."
+    "notes": "H-01b (docs/data/history/clubs/linfield.md): Linfield moved here in 1889 (in 1888-89 they were at the Meadow, `the-meadow-belfast`); was opened 1886.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "the-meadow-belfast",
@@ -409,11 +654,27 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
-    "estimates": ["capacity", "value", "landValue", "annualRent"],
+    "estimates": [
+      "capacity",
+      "value",
+      "landValue",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Linfield_F.C."
     ],
-    "notes": "H-01b (docs/data/history/clubs/linfield.md): Linfield's 1888-89 ground. Opened = the club's founding year (1886); capacity and value, landValue and annualRent are game estimates (not sourced), copied from the ground this season used before H-01b (`ulsterville-avenue`)."
+    "notes": "H-01b (docs/data/history/clubs/linfield.md): Linfield's 1888-89 ground. Opened = the club's founding year (1886); capacity and value, landValue and annualRent are game estimates (not sourced), copied from the ground this season used before H-01b (`ulsterville-avenue`).",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "archway-ground",
@@ -425,9 +686,22 @@
     "landValue": 200,
     "ownedByClub": false,
     "annualRent": 20,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_Albion_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 3200,
+        "landValue": 1300,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -439,11 +713,27 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
-    "estimates": ["capacity", "value", "landValue", "annualRent"],
+    "estimates": [
+      "capacity",
+      "value",
+      "landValue",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Witton_F.C."
     ],
-    "notes": "Opening year and capacity not found; capacity, value, landValue and annualRent are game estimates."
+    "notes": "Opening year and capacity not found; capacity, value, landValue and annualRent are game estimates.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 2600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hawthorne-road",
@@ -460,7 +750,18 @@
       "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)#Grounds",
       "https://en.wikipedia.org/wiki/Bootle_F.C._(1879)"
     ],
-    "notes": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880."
+    "notes": "H-01b (docs/data/history/clubs/bootle.md; docs/data/history/GROUNDS_1888-89.md): Bootle's football use from 1884 per the ground article (1883 per the club article); was 1880.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 12800,
+        "landValue": 6400,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "maidstone-road-ground",
@@ -472,12 +773,25 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.#Grounds"
     ],
-    "notes": "H-01b (docs/data/history/clubs/chatham-town.md; docs/data/history/GROUNDS_1888-89.md): Chatham moved here in 1889 and enclosed it with a seated pavilion for GBP 125 (in 1888-89 they played on the Lines, `great-lines-chatham`); was opened 1882."
+    "notes": "H-01b (docs/data/history/clubs/chatham-town.md; docs/data/history/GROUNDS_1888-89.md): Chatham moved here in 1889 and enclosed it with a seated pavilion for GBP 125 (in 1888-89 they played on the Lines, `great-lines-chatham`); was opened 1882.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "great-lines-chatham",
@@ -488,13 +802,27 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 0,
-    "estimates": ["value", "landValue"],
+    "estimates": [
+      "value",
+      "landValue"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Chatham_Town_F.C.",
       "https://en.wikipedia.org/wiki/South_Shore_F.C.",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_West_Bromwich_Albion_F.C._season"
     ],
-    "notes": "H-01b (docs/data/history/clubs/chatham-town.md; docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): Chatham's 1888-89 ground; moved to Maidstone Road in 1889 after the FA required enclosed grounds. No gate could be taken here; the model has no 'no admission' flag, so capacity is copied from `maidstone-road-ground` and annualRent is 0 (Army land); value and landValue are game estimates. Opened year not found."
+    "notes": "H-01b (docs/data/history/clubs/chatham-town.md; docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): Chatham's 1888-89 ground; moved to Maidstone Road in 1889 after the FA required enclosed grounds. No gate could be taken here; the model has no 'no admission' flag, so capacity is copied from `maidstone-road-ground` and annualRent is 0 (Army land); value and landValue are game estimates. Opened year not found.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "south-shore-ground",
@@ -509,6 +837,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Blackpool_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/South_Shore_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -524,7 +863,18 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)"
     ],
-    "notes": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90."
+    "notes": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md): first match 30 Aug 1889 (was opened 1880, Clee Park's year); Grimsby's ground from 1889-90.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 25600,
+        "landValue": 9600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "clee-park",
@@ -536,13 +886,28 @@
     "landValue": 1500,
     "ownedByClub": true,
     "annualRent": 0,
-    "estimates": ["value", "landValue", "annualRent"],
+    "estimates": [
+      "value",
+      "landValue",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Grimsby_Town_F.C.",
       "https://en.wikipedia.org/wiki/Abbey_Park_(Grimsby)",
       "https://gtfc.co.uk/?p=493"
     ],
-    "notes": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): Grimsby's 1888-89 ground (Abbey Park's first match was 30 Aug 1889). Capacity = the 1889 FA Cup crowd (exact capacity not found); value, landValue and annualRent are game estimates (not sourced), copied from the ground this season used before H-01b (`abbey-park`)."
+    "notes": "H-01b (docs/data/history/clubs/grimsby-town.md; docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): Grimsby's 1888-89 ground (Abbey Park's first match was 30 Aug 1889). Capacity = the 1889 FA Cup crowd (exact capacity not found); value, landValue and annualRent are game estimates (not sourced), copied from the ground this season used before H-01b (`abbey-park`).",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 25600,
+        "landValue": 9600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "blue-house-field",
@@ -554,10 +919,23 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.",
       "https://en.wikipedia.org/wiki/Sunderland_Albion_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 12800,
+        "landValue": 5100,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -570,10 +948,23 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Halliwell_F.C.",
       "https://en.wikipedia.org/wiki/Halliwell_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 7700,
+        "landValue": 3800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -589,6 +980,17 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.",
       "https://en.wikipedia.org/wiki/Crewe_Alexandra_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 16000,
+        "landValue": 6400,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -601,10 +1003,23 @@
     "landValue": 500,
     "ownedByClub": false,
     "annualRent": 50,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Charterhouse_School",
       "https://en.wikipedia.org/wiki/Old_Carthusians_F.C."
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 6400,
+        "landValue": 3200,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -617,9 +1032,22 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Derby_Junction_F.C."
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 5100,
+        "landValue": 2600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -632,12 +1060,25 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.",
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C.#Grounds"
     ],
-    "notes": "H-01b (docs/data/history/clubs/notts-rangers.md; docs/data/history/GROUNDS_1888-89.md): Notts Rangers left it for Meadow Lane in Sep 1886 (`meadow-lane-1886` is their 1888-89 ground); Notts County used it as a second ground."
+    "notes": "H-01b (docs/data/history/clubs/notts-rangers.md; docs/data/history/GROUNDS_1888-89.md): Notts Rangers left it for Meadow Lane in Sep 1886 (`meadow-lane-1886` is their 1888-89 ground); Notts County used it as a second ground.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 7700,
+        "landValue": 3800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "meadow-lane-1886",
@@ -649,11 +1090,27 @@
     "landValue": 600,
     "ownedByClub": false,
     "annualRent": 60,
-    "estimates": ["capacity", "value", "landValue", "annualRent"],
+    "estimates": [
+      "capacity",
+      "value",
+      "landValue",
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Notts_Rangers_F.C."
     ],
-    "notes": "H-01b (docs/data/history/clubs/notts-rangers.md; docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): Notts Rangers moved here in Sep 1886 (Athletic News per H-02). Whether it is the site of Notts County's later Meadow Lane (1910) is not confirmed. Capacity and value, landValue and annualRent are game estimates (not sourced), copied from the ground this season used before H-01b (`castle-ground`)."
+    "notes": "H-01b (docs/data/history/clubs/notts-rangers.md; docs/data/history/GROUNDS_1888-89.md on ws/H-02-grounds): Notts Rangers moved here in Sep 1886 (Athletic News per H-02). Whether it is the site of Notts County's later Meadow Lane (1910) is not confirmed. Capacity and value, landValue and annualRent are game estimates (not sourced), copied from the ground this season used before H-01b (`castle-ground`).",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 7700,
+        "landValue": 3800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "olive-grove",
@@ -665,9 +1122,22 @@
     "landValue": 2000,
     "ownedByClub": false,
     "annualRent": 200,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Olive_Grove"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 32000,
+        "landValue": 12800,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -680,10 +1150,23 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.",
       "https://en.wikipedia.org/wiki/Birmingham_St_George%27s_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 12800,
+        "landValue": 5100,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -696,10 +1179,23 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.",
       "https://en.wikipedia.org/wiki/Long_Eaton_Rangers_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 5100,
+        "landValue": 2600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -714,6 +1210,17 @@
     "annualRent": 0,
     "sources": [
       "https://en.wikipedia.org/wiki/Muntz_Street"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 28800,
+        "landValue": 11500,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -726,12 +1233,25 @@
     "landValue": 800,
     "ownedByClub": false,
     "annualRent": 80,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Walsall_F.C.#Grounds",
       "https://en.wikipedia.org/wiki/Walsall_F.C."
     ],
-    "notes": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year)."
+    "notes": "H-01b (docs/data/history/clubs/walsall.md): used by both parent clubs (Walsall Town, Walsall Swifts) since April 1881; was 1888 (the merger year).",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 12800,
+        "landValue": 5100,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "heeley-ground",
@@ -743,10 +1263,23 @@
     "landValue": 400,
     "ownedByClub": false,
     "annualRent": 40,
-    "estimates": ["annualRent"],
+    "estimates": [
+      "annualRent"
+    ],
     "sources": [
       "https://en.wikipedia.org/wiki/Heeley_F.C.",
       "https://en.wikipedia.org/wiki/Heeley_F.C.#Grounds"
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "value": 5100,
+        "landValue": 2600,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -761,7 +1294,16 @@
       "https://en.wikipedia.org/wiki/1889_FA_Cup_final",
       "https://en.wikipedia.org/wiki/1888%E2%80%9389_Preston_North_End_F.C._season"
     ],
-    "notes": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue, no club's home. Capacity = the 1889 final crowd (22,250 to 27,000 in the sources; 25,000 taken), not a measured capacity. No value, land value or rent: no club rents it in the game."
+    "notes": "P2-14 (H-02 research: docs/data/history/GROUNDS_1888-89.md): a neutral FA Cup venue, no club's home. Capacity = the 1889 final crowd (22,250 to 27,000 in the sources; 25,000 taken), not a measured capacity. No value, land value or rent: no club rents it in the game.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "bramall-lane",
@@ -794,7 +1336,16 @@
         "https://en.wikipedia.org/wiki/Bramall_Lane"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Sheffield United v Leeds United, FA Cup 5th round. Quote: \"The record attendance at the ground is 68,287, set during an FA Cup fifth round tie between Sheffield United and Leeds United on 15 February 1936.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "underwood-park",
@@ -805,7 +1356,16 @@
       "https://en.wikipedia.org/wiki/Abercorn_F.C."
     ],
     "capacity": 5000,
-    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "whitefield-park",
@@ -816,7 +1376,16 @@
       "https://en.wikipedia.org/wiki/Cambuslang_F.C."
     ],
     "capacity": 5000,
-    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "celtic-park-1888",
@@ -828,7 +1397,16 @@
     ],
     "notes": "R-07: built by volunteers within six months of the club's formation; Celtic's first match there 28 May 1888 (5-2 v Rangers); Scotland v Ireland played there 28 March 1891. The annual rent rose from 50 to 450 pounds, which forced Celtic out in 1892. Capacity, stands and landlord not given. R-23: annual rent 50 pounds until the landlord raised it to 450 pounds, which forced the club out in 1892 (the page does not date the rise or name the landlord). The replacement ground, the new Celtic Park on a disused brickyard at Janefield Street about 200 yards away, opened 20 August 1892 v Renton (staged as celtic-park-1892). | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
     "annualRent": 50,
-    "capacity": 5000
+    "capacity": 5000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "gourlay-park",
@@ -838,7 +1416,16 @@
       "https://en.wikipedia.org/wiki/Cowlairs_F.C."
     ],
     "capacity": 5000,
-    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "boghead-park",
@@ -859,6 +1446,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
       }
     ]
   },
@@ -891,7 +1487,16 @@
         "https://en.wikipedia.org/wiki/Tynecastle_Park"
       ],
       "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Heart of Midlothian v Rangers, Scottish Cup. Quote: \"Tynecastle's record attendance was achieved in 1932, when 53,396 attended a Scottish Cup tie against Rangers.\"."
-    }
+    },
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "ibrox-park-1887",
@@ -902,7 +1507,16 @@
       "https://en.wikipedia.org/wiki/Ibrox_Stadium"
     ],
     "notes": "R-07: opening match 20 August 1887, an 8-1 defeat v Preston North End, a crowd of over 15,000 and the game abandoned after 70 minutes by a pitch invasion; three Scotland internationals and the 1890 Scottish Cup final were played there; last match 9 December 1899. Capacity and rent not given. R-23: Rangers came from Kinning Park (Clydesdale Cricket Club's ground), left February 1887 when the landlords planned to develop the site, and shared Cathkin Park with Third Lanark for the rest of 1886-87. Wikipedia names no owner, rent or capacity for the first Ibrox. | R-77: last match 9 December 1899; the second Ibrox (ibrox-park-1899) opened on 30 December 1899. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "tontine-park",
@@ -913,7 +1527,16 @@
       "https://en.wikipedia.org/wiki/Renton_F.C."
     ],
     "notes": "R-23: Renton moved there in 1878; no capacity, record, landlord or rent given by Wikipedia. Built over for housing in 1928. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "west-march",
@@ -925,7 +1548,16 @@
       "https://en.wikipedia.org/wiki/Love_Street_(stadium)"
     ],
     "notes": "R-23: the Westmarch Estate on Greenhill Road, two pitches, a grandstand and a pavilion; the move to Love Street followed a landlord's 100 per cent rent increase (the rent itself is not given). Love Street (opened 1894) is staged as love-street. | SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
-    "capacity": 5000
+    "capacity": 5000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "cathkin-park-old",
@@ -949,6 +1581,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -960,7 +1601,16 @@
       "https://en.wikipedia.org/wiki/Vale_of_Leven_F.C."
     ],
     "capacity": 5000,
-    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate."
+    "notes": "SCO-1890: capacity 5000 is a placeholder (D30): no 1890s capacity was found; the game needs one for the gate.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hurlford-ground",
@@ -969,7 +1619,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hurlford"
     ],
-    "notes": "PACK-89: generated ground for hurlford 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground."
+    "notes": "PACK-89: generated ground for hurlford 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "raith-rovers-ground",
@@ -978,7 +1637,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Raith_Rovers_F.C."
     ],
-    "notes": "PACK-89: generated ground for raith-rovers 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground."
+    "notes": "PACK-89: generated ground for raith-rovers 1890-91 (placeholder, D30/D67): no source named where the club played; a club in the world needs a ground.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "mossend-park",
@@ -989,7 +1657,16 @@
       "https://en.wikipedia.org/wiki/Mossend_Swifts_F.C."
     ],
     "notes": "R-29: no capacity, landlord or rent found. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 2000
+    "capacity": 2000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "links-park-1887",
@@ -1011,6 +1688,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -1023,7 +1709,16 @@
       "https://en.wikipedia.org/wiki/Ayr_United_F.C."
     ],
     "notes": "R-38: 1888 from the page's ground list. Earlier Springvale Park 1879-84 and Beresford Park 1884-88. No capacity or rent. | R-77: home of Ayr United (ayr-united) from the 1910 merger; the Wikipedia page says the first match was a 3-0 win over Aston Villa (by Ayr FC, no date), capacity now 10,185. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 3000
+    "capacity": 3000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "langlands-park",
@@ -1033,7 +1728,16 @@
       "https://en.wikipedia.org/wiki/Linthouse_F.C."
     ],
     "notes": "R-38: opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 2500
+    "capacity": 2500,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "raploch-park",
@@ -1043,7 +1747,16 @@
       "https://en.wikipedia.org/wiki/Royal_Albert_F.C."
     ],
     "notes": "R-38: opening year and capacity not given; 5,000 is a crowd, not a capacity. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 5000
+    "capacity": 5000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "well-village-cricket-field",
@@ -1053,7 +1766,16 @@
       "https://en.wikipedia.org/wiki/Moffat_F.C."
     ],
     "notes": "R-38: opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 2000
+    "capacity": 2000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "thistle-park-paisley",
@@ -1063,7 +1785,16 @@
       "https://en.wikipedia.org/wiki/Dykebar_F.C."
     ],
     "notes": "R-38: the rent of a cricket ground was one cause of the club's end in 1894-95. Opening year, capacity and rent not given. FIX-RED486: capacity generated (placeholder, D67); no source gave one.",
-    "capacity": 5000
+    "capacity": 5000,
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "alloa-athletic-ground",
@@ -1072,7 +1803,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Alloa_Athletic_F.C."
     ],
-    "notes": "START-89: generated ground for alloa-athletic 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for alloa-athletic 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "bank-park",
@@ -1082,7 +1822,16 @@
       "https://en.wikipedia.org/wiki/Leith_Athletic_F.C."
     ],
     "capacity": 3000,
-    "notes": "START-89: capacity generated (placeholder, D67); no source gave one."
+    "notes": "START-89: capacity generated (placeholder, D67); no source gave one.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "hampden-park-1884",
@@ -1106,6 +1855,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 3) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -1115,7 +1873,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Hibernian_F.C."
     ],
-    "notes": "START-89: generated ground for hibernian 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for hibernian 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "kilbirnie-ground",
@@ -1124,7 +1891,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Kilbirnie"
     ],
-    "notes": "START-89: generated ground for kilbirnie 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for kilbirnie 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "merchiston-park",
@@ -1146,6 +1922,15 @@
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 4) for the 1965-66 start."
       }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
     ]
   },
   {
@@ -1155,7 +1940,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Motherwell_F.C."
     ],
-    "notes": "START-89: generated ground for motherwell 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for motherwell 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "partick-thistle-ground",
@@ -1164,7 +1958,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Partick_Thistle_F.C."
     ],
-    "notes": "START-89: generated ground for partick-thistle 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for partick-thistle 1889-90 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "greenock-morton-ground",
@@ -1173,7 +1976,16 @@
     "sources": [
       "https://en.wikipedia.org/wiki/Greenock_Morton_F.C."
     ],
-    "notes": "START-89: generated ground for greenock-morton 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+    "notes": "START-89: generated ground for greenock-morton 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches.",
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
+      }
+    ]
   },
   {
     "id": "rugby-park-1877",
@@ -1194,6 +2006,15 @@
           "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
         ],
         "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
+      }
+    ],
+    "tenureHistory": [
+      {
+        "from": 1965,
+        "owned": true,
+        "annualRent": 0,
+        "confidence": "placeholder",
+        "notes": "ENGREV-13/21 (D30): the club owns its ground in the 1965 start season (clubs of that day mostly did; the owner is not researched per club); value and land at 1965 money (price index x6.40 of 1888)."
       }
     ]
   }

@@ -1214,6 +1214,7 @@ public class DatabaseLoader {
             stadium.setLandValue(g.decimal("landValue"));
             stadium.setOwned(g.bool("ownedByClub", false));
             stadium.setAnnualRent(g.decimal("annualRent"));
+            applyTenure(stadium, g, startYear);
             groundsByDataId.put(g.id(), stadium);
         }
     }
@@ -1223,6 +1224,31 @@ public class DatabaseLoader {
      * holds {@code finances/rules.json} {@code default-ground-capacity} (placeholder), so no reader of
      * {@code Stadium.getCapacity()} meets a null.
      */
+    /**
+     * ENGREV-13/21: the ground's tenure in the start season, from its dated {@code tenureHistory} (who owns it, the
+     * rent, the value and the land at that season's money); a ground with no step that early keeps its record's single
+     * figures, as before.
+     */
+    static void applyTenure(Stadium stadium, DataRecord ground, int startYear) {
+        com.rndmodgames.futtoboru.engine.grounds.GroundHistory.Tenure t =
+                com.rndmodgames.futtoboru.engine.grounds.GroundHistory.tenureFor(ground, startYear);
+        if (t == null) {
+            return;
+        }
+        if (t.owned() != null) {
+            stadium.setOwned(t.owned());
+        }
+        if (t.annualRent() != null) {
+            stadium.setAnnualRent(t.annualRent());
+        }
+        if (t.value() != null) {
+            stadium.setValue(t.value());
+        }
+        if (t.landValue() != null) {
+            stadium.setLandValue(t.landValue());
+        }
+    }
+
     private static Integer capacityOf(GameData data, DataRecord ground, int startYear) {
         Integer capacity = ground == null ? null // FOUND-DIV3: a club with no ground in the data
                 : com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(ground, startYear);
@@ -1979,6 +2005,7 @@ public class DatabaseLoader {
             stadium.setLandValue(ground.decimal("landValue"));
             stadium.setOwned(ground.bool("ownedByClub", false));
             stadium.setAnnualRent(ground.decimal("annualRent"));
+            applyTenure(stadium, ground, season);
             stadium.setClubOwnerId(club.getId());
             club.setStadium(stadium);
         } else {
@@ -2050,6 +2077,7 @@ public class DatabaseLoader {
             stadium.setLandValue(ground.decimal("landValue"));
             stadium.setOwned(ground.bool("ownedByClub", false));
             stadium.setAnnualRent(ground.decimal("annualRent"));
+            applyTenure(stadium, ground, year);
         } else {
             stadium.setId(ids.nextId());
             stadium.setName(club.getName() + " Ground");
@@ -2286,6 +2314,7 @@ public class DatabaseLoader {
                 stadium.setLandValue(g.decimal("landValue"));
                 stadium.setOwned(g.bool("ownedByClub", false));
                 stadium.setAnnualRent(g.decimal("annualRent"));
+                applyTenure(stadium, g, startYear);
                 stadium.setClubOwnerId(club.getId());
                 club.setStadium(stadium);
             }

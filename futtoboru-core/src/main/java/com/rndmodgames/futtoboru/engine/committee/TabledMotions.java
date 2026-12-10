@@ -138,7 +138,7 @@ public final class TabledMotions {
     public static int costOf(String kind, boolean amended) {
         String k = votedKind(kind, amended);
         if (GroundWorks.isKind(k)) {
-            return GroundWorks.of(k).costPence();
+            return GroundWorks.priced(k).costPence();
         }
         int full = CommitteeMotion.FRIENDLY_ABROAD.equals(k) ? ABROAD_PENCE
                 : CommitteeMotion.BAN_DRINK.equals(k) ? DRINK_PENCE : 0;

@@ -584,7 +584,11 @@ public class GameData {
                 "estimates", "strs",
                 // GRD-01 (D61 F4): a ground through time (docs/DATA_MODEL.md); all optional
                 "capacityHistory", "list:ground_capacity", "works", "list:ground_work", "recordGate", "obj:ground_record",
-                "closed", "obj:ground_closed", "floodlights", "obj:ground_floodlights");
+                "closed", "obj:ground_closed", "floodlights", "obj:ground_floodlights",
+                // ENGREV-13/21: who owned the ground and what it cost, by season (at that date's money)
+                "tenureHistory", "list:ground_tenure");
+        spec("ground_tenure", "from", "int!", "owned", "bool", "annualRent", "num", "value", "num", "landValue", "num",
+                "confidence", "enum:data_confidence!", "sources", "strs", "notes", "str");
         spec("ground_capacity", "from", "int!", "capacity", "int!", "confidence", "enum:data_confidence!", "sources",
                 "strs", "notes", "str");
         spec("ground_work", "date", "date!", "kind", "str", "name", "str", "places", "int", "confidence",
@@ -3061,6 +3065,7 @@ public class GameData {
         case "ground_record":
         case "ground_closed":
         case "ground_floodlights":
+        case "ground_tenure":
             checkGroundFact(v, specName, where);
             break;
         case "ground":
