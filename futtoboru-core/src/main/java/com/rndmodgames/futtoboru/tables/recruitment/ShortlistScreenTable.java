@@ -69,8 +69,7 @@ public class ShortlistScreenTable extends VisTable {
     private String paperId;
     private String wanted = Advert.ANY;
     /** R-07: the terms being drafted (null = no form open) and the last send's result */
-    private Offer draft;
-    private String result;
+    private Long signing;
     /** PT-C04s: the list's sort and filter; opens in the order the men were listed */
     private final ListControls<CandidateListData.Column> controls = ListControls.forCandidates(null);
 
@@ -153,27 +152,15 @@ public class ShortlistScreenTable extends VisTable {
                 }
             }
         }
-        if (draft != null) {
-            Player man = Shortlists.man(save, draft.getPlayer());
-            if (man == null || man.getPerson() == null) {
-                draft = null;
+        if (signing != null) { // SIGN-UX-01: the Signing view for the man whose Offer was pressed (every route)
+            Player man = Shortlists.manOrClub(save, signing);
+            VisTable view = man != null ? SigningView.view(save, currentClub, man, today, game.random(),
+                    this::updateDynamicComponents) : null;
+            if (view == null) {
+                signing = null;
             } else {
-                content.add(SigningForm.form(save, currentClub, man, draft, result, today, game.random(), r -> {
-                    result = r;
-                    if (Signings.SENT.equals(r)) {
-                        draft = null;
-                    }
-                    updateDynamicComponents();
-                }, () -> {
-                    draft = null;
-                    result = null;
-                    updateDynamicComponents();
-                }, this::updateDynamicComponents)).left().padBottom(UiTheme.space("lg")).row();
+                content.add(view).left().padBottom(UiTheme.space("lg")).row();
             }
-        } else if (result != null) {
-            VisLabel done = new WrapLabel(text(Signings.resultKey(result)));
-            done.setColor(UiTheme.color("text.secondary"));
-            content.add(done).left().row();
         }
         content.add(com.rndmodgames.futtoboru.ui.UiFit.fit(rows(save, list, today))).left().top().row();
         content.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top()
@@ -317,28 +304,14 @@ public class ShortlistScreenTable extends VisTable {
                 offer.addListener(new ChangeListener() {
                     @Override
                     public void changed(ChangeEvent event, Actor actor) {
-                        draft = Signings.redraft(save, currentClub, p, last, today);
-                        NegotiationView.applyDefault(save, currentClub, p, draft, last, today);
-                        result = null;
+                        signing = p.getId();
                         updateDynamicComponents();
                     }
                 });
-                // SIGN-FIX-02: another club's man is bid for on his page: Offer is greyed with a why and a way forward
+                // SIGN-UX-01: Offer opens the Signing view for every route; it shows the gates and why Begin is greyed
                 boolean bidRoute = Signings.bidRoute(whyOffer);
-                if (bidRoute) {
-                    offer.setDisabled(true);
-                    UiTooltips.whyOff(offer, "signfix_offer_off_tip", null);
-                }
                 offerCell.add(offer).left();
-                if (bidRoute) {
-                    offerCell.row();
-                    VisLabel why = new WrapLabel(text("signfix_offer_off"));
-                    why.setWrap(true);
-                    why.setName("whynot-offer");
-                    why.setColor(UiTheme.color("state.negative"));
-                    offerCell.add(why).left().width(UiTheme.size("col.long")).row();
-                    offerCell.add(PlayerLink.to(menuManager, p, text("signfix_offer_page"))).left();
-                } else if (whyOffer != null) {
+                if (!bidRoute && whyOffer != null) {
                     offerCell.row();
                     VisLabel whyLabel = new WrapLabel(text(whyOffer));
                     whyLabel.setWrap(true);

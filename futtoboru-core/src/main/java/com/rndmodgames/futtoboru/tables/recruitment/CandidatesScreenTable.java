@@ -723,13 +723,10 @@ public class CandidatesScreenTable extends VisTable {
             offer.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    if (bidRoute) { // SIGN-FIX-01: another club's man is bid for: the bid form opens here, at once
-                        selected = p.getId();
-                        bidOpen = !p.getId().equals(bidOpen) ? p.getId() : null;
-                        updateDynamicComponents();
-                    } else {
-                        openShortlist();
-                    }
+                    // SIGN-UX-01: one Signing view for every route (a free man, a man at a club, a man abroad), here
+                    selected = p.getId();
+                    bidOpen = !p.getId().equals(bidOpen) ? p.getId() : null;
+                    updateDynamicComponents();
                 }
             });
             actions.add(offer).left();
@@ -748,8 +745,8 @@ public class CandidatesScreenTable extends VisTable {
             pl.setColor(UiTheme.color("accent"));
             t.add(pl).left().width(inner).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
-        if (bidRoute && (p.getId().equals(bidOpen) || BidTalks.agreed(save, currentClub, p) != null)) {
-            VisTable bid = BidForm.form(save, currentClub, p, today, game.random(), this::updateDynamicComponents);
+        if (p.getId().equals(bidOpen) || BidTalks.agreed(save, currentClub, p) != null) {
+            VisTable bid = SigningView.view(save, currentClub, p, today, game.random(), this::updateDynamicComponents);
             if (bid != null) {
                 t.add(Cards.wrap(bid)).left().width(inner).minWidth(WrapLabel.narrowest())
                         .padTop(UiTheme.space("xs")).row();

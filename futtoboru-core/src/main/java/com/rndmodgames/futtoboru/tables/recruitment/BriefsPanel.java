@@ -8,9 +8,11 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Player;
 import com.rndmodgames.futtoboru.data.SigningBrief;
 import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.BriefDesk;
 import com.rndmodgames.futtoboru.engine.recruitment.SigningBriefs;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -31,6 +33,8 @@ public final class BriefsPanel {
     public static final String WITHDRAW_PREFIX = "briefs-withdraw-";
     /** BRIEF-02: {@code briefs-approve-<brief>-<man>}, one click on a shortlisted man */
     public static final String APPROVE_PREFIX = "briefs-approve-";
+    /** SIGN-UX-01: {@code briefs-talk-<brief>-<man>}, opens the Signing view on his page */
+    public static final String TALK_PREFIX = "briefs-talk-";
     public static final String MAN_PREFIX = "briefs-man-";
 
     private BriefsPanel() {
@@ -43,6 +47,12 @@ public final class BriefsPanel {
 
     /** @return the panel for the club; the shortlist's Approve buttons work through {@code root} (BRIEF-02) */
     public static VisTable panel(SaveGame save, Club club, RandomSource root, Runnable refresh) {
+        return panel(save, club, root, null, refresh);
+    }
+
+    /** SIGN-UX-01: with the menu, each shortlisted man also has "Talk it through": the Signing view on his page */
+    public static VisTable panel(SaveGame save, Club club, RandomSource root,
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu, Runnable refresh) {
         VisTable t = new VisTable(true);
         t.setName(NAME);
         VisLabel title = new WrapLabel(LanguageModLoader.getValue("brief_panel_title"));
@@ -71,7 +81,7 @@ public final class BriefsPanel {
                 }
             });
             t.add(withdraw).right().row();
-            shortlist(t, save, b, root, refresh);
+            shortlist(t, save, b, root, menu, refresh);
         }
         VisTextButton file = new VisTextButton(LanguageModLoader.getValue("brief_panel_new"));
         file.setName(NEW);
@@ -86,7 +96,8 @@ public final class BriefsPanel {
     }
 
     /** the desk's shortlist under a brief: each man with his stars and why, and one Approve click */
-    private static void shortlist(VisTable t, SaveGame save, SigningBrief b, RandomSource root, Runnable refresh) {
+    private static void shortlist(VisTable t, SaveGame save, SigningBrief b, RandomSource root,
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu, Runnable refresh) {
         List<Long> men = b.shortlistIds();
         if (men.isEmpty()) {
             return;
@@ -110,7 +121,24 @@ public final class BriefsPanel {
                     refresh.run();
                 }
             });
-            t.add(approve).right().row();
+            VisTable acts = new VisTable(true);
+            if (menu != null) {
+                VisTextButton talk = new VisTextButton(LanguageModLoader.getValue("signux01_talk"));
+                talk.setName(TALK_PREFIX + b.getId() + "-" + man);
+                talk.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        Player p = Shortlists.manOrClub(save, man);
+                        Club mine = save.getCurrentClub();
+                        if (p != null && mine != null) {
+                            com.rndmodgames.futtoboru.tables.widgets.EntityLink.openPlayer(menu, p);
+                        }
+                    }
+                });
+                acts.add(talk);
+            }
+            acts.add(approve);
+            t.add(acts).right().row();
         }
     }
 }
