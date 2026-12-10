@@ -83,6 +83,7 @@ public class StaffScreenTable extends VisTable {
             card.setName(CARD_NAME + i);
             flow.with(card);
         }
+        flow.with(WhoDecidesPanel.card(save, club)); // RES-04b: who holds each power, beside the posts
         content.add(flow).growX().left().padLeft(pad).padRight(pad).padBottom(pad).row();
         content.add().height(UiTheme.space("lg")).row();
     }
