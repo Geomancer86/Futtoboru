@@ -298,7 +298,7 @@ public final class CalendarData {
         }
     }
 
-    private static List<Competition> competitionsOf(SaveGame game) {
+    static List<Competition> competitionsOf(SaveGame game) {
         List<Competition> competitions = new ArrayList<>();
         if (game.getAllLeagues() != null) {
             competitions.addAll(game.getAllLeagues());
@@ -309,7 +309,7 @@ public final class CalendarData {
         return competitions;
     }
 
-    private static Function<Long, String> clubNames(SaveGame game) {
+    static Function<Long, String> clubNames(SaveGame game) {
         return id -> {
             Club c = game.getClubById(id);
             return c == null ? null : c.getShortName() != null ? c.getShortName() : c.getName();
@@ -322,7 +322,7 @@ public final class CalendarData {
                         || (m.getMessageType() != null && m.getMessageType().toUpperCase(Locale.ROOT).contains("AGM")));
     }
 
-    private static List<Match> fixtures(Club club) {
+    static List<Match> fixtures(Club club) {
         List<Match> found = new ArrayList<>();
         for (List<Match> list : Arrays.asList(club.getPlayedMatches(), club.getScheduledMatches(),
                 club.getProposedMatches())) {
@@ -339,7 +339,7 @@ public final class CalendarData {
         return found;
     }
 
-    private static Entry fixtureEntry(Match m, Club club, List<Competition> competitions,
+    static Entry fixtureEntry(Match m, Club club, List<Competition> competitions,
             Function<Long, String> clubName) {
         boolean home = club.getId().equals(m.getHomeClubId());
         boolean away = club.getId().equals(m.getAwayClubId());

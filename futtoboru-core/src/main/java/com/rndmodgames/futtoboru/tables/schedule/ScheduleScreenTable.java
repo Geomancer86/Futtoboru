@@ -38,6 +38,9 @@ public class ScheduleScreenTable extends VisTable {
     /** QOL2-U4: Month / List toggle, kept for the session */
     private boolean listMode;
 
+    /** UXP-07: the competition filter, kept for the session */
+    private final FixturesPanel.View filter = new FixturesPanel.View();
+
     final ArrangeFriendlyTable arrangeFriendlyTable;
     /** QOL-13: the gate book's sort and filter, kept for the session */
     final GateBookCard.View gateBookView = new GateBookCard.View();
@@ -99,7 +102,24 @@ public class ScheduleScreenTable extends VisTable {
             right.add(line).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.space("none"))
                     .padBottom(UiTheme.space("sm")).row();
         }
-        right.add(MonthView.upcomingCard(save, skin, this::open)).growX().row();
+        com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() != null
+                ? game.getGameEngine().getMainMenuManager() : null;
+        boolean none = currentClub == null || CalendarData.fixtures(currentClub).isEmpty();
+        if (none) { // UXP-07: before the list is out: why, and the way forward (the primary button is the Inbox)
+            right.add(FixturesPanel.emptyState(com.rndmodgames.futtoboru.engine.era.EraRules.fixturesDrawn(today,
+                    currentClub != null ? com.rndmodgames.futtoboru.engine.recruitment.TransferDeadline.leagueOf(save, currentClub)
+                            : null), menu))
+                    .growX().padBottom(UiTheme.space("md")).row();
+        }
+        right.add(MonthView.upcomingCard(save, skin, this::open, m -> FixturesPanel.passes(filter, m))).growX().row();
+        if (!none && filter.competition != null && CalendarData.upcomingForGame(save, 400).stream()
+                .noneMatch(d -> d.entry().match() != null && FixturesPanel.passes(filter, d.entry().match()))) {
+            right.add(FixturesPanel.filterEmpty(filter, this::rebuild)).left().padTop(UiTheme.space("xs")).row();
+        }
+        if (!none) {
+            right.add(FixturesPanel.resultsCard(save, currentClub, skin, menu, filter)).growX()
+                    .padTop(UiTheme.space("md")).row();
+        }
         right.add(arrangeFriendlyTable).growX().padTop(UiTheme.space("md")).row();
         if (currentClub != null) { // TOUR-01: the close-season tour (shows only when there is one to show)
             com.rndmodgames.futtoboru.system.DatabaseLoader db = game.getSession().database();
@@ -116,7 +136,11 @@ public class ScheduleScreenTable extends VisTable {
 
         // U-08/PT-D03: the Schedule and the Calendar share one maintained layout (MonthView.page); the day click here
         // picks a date for the arrange-a-friendly form (no onMatch, so the day takes the click).
-        add(MonthView.page(CalendarData.forGame(save, month), month, thisMonth, selectedDate, skin, "calendar_pick_hint",
+        if (currentClub != null) { // UXP-07: the primary action and the competition filter over both columns
+            add(FixturesPanel.topBar(save, currentClub, menu, filter, this::rebuild)).growX()
+                    .pad(UiTheme.space("sm")).row();
+        }
+        add(MonthView.page(FixturesPanel.filter(CalendarData.forGame(save, month), filter), month, thisMonth, selectedDate, skin, "calendar_pick_hint",
                 listMode, list -> {
                     listMode = list;
                     rebuild();
