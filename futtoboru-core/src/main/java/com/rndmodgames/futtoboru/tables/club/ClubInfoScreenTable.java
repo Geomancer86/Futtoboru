@@ -25,6 +25,8 @@ public class ClubInfoScreenTable extends VisTable {
     public static final String HISTORY_CARD = "club.history";
     /** DEPTH-TICKETS: the season-tickets fact (tests find it by name). */
     public static final String TICKETS_NAME = "club-tickets";
+    /** UXP-05: the league link of the club card (tests find it by name) */
+    public static final String LEAGUE_NAME = "club-info-league";
 
 
     // keep track for easy access
@@ -65,6 +67,10 @@ public class ClubInfoScreenTable extends VisTable {
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate()))
                 .colspan(2).growX().pad(gap);
         this.row();
+        // UXP-05: one obvious thing to do (fill a vacant post, else what the committee or board expects) and why
+        if (menu() != null) {
+            this.add(ClubActions.own(currentGame, club, menu())).colspan(2).growX().pad(gap).row();
+        }
 
         // the club: its facts, its money, its staff (R-09: the secretary, who is the player, and the trainer)
         VisTable clubCard = Cards.card();
@@ -81,19 +87,35 @@ public class ClubInfoScreenTable extends VisTable {
                     com.rndmodgames.futtoboru.engine.finances.SeasonTickets.clubFact(club,
                             currentGame.getGameDate().toLocalDate())).setName(TICKETS_NAME);
         }
+        // UXP-05: the league beside the club's facts, a link (its page has the table and the fixtures)
+        com.rndmodgames.futtoboru.data.League inLeague = com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, club);
+        if (inLeague != null && inLeague.getName() != null) {
+            VisLabel leagueLink = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toLeague(menu(), inLeague,
+                    inLeague.getName());
+            leagueLink.setName(LEAGUE_NAME);
+            Cards.fact(clubCard, LanguageModLoader.getValue("club_league"), leagueLink);
+        }
         Cards.sectionKey(clubCard, "club_staff", 2);
         com.rndmodgames.futtoboru.data.Person secretary =
                 com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(currentGame, club);
         String secretaryName = secretary == null ? LanguageModLoader.getValue("club_post_vacant")
                 : secretary == currentGame.getOwner()
                         ? LanguageModLoader.format("club_secretary_you", fullName(secretary)) : fullName(secretary);
-        Cards.fact(clubCard, com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, club) + ":", secretaryName,
-                secretary == null ? "status.vacant" : null);
+        // UXP-05: the men are links to their pages; a vacant post says so, and the action card above fills it
+        String secretaryLabel = com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(currentGame, club) + ":";
+        VisLabel secretaryLink = person(secretary, secretaryName);
+        if (secretary == null) {
+            secretaryLink.setColor(UiTheme.color("status.vacant"));
+        }
+        Cards.fact(clubCard, secretaryLabel, secretaryLink);
         com.rndmodgames.futtoboru.data.Person trainer =
                 com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.trainerOf(currentGame, club);
-        Cards.fact(clubCard, LanguageModLoader.getValue("club_trainer"),
-                trainer == null ? LanguageModLoader.getValue("club_post_vacant") : fullName(trainer),
-                trainer == null ? "status.vacant" : null);
+        VisLabel trainerLink = person(trainer,
+                trainer == null ? LanguageModLoader.getValue("club_post_vacant") : fullName(trainer));
+        if (trainer == null) {
+            trainerLink.setColor(UiTheme.color("status.vacant"));
+        }
+        Cards.fact(clubCard, LanguageModLoader.getValue("club_trainer"), trainerLink);
 
         VisTable stadiumCard = ClubFacts.stadiumCard(club, club,
                 game.getSession().database() == null ? null : game.getSession().database().getGameData(),
@@ -123,6 +145,15 @@ public class ClubInfoScreenTable extends VisTable {
         flow.with(records);
         this.add(flow).colspan(2).growX().top().left().pad(gap);
         this.row();
+    }
+
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menu() {
+        return game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+    }
+
+    /** a man's name as a link to his page ({@code text} plain when there is no man or no menu) */
+    private VisLabel person(com.rndmodgames.futtoboru.data.Person man, String text) {
+        return com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu(), man, text);
     }
 
     private static String fullName(com.rndmodgames.futtoboru.data.Person p) {
