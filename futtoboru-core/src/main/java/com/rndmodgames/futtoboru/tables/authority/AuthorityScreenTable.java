@@ -8,6 +8,7 @@ import java.util.List;
 
 import com.badlogic.gdx.Game;
 import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.LinkLabel;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -119,24 +120,25 @@ public class AuthorityScreenTable extends VisTable {
         content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
         content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
 
+        flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md")).columnCap(780f);
+        content.add(flow).growX().padLeft(pad()).padRight(pad()).padBottom(UiTheme.space("lg")).row();
         section(text("authority_bodies"));
         // FIX-ARG-WORLD: the bodies of the player's own country (the AAFL for an Argentine club)
         com.rndmodgames.futtoboru.system.data.LivingHistoryData bodies = com.rndmodgames.futtoboru.engine.era.Meetings.data();
         String country = clubCountry(currentGame);
         for (String body : AuthorityOverview.bodiesFor(bodies, country, today)) {
-            content.add(bodyRow(body, today, AuthorityOverview.circularCount(era, currentGame, today, body))).growX()
-                .padLeft(pad()).padBottom(UiTheme.space("xs")).row();
+            put(bodyRow(body, today, AuthorityOverview.circularCount(era, currentGame, today, body)));
         }
 
         section(text("authority_your_club"));
-        content.add(clubDealings(club)).growX().padLeft(pad()).row();
+        put(clubDealings(club));
 
         com.rndmodgames.futtoboru.engine.era.MeetingCard card = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(currentGame);
         if (card != null) { // W-06: the next meeting, its motions in words + stars, the last result (none in Sandbox)
             section(text("authority_meeting_card"));
             VisTable cardTable = meetingCard(card);
             cardTable.setName(MEETING_CARD_NAME);
-            content.add(cardTable).growX().padLeft(pad()).row();
+            put(cardTable);
         }
 
         // GB-2: the offices he holds; FIX-ARG-WORLD: only in the country of the League committee and the FA council
@@ -145,7 +147,7 @@ public class AuthorityScreenTable extends VisTable {
             section(text("gb_offices"));
             VisTable offices = officesCard(today);
             offices.setName(OFFICES_CARD_NAME);
-            content.add(offices).growX().padLeft(pad()).row();
+            put(offices);
         }
 
         for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body chaired : bodies.bodies()) { // ASM-13
@@ -153,7 +155,7 @@ public class AuthorityScreenTable extends VisTable {
                 section(LanguageModLoader.format("asm13_desk_title", bodyText(BODY_KEY, chaired.id(), today)));
                 VisTable desk = presidentDesk(chaired);
                 desk.setName(DESK_NAME + chaired.id());
-                content.add(desk).growX().padLeft(pad()).row();
+                put(desk);
             }
         }
 
@@ -161,8 +163,8 @@ public class AuthorityScreenTable extends VisTable {
         for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b : bodies.bodies()) {
             if (com.rndmodgames.futtoboru.engine.era.Presidency.holds(currentGame, b)) {
                 section(com.rndmodgames.localization.LanguageModLoader.format("asm15_section", b.name()));
-                content.add(new AdvisorsPanel(currentGame, bodies, b, today,
-                        Futtoboru.randomOf((Futtoboru) game), this::updateDynamicComponents)).growX().padLeft(pad()).row();
+                put(new AdvisorsPanel(currentGame, bodies, b, today,
+                        Futtoboru.randomOf((Futtoboru) game), this::updateDynamicComponents));
             }
         }
 
@@ -178,33 +180,42 @@ public class AuthorityScreenTable extends VisTable {
             }
             book.add(new RuleBookPanel(com.rndmodgames.futtoboru.engine.era.SandboxRules.picks(currentGame),
                     currentGame, null)).left().padTop(UiTheme.space("sm")).row();
-            content.add(book).growX().padLeft(pad()).row();
+            put(book);
         }
 
         section(text("rules_title")); // W-12: every rule, when and how (all settings)
-        content.add(new RulesOfGamePanel(currentGame)).growX().padLeft(pad()).row();
+        put(new RulesOfGamePanel(currentGame));
 
         section(text("authority_circulars"));
-        content.add(circulars(era, today)).growX().padLeft(pad()).row();
+        put(circulars(era, today));
 
         section(text("authority_rules"));
-        content.add(rules(today)).padLeft(pad()).row();
+        put(rules(today));
 
         section(text("leagues"));
         VisTable leagues = new VisTable(true);
         listActiveLeagues(leagues);
-        content.add(leagues).padLeft(pad()).row();
+        put(leagues);
 
         section(text("teams"));
         VisTable teams = new VisTable(true);
         listActiveTeams(teams);
-        content.add(teams).padLeft(pad()).padBottom(UiTheme.space("lg")).row();
+        put(teams);
     }
 
+    /** RES-03b: starts the next card, headed {@code title}; {@link #put} fills it. Cards flow side by side when wide. */
     private void section(String title) {
-        content.add(CompetitionUi.heading(title)).growX()
-            .pad(UiTheme.space("md"), pad(), UiTheme.space("xs"), pad()).row();
+        cur = Cards.card();
+        cur.add(CompetitionUi.heading(title)).growX().padBottom(UiTheme.space("xs")).row();
+        flow.with(cur);
     }
+
+    private void put(Actor actor) {
+        cur.add(actor).growX().left().row();
+    }
+
+    private VisTable cur;
+    private com.rndmodgames.futtoboru.ui.CardFlow flow;
 
     private VisTable actions(Club club) {
         VisTable row = new VisTable(true);

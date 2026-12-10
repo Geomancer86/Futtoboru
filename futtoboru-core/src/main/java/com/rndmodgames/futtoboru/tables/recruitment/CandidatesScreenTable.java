@@ -94,6 +94,10 @@ public class CandidatesScreenTable extends VisTable {
     /** FIX-UXWALK: the name of a row's trainer cell (his word and stars) */
     static final String TRAINER_CELL = "cand-trainer";
     private static final float[] COL_W = { 36f, 126f, 30f, 46f, 166f, 88f, 72f, 66f };
+    /** RES-03b: from 1600 design px the list adds the club and where he comes from, and a wider name (the cells of the
+     *  columns after the position move two to the right) */
+    private static final float[] COL_W_WIDE = { 36f, 170f, 30f, 46f, 180f, 270f, 166f, 88f, 72f, 66f };
+    private boolean wideList;
 
     /** QOL2-U8: the "?" help block is open */
     private boolean helpOpen;
@@ -476,7 +480,12 @@ public class CandidatesScreenTable extends VisTable {
     }
 
     private <T extends Actor> void put(T cell, int col) {
-        rows.add(cell).left().top().width(COL_W[col]);
+        rows.add(cell).left().top().width((wideList ? COL_W_WIDE : COL_W)[col]);
+    }
+
+    /** the list index of the column that is {@code col} in the narrow list */
+    private int at(int col) {
+        return wideList && col >= 4 ? col + 2 : col;
     }
 
     /** @return the men in the order shown; the rows (one line each) are in {@link #rows} */
@@ -487,12 +496,22 @@ public class CandidatesScreenTable extends VisTable {
         rows.clear();
         rows.setName("cand-rows");
         verdictRows = new ArrayList<>();
+        wideList = com.rndmodgames.futtoboru.ui.UiScale.isWide();
         String[] headers = { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
                 "candidates_col_position", "candidates_col_trainer", "candidates_col_committee",
                 "candidates_col_tip", "shortlist_col_action" };
         CandidateListData.Column[] sorts = { CandidateListData.Column.PICK, CandidateListData.Column.NAME,
                 CandidateListData.Column.AGE, CandidateListData.Column.POSITION, CandidateListData.Column.TRAINER,
                 CandidateListData.Column.COMMITTEE, CandidateListData.Column.TIP, null };
+        if (wideList) {
+            headers = new String[] { "candidates_col_rec", "candidates_col_name", "candidates_col_age",
+                    "candidates_col_position", "table_club", "candidates_col_origin", "candidates_col_trainer",
+                    "candidates_col_committee", "candidates_col_tip", "shortlist_col_action" };
+            sorts = new CandidateListData.Column[] { CandidateListData.Column.PICK, CandidateListData.Column.NAME,
+                    CandidateListData.Column.AGE, CandidateListData.Column.POSITION, null, null,
+                    CandidateListData.Column.TRAINER, CandidateListData.Column.COMMITTEE,
+                    CandidateListData.Column.TIP, null };
+        }
         for (int h = 0; h < headers.length; h++) {
             // U-20: the in-game dress styles the header row (small, dim) and right-aligns the age over its numbers
             // PT-C04s: a click on a heading sorts by it, a second click reverses
@@ -572,13 +591,24 @@ public class CandidatesScreenTable extends VisTable {
                 trainer.add(unseen).left().growX();
             }
             clickToOpen(trainer, p);
-            put(trainer, 4);
+            if (wideList) { // RES-03b: the club he plays for and where he comes from
+                VisLabel club = oneLine(c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club"));
+                club.setColor(UiTheme.color("text.secondary"));
+                clickToOpen(club, p);
+                put(club, 4);
+                VisLabel from = oneLine(origin(c, person));
+                from.setColor(UiTheme.color("text.secondary"));
+                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(from, origin(c, person));
+                clickToOpen(from, p);
+                put(from, 5);
+            }
+            put(trainer, at(4));
             // what the committee makes of him, in one word
             VisLabel committee = oneLine(r.favoured() ? text("u8_favoured") : committeeWord(v.committee()));
             committee.setColor(UiTheme.color(v.committee().wage() == CandidateOpinions.Wage.OVER ? "state.warning"
                     : r.favoured() ? "state.positive" : "text.secondary"));
             clickToOpen(committee, p);
-            put(committee, 5);
+            put(committee, at(5));
             // R-05: who tipped him
             ShortlistEntry entry = r.entry();
             boolean tippedBy = v.tipped() && entry != null;
@@ -590,13 +620,13 @@ public class CandidatesScreenTable extends VisTable {
             }
             tip.setColor(UiTheme.color("text.secondary"));
             clickToOpen(tip, p);
-            put(tip, 6);
+            put(tip, at(6));
             // R-05: on the shortlist, or the one primary action, Add
             if (entry != null && entry.isListed()) {
                 VisLabel listed = oneLine(text("u8_on_list"));
                 listed.setColor(UiTheme.color("text.secondary"));
                 clickToOpen(listed, p);
-                put(listed, 7);
+                put(listed, at(7));
             } else {
                 VisTextButton add = new VisTextButton(text("candidates_add"));
                 com.rndmodgames.futtoboru.ui.UiTooltips.tip(add, "tip_ux_candidates_add");
@@ -607,7 +637,7 @@ public class CandidatesScreenTable extends VisTable {
                         updateDynamicComponents();
                     }
                 });
-                rows.add(add).left().top().width(COL_W[7]);
+                rows.add(add).left().top().width((wideList ? COL_W_WIDE : COL_W)[at(7)]);
             }
             rows.row();
         }

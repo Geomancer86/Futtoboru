@@ -82,7 +82,7 @@ public class RegistrationsScreenTable extends VisTable {
         blocks = new VisTable(true);
         shownSave = save;
         shownToday = today;
-        content.add(blocks).left().row();
+        content.add(blocks).left().growX().row();
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         // UX-02: the filter field and headings are outside the rebuilt blocks, so the field keeps focus
@@ -96,6 +96,12 @@ public class RegistrationsScreenTable extends VisTable {
     }
 
     private VisTable headings;
+    private static final String[] HEADINGS = { "regs_heading_registrations", "regs_heading_approaches",
+        "regs_heading_offers", "regs_heading_trips" };
+    private static final String[] WHATS = { "regs_what_registrations", "regs_what_approaches", "regs_what_offers",
+        "regs_what_trips" };
+    private static final String[] NONES = { "regs_none_registrations", "regs_none_approaches", "regs_none_offers",
+        "regs_none_trips" };
 
     private void renderBlocks() {
         headings.clear();
@@ -109,24 +115,43 @@ public class RegistrationsScreenTable extends VisTable {
         if (nothing) {
             // QOL2-U6: four empty sections under column headers say nothing: one empty state, no headers
             blocks.add(new com.rndmodgames.futtoboru.ui.EmptyState(text("regs_none_title"), text("regs_none_why"),
-                    null, null)).top().left().pad(UiTheme.space("sm"));
+                    null, null)).top().left().pad(UiTheme.space("sm")).row();
+            if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) { // RES-03b: where the room is, the four blocks say what will appear
+                com.rndmodgames.futtoboru.ui.CardFlow idle = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
+                blocks.add(idle).growX().row();
+                for (Section s : Section.values()) {
+                    VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+                    VisLabel h = new WrapLabel(text(HEADINGS[s.ordinal()]));
+                    h.setColor(UiTheme.color("text.heading"));
+                    card.add(h).left().row();
+                    card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(text(WHATS[s.ordinal()]), "text.secondary"))
+                            .left().width(UiTheme.size("text.wrap.narrow") - 120f).minWidth(WrapLabel.narrowest()).row();
+                    VisLabel none = new WrapLabel(text(NONES[s.ordinal()]));
+                    none.setColor(UiTheme.color("text.muted"));
+                    card.add(none).left().padTop(UiTheme.space("xs")).row();
+                    idle.with(card);
+                }
+            }
             return;
         }
         headings.add(sorter.heading("man", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
         headings.add(sorter.heading("other", this::renderBlocks)).left().minWidth(UiTheme.size("col.label"));
         headings.add(sorter.heading("date", this::renderBlocks)).left().minWidth(UiTheme.size("col.wide"));
-        VisTable content = blocks;
-        block(content, save, today, Section.REGISTRATIONS, "regs_heading_registrations", "regs_none_registrations");
-        block(content, save, today, Section.APPROACHES, "regs_heading_approaches", "regs_none_approaches");
-        block(content, save, today, Section.OFFERS, "regs_heading_offers", "regs_none_offers");
-        block(content, save, today, Section.TRIPS, "regs_heading_trips", "regs_none_trips");
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
+        blocks.add(flow).growX().row(); // RES-03b: the four blocks as cards, two across where the window is wide
+        block(flow, save, today, Section.REGISTRATIONS, "regs_heading_registrations", "regs_none_registrations");
+        block(flow, save, today, Section.APPROACHES, "regs_heading_approaches", "regs_none_approaches");
+        block(flow, save, today, Section.OFFERS, "regs_heading_offers", "regs_none_offers");
+        block(flow, save, today, Section.TRIPS, "regs_heading_trips", "regs_none_trips");
     }
 
-    private void block(VisTable content, SaveGame save, LocalDateTime today, Section section, String headingKey,
+    private void block(com.rndmodgames.futtoboru.ui.CardFlow flow, SaveGame save, LocalDateTime today, Section section, String headingKey,
             String noneKey) {
+        VisTable content = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        flow.with(content);
         VisLabel h = new WrapLabel(text(headingKey));
         h.setColor(UiTheme.color("text.heading"));
-        content.add(h).left().padTop(UiTheme.space("lg")).row();
+        content.add(h).left().row();
         List<Row> all = RegistrationsData.rows(save, currentClub, section, today);
         List<Row> rows = sorter.view(all);
         if (rows.isEmpty()) {
