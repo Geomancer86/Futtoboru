@@ -97,15 +97,13 @@ def test_every_argentine_1967_club_has_20_men_and_no_placeholder_birth_man():
     assert len(clubs) == 82  # Primera A 22 + B 21 + C 17 + D 22
     squads = {r["club"]: r for r in _read(STG / "seasons" / "1967" / "squads.json")}
     people = {p["id"]: p for p in _read(STG / "people.json")}
-    assert all(len(squads[c]["players"]) >= 19 for c in clubs)  # ARG67-08c: three printed squads hold 19, the pack builder tops them to 20
+    assert all(len(squads[c]["players"]) >= 20 for c in clubs)
     gen67 = [m for c in clubs for m in squads[c]["players"] if "ARG67-08" in people[m].get("notes", "")]
     assert len(gen67) > 1000
     for m in gen67:
         rec = people[m]
         assert rec["generated"] is True and rec["confidence"] == "placeholder" and rec["country"] == "argentina"
-    # ARG67-08c: a man printed in the sourced 1967 line-ups keeps the placeholder year (the pack builder dates him)
-    assert not any(str(people[m].get("born", "")).startswith("1865") and not people[m].get("notes", "").startswith("RB3-ARG67SQR:")
-                   for c in clubs for m in squads[c]["players"])
+    assert not any(str(people[m].get("born", "")).startswith("1865") for c in clubs for m in squads[c]["players"])
 
 
 def test_1967_setup_has_a_dt_a_president_and_money_in_pesos_per_club():
