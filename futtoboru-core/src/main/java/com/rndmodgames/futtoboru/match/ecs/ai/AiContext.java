@@ -594,7 +594,7 @@ final class AiContext {
     /** TAC66-26: per side, whether the places are in use (to put everything back once the order goes). */
     private final boolean[] interOn = new boolean[2];
     /** TAC66-26: places a man has taken over (covers begun) and swaps for good, both sides, for the report and tests. */
-    long interCovers, interSwaps; public static long DBG_COVERS, DBG_SWAPS, DBG_RETURNS;
+    long interCovers, interSwaps;
 
     /** TAC66-26: how fully a side can play fluid interchange this season (0: before the first row, nothing). */
     double interchangeStrength() {
@@ -682,11 +682,11 @@ final class AiContext {
             if (away < 0 || cover < 0 && covering(t, away)) {
                 continue; // nobody, or a coverer's own place: no chain of covers
             }
-            interSpot(t, s);
-            double d = AiGeometry.dist(body[away].x, body[away].y, spotX, spotY);
+            // the spot of place s: its coverer's anchor while covered (he plays it), else the man's own
+            double d = placeDist(away, cover >= 0 ? cover : away);
             if (cover >= 0) {
                 if (d <= k.returnM()) {
-                    interCover[t][s] = -1; DBG_RETURNS++; // he is back: the coverer goes home
+                    interCover[t][s] = -1; // he is back: the coverer goes home
                 } else if (now - interCoverSince[t][s] >= secondsToTicks(k.swapS())) {
                     // a swap for good: the coverer plays this place, the man who left the coverer's
                     int coverOwn = tc.slotOf[body[cover].slot];
@@ -697,7 +697,7 @@ final class AiContext {
                         interPlays[t][awayOwn] = was;
                         holder[s] = cover;
                         holder[was] = away;
-                        interSwaps++; DBG_SWAPS++;
+                        interSwaps++;
                     }
                     interCover[t][s] = -1;
                 }
@@ -722,9 +722,13 @@ final class AiContext {
                 if (plays == s || covering(t, q) || interCover[t][plays] >= 0 || awayTaken(t, plays)) {
                     continue; // a man already covering, or a man whose own place is covered (away himself)
                 }
-                interSpot(t, plays);
-                double dq = AiGeometry.dist(body[away].x, body[away].y, spotX, spotY);
-                if (dq < bestD && AiGeometry.dist(body[q].x, body[q].y, spotX, spotY) <= k.leaveM()) {
+                int gapLine = lineOf(t, s).ordinal();
+                int hisLine = lineOf(t, plays).ordinal();
+                if (hisLine != gapLine && hisLine != gapLine + 1) {
+                    continue; // only his own line or the line in front drops into a place: no back up to the front
+                }
+                double dq = placeDist(away, q);
+                if (dq < bestD && placeDist(q, q) <= k.leaveM()) {
                     bestD = dq; // the roamer is in his zone and he is at his place, so free to step across
                     best = q;
                     bestPlays = plays;
@@ -734,7 +738,7 @@ final class AiContext {
                 interCover[t][s] = best;
                 interAwayTo[t][s] = bestPlays;
                 interCoverSince[t][s] = now;
-                interCovers++; DBG_COVERS++;
+                interCovers++;
             }
         }
         // the cost in understanding: a man in another's place passes less truly
@@ -757,8 +761,6 @@ final class AiContext {
 
     /** TAC66-26: scratch, who plays each place this tick. */
     private final int[] interHolder = new int[INTER_SLOTS];
-    /** TAC66-26: scratch, the spot of the place {@link #interSpot} worked out (world frame). */
-    private double spotX, spotY;
 
     /** TAC66-26: whether AI player q covers an empty place of side t. */
     private boolean covering(int t, int q) {
@@ -802,33 +804,14 @@ final class AiContext {
     }
 
     /**
-     * TAC66-26: the spot of side t's place s for the interchange (into {@link #spotX}/{@link #spotY}): its depth and
-     * width in this phase (the anchored shapes' duty spot, else the slot's), half the ball's depth on top, a quarter of
-     * its width. A plain reading: the full anchor ({@link OffBallRole#anchor}) has the man's own knobs and moods.
+     * TAC66-26: how far man q stands from the place man r plays, read as r's last shape anchor ({@link #placeX},
+     * {@link #placeY}, written by {@link OffBallRole#anchor} with r's own knobs, duty, line and the ball); 0 before r's
+     * first anchor (he is taken as at his place).
      */
-    private void interSpot(int t, int s) {
-        TeamTacticsComponent tc = tactics[t];
-        com.rndmodgames.futtoboru.match.ecs.body.Shape.Slot sl = tc.slot(s);
-        com.rndmodgames.futtoboru.match.ecs.body.Shape.Anchors an = tc.anchors();
-        int sign = tc.attackSign;
-        boolean attacking = poss != null && poss.lastTouchTeam == t;
-        double depth = sl.depth();
-        double lateral = sl.lateral();
-        if (an != null) {
-            com.rndmodgames.futtoboru.match.ecs.body.Shape.Phase ph = attacking
-                    ? com.rndmodgames.futtoboru.match.ecs.body.Shape.Phase.ATTACK
-                    : com.rndmodgames.futtoboru.match.ecs.body.Shape.Phase.DEFEND;
-            depth = an.depth(s, sl, ph);
-            lateral = an.lateral(s, sl, ph);
-        }
-        double x = -hl + Math.min(depth, 1) * hl + INTER_BALL_SHIFT * sign * ball.x;
-        double y = lateral * hw * 0.9 + INTER_BALL_PULL * sign * ball.y;
-        spotX = sign * AiGeometry.clamp(x, -hl + 5, hl - 7);
-        spotY = sign * AiGeometry.clamp(y, -(hw - 2), hw - 2);
+    private double placeDist(int q, int r) {
+        double x = placeX[r];
+        return Double.isNaN(x) ? 0 : AiGeometry.dist(body[q].x, body[q].y, x, placeY[r]);
     }
-
-    /** TAC66-26 (placeholder D30): the share of the ball's depth and width a place's spot moves with. */
-    static final double INTER_BALL_SHIFT = 0.5, INTER_BALL_PULL = 0.25;
 
     /** TAC66-24: the season's man-marking strength (brains.json {@code manMarking} rows), read once. */
     private double markStrength = Double.NaN;

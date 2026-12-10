@@ -24,8 +24,8 @@ public record InterchangeKnobs(int[] from, double[] strength, double leaveM, dou
         double drainGain, double cohesionCost) {
 
     /** No block: the setting does nothing. */
-    public static final InterchangeKnobs DEFAULT = new InterchangeKnobs(new int[0], new double[0], 16, 20, 8, 12, 0.1,
-            0.5);
+    public static final InterchangeKnobs DEFAULT = new InterchangeKnobs(new int[0], new double[0], 18, 12, 8, 30, 0.2,
+            1.5);
 
     public InterchangeKnobs {
         if (!(from.length == strength.length && leaveM > 0 && leaveM <= 40 && zoneM >= 0 && zoneM <= 40

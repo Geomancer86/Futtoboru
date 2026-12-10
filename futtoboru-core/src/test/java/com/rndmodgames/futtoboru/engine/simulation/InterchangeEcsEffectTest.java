@@ -134,19 +134,6 @@ class InterchangeEcsEffectTest {
                 + " %d completed %.3f, shots %d-%d, goals %d-%d, %d matches", fluid ? "fluid" : "hold", st.gapShare(),
                 st.placeSamples, st.spells, st.spellLength(), st.nearest(), st.reserve(), st.passes, st.completion(),
                 st.shots, st.awayShots, st.goals, st.awayGoals, SEEDS));
-        try {
-            Class<?> c = Class.forName("com.rndmodgames.futtoboru.match.ecs.ai.AiContext");
-            StringBuilder sb = new StringBuilder("DBG");
-            for (String f : new String[] {"DBG_COVERS", "DBG_SWAPS", "DBG_RETURNS"}) {
-                var fl = c.getDeclaredField(f);
-                fl.setAccessible(true);
-                sb.append(' ').append(f).append('=').append(fl.get(null));
-                fl.set(null, 0L);
-            }
-            System.out.println(sb);
-        } catch (ReflectiveOperationException e) {
-            throw new IllegalStateException(e);
-        }
         return st;
     }
 
