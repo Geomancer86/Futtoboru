@@ -1164,6 +1164,20 @@ public class SaveGame implements Serializable {
         return nationalVacancies;
     }
 
+    /**
+     * NAT-ARG67 (D88): the holding "club" of the sourced capped men who play for no club of the world (optional in
+     * the save; null until a side with sourced caps needs one). It is never in the club list, so no AI loop sees it.
+     */
+    private com.rndmodgames.futtoboru.data.Club cappedHolder;
+
+    public com.rndmodgames.futtoboru.data.Club getCappedHolder() {
+        return cappedHolder;
+    }
+
+    public void setCappedHolder(com.rndmodgames.futtoboru.data.Club cappedHolder) {
+        this.cappedHolder = cappedHolder;
+    }
+
     /** @return what the player keeps for his national side (never null, live list; NAT-15) */
     public List<com.rndmodgames.futtoboru.engine.internationals.NationalSideState> getNationalSides() {
         if (nationalSides == null) {

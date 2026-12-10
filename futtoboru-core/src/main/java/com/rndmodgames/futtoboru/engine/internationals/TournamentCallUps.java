@@ -58,7 +58,7 @@ public final class TournamentCallUps {
             Function<String, String> countryName) {
         LocalDate day = today.toLocalDate();
         LocalDate opens = cup.opens();
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, day);
         boolean any = false;
         for (Club club : clubs) {
             for (Player p : men(club)) {

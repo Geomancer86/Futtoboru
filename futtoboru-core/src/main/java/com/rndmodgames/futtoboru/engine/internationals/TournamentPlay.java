@@ -126,7 +126,7 @@ public final class TournamentPlay {
                 continue; // NAT-21: the player's own match is played on his match day
             }
             if (clubs == null) {
-                clubs = ContractManager.uniqueClubs(game);
+                clubs = NationalCapped.uniqueClubs(game, day);
             }
             TournamentState.Match m = play(game, root, f, home, away, now.host(), strength, finalReplay, clubs);
             state.getPlayed().add(m);

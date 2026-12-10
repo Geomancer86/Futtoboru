@@ -41,6 +41,47 @@ public final class NationalHistory {
         }
     }
 
+    /** NAT-ARG67: a printed line-up as history: the day, the opponent, the competition as printed, the XI and the bench. */
+    public record Printed(java.time.LocalDate date, String opponent, String competition, List<String> xi,
+            List<String> subs) {
+    }
+
+    /** NAT-ARG67: how many printed line-ups the page lists. */
+    public static final int PRINTED_SHOWN = 8;
+
+    /**
+     * NAT-ARG67 (D88, read-only): the latest sourced line-ups of {@code country} up to {@code day}, newest first, with
+     * the men's names from their own records. History only: no result is kept and nothing here is replayed (D17).
+     */
+    public static List<Printed> printed(String country, java.time.LocalDate day) {
+        com.rndmodgames.futtoboru.system.data.NationalData nat = CallUps.national();
+        com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
+        List<Printed> out = new ArrayList<>();
+        if (nat == null || country == null) {
+            return out;
+        }
+        java.util.Map<String, String> names = new java.util.HashMap<>();
+        for (com.rndmodgames.futtoboru.system.data.NationalData.Capped c : nat.capped(country)) {
+            Person p = db == null ? null : db.getPersonByDataId(c.person());
+            names.put(c.id(), p == null ? c.id() : name(p, null));
+        }
+        for (com.rndmodgames.futtoboru.system.data.NationalData.Lineup l : nat.lineupsUpTo(country, day)) {
+            if (out.size() >= PRINTED_SHOWN) {
+                break;
+            }
+            out.add(new Printed(l.date(), l.opponent(), l.competition(), named(names, l.xi()), named(names, l.subs())));
+        }
+        return out;
+    }
+
+    private static List<String> named(java.util.Map<String, String> names, List<String> ids) {
+        List<String> out = new ArrayList<>();
+        for (String id : ids) {
+            out.add(names.getOrDefault(id, id));
+        }
+        return out;
+    }
+
     /** How many men each table shows. */
     static final int TABLE_SIZE = 5;
 

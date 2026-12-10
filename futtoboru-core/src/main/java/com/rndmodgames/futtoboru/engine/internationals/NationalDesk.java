@@ -53,7 +53,7 @@ public record NationalDesk(String country, LocalDate since, int confidence, int 
         CallUps.Fixture next = shown.isEmpty() ? null : shown.get(0);
         List<Man> squad = new ArrayList<>();
         if (next != null && next.id() != null) {
-            for (Club club : ContractManager.uniqueClubs(game)) {
+            for (Club club : NationalCapped.uniqueClubs(game, day)) {
                 if (club == null || club.getPlayers() == null) {
                     continue;
                 }

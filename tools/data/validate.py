@@ -1131,6 +1131,17 @@ SPECS = {
                       # NAT-D-ROI: the names the side bore by date (Irish Free State, Eire, Republic of Ireland)
                       "nameHistory": ("list:competition_name", False),
                       "sources": ("strs", True), "notes": ("str", False)},
+    # NAT-ARG67 (D88): a man the sourced line-ups of a side printed; `link` is the club man's data id he was LINKED to by
+    # a printed link (never by name), `person` his own record; in the pool from `from` to `until`
+    "national_capped": {"id": ("str", True), "country": ("ref:country", True), "person": ("ref:person", True),
+                        "link": ("str", False), "club": ("str", False), "from": ("date", True), "until": ("date", True),
+                        "caps": ("int", True), "firstCap": ("date", True), "lastCap": ("date", True),
+                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # NAT-ARG67: a printed line-up, history only (no result kept, D17); xi and subs are `national_capped` ids
+    "national_lineup": {"id": ("str", True), "country": ("ref:country", True), "date": ("date", True),
+                        "opponent": ("str", True), "competition": ("str", True), "venue": ("str", False),
+                        "xi": ("strs", True), "subs": ("strs", False), "confidence": ("enum:data_confidence", True),
+                        "sources": ("strs", True), "notes": ("str", False)},
     "training_rule": {"id": ("str", True), "value": ("num", True), "confidence": ("enum:data_confidence", True),
                       "sources": ("strs", True), "notes": ("str", False)},
     "upbringing": {"style": ("str", True), "tendencies": ("attrs", True), "chance": ("num", True),
@@ -1536,6 +1547,8 @@ PACK_FILES = {
     "internationals/competitions.json": ("international_competition", None),
     "internationals/selection.json": ("national_selection", None),
     "internationals/sides.json": ("national_side", None),
+    "internationals/capped.json": ("national_capped", None),
+    "internationals/lineups.json": ("national_lineup", None),
     "internationals/editions.json": ("tournament_edition", None),
     "internationals/windows.json": ("national_window", None),
     "internationals/posts.json": ("national_posts", None),
@@ -3219,6 +3232,33 @@ def check_national_sides(data, where: str, rep: Report):
             rep.error(f"{w}.strength", "must be from 0 to 1")
 
 
+def check_national_capped(data, where: str, rep: Report):
+    """NAT-ARG67: ids once; the pool span holds the printed caps; caps at least one; sourced."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"capped man `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if isinstance(r.get("caps"), int) and r["caps"] < 1:
+            rep.error(f"{w}.caps", "must be at least 1")
+        if all(isinstance(r.get(k), str) for k in ("from", "until", "firstCap", "lastCap")):
+            if not (date_key(r["from"]) <= date_key(r["firstCap"]) <= date_key(r["lastCap"]) <= date_key(r["until"])):
+                rep.error(w, "`from` <= `firstCap` <= `lastCap` <= `until` must hold")
+
+
+def check_national_lineups(data, where: str, rep: Report):
+    """NAT-ARG67: ids once; an XI of eleven; no score kept (history only, D17)."""
+    seen = set()
+    for r, w in recs(data, where):
+        check_sourced(r, w, rep)
+        if r.get("id") in seen:
+            rep.error(w, f"line-up `{r.get('id')}` is listed twice")
+        seen.add(r.get("id"))
+        if isinstance(r.get("xi"), list) and len(r["xi"]) != 11:
+            rep.error(f"{w}.xi", f"has {len(r['xi'])} men, not 11")
+
+
 def check_bank_rate(data, where: str, rep: Report):
     """FIN-OD: ids once; each series' days in order, each once (ECO-16: one series per `country`, absent = the Bank of
     England's); a rate from 0 to 20 per cent; a source or `placeholder`."""
@@ -3815,6 +3855,8 @@ FILE_CHECKS = {"recruitment/rules.json": check_rule_records, "recruitment/wages.
                "internationals/competitions.json": check_international_competitions,
                "internationals/selection.json": check_national_selection,
                "internationals/sides.json": check_national_sides,
+               "internationals/capped.json": check_national_capped,
+               "internationals/lineups.json": check_national_lineups,
                "internationals/editions.json": check_tournament_editions,
                "internationals/windows.json": check_national_windows,
                "internationals/posts.json": check_national_posts,

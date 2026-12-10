@@ -177,7 +177,7 @@ public final class CallUps {
             return picked;
         }
         LocalDate day = today.toLocalDate();
-        List<Club> clubs = ContractManager.uniqueClubs(game);
+        List<Club> clubs = NationalCapped.uniqueClubs(game, today.toLocalDate());
         Set<String> chosen = new HashSet<>();
         for (Club club : clubs) {
             for (Player p : squad(club)) {
@@ -240,7 +240,7 @@ public final class CallUps {
     static List<Club> withMen(SaveGame game, List<Club> clubs) {
         List<Club> out = new ArrayList<>();
         for (Club c : clubs) {
-            if (com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c)) {
+            if (NationalCapped.isHolder(c) || com.rndmodgames.futtoboru.system.newgame.LeagueDetail.hasMen(game, c)) {
                 out.add(c);
             }
         }
