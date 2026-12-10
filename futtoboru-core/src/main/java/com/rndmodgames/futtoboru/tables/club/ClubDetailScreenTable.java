@@ -301,35 +301,60 @@ public class ClubDetailScreenTable extends VisTable {
         float gap = UiTheme.space("sm");
         VisTable page = new VisTable(true);
         page.top().left();
+        details.setName(POSTS_NAME);
         VisTable front = Cards.card();
         front.add(ClubFrontPage.build(club, game, menuManager)).top().left().growX();
-        page.add(front).colspan(2).top().left().growX().pad(gap).row();
+        // UXP-05: one obvious thing to do with another club (look at its squad; a man without a club: its posts)
+        final VisTable pageRef = page;
+        final com.badlogic.gdx.scenes.scene2d.Actor squad = front.findActor(ClubFrontPage.SQUAD_NAME);
+        boolean hasSquad = squad != null && club.getPlayers() != null && !club.getPlayers().isEmpty();
+        com.rndmodgames.futtoboru.data.League inLeague = com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, club);
+        VisTable actions = ClubActions.other(currentGame, club, inLeague, menuManager,
+                hasSquad ? () -> scrollTo(pageRef, squad) : null, () -> scrollTo(pageRef, details));
+        page.add(actions).top().left().growX().pad(gap).row();
+        page.add(front).top().left().growX().pad(gap).row();
+        // RES-01/UXP-05: the cards side by side in as many columns as the width holds (one column at 1280x720)
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(gap);
+        flow.with(clubCard);
         if (stadiumCard != null) {
-            page.add(clubCard).top().left().growX().uniformX().fillY().pad(gap);
-            page.add(stadiumCard).top().left().growX().uniformX().fillY().pad(gap).row();
-        } else {
-            page.add(clubCard).colspan(2).top().left().growX().pad(gap).row();
+            flow.with(stadiumCard);
         }
-        page.add(details).colspan(2).top().left().growX().pad(gap).row();
+        flow.with(details);
         // DEL-RIV: who answers the club's letters and how good his eye is (the player's own: a link to the Desk)
-        VisTable deskCard = RivalDeskCard.build(game.getSession().getGame(), club, game.random(), menuManager);
-        page.add(deskCard).colspan(2).top().left().growX().pad(gap).row();
+        flow.with(RivalDeskCard.build(game.getSession().getGame(), club, game.random(), menuManager));
         if (story != null) {
-            page.add(story).colspan(2).top().left().growX().pad(gap).row();
+            flow.with(story);
         }
         VisTable historyPanel = ClubHistoryPanel.build(club, game.getSession(), menuManager);
         if (historyPanel != null) {
             VisTable historyCard = Cards.card();
             historyCard.add(historyPanel).left().growX();
-            page.add(historyCard).colspan(2).top().left().growX().pad(gap).row();
+            flow.with(historyCard);
         }
         // AN-02: the club's record book
-        page.add(ClubRecordsPanel.records(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
+        flow.with(ClubRecordsPanel.records(currentGame, club));
+        page.add(flow).top().left().growX().pad(gap).row();
         com.kotcrab.vis.ui.widget.VisScrollPane scroll = UiScroll.vertical(page);
         scroll.setFadeScrollBars(false);
         scroll.setScrollingDisabled(true, false);
+        this.scroll = scroll;
         this.add(scroll).grow();
 
+    }
+
+    /** UXP-05: the name of the staff-posts card (the primary action of a man without a club scrolls to it) */
+    public static final String POSTS_NAME = "club-detail-posts";
+
+    private com.kotcrab.vis.ui.widget.VisScrollPane scroll;
+
+    /** brings {@code target} (a child of {@code page}) to the top of the page's scroll pane */
+    private void scrollTo(VisTable page, com.badlogic.gdx.scenes.scene2d.Actor target) {
+        if (scroll == null || target == null) {
+            return;
+        }
+        page.validate();
+        com.badlogic.gdx.math.Vector2 at = target.localToAscendantCoordinates(page, new com.badlogic.gdx.math.Vector2(0, target.getHeight()));
+        scroll.setScrollY(page.getHeight() - at.y); // the target's top edge at the top of the view
     }
 
     public void setMenuManager(MainMenuManager menuManager) {
