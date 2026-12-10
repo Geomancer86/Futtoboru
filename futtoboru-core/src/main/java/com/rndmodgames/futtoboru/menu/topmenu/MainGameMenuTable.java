@@ -95,6 +95,27 @@ public class MainGameMenuTable extends VisTable {
      * thread). Only touched on the render thread (input, libGDX Timer tasks and act() all run there).
      */
     private final BusyWork busy = new BusyWork();
+    /** CT-01: what the Continue in progress is doing; the engine's day loop posts to it, act() reads it. */
+    private final com.rndmodgames.futtoboru.engine.ContinueProgress progress = new com.rndmodgames.futtoboru.engine.ContinueProgress();
+
+    /** CT-02: the ticker panel over {@link #tickerHost} while a Continue runs (null otherwise) */
+    private ContinueTickerPanel ticker;
+    /** CT-02: the main area the ticker covers (the screen sets it) */
+    private Actor tickerHost;
+    /** CT-02: the target line of the run in progress */
+    private String tickerTarget = "";
+    /** CT-02: the sink's sequence number at the start of the run (the feed starts after it) */
+    private long tickerFromSeq;
+
+    /** CT-02: the main area the ticker panel sits over */
+    public void setTickerHost(Actor host) {
+        this.tickerHost = host;
+    }
+
+    /** CT-02: the ticker on show now, or null */
+    public ContinueTickerPanel tickerPanel() {
+        return ticker;
+    }
 
     /** PT1-13: swallows every touch on the stage while busy, except the Stop of a "Continue to next event" run. */
     private final Actor inputShield = new Actor() {
@@ -1464,11 +1485,53 @@ public class MainGameMenuTable extends VisTable {
         if (!busy.begin(com.badlogic.gdx.utils.TimeUtils.millis())) {
             return false;
         }
+        // CT-02: the target is the club's next fixture; a run to the next event estimates its bar by the days to it
+        com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture target = nextTarget();
+        tickerTarget = ContinueFeedLines.target(target);
+        progress.beginRun(autoAdvancing ? (target == null ? 0 : (int) Math.max(1, target.daysUntil())) : 1);
+        tickerFromSeq = progress.snapshot().seq();
+        if (game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null) {
+            ((Futtoboru) game).getGameEngine().setProgress(progress);
+        }
         Stage stage = getStage();
         if (stage != null) {
             stage.addActor(inputShield);
         }
         return true;
+    }
+
+    /** CT-02: the club's next fixture, from the game date (null when there is none or no game). */
+    private com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture nextTarget() {
+        if (!(game instanceof Futtoboru)) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
+        return club == null ? null
+                : com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextFixture(save, club, save.getGameDate());
+    }
+
+    /** CT-02: the ticker panel follows the busy indicator: up with it, over the main area, fed every frame; gone after. */
+    private void updateTicker(boolean show, float delta) {
+        Stage stage = getStage();
+        if (!show || stage == null || tickerHost == null || skin == null) {
+            removeTicker();
+            return;
+        }
+        if (ticker == null) {
+            ticker = new ContinueTickerPanel(skin, progress, tickerTarget, tickerFromSeq);
+            stage.addActor(ticker);
+        }
+        ticker.setFeedOn(com.rndmodgames.futtoboru.system.GameOptions.continueFeed());
+        ticker.coverOf(tickerHost);
+        ticker.update(delta);
+    }
+
+    private void removeTicker() {
+        if (ticker != null) {
+            ticker.remove();
+            ticker = null;
+        }
     }
 
     /**
@@ -1485,16 +1548,42 @@ public class MainGameMenuTable extends VisTable {
         if (processingBusyBar.isVisible() != show) {
             processingBusyBar.setVisible(show);
         }
-        showWorking(continueGameButton, "continue_game", show);
-        showWorking(playAndContinueButton, "play_match_and_continue", show);
-        showWorking(matchResultButton, "match_result", show);
+        // CT-01: the busy bar says what is happening (from the sink, read on this thread), "Working..." before the first post
+        String line = show ? ContinueLine.of(progress.snapshot()) : "";
+        showWorking(continueGameButton, "continue_game", show, line);
+        showWorking(playAndContinueButton, "play_match_and_continue", show, line);
+        showWorking(matchResultButton, "match_result", show, line);
+        updateTicker(show, delta);
     }
 
-    private void showWorking(VisTextButton button, String key, boolean show) {
-        String text = show && contains(button) ? LanguageModLoader.getValue("working") : LanguageModLoader.getValue(key);
+    private void showWorking(VisTextButton button, String key, boolean show, String line) {
+        String idle = LanguageModLoader.getValue(key);
+        String working = LanguageModLoader.getValue("working");
+        String text = idle;
+        if (show && contains(button)) {
+            // CT-01: the line never makes the button wider than its idle or "Working..." text, so the bar's layout holds
+            text = line.isEmpty() ? working : fit(button.getStyle().font, line,
+                    Math.max(width(button.getStyle().font, idle), width(button.getStyle().font, working)));
+        }
         if (!text.contentEquals(button.getText())) {
             button.setText(text);
         }
+    }
+
+    private static float width(com.badlogic.gdx.graphics.g2d.BitmapFont font, String text) {
+        return new com.badlogic.gdx.graphics.g2d.GlyphLayout(font, text).width;
+    }
+
+    /** {@code text} cut with an ellipsis to fit {@code max} wide in {@code font}. */
+    static String fit(com.badlogic.gdx.graphics.g2d.BitmapFont font, String text, float max) {
+        if (width(font, text) <= max) {
+            return text;
+        }
+        String s = text;
+        while (s.length() > 1 && width(font, s + "...") > max) {
+            s = s.substring(0, s.length() - 1);
+        }
+        return s.stripTrailing() + "...";
     }
 
     /** Q-02: starts a "Continue to next event" run: the same one-day Continue path, repeated until something needs the player. */
@@ -1712,6 +1801,8 @@ public class MainGameMenuTable extends VisTable {
         Log.info(Log.UI_MENU, "MainGameMenuTable", "Resetting processing state. Reason: " + reason);
 
         busy.end();
+        progress.endRun();
+        removeTicker();
         inputShield.remove();
         autoAdvancing = false;
         autoStopRequested = false;

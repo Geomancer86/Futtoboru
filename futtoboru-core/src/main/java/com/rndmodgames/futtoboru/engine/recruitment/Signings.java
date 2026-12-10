@@ -605,6 +605,15 @@ public final class Signings {
         keepEleven(game, now, root); // FIX-SCOTREG (D31): after the day's moves, no club is left under eleven men
     }
 
+    /**
+     * ENGREV-15: the letter's body key: "short of a side" only when the club really had fewer men than a side
+     * (MidSeasonRelease.MIN_MEN); with more men it lacked a line to field its shape.
+     */
+    public static String keptBodyKey(int menBefore) {
+        return menBefore < com.rndmodgames.futtoboru.engine.contracts.MidSeasonRelease.MIN_MEN
+                ? "scotreg_kept_eleven_body" : "engrev15_kept_shape_body";
+    }
+
     /** FIX-SCOTREG: the player's club's letter when its committee engaged local men to keep eleven */
     public static final String MSG_KEPT_ELEVEN = "KEPT_ELEVEN";
 
@@ -631,7 +640,7 @@ public final class Signings {
             }
             Message m = post(game, club, now, MSG_KEPT_ELEVEN,
                     LanguageModLoader.format("scotreg_kept_eleven_title", club.getName()),
-                    LanguageModLoader.format("scotreg_kept_eleven_body", club.getName(), Integer.toString(before),
+                    LanguageModLoader.format(keptBodyKey(before), club.getName(), Integer.toString(before),
                             Integer.toString(men.size()), names.toString())
                             + "\n\n" + LanguageModLoader.getValue("scotreg_kept_eleven_why"));
             m.setActionScreen(GameScreenId.MAIN_SQUAD);

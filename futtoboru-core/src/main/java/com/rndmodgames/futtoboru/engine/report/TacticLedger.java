@@ -200,6 +200,10 @@ public final class TacticLedger {
             sb.append('|');
             tactic.getRoles().forEach((k, v) -> sb.append(k).append('=').append(v).append(','));
         }
+        if (tactic.hasOffsets()) { // REV65-11: likewise, the discs moved off their spots
+            sb.append("|@");
+            tactic.getOffsets().forEach((k, v) -> sb.append(k).append('=').append(v).append(';'));
+        }
         CRC32 crc = new CRC32();
         crc.update(sb.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8));
         return String.format(java.util.Locale.ROOT, "%08x", crc.getValue());

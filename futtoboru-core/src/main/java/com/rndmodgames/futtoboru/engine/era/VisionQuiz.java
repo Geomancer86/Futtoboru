@@ -16,6 +16,8 @@ import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -202,8 +204,13 @@ public final class VisionQuiz {
             for (String a : axes()) {
                 t.put(a, 0);
             }
+            // ASM-20: in Living History his traits answer what they speak to; the draw is taken either way (same stream)
+            List<String> traits = WorldOptions.worldMode(game) == WorldMode.LIVING_HISTORY
+                    ? PresidentTraits.of(game, bodyId, holder) : List.of();
             for (Question q : questions()) {
                 String o = rng.nextInt(2) == 0 ? A : B;
+                String ta = PresidentTraits.answer(traits, q.id());
+                o = ta == null ? o : ta;
                 q.weights(o).forEach((axis, w) -> t.merge(axis, w, Integer::sum));
             }
             saved = String.join(",", stated(t));

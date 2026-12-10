@@ -11,7 +11,11 @@ import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.era.Committee;
 import com.rndmodgames.futtoboru.engine.era.Council;
 import com.rndmodgames.futtoboru.engine.era.ExecSeat;
+import com.rndmodgames.futtoboru.engine.era.Exposure;
 import com.rndmodgames.futtoboru.engine.era.Meetings;
+import com.rndmodgames.futtoboru.engine.era.OfficeConflict;
+import com.rndmodgames.futtoboru.engine.internationals.NationalJob;
+import com.rndmodgames.futtoboru.engine.internationals.NationalOffers;
 import com.rndmodgames.futtoboru.engine.era.Presidency;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.engine.era.Seat;
@@ -41,6 +45,10 @@ public final class CommitteeLetterActions {
     /** ASM-12: the vision questionnaire's answer buttons: this + question id + "-a" / "-b" */
     public static final String VISION_NAME = "pres-vision-";
     public static final String VISION_TEXT_NAME = "pres-vision-text";
+    /** ASM-22: the temptation letter's buttons: this + accept / decline */
+    public static final String TEMPT_NAME = "asm22-tempt-";
+    /** ASM-11: the office-conflict letter's buttons: this + take / keep */
+    public static final String CONFLICT_NAME = "occ_";
 
     private CommitteeLetterActions() {
     }
@@ -64,10 +72,41 @@ public final class CommitteeLetterActions {
             Committee.Asked asked = seat.ofLetter(game, letter);
             return asked == null ? null : question(seat, game, letter, asked, refresh);
         }
+        if (Exposure.owns(letter)) {
+            return temptation(game, letter, refresh);
+        }
         if (Presidency.owns(letter)) {
             return pres(game, letter, refresh);
         }
+        if (OfficeConflict.owns(letter)) {
+            return conflict(game, letter, refresh);
+        }
         return exec(game, letter, refresh);
+    }
+
+    /** ASM-22: a selfish advisor's temptation: Accept / Decline, then what was done in words. */
+    private static VisTable temptation(SaveGame game, Message letter, Runnable refresh) {
+        Exposure.Offer o = Exposure.offer(game, letter);
+        if (o == null) {
+            return null;
+        }
+        VisTable t = new VisTable(true);
+        t.setName(TABLE_NAME);
+        if (!Exposure.OPEN.equals(o.status())) {
+            done(t, LanguageModLoader.getValue(Exposure.DONE_KEY + o.status()));
+            return t;
+        }
+        java.time.LocalDate day = game.getGameDate() == null ? o.day() : game.getGameDate().toLocalDate();
+        String country = Exposure.countryOf(Meetings.data(), o.bodyId(), o.day());
+        for (boolean yes : new boolean[] { true, false }) {
+            button(t, TEMPT_NAME + (yes ? "accept" : "decline"), yes ? "asm22_accept" : "asm22_decline", null, () -> {
+                boolean ok = yes ? Exposure.accept(game, o.key(), country, day) : Exposure.decline(game, o.key(), day);
+                if (ok) {
+                    letter.setIsRead(true);
+                }
+            }, refresh);
+        }
+        return t;
     }
 
     /** ASM-10: the presidency's letters: Stand / Decline for the chair, the meeting's agenda, the casting vote on a tie. */
@@ -229,6 +268,43 @@ public final class CommitteeLetterActions {
             row.add(l).left().width(UiTheme.size("col.wide") * 2).row();
         }
         t.add(row).left().row();
+    }
+
+    /** ASM-11: the choice letter of an office that bars a national post: leave the office for the post, or keep it. */
+    private static VisTable conflict(SaveGame game, Message letter, Runnable refresh) {
+        String[] p = OfficeConflict.data(letter);
+        LivingHistoryData data = Meetings.data();
+        if (p == null || data == null) {
+            return null;
+        }
+        VisTable t = new VisTable(true);
+        t.setName(TABLE_NAME);
+        if (OfficeConflict.answered(game, letter)) {
+            done(t, LanguageModLoader.getValue(NationalJob.holds(game, p[0]) ? "occ_done_took" : "occ_done_kept"));
+            return t;
+        }
+        for (boolean take : new boolean[] { true, false }) {
+            String id = CONFLICT_NAME + (take ? "take" : "keep");
+            VisTextButton b = new VisTextButton(LanguageModLoader.getValue(id));
+            b.setName(id);
+            b.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    if (take) {
+                        OfficeConflict.take(game, data, NationalOffers.loaded(), NationalOffers.loadedBodies(), p[0],
+                                game.getGameDate().toLocalDate(), null);
+                    } else {
+                        OfficeConflict.keep(game, p[0]);
+                    }
+                    letter.setIsRead(true);
+                    if (refresh != null) {
+                        refresh.run();
+                    }
+                }
+            });
+            t.add(b).left();
+        }
+        return t;
     }
 
     /** ASM-09: an executive seat's letters: the invitation's Stand / Decline (a refusal says why), then the questions. */

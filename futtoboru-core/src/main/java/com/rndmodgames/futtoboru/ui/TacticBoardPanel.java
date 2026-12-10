@@ -36,7 +36,11 @@ public class TacticBoardPanel extends VisTable {
             OPP = "tactic-opp", OPP_WHY = "tactic-opp-why", PHASES = "tactic-phases", PHASE = "tactic-phase-", PHASE_NONE = "tactic-phase-none",
             STRIP_AREA = "tactic-strip-area", BEST = "tactic-best-", ORDER = "tactic-order-",
             INSPECT_PLACE = "tactic-inspect-place", INSPECT_ROLE = "tactic-inspect-role",
-            INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee";
+            INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee",
+            INSPECT_OFFSET = "tactic-inspect-offset", OFFSET_RESET = "tactic-offset-reset";
+
+    /** REV65-11: how far one Shift+arrow moves a disc off its spot (shares of half the length / width) */
+    public static final double NUDGE_STEP = 0.02;
 
     /** One man of the squad list: his line, and why he cannot play (null: he can). */
     public record Man(long id, String label, boolean inEleven, String unavailable) {
@@ -66,10 +70,16 @@ public class TacticBoardPanel extends VisTable {
      * the best men for the place, and in committee years the committee's pick ({@code committee} null: not those years).
      */
     public record Inspect(int slot, String place, String role, String duties, String man, List<Order> orders,
-            String ordersNote, List<Candidate> best, String committee) {
+            String ordersNote, List<Candidate> best, String committee, String offset, boolean moved) {
         public Inspect {
             orders = List.copyOf(orders);
             best = List.copyOf(best);
+        }
+
+        /** an inspector with no word on the disc's place (REV65-11: no offset line) */
+        public Inspect(int slot, String place, String role, String duties, String man, List<Order> orders,
+                String ordersNote, List<Candidate> best, String committee) {
+            this(slot, place, role, duties, man, orders, ordersNote, best, committee, null, false);
         }
     }
 
@@ -97,6 +107,25 @@ public class TacticBoardPanel extends VisTable {
 
         /** @return null when the men of the two places changed places, else why not */
         String swap(int a, int b);
+
+        /** REV65-11: true when a disc may be dragged off its spot (the board then offers it) */
+        default boolean movesDiscs() {
+            return false;
+        }
+
+        /**
+         * REV65-11: moves the disc of {@code slot} by {@code depth} (toward the goal attacked) and {@code lateral} (to
+         * the left attacking), shares of half the length and width, within the place's bounds; null when done, else why
+         * not
+         */
+        default String nudge(int slot, double depth, double lateral) {
+            return null;
+        }
+
+        /** REV65-11: puts the disc of {@code slot} back on its spot; null when done, else why not */
+        default String resetOffset(int slot) {
+            return null;
+        }
 
         /** @return null when the man of place {@code slot} is off the pitch, else why not */
         String remove(int slot);
@@ -165,7 +194,8 @@ public class TacticBoardPanel extends VisTable {
             @Override
             public boolean keyDown(InputEvent event, int keycode) {
                 boolean ctrl = Gdx.input != null && UIUtils.ctrl();
-                return key(keycode, ctrl);
+                boolean shift = Gdx.input != null && UIUtils.shift();
+                return key(keycode, ctrl, shift);
             }
         });
         build();
@@ -193,7 +223,9 @@ public class TacticBoardPanel extends VisTable {
             l.setWrap(true); // FIX-UXWALKER: a long "name (POS) - in the eleven" runs to a second line, never "..."
             l.setColor(UiTheme.color(m.unavailable() != null ? "state.injured" : m.inEleven() ? "text.muted"
                     : "text.primary"));
-            row.add(l).growX().minWidth(UiTheme.size("col.short")); // REV65-12: the name ends in "..." beside his stars
+            // REV65-12: the name beside his stars. REV65-11 (D31): the name asks for no width of its own (it wraps in what
+            // the pane gives; its pref is its floor), so the list never wants more than its pane (255 of 182 px at 960x540)
+            row.add(l).growX().prefWidth(UiTheme.size("col.short")).minWidth(UiTheme.size("col.short"));
             TacticBoard.Man known = boardMan(m.id()); // TB-23: his stars where he stands, or where he does best
             if (known != null) {
                 Actor stars = PerceptionCard.stars(known.rating(known.bestSlot()));
@@ -225,7 +257,7 @@ public class TacticBoardPanel extends VisTable {
         inspector = new VisTable(); // TB-04
         inspector.setName(INSPECTOR_AREA);
         inspector.top().left();
-        add(inspector).top().left().prefWidth(UiTheme.size("tactics.side.w"))
+        add(inspector).top().left().fillX().prefWidth(UiTheme.size("tactics.side.w"))
                 .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("xs"));
         row();
 
@@ -396,6 +428,8 @@ public class TacticBoardPanel extends VisTable {
                     @Override
                     public DragAndDrop.Payload dragStart(InputEvent event, float x, float y, int pointer) {
                         board.focus(boardMan(s.manId()));
+                        dragFromX = event.getStageX(); // REV65-11: where the disc was picked up
+                        dragFromY = event.getStageY();
                         return payload(new Pick(s.manId(), s.index()), s.man());
                     }
 
@@ -406,6 +440,10 @@ public class TacticBoardPanel extends VisTable {
                         Pick pick = (Pick) payload.getObject();
                         if (target == null && !over(board, event.getStageX(), event.getStageY())) {
                             later(() -> TacticBoardPanel.this.drop(pick, -1)); // let go off the pitch: back to the squad
+                        } else if (target == null && controller.movesDiscs()) {
+                            // REV65-11: let go on the grass: the disc moves off its spot, as far as its place allows
+                            float dx = event.getStageX() - dragFromX, dy = event.getStageY() - dragFromY;
+                            later(() -> nudgeBy(pick.slot(), dx, dy));
                         }
                     }
                 });
@@ -421,6 +459,14 @@ public class TacticBoardPanel extends VisTable {
                 public void drop(DragAndDrop.Source source, DragAndDrop.Payload payload, float x, float y,
                         int pointer) {
                     Pick pick = (Pick) payload.getObject();
+                    if (pick.slot() == s.index() && controller.movesDiscs()) {
+                        // REV65-11: let go on his own disc: a short drag, the disc moves off its spot
+                        com.badlogic.gdx.math.Vector2 at = disc.localToStageCoordinates(
+                                new com.badlogic.gdx.math.Vector2(x, y));
+                        float dx = at.x - dragFromX, dy = at.y - dragFromY;
+                        later(() -> nudgeBy(pick.slot(), dx, dy));
+                        return;
+                    }
                     later(() -> TacticBoardPanel.this.drop(pick, s.index()));
                 }
 
@@ -500,6 +546,39 @@ public class TacticBoardPanel extends VisTable {
         changed(why == null && !(slot < 0 && from.slot() < 0));
     }
 
+    private float dragFromX, dragFromY;
+
+    /**
+     * REV65-11: the disc of {@code slot} dragged {@code dx}, {@code dy} pixels on the board: it moves off its spot by as
+     * much (the controller keeps it within its place's bounds). Public for the headless tests.
+     */
+    public void nudgeBy(int slot, float dx, float dy) {
+        nudge(slot, board.depthDelta(dy), board.lateralDelta(dx));
+    }
+
+    /** REV65-11: moves the disc of {@code slot} off its spot by shares of half the length and width */
+    public void nudge(int slot, double depth, double lateral) {
+        if (view != TacticBoard.View.SHAPE) { // TB-07: the phases are read only
+            setStatus(LanguageModLoader.getValue("tb_phase_readonly"));
+            return;
+        }
+        if (!content.editable()) {
+            setStatus(content.readOnlyWhy() == null ? "" : content.readOnlyWhy());
+            return;
+        }
+        String why = controller.nudge(slot, depth, lateral);
+        held = null;
+        statusText = why != null ? why : controller.lastDone();
+        changed(why == null);
+    }
+
+    /** REV65-11: the inspector's button: the disc goes back to its spot */
+    public void resetOffset(int slot) {
+        String why = controller.resetOffset(slot);
+        statusText = why != null ? why : controller.lastDone();
+        changed(why == null);
+    }
+
     /** Undoes the last move (the button and Ctrl+Z). */
     public void undoLast() {
         held = null;
@@ -536,6 +615,21 @@ public class TacticBoardPanel extends VisTable {
      * @return true when the key was used
      */
     public boolean key(int keycode, boolean ctrl) {
+        return key(keycode, ctrl, false);
+    }
+
+    /**
+     * {@link #key(int, boolean)} with Shift: REV65-11, Shift+arrow on a place moves its disc a step off its spot (up the
+     * board: toward the goal attacked). Public for the headless tests.
+     */
+    public boolean key(int keycode, boolean ctrl, boolean shift) {
+        if (shift && zone == Zone.PITCH && controller.movesDiscs() && (keycode == Input.Keys.UP
+                || keycode == Input.Keys.DOWN || keycode == Input.Keys.LEFT || keycode == Input.Keys.RIGHT)) {
+            double d = keycode == Input.Keys.UP ? NUDGE_STEP : keycode == Input.Keys.DOWN ? -NUDGE_STEP : 0;
+            double l = keycode == Input.Keys.LEFT ? NUDGE_STEP : keycode == Input.Keys.RIGHT ? -NUDGE_STEP : 0;
+            nudge(cursor, d, l);
+            return true;
+        }
         if (ctrl && keycode == Input.Keys.Z) {
             undoLast();
             return true;
@@ -728,6 +822,21 @@ public class TacticBoardPanel extends VisTable {
                 .row();
         inspector.add(wrap(in.duties(), "text.muted", INSPECT_DUTIES)).left().width(w).minWidth(WrapLabel.narrowest())
                 .padBottom(UiTheme.space("xs")).row();
+        if (in.offset() != null) { // REV65-11: where his disc stands against its spot, and why it matters
+            inspector.add(wrap(in.offset(), in.moved() ? "text.secondary" : "text.muted", INSPECT_OFFSET)).left()
+                    .width(w).minWidth(WrapLabel.narrowest()).row();
+            if (in.moved() && content.editable()) {
+                VisTextButton reset = new VisTextButton(LanguageModLoader.getValue("tb_offset_reset"));
+                reset.setName(OFFSET_RESET);
+                reset.addListener(new ChangeListener() {
+                    @Override
+                    public void changed(ChangeEvent event, Actor actor) {
+                        later(() -> resetOffset(in.slot()));
+                    }
+                });
+                inspector.add(reset).left().padBottom(UiTheme.space("xs")).row();
+            }
+        }
         if (!in.orders().isEmpty()) {
             inspector.add(CompetitionUi.dim(LanguageModLoader.getValue("tb_inspect_orders"))).left().row();
             WrapRow orders = new WrapRow(UiTheme.space("xs"), UiTheme.space("xxs")); // REV65-12: wraps in a narrow inspector

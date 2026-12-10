@@ -20,6 +20,8 @@ import com.rndmodgames.futtoboru.system.data.LivingHistoryData;
 import com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body;
 import com.rndmodgames.futtoboru.tables.authority.AuthorityOverview;
 import com.rndmodgames.localization.LanguageModLoader;
+import com.rndmodgames.futtoboru.system.newgame.WorldMode;
+import com.rndmodgames.futtoboru.system.newgame.WorldOptions;
 
 /**
  * ASM-17 (D89, AUTHORITY_POLITICS 9): a format proposal put to a body's vote. A {@link Proposal} names a competition
@@ -39,6 +41,7 @@ import com.rndmodgames.localization.LanguageModLoader;
 public final class FormatProposal {
 
     public static final String MSG_RESULT = "FORMAT_RESULT";
+    public static final String MSG_PROPOSES = "FORMAT_PROPOSES";
     public static final String PASSED = "passed";
     public static final String FAILED = "failed";
 
@@ -338,14 +341,55 @@ public final class FormatProposal {
                 w += g.weight();
             }
         }
-        if (w <= 0 || sum / w < AI_NEED || base >= MAX_SIZE) {
+        // ASM-20: in Living History the chair's stated vision moves the line he needs to clear and how far he grows
+        List<String> vision = living(game) ? chairVision(game, body, day) : List.of();
+        if (w <= 0 || sum / w < AI_NEED + PresidentTraits.needShift(vision) || base >= MAX_SIZE) {
             return null;
         }
-        int size = Math.min(MAX_SIZE, base + Math.max(2, (int) Math.round(base * AI_GROWTH / 2) * 2));
+        double growth = AI_GROWTH * PresidentTraits.growth(vision);
+        int size = Math.min(MAX_SIZE, base + Math.max(2, (int) Math.round(base * growth / 2) * 2));
         size -= size % 2;
+        size = Math.max(size, MIN_SIZE); // ASM-25 (D31): a league under the smallest legal size grows to it, not never
         Proposal p = new Proposal(body.id(), id, fromYear, size, 1, 0, 2, 2, null);
         // ASM-18 (D31): he weighs the same forecast the player reads, and does not table what costs more than it buys
         return FormatForecast.aiAccepts(FormatForecast.of(p, base)) ? p : null;
+    }
+
+    static boolean living(SaveGame game) {
+        return WorldOptions.worldMode(game) == WorldMode.LIVING_HISTORY;
+    }
+
+    /** the stated vision of the AI chair of a body on a day, or empty */
+    static List<String> chairVision(SaveGame game, Body body, LocalDate day) {
+        String who = Presidency.president(game, Meetings.data(), body, day, null);
+        return who == null || Presidency.CAST_PLAYER.equals(who) ? List.of() : VisionQuiz.aiVision(game, body.id(), who);
+    }
+
+    /** ASM-20: the paper reports the president's proposal ("the president proposes 24 clubs") with his vision */
+    static Message press(SaveGame game, Body body, Proposal p, LocalDate day) {
+        List<String> vision = chairVision(game, body, day);
+        String text = LanguageModLoader.format("fmt_ai_proposes", body.name(), p.size(), p.sections());
+        if (!vision.isEmpty()) {
+            text += " " + LanguageModLoader.format("fmt_ai_vision", VisionQuiz.words(vision));
+        }
+        Message m = letter(body.id(), LanguageModLoader.format("fmt_ai_title", p.size()), text, minuteKey(p), day);
+        m.setMessageType(MSG_PROPOSES);
+        return m;
+    }
+
+    /** ASM-20: the AI chair canvasses the voting groups for his own proposal (the ASM-06 table, promises into the ASM-07 ledger) */
+    static void lobby(SaveGame game, Body body, LocalDate day, RandomSource rng) {
+        LivingHistoryData.Electorate e = BlocVote.assembly(body, day);
+        if (e == null) {
+            return;
+        }
+        List<String> groups = new ArrayList<>();
+        for (BlocVote.Group g : BlocVote.groups(game, body.id(), body.country(), e, day)) {
+            if (g.votes()) {
+                groups.add(g.id());
+            }
+        }
+        Lobby.seekReelection(game, body.id(), groups, day, rng.fork("fmt-lobby:" + body.id()));
     }
 
     /** the daily step: an AI-chaired body of the player's country tables a format on its meeting day (seeded) */
@@ -372,6 +416,14 @@ public final class FormatProposal {
                 continue;
             }
             League own = Leagues.byDataId(game, p.competition());
+            if (living(game)) { // ASM-20: the paper reports it and he lobbies the blocs before the vote
+                Message news = press(game, body, p, today);
+                sent.add(news);
+                if (messages != null) {
+                    messages.deliverMessage(news);
+                }
+                lobby(game, body, today, rng);
+            }
             Outcome o = table(game, body, p, own == null ? 0 : own.getLeagueClubs().size(), today, rng, null, true);
             if (o.letter() != null) {
                 sent.add(o.letter());

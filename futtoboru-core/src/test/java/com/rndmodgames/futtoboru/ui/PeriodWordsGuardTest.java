@@ -129,7 +129,11 @@ public class PeriodWordsGuardTest {
             Map.entry("sp_title_mgr", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"),
             Map.entry("sp_aud_peers_mgr", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"),
             Map.entry("committee_confidence@manager", "REV65-07: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
+            Map.entry("board_confidence@manager", "ENG-REV: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
             Map.entry("committee_secretary@manager", "REV65-07: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
+            Map.entry("occ_title@manager", "ASM-11: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
+            Map.entry("occ_text@manager", "ASM-11: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
+            Map.entry("occ_why@manager", "ASM-11: the manager rung's words (key@manager, LanguageModLoader.useRungSource)"),
             Map.entry("sp_aud_peers_mgr@argentina", "REV65-03: the profile card of a club on the manager rung only (SecretaryProfileCard.rungKey)"));
 
     private static final Pattern ERA_YEAR = Pattern.compile("^era\\.[a-z]+-(\\d{4})-");
@@ -142,6 +146,9 @@ public class PeriodWordsGuardTest {
     static boolean exempt(String key) {
         if (key.endsWith(TacticWords.MODERN)) {
             return true; // TAC65-11: a modern-book variant, read only from the modern sheet (1958 on)
+        }
+        if (key.endsWith("@manager")) {
+            return true; // ENGREV-12: the manager rung's words, read only by a career on that rung (useRungSource)
         }
         if (EXCEPTIONS.containsKey(key)) {
             return true;

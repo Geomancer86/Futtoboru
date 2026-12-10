@@ -6,8 +6,11 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 
 import com.badlogic.gdx.Game;
@@ -1391,6 +1394,11 @@ public class FuttoboruGameEngine {
          */
         Log.info(Log.ENGINE_GAME, "STEP 3.5: Simulating matches for current date: " + current);
         DayAdvance day = new DayAdvance(current, new MatchSimulator(gameInstance));
+        day.progress = progress;
+        progress.dayStarted(current.toLocalDate());
+        day.messagesAtStart = messageCount();
+        day.injuredAtStart = injuredCount();
+        day.registrationsAtStart = progress == ContinueProgress.NONE ? 0 : registrationCount();
         if (player != null) {
             // PERF-2: the player's match is the day's first task; not collected again (recorded first in finishDay)
             day.player = player;
@@ -1864,6 +1872,7 @@ public class FuttoboruGameEngine {
         step("autosave", () -> autosave.afterDay(gameInstance.getCurrentGame(),
                 authorityManager != null ? authorityManager.getSeasonRollovers() : 0));
         
+        postDayEnd(day);
         Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine", "continueGame() completed. New date: " + gameInstance.getCurrentGame().getGameDate());
     }
 
@@ -1872,6 +1881,17 @@ public class FuttoboruGameEngine {
      * ORD-01: the step names, in order, are the contract in {@code src/test/resources/day_order.txt} (DayOrderTest).
      */
     private java.util.function.ObjLongConsumer<String> stepClock;
+
+    /** CT-01: where the day loop posts what a Continue is doing; {@link ContinueProgress#NONE} unless the screen sets one. */
+    private ContinueProgress progress = ContinueProgress.NONE;
+
+    public void setProgress(ContinueProgress progress) {
+        this.progress = progress == null ? ContinueProgress.NONE : progress;
+    }
+
+    public ContinueProgress progress() {
+        return progress;
+    }
 
     /** PT1-13: {@code clock} gets each step's name and its cost in nanoseconds; null to stop measuring. */
     public void setStepClock(java.util.function.ObjLongConsumer<String> clock) {
@@ -2250,6 +2270,13 @@ public class FuttoboruGameEngine {
         final List<Match> quick = new ArrayList<>();
         /** PERF-2: the player's match computed as the day's first task, recorded first; null when none. */
         PlayerMatch player;
+        /** CT-01: competition, home and away names of each match of the day, for the progress sink (read-only after collect). */
+        final Map<Match, String[]> labels = new java.util.IdentityHashMap<>();
+        /** CT-01: the sink the day posts to; set by startDayWith. */
+        ContinueProgress progress = ContinueProgress.NONE;
+        int messagesAtStart;
+        int injuredAtStart;
+        int registrationsAtStart;
         int matchesFound;
         int matchesSimulated;
 
@@ -2278,8 +2305,123 @@ public class FuttoboruGameEngine {
          * until finishDay.
          */
         public List<com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> compute() {
-            return player == null ? simulator.computeAll(prepared)
-                    : simulator.computeAll(player.simulator, player.prepared, prepared);
+            java.util.function.BiConsumer<MatchSimulator.Prepared, com.rndmodgames.futtoboru.engine.simulation.MatchOutcome> told =
+                    (p, o) -> postDone(progress, labels, p.match(), o.homeGoals(), o.awayGoals());
+            return player == null ? simulator.computeAll(null, null, prepared, told)
+                    : simulator.computeAll(player.simulator, player.prepared, prepared, told);
+        }
+    }
+
+    private static int scoreOf(Integer goals) {
+        return goals == null ? 0 : goals;
+    }
+
+    private int messageCount() {
+        List<com.rndmodgames.futtoboru.data.Message> all = gameInstance.getCurrentGame().getAllMessages();
+        return all == null ? 0 : all.size();
+    }
+
+    /** CT-02: registrations filed so far (a signing is one); read without creating the list. */
+    private int registrationCount() {
+        List<com.rndmodgames.futtoboru.data.recruitment.Registration> all = gameInstance.getCurrentGame().peekRegistrations();
+        return all == null ? 0 : all.size();
+    }
+
+    /** CT-02: the day's new signings (any club, not refused) to the sink as TRANSFER entries: "Name (Club)". */
+    private void postTransfers(DayAdvance day) {
+        SaveGame game = gameInstance.getCurrentGame();
+        List<com.rndmodgames.futtoboru.data.recruitment.Registration> all = game.peekRegistrations();
+        if (all == null) {
+            return;
+        }
+        for (int i = Math.max(0, day.registrationsAtStart); i < all.size(); i++) {
+            com.rndmodgames.futtoboru.data.recruitment.Registration r = all.get(i);
+            if (r == null || com.rndmodgames.futtoboru.data.recruitment.Registration.REFUSED.equals(r.getStatus())) {
+                continue;
+            }
+            Club club = r.getClub() != null ? game.getClubById(r.getClub()) : null;
+            String man = "";
+            if (club != null && club.getPlayers() != null) {
+                for (com.rndmodgames.futtoboru.data.Player p : club.getPlayers()) {
+                    if (p != null && p.getId() != null && p.getId().equals(r.getPlayer())) {
+                        com.rndmodgames.futtoboru.data.Person who = p.getPerson();
+                        man = who == null ? "" : ((who.getName() == null ? "" : who.getName()) + " "
+                                + (who.getLastname() == null ? "" : who.getLastname())).trim();
+                        break;
+                    }
+                }
+            }
+            day.progress.event(ContinueProgress.Kind.TRANSFER, 1,
+                    club != null && club.getName() != null ? man + " (" + club.getName() + ")" : man);
+        }
+    }
+
+    /** The men of the secretary's club out injured now. */
+    private int injuredCount() {
+        Club mine = gameInstance.getCurrentGame().getCurrentClub();
+        int n = 0;
+        if (mine != null && mine.getPlayers() != null) {
+            for (com.rndmodgames.futtoboru.data.Player p : mine.getPlayers()) {
+                if (p != null && p.getInjury() != null) {
+                    n++;
+                }
+            }
+        }
+        return n;
+    }
+
+    /** CT-01: the day's notable events (letters that arrived, men of the club hurt) and the day ended, to the sink. */
+    private void postDayEnd(DayAdvance day) {
+        if (day.progress == ContinueProgress.NONE) {
+            return;
+        }
+        day.progress.event(ContinueProgress.Kind.MESSAGES, messageCount() - day.messagesAtStart, "");
+        day.progress.event(ContinueProgress.Kind.INJURY, injuredCount() - day.injuredAtStart, "");
+        postTransfers(day);
+        day.progress.dayEnded();
+    }
+
+    /** CT-01: a finished fixture to the sink; a match without a label (none planned) is not posted. */
+    static void postDone(ContinueProgress progress, Map<Match, String[]> labels, Match match, int homeGoals,
+            int awayGoals) {
+        String[] l = labels.get(match);
+        if (l != null) {
+            progress.fixtureDone(l[0], l[1], l[2], homeGoals, awayGoals);
+        }
+    }
+
+    /** CT-01: labels {@code match} for the sink and counts it as planned; names looked up in {@code names}. */
+    private void plan(DayAdvance day, SaveGame game, Map<Long, String> names, Match match, Map<String, Integer> counts) {
+        Club home = match.getHomeClubId() != null ? game.getClubById(match.getHomeClubId()) : null;
+        Club away = match.getAwayClubId() != null ? game.getClubById(match.getAwayClubId()) : null;
+        String comp = match.getCompetitionId() != null ? names.getOrDefault(match.getCompetitionId(), "") : "";
+        day.labels.put(match, new String[] { comp, home != null && home.getName() != null ? home.getName() : "?",
+                away != null && away.getName() != null ? away.getName() : "?" });
+        counts.merge(comp, 1, Integer::sum);
+    }
+
+    /** CT-01: the day's fixtures, by competition, to the sink (the player's match too when it shares the day). */
+    private void planDay(DayAdvance day, SaveGame game) {
+        Map<Long, String> names = new HashMap<>();
+        for (List<? extends com.rndmodgames.futtoboru.data.Competition> list : java.util.Arrays
+                .asList(game.getAllLeagues(), game.getAllCups())) {
+            if (list != null) {
+                for (com.rndmodgames.futtoboru.data.Competition c : list) {
+                    if (c != null && c.getId() != null && c.getName() != null) {
+                        names.put(c.getId(), c.getName());
+                    }
+                }
+            }
+        }
+        Map<String, Integer> counts = new LinkedHashMap<>();
+        if (day.player != null) {
+            plan(day, game, names, day.player.prepared.match(), counts);
+        }
+        for (Match match : day.matchesToSimulate) {
+            plan(day, game, names, match, counts);
+        }
+        for (Map.Entry<String, Integer> e : counts.entrySet()) {
+            day.progress.fixturesPlanned(e.getKey(), e.getValue());
         }
     }
 
@@ -2403,6 +2545,7 @@ public class FuttoboruGameEngine {
         }
         
         day.matchesFound = matchesFound;
+        planDay(day, game);
 
         // Second pass. On the ECS engine the day's matches are readied here and their outcomes computed by
         // DayAdvance.compute (in parallel, possibly off the render thread: E-19a, PT1-13, pure per match); finishDay
@@ -2428,6 +2571,7 @@ public class FuttoboruGameEngine {
                 if (resultRecorder().play(match, simulator)) {
                     simulatedToday.add(match);
                     day.matchesSimulated++;
+                    postDone(day.progress, day.labels, match, scoreOf(match.getHomeGoals()), scoreOf(match.getAwayGoals()));
                     Log.info(Log.ENGINE_GAME, "FuttoboruGameEngine: Simulated match " + match.getId() + " on " + targetDate);
                 } else {
                     Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate match " + match.getId());
@@ -2468,6 +2612,7 @@ public class FuttoboruGameEngine {
                 if (resultRecorder().play(match, quick)) {
                     simulatedToday.add(match);
                     day.matchesSimulated++;
+                    postDone(day.progress, day.labels, match, scoreOf(match.getHomeGoals()), scoreOf(match.getAwayGoals()));
                 } else {
                     Log.error(Log.ENGINE_GAME, "FuttoboruGameEngine", "Failed to simulate quick match " + match.getId());
                 }

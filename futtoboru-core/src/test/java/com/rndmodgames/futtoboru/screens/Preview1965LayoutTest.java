@@ -62,10 +62,12 @@ class Preview1965LayoutTest extends SaveScreenHarness {
 
     @Test
     void aFourTwoFourAgainstAFourThreeThreeOf1965FitsAndReadsInTheEraWords() {
-        String midfield = LanguageModLoader.getValue("position_wing_half_modern");
-        String wingHalf = LanguageModLoader.getValue("position_wing_half");
-        String striker = LanguageModLoader.getValue("position_striker");
-        String centreHalf = LanguageModLoader.getValue("position_centre_half");
+        // REV65-01b: the elevens show the era's short place (the full word is on the tooltip)
+        String defMid = LanguageModLoader.getValue("position_abbr_place_dm");
+        String centreMid = LanguageModLoader.getValue("position_abbr_place_cm");
+        String wingHalf = LanguageModLoader.getValue("position_abbr_wing_half");
+        String striker = LanguageModLoader.getValue("position_abbr_place_st");
+        String centreBack = LanguageModLoader.getValue("position_abbr_place_cb");
         for (int[] size : WINDOWS) {
             String where = size[0] + "x" + size[1];
             openScreen(size[0], size[1]);
@@ -92,10 +94,11 @@ class Preview1965LayoutTest extends SaveScreenHarness {
             List<String> texts = texts(preview());
             assertTrue(texts.stream().anyMatch(t -> t.equals(club.getName() + "  4-2-4")), where + ": our 4-2-4");
             assertTrue(texts.stream().anyMatch(t -> t.equals(other.getName() + "  4-3-3")), where + ": their 4-3-3");
-            assertEquals(5, count(texts, midfield), where + ": two wing-halves of ours, three of theirs read Midfield");
+            assertEquals(5, count(texts, defMid) + count(texts, centreMid),
+                    where + ": two wing-halves of ours, three of theirs read as midfield places");
             assertEquals(0, count(texts, wingHalf), where + ": no Wing-Half in 1965");
             assertEquals(3, count(texts, striker), where + ": two strikers of ours, one of theirs");
-            assertEquals(4, count(texts, centreHalf), where + ": two centre-halves a side");
+            assertEquals(4, count(texts, centreBack), where + ": two centre-halves a side");
             assertFits(where + " preview");
             assertNoClippedLabels(where + " preview");
 
@@ -116,7 +119,7 @@ class Preview1965LayoutTest extends SaveScreenHarness {
             Actor card = find(MatchPreviewScreenTable.OPPOSITION_NAME);
             assertNotNull(card, where + ": the other side's card");
             List<String> cardTexts = texts(card);
-            assertEquals(3, count(cardTexts, midfield), where + ": their three in midfield");
+            assertEquals(3, count(cardTexts, defMid) + count(cardTexts, centreMid), where + ": their three in midfield");
             assertTrue(cardTexts.stream().anyMatch(t -> t.contains("4-3-3")), where + ": their shape named");
             assertFits(where + " other side");
             assertNoClippedLabels(where + " other side");
@@ -145,7 +148,9 @@ class Preview1965LayoutTest extends SaveScreenHarness {
         List<String> texts = texts(preview());
         String word = MatchHub.shapeWord(TeamShape.CATENACCIO);
         assertTrue(texts.stream().anyMatch(t -> t.equals(other.getName() + "  " + word)), "their " + word);
-        assertEquals(1, count(texts, LanguageModLoader.getValue("position_sweeper")), "the sweeper");
+        // the libero is an Italian place (modern-libero set): an English side's sweeper reads as a centre-back in 1965
+        assertEquals(0, count(texts, LanguageModLoader.getValue("position_abbr_place_sw")), "no libero in England");
+        assertEquals(3, count(texts, LanguageModLoader.getValue("position_abbr_place_cb")), "the sweeper as a centre-back");
         assertFits("catenaccio preview");
         assertNoClippedLabels("catenaccio preview");
         noErrors("catenaccio preview");
@@ -166,15 +171,20 @@ class Preview1965LayoutTest extends SaveScreenHarness {
         Set<String> oldWords = new HashSet<>();
         Set<String> newWords = new HashSet<>();
         for (Position p : Position.values()) {
-            (p.isV2() ? newWords : oldWords).add(LanguageModLoader.getValue(p.labelKey()));
+            if (!p.isV2()) {
+                oldWords.add(LanguageModLoader.getValue("position_abbr_" + p.name().toLowerCase(java.util.Locale.ROOT)));
+            }
         }
-        newWords.add(LanguageModLoader.getValue("position_wing_half_modern"));
+        for (String key : new String[] { "gk", "rb", "cb", "lb", "sw", "dm", "cm", "am", "rw", "lw", "st" }) {
+            newWords.add(LanguageModLoader.getValue("position_abbr_place_" + key));
+        }
+        newWords.removeAll(oldWords); // GK, RW, LW read the same in both eras
         int places = 0;
         for (String t : texts) {
             places += oldWords.contains(t) ? 1 : 0;
             assertFalse(newWords.contains(t), "no 1965 word in 1888: " + t);
         }
-        assertEquals(2 * TeamShape.SLOTS, places, "both elevens in the old words");
+        assertEquals(2 * TeamShape.SLOTS, places, "both elevens in the old short words");
         assertFits("1888 preview");
         assertNoClippedLabels("1888 preview");
         noErrors("1888 preview");

@@ -68,7 +68,15 @@ public final class NationalData {
     /** NAT-02: a body's national job from a day: posts, budget per year ({@code currency} null = none), the rules. */
     public record Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
             double perYear, List<String> covers, String dualRole, String friendlyRule, double travelNear,
-            double travelFar) {
+            double travelFar, List<String> conflicts) {
+
+        /** the row without the ASM-11 office conflicts */
+        public Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
+                double perYear, List<String> covers, String dualRole, String friendlyRule, double travelNear,
+                double travelFar) {
+            this(id, body, from, until, posts, currency, perYear, covers, dualRole, friendlyRule, travelNear,
+                    travelFar, List.of());
+        }
 
         /** the row without travel costs (NAT-02 shape) */
         public Posts(String id, String body, LocalDate from, LocalDate until, List<Post> posts, String currency,
@@ -198,7 +206,7 @@ public final class NationalData {
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), list,
                     b == null ? null : b.getString("currency"), b == null ? 0 : b.getDouble("perYear", 0), covers,
                     r.str("dualRole"), r.str("friendlyRule"), b == null ? 0 : b.getDouble("travelNear", 0),
-                    b == null ? 0 : b.getDouble("travelFar", 0)));
+                    b == null ? 0 : b.getDouble("travelFar", 0), r.strs("conflicts")));
         }
         for (DataRecord r : data.records("national_side", null)) {
             out.sides.put(r.str("country"), new Side(r.str("id"), r.str("country"),

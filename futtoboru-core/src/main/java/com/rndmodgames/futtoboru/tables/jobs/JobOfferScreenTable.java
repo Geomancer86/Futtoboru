@@ -5,9 +5,7 @@ import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
 import java.time.LocalDateTime;
-import java.time.format.DateTimeFormatter;
 import java.util.List;
-import java.util.Locale;
 
 import com.badlogic.gdx.Game;
 import com.kotcrab.vis.ui.widget.VisLabel;
@@ -50,7 +48,10 @@ public class JobOfferScreenTable extends VisTable {
     /** CAREER-06: the committee's reaction line, and the button that shows it the letter */
     public static final String NAME_REACTION = "offer.reaction";
     public static final String NAME_SHOW = "offer.showCommittee";
-    static final DateTimeFormatter DATE = DateTimeFormatter.ofPattern("dd MMM yyyy", Locale.ENGLISH);
+    /** ENGREV-18: a day as the game language writes it (day, month, year in en_uk), through the locale formatter */
+    static String date(java.time.temporal.TemporalAccessor day) {
+        return com.rndmodgames.localization.GameFormat.mediumDate(day);
+    }
 
     Game game;
     SaveGame currentGame;
@@ -128,7 +129,7 @@ public class JobOfferScreenTable extends VisTable {
             Cards.fact(card, LanguageModLoader.getValue("jobs_contract"),
                     LanguageModLoader.format("jobs_months", offer.getContractLengthMonths()));
             Cards.fact(card, LanguageModLoader.getValue("jobs_offer_answer_by"),
-                    offer.getExpirationDate() != null ? DATE.format(offer.getExpirationDate())
+                    offer.getExpirationDate() != null ? date(offer.getExpirationDate())
                             : LanguageModLoader.getValue("not_available"));
 
             // MGR-11 (D73): a post abroad says why it weighs differently (name by distance, months to settle)

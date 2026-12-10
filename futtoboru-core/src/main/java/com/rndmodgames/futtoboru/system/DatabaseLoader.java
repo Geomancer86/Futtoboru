@@ -481,7 +481,21 @@ public class DatabaseLoader {
     }
 
     private void build(GameData data, RandomSource rng) {
-        buildSteps(data, null, () -> rng, new LoadProgress()).runAll();
+        LoadProgress steps = buildSteps(data, null, () -> rng, new LoadProgress(), false);
+        building = steps;
+        try {
+            steps.runAll();
+        } finally {
+            building = null;
+        }
+    }
+
+    /** LOAD-H1: the steps of a build running at once ({@link #rebuild()}, a save load on its worker), or null */
+    private static volatile LoadProgress building;
+
+    /** LOAD-H1: the steps of the build now running at once (a save's loading view reads its step and count), or null */
+    public static LoadProgress buildProgress() {
+        return building;
     }
 
     /**
@@ -490,10 +504,19 @@ public class DatabaseLoader {
      * the data it holds. The same steps as {@link #getInstance()} / {@link #rebuild()}, which run them at once.
      */
     public static synchronized LoadProgress loadSteps() {
+        return loadSteps(false);
+    }
+
+    /**
+     * LOAD-H1: {@link #loadSteps()}; with {@code offRender} every build step is a background step (its own thread, one
+     * after the other, the same code and so the same {@code random.fork} order), so a frame never waits on a step. Only
+     * where nothing reads the database until the last step is done: the splash (the menu opens after it).
+     */
+    public static synchronized LoadProgress loadSteps(boolean offRender) {
         DatabaseLoader db = holder();
         LoadProgress steps = new LoadProgress();
         if (db.loaded && db.gameData != null && !db.packsChanged()) {
-            db.buildSteps(db.gameData, null, () -> db.random, steps);
+            db.buildSteps(db.gameData, null, () -> db.random, steps, offRender);
         } else if (!db.loaded || db.gameData != null) {
             GameData[] read = new GameData[1];
             // FIX-SPLASH-ASYNC: the read (every pack, ~20 s) runs on a background thread so the splash keeps drawing
@@ -509,17 +532,28 @@ public class DatabaseLoader {
                     }
                 }
             });
-            db.buildSteps(null, read, () -> db.random, steps);
+            db.buildSteps(null, read, () -> db.random, steps, offRender);
         }
         return steps;
     }
 
-    /** the build as steps; {@code given} is the data, or an earlier step reads it into {@code lazy[0]} */
+    private static void stepOf(LoadProgress steps, boolean background, String key, Runnable step) {
+        if (background) {
+            steps.addBackground(key, step);
+        } else {
+            steps.add(key, step);
+        }
+    }
+
+    /**
+     * the build as steps; {@code given} is the data, or an earlier step reads it into {@code lazy[0]}; {@code background}:
+     * each step on its own thread (LOAD-H1)
+     */
     private LoadProgress buildSteps(GameData given, GameData[] lazy, java.util.function.Supplier<RandomSource> rngOf,
-            LoadProgress steps) {
+            LoadProgress steps, boolean background) {
         final Object[] ctx = new Object[2]; // GameData, IdAllocator
         Runnable fail = () -> loading = false;
-        steps.add("load_step_world", () -> guarded(fail, () -> {
+        stepOf(steps, background, "load_step_world", () -> guarded(fail, () -> {
             loading = true;
             builtOn = Thread.currentThread().getName();
             GameData data = given != null ? given : lazy[0];
@@ -547,7 +581,7 @@ public class DatabaseLoader {
             // a copy: every build (start, rebuild before a load or a new game) hands out the same derived ids (P2-10)
             ctx[1] = new IdAllocator(data.getDataIdAllocator().peek());
         }));
-        steps.add("load_step_places", () -> guarded(fail, () -> {
+        stepOf(steps, background, "load_step_places", () -> guarded(fail, () -> {
             GameData data = (GameData) ctx[0];
             loadContinents(data);
             for (DataRecord p : data.all(GameData.PLACE)) { // PLACE-01: before the clubs that point at them
@@ -556,7 +590,7 @@ public class DatabaseLoader {
             loadCountries(data);
             loadNames(data);
         }));
-        steps.add("load_step_rules", () -> guarded(fail, () -> {
+        stepOf(steps, background, "load_step_rules", () -> guarded(fail, () -> {
             GameData data = (GameData) ctx[0];
             IdAllocator dataIds = (IdAllocator) ctx[1];
             loadAuthorities(data, dataIds);
@@ -565,17 +599,17 @@ public class DatabaseLoader {
             loadModifiers(data, dataIds);
             loadCompetitions(data);
         }));
-        steps.add("load_step_people", () -> guarded(fail, () -> {
+        stepOf(steps, background, "load_step_people", () -> guarded(fail, () -> {
             GameData data = (GameData) ctx[0];
             RandomSource rng = rngOf.get();
             loadPeople(data, rng);
             loadCalendars(data); // P2-14: before the seasons, whose cup scripts run on the calendar's opening day
             foundedLeagues.removeIf(f -> !foundsInThisCareer(data, f)); // ARG-PLAY-7, LD-03: the league's detail decides
         }));
-        steps.add("load_step_seasons", () -> guarded(fail, () -> {
+        stepOf(steps, background, "load_step_seasons", () -> guarded(fail, () -> {
             loadSeasons((GameData) ctx[0], (IdAllocator) ctx[1], rngOf.get());
         }));
-        steps.add("load_step_clubs", () -> guarded(fail, () -> {
+        stepOf(steps, background, "load_step_clubs", () -> guarded(fail, () -> {
             GameData data = (GameData) ctx[0];
             IdAllocator dataIds = (IdAllocator) ctx[1];
             loadGrounds(data);
@@ -1002,7 +1036,12 @@ public class DatabaseLoader {
 
     /** The canonical Person of every record in people.json (birth dates completed from {@code rng.fork("born:" + id)}). */
     private void loadPeople(GameData data, RandomSource rng) {
-        for (DataRecord r : data.all(GameData.PERSON)) {
+        List<DataRecord> records = data.all(GameData.PERSON);
+        int done = 0;
+        for (DataRecord r : records) {
+            if (done++ % 250 == 0) {
+                LoadProgress.count("load_count_people", done - 1, records.size()); // LOAD-H1: the bar's count
+            }
             Person person = new Person();
             person.setId(r.runtimeId());
             person.setDataId(r.id());
@@ -1014,6 +1053,9 @@ public class DatabaseLoader {
             LanguageGenerator.assign(person, languageData, data, rng);
             persons.add(person);
             personsByDataId.put(person.getDataId(), person);
+            if (done == records.size()) {
+                LoadProgress.count("load_count_people", done, records.size());
+            }
         }
     }
 
@@ -1214,6 +1256,7 @@ public class DatabaseLoader {
             stadium.setLandValue(g.decimal("landValue"));
             stadium.setOwned(g.bool("ownedByClub", false));
             stadium.setAnnualRent(g.decimal("annualRent"));
+            applyTenure(stadium, g, startYear);
             groundsByDataId.put(g.id(), stadium);
         }
     }
@@ -1223,6 +1266,31 @@ public class DatabaseLoader {
      * holds {@code finances/rules.json} {@code default-ground-capacity} (placeholder), so no reader of
      * {@code Stadium.getCapacity()} meets a null.
      */
+    /**
+     * ENGREV-13/21: the ground's tenure in the start season, from its dated {@code tenureHistory} (who owns it, the
+     * rent, the value and the land at that season's money); a ground with no step that early keeps its record's single
+     * figures, as before.
+     */
+    static void applyTenure(Stadium stadium, DataRecord ground, int startYear) {
+        com.rndmodgames.futtoboru.engine.grounds.GroundHistory.Tenure t =
+                com.rndmodgames.futtoboru.engine.grounds.GroundHistory.tenureFor(ground, startYear);
+        if (t == null) {
+            return;
+        }
+        if (t.owned() != null) {
+            stadium.setOwned(t.owned());
+        }
+        if (t.annualRent() != null) {
+            stadium.setAnnualRent(t.annualRent());
+        }
+        if (t.value() != null) {
+            stadium.setValue(t.value());
+        }
+        if (t.landValue() != null) {
+            stadium.setLandValue(t.landValue());
+        }
+    }
+
     private static Integer capacityOf(GameData data, DataRecord ground, int startYear) {
         Integer capacity = ground == null ? null // FOUND-DIV3: a club with no ground in the data
                 : com.rndmodgames.futtoboru.engine.grounds.GroundHistory.capacityFor(ground, startYear);
@@ -1260,7 +1328,10 @@ public class DatabaseLoader {
      */
     private void loadSeasons(GameData data, IdAllocator dataIds, RandomSource rng) {
         String start = data.startSeason();
-        for (DataRecord r : data.all(GameData.SEASON)) {
+        List<DataRecord> seasonRecords = data.all(GameData.SEASON);
+        int seasonsDone = 0;
+        for (DataRecord r : seasonRecords) {
+            LoadProgress.count("load_count_seasons", seasonsDone++, seasonRecords.size()); // LOAD-H1: the bar's count
             int startYear = recordYear(r);
             // ARG-PLAY-2b: a calendar-year season's rules go to their own key space ("1893"), never over 1892-93's
             boolean calendarYear = isCalendarYearRecord(r);
@@ -1979,6 +2050,7 @@ public class DatabaseLoader {
             stadium.setLandValue(ground.decimal("landValue"));
             stadium.setOwned(ground.bool("ownedByClub", false));
             stadium.setAnnualRent(ground.decimal("annualRent"));
+            applyTenure(stadium, ground, season);
             stadium.setClubOwnerId(club.getId());
             club.setStadium(stadium);
         } else {
@@ -2050,6 +2122,7 @@ public class DatabaseLoader {
             stadium.setLandValue(ground.decimal("landValue"));
             stadium.setOwned(ground.bool("ownedByClub", false));
             stadium.setAnnualRent(ground.decimal("annualRent"));
+            applyTenure(stadium, ground, year);
         } else {
             stadium.setId(ids.nextId());
             stadium.setName(club.getName() + " Ground");
@@ -2225,7 +2298,10 @@ public class DatabaseLoader {
             moves.computeIfAbsent(m.person(), k -> new ArrayList<>()).add(m);
         }
 
-        for (DataRecord sq : data.records("squad", season.getDataId())) {
+        List<DataRecord> squads = data.records("squad", season.getDataId());
+        int squadsDone = 0;
+        for (DataRecord sq : squads) {
+            LoadProgress.count("load_count_squads", squadsDone++, squads.size()); // LOAD-H1: the bar's count
             DataRecord clubRecord = data.get(GameData.CLUB, sq.ref("club"));
             if (only == null ? laterClubs.contains(clubRecord.id()) : !only.contains(clubRecord.id())) {
                 continue; // SCO-1890: a later club is built in its own pass
@@ -2286,6 +2362,7 @@ public class DatabaseLoader {
                 stadium.setLandValue(g.decimal("landValue"));
                 stadium.setOwned(g.bool("ownedByClub", false));
                 stadium.setAnnualRent(g.decimal("annualRent"));
+                applyTenure(stadium, g, startYear);
                 stadium.setClubOwnerId(club.getId());
                 club.setStadium(stadium);
             }

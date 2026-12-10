@@ -92,37 +92,6 @@
     "notes": "START-89: generated ground for bishop-auckland 1905-06 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
-    "id": "bloomfield-road",
-    "name": "Bloomfield Road",
-    "opened": 1899,
-    "description": "Blackpool's ground: Gamble's Field until 1899, opened 28 October 1899 (South Shore v Newton Heath, FA Cup) and renamed when Blackpool merged with South Shore in December 1899; Blackpool's permanent home from the start of 1901-02.",
-    "sources": [
-      "https://en.wikipedia.org/wiki/Bloomfield_Road"
-    ],
-    "notes": "R-82: first League visitors Gainsborough Trinity (1-1, 8 September 1900, just under 2,000); one small wooden stand of about 300 on the west side, otherwise a perimeter fence; the Motor Stand (2,000) opened 10 November 1906. Capacity of 1904-05 not given. START-89: capacity generated (placeholder, D67); no source gave one. | H03-DATA note: 'The capacity of the ground was reduced to 30,000 in the late 1960s when new seating was installed.' (year a range; not a step).",
-    "capacity": 10000,
-    "capacityHistory": [
-      {
-        "from": 1965,
-        "capacity": 35500,
-        "confidence": "placeholder",
-        "sources": [
-          "tools/data/fill_grounds.py START65-05 (generated placeholder, D30)"
-        ],
-        "notes": "FIX-CAP65: START65-05 strength-band estimate (band 1) for the 1965-66 start."
-      }
-    ],
-    "recordGate": {
-      "date": "1955-09-17",
-      "attendance": 38098,
-      "confidence": "medium",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Bloomfield_Road"
-      ],
-      "notes": "H03-DATA (RP-H03 + RP-H03B second read, both reads agree): Blackpool v Wolverhampton Wanderers. Quote: \"The record attendance at Bloomfield Road is 38,098, when Blackpool played Wolverhampton Wanderers on 17 September 1955.\"."
-    }
-  },
-  {
     "id": "brighton-and-hove-albion-ground",
     "name": "Brighton & Hove Albion ground",
     "capacity": 3000,

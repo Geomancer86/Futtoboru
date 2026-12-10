@@ -405,8 +405,8 @@ public final class CommitteeManager {
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
             // FIX-ARGREV-07: no cup tie asked in a season with no cup of the club's country (Copa Argentina 1965-68)
-            c.setCupTiesExpected("leading".equals(c.getStanding())
-                    && !com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 1 : 0);
+            c.setCupTiesExpected(com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 0
+                    : AimsRules.cupTies(c.getStanding(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), year));
         }
         // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
@@ -1107,7 +1107,7 @@ public final class CommitteeManager {
         if (c.getCupTiesExpected() > 0) {
             lines.add(LanguageModLoader.getValue("committee_exp_cup"));
         }
-        if (isAllianceLeague(game, league)) { // ALL-01e: an Alliance committee wants the League
+        if (isAllianceLeague(game, league) && com.rndmodgames.futtoboru.engine.season.Leagues.pyramidOf(game, league) == null) { // ALL-01e: an Alliance committee wants the League; ENGREV-01: a division of the League's own pyramid does not
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.addAll(RouteGoals.lines(game, c)); // ARG67-10

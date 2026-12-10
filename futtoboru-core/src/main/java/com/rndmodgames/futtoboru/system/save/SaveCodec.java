@@ -101,9 +101,11 @@ public final class SaveCodec {
      * or without a club; an older save has none and loads unchanged, NAT-14a;
      * 17: the game holds its optional authority politics ({@code game.politics}: the player's candidacies and
      * presidencies, the president's agenda, the executive's motions and outcomes); an older save has none and plays on,
-     * the state is made the first time the player stands for a presidency, ASM-10).
+     * the state is made the first time the player stands for a presidency, ASM-10);
+     * 18: the politics state holds the exposure ledger (temptations offered, exposure per channel, favours waiting to
+     * return, what came out, the advisors' moods); an older save has none and its presidents start clean, ASM-22).
      */
-    public static final int SAVE_VERSION = 17;
+    public static final int SAVE_VERSION = 18;
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;

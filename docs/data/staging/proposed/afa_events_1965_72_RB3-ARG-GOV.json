@@ -1,0 +1,277 @@
+[
+  {
+    "id": "press-1965-02-26-afa-perette-president",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1965-02-26",
+    "effective": "1965-02-26",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1965-02-26-afa-perette-president",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced): es table 39.º Francisco A. Perette 26 de febrero de 1965 - 10 de julio de 1966, after Raúl H. Colombo (27 Mar 1956 - 26 Feb 1965). How he was chosen is not printed. en list prints only '1966 Francisco Perette' (differs)."
+  },
+  {
+    "id": "press-1966-06-28-argentine-coup",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-06-28",
+    "effective": "1966-06-28",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-06-28-argentine-coup",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Carlos_Humberto_Perette",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced, context): the coup that brought Onganía to power; en page of Carlos Humberto Perette: 'Illia and Perette was removed during the coup of June 28, 1966'. 442.perfil prints 'el golpe del 28 de junio de 1967': year differs, 1966 kept (the AFA table has Suárez from 10 Jul 1966)."
+  },
+  {
+    "id": "press-1966-07-10-afa-suarez-intervention",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1966-07-10",
+    "effective": "1966-07-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1966-07-10-afa-suarez-intervention",
+      "newsOnly": true
+    },
+    "confidence": "disputed",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://es.wikipedia.org/wiki/Valent%C3%ADn_Su%C3%A1rez",
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: differs): Valentín Suárez replaces Perette. es Suárez page: 'En 1966, y hasta 1967, lo convoca el presidente de facto general Juan Carlos Onganía para encargarle la intervención de la AFA'. es AFA table 10 Jul 1966 - 11 Jul 1968; en list labels him Interventor (1967-1968); the es AFA text does not use the word. Reason as printed: 442.perfil quotes 'Onganía no sabe que la pelota es redonda y quiere alguien con experiencia'. No decree, number or legal basis printed in any page read; the El Gráfico 1988 interview with Suárez answered 403 and was not read."
+  },
+  {
+    "id": "press-1967-afa-suarez-split-tournaments",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-03-03",
+    "effective": "1967-03-03",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-afa-suarez-split-tournaments",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Valent%C3%ADn_Su%C3%A1rez",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://rsssf.org/tablesa/arg67.html",
+      "https://en.wikipedia.org/wiki/1967_Argentine_Primera_Divisi%C3%B3n",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced, two reads): es Suárez page: 'Suárez propuso desdoblar los torneos y darle participación a los clubes del Interior.' 442.perfil: 'Fue aquí cuando Valentín Suárez creó los campeonatos Nacionales.' The date, the body (Asamblea, Consejo Directivo, Comité Ejecutivo), the vote and the delegates of the decision are NOT printed in any page read (es/en Wikipedia season pages, RSSSF arg67, 442.perfil); the es pages say only 'la reforma establecida por la AFA, que determinó la disputa anual de dos torneos consecutivos'. The effective date is the first day of the Metropolitano 1967 (3 March 1967, es page); the Nacional ran Sep-Dec 1967 (en page)."
+  },
+  {
+    "id": "press-1967-afa-torneo-regional-interior",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1967-01-01",
+    "effective": "1967-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1967-afa-torneo-regional-interior",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+      "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
+      "https://rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced): es Nacional 1967: 12 clubs 'directamente afiliados' from the Metropolitano plus four 'indirectamente afiliados' of the interior through the Torneo Regional 1967 (16 in all); 'el primer torneo en que la Asociación del Fútbol Argentino permitió el ingreso de equipos del interior'. Interior leagues are grouped in the Consejo Federal (es Anexo plazas fijas). RSSSF: 'Nacional championship was played between 12 top teams of Metropolitano championship an the 4 winners of Regional tournaments.' No decision date printed."
+  },
+  {
+    "id": "press-1968-07-11-afa-ramos-ruiz",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1968-07-11",
+    "effective": "1968-07-11",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1968-07-11-afa-ramos-ruiz",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced): es table 41.º Armando Ramos Ruiz 11 Jul 1968 - 4 Jul 1969 (Suárez ends 11 Jul 1968). en list: 1968 Interventor. 442.perfil: interventor shortly before Porri, no date."
+  },
+  {
+    "id": "press-1969-07-04-afa-porri",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-07-04",
+    "effective": "1969-07-04",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-07-04-afa-porri",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced): es table 42.º Aldo J. Porri 4 Jul 1969 - 10 Sep 1969; 442.perfil: 'en 1969 asumió como interventor, su pupilo Aldo J. Porri, conocido dirigente de Chacarita Juniors'."
+  },
+  {
+    "id": "press-1969-09-10-afa-ferrari",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-09-10",
+    "effective": "1969-09-10",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-09-10-afa-ferrari",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced): es table 43.º Oscar L. Ferrari 10 Sep 1969 - 16 Nov 1969; 442.perfil: Porri gave way 'for a brief interim' to Dr. Oscar Leopoldo Ferrari."
+  },
+  {
+    "id": "press-1969-11-17-afa-oneto-gaona",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1969-11-17",
+    "effective": "1969-11-17",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1969-11-17-afa-oneto-gaona",
+      "newsOnly": true
+    },
+    "confidence": "disputed",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://en.wikipedia.org/wiki/Argentine_Football_Association",
+      "https://442.perfil.com/noticias/futbol/2011-10-13-92317-la-afa-sin-grondona-capitulo-ii.phtml"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: differs): es table 44.º Juan Martín Oneto Gaona 17 Nov 1969 - 7 Jun 1971; 442.perfil says 'en 1971, aterrizó directo desde la Unión Industrial Argentina (UIA)': the year of arrival differs; the table is kept."
+  },
+  {
+    "id": "press-1970-nacional-fixed-places",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1970-01-01",
+    "effective": "1970-01-01",
+    "dateCertainty": "year",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1970-nacional-fixed-places",
+      "newsOnly": true
+    },
+    "confidence": "unverified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: unverified, one read): es Anexo plazas fijas: 'Transcurridas tres temporadas, a partir de la edición de 1970' it was decided to set several fixed places in the Nacional for interior regions (chosen on sporting, demographic and economic criteria). The deciding body and the date are not named."
+  },
+  {
+    "id": "press-1971-06-07-afa-donofrio",
+    "kind": "authority",
+    "authority": "press",
+    "announced": "1971-06-07",
+    "effective": "1971-06-07",
+    "dateCertainty": "day",
+    "scope": {
+      "countries": [
+        "argentina"
+      ]
+    },
+    "effects": [],
+    "message": {
+      "key": "era.press-1971-06-07-afa-donofrio",
+      "newsOnly": true
+    },
+    "confidence": "verified",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_del_F%C3%BAtbol_Argentino",
+      "https://en.wikipedia.org/wiki/1971_Argentine_Primera_Divisi%C3%B3n"
+    ],
+    "notes": "RB3-ARG-GOV (read confidence: sourced): es table 45.º Raúl D'Onofrio 7 Jun 1971 - 15 Jan 1973. en 1971 season page: 'the AFA interventor, Raúl D'Onofrio (the 4th interventor since the military dictatorship led by Juan Carlos Onganía removed Valentín Suárez from the Association)', who 'reduced the number of relegated teams to two' from a planned four (Los Andes and Platense went down). The 'fourth' does not match the es table (Ramos Ruiz, Porri, Ferrari, Oneto Gaona before him): count differs, kept as printed."
+  }
+]

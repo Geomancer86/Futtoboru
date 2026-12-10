@@ -322,7 +322,8 @@ public class Futtoboru extends Game {
         // FIX-LOADING: with a window the splash comes first and builds the database in steps, a time budget per frame,
         // with a progress bar; NOTE: without one ("com.badlogic.gdx.Gdx.gl" is null: unit tests) it loads at once
         if (com.badlogic.gdx.Gdx.gl != null) {
-            startupLoad = DatabaseLoader.loadSteps().add("load_step_engine", this::createEngine);
+            // LOAD-H1: the build steps run off the render thread (nothing reads the database before the menu opens)
+            startupLoad = DatabaseLoader.loadSteps(true).add("load_step_engine", this::createEngine);
             changeScreen(SPLASH_SCREEN);
         } else {
             DatabaseLoader.getInstance();
@@ -585,7 +586,11 @@ public class Futtoboru extends Game {
      */
     public void resize(int width, int height) {
         
-        //
+        if (held != null) {
+            held.resize(width, height); // LOAD-H1: the held screen is resized when it comes back
+            resizedWhileHeld = true;
+            return;
+        }
         this.screen.resize(width, height);
     }
 
@@ -623,8 +628,61 @@ public class Futtoboru extends Game {
 
     /** U-20: the screen, then the fade veil over it (run inside the L-01 crash guard) */
     private void renderFrame() {
-        super.render();
+        Screen view = held;
+        if (view != null) {
+            // LOAD-H1: a save is loading on its worker: the screen (which may read the database) is not drawn
+            view.render(Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : 0f);
+        } else {
+            super.render();
+        }
         drawFade();
+    }
+
+    // ------------------------------------------------------------------ LOAD-H1: a save loads off the render thread
+
+    /** the view drawn instead of the screen while a save loads (null: none) and the input it took over */
+    private Screen held;
+    private InputProcessor heldInput;
+    private boolean resizedWhileHeld;
+
+    /**
+     * LOAD-H1: from now until {@link #releaseScreen()}, {@code view} is drawn and takes the input instead of the
+     * current screen, which is neither drawn nor acted: the database it reads is rebuilt on the load worker meanwhile.
+     */
+    public void holdScreen(Screen view) {
+        if (held != null) {
+            releaseScreen();
+        }
+        heldInput = Gdx.input != null ? Gdx.input.getInputProcessor() : null;
+        resizedWhileHeld = false;
+        held = view;
+        view.show();
+        if (Gdx.graphics != null) {
+            view.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        }
+    }
+
+    /** LOAD-H1: the screen is drawn again and gets its input back; the held view is disposed */
+    public void releaseScreen() {
+        Screen view = held;
+        if (view == null) {
+            return;
+        }
+        held = null;
+        view.hide();
+        view.dispose();
+        if (Gdx.input != null) {
+            Gdx.input.setInputProcessor(heldInput);
+        }
+        heldInput = null;
+        if (resizedWhileHeld && screen != null && Gdx.graphics != null) {
+            screen.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        }
+    }
+
+    /** LOAD-H1: true while a save loads and its view is drawn instead of the screen */
+    public boolean isScreenHeld() {
+        return held != null;
     }
 
     /** the blocker in place while the veil fades, the screen's own processor back after it */

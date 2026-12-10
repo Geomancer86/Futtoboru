@@ -23,6 +23,12 @@ import java.util.TreeMap;
  * <li>{@code sent}: the letters sent once ({@code invite/...}, {@code agenda/...}, {@code casting/...})</li>
  * <li>ASM-15 {@code advisors}: {@code side/body/portfolio} = {@code personId|name|skill|law|ethic|wage|since} (side
  * {@code player} or {@code ai}); {@code advisorPaid}: {@code side/body} = the wages paid so far (null in older saves)</li>
+ * <li>ASM-22 {@code temptations}: {@code body/who/yyyy-MM} = {@code kindId|portfolio|offerDay|status|statusDay} (status
+ * {@code open}, {@code accepted}, {@code declined} or {@code lapsed}; who {@code player} or {@code ai:name});
+ * {@code exposure}: {@code body/who/channel} = the exposure points; {@code exposureDue}: {@code body/who/dueDay/kindId}
+ * = {@code acceptDay|channel|exposure} (an accepted favour waiting to return); {@code exposed}: {@code body/who/day/channel}
+ * = {@code kindId|late or check|acceptDay} (what came out, the hook of ASM-23); {@code advisorMoods}: {@code side/body/portfolio}
+ * = the man's mood (null in older saves)</li>
  * </ul>
  */
 public final class PoliticsState implements Serializable {
@@ -55,6 +61,12 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> proposals = new TreeMap<>();
     /** ASM-18: {@code body/competition/fromYear} = {@code measure=forecast:before:actual;...} (actual empty until the season is played); null in an older save */
     private TreeMap<String, String> forecasts = new TreeMap<>();
+    /** ASM-22: the exposure ledger; null in an older save (the accessors make it) */
+    private TreeMap<String, String> temptations = new TreeMap<>();
+    private TreeMap<String, String> exposure = new TreeMap<>();
+    private TreeMap<String, String> exposureDue = new TreeMap<>();
+    private TreeMap<String, String> exposed = new TreeMap<>();
+    private TreeMap<String, String> advisorMoods = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -140,5 +152,30 @@ public final class PoliticsState implements Serializable {
 
     public Map<String, String> proposals() {
         return proposals = safe(proposals);
+    }
+
+    /** ASM-22: the temptations offered, by body, president and month */
+    public TreeMap<String, String> temptations() {
+        return temptations = safe(temptations);
+    }
+
+    /** ASM-22: the exposure points per body, president and risk channel */
+    public TreeMap<String, String> exposure() {
+        return exposure = safe(exposure);
+    }
+
+    /** ASM-22: the accepted favours waiting to return */
+    public TreeMap<String, String> exposureDue() {
+        return exposureDue = safe(exposureDue);
+    }
+
+    /** ASM-22: what came out (the hook of ASM-23's consequences) */
+    public TreeMap<String, String> exposed() {
+        return exposed = safe(exposed);
+    }
+
+    /** ASM-22: the advisors' moods, {@code side/body/portfolio} = a whole number (0 when absent) */
+    public TreeMap<String, String> advisorMoods() {
+        return advisorMoods = safe(advisorMoods);
     }
 }

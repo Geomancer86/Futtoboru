@@ -3,6 +3,7 @@ package com.rndmodgames.futtoboru.system.newgame;
 import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
+import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
@@ -39,7 +40,14 @@ public final class Backgrounds {
      * impression to its starting confidence.
      */
     public record Background(String id, int fame, int physical, int technical, int mental, int keeper, int committee,
-            int press, int players, List<String> network, int weight) {
+            int press, int players, List<String> network, int weight, String rung, LocalDate from, LocalDate until,
+            String country, boolean isDefault) {
+
+        /** @return true when this row is offered on the rung, the country and the day (REV65-05) */
+        public boolean offeredOn(String onRung, String onCountry, LocalDate day) {
+            return rung.equals(onRung) && (country == null || country.equals(onCountry))
+                    && (day == null || ((from == null || !day.isBefore(from)) && (until == null || day.isBefore(until))));
+        }
 
         /** @return the judging skills as one word-and-stars score on 1..5 */
         public int judgingStars() {
@@ -80,6 +88,41 @@ public final class Backgrounds {
         return all;
     }
 
+    /** the rung whose list the first post offers (REV65-05): the secretary's, today's five backgrounds */
+    public static final String SECRETARY = "secretary";
+    /** the manager rung (the ladder's {@code manager}): the modern list */
+    public static final String MANAGER = "manager";
+
+    /**
+     * REV65-05: the backgrounds offered to a career starting in the country on the day, in file order. The rung comes
+     * from the ladder ({@code roles/ladder.json}: a country at the manager rung offers the manager list, anything else
+     * the secretary list); a dated row of the country replaces the general rows. Without a date, the secretary list.
+     */
+    public static List<Background> forStart(String country, LocalDate day) {
+        String ladderRung = day != null && country != null
+                ? com.rndmodgames.futtoboru.engine.club.RoleTitles.ladderRungAt(country, day) : null;
+        String rung = MANAGER.equals(ladderRung) ? MANAGER : SECRETARY;
+        List<Background> general = new ArrayList<>();
+        List<Background> own = new ArrayList<>();
+        for (Background b : all()) {
+            if (b.offeredOn(rung, country, day)) {
+                (b.country() != null ? own : general).add(b);
+            }
+        }
+        List<Background> out = own.isEmpty() ? general : own;
+        return out.isEmpty() && !SECRETARY.equals(rung) ? forStart(null, null) : out;
+    }
+
+    /** @return the id a New Career pick starts on for this list: its default row, else the first */
+    public static String defaultOf(List<Background> list) {
+        for (Background b : list) {
+            if (b.isDefault()) {
+                return b.id();
+            }
+        }
+        return list.isEmpty() ? DEFAULT : list.get(0).id();
+    }
+
     /** the background with this id; the default (clerk) for null or an unknown id; null only when no data loaded */
     public static Background get(String id) {
         Background fallback = null;
@@ -109,6 +152,9 @@ public final class Backgrounds {
     public static String draw(RandomSource rng) {
         int total = 0;
         for (Background b : all()) {
+            if (!SECRETARY.equals(b.rung())) {
+                continue; // the AI's secretaries keep the secretary list (seeded draws unchanged)
+            }
             total += Math.max(0, b.weight());
         }
         if (total <= 0) {
@@ -116,6 +162,9 @@ public final class Backgrounds {
         }
         int roll = rng.nextInt(total);
         for (Background b : all()) {
+            if (!SECRETARY.equals(b.rung())) {
+                continue;
+            }
             roll -= Math.max(0, b.weight());
             if (roll < 0) {
                 return b.id();
@@ -144,26 +193,20 @@ public final class Backgrounds {
         return Math.max(0, Math.min(100, 50 + (bg != null ? bg.fame() : 0)));
     }
 
-    /** the era description of a background, one line */
+    /** the era description of a background, one line (key career_bg_{id}_desc) */
     public static String description(Background bg) {
-        return LanguageModLoader.getValue(switch (bg.id()) {
-        case "schoolmaster" -> "career_bg_schoolmaster_desc";
-        case "old-player" -> "career_bg_old-player_desc";
-        case "tradesman" -> "career_bg_tradesman_desc";
-        case "gentleman-amateur" -> "career_bg_gentleman-amateur_desc";
-        default -> "career_bg_clerk_desc";
-        });
+        return LanguageModLoader.getValue(KEY + keyId(bg) + "_desc");
     }
 
     /** the name of a background */
     public static String name(Background bg) {
-        return LanguageModLoader.getValue(switch (bg.id()) {
-        case "schoolmaster" -> "career_bg_schoolmaster";
-        case "old-player" -> "career_bg_old-player";
-        case "tradesman" -> "career_bg_tradesman";
-        case "gentleman-amateur" -> "career_bg_gentleman-amateur";
-        default -> "career_bg_clerk";
-        });
+        return LanguageModLoader.getValue(KEY + keyId(bg));
+    }
+
+    private static final String KEY = "career" + "_bg_";
+
+    private static String keyId(Background bg) {
+        return bg != null && bg.id() != null ? bg.id() : DEFAULT;
     }
 
     /** what a background changes, one line each in words and stars (D46): judging, name, committee, press, players, network */
@@ -199,6 +242,10 @@ public final class Backgrounds {
                         LanguageModLoader.format("stars_text_exact", PerceptionStars.starsText(stars * 2))));
     }
 
+    private static LocalDate date(String text) {
+        return text == null || text.isEmpty() ? null : LocalDate.parse(text);
+    }
+
     private static int clamp(int x) {
         return Math.max(StaffJudgement.MIN, Math.min(StaffJudgement.MAX, x));
     }
@@ -221,7 +268,9 @@ public final class Backgrounds {
                 out.add(new Background(r.getString("id"), r.getInt("fame", 0), r.getInt("physical", 0),
                         r.getInt("technical", 0), r.getInt("mental", 0), r.getInt("keeper", 0),
                         r.getInt("committee", 0), r.getInt("press", 0), r.getInt("players", 0),
-                        Collections.unmodifiableList(network), r.getInt("weight", 1)));
+                        Collections.unmodifiableList(network), r.getInt("weight", 1), r.getString("rung", SECRETARY),
+                        date(r.getString("from", null)), date(r.getString("until", null)),
+                        r.getString("country", null), r.getBoolean("default", false)));
             }
         } catch (java.io.IOException e) {
             return out;

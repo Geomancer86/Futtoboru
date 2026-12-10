@@ -89,7 +89,7 @@ public class PlayerAttributeGenerator {
         // RG-3a: his hidden ceiling, from the "ceiling" fork of his dice (the dice themselves are not drawn again)
         com.rndmodgames.futtoboru.engine.season.Ceiling.assignGenerated(player, age, currentDate.getYear(), rng);
 
-        Log.debug(Log.DATA_GENERATION, "PlayerAttributeGenerator", "Generated attributes for: " + person.getName() + 
+        Log.each(Log.DATA_GENERATION, "PlayerAttributeGenerator", () -> "Generated attributes for: " + person.getName() + 
                      " (Age: " + age + ", Age Adj: " + ageAdjustment + ")");
     }
     

@@ -159,6 +159,23 @@ public final class NationalOffers {
         return false; // unsourced: a national manager gives his club up (placeholder, D30)
     }
 
+    /** @return the posts row of the body that runs {@code country}'s side on {@code day}, or null */
+    public static NationalData.Posts postsOf(NationalData data, Map<String, String> bodyCountry, String country,
+            LocalDate day) {
+        if (data == null || bodyCountry == null) {
+            return null;
+        }
+        for (Map.Entry<String, String> b : bodyCountry.entrySet()) {
+            if (country.equals(b.getValue())) {
+                NationalData.Posts posts = data.posts(b.getKey(), day);
+                if (posts != null) {
+                    return posts;
+                }
+            }
+        }
+        return null;
+    }
+
     /** The player applies; false when he may not or the post is closed. */
     public static boolean apply(SaveGame game, String country, LocalDate day) {
         Vacancy v = vacancy(game, country);
@@ -181,7 +198,41 @@ public final class NationalOffers {
         if (v == null || !v.invited || !mayTake(game)) {
             return false;
         }
-        game.getNationalVacancies().remove(v);
+        if (conflict(game, data, bodyCountry, country, day, messages)) {
+            return false; // ASM-11: the choice letter asks which office to leave; the vacancy stays open meanwhile
+        }
+        return appointNow(game, data, bodyCountry, country, day, messages);
+    }
+
+    /** ASM-11: true when he holds an office of the appointing body that bars the post (the choice letter is sent) */
+    private static boolean conflict(SaveGame game, NationalData data, Map<String, String> bodyCountry, String country,
+            LocalDate day, MessageManager messages) {
+        com.rndmodgames.futtoboru.system.data.LivingHistoryData lh = com.rndmodgames.futtoboru.engine.era.Meetings.data();
+        Vacancy v = vacancy(game, country);
+        if (lh == null || com.rndmodgames.futtoboru.engine.era.OfficeConflict.kept(game, country,
+                v == null ? null : v.opened())) {
+            return v != null && lh != null; // he chose his office for this vacancy: the post is not his
+        }
+        return com.rndmodgames.futtoboru.engine.era.OfficeConflict.offer(game, lh,
+                postsOf(data, bodyCountry, country, day), country, day, messages);
+    }
+
+    /** @return true when the player, having chosen his office, has the post closed to him on this vacancy */
+    public static boolean keptOffice(SaveGame game, String country) {
+        Vacancy v = vacancy(game, country);
+        return v != null && com.rndmodgames.futtoboru.engine.era.OfficeConflict.kept(game, country, v.opened());
+    }
+
+    /** Appoints the player to the side's post now (the vacancy closes), leaving his club unless dualRole lets him keep it. */
+    public static boolean appointNow(SaveGame game, NationalData data, Map<String, String> bodyCountry, String country,
+            LocalDate day, MessageManager messages) {
+        if (!mayTake(game)) {
+            return false;
+        }
+        Vacancy v = vacancy(game, country);
+        if (v != null) {
+            game.getNationalVacancies().remove(v);
+        }
         NationalJob.appoint(game, country, day, !mayHoldBoth(data, bodyCountry, country, day), messages);
         return true;
     }
@@ -240,6 +291,10 @@ public final class NationalOffers {
             NationalStaff.daily(game, data, bodyCountry, day.atTime(9, 0),
                     com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(game.getSeed()));
         }
+        if (bodyCountry != null) { // ASM-11: an AI manager is never the office-holder of the body that appoints him
+            com.rndmodgames.futtoboru.engine.era.OfficeConflict.daily(game, com.rndmodgames.futtoboru.engine.era.Meetings.data(),
+                    data, bodyCountry, day);
+        }
         for (Vacancy v : new ArrayList<>(game.getNationalVacancies())) {
             if (NationalJob.holds(game, v.country)) {
                 game.getNationalVacancies().remove(v);
@@ -287,6 +342,9 @@ public final class NationalOffers {
         int mine = weight(game.getOwner(), v.country);
         Log.info(Log.ENGINE_JOBS, "NationalOffers", v.country + ": the player weighs " + mine + " against " + best);
         if (mine >= best) {
+            if (conflict(game, data, bodyCountry, v.country, day, messages)) {
+                return; // ASM-11: an office he holds bars the post: the choice letter asks which to leave
+            }
             NationalJob.appoint(game, v.country, day, !mayHoldBoth(data, bodyCountry, v.country, day), messages);
         } else if (messages != null) {
             messages.deliverMessage(letter(MSG_NOT_CHOSEN, "nat_offer_notchosen_title", "nat_offer_notchosen_text",

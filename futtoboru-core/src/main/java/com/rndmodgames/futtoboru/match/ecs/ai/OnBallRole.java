@@ -714,6 +714,9 @@ final class OnBallRole {
             shortM -= TEMPO_SHORT_M * tempo; // TAC66-05: patient keeps it short, quick goes longer
         }
         double boxTarget = 0;
+        // TAC66-25: the man on the ball looks for the full back overlapping him (-1: no overlap on)
+        int overlapper = c.overlapCarrier(c.side[i]) == i ? c.overlapRunner(c.side[i]) : -1;
+        double overlapGain = overlapper < 0 ? 1 : 1 + p.brains.overlap().passGain() * c.overlapStrength();
         for (int j = 0; j < c.cached; j++) {
             if (j == i || c.side[j] != c.side[i] || !c.onField(j)) {
                 continue;
@@ -779,6 +782,9 @@ final class OnBallRole {
             if (outlet != 0) {
                 u *= 1 + OUTLET_GAIN * outlet; // TAC66-11: team-mates look for the playmaker
             }
+            if (j == overlapper) {
+                u *= overlapGain; // TAC66-25: the ball to the overlapping full back
+            }
             if (c.index[j] == giver) {
                 u *= 1 + p.oneTwoGain * (sk.oneTwos + c.skill[j].oneTwos - 1);
             }
@@ -805,6 +811,9 @@ final class OnBallRole {
                 if (outlet != 0 || target != 0) {
                     // TAC66-11: the playmaker is looked for; the long ball goes up to the target man
                     ul *= (1 + OUTLET_GAIN * outlet) * (1 + TARGET_LOFT_GAIN * target);
+                }
+                if (j == overlapper) {
+                    ul *= overlapGain; // TAC66-25
                 }
                 consider(ul + wLofted + stickJ, ActionIntent.PASS, j, mx, my, 1.0, 0.5);
             }
@@ -834,6 +843,9 @@ final class OnBallRole {
                     }
                     if (outlet != 0) {
                         ut *= 1 + OUTLET_GAIN * outlet; // TAC66-11
+                    }
+                    if (j == overlapper) {
+                        ut *= overlapGain; // TAC66-25: the ball into his path
                     }
                     if (pb > 0 && ut > stepU) {
                         stepU = ut;
