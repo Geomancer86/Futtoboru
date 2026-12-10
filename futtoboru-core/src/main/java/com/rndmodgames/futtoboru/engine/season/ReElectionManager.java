@@ -1436,10 +1436,24 @@ public class ReElectionManager {
         if (voted != null) {
             return voted; // ASM-17: a format the body voted
         }
+        Integer kept = com.rndmodgames.futtoboru.engine.era.HistBlock.keptSize(save(), dataId, day.getYear(),
+                y -> dataSize(save(), league, day.withYear(y)));
+        if (kept != null) {
+            return kept; // ASM-19: a sourced change the player's seat blocked
+        }
+        return dataSize(save(), league, day);
+    }
+
+    /** LG-14 / ASM-19: the size the sourced data gives the League's competition on a day, before any vote; null = none */
+    public static Integer dataSize(SaveGame game, League league, LocalDate day) {
+        String dataId = Leagues.dataIdOf(game, league);
+        if (dataId == null || day == null) {
+            return null;
+        }
         if (SecondDivision.dataId().equals(dataId)) {
             return secondDivisionSize(EraRules.at(day, Leagues.legacyTop()));
         }
-        if (!Leagues.isTopOf(save(), league, Leagues.legacyPyramid())) {
+        if (!Leagues.isTopOf(game, league, Leagues.legacyPyramid())) {
             return expandFromPyramid(dataId, day.getYear());
         }
         EraProfile.Resolved era = EraRules.at(day, dataId);
