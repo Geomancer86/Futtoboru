@@ -161,7 +161,21 @@ public class PlayerDetailScreenTable extends VisTable {
         target = careerCol;
         buildCareerSection();
         target = contentTable;
-        contentTable.add(new com.rndmodgames.futtoboru.ui.SideBySide(seasonCol, careerCol, 0f, 0f, false)).left().top().growX();
+        com.rndmodgames.futtoboru.ui.SideBySide seasonCareer = new com.rndmodgames.futtoboru.ui.SideBySide(seasonCol, careerCol, 0f, 0f, false);
+        if (save != null && PlayerFormCard.fits()) {
+            // RES-04c: 2560x1440 has room for a third column: his form, season and moves as our staff see him
+            // (the column takes the width the page's cards leave, so the strip right of them is not empty)
+            VisTable row = new VisTable();
+            row.top().left();
+            row.add(seasonCareer).left().top();
+            row.add(PlayerFormCard.card(menuManager, save, squadOf(shown), shown,
+                    PerceivedMarks.of(save, shown, futtoboru.random()), save.getGameDate().toLocalDate()))
+                    .left().top().growX().minWidth(UiTheme.size("col.club") + UiTheme.size("col.wide") * 0.8f)
+                    .padLeft(UiTheme.space("xs"));
+            contentTable.add(row).left().top().growX();
+        } else {
+            contentTable.add(seasonCareer).left().top().growX();
+        }
         contentTable.row();
 
         // details: the facts beside the contract and languages (TEST-01: they ran 190 px past a 1280x720 window, so
