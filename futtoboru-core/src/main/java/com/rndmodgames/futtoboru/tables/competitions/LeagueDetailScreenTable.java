@@ -1,6 +1,14 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
+import com.rndmodgames.futtoboru.ui.SideBySide;
+import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+import com.rndmodgames.futtoboru.tables.main.HomeDashboard;
+import com.badlogic.gdx.scenes.scene2d.ui.Table;
+import com.badlogic.gdx.scenes.scene2d.Actor;
+import com.badlogic.gdx.scenes.scene2d.ui.Image;
+import com.badlogic.gdx.scenes.scene2d.utils.Drawable;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
@@ -50,6 +58,10 @@ public class LeagueDetailScreenTable extends VisTable {
     
     private VisScrollPane contentScrollPane;
     private VisTable contentTable;
+    /** UXP-06: where the helpers add (the table column, the side column, or the page) */
+    private Table into;
+    /** UXP-06: the rules the shown league plays by (its points and its goal measure) */
+    private com.rndmodgames.futtoboru.data.CompetitionRules eraRules;
     
     private LeagueStandingsManager standingsManager;
     
@@ -118,6 +130,8 @@ public class LeagueDetailScreenTable extends VisTable {
         }
         float gap = UiTheme.space("md");
         float pad = UiTheme.space("sm");
+        into = contentTable;
+        eraRules = com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(currentGame, selectedLeague); // LD-13: a Sandbox row comes first
 
         // U-20 lane C: title, one info line (country, clubs), then the standings as the main element
         contentTable.add(CompetitionUi.title(selectedLeague.getName() != null
@@ -185,21 +199,39 @@ public class LeagueDetailScreenTable extends VisTable {
             return;
         }
 
-        // Standings (F-14): position, movement, kit swatch, club, P W D L F A GAv Pts, form
+        // UXP-06: the primary action first (the next fixture), then the table with form, results and scorers beside it
+        addPrimary(pad);
+
+        // Standings (F-14): position, zone mark, movement, crest, club, P W D L F A GD or GAv Pts, form
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_standings"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
         List<LeagueTableData.Row> table = LeagueTableData.rows(selectedLeague, currentGame.getCurrentClub(),
                 com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, selectedLeague));
         // RS-01: a division in regional sections shows each section's own table under its name
         List<LeagueTableData.Section> sections = LeagueTableData.sections(selectedLeague,
                 currentGame.getCurrentClub(), currentGame.getGameDate());
+        VisTable left = new VisTable();
+        left.top().left();
+        left.defaults().left();
+        into = left;
+        boolean started = false;
+        for (LeagueTableData.Row r : table) {
+            started |= r.played() > 0;
+        }
+        if (!started) {
+            addEmptyState(pad);
+        }
         if (table.isEmpty()) {
             addParticipatingClubs(pad);
         } else if (!sections.isEmpty()) {
             for (LeagueTableData.Section section : sections) {
-                VisLabel name = CompetitionUi.dim(section.name() != null ? section.name()
+                VisLabel name = new WrapLabel(section.name() != null ? section.name()
                         : LanguageModLoader.getValue("competitions_unnamed_league"));
+                name.setFontScale(UiTheme.fontScale("subheading")); // UXP-06: a zone or section reads as a heading
+                name.setColor(UiTheme.color("text.heading"));
                 name.setName(SECTION_NAME);
-                contentTable.add(name).padLeft(pad).padTop(UiTheme.space("xs")).row();
+                left.add(name).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+                left.add(CompetitionUi.dim(LanguageModLoader.format("uxp_league_section_clubs", section.rows().size())))
+                        .padLeft(pad).padTop(UiTheme.space("xxs")).left().row();
                 addStandings(section.rows(), pad, false);
             }
             addTestMatchCard(pad);
@@ -208,59 +240,23 @@ public class LeagueDetailScreenTable extends VisTable {
             addTestMatchCard(pad); // LG-1892g
         }
 
-        // Latest results (G-03): every club's matches, each score opens its result and report
-        List<Match> latestResults = getLatestResults(selectedLeague);
-        if (!latestResults.isEmpty()) {
-            contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_latest_results"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
-            for (Match match : latestResults) {
-                Club homeClub = currentGame.getClubById(match.getHomeClubId());
-                Club awayClub = currentGame.getClubById(match.getAwayClubId());
-                if (homeClub == null || awayClub == null) {
-                    continue;
-                }
-                VisTable row = new VisTable();
-                row.add(CompetitionUi.dim(match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : ""))
-                    .width(UiTheme.size("col.label")).left();
-                com.kotcrab.vis.ui.widget.LinkLabel scoreLink = new com.kotcrab.vis.ui.widget.LinkLabel(
-                    match.getHomeGoals() + " - " + match.getAwayGoals());
-                scoreLink.setListener(url -> {
-                    if (menuManager != null) {
-                        menuManager.showMatchResult(match);
-                    }
-                });
-                CompetitionUi.fixtureRow(row, ownLabel(homeClub, Align.right), scoreLink, ownLabel(awayClub, Align.left),
-                    UiTheme.size("table.league.club"), UiTheme.space("sm"));
-                row.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.KEEP_FONT); // a fixture line, not a data-table row
-                contentTable.add(row).padLeft(pad).padTop(UiTheme.space("xxs")).fill(false, false).row();
-            }
-        }
-
-        // Upcoming Fixtures Section
-        List<Match> upcomingMatches = getUpcomingMatches(selectedLeague);
-        if (!upcomingMatches.isEmpty()) {
-            contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("league_upcoming"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
-            int count = 0;
-            for (Match match : upcomingMatches) {
-                if (count >= 5) break;
-                Club homeClub = currentGame.getClubById(match.getHomeClubId());
-                Club awayClub = currentGame.getClubById(match.getAwayClubId());
-                if (homeClub != null && awayClub != null) {
-                    VisTable row = new VisTable();
-                    row.add(CompetitionUi.dim(match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : ""))
-                        .width(UiTheme.size("col.label")).left();
-                    CompetitionUi.fixtureRow(row, ownLabel(homeClub, Align.right),
-                        CompetitionUi.dim(LanguageModLoader.getValue("match_vs")), ownLabel(awayClub, Align.left),
-                        UiTheme.size("table.league.club"), UiTheme.space("sm"));
-                    row.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.KEEP_FONT); // a fixture line, not a data-table row
-                    contentTable.add(row).padLeft(pad).padTop(UiTheme.space("xxs")).fill(false, false).row();
-                    count++;
-                }
-            }
+        VisTable side = new VisTable();
+        side.top().left();
+        side.defaults().left().growX();
+        into = side;
+        addScorers(pad);
+        addResultsAndFixtures(pad, gap);
+        into = contentTable;
+        if (UiScale.isWide()) { // 1600 logical and more: the table, then form, results and scorers beside it
+            contentTable.add(new SideBySide(left, side, UiTheme.space("lg"), UiTheme.size("table.league.side"), false))
+                    .growX().row();
+        } else {
+            contentTable.add(left).growX().row();
+            contentTable.add(side).growX().row();
         }
 
         // Competition Rules Section
-        com.rndmodgames.futtoboru.data.CompetitionRules rules = // LD-13: a Sandbox row comes first
-                com.rndmodgames.futtoboru.engine.era.SandboxScope.rules(currentGame, selectedLeague);
+        com.rndmodgames.futtoboru.data.CompetitionRules rules = eraRules;
         contentTable.add(UiTooltips.term(CompetitionUi.heading(LanguageModLoader.getValue("league_rules")), "league_rules")).pad(gap, pad, UiTheme.space("xs"), pad).row();
         String pointsSystem = LanguageModLoader.format("league_points_system", rules.getPointsForWin(),
                 rules.getPointsForDraw(), rules.getPointsForLoss());
@@ -316,16 +312,68 @@ public class LeagueDetailScreenTable extends VisTable {
     /** RS-01: the actor name of each standings table (layout tests) */
     public static final String STANDINGS_NAME = "league-standings";
 
+    private static String nextText(boolean home, String opponent, String date) {
+        return home ? LanguageModLoader.format("uxp_league_next_home", opponent, date)
+                : LanguageModLoader.format("uxp_league_next_away", opponent, date);
+    }
+
+    /** UXP-06: what a marked place means for the club that ends the season on it */
+    private static String zoneWhy(LeagueZones.Kind zone) {
+        switch (zone) {
+            case PROMOTION:
+                return LanguageModLoader.getValue("uxp_zone_why_promotion");
+            case TEST_MATCH:
+                return LanguageModLoader.getValue("uxp_zone_why_test_match");
+            case PLAY_OFF:
+                return LanguageModLoader.getValue("uxp_zone_why_play_off");
+            case RELEGATION:
+                return LanguageModLoader.getValue("uxp_zone_why_relegation");
+            default:
+                return LanguageModLoader.getValue("uxp_zone_why_re_election");
+        }
+    }
+
+    /** UXP-06: the actor name of a zone mark beside a place (layout tests) */
+    public static final String ZONE_MARK_NAME = "league-zone-mark";
+    /** UXP-06: the actor names of the primary action, the empty-state line and its way forward, the side column */
+    public static final String NEXT_FIXTURE_NAME = "league-next-fixture";
+    public static final String EMPTY_LINE_NAME = "league-empty-line";
+    public static final String EMPTY_FIXTURES_NAME = "league-empty-fixtures";
+    public static final String SCORERS_NAME = "league-side-scorers";
+    public static final String RESULTS_NAME = "league-side-results";
+
+    /** UXP-06: true when the league's rules part clubs by goal difference first (else goal average, the 1888 way) */
+    private boolean byGoalDifference() {
+        if (eraRules == null || eraRules.getTieBreakingOrder() == null) {
+            return false;
+        }
+        for (com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker t : eraRules.getTieBreakingOrder()) {
+            if (t == com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker.GOAL_DIFFERENCE) {
+                return true;
+            }
+            if (t == com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker.GOAL_AVERAGE) {
+                return false;
+            }
+        }
+        return false;
+    }
+
+    private static String signed(int n) {
+        return n > 0 ? "+" + n : String.valueOf(n);
+    }
+
     /**
      * the standings: a header row and one row table per club (the walker bands them), the player's club washed;
      * {@code zonesOn} false for a section's table (the division's zones are not a section's)
      */
     private void addStandings(List<LeagueTableData.Row> table, float pad, boolean zonesOn) {
+        boolean gd = byGoalDifference();
         VisTable standings = new VisTable();
         standings.defaults().left().growX();
         VisTable header = new VisTable();
         header.add(UiTooltips.header(UiTooltips.LEAGUE_COLUMNS.get(0)[0], UiTooltips.LEAGUE_COLUMNS.get(0)[1]))
             .width(UiTheme.size("table.league.pos")).padRight(UiTheme.space("xs"));
+        header.add().width(UiTheme.size("table.league.mark")).padRight(UiTheme.space("xs"));
         header.add().width(UiTheme.size("table.league.move"));
         int crestScale = (int) UiTheme.size("crest.row.scale");
         header.add().width(com.rndmodgames.futtoboru.ui.gfx.ClubCrest.W * crestScale).padRight(UiTheme.space("xs"));
@@ -337,11 +385,17 @@ public class LeagueDetailScreenTable extends VisTable {
             h.setAlignment(Align.right);
             header.add(h).width(UiTheme.size("table.league.stat")).right();
         }
-        VisLabel gavg = UiTooltips.header("table_gavg", "tip_gavg");
-        gavg.setAlignment(Align.right);
-        header.add(gavg).width(UiTheme.size("table.league.gavg")).right();
+        // UXP-06: the era's goal measure: the difference where the rules part clubs by it, the average (GF / GA) where not
+        VisLabel measure = gd ? UiTooltips.header("table_gd", "tip_goal_difference") : UiTooltips.header("table_gavg", "tip_gavg");
+        measure.setAlignment(Align.right);
+        header.add(measure).width(UiTheme.size(gd ? "table.league.gd" : "table.league.gavg")).right();
         VisLabel pts = UiTooltips.header("table_pts", "tip_points");
         pts.setAlignment(Align.right);
+        if (eraRules != null) { // the era's own points, not a fixed "2 for a win"
+            com.kotcrab.vis.ui.widget.Tooltip.removeTooltip(pts);
+            new com.kotcrab.vis.ui.widget.Tooltip.Builder(LanguageModLoader.format("uxp_league_pts_tip",
+                    eraRules.getPointsForWin(), eraRules.getPointsForDraw(), eraRules.getPointsForLoss())).target(pts).build();
+        }
         header.add(pts).width(UiTheme.size("table.league.pts")).right();
         header.add(UiTooltips.header("table_form", "tip_form")).width(UiTheme.size("table.league.form")).padLeft(UiTheme.space("sm")).left();
         standings.add(header).row();
@@ -361,23 +415,21 @@ public class LeagueDetailScreenTable extends VisTable {
                 place.setColor(UiTheme.color(zone.colourToken)); // LG-1892g: a word and a colour, the legend names it
             }
             row.add(place).width(UiTheme.size("table.league.pos")).right().padRight(UiTheme.space("xs"));
+            row.add(zoneMark(zone)).width(UiTheme.size("table.league.mark")).height(UiTheme.size("table.league.markh"))
+                    .padRight(UiTheme.space("xs"));
             row.add(movementLabel(r.movement())).width(UiTheme.size("table.league.move"));
             // DESK-ART: the club's crest (its kit pattern and a charge) in place of the plain shirt swatch
             com.rndmodgames.futtoboru.ui.gfx.PixelPicture crest = com.rndmodgames.futtoboru.ui.gfx.ClubCrest.picture(club,
                     seasonDate, crestScale);
             crest.setName(CREST_ROW_NAME);
             row.add(crest).padRight(UiTheme.space("xs"));
-            VisLabel name = new WrapLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"));
-            name.setEllipsis(true);
-            if (r.own()) {
-                name.setColor(UiTheme.color("accent"));
-            }
-            row.add(name).width(UiTheme.size("table.league.club")).left();
+            row.add(ownLabel(club, Align.left)).width(UiTheme.size("table.league.club")).left(); // UXP-06: an EntityLink
             int[] stats = { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst() };
             for (int v : stats) {
                 row.add(new WrapLabel(String.valueOf(v), Align.right)).width(UiTheme.size("table.league.stat")).right();
             }
-            row.add(new WrapLabel(goalAverageText(r.goalAverage()), Align.right)).width(UiTheme.size("table.league.gavg")).right();
+            row.add(new WrapLabel(gd ? signed(r.goalDifference()) : goalAverageText(r.goalAverage()), Align.right))
+                    .width(UiTheme.size(gd ? "table.league.gd" : "table.league.gavg")).right();
             row.add(new WrapLabel(String.valueOf(r.points()), Align.right)).width(UiTheme.size("table.league.pts")).right();
             row.add(formChips(r.form())).width(UiTheme.size("table.league.form")).padLeft(UiTheme.space("sm")).left();
             row.addListener(new ClickListener() {
@@ -394,7 +446,7 @@ public class LeagueDetailScreenTable extends VisTable {
         // FIX-FITPANE: the fixed columns (~790 px) were cut off by the content panel at 960x540; they shrink (the name cuts)
         com.rndmodgames.futtoboru.ui.UiFit.fit(standings);
         standings.setName(STANDINGS_NAME);
-        contentTable.add(standings).padLeft(pad).padRight(pad).fill(false, false).row();
+        into.add(standings).padLeft(pad).padRight(pad).fill(false, false).left().row();
         if (zonesOn) {
             addTieWhy(table, pad); // REV65-16
         }
@@ -408,8 +460,21 @@ public class LeagueDetailScreenTable extends VisTable {
                     legend.add(word).left();
                 }
             }
-            contentTable.add(legend).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+            into.add(legend).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
         }
+    }
+
+    /** UXP-06: the coloured bar beside a marked place; hover says why the place is marked (what happens to a club there) */
+    private static Actor zoneMark(LeagueZones.Kind zone) {
+        if (zone == null) {
+            return new Actor();
+        }
+        Drawable bar = VisUI.getSkin().newDrawable("white", UiTheme.color(zone.colourToken));
+        Image mark = new Image(bar);
+        mark.setName(ZONE_MARK_NAME);
+        mark.setTouchable(com.badlogic.gdx.scenes.scene2d.Touchable.enabled);
+        new com.kotcrab.vis.ui.widget.Tooltip.Builder(zoneWhy(zone)).target(mark).build();
+        return mark;
     }
 
     /** REV65-16: one why line per step (head-to-head, the lot) that parted clubs level on the table's earlier steps */
@@ -427,7 +492,7 @@ public class LeagueDetailScreenTable extends VisTable {
             if (names.length() > 0) {
                 String key = step == com.rndmodgames.futtoboru.data.CompetitionRules.TieBreaker.LOTS
                         ? "league_tie_why_lot" : "league_tie_why_h2h";
-                contentTable.add(new WrapLabel(LanguageModLoader.format(key, names.toString()))).padLeft(pad).padTop(UiTheme.space("xs"))
+                into.add(new WrapLabel(LanguageModLoader.format(key, names.toString()))).padLeft(pad).padTop(UiTheme.space("xs"))
                         .left().row();
             }
         }
@@ -440,7 +505,7 @@ public class LeagueDetailScreenTable extends VisTable {
         if (series == null || selectedLeague != series.firstDivision() && selectedLeague != series.secondDivision()) {
             return;
         }
-        contentTable.add(TestMatchCard.build(series)).padLeft(pad).padRight(pad).padTop(UiTheme.space("md")).left().growX().row();
+        into.add(TestMatchCard.build(series)).padLeft(pad).padRight(pad).padTop(UiTheme.space("md")).left().growX().row();
     }
 
     /** no standings yet: the clubs of the league, two columns */
@@ -448,7 +513,7 @@ public class LeagueDetailScreenTable extends VisTable {
         if (selectedLeague.getLeagueClubs() == null || selectedLeague.getLeagueClubs().isEmpty()) {
             return;
         }
-        contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("league_participating"))).padLeft(pad).row();
+        into.add(CompetitionUi.dim(LanguageModLoader.getValue("league_participating"))).padLeft(pad).left().row();
         VisTable clubs = new VisTable();
         int i = 0;
         for (Club club : selectedLeague.getLeagueClubs()) {
@@ -459,17 +524,200 @@ public class LeagueDetailScreenTable extends VisTable {
                 }
             }
         }
-        contentTable.add(clubs).padLeft(pad).fill(false, false).row();
+        into.add(clubs).padLeft(pad).fill(false, false).left().row();
     }
 
-    /** a club name, in the accent when it is the player's club */
-    private VisLabel ownLabel(Club club, int align) {
-        VisLabel label = new WrapLabel(club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club"), align);
-        label.setEllipsis(true);
-        Club own = currentGame != null ? currentGame.getCurrentClub() : null;
-        if (own != null && own == club) {
-            label.setColor(UiTheme.color("accent"));
+    /** UXP-06: before the first match: what the table is waiting for, and a way forward (the fixtures) */
+    private void addEmptyState(float pad) {
+        List<Match> upcoming = getUpcomingMatches(selectedLeague);
+        Match first = upcoming.isEmpty() ? null : upcoming.get(0);
+        WrapLabel line = new WrapLabel(first != null && first.getMatchDateTime() != null
+                ? LanguageModLoader.format("uxp_league_empty", first.getMatchDateTime().format(dateFormatter))
+                : LanguageModLoader.getValue("uxp_league_empty_nodate"));
+        line.setName(EMPTY_LINE_NAME);
+        into.add(line).padLeft(pad).padTop(UiTheme.space("xs")).left().growX().row();
+        VisTextButton fixtures = new VisTextButton(LanguageModLoader.getValue("uxp_league_see_fixtures"));
+        fixtures.setName(EMPTY_FIXTURES_NAME);
+        UiTooltips.tip(fixtures, "tip_uxp_league_see_fixtures");
+        fixtures.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(GameScreenId.SCHEDULE);
+                }
+            }
+        });
+        into.add(fixtures).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+    }
+
+    /**
+     * UXP-06: the one primary action of the page: the player's next fixture in this league (opens its preview), or, from
+     * another league's page, the way back to his own; with a line saying where his club stands.
+     */
+    private void addPrimary(float pad) {
+        Club own = currentGame.getCurrentClub();
+        if (own == null) {
+            return;
         }
+        VisTable bar = new VisTable(true);
+        boolean mine = selectedLeague.getLeagueClubs() != null && selectedLeague.getLeagueClubs().contains(own);
+        VisTextButton primary;
+        if (mine) {
+            Match next = HomeDashboard.nextMatch(own, currentGame.getGameDate());
+            if (next != null && next.getMatchDateTime() != null) {
+                boolean home = java.util.Objects.equals(own.getId(), next.getHomeClubId());
+                Club other = currentGame.getClubById(home ? next.getAwayClubId() : next.getHomeClubId());
+                primary = new VisTextButton(nextText(home, other != null && other.getName() != null ? other.getName() : LanguageModLoader.getValue("competitions_unnamed_club"),
+                        next.getMatchDateTime().format(dateFormatter)), CompetitionUi.PRIMARY);
+                UiTooltips.tip(primary, "tip_uxp_league_next");
+                primary.addListener(new ClickListener() {
+                    @Override
+                    public void clicked(InputEvent event, float x, float y) {
+                        if (menuManager != null) {
+                            menuManager.showMatchPreview(next);
+                        }
+                    }
+                });
+            } else {
+                primary = null;
+                bar.add(CompetitionUi.dim(LanguageModLoader.getValue("uxp_league_season_done"))).left();
+            }
+        } else {
+            League home = com.rndmodgames.futtoboru.engine.season.Leagues.of(currentGame, own);
+            if (home == null || home == selectedLeague) {
+                return;
+            }
+            primary = new VisTextButton(LanguageModLoader.format("uxp_league_back_to_mine", home.getName() != null ? home.getName()
+                    : LanguageModLoader.getValue("competitions_unnamed_league")), CompetitionUi.PRIMARY);
+            UiTooltips.tip(primary, "tip_uxp_league_back");
+            primary.addListener(new ClickListener() {
+                @Override
+                public void clicked(InputEvent event, float x, float y) {
+                    selectedLeague = home;
+                    updateDynamicComponents();
+                }
+            });
+        }
+        if (primary != null) {
+            primary.setName(NEXT_FIXTURE_NAME);
+            bar.add(primary).left();
+        }
+        if (mine) { // where the club stands
+            for (LeagueTableData.Row r : LeagueTableData.rows(selectedLeague, own,
+                    com.rndmodgames.futtoboru.engine.season.Leagues.competitionIdOf(currentGame, selectedLeague))) {
+                if (r.own()) {
+                    int clubs = selectedLeague.getLeagueClubs().size();
+                    bar.add(CompetitionUi.dim(LanguageModLoader.format("uxp_league_your_row", r.position(), clubs, r.points())))
+                            .left();
+                    break;
+                }
+            }
+        }
+        contentTable.add(bar).padLeft(pad).padTop(UiTheme.space("sm")).left().fill(false, false).row();
+    }
+
+    /** UXP-06: the division's top scorers beside the table (the Statistics view keeps the full list) */
+    private void addScorers(float pad) {
+        LocalDate today = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+        LeagueStatsData.Stats stats = LeagueStatsData.of(selectedLeague, today);
+        VisTable box = new VisTable();
+        box.setName(SCORERS_NAME);
+        box.top().left();
+        box.add(CompetitionUi.heading(LanguageModLoader.getValue("stats_scorers"))).colspan(3).growX().padBottom(UiTheme.space("xs")).row();
+        if (stats.scorers().isEmpty()) {
+            box.add(CompetitionUi.dim(LanguageModLoader.getValue("uxp_league_no_scorers"))).colspan(3).left().row();
+        } else {
+            int n = 0;
+            for (LeagueStatsData.Scorer sc : stats.scorers()) {
+                if (n++ >= SIDE_SCORERS) {
+                    break;
+                }
+                box.add(new WrapLabel(sc.name())).left().growX().padRight(UiTheme.space("sm"));
+                box.add(sc.club() != null ? ownLabel(sc.club(), Align.left) : new WrapLabel("")).left().width(UiTheme.size("col.club"))
+                        .padRight(UiTheme.space("sm"));
+                box.add(new WrapLabel(String.valueOf(sc.goals()), Align.right)).right().row();
+            }
+        }
+        into.add(box).padLeft(pad).fill(false, false).left().growX().row();
+    }
+
+    /** how many top scorers the side column lists */
+    private static final int SIDE_SCORERS = 5;
+
+    /** the latest results and the upcoming fixtures (Latest results G-03: each score opens its result and report) */
+    private void addResultsAndFixtures(float pad, float gap) {
+        List<Match> latestResults = getLatestResults(selectedLeague);
+        if (!latestResults.isEmpty()) {
+            VisTable results = new VisTable();
+            results.setName(RESULTS_NAME);
+            results.top().left();
+            results.add(CompetitionUi.heading(LanguageModLoader.getValue("league_latest_results"))).growX().padBottom(UiTheme.space("xs")).row();
+            for (Match match : latestResults) {
+                Club homeClub = currentGame.getClubById(match.getHomeClubId());
+                Club awayClub = currentGame.getClubById(match.getAwayClubId());
+                if (homeClub == null || awayClub == null) {
+                    continue;
+                }
+                VisTable row = new VisTable();
+                row.add(CompetitionUi.dim(match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : ""))
+                    .width(UiTheme.size("col.label")).left();
+                com.kotcrab.vis.ui.widget.LinkLabel scoreLink = new com.kotcrab.vis.ui.widget.LinkLabel(
+                    match.getHomeGoals() + " - " + match.getAwayGoals());
+                scoreLink.setListener(url -> {
+                    if (menuManager != null) {
+                        menuManager.showMatchResult(match);
+                    }
+                });
+                CompetitionUi.fixtureRow(row, ownLabel(homeClub, Align.right), scoreLink, ownLabel(awayClub, Align.left),
+                    UiTheme.size("table.league.club"), UiTheme.space("sm"));
+                row.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.KEEP_FONT); // a fixture line, not a data-table row
+                results.add(row).padTop(UiTheme.space("xxs")).left().row();
+            }
+            into.add(results).padLeft(pad).padTop(gap).fill(false, false).left().row();
+        }
+
+        List<Match> upcomingMatches = getUpcomingMatches(selectedLeague);
+        if (!upcomingMatches.isEmpty()) {
+            VisTable fixtures = new VisTable();
+            fixtures.top().left();
+            fixtures.add(CompetitionUi.heading(LanguageModLoader.getValue("league_upcoming"))).growX().padBottom(UiTheme.space("xs")).row();
+            int count = 0;
+            for (Match match : upcomingMatches) {
+                if (count >= 5) break;
+                Club homeClub = currentGame.getClubById(match.getHomeClubId());
+                Club awayClub = currentGame.getClubById(match.getAwayClubId());
+                if (homeClub != null && awayClub != null) {
+                    VisTable row = new VisTable();
+                    row.add(CompetitionUi.dim(match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : ""))
+                        .width(UiTheme.size("col.label")).left();
+                    CompetitionUi.fixtureRow(row, ownLabel(homeClub, Align.right),
+                        CompetitionUi.dim(LanguageModLoader.getValue("match_vs")), ownLabel(awayClub, Align.left),
+                        UiTheme.size("table.league.club"), UiTheme.space("sm"));
+                    row.setUserObject(com.rndmodgames.futtoboru.ui.shell.ShellSkin.KEEP_FONT); // a fixture line, not a data-table row
+                    fixtures.add(row).padTop(UiTheme.space("xxs")).left().row();
+                    count++;
+                }
+            }
+            into.add(fixtures).padLeft(pad).padTop(gap).fill(false, false).left().row();
+        }
+    }
+
+    /** a club name as a link to its page (UXP-06), in the accent when it is the player's club; plain without a menu */
+    private VisLabel ownLabel(Club club, int align) {
+        String name = club.getName() != null ? club.getName() : LanguageModLoader.getValue("competitions_unnamed_club");
+        Club own = currentGame != null ? currentGame.getCurrentClub() : null;
+        boolean mine = own != null && own == club;
+        VisLabel label;
+        if (menuManager != null) {
+            label = new EntityLink(name, () -> EntityLink.openClub(menuManager, club), mine ? "accent" : "text.primary");
+        } else {
+            label = new WrapLabel(name, align);
+            if (mine) {
+                label.setColor(UiTheme.color("accent"));
+            }
+        }
+        label.setAlignment(align);
+        label.setEllipsis(true);
         return label;
     }
 
