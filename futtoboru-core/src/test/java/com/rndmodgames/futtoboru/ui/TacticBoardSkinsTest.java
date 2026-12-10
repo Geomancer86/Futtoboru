@@ -31,19 +31,28 @@ class TacticBoardSkinsTest {
     }
 
     @Test
-    void everyEraShowsThePitchWithTodaysColours() {
+    void theEraPicksTheDefaultSkinFromData() {
         TacticBoardSkins skins = TacticBoardSkins.shipped();
-        for (LocalDate day : new LocalDate[] { null, LocalDate.of(1888, 9, 8), LocalDate.of(1965, 8, 21),
-                LocalDate.of(2000, 1, 1) }) {
-            TacticBoardSkins.Skin s = skins.forEra(day);
-            assertEquals("pitch", s.id());
-            assertEquals("pitch.grass", s.ground().token());
-            assertEquals(0.55f, s.groundScale(), 0f);
-            assertEquals("pitch.line", s.line().token());
-            assertEquals(0.6f, s.lineAlpha(), 0f);
-            assertEquals("pitch.line", s.discRim().token());
-            assertNull(s.discFill());
-        }
+        assertEquals("pitch", skins.forEra(null).id());
+        assertEquals("chalkboard", skins.forEra(LocalDate.of(1888, 9, 8)).id());
+        assertEquals("chalkboard", skins.forEra(LocalDate.of(1939, 12, 31)).id());
+        assertEquals("pitch", skins.forEra(LocalDate.of(1950, 1, 1)).id());
+        assertEquals("magnetic", skins.forEra(LocalDate.of(1965, 8, 21)).id());
+        assertEquals("magnetic", skins.forEra(LocalDate.of(2000, 1, 1)).id());
+    }
+
+    @Test
+    void thePitchSkinKeepsTodaysColoursAndTheNewFieldsAreRead() {
+        TacticBoardSkins.Skin s = TacticBoardSkins.shipped().byId("pitch");
+        assertEquals("pitch.grass", s.ground().token());
+        assertEquals(0.55f, s.groundScale(), 0f);
+        assertEquals("pitch.line", s.line().token());
+        assertNull(s.discFill());
+        assertNotNull(s.runoff());
+        assertEquals(12, s.stripes().count());
+        assertTrue(TacticBoardSkins.shipped().byId("chalkboard").chalk());
+        assertTrue(TacticBoardSkins.shipped().byId("magnetic").frame());
+        assertTrue(!TacticBoardSkins.shipped().byId("pitch").chalk());
     }
 
     @Test
@@ -68,7 +77,7 @@ class TacticBoardSkinsTest {
         assertEquals("chalkboard", TacticBoardSkins.savedPick());
         assertEquals("chalkboard", skins.choose(TacticBoardSkins.savedPick(), day).id());
         TacticBoardSkins.savePick("nonsense");
-        assertEquals("pitch", skins.choose(TacticBoardSkins.savedPick(), day).id());
+        assertEquals("magnetic", skins.choose(TacticBoardSkins.savedPick(), day).id());
         TacticBoardSkins.savePick(null);
         assertNull(TacticBoardSkins.savedPick());
         assertTrue(skins.choose(null, null).id().equals("pitch"));

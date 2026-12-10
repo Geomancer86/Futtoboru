@@ -6358,7 +6358,7 @@ def check_board_skins(data, where: str, rep: Report):
     """TB-11 (D90): ui/board_skins.json, the looks of the tactics board. `skins`: unique kebab `id`, `nameKey`, `status`,
     `source` and `note` text, colours `ground`, `line`, `discRim`, `labelPlace`, `labelMan`, `labelRole` (#RRGGBB or
     token:<name>), numbers `groundScale` and `lineAlpha` (0..1), `lineWidth` (> 0), optional `discFill`,
-    `discRounded`, `stripes` {count, color, alpha}. `eras`: unique `id`, `from` date, `skin` an id above, a `source`.
+    `discRounded`, `stripes` {count, color, alpha}, TB-R1 `runoff` colour, `netAlpha` 0..1, `chalk` and `frame` flags. `eras`: unique `id`, `from` date, `skin` an id above, a `source`.
     Same reading as TacticBoardSkins.java."""
     if not isinstance(data, dict):
         rep.error(where, "expected an object")
@@ -6397,6 +6397,15 @@ def check_board_skins(data, where: str, rep: Report):
         lw = r.get("lineWidth")
         if not isinstance(lw, (int, float)) or isinstance(lw, bool) or lw <= 0:
             rep.error(w, "`lineWidth` must be a number above 0")
+        ro = r.get("runoff")
+        if ro is not None and not (isinstance(ro, str) and colour.fullmatch(ro)):
+            rep.error(w, "`runoff` must be #RRGGBB or token:<name>")
+        na = r.get("netAlpha")
+        if na is not None and (not isinstance(na, (int, float)) or isinstance(na, bool) or not 0 <= na <= 1):
+            rep.error(w, "`netAlpha` must be a number 0..1")
+        for k in ("chalk", "frame"):
+            if k in r and not isinstance(r[k], bool):
+                rep.error(w, f"`{k}` must be true or false")
         st = r.get("stripes")
         if st is not None and not (isinstance(st, dict) and isinstance(st.get("count"), int) and st["count"] > 0
                                    and isinstance(st.get("color"), str) and colour.fullmatch(st["color"])

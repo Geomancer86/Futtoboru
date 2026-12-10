@@ -159,8 +159,6 @@ public class TacticBoard extends WidgetGroup {
         }
     }
 
-    /** margins as shares of the board: bottom, the front line's height, and how far a lateral of 1 reaches from the middle */
-    private static final float MARGIN_BOTTOM = 0.05f, FRONT = 0.86f, LATERAL_SPAN = 0.46f;
 
     /** labels on a disc: place, man, role, fit word */
     private static final int LABELS = 4;
@@ -177,6 +175,8 @@ public class TacticBoard extends WidgetGroup {
     private final List<VisLabel> foeLabels = new ArrayList<>();
     private Opposition opposition;
     private TacticBoardSkins.Skin skin;
+    /** TB-R1: the pitch texture of the skin shown (made on the first draw, on the render thread) */
+    private final PitchTexture pitch = new PitchTexture();
 
     public TacticBoard(Model model) {
         this.model = model;
@@ -248,6 +248,9 @@ public class TacticBoard extends WidgetGroup {
     public void setSkin(TacticBoardSkins.Skin next) {
         if (next == null) {
             return;
+        }
+        if (next != skin) {
+            pitch.dispose(); // the texture of the old skin goes now; the new one is made at the next draw
         }
         skin = next;
         mark(cursorSlot, heldSlot);
@@ -418,22 +421,46 @@ public class TacticBoard extends WidgetGroup {
 
     /** REV65-11: the lateral a drag of {@code dx} pixels to the right moves a disc by (positive: to the left) */
     public double lateralDelta(float dx) {
-        float span = getWidth() * LATERAL_SPAN;
+        float span = fit().pitchW() * PitchGeometry.LATERAL_REACH;
         return span <= 0 ? 0 : -dx / span;
     }
 
     /** REV65-11: the depth a drag of {@code dy} pixels up the board moves a disc by (positive: toward the goal attacked) */
     public double depthDelta(float dy) {
-        float span = getHeight() * (FRONT - MARGIN_BOTTOM);
+        float span = fit().pitchH() * (PitchGeometry.FRONT_AT - PitchGeometry.KEEPER_AT);
         return span <= 0 ? 0 : dy / span;
     }
 
+    /** TB-R1: the full pitch (68 x 105 m plus run-off) fitted into the board's box */
+    public PitchGeometry.Fit fit() {
+        return PitchGeometry.fit(getWidth(), getHeight());
+    }
+
+    private float pixelsPerUnit() {
+        com.badlogic.gdx.scenes.scene2d.Stage st = getStage();
+        return st == null || st.getViewport().getWorldHeight() <= 0 ? 1f
+                : st.getViewport().getScreenHeight() / st.getViewport().getWorldHeight();
+    }
+
+    @Override
+    protected void setStage(com.badlogic.gdx.scenes.scene2d.Stage stage) {
+        if (stage == null) {
+            pitch.dispose(); // off the screen: the texture goes with it
+        }
+        super.setStage(stage);
+    }
+
+    /** TB-R1: frees the pitch texture (the screen's dispose) */
+    public void dispose() {
+        pitch.dispose();
+    }
+
     private float xAt(double lateral) {
-        return getWidth() * (0.5f - (float) lateral * LATERAL_SPAN);
+        return PitchGeometry.xOfLateral(fit(), lateral);
     }
 
     private float yAt(double depth) {
-        return getHeight() * (MARGIN_BOTTOM + (float) depth * (FRONT - MARGIN_BOTTOM));
+        return PitchGeometry.yOfDepth(fit(), depth);
     }
 
     @Override
@@ -441,7 +468,7 @@ public class TacticBoard extends WidgetGroup {
         float w = getWidth();
         float h = getHeight();
         // a disc is as wide as the closest two places of one row allow
-        float gap = w * 0.20f;
+        float gap = fit().pitchW() * 0.20f;
         for (Slot a : model.slots()) {
             for (Slot b : model.slots()) {
                 if (a.index() < b.index() && Math.abs(depthOf(a) - depthOf(b)) < 0.12) {
@@ -527,12 +554,13 @@ public class TacticBoard extends WidgetGroup {
         }
     }
 
-    /** TB-09: the ghosts stand mirrored in the upper half: their goal line at the top, their front at mid-board */
+    /** TB-09: the ghosts stand mirrored in the upper half: their goal line at the top, their front line short of the halfway line */
     private void layoutFoes(float w, float h, float pad) {
         if (opposition == null) {
             return;
         }
-        float dw = Math.max(1f, w / 6f);
+        PitchGeometry.Fit fit = fit();
+        float dw = Math.max(1f, fit.pitchW() / 6f);
         for (int i = 0; i < foes.size(); i++) {
             Foe m = opposition.men().get(i);
             VisTable d = foes.get(i);
@@ -541,7 +569,8 @@ public class TacticBoard extends WidgetGroup {
             d.setSize(dw, d.getPrefHeight());
             d.validate();
             float cx = xAt(-m.lateral());
-            float cy = yAt(0.5 + 0.5 * (1 - m.depth()));
+            float cy = fit.pitchY() + fit.pitchH() * (1f - PitchGeometry.KEEPER_AT
+                    - (float) m.depth() * (PitchGeometry.FRONT_AT - PitchGeometry.KEEPER_AT));
             d.setPosition(Math.max(0, Math.min(w - dw, cx - dw / 2f)),
                     Math.max(0, Math.min(h - d.getHeight(), cy - d.getHeight() / 2f)));
         }
@@ -553,32 +582,14 @@ public class TacticBoard extends WidgetGroup {
         float saved = batch.getPackedColor();
         Drawable white = VisUI.getSkin().getDrawable("white");
         float a = getColor().a * parentAlpha;
-        Color grass = skin.ground().color();
-        float gs = skin.groundScale();
-        batch.setColor(grass.r * gs, grass.g * gs, grass.b * gs, a);
-        white.draw(batch, getX(), getY(), getWidth(), getHeight());
-        TacticBoardSkins.Stripes st = skin.stripes();
-        if (st != null) { // faint bands across the board, every other one
-            Color sc = st.color().color();
-            batch.setColor(sc.r, sc.g, sc.b, a * st.alpha());
-            float bandH = getHeight() / st.count();
-            for (int b = 0; b < st.count(); b += 2) {
-                white.draw(batch, getX(), getY() + b * bandH, getWidth(), bandH);
-            }
-        }
-        Color line = skin.line().color();
-        batch.setColor(line.r, line.g, line.b, a * skin.lineAlpha());
-        float t = Math.max(1f, getHeight() / 240f * skin.lineWidth());
-        float top = getY() + getHeight() * (FRONT + 0.05f);
-        white.draw(batch, getX() + 2, getY() + 2, getWidth() - 4, t); // own goal line
-        white.draw(batch, getX() + 2, top, getWidth() - 4, t); // halfway line
-        white.draw(batch, getX() + 2, getY() + 2, t, top - getY() - 2); // touch lines
-        white.draw(batch, getX() + getWidth() - 2 - t, getY() + 2, t, top - getY() - 2);
-        float boxW = getWidth() * 0.5f;
-        float boxH = getHeight() * 0.16f;
-        white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2, t, boxH); // penalty area
-        white.draw(batch, getX() + (getWidth() + boxW) / 2f - t, getY() + 2, t, boxH);
-        white.draw(batch, getX() + (getWidth() - boxW) / 2f, getY() + 2 + boxH, boxW, t);
+        Color runoff = skin.runoff() != null ? skin.runoff().color() : skin.ground().color();
+        batch.setColor(runoff.r, runoff.g, runoff.b, a);
+        white.draw(batch, getX(), getY(), getWidth(), getHeight()); // the run-off fills the letterbox too
+        PitchGeometry.Fit fit = fit();
+        Color none = UiTheme.color("tint.none"); // the texture is drawn as it is
+        batch.setColor(none.r, none.g, none.b, a);
+        batch.draw(pitch.get(skin, fit.boxH() * pixelsPerUnit()), getX() + fit.boxX(), getY() + fit.boxY(),
+                fit.boxW(), fit.boxH());
         for (int i = 0; i < discs.size(); i++) { // TB-03: the glow, three soft rings behind the disc
             int band = bandAt(i);
             if (band >= 1) {
