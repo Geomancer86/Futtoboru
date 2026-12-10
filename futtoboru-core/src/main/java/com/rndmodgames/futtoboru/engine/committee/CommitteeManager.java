@@ -137,6 +137,7 @@ public final class CommitteeManager {
             Map<Long, List<Club>> tables) {
         LocalDateTime today = game.getGameDate();
         ClubCommittee c = ensure(game, club, root);
+        startBand(game, club, c); // SIGN-E2E: a band before the first expectations
         boolean ours = club == game.getCurrentClub();
         int year = footballYear(today);
         League league = leagueOf(game, club);
@@ -330,6 +331,44 @@ public final class CommitteeManager {
         c.setWarnings(0);
         club.setCommittee(c);
         return c;
+    }
+
+    /**
+     * SIGN-E2E (D31): every committee still without a wage band gets its start band ({@link #startBand}); the new
+     * game calls it once the clubs' books are in their own money (after the pack's books), the day step on each day.
+     */
+    public static void startBands(SaveGame game) {
+        if (game == null || game.getAllClubs() == null) {
+            return;
+        }
+        for (Club club : game.getAllClubs()) {
+            if (club != null && club.getCommittee() != null) {
+                startBand(game, club, club.getCommittee());
+            }
+        }
+    }
+
+    /**
+     * SIGN-E2E (D31): a committee seated before its first expectations (a career opening on 1 April, before the
+     * season's League is drawn up) has its wage band from the first day, by the same rule as
+     * {@link #setExpectations}: the dated band of its standing today, never below the middle of its contract band.
+     * Before it the band stayed unset and read as the 1888 default (40s), so a 1965 board voted down every wage a
+     * man of the day asks (£2 a week) until the summer: no signing could be made.
+     */
+    static void startBand(SaveGame game, Club club, ClubCommittee c) {
+        if (c.getWageBandPence() != null || game == null || game.getGameDate() == null
+                || DatabaseLoader.getInstance() == null) {
+            return;
+        }
+        LocalDateTime today = game.getGameDate();
+        ContractBand contract = ContractManager.bandOf(game, club, footballYear(today));
+        if (contract == null || contract.getSeasonWageMax() == null || contract.getSeasonWageMax().signum() <= 0) {
+            return; // the club's terms are not drawn up yet (mid-setup): its first day or first vote fills it
+        }
+        WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null
+                ? DatabaseLoader.getInstance().getRecruitmentData().band(standingNow(game, club), today.toLocalDate(),
+                        club.getCountry() != null ? club.getCountry().getDataId() : null) : null;
+        c.setWageBandPence(wageBandPence(club, band, contract));
     }
 
     /** The club's seeded members (president, treasurer, 2-4 committee men) added to {@code c}. */
