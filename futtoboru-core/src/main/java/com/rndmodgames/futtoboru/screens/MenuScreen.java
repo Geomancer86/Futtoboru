@@ -395,8 +395,9 @@ public class MenuScreen implements Screen {
     private void newCareer() {
         // P2-10: fresh database objects, not the ones a game played or loaded before changed
         // FIX-LOADING: "Building the world..." is drawn first, then the rebuild runs in steps
-        com.rndmodgames.futtoboru.ui.LoadingOverlay.run(stage, skin, "load_building_world",
-                game.newGameSteps(null, true, null), () -> game.changeScreen(Futtoboru.NEW_GAME_SCREEN));
+        // LOAD-H3: the build steps off the render thread; the menu is held (not drawn, no input) until the world is built
+        com.rndmodgames.futtoboru.ui.LoadingOverlay.runHeld(game, stage.getBatch(), "load_building_world",
+                game.newGameSteps(null, true, null, true), () -> game.changeScreen(Futtoboru.NEW_GAME_SCREEN));
     }
 
     private void openLoad() {

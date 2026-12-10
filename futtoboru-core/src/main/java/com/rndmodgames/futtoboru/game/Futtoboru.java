@@ -368,6 +368,16 @@ public class Futtoboru extends Game {
      * overlay runs a time budget per frame. {@code chooseSeason}: also pick {@code startSeason} (null = the default).
      */
     public LoadProgress newGameSteps(Long worldSeed, boolean chooseSeason, String startSeason) {
+        return newGameSteps(worldSeed, chooseSeason, startSeason, false);
+    }
+
+    /**
+     * LOAD-H3: {@link #newGameSteps(Long, boolean, String)}; with {@code offRender} the database build steps run off
+     * the render thread (one after the other, the same code and so the same {@code random.fork} order), as the splash
+     * does. Only behind a held screen ({@link #holdScreen}: New Career, a season pick), which reads nothing meanwhile.
+     * The world step (the seed, the dropped game) and the engine step stay on the calling thread.
+     */
+    public LoadProgress newGameSteps(Long worldSeed, boolean chooseSeason, String startSeason, boolean offRender) {
         LoadProgress steps = new LoadProgress();
         steps.add("load_step_world", () -> {
             if (chooseSeason) {
@@ -386,7 +396,7 @@ public class Futtoboru extends Game {
             DatabaseLoader.setRandom(random.fork("database"));
         });
         // the loader's steps read the season and the random source when they run, not now
-        steps.addAll(DatabaseLoader.loadSteps());
+        steps.addAll(DatabaseLoader.loadSteps(offRender));
         steps.add("load_step_engine", this::createEngine);
         return steps;
     }
@@ -628,10 +638,9 @@ public class Futtoboru extends Game {
 
     /** U-20: the screen, then the fade veil over it (run inside the L-01 crash guard) */
     private void renderFrame() {
-        Screen view = held;
-        if (view != null) {
+        if (held != null) {
             // LOAD-H1: a save is loading on its worker: the screen (which may read the database) is not drawn
-            view.render(Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : 0f);
+            renderHeld(Gdx.graphics != null ? Gdx.graphics.getDeltaTime() : 0f);
         } else {
             super.render();
         }
@@ -641,7 +650,7 @@ public class Futtoboru extends Game {
     // ------------------------------------------------------------------ LOAD-H1: a save loads off the render thread
 
     /** the view drawn instead of the screen while a save loads (null: none) and the input it took over */
-    private Screen held;
+    private volatile Screen held;
     private InputProcessor heldInput;
     private boolean resizedWhileHeld;
 
@@ -650,20 +659,28 @@ public class Futtoboru extends Game {
      * current screen, which is neither drawn nor acted: the database it reads is rebuilt on the load worker meanwhile.
      */
     public void holdScreen(Screen view) {
-        if (held != null) {
-            releaseScreen();
-        }
-        heldInput = Gdx.input != null ? Gdx.input.getInputProcessor() : null;
-        resizedWhileHeld = false;
-        held = view;
-        view.show();
-        if (Gdx.graphics != null) {
-            view.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+        synchronized (heldLock) {
+            if (held != null) {
+                releaseHeld();
+            }
+            heldInput = Gdx.input != null ? Gdx.input.getInputProcessor() : null;
+            resizedWhileHeld = false;
+            held = view;
+            view.show();
+            if (Gdx.graphics != null) {
+                view.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
+            }
         }
     }
 
     /** LOAD-H1: the screen is drawn again and gets its input back; the held view is disposed */
     public void releaseScreen() {
+        synchronized (heldLock) {
+            releaseHeld();
+        }
+    }
+
+    private void releaseHeld() {
         Screen view = held;
         if (view == null) {
             return;
@@ -678,6 +695,46 @@ public class Futtoboru extends Game {
         if (resizedWhileHeld && screen != null && Gdx.graphics != null) {
             screen.resize(Gdx.graphics.getWidth(), Gdx.graphics.getHeight());
         }
+    }
+
+    /** LOAD-H3: one thread at a time draws (and so polls) the held view, or releases it */
+    private final Object heldLock = new Object();
+
+    /**
+     * LOAD-H3: draws the held view once, if there is one (the render loop each frame; a headless test that drives a
+     * held build to its end); false when no view is held.
+     */
+    public boolean renderHeld(float delta) {
+        synchronized (heldLock) {
+            Screen view = held;
+            if (view == null) {
+                return false;
+            }
+            view.render(delta);
+            return true;
+        }
+    }
+
+    /**
+     * LOAD-H3: a held loading view's frame work without its draw (headless tests on a stub batch); false when no view
+     * is held
+     */
+    public boolean pollHeld() {
+        synchronized (heldLock) {
+            Screen view = held;
+            if (view == null) {
+                return false;
+            }
+            if (view instanceof com.rndmodgames.futtoboru.screens.SaveLoadingView loading) {
+                loading.poll();
+            }
+            return true;
+        }
+    }
+
+    /** LOAD-H3: the view drawn instead of the screen (null: none) */
+    public Screen heldView() {
+        return held;
     }
 
     /** LOAD-H1: true while a save loads and its view is drawn instead of the screen */

@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.ui;
 
 import com.badlogic.gdx.Gdx;
+import com.badlogic.gdx.graphics.g2d.Batch;
 import com.badlogic.gdx.math.Vector2;
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.Stage;
@@ -23,6 +24,11 @@ public class UiStage extends Stage {
 
     public UiStage(Viewport viewport) {
         super(viewport);
+    }
+
+    /** LOAD-H3: a stage drawn with another stage's batch (not disposed with this one) */
+    public UiStage(Viewport viewport, Batch batch) {
+        super(viewport, batch);
     }
 
     @Override

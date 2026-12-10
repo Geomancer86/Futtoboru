@@ -252,10 +252,21 @@ public class NewCareerScreen implements Screen {
 
     // ------------------------------------------------------------------ choices
 
-    /** FIX-LOADING: the tests' frames: runs a loading overlay on the stage (a season card's rebuild) to its end */
+    /**
+     * FIX-LOADING: the tests' frames: polls the held loading view (a season card's rebuild, LOAD-H3) until the world is
+     * built and this screen is back
+     */
     void finishLoading() {
-        for (int guard = 0; guard < 10_000 && stage.getRoot().findActor(LoadingOverlay.NAME) != null; guard++) {
-            stage.act(1 / 60f);
+        long deadline = System.nanoTime() + 600_000_000_000L;
+        while (game.pollHeld() && System.nanoTime() < deadline) {
+            if (game.isScreenHeld()) {
+                try {
+                    Thread.sleep(1); // a build step runs on its own thread
+                } catch (InterruptedException e) {
+                    Thread.currentThread().interrupt();
+                    return;
+                }
+            }
         }
     }
 
@@ -269,7 +280,8 @@ public class NewCareerScreen implements Screen {
             after.run();
             return;
         }
-        LoadingOverlay.run(stage, skin, "load_building_world", builder.useSeasonSteps(season), () -> {
+        // LOAD-H3: the build off the render thread, this screen held (not drawn, no input) until it is done
+        LoadingOverlay.runHeld(game, stage.getBatch(), "load_building_world", builder.useSeasonSteps(season, true), () -> {
             pickSeason(season);
             after.run();
         });
