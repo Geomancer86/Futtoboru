@@ -141,6 +141,7 @@ public class SettingsScreen implements Screen {
     static final String RECORD_MARKS = "record_marks";
     /** QOL-INBOX: other clubs' results in one weekly digest (on) or one letter each (off) */
     static final String RESULTS_DIGEST = "results_digest";
+    static final String CONTINUE_FEED = "continue_feed";
     static final String FOLLOW_MODE = "follow_mode";
     static final String STOP_PREFIX = "stop_";
     private static final String SETTINGS_KEY_PREFIX = "settings_";
@@ -338,6 +339,8 @@ public class SettingsScreen implements Screen {
                 Boolean.toString(GameOptions.recordMarks()));
         model.add(TAB_GAMEPLAY, RESULTS_DIGEST, Boolean.toString(GameOptions.DEFAULT_RESULTS_DIGEST),
                 Boolean.toString(GameOptions.resultsDigest()));
+        model.add(TAB_GAMEPLAY, CONTINUE_FEED, Boolean.toString(GameOptions.DEFAULT_CONTINUE_FEED),
+                Boolean.toString(GameOptions.continueFeed()));
         model.add(TAB_GAMEPLAY, AUTOSAVE, GameOptions.DEFAULT_AUTOSAVE_MODE.name(), GameOptions.autosaveMode().name());
         model.add(TAB_GAMEPLAY, VICE_MODE, GameOptions.DEFAULT_VICE_MODE.name(), GameOptions.viceMode().name());
         for (GameOptions.StopRule rule : GameOptions.StopRule.values()) {
@@ -627,6 +630,9 @@ public class SettingsScreen implements Screen {
         // QOL-INBOX: other grounds' results in one weekly "Back numbers" item, or one letter each as before
         row(pane, RESULTS_DIGEST, text("settings_results_digest"), toggle(RESULTS_DIGEST),
                 text("settings_results_digest_help"));
+        // CT-02: the running feed of the Continue ticker
+        row(pane, CONTINUE_FEED, text("settings_continue_feed"), toggle(CONTINUE_FEED),
+                text("settings_continue_feed_help"));
         // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
         GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
         String[] autosaveLabels = new String[autosaveModes.length];
@@ -1460,6 +1466,9 @@ public class SettingsScreen implements Screen {
             break;
         case RECORD_MARKS:
             game.preferences.updateRecordMarks(Boolean.parseBoolean(value));
+            break;
+        case CONTINUE_FEED:
+            game.preferences.updateContinueFeed(Boolean.parseBoolean(value));
             break;
         case RESULTS_DIGEST:
             game.preferences.updateResultsDigest(Boolean.parseBoolean(value));

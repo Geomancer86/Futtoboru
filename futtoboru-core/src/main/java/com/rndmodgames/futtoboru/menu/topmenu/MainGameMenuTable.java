@@ -98,6 +98,25 @@ public class MainGameMenuTable extends VisTable {
     /** CT-01: what the Continue in progress is doing; the engine's day loop posts to it, act() reads it. */
     private final com.rndmodgames.futtoboru.engine.ContinueProgress progress = new com.rndmodgames.futtoboru.engine.ContinueProgress();
 
+    /** CT-02: the ticker panel over {@link #tickerHost} while a Continue runs (null otherwise) */
+    private ContinueTickerPanel ticker;
+    /** CT-02: the main area the ticker covers (the screen sets it) */
+    private Actor tickerHost;
+    /** CT-02: the target line of the run in progress */
+    private String tickerTarget = "";
+    /** CT-02: the sink's sequence number at the start of the run (the feed starts after it) */
+    private long tickerFromSeq;
+
+    /** CT-02: the main area the ticker panel sits over */
+    public void setTickerHost(Actor host) {
+        this.tickerHost = host;
+    }
+
+    /** CT-02: the ticker on show now, or null */
+    public ContinueTickerPanel tickerPanel() {
+        return ticker;
+    }
+
     /** PT1-13: swallows every touch on the stage while busy, except the Stop of a "Continue to next event" run. */
     private final Actor inputShield = new Actor() {
         private final com.badlogic.gdx.math.Vector2 point = new com.badlogic.gdx.math.Vector2();
@@ -1466,7 +1485,11 @@ public class MainGameMenuTable extends VisTable {
         if (!busy.begin(com.badlogic.gdx.utils.TimeUtils.millis())) {
             return false;
         }
-        progress.beginRun(autoAdvancing ? 0 : 1); // a run to the next event has no known target
+        // CT-02: the target is the club's next fixture; a run to the next event estimates its bar by the days to it
+        com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture target = nextTarget();
+        tickerTarget = ContinueFeedLines.target(target);
+        progress.beginRun(autoAdvancing ? (target == null ? 0 : (int) Math.max(1, target.daysUntil())) : 1);
+        tickerFromSeq = progress.snapshot().seq();
         if (game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null) {
             ((Futtoboru) game).getGameEngine().setProgress(progress);
         }
@@ -1475,6 +1498,40 @@ public class MainGameMenuTable extends VisTable {
             stage.addActor(inputShield);
         }
         return true;
+    }
+
+    /** CT-02: the club's next fixture, from the game date (null when there is none or no game). */
+    private com.rndmodgames.futtoboru.tables.main.HomeDashboard.Fixture nextTarget() {
+        if (!(game instanceof Futtoboru)) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.system.SaveGame save = ((Futtoboru) game).getSession().getGame();
+        com.rndmodgames.futtoboru.data.Club club = save != null ? save.getCurrentClub() : null;
+        return club == null ? null
+                : com.rndmodgames.futtoboru.tables.main.HomeDashboard.nextFixture(save, club, save.getGameDate());
+    }
+
+    /** CT-02: the ticker panel follows the busy indicator: up with it, over the main area, fed every frame; gone after. */
+    private void updateTicker(boolean show, float delta) {
+        Stage stage = getStage();
+        if (!show || stage == null || tickerHost == null || skin == null) {
+            removeTicker();
+            return;
+        }
+        if (ticker == null) {
+            ticker = new ContinueTickerPanel(skin, progress, tickerTarget, tickerFromSeq);
+            stage.addActor(ticker);
+        }
+        ticker.setFeedOn(com.rndmodgames.futtoboru.system.GameOptions.continueFeed());
+        ticker.coverOf(tickerHost);
+        ticker.update(delta);
+    }
+
+    private void removeTicker() {
+        if (ticker != null) {
+            ticker.remove();
+            ticker = null;
+        }
     }
 
     /**
@@ -1496,6 +1553,7 @@ public class MainGameMenuTable extends VisTable {
         showWorking(continueGameButton, "continue_game", show, line);
         showWorking(playAndContinueButton, "play_match_and_continue", show, line);
         showWorking(matchResultButton, "match_result", show, line);
+        updateTicker(show, delta);
     }
 
     private void showWorking(VisTextButton button, String key, boolean show, String line) {
@@ -1744,6 +1802,7 @@ public class MainGameMenuTable extends VisTable {
 
         busy.end();
         progress.endRun();
+        removeTicker();
         inputShield.remove();
         autoAdvancing = false;
         autoStopRequested = false;
