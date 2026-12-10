@@ -147,11 +147,19 @@ public class MatchHistoryScreenTable extends VisTable {
         this.row();
         this.add(bar).colspan(COLUMNS).left().padBottom(UiTheme.space("xs"));
 
+        List<Row<Match>> shown = MatchHistoryData.apply(all, controls.column(), controls.descending(), competition,
+                venue, result);
+        if (com.rndmodgames.futtoboru.ui.UiScale.isWide() && !shown.isEmpty()) {
+            // RES-03a: from 1600 design pixels the record of the matches listed stands above them, one card per figure
+            this.row();
+            this.add(recordStrip(shown)).colspan(COLUMNS).growX().padBottom(UiTheme.space("sm"));
+        }
+
         // Column headers: date and opponent sort
         this.row().padBottom(UiTheme.space("xs"));
         this.add(controls.heading("history_date", Column.DATE, refresh)).width(UiTheme.size("col.long")).left();
         this.add(new WrapLabel(LanguageModLoader.getValue("history_competition"))).width(UiTheme.size("col.wide")).left();
-        this.add(controls.heading("history_opponent", Column.OPPONENT, refresh)).expandX().left();
+        this.add(controls.heading("history_opponent", Column.OPPONENT, refresh)).expandX().fillX().left();
         this.add(new WrapLabel(LanguageModLoader.getValue("history_ground"))).width(UiTheme.size("col.value")).left();
         this.add(new WrapLabel(LanguageModLoader.getValue("history_score"))).width(UiTheme.size("col.value")).center();
         this.add(new WrapLabel(LanguageModLoader.getValue("history_result"))).width(UiTheme.size("col.value")).left();
@@ -161,8 +169,6 @@ public class MatchHistoryScreenTable extends VisTable {
         this.row();
         this.addSeparator().colspan(COLUMNS);
 
-        List<Row<Match>> shown = MatchHistoryData.apply(all, controls.column(), controls.descending(), competition,
-                venue, result);
         if (shown.isEmpty()) {
             this.row();
             this.add(ListControls.noneLine("history_filter_none")).colspan(COLUMNS).left().growX();
@@ -203,7 +209,7 @@ public class MatchHistoryScreenTable extends VisTable {
             // Opponent, score and result open the match result and report (G-03)
             VisLabel opponent = matchLink(r.opponent(), match);
             opponent.setName("history-row");
-            this.add(opponent).expandX().left();
+            this.add(opponent).expandX().fillX().left();
             this.add(new WrapLabel(LanguageModLoader.getValue(r.home() ? GROUND_KEYS[1] : GROUND_KEYS[2])))
                     .width(UiTheme.size("col.value")).left();
             int homeGoals = match.getHomeGoals() != null ? match.getHomeGoals() : 0;
@@ -228,6 +234,40 @@ public class MatchHistoryScreenTable extends VisTable {
                 this.add();
             }
         }
+    }
+
+    /** RES-03a: played, won, drawn, lost, goals for and against of the rows shown, one card each across the width */
+    private VisTable recordStrip(List<Row<Match>> rows) {
+        int[] n = new int[3];
+        int forGoals = 0;
+        int againstGoals = 0;
+        for (Row<Match> r : rows) {
+            n[r.result().ordinal()]++;
+            int h = r.ref().getHomeGoals() != null ? r.ref().getHomeGoals() : 0;
+            int a = r.ref().getAwayGoals() != null ? r.ref().getAwayGoals() : 0;
+            forGoals += r.home() ? h : a;
+            againstGoals += r.home() ? a : h;
+        }
+        VisTable strip = new VisTable(true);
+        strip.setName("history-record");
+        String[] words = { "res03a_played", RESULT_KEYS[1], RESULT_KEYS[2], RESULT_KEYS[3], "res03a_goals_for",
+                "res03a_goals_against" };
+        String[] figures = { String.valueOf(rows.size()), String.valueOf(n[0]), String.valueOf(n[1]),
+                String.valueOf(n[2]), String.valueOf(forGoals), String.valueOf(againstGoals) };
+        for (int i = 0; i < words.length; i++) {
+            VisTable card = new VisTable();
+            card.setBackground(com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.card());
+            card.pad(UiTheme.space("sm"));
+            VisLabel figure = new WrapLabel(figures[i], com.badlogic.gdx.utils.Align.center);
+            figure.setFontScale(UiTheme.fontScale("title"));
+            figure.setColor(UiTheme.color("text.heading"));
+            card.add(figure).growX().row();
+            VisLabel word = new WrapLabel(LanguageModLoader.getValue(words[i]), com.badlogic.gdx.utils.Align.center);
+            word.setColor(UiTheme.color("text.secondary"));
+            card.add(word).growX();
+            strip.add(card).growX().uniformX().top();
+        }
+        return strip;
     }
 
     /** QOL-13: one played match as a row of the pure list data; null when a club is missing. */

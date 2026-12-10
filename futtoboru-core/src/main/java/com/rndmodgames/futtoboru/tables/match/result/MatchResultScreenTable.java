@@ -752,7 +752,8 @@ public class MatchResultScreenTable extends VisTable {
 
     /** the width of the result and ticker cards */
     static float cardWidth() {
-        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * 4;
+        // RES-03a: a wider card from 1600 design pixels (the report's paragraphs keep their own readable width)
+        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 10 : 4);
     }
 
     /** the room inside a card (its padding off) */
@@ -812,7 +813,23 @@ public class MatchResultScreenTable extends VisTable {
         });
         card.add(skip).center().padTop(UiTheme.space("sm")).row();
         this.row().padTop(UiTheme.space("md"));
-        this.add(card).width(cardWidth()).row();
+        if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) {
+            // RES-03a (1600+ design pixels): the ticker's card with the ground's facts and the two elevens beside it
+            VisTable beside = new VisTable();
+            beside.top().left();
+            beside.add(detailsBlock(match, homeClub, awayClub, MatchVoices.inputOf(game.getSession().getGame(), match,
+                    Futtoboru.randomOf(game)))).left().top().growX().row();
+            VisTable lineups = lineupsCard(match, homeClub, awayClub);
+            if (lineups != null) {
+                beside.add(lineups).left().top().growX().padTop(UiTheme.space("sm")).row();
+            }
+            VisTable holder = new VisTable();
+            holder.add(card).width(cardWidth());
+            this.add(new com.rndmodgames.futtoboru.ui.SideBySide(holder, beside, UiTheme.space("lg"), 0f, false))
+                    .top().left().row();
+        } else {
+            this.add(card).width(cardWidth()).row();
+        }
         refreshTicker();
     }
 
@@ -1134,46 +1151,7 @@ public class MatchResultScreenTable extends VisTable {
         this.add(card).width(column).row();
         this.add(nextButton()).width(column).padTop(UiTheme.space("sm")).row(); // POL-27: the one primary click
 
-        // Details: ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral
-        // venue (a cup semi-final or final), else the home club's, shown with its picture
-        Stadium ground = NeutralVenues.stadiumOf(match, game.getSession().getGame());
-        VisTable details = new VisTable();
-        details.defaults().padTop(UiTheme.space("xxs"));
-        String venueName = GroundArt.venueName(ground, homeClub); // PT1-14: never blank, no colour square
-        if (NeutralVenues.isNeutral(match)) {
-            venueName += " " + LanguageModLoader.getValue("ground_neutral_suffix");
-        }
-        String matchType = match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH
-            ? LanguageModLoader.getValue("match_type_friendly")
-            : LanguageModLoader.getValue("match_type_competition");
-        String attendance = match.getAttendance() != null ? GameFormat.integer(match.getAttendance()) : LanguageModLoader.getValue("unknown");
-        VisTable facts = new VisTable();
-        facts.top().left();
-        addFact(facts, LanguageModLoader.getValue("match_venue"), venueName);
-        addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
-        addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
-        addGateFacts(facts, match, homeClub, ground); // POST-MATCH-GATE-2: the secretary's own matches, home and away
-        if (ground != null && ground.getCapacity() != null) {
-            // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
-            addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
-                    .capacityText(ground, game.getSession().getGame().getCurrentClub()));
-        }
-        // P2-14: who took the gate at a neutral ground (1888-89: the Football Association)
-        // MD-01i: the weather the match was played in (what the instant result knows: its weather stream)
-        String weather = weatherText(voicesIn);
-        if (weather != null) {
-            addFact(facts, LanguageModLoader.getValue("match_weather"), weather);
-        }
-        if (NeutralVenues.isNeutral(match)) {
-            NeutralVenues.Gate gate = NeutralVenues.gateOf(match, game.getSession().getGame());
-            addFact(facts, LanguageModLoader.getValue("match_gate"), LanguageModLoader.getValue(gate == NeutralVenues.Gate.ASSOCIATION ? "match_gate_association"
-                    : gate == NeutralVenues.Gate.SHARED ? "match_gate_shared" : "match_gate_home"));
-        }
-        // REF-01 (D46): the referee and each club's umpire, in words and stars as the secretary knows them
-        addOfficials(facts, match, homeClub, awayClub);
-        details.add(game.getGroundArt().picture(GroundArt.groundId(ground), true, UiTheme.size("art.thumb.w"),
-                UiTheme.size("art.thumb.h"))).top().padRight(UiTheme.space("md"));
-        details.add(facts).top().left().growX();
+        VisTable details = detailsBlock(match, homeClub, awayClub, voicesIn);
         this.add(details).width(column).padTop(UiTheme.space("sm")).row();
 
         // MD-01h: the captain's and the trainer's last word at the whistle (the secretary's own matches)
@@ -1265,6 +1243,102 @@ public class MatchResultScreenTable extends VisTable {
         officials.setAlignment(Align.left);
         reportTable.add(officials).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("sm")).row();
         this.add(reportTable).width(column).padBottom(UiTheme.space("lg")).row();
+    }
+
+    /**
+     * Details: ground, type, attendance, capacity. P2-14: the ground played at is the match's neutral venue (a cup
+     * semi-final or final), else the home club's, shown with its picture. RES-03a: also the ticker's side column.
+     */
+    private VisTable detailsBlock(Match match, Club homeClub, Club awayClub, MatchVoices.Input voicesIn) {
+        Stadium ground = NeutralVenues.stadiumOf(match, game.getSession().getGame());
+        VisTable details = new VisTable();
+        details.defaults().padTop(UiTheme.space("xxs"));
+        String venueName = GroundArt.venueName(ground, homeClub); // PT1-14: never blank, no colour square
+        if (NeutralVenues.isNeutral(match)) {
+            venueName += " " + LanguageModLoader.getValue("ground_neutral_suffix");
+        }
+        String matchType = match.getMatchType() != null && match.getMatchType() == Match.FRIENDLY_MATCH
+            ? LanguageModLoader.getValue("match_type_friendly")
+            : LanguageModLoader.getValue("match_type_competition");
+        String attendance = match.getAttendance() != null ? GameFormat.integer(match.getAttendance()) : LanguageModLoader.getValue("unknown");
+        VisTable facts = new VisTable();
+        facts.top().left();
+        addFact(facts, LanguageModLoader.getValue("match_venue"), venueName);
+        addFact(facts, LanguageModLoader.getValue("match_type_label"), matchType);
+        addFact(facts, LanguageModLoader.getValue("match_attendance"), attendance);
+        addGateFacts(facts, match, homeClub, ground); // POST-MATCH-GATE-2: the secretary's own matches, home and away
+        if (ground != null && ground.getCapacity() != null) {
+            // STARS-04 (D46): the ground's size as a word (and its stars), the figure only with "Show figures"
+            addFact(facts, LanguageModLoader.getValue("match_capacity"), com.rndmodgames.futtoboru.tables.club.GroundRating
+                    .capacityText(ground, game.getSession().getGame().getCurrentClub()));
+        }
+        // P2-14: who took the gate at a neutral ground (1888-89: the Football Association)
+        // MD-01i: the weather the match was played in (what the instant result knows: its weather stream)
+        String weather = weatherText(voicesIn);
+        if (weather != null) {
+            addFact(facts, LanguageModLoader.getValue("match_weather"), weather);
+        }
+        if (NeutralVenues.isNeutral(match)) {
+            NeutralVenues.Gate gate = NeutralVenues.gateOf(match, game.getSession().getGame());
+            addFact(facts, LanguageModLoader.getValue("match_gate"), LanguageModLoader.getValue(gate == NeutralVenues.Gate.ASSOCIATION ? "match_gate_association"
+                    : gate == NeutralVenues.Gate.SHARED ? "match_gate_shared" : "match_gate_home"));
+        }
+        // REF-01 (D46): the referee and each club's umpire, in words and stars as the secretary knows them
+        addOfficials(facts, match, homeClub, awayClub);
+        details.add(game.getGroundArt().picture(GroundArt.groundId(ground), true, UiTheme.size("art.thumb.w"),
+                UiTheme.size("art.thumb.h"))).top().padRight(UiTheme.space("md"));
+        details.add(facts).top().left().growX();
+        return details;
+    }
+
+    /**
+     * RES-03a: the two elevens as the match named them (the sheets it stored), home and away side by side, each man
+     * a link to his page; null when the match kept no sheets. The ticker's side column at 1080p and up.
+     */
+    private VisTable lineupsCard(Match match, Club homeClub, Club awayClub) {
+        MainMenuManager menu = game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager();
+        VisTable home = lineupColumn(match.getHomeSheet(), homeClub, menu);
+        VisTable away = lineupColumn(match.getAwaySheet(), awayClub, menu);
+        if (home == null && away == null) {
+            return null;
+        }
+        VisTable card = new VisTable();
+        card.setBackground(CompetitionUi.card());
+        card.pad(UiTheme.space("md"));
+        card.top().left();
+        card.add(CompetitionUi.heading(LanguageModLoader.getValue("res03a_lineups_heading"))).colspan(2).left()
+                .padBottom(UiTheme.space("xs")).row();
+        card.add(EntityLink.toClub(menu, homeClub, homeClub.getName())).left().fillX().width(UiTheme.size("col.club")).padRight(UiTheme.space("md"));
+        card.add(EntityLink.toClub(menu, awayClub, awayClub.getName())).left().fillX().width(UiTheme.size("col.club")).row();
+        card.add(home).top().left().padRight(UiTheme.space("md"));
+        card.add(away).top().left();
+        card.setName("result-lineups");
+        return card;
+    }
+
+    private VisTable lineupColumn(com.rndmodgames.futtoboru.data.TeamSheet sheet, Club club, MainMenuManager menu) {
+        if (sheet == null || club == null) {
+            return null;
+        }
+        VisTable column = new VisTable();
+        column.top().left();
+        for (Long id : sheet.selectedIds()) {
+            Player man = null;
+            if (club.getPlayers() != null) {
+                for (Player p : club.getPlayers()) {
+                    if (p != null && id.equals(p.getId())) {
+                        man = p;
+                        break;
+                    }
+                }
+            }
+            if (man == null) {
+                continue;
+            }
+            column.add(com.rndmodgames.futtoboru.tables.widgets.PlayerLink.to(menu, man, fullName(man))).left().fillX()
+                    .width(UiTheme.size("col.club")).padTop(UiTheme.space("xxs")).row();
+        }
+        return column.getRows() == 0 ? null : column;
     }
 
     /** REV65-09: the name of the "what it means" strip (tests) */

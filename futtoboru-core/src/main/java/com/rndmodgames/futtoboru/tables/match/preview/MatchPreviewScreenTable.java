@@ -167,7 +167,11 @@ public class MatchPreviewScreenTable extends VisTable {
         return showingOpposition;
     }
 
+    /** RES-03a: where the page's blocks go: this table, or its left pane in a wide window */
+    private VisTable page = this;
+
     public void updateDynamicComponents() {
+        page = this;
         
         this.clear();
         
@@ -202,14 +206,20 @@ public class MatchPreviewScreenTable extends VisTable {
 
 
         this.top();
+        // RES-03a: from 1600 design pixels the page is two panes: the hub on the left, the two elevens on the right
+        VisTable left = com.rndmodgames.futtoboru.ui.UiScale.isWide() ? new VisTable() : null;
+        page = left != null ? left : this;
+        if (left != null) {
+            left.top();
+        }
         // QOL-PREVIEW: the ways to follow the match sit beside the venue card, above the fold
         buildHeader(match, homeClub, awayClub, future || showingOpposition ? null : followChoices(match, homeClub));
         // U-20 lane C: the actions right under the header card, never below the fold
         if (future) {
             // BUG-03: a future fixture is only looked at: no Play, no Watch; the team sheet stays at hand
             VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue("match_preview_future"));
-            this.row();
-            this.add(note).center();
+            page.row();
+            page.add(note).center();
         }
 
         // G-01 / F-08: both expected elevens side by side in their shape, each with kit swatch, position, rating
@@ -224,6 +234,10 @@ public class MatchPreviewScreenTable extends VisTable {
         if (showingOpposition && opposition != null) {
             oppositionRead = match;
             buildOpposition(opposition, match);
+            if (left != null) {
+                this.add(left).top().left();
+            }
+            page = this;
             return;
         }
         showingOpposition = false;
@@ -235,14 +249,14 @@ public class MatchPreviewScreenTable extends VisTable {
         buildStrength(home, homeSheet, away, awaySheet);
 
         // REF-01 (D46): the referee and the two umpires, each in words and stars as the secretary knows them
-        this.row();
-        this.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
+        page.row();
+        page.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
 
         // GP-03a: the chief scout's order and his reports on the other side
         VisTable scoutCard = ScoutCard.card(save, match, Futtoboru.randomOf(game), this::updateDynamicComponents);
         if (scoutCard != null) {
-            this.row();
-            this.add(scoutCard).center().padTop(UiTheme.space("sm"));
+            page.row();
+            page.add(scoutCard).center().padTop(UiTheme.space("sm"));
         }
 
         // TAC65-13: the two elevens side by side where the panel has room, the away eleven under the home one where
@@ -251,8 +265,19 @@ public class MatchPreviewScreenTable extends VisTable {
         addSheet(homeColumn, match, home, homeSheet);
         VisTable awayColumn = new VisTable(true);
         addSheet(awayColumn, match, away, awaySheet);
-        this.row();
-        this.add(new com.rndmodgames.futtoboru.ui.SideBySide(homeColumn, awayColumn, 0f, 0f, false)).center().top().padTop(UiTheme.space("sm"));
+        if (left != null) {
+            // the elevens go one over the other beside the hub (each pane keeps its own width; they stack if it must)
+            VisTable elevens = new VisTable();
+            elevens.top().left();
+            elevens.add(homeColumn).top().left().padRight(UiTheme.space("md"));
+            elevens.add(awayColumn).top().left();
+            this.add(new com.rndmodgames.futtoboru.ui.SideBySide(left, elevens, UiTheme.space("md"), 0f, false))
+                    .top().left().growX().padTop(UiTheme.space("sm"));
+            page = this;
+            return;
+        }
+        page.row();
+        page.add(new com.rndmodgames.futtoboru.ui.SideBySide(homeColumn, awayColumn, 0f, 0f, false)).center().top().padTop(UiTheme.space("sm"));
     }
 
     /** Competition, round, date, the ground picture, the venue and the kick-off forecast. */
@@ -364,14 +389,14 @@ public class MatchPreviewScreenTable extends VisTable {
         header.add(new com.rndmodgames.futtoboru.ui.SideBySide(game.getGroundArt().picture(GroundArt.groundId(venue), false,
                 UiTheme.size("art.ground.panel.w"), UiTheme.size("art.ground.panel.h")), info,
                 UiTheme.space("md"), 0f, false)).left();
-        this.row();
+        page.row();
         if (follow == null) {
-            this.add(header).center().pad(UiTheme.space("sm"));
+            page.add(header).center().pad(UiTheme.space("sm"));
             return;
         }
         // QOL-PREVIEW: the ways to follow the match beside the venue card (no extra height: above the fold at 1280x720)
         // TAC65-13: under the card in a narrow panel
-        this.add(new com.rndmodgames.futtoboru.ui.SideBySide(header, follow, UiTheme.space("md"), 0f, false)).center().pad(UiTheme.space("sm"));
+        page.add(new com.rndmodgames.futtoboru.ui.SideBySide(header, follow, UiTheme.space("md"), 0f, false)).center().pad(UiTheme.space("sm"));
     }
 
     private static String competitionName(Match match, SaveGame save) {
@@ -463,18 +488,18 @@ public class MatchPreviewScreenTable extends VisTable {
             cards.add(card);
         }
         // TAC65-13: the four steps in a row, two and two in a narrow panel (each pair stacks again if it must)
-        this.row();
-        this.add(stepPairs(cards)).center().padTop(UiTheme.space("xs"));
+        page.row();
+        page.add(stepPairs(cards)).center().padTop(UiTheme.space("xs"));
         buildTravel(match, home, away, mine); // TRAVEL-01
         // MD-01c: step 3's card, in place under the strip
         boolean frozen = (isHome ? match.getHomeSheet() : match.getAwaySheet()) != null;
         if (ordersOpen && sheet != null && !frozen) {
-            this.row();
-            this.add(ordersCard(match, mine, sheet, check, captainMan)).center().padTop(UiTheme.space("xs"));
+            page.row();
+            page.add(ordersCard(match, mine, sheet, check, captainMan)).center().padTop(UiTheme.space("xs"));
         }
         if (wordOpen) {
-            this.row();
-            this.add(wordCard(match, mine, word)).center().padTop(UiTheme.space("xs"));
+            page.row();
+            page.add(wordCard(match, mine, word)).center().padTop(UiTheme.space("xs"));
         }
     }
 
@@ -502,14 +527,14 @@ public class MatchPreviewScreenTable extends VisTable {
         TravelPlan inForce = Travel.planFor(rules, match, mine, journey);
         TravelPlan usual = TravelPlan.decode(mine.getTravelPolicy());
         double base = Fatigue.mean(mine);
-        this.row();
-        this.add(TravelCard.strip(Travel.option(rules, journey, inForce), inForce.equals(usual), base, () -> {
+        page.row();
+        page.add(TravelCard.strip(Travel.option(rules, journey, inForce), inForce.equals(usual), base, () -> {
             travelOpen = !travelOpen;
             updateDynamicComponents();
         })).center().padTop(UiTheme.space("xs"));
         if (travelOpen) {
-            this.row();
-            this.add(TravelCard.choices(home.getStadium() != null && home.getStadium().getName() != null
+            page.row();
+            page.add(TravelCard.choices(home.getStadium() != null && home.getStadium().getName() != null
                     ? home.getStadium().getName() : home.getName(), Travel.options(rules, journey), inForce, usual, base,
                     plan -> {
                         match.setAwayTravel(plan.encode());
@@ -1042,8 +1067,8 @@ public class MatchPreviewScreenTable extends VisTable {
         });
         bar.add(back).left().pad(UiTheme.space("xs"));
         bar.add(CompetitionUi.dim(LanguageModLoader.getValue("hub_back_note"))).left().growX();
-        this.row();
-        this.add(bar).growX().top();
+        page.row();
+        page.add(bar).growX().top();
 
         VisTable body = new VisTable(true);
         body.setName(OPPOSITION_NAME);
@@ -1127,8 +1152,8 @@ public class MatchPreviewScreenTable extends VisTable {
 
         // TAC65-13: the form and the fear under the eleven in a narrow panel
         body.add(new com.rndmodgames.futtoboru.ui.SideBySide(left, right, UiTheme.space("md"), UiTheme.size("col.xwide"), false)).top().left();
-        this.row();
-        this.add(body).center().top().pad(UiTheme.space("sm"));
+        page.row();
+        page.add(body).center().top().pad(UiTheme.space("sm"));
     }
 
     /** POL-25: name of the card's list of the men its fear and out lines name (each a link to his page) */
@@ -1431,8 +1456,8 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         strengthRow(card, home, hv, home == mine ? TeamStrength.of(homeSheet, TeamSheets.squadById(home)) : null);
         strengthRow(card, away, av, away == mine ? TeamStrength.of(awaySheet, TeamSheets.squadById(away)) : null);
-        this.row();
-        this.add(card).center().padTop(UiTheme.space("sm"));
+        page.row();
+        page.add(card).center().padTop(UiTheme.space("sm"));
     }
 
     /** STARS-02: our club's view of a side: ours known (exact), another through our judges (null: none of ours) */
@@ -1552,11 +1577,11 @@ public class MatchPreviewScreenTable extends VisTable {
                 }
             }
             man.setName(own ? PREVIEW_MAN_OWN : PREVIEW_MAN_OPP);
-            column.add(man).left().width(UiTheme.size("preview.col.name"));
+            column.add(man).left().fillX().width(UiTheme.size("preview.col.name") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 1.7f : 1f)); // RES-03a: room at 1600+
             VisLabel pos = new WrapLabel(slotShort.get(slot)); // TAC65-13, POS-c: the day's place, REV65-01b short
             UiTooltips.tipText(pos, slotNames.get(slot));
             pos.setColor(UiTheme.color("text.secondary"));
-            column.add(pos).left().width(UiTheme.size("preview.col.pos"));
+            column.add(pos).left().fillX().width(UiTheme.size("preview.col.pos"));
             column.add(manStars(save, club, line, judges)).left().width(UiTheme.size("preview.col.rating"));
             column.row();
         }
