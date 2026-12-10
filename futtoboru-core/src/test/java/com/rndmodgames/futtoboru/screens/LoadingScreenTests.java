@@ -129,9 +129,13 @@ class LoadingScreenTests extends SaveScreenHarness {
         }
     }
 
-    /** FIX-NEWCAREER-LOAD: New Career answers within one frame (the overlay is up), and each stage of the way is timed */
+    /**
+     * FIX-NEWCAREER-LOAD, LOAD-H3: New Career answers within one frame: the menu is held (not drawn, no input) behind
+     * the loading view, whose bar names each build step and its count while the steps run off the render thread; no
+     * frame waits on a step, and the New Career screen opens once the world is built.
+     */
     @Test
-    void pressingNewCareerShowsTheOverlayAtOnceAndTimesTheWay() throws Exception {
+    void pressingNewCareerHoldsTheMenuAndBuildsTheWorldOffTheRenderThread() throws Exception {
         MenuScreen menu = new MenuScreen(application);
         try {
             menu.show();
@@ -142,36 +146,39 @@ class LoadingScreenTests extends SaveScreenHarness {
             assertNotNull(button, "the New Career button");
             long t0 = System.nanoTime();
             press(button);
-            assertNotNull(stage.getRoot().findActor(LoadingOverlay.NAME), "the overlay is up the moment New Career is pressed");
             long pressMs = (System.nanoTime() - t0) / 1_000_000;
-            StringBuilder timings = new StringBuilder("press " + pressMs + " ms");
-            for (int frame = 0; frame < 2000 && stage.getRoot().findActor(LoadingOverlay.NAME) != null; frame++) {
+            assertTrue(application.isScreenHeld(), "the menu is held the moment New Career is pressed");
+            SaveLoadingView view = (SaveLoadingView) application.heldView();
+            java.util.Set<String> steps = new java.util.LinkedHashSet<>();
+            boolean counted = false;
+            long longest = 0;
+            long openMs = 0;
+            long deadline = System.nanoTime() + 600_000_000_000L;
+            while (application.isScreenHeld() && System.nanoTime() < deadline) {
                 long f0 = System.nanoTime();
-                stage.act(1 / 60f);
+                application.renderHeld(1 / 60f);
                 long ms = (System.nanoTime() - f0) / 1_000_000;
-                if (ms > 100) {
-                    timings.append(", frame ").append(frame).append(' ').append(ms).append(" ms");
+                if (application.isScreenHeld()) {
+                    longest = Math.max(longest, ms); // a frame of the build
+                    steps.add(view.panel().stepText());
+                    counted |= !view.panel().countText().isEmpty();
+                    Thread.sleep(1); // the frame is drawn
+                } else {
+                    openMs = ms; // the last frame: the world is built, the New Career screen is made
                 }
             }
-            long s0 = System.nanoTime();
-            var builder = new com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder(application);
-            var options = builder.seasons();
-            timings.append(", seasons list ").append((System.nanoTime() - s0) / 1_000_000).append(" ms");
-            s0 = System.nanoTime();
-            for (var o : options) {
-                com.rndmodgames.futtoboru.system.newgame.HonestyShare.of(
-                        application.getSession().database().getGameData(), o.season().getDataId());
-            }
-            timings.append(", honesty x").append(options.size()).append(' ').append((System.nanoTime() - s0) / 1_000_000).append(" ms");
-            s0 = System.nanoTime();
-            NewCareerScreen career = new NewCareerScreen(application, new Stage());
-            career.show();
-            career.render(1 / 60f);
-            timings.append(", screen build+first frame ").append((System.nanoTime() - s0) / 1_000_000).append(" ms");
-            System.out.println("NEWCAREER-TIMING " + timings);
-            assertNull(stage.getRoot().findActor(LoadingOverlay.NAME), "the world is built and the overlay left");
+            System.out.println("NEWCAREER-HELD press " + pressMs + " ms, longest build frame " + longest
+                    + " ms, New Career screen made in " + openMs + " ms, steps " + steps);
+            assertFalse(application.isScreenHeld(), "the world is built and the view left");
+            assertTrue(application.getScreen() instanceof NewCareerScreen, "New Career opens: " + application.getScreen());
+            assertTrue(steps.contains(LanguageModLoader.getValue("load_step_people"))
+                    || steps.contains(LanguageModLoader.getValue("load_step_clubs")), "the bar names the build steps: " + steps);
+            assertTrue(steps.size() >= 3, "the bar walks through the steps: " + steps);
+            assertTrue(counted, "the bar showed a count ('People: 12,400 of 31,000')");
             assertTrue(pressMs < 500, "pressing draws nothing heavy: " + pressMs + " ms");
+            assertTrue(longest < 250, "a frame waited " + longest + " ms on a build step");
         } finally {
+            application.releaseScreen(); // the view draws with the menu's batch: never past the menu's dispose
             menu.dispose();
         }
     }
