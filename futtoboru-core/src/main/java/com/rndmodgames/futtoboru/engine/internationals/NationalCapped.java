@@ -17,6 +17,8 @@ import com.rndmodgames.futtoboru.system.data.NationalData;
 import com.rndmodgames.futtoboru.system.generators.PlayerAttributeGenerator;
 import com.rndmodgames.futtoboru.system.generators.PositionAssigner;
 import com.rndmodgames.futtoboru.system.generators.RatingProfile;
+import com.rndmodgames.localization.GameFormat;
+import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * NAT-ARG67 (D88): the call-up pool built from a side's SOURCED line-ups ({@code internationals/capped.json}). A man
@@ -56,6 +58,30 @@ public final class NationalCapped {
             }
         }
         return out;
+    }
+
+    /**
+     * NAT-ARG67b: the caps the sourced line-ups print for {@code p} up to {@code day} (0 when he is no sourced
+     * international, or none is printed yet): a club man by his printed link, or a capped man by his own record.
+     */
+    public static int sourcedCaps(Player p, LocalDate day) {
+        NationalData nat = CallUps.national();
+        if (nat == null || p == null || p.getPerson() == null) {
+            return 0;
+        }
+        return nat.sourcedCapsUpTo(p.getPerson().getDataId(), day);
+    }
+
+    /** NAT-ARG67b: the small badge text ("12 caps"), empty for a man with no sourced cap by {@code day}. */
+    public static String badge(Player p, LocalDate day) {
+        int n = sourcedCaps(p, day);
+        return n <= 0 ? "" : LanguageModLoader.format("nat67b_badge", n);
+    }
+
+    /** NAT-ARG67b: the caps line of the player page ("12 by 3 Jun 1967"), empty when there is none. */
+    public static String capsLine(Player p, LocalDate day) {
+        int n = sourcedCaps(p, day);
+        return n <= 0 ? "" : LanguageModLoader.format("nat67b_caps_line", n, GameFormat.mediumDate(day));
     }
 
     /** True for the holding club of the sourced capped men. */

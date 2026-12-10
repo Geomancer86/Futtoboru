@@ -353,12 +353,20 @@ public final class CallUps {
     public static String why(Pick pick, Function<String, String> countryName) {
         Fixture f = pick.fixture();
         String opponent = pick.country().equals(f.home()) ? f.away() : f.home();
+        String caps = capsWhy(pick); // NAT-ARG67b: "capped 12 times by 1967" for a sourced international
         if (f.venue() == null || f.venue().isBlank()) { // ENGREV-02: no venue on record: no "at ."
             return LanguageModLoader.format("msg_callup_why_novenue", surname(pick.player()),
-                    countryName.apply(pick.country()), countryName.apply(opponent));
+                    countryName.apply(pick.country()), countryName.apply(opponent)) + caps;
         }
         return LanguageModLoader.format("msg_callup_why", surname(pick.player()), countryName.apply(pick.country()),
-                countryName.apply(opponent), f.venue());
+                countryName.apply(opponent), f.venue()) + caps;
+    }
+
+    /** NAT-ARG67b: the sourced-caps clause of a pick's why line (with its leading space), or "" for any other man. */
+    static String capsWhy(Pick pick) {
+        LocalDate day = pick.fixture().date();
+        int n = NationalCapped.sourcedCaps(pick.player(), day);
+        return n <= 0 ? "" : " " + LanguageModLoader.format("nat67b_why", n, day.getYear());
     }
 
     /** NAT-14a: the player's side's squad for {@code f}, one letter to the national manager naming every man and club. */
