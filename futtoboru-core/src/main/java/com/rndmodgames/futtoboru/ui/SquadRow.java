@@ -25,6 +25,7 @@ public class SquadRow extends VisTable {
     }
 
     private final VisLabel place;
+    private com.badlogic.gdx.scenes.scene2d.ui.Cell<VisLabel> placeCell;
     private final VisLabel name;
     private final int band;
     private State state = State.NORMAL;
@@ -41,12 +42,27 @@ public class SquadRow extends VisTable {
      * @param unavailable true when he cannot play (his name is in the injured colour)
      */
     public SquadRow(String placeWord, String man, Actor stars, int band, boolean reserve, boolean unavailable) {
+        this(placeWord, man, stars, band, reserve, unavailable, 0f);
+    }
+
+    /** RES-02: the width a place word needs on the board's small type (the column is as wide as the longest word) */
+    public static float placeWordWidth(String placeWord) {
+        VisLabel probe = new VisLabel(""); // the font of a label, measured whole (a WrapLabel's preferred width is capped)
+        com.badlogic.gdx.graphics.g2d.GlyphLayout layout = new com.badlogic.gdx.graphics.g2d.GlyphLayout(
+                probe.getStyle().font, placeWord == null ? "" : placeWord);
+        float w = layout.width * UiTheme.fontScale("board.small");
+        return Math.max(UiTheme.size("board.place.w"), w + UiTheme.space("g1"));
+    }
+
+    /** @param placeW the width of the place column (the longest word of the list), 0 for the board's default */
+    public SquadRow(String placeWord, String man, Actor stars, int band, boolean reserve, boolean unavailable,
+            float placeW) {
         this.band = band;
         pad(UiTheme.space("g1"), UiTheme.space("g2"), UiTheme.space("g1"), UiTheme.space("g2"));
         place = new WrapLabel(placeWord == null ? "" : placeWord);
         place.setFontScale(UiTheme.fontScale("board.small"));
         place.setColor(UiTheme.color(reserve ? "board.ink.3" : "board.ink.2"));
-        add(place).left().width(UiTheme.size("board.place.w")).padRight(UiTheme.space("g1"));
+        placeCell = add(place).left().width(Math.max(UiTheme.size("board.place.w"), placeW)).padRight(UiTheme.space("g1"));
         name = new WrapLabel(man == null ? "" : man);
         name.setFontScale(UiTheme.fontScale("board.body"));
         name.setEllipsis(true);
@@ -104,6 +120,17 @@ public class SquadRow extends VisTable {
         return state;
     }
 
+    /** RES-02: the width this row's own place word needs */
+    public float placeNeeds() {
+        return Math.max(UiTheme.size("board.place.w"), place.getPrefWidth());
+    }
+
+    /** RES-02: the list sets every row's place column to the longest word, so the names line up */
+    public void setPlaceWidth(float w) {
+        placeCell.width(Math.max(UiTheme.size("board.place.w"), w));
+        invalidateHierarchy();
+    }
+
     /** the place word on the row ("CF") */
     public String placeWord() {
         return place.getText().toString();
@@ -117,6 +144,17 @@ public class SquadRow extends VisTable {
     /** the fit band of the dot, 0 for none */
     public int band() {
         return band;
+    }
+
+    /** RES-02: the place column is never narrower than its word as the type stands now (the font is rebuilt on a resize) */
+    @Override
+    public void layout() {
+        float need = place.getPrefWidth();
+        if (placeCell != null && placeCell.getPrefWidth() < need - 0.5f) {
+            placeCell.width(need);
+            invalidate();
+        }
+        super.layout();
     }
 
     private void refresh() {

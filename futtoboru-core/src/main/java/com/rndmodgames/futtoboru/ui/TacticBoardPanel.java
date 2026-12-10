@@ -245,6 +245,13 @@ public class TacticBoardPanel extends VisTable {
             rows.add(row);
             squad.add(row).growX().height(UiTheme.size("board.row.h")).row();
         }
+        float placeW = 0f; // RES-02: one place column as wide as the longest place word ("Center Forward")
+        for (SquadRow r : rows) {
+            placeW = Math.max(placeW, r.placeNeeds());
+        }
+        for (SquadRow r : rows) {
+            r.setPlaceWidth(placeW);
+        }
         squadPane = new VisScrollPane(squad);
         squadPane.setFadeScrollBars(false);
         squadPane.setScrollingDisabled(true, false);
@@ -270,8 +277,14 @@ public class TacticBoardPanel extends VisTable {
         inspector.top().left();
         inspector.setBackground(BoardStyle.card());
         inspector.pad(UiTheme.space("g2"));
-        add(inspector).top().left().fillX().prefWidth(UiTheme.size("tactics.side.w"))
-                .minWidth(UiTheme.size("tactics.side.min.w")).padLeft(UiTheme.space("g1"));
+        // RES-02: a short window (1280x720) cannot hold every fold of the card: it scrolls inside its own height, so
+        // no wrapped line is squeezed to one row
+        VisScrollPane inspectorPane = new VisScrollPane(inspector);
+        inspectorPane.setFadeScrollBars(false);
+        inspectorPane.setScrollingDisabled(true, false);
+        add(inspectorPane).top().left().fillX().prefWidth(UiTheme.size("tactics.side.w"))
+                .minWidth(UiTheme.size("tactics.side.min.w")).height(UiTheme.size("tactics.board.h"))
+                .padLeft(UiTheme.space("g1"));
         row();
 
         add(phaseRow()).left().colspan(3).growX().padTop(UiTheme.space("xxs")).row(); // TB-07
@@ -936,7 +949,14 @@ public class TacticBoardPanel extends VisTable {
     /** a folding section of the card: a header to click, and its body in a VisUI collapsible */
     private void section(String titleKey, VisTable body) {
         boolean closed = folded.getOrDefault(titleKey, false);
-        CollapsibleWidget fold = new CollapsibleWidget(body, closed);
+        // RES-02: an open fold asks for the body's height as it wraps now (VisUI keeps the height of its first layout, so
+        // a narrow inspector clipped the wrapped duties line)
+        CollapsibleWidget fold = new CollapsibleWidget(body, closed) {
+            @Override
+            public float getPrefHeight() {
+                return isCollapsed() ? super.getPrefHeight() : Math.max(super.getPrefHeight(), body.getPrefHeight());
+            }
+        };
         fold.setName(SECTION + titleKey);
         VisLabel head = BoardStyle.label((closed ? "+ " : "- ") + LanguageModLoader.getValue(titleKey), "board.small",
                 "board.ink.3");
