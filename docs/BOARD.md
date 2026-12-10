@@ -13,7 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | SIGN-FOLLOW (SigningView state saved, where-line links) | BOOK3PRO | `b3/SIGN-FOLLOW` | 2026-12-10 |
 | RES-04b (1440p: the NOT_YET_1440 screens) | BOOK3PRO | `b3/RES-04b` | 2026-12-10 |
-| RES-03d (match hub to 80%, ticker flap, SpillLayoutTest) | BOOK3PRO | `b3/RES-03d` | 2026-12-10 |
+| FIX-FONT-LEAK (harness/skin font state leaks between screens) | BOOK3PRO | `b3/FIX-FONT-LEAK` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
