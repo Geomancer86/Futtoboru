@@ -244,7 +244,9 @@ public class TacticBoardPanel extends VisTable {
                 .minWidth(UiTheme.size("tactics.squad.min.w")).height(UiTheme.size("tactics.board.h"))
                 .padRight(UiTheme.space("xs"));
 
+        TacticBoard previous = board;
         board = new TacticBoard(content.model());
+        board.slideFrom(previous); // TB-R2: the men who moved slide to their places
         for (TacticBoard.Slot s : content.model().slots()) { // TB-04: a click on a disc inspects its place
             board.disc(s.index()).addListener(new com.badlogic.gdx.scenes.scene2d.utils.ClickListener() {
                 @Override
@@ -430,13 +432,17 @@ public class TacticBoardPanel extends VisTable {
                         board.focus(boardMan(s.manId()));
                         dragFromX = event.getStageX(); // REV65-11: where the disc was picked up
                         dragFromY = event.getStageY();
-                        return payload(new Pick(s.manId(), s.index()), s.man());
+                        DragAndDrop.Payload p = payload(new Pick(s.manId(), s.index()), s.man());
+                        ghost = board.token(s.index()).ghost(); // TB-R2: the token itself follows the pointer
+                        p.setDragActor(ghost);
+                        return p;
                     }
 
                     @Override
                     public void dragStop(InputEvent event, float x, float y, int pointer, DragAndDrop.Payload payload,
                             DragAndDrop.Target target) {
                         board.focus(null);
+                        ghost = null;
                         Pick pick = (Pick) payload.getObject();
                         if (target == null && !over(board, event.getStageX(), event.getStageY())) {
                             later(() -> TacticBoardPanel.this.drop(pick, -1)); // let go off the pitch: back to the squad
@@ -452,6 +458,12 @@ public class TacticBoardPanel extends VisTable {
                 @Override
                 public boolean drag(DragAndDrop.Source source, DragAndDrop.Payload payload, float x, float y,
                         int pointer) {
+                    Pick pick = (Pick) payload.getObject();
+                    boolean other = pick.slot() != s.index(); // TB-R2: a dashed ring on the place, a tag on the ghost
+                    board.token(s.index()).setDropHint(other);
+                    if (ghost != null) {
+                        ghost.setTag(other ? dropTag(pick, s) : "");
+                    }
                     return true;
                 }
 
@@ -472,6 +484,10 @@ public class TacticBoardPanel extends VisTable {
 
                 @Override
                 public void reset(DragAndDrop.Source source, DragAndDrop.Payload payload) {
+                    board.token(s.index()).setDropHint(false);
+                    if (ghost != null) {
+                        ghost.setTag("");
+                    }
                 }
             });
         }
@@ -492,6 +508,19 @@ public class TacticBoardPanel extends VisTable {
             public void reset(DragAndDrop.Source source, DragAndDrop.Payload payload) {
             }
         });
+    }
+
+    /** TB-R2: the ghost token being dragged (null: none, or a squad row is) */
+    private TokenActor ghost;
+
+    /** TB-R2: what the drop does, on the ghost's tag: "Swap with E. Marsland: a poor fit" or "Move to Left back: Suits them" */
+    private String dropTag(Pick pick, TacticBoard.Slot at) {
+        TacticBoard.Man m = boardMan(pick.man());
+        int band = m == null ? 0 : m.band(at.index());
+        String word = band >= 1 ? LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.SlotFit.wordKey(band))
+                : "";
+        return at.manId() == null ? LanguageModLoader.format("tb_token_move", at.place(), word)
+                : LanguageModLoader.format("tb_token_swap", at.man(), word);
     }
 
     /** the board's knowledge of a man of the squad (his band and stars in every place), or null */
@@ -920,6 +949,7 @@ public class TacticBoardPanel extends VisTable {
 
     /** The screen rebuilds the panel after a move: it keeps the keyboard's place and the last line. */
     public void adopt(TacticBoardPanel old) {
+        board.slideFrom(old.board);
         zone = old.zone;
         cursor = old.cursor;
         bestCursor = old.bestCursor;

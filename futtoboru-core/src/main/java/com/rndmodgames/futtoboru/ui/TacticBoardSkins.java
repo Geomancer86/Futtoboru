@@ -40,7 +40,8 @@ public final class TacticBoardSkins {
 
     public record Skin(String id, String nameKey, Tone ground, float groundScale, Tone line, float lineAlpha,
             float lineWidth, Stripes stripes, Tone discFill, Tone discRim, boolean discRounded, Tone labelPlace,
-            Tone labelMan, Tone labelRole, Tone runoff, float netAlpha, boolean chalk, boolean frame) {
+            Tone labelMan, Tone labelRole, Tone runoff, float netAlpha, boolean chalk, boolean frame, Tone plate,
+            Tone plateInk, boolean glowAdditive, float shirtFade) {
     }
 
     private record EraRow(LocalDate from, String skin) {
@@ -98,7 +99,8 @@ public final class TacticBoardSkins {
         if (!out.containsKey(FALLBACK)) {
             Skin pitch = new Skin(FALLBACK, "tb_skin_pitch", token("pitch.grass"), 0.55f, token("pitch.line"), 0.6f,
                     1f, null, null, token("pitch.line"), false, token("text.muted"), token("text.primary"),
-                    token("text.secondary"), null, 0.14f, false, false);
+                    token("text.secondary"), null, 0.14f, false, false, token("token.ink.dark"),
+                    token("token.ink.light"), true, 0f);
             out.put(FALLBACK, pitch);
         }
         return new TacticBoardSkins(out, eras);
@@ -116,7 +118,9 @@ public final class TacticBoardSkins {
                 j.has("discFill") ? tone(j.getString("discFill")) : null, tone(j.getString("discRim")),
                 j.getBoolean("discRounded", false), tone(j.getString("labelPlace")), tone(j.getString("labelMan")),
                 tone(j.getString("labelRole")), j.has("runoff") ? tone(j.getString("runoff")) : null,
-                j.getFloat("netAlpha", 0.12f), j.getBoolean("chalk", false), j.getBoolean("frame", false));
+                j.getFloat("netAlpha", 0.12f), j.getBoolean("chalk", false), j.getBoolean("frame", false),
+                tone(j.getString("plate", "token:token.ink.dark")), tone(j.getString("plateInk", "token:token.ink.light")),
+                j.getBoolean("glowAdditive", true), j.getFloat("shirtFade", 0f));
     }
 
     private static Tone token(String t) {

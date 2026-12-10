@@ -21,7 +21,11 @@
       "discRounded": false,
       "labelPlace": "token:text.muted",
       "labelMan": "token:text.primary",
-      "labelRole": "token:text.secondary"
+      "labelRole": "token:text.secondary",
+      "plate": "#161B18",
+      "plateInk": "#F3F1E8",
+      "glowAdditive": true,
+      "shirtFade": 0.0
     },
     {
       "id": "chalkboard",
@@ -42,7 +46,11 @@
       "discRounded": false,
       "labelPlace": "#B9BDB0",
       "labelMan": "#F2F0E6",
-      "labelRole": "#D5D8CB"
+      "labelRole": "#D5D8CB",
+      "plate": "#1B2220",
+      "plateInk": "#F2F0E6",
+      "glowAdditive": true,
+      "shirtFade": 0.4
     },
     {
       "id": "magnetic",
@@ -64,7 +72,11 @@
       "discRounded": true,
       "labelPlace": "#C9D6EA",
       "labelMan": "#FFFFFF",
-      "labelRole": "#DDE6F4"
+      "labelRole": "#DDE6F4",
+      "plate": "#F7F8FA",
+      "plateInk": "#1C2430",
+      "glowAdditive": false,
+      "shirtFade": 0.0
     }
   ],
   "eras": [

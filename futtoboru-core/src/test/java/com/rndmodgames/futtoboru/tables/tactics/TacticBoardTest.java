@@ -27,6 +27,7 @@ import com.rndmodgames.futtoboru.match.ecs.body.Shape;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.ui.TacticBoard;
+import com.rndmodgames.futtoboru.ui.TokenActor;
 
 /** TB-01: the tactics board's slots come from the shape data, and it fits every size in 1888 and 1965. */
 class TacticBoardTest extends ScreenHarness {
@@ -96,11 +97,12 @@ class TacticBoardTest extends ScreenHarness {
                         assertTrue(disc.getX() >= -EPS && disc.getY() >= -EPS
                                 && disc.getRight() <= board.getWidth() + EPS && disc.getTop() <= board.getHeight() + EPS,
                                 where + ": disc " + i + " outside the board");
-                        Label fitWord = board.findActor(TacticBoard.FIT + i);
-                        assertTrue(fitWord != null && fitWord.getWidth() > 10f && !fitWord.getText().isEmpty(),
+                        TokenActor token = (TokenActor) disc;
+                        assertTrue(token.getWidth() > 10f && !token.fitWord().isEmpty(),
                                 where + ": fit word of disc " + i + " unreadable");
-                        Label man = board.findActor(TacticBoard.MAN + i);
-                        assertTrue(man.getWidth() > 10f, where + ": name of disc " + i + " has no room");
+                        assertTrue(!token.plateText().isEmpty() && token.getWidth() > 10f,
+                                where + ": name of disc " + i + " has no room");
+                        assertTrue(!token.placeWord().isEmpty(), where + ": place word of disc " + i);
                     }
                     for (int i = 0; i < discs.size(); i++) {
                         for (int j = i + 1; j < discs.size(); j++) {
@@ -248,8 +250,7 @@ class TacticBoardTest extends ScreenHarness {
             assertTrue(panel.holding());
             for (int i = 0; i < TeamShape.SLOTS; i++) {
                 assertEquals(doubtful.squad().get(0).band(i), board.bandAt(i));
-                Label w = board.findActor(TacticBoard.FIT + i);
-                assertTrue(!w.getText().isEmpty(), "band word shown with the glow");
+                assertTrue(!board.token(i).fitWord().isEmpty(), "band word shown with the glow");
             }
             panel.key(com.badlogic.gdx.Input.Keys.ESCAPE, false);
             panel.key(com.badlogic.gdx.Input.Keys.TAB, false);
