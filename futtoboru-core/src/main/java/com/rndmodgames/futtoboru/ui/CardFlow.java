@@ -83,6 +83,9 @@ public class CardFlow extends WidgetGroup {
         SnapshotArray<Actor> children = getChildren();
         float colW = columnWidth();
         int cols = columnsFor(width, colW, gap);
+        if (cols > 1) { // UXP-05: the columns share the whole width, so the page has no empty strip on its right
+            colW = Math.max(colW, (width - (cols - 1) * gap) / cols);
+        }
         // a lone column may be as wide as the cards want (a card wider than the others keeps its own width)
         float[] fill = new float[cols];
         float top = getHeight();

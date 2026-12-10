@@ -41,8 +41,6 @@ class ScreenUsageTest extends SaveScreenHarness {
             Map.entry("match result with ticker", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu authority", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu candidates", "RES-01: under 80% of 1920x1080 on 10 Dec"),
-            Map.entry("menu club_info", "RES-01: under 80% of 1920x1080 on 10 Dec"),
-            Map.entry("menu committee", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu competitions", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu history", "RES-01: under 80% of 1920x1080 on 10 Dec"),
             Map.entry("menu squad", "RES-01 merge: 76-82% at 1920x1080 (borderline, after UXP-02); RES-02"),

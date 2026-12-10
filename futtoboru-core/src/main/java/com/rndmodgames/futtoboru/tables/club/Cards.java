@@ -92,7 +92,7 @@ public final class Cards {
         if (valueToken != null) {
             v.setColor(UiTheme.color(valueToken));
         }
-        table.add(v).left().expandX();
+        table.add(v).left().growX(); // UXP-05: the value fills its card's width (the text stays left)
         table.row();
         return v;
     }
