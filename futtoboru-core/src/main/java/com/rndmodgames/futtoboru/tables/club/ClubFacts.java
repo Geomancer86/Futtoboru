@@ -140,7 +140,7 @@ final class ClubFacts {
             return null;
         }
         VisTable card = Cards.card();
-        Cards.section(card, t("club_stadium_information"), 2);
+        Cards.sectionKey(card, "club_stadium_information", 2);
         // DESK-ART: a small code-drawn picture of the ground (its stands, pavilion, banks and crowd from the ground data)
         com.rndmodgames.futtoboru.ui.gfx.PixelPicture vignette = com.rndmodgames.futtoboru.ui.gfx.GroundVignette.picture(s,
                 (int) UiTheme.size("vignette.scale"));
@@ -213,7 +213,7 @@ final class ClubFacts {
             return null;
         }
         VisTable card = Cards.card();
-        Cards.section(card, t("club_historical_summary"), 2);
+        Cards.sectionKey(card, "club_historical_summary", 2);
         if (description) {
             VisLabel text = Cards.prose(s.getDescription(), "text.primary");
             card.add(text).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();

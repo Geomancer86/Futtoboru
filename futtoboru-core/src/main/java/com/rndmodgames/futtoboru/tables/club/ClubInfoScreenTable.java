@@ -68,11 +68,11 @@ public class ClubInfoScreenTable extends VisTable {
 
         // the club: its facts, its money, its staff (R-09: the secretary, who is the player, and the trainer)
         VisTable clubCard = Cards.card();
-        Cards.section(clubCard, LanguageModLoader.getValue("club_information"), 2);
+        Cards.sectionKey(clubCard, "club_information", 2);
         ClubFacts.clubFacts(clubCard, club,
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         if (club.getClubBalance() != null) {
-            Cards.section(clubCard, LanguageModLoader.getValue("club_finances"), 2);
+            Cards.sectionKey(clubCard, "club_finances", 2);
             Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance()),
                     club.getClubBalance().signum() < 0 ? "state.negative" : null);
         }
@@ -81,7 +81,7 @@ public class ClubInfoScreenTable extends VisTable {
                     com.rndmodgames.futtoboru.engine.finances.SeasonTickets.clubFact(club,
                             currentGame.getGameDate().toLocalDate())).setName(TICKETS_NAME);
         }
-        Cards.section(clubCard, LanguageModLoader.getValue("club_staff"), 2);
+        Cards.sectionKey(clubCard, "club_staff", 2);
         com.rndmodgames.futtoboru.data.Person secretary =
                 com.rndmodgames.futtoboru.engine.recruitment.StaffRoles.topPostOf(currentGame, club);
         String secretaryName = secretary == null ? LanguageModLoader.getValue("club_post_vacant")

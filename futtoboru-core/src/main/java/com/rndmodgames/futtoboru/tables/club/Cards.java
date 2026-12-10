@@ -9,6 +9,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.screens.MenuScreen;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.localization.LanguageModLoader;
 import com.rndmodgames.futtoboru.ui.shell.ShellSkin;
 
 /**
@@ -108,9 +109,19 @@ public final class Cards {
 
     /** a section title inside a card: the subheading font in the heading colour, a little air above */
     public static void section(Table table, String title, int colspan) {
+        section(table, title, colspan, null);
+    }
+
+    /** HELP-CTX-03: a section whose title is bundle key {@code titleKey}: it carries the tip {@code tip_<titleKey>} when there is one */
+    public static void sectionKey(Table table, String titleKey, int colspan) {
+        section(table, LanguageModLoader.getValue(titleKey), colspan,
+                com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(titleKey));
+    }
+
+    private static void section(Table table, String title, int colspan, String tipKey) {
         String text = title.endsWith(":") ? title.substring(0, title.length() - 1) : title;
-        table.add(heading(text, "subheading")).colspan(colspan).left().padTop(UiTheme.space("xs"))
-                .padBottom(UiTheme.space("xxs"));
+        table.add(com.rndmodgames.futtoboru.ui.UiTooltips.tip(heading(text, "subheading"), tipKey)).colspan(colspan).left()
+                .padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xxs"));
         table.row();
     }
 

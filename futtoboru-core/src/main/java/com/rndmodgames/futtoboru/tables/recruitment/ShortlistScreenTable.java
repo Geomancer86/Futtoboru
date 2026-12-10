@@ -415,6 +415,8 @@ public class ShortlistScreenTable extends VisTable {
             UiTooltips.tipText(send, why);
         } else if (who.isEmpty()) {
             UiTooltips.tip(send, "rec_read_why_no_watcher");
+        } else {
+            UiTooltips.tip(send, "watch_trip_button_tip"); // HELP-CTX-03
         }
         send.addListener(new ChangeListener() {
             @Override
@@ -571,7 +573,7 @@ public class ShortlistScreenTable extends VisTable {
             final int cost = paper.costPence();
             String why = SpendConfirm.whyNot(currentClub, cost);
             place.setDisabled(why != null);
-            UiTooltips.tipText(place, why); // REC-READ: the reason on the greyed button
+            UiTooltips.tipText(place, why != null ? why : text("shortlist_advert_place_tip")); // REC-READ: the reason on the greyed button
             place.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {

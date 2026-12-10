@@ -67,7 +67,7 @@ public final class WhoDecidesPanel {
     public static VisTable card(SaveGame game, Club club) {
         VisTable card = Cards.card();
         card.setName("who-decides");
-        Cards.section(card, LanguageModLoader.getValue("who_decides_heading"), 1);
+        Cards.sectionKey(card, "who_decides_heading", 1);
         LocalDate today = game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
         if (club == null || today == null) {
             return card;

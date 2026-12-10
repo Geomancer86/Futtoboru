@@ -32,7 +32,8 @@ class HelpPanelLayoutTest extends ScreenHarness {
     @Test
     void theButtonOpensThePanelAndItFitsTheWindow() {
         for (GameScreenId screen : new GameScreenId[] { GameScreenId.INBOX, GameScreenId.TACTICS, GameScreenId.CANDIDATES,
-                GameScreenId.MATCH_PREVIEW }) {
+                GameScreenId.MATCH_PREVIEW,
+                GameScreenId.NATIONAL_DESK, GameScreenId.JOB_BOARD, GameScreenId.CALENDAR }) { // HELP-CTX-03
             for (float[] size : HELP_SIZES) {
                 Stage stage = stage();
                 try {
@@ -57,6 +58,17 @@ class HelpPanelLayoutTest extends ScreenHarness {
                     stage.dispose();
                 }
             }
+        }
+    }
+
+    /** HELP-CTX-03: the new tips of the recruitment controls and the card titles are in every bundle */
+    @Test
+    void newTipKeysAreInEveryBundle() throws java.io.IOException {
+        for (String key : new String[] { "tip_boys_eye_on", "tip_boys_eye_off", "tip_boys_letter_on", "tip_boys_letter_off",
+                "tip_boys_leave_on", "tip_boys_leave_off", "scotpro_job_tip", "scotpro_ride_tip", "marron_ride_tip",
+                "shortlist_advert_place_tip", "watch_trip_button_tip", "trial_button_tip", "trial_button_nofriendly_tip",
+                "trialday_button_tip", "tip_player_languages", "tip_club_information", "tip_club_staff" }) {
+            LanguageBundleKeysTest.assertKeyInAllBundles(key);
         }
     }
 

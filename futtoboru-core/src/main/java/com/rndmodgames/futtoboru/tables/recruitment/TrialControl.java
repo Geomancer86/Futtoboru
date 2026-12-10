@@ -79,6 +79,9 @@ public final class TrialControl {
         if (why != null) {
             // TEST-01 sweep: the reason on the disabled button's tooltip; as a label it widened every candidate row
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, why);
+        } else {
+            // HELP-CTX-03: what it does, or why it is greyed when there is no friendly to play him in
+            com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(button, "trial_button_nofriendly_tip", "trial_button_tip");
         }
         if (why != null) {
             // SHEET1888-a: a greyed button says why when it is clicked, not only on a hover nobody tries

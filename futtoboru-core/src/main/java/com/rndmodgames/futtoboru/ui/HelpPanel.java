@@ -30,7 +30,9 @@ public final class HelpPanel {
             // HELP-CTX-02
             GameScreenId.HOME, GameScreenId.CANDIDATES, GameScreenId.SHORTLIST, GameScreenId.REGISTRATIONS,
             GameScreenId.COMMITTEE, GameScreenId.TRAINING, GameScreenId.COMPETITIONS, GameScreenId.CUP_DETAIL,
-            GameScreenId.MATCH_PREVIEW, GameScreenId.MATCH_RESULT);
+            GameScreenId.MATCH_PREVIEW, GameScreenId.MATCH_RESULT,
+            // HELP-CTX-03
+            GameScreenId.PERSON_DETAILS, GameScreenId.AUTHORITY, GameScreenId.LEAGUE, GameScreenId.CUP_PLAYOFFS, GameScreenId.WORLD, GameScreenId.CALENDAR, GameScreenId.MATCH_HISTORY, GameScreenId.HISTORY, GameScreenId.CLUB_BROWSER, GameScreenId.CLUB_DETAIL, GameScreenId.JOB_BOARD, GameScreenId.MY_APPLICATIONS, GameScreenId.JOB_OFFER, GameScreenId.NEGOTIATION, GameScreenId.LEAGUE_DRAW, GameScreenId.CUP_DRAW, GameScreenId.RETAINED_LIST, GameScreenId.ANNUAL_MEETING, GameScreenId.SEASON_PAGE, GameScreenId.SIGNING_PROPOSAL, GameScreenId.COUNTRY, GameScreenId.AUTHORITIES, GameScreenId.LAWS, GameScreenId.STAFF, GameScreenId.WORLD_CUP, GameScreenId.NATIONAL_DESK, GameScreenId.NATIONAL_POOL, GameScreenId.NATIONAL_HISTORY, GameScreenId.NATIONAL_MATCH);
 
     /** names of the actors, for the tests */
     public static final String BUTTON_NAME = "help-button";
