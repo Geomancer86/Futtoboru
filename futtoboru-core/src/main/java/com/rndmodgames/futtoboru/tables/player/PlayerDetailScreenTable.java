@@ -1319,7 +1319,9 @@ public class PlayerDetailScreenTable extends VisTable {
         table.row();
 
         // Attribute name
-        table.add(Cards.dim(attributeLabel(attributeKey))).left().width(UiTheme.size("col.label"));
+        // RES-03b: from 1600 design px the attribute names get the wide column, so four cards across use the page
+        table.add(Cards.dim(attributeLabel(attributeKey))).left()
+                .width(UiTheme.size(com.rndmodgames.futtoboru.ui.UiScale.isWide() ? "col.wide" : "col.label"));
         
         // STARS-01 (D46): our own man is fully known (R-04): his band word and exact stars; the figure only with
         // "Show figures" on (the bar of F-17 drew the hidden number, so it went)
@@ -1662,10 +1664,15 @@ public class PlayerDetailScreenTable extends VisTable {
             return;
         }
         block.row();
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_season"))).left().width(UiTheme.size("col.number"));
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_club"))).left().width(UiTheme.size("col.club"));
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_apps"))).left().width(UiTheme.size("col.short"));
-        block.add(Cards.dim(LanguageModLoader.getValue("player_career_goals"))).left().width(UiTheme.size("col.short"));
+        // RES-03b: from 1600 design px the career table takes wider columns (the page's right half is used)
+        boolean wideCareer = com.rndmodgames.futtoboru.ui.UiScale.isWide();
+        float cSeason = UiTheme.size(wideCareer ? "col.long" : "col.number");
+        float cClub = UiTheme.size(wideCareer ? "col.xwide" : "col.club");
+        float cShort = UiTheme.size(wideCareer ? "col.mid" : "col.short");
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_season"))).left().width(cSeason);
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_club"))).left().width(cClub);
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_apps"))).left().width(cShort);
+        block.add(Cards.dim(LanguageModLoader.getValue("player_career_goals"))).left().width(cShort);
         block.add(Cards.dim(LanguageModLoader.getValue("player_career_mark"))).left();
         PerceivedMarks view = PerceivedMarks.of(save, currentPlayer, futtoboru.random());
         for (PlayerDetailData.CareerRow row : rows) {
@@ -1675,12 +1682,12 @@ public class PlayerDetailScreenTable extends VisTable {
             if (row.current) {
                 season.setColor(UiTheme.color("accent"));
             }
-            block.add(season).left().width(UiTheme.size("col.number"));
+            block.add(season).left().width(cSeason);
             com.rndmodgames.futtoboru.data.Club rowClub = row.clubId == null ? null : save.getClubById(row.clubId);
             block.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, rowClub, row.club)).left()
-                    .width(UiTheme.size("col.club")); // UXP-03: his clubs are links
-            block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(UiTheme.size("col.short")); // SUB-06
-            block.add(new WrapLabel(String.valueOf(row.goals))).left().width(UiTheme.size("col.short"));
+                    .width(cClub); // UXP-03: his clubs are links
+            block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(cShort); // SUB-06
+            block.add(new WrapLabel(String.valueOf(row.goals))).left().width(cShort);
             double average = view.perceive(row.average);
             if (average > 0) {
                 // D46: the word of his average mark with stars as sure as our view of him

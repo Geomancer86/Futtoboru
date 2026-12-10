@@ -126,8 +126,12 @@ public class TrainingScreenTable extends VisTable {
         header.setColor(UiTheme.color("text.heading"));
         body.add(header).colspan(2).left().padBottom(UiTheme.space("xs"));
         body.row();
-        body.addSeparator().colspan(2).pad(UiTheme.space("xs"));
+        // RES-03b: the page is a flow of cards, side by side where the window is wide (one column at 1280)
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md")).columnCap(780f);
+        body.add(flow).colspan(2).growX().left();
         body.row();
+        final VisTable whole = body;
+        body = card(flow);
 
         // the trainer and the men
         Person trainer = StaffRoles.trainerOf(current, club);
@@ -157,17 +161,19 @@ public class TrainingScreenTable extends VisTable {
         if (ground != Fatigue.Ground.FINE) {
             wrap(body, text(ground == Fatigue.Ground.FROST ? "training_ground_frost" : "training_ground_heavy"));
         }
+        body = card(flow);
         trainerPost(body, current, club);
         market(body, current);
         StaffPostsCard.add(body, current, club, this, this::updateDynamicComponents); // MGR-09: the coaching staff
 
-        plan(body, club, training, rules, year);
-        individual(body, current, club, rules);
-        lead(body, current, club, training, rules);
-        regime(body, current, club, rules, year);
-        weekAway(body, current, club, rules);
-        note(body, current, club);
-        reports(body, training);
+        plan(card(flow), club, training, rules, year);
+        individual(card(flow), current, club, rules);
+        lead(card(flow), current, club, training, rules);
+        regime(card(flow), current, club, rules, year);
+        weekAway(card(flow), current, club, rules);
+        note(card(flow), current, club);
+        reports(card(flow), training);
+        body = whole;
         // FIX-TRAINUI: growX so the body fills the panel width and the grid shrinks its columns to fit (its minimum
         // now fits a 1280-wide window), instead of sitting at an over-wide preferred width and spilling past the panel.
         add(body).growX().top().left().pad(UiTheme.space("md"));
@@ -1127,9 +1133,18 @@ public class TrainingScreenTable extends VisTable {
         body.row();
     }
 
+    /** RES-03b: a new card in the flow, laid out like the page's two-column body */
+    private static VisTable card(com.rndmodgames.futtoboru.ui.CardFlow flow) {
+        VisTable c = Cards.card();
+        flow.with(c);
+        return c;
+    }
+
     private static void section(VisTable body, String title) {
-        body.addSeparator().colspan(2).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
-        body.row();
+        if (body.getRows() > 0) {
+            body.addSeparator().colspan(2).padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
+            body.row();
+        }
         VisLabel header = new WrapLabel(title);
         header.setFontScale(UiTheme.fontScale("subheading"));
         header.setColor(UiTheme.color("text.heading"));

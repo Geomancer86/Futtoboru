@@ -36,6 +36,17 @@ public class CardFlow extends WidgetGroup {
         return a instanceof Layout ? ((Layout) a).getPrefHeight() : a.getHeight();
     }
 
+    private float columnCap = Float.MAX_VALUE;
+
+    /**
+     * RES-03b: a column is at most {@code cap} wide (a card wider than that is narrowed to it, down to its own minimum
+     * width), so a page with one wide card still gets two or three columns where the window is wide.
+     */
+    public CardFlow columnCap(float cap) {
+        this.columnCap = cap;
+        return this;
+    }
+
     private float columnWidth() {
         float widest = 0f;
         for (int i = 0; i < getChildren().size; i++) {
@@ -43,6 +54,9 @@ public class CardFlow extends WidgetGroup {
             if (a.isVisible()) {
                 widest = Math.max(widest, prefW(a));
             }
+        }
+        if (widest > columnCap) {
+            widest = Math.max(columnCap, getMinWidth());
         }
         return widest;
     }
