@@ -70,7 +70,9 @@ class UiScaleTest {
         assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1377), 0f);
         assertEquals(1f, UiScale.autoScale(2f, 1f, 2560, 1377), 0f);
         assertEquals(1f, UiScale.autoScale(1f, 1f, 1920, 1080), 0f);
-        assertEquals(2f, UiScale.autoScale(1f, 1f, 2560, 1440), 0f);
+        assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1440), 0f); // RES-01: 1440p at 100% keeps 1x
+        assertEquals(2f, UiScale.autoScale(1f, 1f, 3840, 2160), 0f);
+        assertEquals(2f, UiScale.autoScale(1.5f, 1f, 3840, 2160), 0f);
         assertEquals(1f, UiScale.autoScale(1f, 1f, 1280, 720), 0f);
         assertEquals(1f, UiScale.autoScale(1f, 1f, 2559, 1440), 0f);
         assertEquals(1f, UiScale.autoScale(1f, 1f, 2560, 1439), 0f);
@@ -91,7 +93,7 @@ class UiScaleTest {
         // macOS Retina: the OS already draws the window at 2x (back buffer twice the window), content scale 2
         assertEquals(1f, UiScale.autoScale(2f, 2f, 1280, 720), 0f);
         assertEquals(1f, UiScale.autoScale(2f, 2f, 1920, 1080), 0f);
-        assertEquals(2f, UiScale.autoScale(2f, 2f, 2560, 1440), 0f);
+        assertEquals(1f, UiScale.autoScale(2f, 2f, 2560, 1440), 0f);
     }
 
     @Test

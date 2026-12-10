@@ -322,7 +322,7 @@ class ScreenSweepTest {
     }
 
     /** the selection a drill-down needs, as the screen that leads to it sets it */
-    private static void prepare(MainMenuManager menu, GameScreenId id, SaveGame game) {
+    static void prepare(MainMenuManager menu, GameScreenId id, SaveGame game) {
         Club club = game.getCurrentClub();
         Competition cup = game.getAllCups().isEmpty() ? null : game.getAllCups().get(0);
         switch (id) {

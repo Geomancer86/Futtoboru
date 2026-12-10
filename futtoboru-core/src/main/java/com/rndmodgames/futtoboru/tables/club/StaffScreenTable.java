@@ -76,11 +76,13 @@ public class StaffScreenTable extends VisTable {
         content.add(Cards.prose(LanguageModLoader.format("staff_overview_intro", club.getName()), "text.secondary"))
                 .padLeft(pad).padBottom(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         List<Row> rows = StaffOverview.rows(save, club);
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(pad); // RES-01: side by side when wide
         for (int i = 0; i < rows.size(); i++) {
             VisTable card = card(rows.get(i), i);
             card.setName(CARD_NAME + i);
-            content.add(card).left().padLeft(pad).padBottom(pad).row();
+            flow.with(card);
         }
+        content.add(flow).growX().left().padLeft(pad).padRight(pad).padBottom(pad).row();
         content.add().height(UiTheme.space("lg")).row();
     }
 
