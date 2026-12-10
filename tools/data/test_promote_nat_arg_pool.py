@@ -48,4 +48,15 @@ def test_men_born_unprinted_get_placeholder_births_marked_placeholder():
     own = {c["person"] for c in load("internationals/capped.json")}
     for p in load("people.json"):
         if p["id"] in own:
-            assert p["confidence"] == "placeholder" and p["born"] != "1865-01-01"
+            assert p["confidence"] == "placeholder" and len(p["born"]) == 10 and p["born"] != "1865-01-01"
+
+
+def test_every_birth_is_dated_and_20_to_25_years_before_the_first_cap():
+    from datetime import date
+    people = {p["id"]: p for p in load("people.json")}
+    for c in load("internationals/capped.json"):
+        p = people[c["person"]]
+        if "placeholder date" not in p["notes"]:
+            continue  # a birth the staging holds in full
+        age = (date.fromisoformat(c["firstCap"]) - date.fromisoformat(p["born"])).days / 365.25
+        assert 19.9 <= age <= 25.1, (c["id"], age)

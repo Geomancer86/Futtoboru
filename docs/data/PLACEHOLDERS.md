@@ -319,7 +319,7 @@ In the game's words: a guess 7710 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-2286 marked lines in 737 files.
+2288 marked lines in 738 files.
 
 | File | Lines |
 |---|---|
@@ -1027,6 +1027,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/Argentina1890sMoneyTests.java` | 16, 38 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/Argentina1965MoneyTests.java` | 26, 28 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/ArgentinaPackL2Tests.java` | 54 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/CappedMenEraTests.java` | 31, 32 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/CompetitionsV2SchemaTests.java` | 35, 38, 164 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/ContinentalCompetitionsTests.java` | 26, 72 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/system/data/GameDataTests.java` | 67 |

@@ -43,10 +43,9 @@ def split(printed: str) -> tuple[str, str]:
 
 
 def born_placeholder(staged: str, first_cap: str) -> str:
-    """No source prints the birth: a stable placeholder date making him 21 to 31 at his first cap (D30)."""
+    """No source prints the birth: a stable placeholder date making him 20 to 25 at his first cap (D30)."""
     h = int(hashlib.sha1(staged.encode()).hexdigest(), 16)
-    year = int(first_cap[:4]) - 21 - h % 11
-    return f"{year}-{1 + (h >> 8) % 12:02d}-{1 + (h >> 16) % 28:02d}"
+    return shift(first_cap, -(int(365.25 * (20 + h % 5)) + (h >> 8) % 365))  # 20 to 25 years before the first cap
 
 
 def shift(day: str, days: int) -> str:
@@ -78,12 +77,13 @@ def build(staging: Path = STAGING):
         first, last = min(d["dates"]), max(d["dates"])
         rec = staged.get(sid)
         fn, ln = (rec["firstName"], rec["lastName"]) if rec else split(d["name"])
-        born = rec["born"] if rec and rec.get("born") and rec["born"] != PLACEHOLDER_BORN else born_placeholder(sid, first)
+        printed_born = bool(rec and len(rec.get("born") or "") == 10 and rec["born"] != PLACEHOLDER_BORN)
+        born = rec["born"] if printed_born else born_placeholder(sid, first)
         people.append({
             "id": own_id(sid), "firstName": fn, "lastName": ln, "born": born, "country": COUNTRY,
             "confidence": "placeholder", "sources": ["https://albicelestes.com/"],
             "notes": f"NAT-ARG67: printed \"{d['name']}\" in Argentina line-ups ({d['batch']}); his own record, never joined to "
-                     "a club man by name. Birth unprinted: a placeholder date (D30)."})
+                     "a club man by name. " + ("Birth as staged." if printed_born else "Birth unprinted: a placeholder date (D30).")})
         row = {"id": "cap-" + sid, "country": COUNTRY, "person": own_id(sid)}
         if d["link"]:
             row["link"] = d["link"]
@@ -118,7 +118,9 @@ def main(argv=None) -> int:
     pf = CORE / "people.json"
     have = json.loads(pf.read_text(encoding="utf-8"))
     ids = {p["id"] for p in have}
+    mine = {p["id"]: p for p in people}
     fresh = [p for p in people if p["id"] not in ids]
+    have = [mine.get(p["id"], p) for p in have]  # a rerun refreshes the men this tool made
     print(f"{len(capped)} capped men, {len(fresh)} new persons, {len(lineups)} line-ups")
     if not a.dry_run:
         write(pf, have + fresh)
