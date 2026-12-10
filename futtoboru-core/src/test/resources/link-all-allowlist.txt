@@ -17,5 +17,4 @@ tables/recruitment/CandidatesScreenTable.java=1
 tables/recruitment/RegistrationsScreenTable.java=1
 tables/recruitment/ShortlistScreenTable.java=1
 tables/recruitment/SigningForm.java=1
-tables/recruitment/TransfersScreenTable.java=1
 tables/season/SeasonPageScreenTable.java=1
