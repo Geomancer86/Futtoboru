@@ -598,8 +598,19 @@ final class MonthView {
      * @param onMatch a click on a fixture (BUG-03: its Match Preview); null: not clickable
      */
     static VisTable upcomingCard(SaveGame save, ShellSkin skin, Consumer<Match> onMatch) {
+        return upcomingCard(save, skin, onMatch, m -> true);
+    }
+
+    /** UXP-07: the same, only the matches {@code keep} lets through (the competition filter) */
+    static VisTable upcomingCard(SaveGame save, ShellSkin skin, Consumer<Match> onMatch,
+            java.util.function.Predicate<Match> keep) {
         VisTable card = card("calendar_upcoming", skin);
-        List<CalendarData.Dated> next = CalendarData.upcomingForGame(save, UPCOMING);
+        List<CalendarData.Dated> next = new java.util.ArrayList<>();
+        for (CalendarData.Dated d : CalendarData.upcomingForGame(save, 400)) {
+            if (next.size() < UPCOMING && (d.entry().match() == null || keep.test(d.entry().match()))) {
+                next.add(d);
+            }
+        }
         if (next.isEmpty()) {
             VisLabel none = new WrapLabel(text("calendar_upcoming_none"), UiTheme.style("label.small"));
             none.setColor(UiTheme.color("text.muted"));
@@ -773,7 +784,7 @@ final class MonthView {
         return button;
     }
 
-    private static Image strip(String colorToken) {
+    static Image strip(String colorToken) {
         return new Image(fill(colorToken));
     }
 
