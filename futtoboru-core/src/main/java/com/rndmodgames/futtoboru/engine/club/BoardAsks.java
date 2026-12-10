@@ -4,6 +4,7 @@ import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.BoardBook;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
@@ -137,7 +138,7 @@ public final class BoardAsks {
         m.setMessageType(MSG_ASK);
         m.setPriority(MessagePriority.NORMAL);
         m.setTitle(LanguageModLoader.format("board_ask_title", club.getName()));
-        m.setPlainTextMessage(LanguageModLoader.format(key(BODY_PREFIX, ask), club.getName(),
+        LetterTokens.set(m, LanguageModLoader.format(key(BODY_PREFIX, ask), LetterTokens.club(club), // LINK-ALL-01
                 LanguageModLoader.getValue(key(TRAIT_PREFIX, b.getChairmanTrait())))
                 + "\n" + LanguageModLoader.format("board_ask_reply_by", GameFormat.mediumDate(
                         now.toLocalDate().plusDays(replyDays))));

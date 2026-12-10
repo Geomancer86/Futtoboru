@@ -59,12 +59,10 @@ public final class ResultsDigest {
         LocalDate day = when.toLocalDate();
         Message digest = digestOf(game, InboxBudget.weekStart(day), when);
         String header = GameFormat.longDate(day);
-        StringBuilder body = new StringBuilder(digest.getPlainTextMessage() != null ? digest.getPlainTextMessage() : "");
-        if (body.indexOf(header) < 0) {
-            body.append("\n\n").append(header);
-        }
-        body.append('\n').append(line(game, match, home, away));
-        digest.setPlainTextMessage(body.toString());
+        String old = digest.getPlainTextMessage() != null ? digest.getPlainTextMessage() : "";
+        // LINK-ALL-01: the line names its competition and clubs as tokens; the digest keeps the spans of earlier lines
+        LetterTokens.append(digest, (old.contains(header) ? "" : "\n\n" + header) + "\n"
+                + markedLine(game, match, home, away));
         if (digest.getMessageTime() == null || when.isAfter(digest.getMessageTime())) {
             digest.setMessageTime(when);
         }
@@ -82,6 +80,31 @@ public final class ResultsDigest {
         }
         return LanguageModLoader.format("results_digest_line", competitionName(game, match), nameOf(home),
                 match.getHomeGoals(), nameOf(away), match.getAwayGoals());
+    }
+
+    /** LINK-ALL-01: {@link #line} with the competition and the two clubs as {@link LetterTokens} (a scratched tie stays plain) */
+    public static String markedLine(SaveGame game, Match match, Club home, Club away) {
+        if (match.getWalkoverClubId() != null) {
+            return line(game, match, home, away);
+        }
+        String comp = competitionName(game, match);
+        String compT = comp;
+        Long cid = match.getCompetitionId();
+        if (cid != null) {
+            com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues
+                    .ofMatchCompetition(game, cid);
+            if (league != null && orEmpty(game.getAllLeagues()).stream().anyMatch(c -> c != null && cid.equals(c.getId()))) {
+                compT = LetterTokens.league(league, comp);
+            } else {
+                for (Competition c : orEmpty(game.getAllCups())) {
+                    if (c != null && cid.equals(c.getId())) {
+                        compT = LetterTokens.cup(c, comp);
+                    }
+                }
+            }
+        }
+        return LanguageModLoader.format("results_digest_line", compT, LetterTokens.club(home, nameOf(home)), match.getHomeGoals(),
+                LetterTokens.club(away, nameOf(away)), match.getAwayGoals());
     }
 
     /** The week's digest, the one whose Monday is {@code monday}; made when the week has none yet. */

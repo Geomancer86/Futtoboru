@@ -11,6 +11,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.ContractBand;
 import com.rndmodgames.futtoboru.data.ContractType;
@@ -421,7 +422,7 @@ public final class Poaching {
         String name = CandidateSources.name(p.getPerson());
         Message m = Signings.postAbout(game, mine, now, MSG_APPROACH,
                 LanguageModLoader.format("poach_title", name, rival.getName()),
-                LanguageModLoader.format("poach_body", name, rival.getName(),
+                LanguageModLoader.format("poach_body", LetterTokens.player(p, name), LetterTokens.club(rival),
                         Signings.money(TransferMoney.pence(rival, mine, offeredPence)), // TRF-09: in our money
                         Signings.money(c != null ? Signings.pence(c.getWeeklyWage()) : 0),
                         GameFormat.mediumDate(a.getDue().toLocalDate()))
@@ -661,13 +662,15 @@ public final class Poaching {
                 go = false; // an AI club never falls under eleven men or a side it can field
             }
             String name = CandidateSources.name(p.getPerson());
+            String nameT = LetterTokens.player(p, name); // LINK-ALL-01: the letter's names are links
+            String rivalT = LetterTokens.club(rival);
             String body;
             if (!go) {
                 a.setStatus(Approach.STAYED);
                 if (a.getCounterPence() != null && a.getCounterPence() > current) {
                     c.setWeeklyWage(Shortlists.pounds(a.getCounterPence()));
                 }
-                body = LanguageModLoader.format("poach_stayed_body", name, rival.getName(), terms(c))
+                body = LanguageModLoader.format("poach_stayed_body", nameT, rivalT, terms(c))
                         + (feeWhy != null ? " " + feeWhy : "");
             } else {
                 a.setStatus(Approach.LEFT);
@@ -681,13 +684,13 @@ public final class Poaching {
                     r.setConsent(true);
                     r.setApproval(today.plusDays(Registrations.COUNCIL_DAYS).atStartOfDay());
                     game.getRegistrations().add(r);
-                    body = LanguageModLoader.format("poach_left_council_body", name, rival.getName(),
+                    body = LanguageModLoader.format("poach_left_council_body", nameT, rivalT,
                             GameFormat.mediumDate(r.getApproval().toLocalDate()));
                 } else {
                     r.setApproval(now);
                     r.setStatus(Registration.APPROVED);
                     game.getRegistrations().add(r);
-                    body = LanguageModLoader.format("poach_left_body", name, rival.getName());
+                    body = LanguageModLoader.format("poach_left_body", nameT, rivalT);
                     String outlaw = OutlawLeagues.outlawLine(own, rival, today); // TRF-14: read before the move
                     move(game, own, rival, p, r, now);
                     if (outlaw != null) {
@@ -720,8 +723,8 @@ public final class Poaching {
             } else if (Shortlists.isHuman(game, rival)) {
                 // TRF-11: the player's own approach abroad: the answer comes to the buyer
                 Signings.postAbout(game, rival, now, MSG_OUTCOME, LanguageModLoader.format("poach_outcome_title", name),
-                        LanguageModLoader.format(go ? "trf11_bought_left" : "trf11_bought_stayed", name,
-                                rival.getName(), own.getName()) + (feeWhy != null ? " " + feeWhy : "")
+                        LanguageModLoader.format(go ? "trf11_bought_left" : "trf11_bought_stayed", nameT,
+                                rivalT, LetterTokens.club(own)) + (feeWhy != null ? " " + feeWhy : "")
                                 + (abroadWhy != null ? " " + abroadWhy : ""), p, own);
             }
         }
