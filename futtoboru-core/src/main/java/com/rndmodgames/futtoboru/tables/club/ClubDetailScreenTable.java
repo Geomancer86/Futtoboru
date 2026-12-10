@@ -82,8 +82,7 @@ public class ClubDetailScreenTable extends VisTable {
         ClubFacts.clubFacts(clubCard, club, currentGame == null || currentGame.getGameDate() == null ? null
                 : currentGame.getGameDate().toLocalDate());
         if (club.getClubBalance() != null) {
-            Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance()),
-                    club.getClubBalance().signum() < 0 ? "state.negative" : null);
+            ClubFacts.balanceFacts(clubCard, game, currentGame, club);
         }
         VisTable stadiumCard = ClubFacts.stadiumCard(club, currentGame.getCurrentClub(),
                 game.getSession().database() == null ? null : game.getSession().database().getGameData(),
