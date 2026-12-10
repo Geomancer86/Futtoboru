@@ -40,7 +40,7 @@ public final class TacticBoardSkins {
 
     public record Skin(String id, String nameKey, Tone ground, float groundScale, Tone line, float lineAlpha,
             float lineWidth, Stripes stripes, Tone discFill, Tone discRim, boolean discRounded, Tone labelPlace,
-            Tone labelMan, Tone labelRole) {
+            Tone labelMan, Tone labelRole, Tone runoff, float netAlpha, boolean chalk, boolean frame) {
     }
 
     private record EraRow(LocalDate from, String skin) {
@@ -98,7 +98,7 @@ public final class TacticBoardSkins {
         if (!out.containsKey(FALLBACK)) {
             Skin pitch = new Skin(FALLBACK, "tb_skin_pitch", token("pitch.grass"), 0.55f, token("pitch.line"), 0.6f,
                     1f, null, null, token("pitch.line"), false, token("text.muted"), token("text.primary"),
-                    token("text.secondary"));
+                    token("text.secondary"), null, 0.14f, false, false);
             out.put(FALLBACK, pitch);
         }
         return new TacticBoardSkins(out, eras);
@@ -115,7 +115,8 @@ public final class TacticBoardSkins {
                 tone(j.getString("line")), j.getFloat("lineAlpha", 1f), j.getFloat("lineWidth", 1f), stripes,
                 j.has("discFill") ? tone(j.getString("discFill")) : null, tone(j.getString("discRim")),
                 j.getBoolean("discRounded", false), tone(j.getString("labelPlace")), tone(j.getString("labelMan")),
-                tone(j.getString("labelRole")));
+                tone(j.getString("labelRole")), j.has("runoff") ? tone(j.getString("runoff")) : null,
+                j.getFloat("netAlpha", 0.12f), j.getBoolean("chalk", false), j.getBoolean("frame", false));
     }
 
     private static Tone token(String t) {
