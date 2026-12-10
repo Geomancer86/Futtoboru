@@ -107,6 +107,27 @@ public final class Cards {
         table.row();
     }
 
+    /** UXP-03: a fact row whose label carries the tooltip {@code tipKey} (a null key: none) */
+    public static VisLabel fact(Table table, String label, String value, String valueToken, String tipKey) {
+        VisLabel v = fact(table, label, value, valueToken);
+        tipLast(table, tipKey);
+        return v;
+    }
+
+    /** UXP-03: a fact row whose value is an actor and whose label carries the tooltip {@code tipKey} */
+    public static void fact(Table table, String label, Actor value, String tipKey) {
+        fact(table, label, value);
+        tipLast(table, tipKey);
+    }
+
+    /** the label of the row just added (the cell before the value) gets the tip */
+    private static void tipLast(Table table, String tipKey) {
+        com.badlogic.gdx.utils.Array<com.badlogic.gdx.scenes.scene2d.ui.Cell> cells = table.getCells();
+        if (tipKey != null && cells.size >= 2) {
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(cells.get(cells.size - 2).getActor(), tipKey);
+        }
+    }
+
     /** a section title inside a card: the subheading font in the heading colour, a little air above */
     public static void section(Table table, String title, int colspan) {
         section(table, title, colspan, null);
