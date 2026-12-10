@@ -46,6 +46,13 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerBuilder;
 import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
 import com.rndmodgames.futtoboru.tables.ScreenHarness;
 import com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+import com.rndmodgames.futtoboru.tables.widgets.MarkedText;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
+import com.rndmodgames.futtoboru.engine.recruitment.Registrations;
+import com.rndmodgames.futtoboru.system.save.LoadResult;
+import com.rndmodgames.futtoboru.system.save.SaveCodec;
+import com.rndmodgames.futtoboru.data.recruitment.Offer;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -59,6 +66,8 @@ class SigningViewTests extends ScreenHarness {
     private static final float[][] PAGE_SIZES = { { 1920, 1080, 1 }, { 2560, 1440, 1 }, { 3840, 2160, 1 }, { 1280, 720, 1 } };
 
     private Futtoboru app;
+    /** countries the next career also plays (none by default) */
+    private String[] alsoCountries = {};
     private SaveGame game;
 
     @AfterEach
@@ -83,6 +92,9 @@ class SigningViewTests extends ScreenHarness {
         owner.setCountry(home);
         List<Country> selected = new ArrayList<>();
         selected.add(home);
+        for (String also : alsoCountries) { // SIGN-FOLLOW: other countries in the world (the abroad route)
+            selected.add(db.getCountryByDataId(also));
+        }
         game = new NewCareerBuilder(app).start(new NewCareerChoices().season(db.getSeasonByDataId(seasonId))
                 .manager(owner).countries(selected).startingCountry(home)
                 .profession(db.getProfessionByDataId(profession)).club(db.getClubByDataId(clubId))
@@ -122,10 +134,15 @@ class SigningViewTests extends ScreenHarness {
     }
 
     private Player findMan(Club buyer) {
+        return findMan(buyer, false);
+    }
+
+    /** a man another club would sell at a price we can pay: at home, or ({@code abroad}) at a club of another country */
+    private Player findMan(Club buyer, boolean abroad) {
         for (Club seller : ContractManager.uniqueClubs(game)) {
             if (seller.getId() == null || seller.getId().equals(buyer.getId()) || seller.getCountry() == null
                     || buyer.getCountry() == null
-                    || !seller.getCountry().getDataId().equals(buyer.getCountry().getDataId())) {
+                    || seller.getCountry().getDataId().equals(buyer.getCountry().getDataId()) == abroad) {
                 continue;
             }
             List<Player> men = new ArrayList<>(seller.getPlayers());
@@ -297,5 +314,154 @@ class SigningViewTests extends ScreenHarness {
                 stage.dispose();
             }
         }
+    }
+
+    /** SIGN-FOLLOW: what a click on a name in the where line opened */
+    private static final class Opened implements java.util.function.Consumer<LetterTokens.Target> {
+        final List<LetterTokens.Target> seen = new ArrayList<>();
+
+        @Override
+        public void accept(LetterTokens.Target t) {
+            seen.add(t);
+        }
+    }
+
+    private static SaveGame reload(SaveGame g) {
+        LoadResult back = SaveCodec.decode(SaveCodec.encode(g, "SIGN-FOLLOW", LocalDateTime.of(2000, 1, 1, 0, 0)));
+        assertTrue(back.isLoaded(), back.toString());
+        return back.getGame();
+    }
+
+    @Test
+    void theStepAndTheDraftSurviveASaveAndALoad() {
+        start(1888L, "1888-89", "england", "preston-north-end", Profession.SECRETARY,
+                LocalDateTime.of(1856, 3, 1, 0, 0));
+        Club club = game.getCurrentClub();
+        String region = CandidatePools.homeRegionOf(game, club).dataId();
+        Player man = null;
+        for (Candidate c : CandidatePools.inRegion(game, region)) {
+            Player p = c.getPlayer();
+            if (p != null && p.getPerson() != null && Signings.whyNot(game, club, p, today()) == null
+                    && !Signings.gentleman(game, p)) {
+                man = p;
+                break;
+            }
+        }
+        assertNotNull(man);
+        assertTrue(Shortlists.add(game, club, man, game.getGameDate()));
+        RandomSource root = Futtoboru.randomOf(app);
+        press(named(view(club, man, root), SigningView.BEGIN));
+        assertEquals(SigningView.Step.HIM, SigningView.step(game, club, man));
+        Offer draft = game.getSigningSteps().get(0).getDraft();
+        assertNotNull(draft, "the draft is in the save");
+        Signings.stepWage(draft, 3);
+        int weekly = draft.getWeeklyPence();
+
+        SaveGame loaded = reload(game);
+        Club club2 = loaded.getClubById(club.getId());
+        Player man2 = Registrations.findMan(loaded, man.getId());
+        assertNotNull(man2, "the man is in the loaded game");
+        assertEquals(SigningView.Step.HIM, SigningView.step(loaded, club2, man2), "the same step after a load");
+        assertEquals(weekly, loaded.getSigningSteps().get(0).getDraft().getWeeklyPence(), "the same draft");
+        // a v21 save (no steps) loads empty and its views open at the Target
+        game.getSigningSteps().clear();
+        String v21 = SaveCodec.encode(game, "SIGN-FOLLOW", LocalDateTime.of(2000, 1, 1, 0, 0))
+                .replaceFirst("\"saveVersion\"\\s*:\\s*" + SaveCodec.SAVE_VERSION, "\"saveVersion\": 21");
+        LoadResult old = SaveCodec.decode(v21);
+        assertTrue(old.isLoaded(), old.toString());
+        assertTrue(old.getGame().getSigningSteps().isEmpty());
+        assertEquals(22, SaveCodec.SAVE_VERSION);
+    }
+
+    @Test
+    void england1965TheClubStepSurvivesALoadAndTheWhereLineLinks() {
+        start(1965L, "1965-66", "england", "liverpool", Profession.MANAGER, LocalDateTime.of(1925, 7, 14, 0, 0));
+        Club buyer = game.getCurrentClub();
+        buyer.setClubBalance(new BigDecimal("900000"));
+        Player man = findMan(buyer);
+        assertNotNull(man);
+        Club seller = clubOf(man);
+        RandomSource root = Futtoboru.randomOf(app);
+        Opened opened = new Opened();
+        VisTable v = SigningView.view(game, buyer, man, game.getGameDate(), root, () -> { }, opened);
+        List<EntityLink> links = new ArrayList<>();
+        for (EntityLink l : collect(v, EntityLink.class)) {
+            if (MarkedText.LINK.equals(l.getName())) {
+                links.add(l);
+            }
+        }
+        assertTrue(links.size() >= 2, "his club and its country (and league) are links: " + links.size());
+        String where = MarkedText.text(v.findActor(SigningView.WHERE));
+        assertTrue(where.contains(seller.getCountry().getCommonName()), where);
+        for (EntityLink l : links) {
+            l.activate();
+        }
+        assertTrue(opened.seen.stream().anyMatch(t -> t.club() != null && t.club().getId().equals(seller.getId())));
+        assertTrue(opened.seen.stream().anyMatch(t -> t.country() != null));
+
+        if (named(v, SigningView.BEGIN).isDisabled()) {
+            return; // the window is shut today: the step state is the point below, not the gates
+        }
+        press(named(v, SigningView.BEGIN));
+        assertEquals(SigningView.Step.CLUB, SigningView.step(game, buyer, man));
+        SaveGame loaded = reload(game);
+        assertEquals(SigningView.Step.CLUB, SigningView.step(loaded, loaded.getClubById(buyer.getId()),
+                Registrations.findMan(loaded, man.getId())), "talks begun survive the load");
+        // Back empties the state: nothing kept in the save
+        v = view(buyer, man, root);
+        press(named(v, SigningView.BACK));
+        assertEquals(SigningView.Step.TARGET, SigningView.step(game, buyer, man));
+        assertTrue(game.getSigningSteps().isEmpty());
+    }
+
+    @Test
+    void england1965AManAbroadIsSignedThroughTheStepper() {
+        alsoCountries = new String[] { "scotland" }; // a world with a border: a career that plays England alone has none
+        start(1965L, "1965-66", "england", "liverpool", Profession.MANAGER, LocalDateTime.of(1925, 7, 14, 0, 0));
+        Club buyer = game.getCurrentClub();
+        buyer.setClubBalance(new BigDecimal("900000"));
+        Player man = null;
+        for (int i = 0; i < 60 && man == null; i++) {
+            man = findMan(buyer, true);
+            if (man == null || TransferWindow.closed(game, buyer, clubOf(man), today())) {
+                man = null;
+                nextDay();
+            }
+        }
+        assertNotNull(man, "a man at a club in another country, his window open");
+        Club seller = clubOf(man);
+        assertFalse(seller.getCountry().getDataId().equals(buyer.getCountry().getDataId()), seller.getName());
+        RandomSource root = Futtoboru.randomOf(app);
+
+        VisTable v = view(buyer, man, root);
+        String where = ((Label) v.findActor(SigningView.WHERE)).getText().toString();
+        assertTrue(where.contains(seller.getName()) && where.contains(seller.getCountry().getCommonName()), where);
+        VisTextButton begin = named(v, SigningView.BEGIN);
+        assertFalse(begin.isDisabled(), "the gates are open: " + MarkedText.text(v.findActor(SigningView.GATES)));
+        press(begin);
+        for (int round = 0; round < 3 && SigningView.step(game, buyer, man) == SigningView.Step.CLUB; round++) {
+            v = view(buyer, man, root);
+            press(named(v, FairOfferView.BUTTON));
+            v = view(buyer, man, root);
+            press(named(v, BidForm.SEND));
+        }
+        assertEquals(SigningView.Step.HIM, SigningView.step(game, buyer, man),
+                "his club agreed the fee: " + BidTalks.find(game, buyer, man).getAnswer());
+        for (int round = 0; round < 4 && SigningView.step(game, buyer, man) == SigningView.Step.HIM; round++) {
+            v = view(buyer, man, root);
+            if (round == 0) {
+                press(named(v, FairOfferView.BUTTON));
+                v = view(buyer, man, root);
+            }
+            press(named(v, BidForm.TERMS_SEND));
+        }
+        assertEquals(SigningView.Step.DONE, SigningView.step(game, buyer, man), BidTalks.find(game, buyer, man)
+                .getTermsAnswer());
+        for (int i = 0; i < 30 && !buyer.getPlayers().contains(man); i++) {
+            nextDay();
+        }
+        assertTrue(buyer.getPlayers().contains(man), "he is registered and in the squad");
+        assertFalse(seller.getPlayers().contains(man));
+        assertEquals(buyer.getId(), man.getPerson().getCurrentClubId());
     }
 }

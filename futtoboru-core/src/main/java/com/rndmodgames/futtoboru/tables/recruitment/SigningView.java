@@ -2,8 +2,8 @@ package com.rndmodgames.futtoboru.tables.recruitment;
 
 import java.time.LocalDate;
 import java.time.LocalDateTime;
-import java.util.HashMap;
-import java.util.Map;
+import java.util.List;
+import java.util.function.Consumer;
 
 import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
@@ -12,8 +12,12 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.BidTalk;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.League;
 import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.data.SigningStepState;
 import com.rndmodgames.futtoboru.data.recruitment.Offer;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.AskingPrice;
 import com.rndmodgames.futtoboru.engine.recruitment.BidTalks;
@@ -21,7 +25,10 @@ import com.rndmodgames.futtoboru.engine.recruitment.FairOffer;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.engine.recruitment.Signings;
 import com.rndmodgames.futtoboru.engine.recruitment.TransferGates;
+import com.rndmodgames.futtoboru.engine.season.Leagues;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.tables.widgets.MarkedText;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
@@ -51,27 +58,27 @@ public final class SigningView {
         TARGET, CLUB, HIM, DONE
     }
 
-    /** what the view keeps beside the save: whether talks began, and a free man's draft terms */
-    private static final class State {
-        boolean begun;
-        Offer draft;
-        String result;
-    }
-
-    private static final Map<String, State> STATES = new HashMap<>();
-
     private SigningView() {
     }
 
-    private static State state(SaveGame save, Club buyer, Player man) {
-        // keyed by the game too: a new or loaded game starts with no talks begun
-        return STATES.computeIfAbsent(System.identityHashCode(save) + ":" + buyer.getId() + ":" + man.getId(),
-                k -> new State());
+    /** SIGN-FOLLOW: the view's state on this man, from the save ({@code game.signingSteps}); a fresh one when none */
+    private static SigningStepState state(SaveGame save, Club buyer, Player man) {
+        for (SigningStepState s : save.getSigningSteps()) {
+            if (buyer.getId().equals(s.getBuyer()) && man.getId().equals(s.getMan())) {
+                return s;
+            }
+        }
+        return new SigningStepState(buyer.getId(), man.getId());
     }
 
-    /** forget every view in hand (a new game or a loaded one) */
-    public static void reset() {
-        STATES.clear();
+    /** keeps {@code st} in the save while it holds something, drops it once it is empty again */
+    private static void keep(SaveGame save, SigningStepState st) {
+        List<SigningStepState> all = save.getSigningSteps();
+        if (st.isEmpty()) {
+            all.remove(st);
+        } else if (!all.contains(st)) {
+            all.add(st);
+        }
     }
 
     private static Club sellerOf(SaveGame save, Club buyer, Player man) {
@@ -83,7 +90,7 @@ public final class SigningView {
 
     /** @return the step the signing of {@code man} is at (the club route, or the free-man route which has no step 2) */
     public static Step step(SaveGame save, Club buyer, Player man) {
-        State st = state(save, buyer, man);
+        SigningStepState st = state(save, buyer, man);
         if (sellerOf(save, buyer, man) != null) {
             BidTalk t = BidTalks.find(save, buyer, man);
             if (t != null && t.isDone()) {
@@ -92,12 +99,12 @@ public final class SigningView {
             if (t != null && t.awaitsTerms()) {
                 return Step.HIM;
             }
-            return st.begun || t != null && (t.getAnswer() != null || t.getCounter() != null) ? Step.CLUB : Step.TARGET;
+            return st.isBegun() || t != null && (t.getAnswer() != null || t.getCounter() != null) ? Step.CLUB : Step.TARGET;
         }
-        if (Signings.SENT.equals(st.result) || Signings.openOffer(save, buyer.getId(), man.getId()) != null) {
+        if (Signings.SENT.equals(st.getResult()) || Signings.openOffer(save, buyer.getId(), man.getId()) != null) {
             return Step.DONE;
         }
-        return st.draft != null ? Step.HIM : Step.TARGET;
+        return st.getDraft() != null ? Step.HIM : Step.TARGET;
     }
 
     /**
@@ -105,12 +112,27 @@ public final class SigningView {
      */
     public static VisTable view(SaveGame save, Club buyer, Player man, LocalDateTime today, RandomSource root,
             Runnable refresh) {
+        return view(save, buyer, man, today, root, refresh, (Consumer<LetterTokens.Target>) null);
+    }
+
+    /**
+     * SIGN-FOLLOW: the same, with the names in the where line (his club, its league and country) as links that open
+     * their pages through {@code menu} (a null menu leaves them plain)
+     */
+    public static VisTable view(SaveGame save, Club buyer, Player man, LocalDateTime today, RandomSource root,
+            Runnable refresh, MainMenuManager menu) {
+        return view(save, buyer, man, today, root, refresh, MarkedText.via(menu));
+    }
+
+    /** the view with {@code open} as what a click on a name in the where line does (null: plain text) */
+    static VisTable view(SaveGame save, Club buyer, Player man, LocalDateTime today, RandomSource root,
+            Runnable refresh, Consumer<LetterTokens.Target> open) {
         if (save == null || buyer == null || buyer.getId() == null || man == null || man.getId() == null
                 || man.getPerson() == null || today == null || !Shortlists.isHuman(save, buyer)) {
             return null;
         }
         LocalDate day = today.toLocalDate();
-        State st = state(save, buyer, man);
+        SigningStepState st = state(save, buyer, man);
         Club seller = sellerOf(save, buyer, man);
         Step step = step(save, buyer, man);
         String name = CandidateSourcesText.name(man.getPerson());
@@ -123,10 +145,8 @@ public final class SigningView {
         steps.setName(STEPS);
         steps.setColor(UiTheme.color("accent"));
         t.add(steps).left().growX().row();
-        VisLabel where = WrapLabel.wrapped(where(save, buyer, seller, man, step, name));
-        where.setName(WHERE);
-        where.setColor(UiTheme.color("text.secondary"));
-        t.add(where).left().growX().row();
+        t.add(MarkedText.line(save, where(save, buyer, seller, man, step, name), "text.secondary", WHERE, open)).left()
+                .growX().row();
         switch (step) {
             case TARGET:
                 target(t, save, buyer, seller, man, today, st, refresh);
@@ -136,7 +156,10 @@ public final class SigningView {
                 if (bid != null) {
                     t.add(bid).left().growX().row();
                 }
-                t.add(back(() -> st.begun = false, refresh)).left().row();
+                t.add(back(() -> {
+                    st.setBegun(false);
+                    keep(save, st);
+                }, refresh)).left().row();
                 break;
             case HIM:
                 if (seller != null) {
@@ -145,15 +168,17 @@ public final class SigningView {
                         t.add(terms).left().growX().row();
                     }
                 } else {
-                    t.add(SigningForm.form(save, buyer, man, st.draft, st.result, today, root, r -> {
-                        st.result = r;
+                    t.add(SigningForm.form(save, buyer, man, st.getDraft(), st.getResult(), today, root, r -> {
+                        st.setResult(r);
                         if (Signings.SENT.equals(r)) {
-                            st.draft = null;
+                            st.setDraft(null);
                         }
+                        keep(save, st);
                         refresh.run();
                     }, () -> {
-                        st.draft = null;
-                        st.result = null;
+                        st.setDraft(null);
+                        st.setResult(null);
+                        keep(save, st);
                         refresh.run();
                     }, refresh)).left().growX().row();
                 }
@@ -206,27 +231,44 @@ public final class SigningView {
             }
         }
         BidTalk t = BidTalks.find(save, buyer, man);
+        String club = LetterTokens.club(seller); // SIGN-FOLLOW: his club, its league and country are links
         switch (step) {
             case CLUB:
                 if (t != null && t.isWalked()) {
                     return LanguageModLoader.format("signux01_where_club_walked", name);
                 }
                 if (t != null && t.getCounter() != null) {
-                    return LanguageModLoader.format("signux01_where_club_more", seller.getName(), stars);
+                    return LanguageModLoader.format("signux01_where_club_more", club, stars) + place(save, seller);
                 }
-                return LanguageModLoader.format("signux01_where_club", seller.getName(), name, stars);
+                return LanguageModLoader.format("signux01_where_club", club, name, stars) + place(save, seller);
             case HIM:
-                return LanguageModLoader.format("signux01_where_him_club", seller.getName(), name);
+                return LanguageModLoader.format("signux01_where_him_club", club, name);
             case DONE:
-                return LanguageModLoader.format("signux01_where_done_club", name, seller.getName());
+                return LanguageModLoader.format("signux01_where_done_club", name, club);
             default:
-                return LanguageModLoader.format("signux01_where_target_club", name, seller.getName(), stars);
+                return LanguageModLoader.format("signux01_where_target_club", name, club, stars) + place(save, seller);
         }
+    }
+
+    /** " Everton play in the First Division, England.": where his club stands (marked names); empty when unknown */
+    static String place(SaveGame save, Club seller) {
+        League league = Leagues.of(save, seller);
+        Country country = seller.getCountry();
+        String club = LetterTokens.club(seller);
+        if (league != null && country != null) {
+            return " " + LanguageModLoader.format("signfollow_where_place", club,
+                    LetterTokens.league(league, league.getName()), LetterTokens.country(country, country.getCommonName()));
+        }
+        if (country != null) {
+            return " " + LanguageModLoader.format("signfollow_where_country", club,
+                    LetterTokens.country(country, country.getCommonName()));
+        }
+        return "";
     }
 
     /** step 1: who he is, the era's gates with their whys, and the one Begin button (greyed with a why when it cannot) */
     private static void target(VisTable t, SaveGame save, Club buyer, Club seller, Player man, LocalDateTime today,
-            State st, Runnable refresh) {
+            SigningStepState st, Runnable refresh) {
         LocalDate day = today.toLocalDate();
         String blocked = null;
         VisTable gates = new VisTable(true);
@@ -281,15 +323,17 @@ public final class SigningView {
         t.add(line(LanguageModLoader.getValue("signux01_undo"), "text.muted")).left().growX().row();
     }
 
-    private static void begin(SaveGame save, Club buyer, Player man, LocalDateTime today, State st) {
+    private static void begin(SaveGame save, Club buyer, Player man, LocalDateTime today, SigningStepState st) {
         if (sellerOf(save, buyer, man) != null) {
-            st.begun = true;
+            st.setBegun(true);
+            keep(save, st);
             return;
         }
         Offer last = Signings.lastOffer(save, buyer.getId(), man.getId());
-        st.draft = Signings.redraft(save, buyer, man, last, today);
-        NegotiationView.applyDefault(save, buyer, man, st.draft, last, today);
-        st.result = null;
+        st.setDraft(Signings.redraft(save, buyer, man, last, today));
+        NegotiationView.applyDefault(save, buyer, man, st.getDraft(), last, today);
+        st.setResult(null);
+        keep(save, st);
     }
 
     private static VisTextButton back(Runnable action, Runnable refresh) {

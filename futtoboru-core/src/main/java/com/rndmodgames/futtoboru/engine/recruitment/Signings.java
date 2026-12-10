@@ -1138,12 +1138,15 @@ public final class Signings {
         String title = LanguageModLoader.format("signing_answer_title", name);
         String body;
         if (Offer.ACCEPTED.equals(o.getStatus())) {
-            body = LanguageModLoader.format("signing_answer_accepted_body", name, club.getName(), terms(o),
+            // SIGN-FOLLOW: the man and the club are links in the letter (LINK-ALL)
+            body = LanguageModLoader.format("signing_answer_accepted_body", p != null ? LetterTokens.player(p, name) : name,
+                    LetterTokens.club(club), terms(o),
                     Registrations.whenText(reg));
         } else if (Offer.ASKED.equals(o.getStatus())) {
-            body = LanguageModLoader.format("signing_answer_asked_body", name, money(o.getClub(), o.getAskedPence()), terms(o));
+            body = LanguageModLoader.format("signing_answer_asked_body", p != null ? LetterTokens.player(p, name) : name, money(o.getClub(), o.getAskedPence()), terms(o));
         } else {
-            body = LanguageModLoader.format("signing_answer_refused_body", name, reasonText(o));
+            body = LanguageModLoader.format("signing_answer_refused_body", p != null ? LetterTokens.player(p, name) : name,
+                    reasonText(o));
         }
         post(game, club, now, MSG_OFFER, title, body);
     }

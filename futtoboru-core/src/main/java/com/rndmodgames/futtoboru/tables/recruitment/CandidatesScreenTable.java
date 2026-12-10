@@ -256,7 +256,8 @@ public class CandidatesScreenTable extends VisTable {
         this.add(filters).left().row();
         if (abroad) {
             VisTable card = AbroadCard.card(save, currentClub, save.getGameDate(), Futtoboru.randomOf(game),
-                    willingOnly, this::updateDynamicComponents);
+                    willingOnly, this::updateDynamicComponents,
+                    game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager());
             VisScrollPane pane = UiScroll.vertical(card);
             UiFit.open(pane);
             this.add(pane).grow().left().top().row();
@@ -776,7 +777,8 @@ public class CandidatesScreenTable extends VisTable {
             t.add(pl).left().width(inner).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
         }
         if (p.getId().equals(bidOpen) || BidTalks.agreed(save, currentClub, p) != null) {
-            VisTable bid = SigningView.view(save, currentClub, p, today, game.random(), this::updateDynamicComponents);
+            VisTable bid = SigningView.view(save, currentClub, p, today, game.random(), this::updateDynamicComponents,
+                    game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager());
             if (bid != null) {
                 t.add(Cards.wrap(bid)).left().width(inner).minWidth(WrapLabel.narrowest())
                         .padTop(UiTheme.space("xs")).row();
