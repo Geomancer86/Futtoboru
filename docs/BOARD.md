@@ -13,7 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | RES-03a (B3 next 1) | BOOK3PRO | `b3/RES-03a` | 2026-12-10 |
 | RES-03b (B3 next 1) | BOOK3PRO | `b3/RES-03b` | 2026-12-10 |
-| UXP-08 Finances (B3 next 6i) | BOOK3PRO | `b3/UXP-08` | 2026-12-10 |
+| FIX-RED-1210b (D31: WrapLabelGuard SquadRow + EconomySeasonTests) | BOOK3PRO | `b3/FIX-RED-1210b` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
