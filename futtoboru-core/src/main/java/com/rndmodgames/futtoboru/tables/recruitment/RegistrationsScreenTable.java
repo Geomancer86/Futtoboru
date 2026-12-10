@@ -125,7 +125,8 @@ public class RegistrationsScreenTable extends VisTable {
                     h.setColor(UiTheme.color("text.heading"));
                     card.add(h).left().row();
                     card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(text(WHATS[s.ordinal()]), "text.secondary"))
-                            .left().width(UiTheme.size("text.wrap.narrow") - 120f).minWidth(WrapLabel.narrowest()).row();
+                            .left().width(com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= 2000 // RES-04b: 1440p cards are 850 wide
+                            ? UiTheme.size("text.wrap") : UiTheme.size("text.wrap.narrow") - 120f).minWidth(WrapLabel.narrowest()).row();
                     VisLabel none = new WrapLabel(text(NONES[s.ordinal()]));
                     none.setColor(UiTheme.color("text.muted"));
                     card.add(none).left().padTop(UiTheme.space("xs")).row();

@@ -42,12 +42,6 @@ class ScreenUsageTest extends SaveScreenHarness {
 
     /** screens not yet at 75% at 2560x1440 (few cards, so a third column has nothing to fill it); shrink-only */
     static final Map<String, String> NOT_YET_1440 = Map.ofEntries(
-            Map.entry("menu candidates", "65%: the table ends at 1456, nothing beside it"),
-            Map.entry("menu competitions", "67%: three sections, two columns of cards"),
-            Map.entry("menu registrations", "72%: sections narrower than the stage"),
-            Map.entry("menu season_laws_menu", "66%: two or three law cards only"),
-            Map.entry("menu staff_overview_menu", "64%: two or three staff cards only"),
-            Map.entry("team sheet", "70%: XI and bench end at 1856 (FIX-RED-1210b owns the board)"),
             Map.entry("match result with ticker", "66%: RES-03d"));
 
     private static final Set<String> EXTRA = Set.of("match hub", "match result with ticker", "team sheet",
