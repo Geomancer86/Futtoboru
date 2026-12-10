@@ -405,8 +405,8 @@ public final class CommitteeManager {
             c.setLeagueSize(n);
             c.setStanding(standingIn(game, league, club));
             // FIX-ARGREV-07: no cup tie asked in a season with no cup of the club's country (Copa Argentina 1965-68)
-            c.setCupTiesExpected("leading".equals(c.getStanding())
-                    && !com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 1 : 0);
+            c.setCupTiesExpected(com.rndmodgames.futtoboru.engine.cup.NationalCups.noneOpen(game, club, year) ? 0
+                    : AimsRules.cupTies(c.getStanding(), com.rndmodgames.futtoboru.engine.country.CountryContext.of(club), year));
         }
         // ECO-11: the club's country's own bands (in its money) first, else the default country's (data)
         WageRecord band = DatabaseLoader.getInstance().getRecruitmentData() != null

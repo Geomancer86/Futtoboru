@@ -1,0 +1,8 @@
+[
+  {"id": "aims-cup-ties-leading-1880", "group": "cup-ties", "key": "leading", "value": 1, "from": 1880, "confidence": "placeholder", "sources": [], "notes": "ENGREV-21b (D30): cup ties a leading club's board asks to win; the 1888 scale (one tie), every country with no row of its own."},
+  {"id": "aims-cup-ties-middling-1880", "group": "cup-ties", "key": "middling", "value": 0, "from": 1880, "confidence": "placeholder", "sources": [], "notes": "ENGREV-21b (D30): the 1888 scale asks nothing of a middling club."},
+  {"id": "aims-cup-ties-small-1880", "group": "cup-ties", "key": "small", "value": 0, "from": 1880, "confidence": "placeholder", "sources": [], "notes": "ENGREV-21b (D30): the 1888 scale asks nothing of a small club."},
+  {"id": "aims-cup-ties-leading-england-1946", "group": "cup-ties", "key": "leading", "value": 3, "country": "england", "from": 1946, "confidence": "placeholder", "sources": [], "notes": "ENGREV-21b (D30): with a six-round Cup and the First Division entering at round three, a leading club aims for the later rounds (three ties). Placeholder until sourced."},
+  {"id": "aims-cup-ties-middling-england-1946", "group": "cup-ties", "key": "middling", "value": 2, "country": "england", "from": 1946, "confidence": "placeholder", "sources": [], "notes": "ENGREV-21b (D30): a middling club aims for two ties. Placeholder."},
+  {"id": "aims-cup-ties-small-england-1946", "group": "cup-ties", "key": "small", "value": 1, "country": "england", "from": 1946, "confidence": "placeholder", "sources": [], "notes": "ENGREV-21b (D30): a small club aims for one tie. Placeholder."}
+]

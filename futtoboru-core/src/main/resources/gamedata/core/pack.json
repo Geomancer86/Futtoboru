@@ -26,6 +26,7 @@
     "clubs.json",
     "competitions.json",
     "committee/rules.json",
+    "committee/aims.json",
     "cups/charity_cups.json",
     "cups/charity_tuning.json",
     "continents.json",

@@ -983,6 +983,10 @@ SPECS = {
     "succession_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                         "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
+    # ENGREV-21b (D30): the board's aims (cup ties to win by standing) by country and from-year
+    "aims_rule": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
+                  "country": ("ref:country", False), "from": ("int", True), "to": ("int", False),
+                  "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # ASM-03 (D89): a bloc rule (type bloc: criterion, op, value) or a non-voting stakeholder (type stakeholder: disposition)
     "bloc_rule": {"id": ("str", True), "type": ("str", True), "bloc": ("str", True), "criterion": ("str", False),
                   "op": ("str", False), "value": ("num", False), "disposition": ("num", False), "body": ("str", False),
@@ -1515,6 +1519,7 @@ PACK_FILES = {
     "career/backgrounds.json": ("career_background", None),
     "career/language_use.json": ("language_use", None),
     "career/succession.json": ("succession_rule", None),
+    "committee/aims.json": ("aims_rule", None),
     "people/family.json": ("succession_rule", None),
     "politics/blocs.json": ("bloc_rule", None),
     "politics/advisors.json": ("advisor_rule", None),
