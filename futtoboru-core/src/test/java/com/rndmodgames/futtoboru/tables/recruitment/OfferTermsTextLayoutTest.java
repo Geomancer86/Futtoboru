@@ -62,6 +62,12 @@ class OfferTermsTextLayoutTest extends ScreenHarness {
                 place(stage, size, screen);
                 press(buttonLabelled(screen, LanguageModLoader.getValue("signing_offer")));
                 settle(stage);
+                // SIGN-UX-01: Offer opens the Signing view at its Target; Begin opens his terms (kept in the save after)
+                com.badlogic.gdx.scenes.scene2d.ui.Button begin = screen.findActor(SigningView.BEGIN);
+                if (begin != null) {
+                    press(begin);
+                    settle(stage);
+                }
                 press(buttonLabelled(screen, LanguageModLoader.getValue("signing_kind_professional")));
                 settle(stage);
                 String where = where("offer terms", size);
