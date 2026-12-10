@@ -79,8 +79,7 @@ public class ClubInfoScreenTable extends VisTable {
                 currentGame.getGameDate() == null ? null : currentGame.getGameDate().toLocalDate());
         if (club.getClubBalance() != null) {
             Cards.sectionKey(clubCard, "club_finances", 2);
-            Cards.fact(clubCard, LanguageModLoader.getValue("club_balance"), com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, club.getClubBalance()),
-                    club.getClubBalance().signum() < 0 ? "state.negative" : null);
+            ClubFacts.balanceFacts(clubCard, game, currentGame, club);
         }
         if (currentGame.getGameDate() != null) { // DEPTH-TICKETS: the season tickets sold
             Cards.fact(clubCard, LanguageModLoader.getValue("club_season_tickets"),
