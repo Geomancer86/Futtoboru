@@ -118,7 +118,11 @@ public final class BidForm {
         steps.add(button(LanguageModLoader.format("gp01b_more", STEP_PERCENT),
                 () -> s.offer = OpenBid.step(s.offer, ask0, STEP_PERCENT), refresh)).left();
         steps.add(button(text("gp01b_meet"), () -> s.offer = ask0, refresh)).left();
+        // SIGN-UX-02: one click to the seller's own price (the figure it named, after a counter), and the answer to expect
+        int fair = s.counter != null ? s.counter : ask0;
+        steps.add(FairOfferView.button(() -> s.offer = fair, refresh)).left();
         t.add(steps).left().colspan(3).row();
+        t.add(FairOfferView.odds(read(save, buyer, seller, man, s, day))).left().colspan(3).growX().row();
         if (s.counter != null) {
             VisLabel c = new WrapLabel(LanguageModLoader.format("gp01b_counter_note",
                     TransferMoney.sellerText(buyer, seller, s.counter, day)));
@@ -156,6 +160,20 @@ public final class BidForm {
         buttons.add(button(text("gp01b_walk"), () -> s.walked = true, refresh)).left();
         t.add(buttons).left().colspan(3).row();
         return t;
+    }
+
+    /** SIGN-UX-02: the band of the bid in hand: the seller's haggle, or after its counter the figure it named */
+    private static com.rndmodgames.futtoboru.engine.recruitment.FairOffer.Read read(SaveGame save, Club buyer,
+            Club seller, Player man, State s, LocalDate day) {
+        if (s.counter == null) {
+            return com.rndmodgames.futtoboru.engine.recruitment.FairOffer.feeRead(save, buyer, seller, man, s.offer, day);
+        }
+        boolean ok = s.offer >= s.counter; // a seller counters once: that figure or more is taken
+        return new com.rndmodgames.futtoboru.engine.recruitment.FairOffer.Read(
+                ok ? com.rndmodgames.futtoboru.engine.recruitment.FairOffer.Odds.SURE
+                        : com.rndmodgames.futtoboru.engine.recruitment.FairOffer.Odds.REFUSE,
+                LanguageModLoader.format(ok ? "signux02_fee_ok" : "signux02_fee_refuse", seller.getName(),
+                        com.rndmodgames.futtoboru.engine.recruitment.FairOffer.starsText(man)));
     }
 
     private static VisLabel answerLabel(String line, boolean open) {
