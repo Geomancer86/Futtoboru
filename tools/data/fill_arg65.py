@@ -127,7 +127,8 @@ def fill(staging: Path = fill_squad.STAGING, strength: Path = STRENGTH, to: int 
         for r in squads:
             for m in r["players"]:
                 rec = people_by.get(m)
-                if rec is not None and not gen_fill.is_generated(rec) and rec.get("confidence") == "placeholder" and str(rec.get("born", "")).startswith("1865"):
+                if rec is not None and not gen_fill.is_generated(rec) and rec.get("confidence") == "placeholder" and str(rec.get("born", "")).startswith("1865") \
+                        and not str(rec.get("notes") or "").startswith("RB3-ARG67SQR:"):  # ARG67-08c: a printed line-up man keeps his place
                     off.add(m)
     if off:
         people[:] = [p for p in people if p["id"] not in off]

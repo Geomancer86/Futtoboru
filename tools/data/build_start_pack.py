@@ -898,7 +898,8 @@ MANIFEST_EXTRA = {"1965-66": {
     "notes": ("ARG67-08 (D85, ARGENTINA_1967): the 1967 start, Primera A 22 (the Metropolitano's two zones) + B 21 + C 17 + D 22 "
               "of the AFA pyramid, the 1965 pack's clubs and grounds carried (a club new since 1965 comes from staging), the "
               "interior clubs of the Nacional in the world, in no league; the regional leagues of 1967 as names-only editions; "
-              "every squad 20+ men (generated men, D65: no 1967 squad is sourced under the identity rule), director tecnico and "
+              "every squad 20+ men (ARG67-08c: 29 Primera and regional clubs carry every man printed in their 1967 AFA line-ups, each a new "
+              "sourced record under the identity rule; the other clubs keep carried and generated men, D65), director tecnico and "
               "comision president generated per club, money in m$n carried from the 1965 pack as placeholders (D30). The "
               "calendar opens on the Metropolitano's printed day, 3 March 1967; the Nacional follows on 8 September."),
 }}
@@ -1027,6 +1028,9 @@ def placeholder_people(people: list, season: str, prev_aliases: dict, taken: set
     taken = set(taken) | set(out.values())
     out.update(promote_season._plan_renames({r["id"]: r for r in people}, [o for o in olds if o not in out], taken))
     for r in people:
+        if r.get("possibleSameAs"):  # ARG67-COACH: a staging hint, not a pack field; kept as words, never as a link
+            r["notes"] = (str(r.get("notes") or "") + f" Possibly the same man as {r.pop('possibleSameAs')} "
+                          f"(not linked: no source prints the link).").strip()
         if str(r.get("born") or "")[:4] == "1865":
             r["born"] = gen_fill.birth_for({**r, "born": "1865"}, season)
             r["confidence"] = "placeholder"
@@ -1473,6 +1477,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             if row.get("chairman"):  # START65-07: an English or Scottish chairman is the squad row's `president`
                 sq["president"] = row["chairman"]
             sq["notes"] = (str(sq.get("notes", "")) + " " + setup_money_note(row)).strip()
+            ms = row.get("managerSource")
+            if isinstance(ms, dict) and ms.get("kind") == "sourced" and ms.get("note") == "ARG67-COACH":
+                sq["notes"] += (f" ARG67-COACH: the director tecnico is sourced (printed DT of the AFA chronicle "
+                                f"{ms.get('from')} to {ms.get('to')}, {ms.get('confidence')}); the president stays generated.")
             continue
         sq["balance"] = start_balance(contracts, economies, club, club in league, len(on_after[club]))
         sq["notes"] = (str(sq.get("notes", "")) + f" START-89b: balance {sq['balance']} is a placeholder (D30): the "

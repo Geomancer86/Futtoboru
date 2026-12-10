@@ -4,13 +4,21 @@
     "band": 1,
     "percentileWorld": 96.2,
     "currency": "ars-mn",
-    "manager": "pedro-garcia-1915",
+    "manager": "juan-jose-pizzuti-racing-club-avellaneda-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965-09-19",
+      "to": "1969-12-14",
+      "matches": 172,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=28",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=87",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Racing_Club"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Juan José Pizzuti (PDF page 28, round of 1965-09-19; last printed page 87, 1969-12-14)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "tomas-belloni-1919",
     "presidentSource": {
@@ -36,13 +44,21 @@
     "band": 1,
     "percentileWorld": 92.4,
     "currency": "ars-mn",
-    "manager": "sebastian-bagnulo-1918",
+    "manager": "osvaldo-juan-zubeldia-estudiantes-la-plata-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965-04-18",
+      "to": "1969-09-28",
+      "matches": 174,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=3",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1969.pdf#page=61",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Estudiantes_de_La_Plata"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Osvaldo Juan Zubeldía (PDF page 3, round of 1965-04-18; last printed page 61, 1969-09-28)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "santiago-rial-1921",
     "presidentSource": {
@@ -68,13 +84,20 @@
     "band": 1,
     "percentileWorld": 97.5,
     "currency": "ars-mn",
-    "manager": "arnaldo-de-zorzi-1924",
+    "manager": "victorio-luis-spinetto-velez-sarsfield-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-05-22",
+      "to": "1967-10-15",
+      "matches": 54,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=19",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=61"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Victorio Luis Spinetto (PDF page 19, round of 1966-05-22; last printed page 61, 1967-10-15)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "raul-tossoni-1913",
     "presidentSource": {
@@ -100,13 +123,21 @@
     "band": 1,
     "percentileWorld": 100.0,
     "currency": "ars-mn",
-    "manager": "juan-cervino-1925",
+    "manager": "adolfo-alfredo-pedernera-boca-juniors-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-10-09",
+      "to": "1967-10-15",
+      "matches": 36,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=48",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=61",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Boca_Juniors"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Adolfo Alfredo Pedernera (PDF page 48, round of 1966-10-09; last printed page 61, 1967-10-15)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "carmelo-cabillon-1916",
     "presidentSource": {
@@ -132,13 +163,21 @@
     "band": 2,
     "percentileWorld": 73.4,
     "currency": "ars-mn",
-    "manager": "angel-ruiz-1915",
+    "manager": "pedro-rodolfo-dellacha-club-atletico-lanus-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-04-03",
+      "to": "1967-03-12",
+      "matches": 36,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=9",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=6",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Lanús"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Pedro Rodolfo Dellacha (PDF page 9, round of 1966-04-03; last printed page 6, 1967-03-12)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "benicio-laferrara-1914",
     "presidentSource": {
@@ -196,13 +235,20 @@
     "band": 1,
     "percentileWorld": 75.9,
     "currency": "ars-mn",
-    "manager": "gabino-cesarini-1913",
+    "manager": "victor-rodolfo-rodriguez-club-atletico-huracan-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-04-04",
+      "matches": 5,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=4",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=12"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Víctor Rodolfo Rodríguez (PDF page 4, round of 1967-03-05; last printed page 12, 1967-04-04)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "oscar-ogando-1920",
     "presidentSource": {
@@ -228,13 +274,20 @@
     "band": 1,
     "percentileWorld": 93.7,
     "currency": "ars-mn",
-    "manager": "eusebio-pedernera-1919",
+    "manager": "jose-etchegoyen-colon-santa-fe-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-07-24",
+      "to": "1967-04-23",
+      "matches": 27,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=31",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=18"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: José Etchegoyen (PDF page 31, round of 1966-07-24; last printed page 18, 1967-04-23)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "jose-varallo-1917",
     "presidentSource": {
@@ -260,13 +313,21 @@
     "band": 1,
     "percentileWorld": 86.1,
     "currency": "ars-mn",
-    "manager": "eduardo-vernazza-1929",
+    "manager": "angel-tulio-zof-newells-old-boys-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1965-06-13",
+      "to": "1967-07-16",
+      "matches": 82,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf#page=18",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=42",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Newell's_Old_Boys"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Angel Tulio Zof (PDF page 18, round of 1965-06-13; last printed page 42, 1967-07-16)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "luis-soriva-1925",
     "presidentSource": {
@@ -292,13 +353,20 @@
     "band": 2,
     "percentileWorld": 69.6,
     "currency": "ars-mn",
-    "manager": "victor-strembel-1919",
+    "manager": "roberto-resquin-argentinos-juniors-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-04-17",
+      "to": "1967-04-10",
+      "matches": 38,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=12",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=14"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Roberto Resquín (PDF page 12, round of 1966-04-17; last printed page 14, 1967-04-10)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "luis-laferrara-1912",
     "presidentSource": {
@@ -324,13 +392,20 @@
     "band": 2,
     "percentileWorld": 74.7,
     "currency": "ars-mn",
-    "manager": "pedro-colombo-1918",
+    "manager": "horacio-amable-torres-club-atletico-atlanta-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-03-06",
+      "to": "1967-03-26",
+      "matches": 42,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=4",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=10"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Horacio Amable Torres (PDF page 4, round of 1966-03-06; last printed page 10, 1967-03-26)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "mario-sastre-1921",
     "presidentSource": {
@@ -356,13 +431,20 @@
     "band": 1,
     "percentileWorld": 94.9,
     "currency": "ars-mn",
-    "manager": "felix-pontoni-1921",
+    "manager": "angel-amadeo-labruna-platense-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-12-17",
+      "matches": 38,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Ángel Amadeo Labruna (PDF page 5, round of 1967-03-05; last printed page 71, 1967-12-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "victor-cabillon-1913",
     "presidentSource": {
@@ -388,13 +470,21 @@
     "band": 1,
     "percentileWorld": 82.3,
     "currency": "ars-mn",
-    "manager": "francisco-galateo-1919",
+    "manager": "oswaldo-brandao-club-atletico-independiente-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-09-11",
+      "to": "1967-12-17",
+      "matches": 50,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=42",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=71",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Independiente"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Oswaldo Brandao (PDF page 42, round of 1966-09-11; last printed page 71, 1967-12-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "nicolas-gimenez-1901",
     "presidentSource": {
@@ -420,13 +510,21 @@
     "band": 1,
     "percentileWorld": 79.7,
     "currency": "ars-mn",
-    "manager": "angel-balay-1921",
+    "manager": "jose-minni-rosario-central-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-07-24",
+      "to": "1967-03-05",
+      "matches": 20,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=32",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_Rosario_Central"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: José Minni (PDF page 32, round of 1966-07-24; last printed page 5, 1967-03-05)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "eusebio-de-la-mata-1916",
     "presidentSource": {
@@ -452,13 +550,21 @@
     "band": 1,
     "percentileWorld": 88.6,
     "currency": "ars-mn",
-    "manager": "jose-musimessi-1921",
+    "manager": "jose-barreiro-san-lorenzo-de-almagro-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-05-22",
+      "to": "1967-07-08",
+      "matches": 45,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=20",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=41",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_San_Lorenzo_de_Almagro"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: José Barreiro (PDF page 20, round of 1966-05-22; last printed page 41, 1967-07-08)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "angel-de-zorzi-1922",
     "presidentSource": {
@@ -484,13 +590,20 @@
     "band": 1,
     "percentileWorld": 89.9,
     "currency": "ars-mn",
-    "manager": "enrique-canteli-1915",
+    "manager": "antonio-hector-garabal-ferro-carril-oeste-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1968-08-17",
+      "matches": 62,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=85"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Antonio Héctor Garabal (PDF page 5, round of 1967-03-05; last printed page 85, 1968-08-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "juan-diaz-1906",
     "presidentSource": {
@@ -516,13 +629,21 @@
     "band": 1,
     "percentileWorld": 98.7,
     "currency": "ars-mn",
-    "manager": "ernesto-belloni-1910",
+    "manager": "juan-carlos-lorenzo-river-plate-buenos-aires-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-06-04",
+      "matches": 14,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=31",
+        "https://es.wikipedia.org/wiki/Anexo:Entrenadores_del_Club_Atlético_River_Plate"
+      ],
+      "confidence": "sourced",
+      "quote": "DT: Juan Carlos Lorenzo (PDF page 5, round of 1967-03-05; last printed page 31, 1967-06-04)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "oscar-cabillon-1913",
     "presidentSource": {
@@ -548,13 +669,20 @@
     "band": 2,
     "percentileWorld": 63.3,
     "currency": "ars-mn",
-    "manager": "fernando-coletta-1918",
+    "manager": "hector-edelmiro-antonio-gimnasia-y-esgrima-la-plata-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1966-09-04",
+      "to": "1967-05-07",
+      "matches": 18,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1966.pdf#page=41",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=23"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Héctor Edelmiro Antonio (PDF page 41, round of 1966-09-04; last printed page 23, 1967-05-07)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "sabino-torres-1917",
     "presidentSource": {
@@ -580,13 +708,20 @@
     "band": 1,
     "percentileWorld": 83.5,
     "currency": "ars-mn",
-    "manager": "antonio-belloni-1914",
+    "manager": "hector-alfredo-d-angelo-banfield-athletic-club-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-05-14",
+      "matches": 11,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=25"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Héctor Alfredo D' Ángelo (PDF page 5, round of 1967-03-05; last printed page 25, 1967-05-14)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "claudio-tossoni-1912",
     "presidentSource": {
@@ -612,13 +747,20 @@
     "band": 2,
     "percentileWorld": 58.2,
     "currency": "ars-mn",
-    "manager": "hector-morales-1924",
+    "manager": "miguel-angel-converti-club-atletico-union-santa-fe-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-04-10",
+      "matches": 6,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Miguel Ángel Converti (PDF page 5, round of 1967-03-05; last printed page 15, 1967-04-10)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "bartolome-pelegrina-1918",
     "presidentSource": {
@@ -644,13 +786,20 @@
     "band": 2,
     "percentileWorld": 55.7,
     "currency": "ars-mn",
-    "manager": "gabriel-grillo-1924",
+    "manager": "jose-manuel-garcia-perez-deportivo-espanol-buenos-aires-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-04-10",
+      "matches": 6,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: José Manuel García Pérez (PDF page 5, round of 1967-03-05; last printed page 15, 1967-04-10)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "aristobulo-rodriguez-1914",
     "presidentSource": {
@@ -676,13 +825,20 @@
     "band": 2,
     "percentileWorld": 62.0,
     "currency": "ars-mn",
-    "manager": "arcadio-diano-1919",
+    "manager": "julio-cesar-rodriguez-parrilla-chacarita-juniors-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-03-05",
+      "to": "1967-04-10",
+      "matches": 6,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=5",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=15"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Julio César Rodríguez Parrilla (PDF page 5, round of 1967-03-05; last printed page 15, 1967-04-10)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "jose-deambrossi-1912",
     "presidentSource": {
@@ -708,13 +864,20 @@
     "band": 3,
     "percentileWorld": 40.5,
     "currency": "ars-mn",
-    "manager": "tomas-vacca-1919",
+    "manager": "jorge-alberto-maldonado-club-atletico-tigre-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-08-13",
+      "to": "1968-05-12",
+      "matches": 29,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1968.pdf#page=25"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Jorge Alberto Maldonado (PDF page 77, round of 1967-08-13; last printed page 25, 1968-05-12)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "leon-cancino-1904",
     "presidentSource": {
@@ -740,13 +903,20 @@
     "band": 1,
     "percentileWorld": 84.8,
     "currency": "ars-mn",
-    "manager": "ricardo-munoz-1910",
+    "manager": "alejandro-jim-lopes-galan-club-atletico-los-andes-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-08-13",
+      "to": "1967-12-23",
+      "matches": 18,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=94"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Alejandro \"Jim Lópes\" Galán (PDF page 77, round of 1967-08-13; last printed page 94, 1967-12-23)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "norberto-rial-1921",
     "presidentSource": {
@@ -1028,13 +1198,20 @@
     "band": 2,
     "percentileWorld": 51.9,
     "currency": "ars-mn",
-    "manager": "obdulio-tossoni-1916",
+    "manager": "jose-arce-gomez-club-atletico-defensores-de-belgrano-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-08-13",
+      "to": "1967-12-16",
+      "matches": 16,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=93"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: José Arce Gómez (PDF page 77, round of 1967-08-13; last printed page 93, 1967-12-16)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "hector-boye-1925",
     "presidentSource": {
@@ -1060,13 +1237,20 @@
     "band": 2,
     "percentileWorld": 70.9,
     "currency": "ars-mn",
-    "manager": "hector-castillo-1924",
+    "manager": "adolfo-santiago-morello-club-almagro-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-08-13",
+      "to": "1967-12-23",
+      "matches": 18,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=77",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=94"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Adolfo Santiago Morello (PDF page 77, round of 1967-08-13; last printed page 94, 1967-12-23)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "segundo-cherro-1902",
     "presidentSource": {
@@ -2884,13 +3068,20 @@
     "band": 4,
     "percentileWorld": 0.0,
     "currency": "ars-mn",
-    "manager": "ernesto-giorgi-1928",
+    "manager": "antonio-garcia-club-atletico-olimpo-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-09-10",
+      "to": "1967-09-17",
+      "matches": 2,
       "sources": [
-        "https://www.rsssf.org/tablesa/arg67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=100"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Antonio García (PDF page 99, round of 1967-09-10; last printed page 100, 1967-09-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "emilio-peucelle-1906",
     "presidentSource": {

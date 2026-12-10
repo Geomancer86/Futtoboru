@@ -313,14 +313,20 @@
       "https://www.rsssf.org/tablesa/argint69.html"
     ],
     "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
-    "manager": "manuel-cabillon-1917",
+    "manager": "antonio-garcia-club-atletico-olimpo-coach",
     "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
+      "kind": "sourced",
+      "from": "1967-09-10",
+      "to": "1967-09-17",
+      "matches": 2,
       "sources": [
-        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
-        "https://www.rsssf.org/tablesa/argint67.html"
-      ]
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=99",
+        "https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf#page=100"
+      ],
+      "confidence": "unverified",
+      "quote": "DT: Antonio García (PDF page 99, round of 1967-09-10; last printed page 100, 1967-09-17)",
+      "dateBasis": "first and last round date in which the AFA chronicle prints him as DT, not appointment or departure dates",
+      "note": "ARG67-COACH"
     },
     "president": "nicolas-yacono-1913",
     "presidentSource": {
