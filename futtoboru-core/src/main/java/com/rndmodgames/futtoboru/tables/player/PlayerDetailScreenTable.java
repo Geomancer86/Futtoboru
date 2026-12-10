@@ -161,7 +161,7 @@ public class PlayerDetailScreenTable extends VisTable {
             contentTable.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
             // GP-01b: the bid form: offer a fee for any registered man of another club
             VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.BidForm.form(save, save.getCurrentClub(), shown,
-                    save.getGameDate(), () -> updateDynamicComponents(shown));
+                    save.getGameDate(), futtoboru.random(), () -> updateDynamicComponents(shown));
             if (bid != null) {
                 contentTable.row();
                 contentTable.add(Cards.wrap(bid)).left().top().growX().pad(UiTheme.space("xs"));
@@ -222,6 +222,15 @@ public class PlayerDetailScreenTable extends VisTable {
         line.setWrap(true);
         line.setName("whynot-offer");
         card.add(line).left().top().width(UiTheme.size("col.wide"));
+        String pending = com.rndmodgames.futtoboru.engine.recruitment.BidTalks.pendingLine(save, mine, man); // SIGN-FIX-03
+        if (pending != null) {
+            card.row();
+            VisLabel pl = new WrapLabel(pending);
+            pl.setWrap(true);
+            pl.setName("pending-answer");
+            pl.setColor(UiTheme.color("accent"));
+            card.add(pl).left().top().width(UiTheme.size("col.wide"));
+        }
         return Cards.wrap(card);
     }
 

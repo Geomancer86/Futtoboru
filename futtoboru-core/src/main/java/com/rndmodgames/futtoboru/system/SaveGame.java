@@ -403,6 +403,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.DelegateRecord> delegateRecords = new ArrayList<>();
     /** BRIEF-01 (save v20): the signing briefs filed with the clubs' transfer-fees holders (optional; older saves have none) */
     private List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs = new ArrayList<>();
+    /** SIGN-FIX-04 (save v21): the player's talks with other clubs over a man (bid, agreed fee, terms); older saves have none */
+    private List<com.rndmodgames.futtoboru.data.BidTalk> bidTalks = new ArrayList<>();
     /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
     /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
@@ -769,6 +771,18 @@ public class SaveGame implements Serializable {
             signingBriefs = new ArrayList<>();
         }
         return signingBriefs;
+    }
+
+    /** SIGN-FIX-04: the player's talks over other clubs' men (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.BidTalk> getBidTalks() {
+        if (bidTalks == null) {
+            bidTalks = new ArrayList<>();
+        }
+        return bidTalks;
+    }
+
+    public void setBidTalks(List<com.rndmodgames.futtoboru.data.BidTalk> bidTalks) {
+        this.bidTalks = bidTalks;
     }
 
     public void setSigningBriefs(List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs) {

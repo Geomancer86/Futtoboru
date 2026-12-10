@@ -360,6 +360,9 @@ public final class Signings {
             return GONE;
         }
         LocalDate day = now.toLocalDate();
+        if (p.getPerson().getCurrentClubId() != null && bidRoute(whyNot(game, club, p, day))) {
+            return GONE; // SIGN-FIX: another club's man is bid for, not offered terms (he would sit in two squads)
+        }
         if (p.getPerson().getBirthDate() != null && CandidatePools.age(p.getPerson(), now) < MIN_AGE) {
             return TOO_YOUNG;
         }
@@ -495,6 +498,11 @@ public final class Signings {
         return null;
     }
 
+    /** SIGN-FIX-01/02: true when {@code why} (from {@link #whyNot}) says he is another club's man: the way in is a bid */
+    public static boolean bidRoute(String why) {
+        return WHY_ELSEWHERE.equals(why) || WHY_PASE.equals(why);
+    }
+
     /**
      * WHYNOT: when the club may sign the man but only as an amateur, because professionals are not engaged yet (the era
      * rule), the one line that says so, so "offer him a job" (a found day-job, part of professional terms) reads its
@@ -596,6 +604,7 @@ public final class Signings {
         Registrations.daily(game, now, root);
         Trials.daily(game, now); // SCT-02: a trial whose friendly was called off lapses
         answerDue(game, now, root);
+        BidTalks.daily(game, now); // SIGN-FIX: a fee agreed whose terms were not put lapses
         Poaching.daily(game, now, root);
         ScotchProfessors.daily(game, now, root); // SCOT-PRO: men sent north for a Scot before 1893
         AmateurismoMarron.daily(game, now, root); // ARG-PLAY-3: money or a job under the table (amateur bodies)

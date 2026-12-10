@@ -184,6 +184,22 @@ class SigningE2ETests extends BaseTest {
         assertEquals(OpenBid.Outcome.ACCEPTED, a.outcome(), a.why());
         assertEquals(letters + 1, lettersAbout(buyer, Poaching.MSG_OUTCOME), "the answer comes as a letter");
 
+        // SIGN-FIX decision 7: the fee is agreed, but nothing moves until the terms with the man are agreed
+        assertNotNull(BidTalks.agreed(game, buyer, man), "his terms are owed");
+        assertTrue(seller.getPlayers().contains(man), "he is still the seller's");
+        assertEquals(buyerBefore, balance(buyer), "no money moved on the fee alone");
+        assertTrue(BidTalks.pendingLine(game, buyer, man) != null, "the pending line says terms wait");
+        Offer terms = Signings.draft(game, buyer, man, now());
+        FairOffer.fairTerms(game, buyer, man, terms, today());
+        RandomSource root = Futtoboru.randomOf(app);
+        OpenBid.TermsAnswer ta = OpenBid.terms(game, buyer, man, terms, now(), root);
+        if (Offer.ASKED.equals(ta.status())) { // he asks for more: the secretary meets his figure
+            terms.setWeeklyPence(ta.askedPence());
+            ta = OpenBid.terms(game, buyer, man, terms, now(), root);
+        }
+        assertEquals(Offer.ACCEPTED, ta.status(), ta.why());
+        assertNull(BidTalks.agreed(game, buyer, man), "the terms are agreed");
+
         // registered (at once, or after the council's days) and in the squad
         for (int i = 0; i < 20 && !buyer.getPlayers().contains(man); i++) {
             nextDay();
@@ -191,6 +207,9 @@ class SigningE2ETests extends BaseTest {
         assertTrue(buyer.getPlayers().contains(man), "he is in the buyer's squad");
         assertFalse(seller.getPlayers().contains(man), "and gone from the seller's");
         assertNotNull(buyer.getContractForPlayer(man.getId()), "engaged to the buyer");
+        assertEquals(0, Shortlists.pounds(terms.getWeeklyPence()).compareTo(
+                buyer.getContractForPlayer(man.getId()).getWeeklyWage()),
+                "his wage is the agreed terms, not a silent 1.15x of his old wage");
         assertNull(seller.getContractForPlayer(man.getId()), "no longer engaged to the seller");
         assertEquals(buyer.getId(), man.getPerson().getCurrentClubId());
         assertTrue(TeamSheets.squadById(buyer).containsKey(man.getId()), "the team sheet can pick him");

@@ -107,9 +107,11 @@ public final class SaveCodec {
      * 19: the game holds its optional {@code cappedHolder} (the holding club of the sourced capped men of no club);
      * an older save has none and the holder is made lazily on the first day a side's sourced pool needs it, NAT-ARG67);
      * 20: the game holds its optional {@code signingBriefs} (the signing briefs filed with a club's transfer-fees
-     * holder); an older save has none, BRIEF-01).
+     * holder); an older save has none, BRIEF-01);
+     * 21: the game holds its optional {@code bidTalks} (the player's bid forms and fee agreements waiting for terms);
+     * an older save has none and its bid forms open fresh, SIGN-FIX-04).
      */
-    public static final int SAVE_VERSION = 20;
+    public static final int SAVE_VERSION = 21;
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;

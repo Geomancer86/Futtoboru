@@ -127,6 +127,26 @@ public final class Shortlists {
         return null;
     }
 
+    /**
+     * SIGN-FIX (D31): {@link #man}, and a man on another club's books too (shortlisted from his page, he was lost to the
+     * Shortlist screen). Kept apart: the offer answers rely on {@link #man} not finding a man already engaged.
+     */
+    public static Player manOrClub(SaveGame game, Long player) {
+        Player p = man(game, player);
+        if (p != null || game == null || player == null) {
+            return p;
+        }
+        // SIGN-FIX (D31): a man of another club's books, shortlisted from his page, is found too (he was lost to the list)
+        for (Club club : com.rndmodgames.futtoboru.engine.contracts.ContractManager.uniqueClubs(game)) {
+            for (Player q : club.getPlayers()) {
+                if (q != null && player.equals(q.getId())) {
+                    return q;
+                }
+            }
+        }
+        return null;
+    }
+
     /** @return true when this club is the one the player runs (letters to the inbox, not straight to the list) */
     public static boolean isHuman(SaveGame game, Club club) {
         Club mine = game != null ? game.getCurrentClub() : null;

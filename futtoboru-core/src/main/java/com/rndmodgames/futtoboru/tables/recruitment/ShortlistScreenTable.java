@@ -43,6 +43,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.menu.MainMenuManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiDialogs;
+import com.rndmodgames.futtoboru.engine.recruitment.BidTalks;
 import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -133,7 +134,7 @@ public class ShortlistScreenTable extends VisTable {
 
         VisTable content = new VisTable(true);
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             if (p != null && p.getPerson() != null && e.getPlayer().equals(selected)) {
                 content.add(PerceptionCard.card(game.getSession(), CandidateSourcesText.name(p.getPerson()), p,
                         Perception.report(save, p, game.random()), this::updateDynamicComponents)).left()
@@ -141,7 +142,7 @@ public class ShortlistScreenTable extends VisTable {
             }
         }
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             if (p != null && e.getPlayer().equals(comparing)) {
                 VisTable cmp = CompareCard.card(game, save, currentClub, p, () -> {
                     comparing = null;
@@ -225,7 +226,7 @@ public class ShortlistScreenTable extends VisTable {
             return rows;
         }
         for (ShortlistEntry e : shown) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             Person person = p != null ? p.getPerson() : null;
             if (person == null) {
                 continue;
@@ -298,6 +299,14 @@ public class ShortlistScreenTable extends VisTable {
                 st.setWrap(true);
                 offerCell.add(st).left().width(UiTheme.size("col.long")).row();
             }
+            String pending = BidTalks.pendingLine(save, currentClub, p); // SIGN-FIX-03
+            if (pending != null) {
+                VisLabel pl = new WrapLabel(pending);
+                pl.setWrap(true);
+                pl.setName("pending-answer");
+                pl.setColor(UiTheme.color("accent"));
+                offerCell.add(pl).left().width(UiTheme.size("col.long")).row();
+            }
             if (last == null || !last.isOpen()) {
                 VisTextButton offer = new VisTextButton(text("signing_offer"));
                 // WHYNOT (2026-12-03 playtest): when the offer would fail, the plain reason beside the button
@@ -314,8 +323,22 @@ public class ShortlistScreenTable extends VisTable {
                         updateDynamicComponents();
                     }
                 });
+                // SIGN-FIX-02: another club's man is bid for on his page: Offer is greyed with a why and a way forward
+                boolean bidRoute = Signings.bidRoute(whyOffer);
+                if (bidRoute) {
+                    offer.setDisabled(true);
+                    UiTooltips.whyOff(offer, "signfix_offer_off_tip", null);
+                }
                 offerCell.add(offer).left();
-                if (whyOffer != null) {
+                if (bidRoute) {
+                    offerCell.row();
+                    VisLabel why = new WrapLabel(text("signfix_offer_off"));
+                    why.setWrap(true);
+                    why.setName("whynot-offer");
+                    why.setColor(UiTheme.color("state.negative"));
+                    offerCell.add(why).left().width(UiTheme.size("col.long")).row();
+                    offerCell.add(PlayerLink.to(menuManager, p, text("signfix_offer_page"))).left();
+                } else if (whyOffer != null) {
                     offerCell.row();
                     VisLabel whyLabel = new WrapLabel(text(whyOffer));
                     whyLabel.setWrap(true);
@@ -436,7 +459,7 @@ public class ShortlistScreenTable extends VisTable {
     private List<ShortlistEntry> sorted(SaveGame save, List<ShortlistEntry> list, LocalDateTime today) {
         List<Candidate> cands = new ArrayList<>();
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             Candidate c = p != null && p.getPerson() != null ? Perception.candidateOf(save, p) : null;
             if (c != null && c.getPlayer() != null && c.getPlayer().getPerson() != null) {
                 cands.add(c);
@@ -450,7 +473,7 @@ public class ShortlistScreenTable extends VisTable {
         }
         List<CandidateListData.Item<ShortlistEntry>> items = new ArrayList<>();
         for (ShortlistEntry e : list) {
-            Player p = Shortlists.man(save, e.getPlayer());
+            Player p = Shortlists.manOrClub(save, e.getPlayer());
             Person person = p != null ? p.getPerson() : null;
             if (person == null) {
                 continue;

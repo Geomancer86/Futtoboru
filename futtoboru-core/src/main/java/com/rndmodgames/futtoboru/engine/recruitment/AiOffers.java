@@ -142,7 +142,7 @@ public final class AiOffers {
             }
             for (Player p : own.getPlayers()) {
                 if (p == null || p.getId() == null || p.getPosition() == null || !Poaching.onMarket(game, own, p)
-                        || Registrations.pendingOf(game, p.getId()) != null // SIGN-E2E: his move is agreed already
+                        || Registrations.pendingOf(game, p.getId()) != null || BidTalks.owesTerms(game, p.getId()) // SIGN-E2E: his move is agreed already
                         || !TransferGates.allowed(p, own, rival, day)) {
                     continue;
                 }
@@ -230,7 +230,13 @@ public final class AiOffers {
         String why = LetterTokens.strip(whyMarked);
         if (!mine) {
             // D31: between AI clubs the haggle already ran (aiFee): the fee is agreed and he moves
-            Approach a = Poaching.make(game, rival, own, p, offered * 12, now, fee);
+            // SIGN-FIX decision 7 (D31): his agreedWage is what he agrees to by the terms logic the player's offers meet
+            Integer agreedWage = aiTerms(game, rival, p, day, now, root);
+            if (agreedWage == null || !Poaching.canPay(game, rival, Math.max(1, agreedWage / 12), day)
+                    || !TransferFees.affords(rival, agreedWage, fee)) {
+                return null;
+            }
+            Approach a = Poaching.make(game, rival, own, p, agreedWage, now, fee);
             a.setOffer(true);
             a.setWhy(why);
             OpenBid.register(game, a, rival, own, p, now);
@@ -251,6 +257,25 @@ public final class AiOffers {
                 p, rival);
         a.setLetter(m.getId());
         return a;
+    }
+
+    /**
+     * SIGN-FIX decision 7: the weekly wage (engine pence) {@code p} agrees to with {@code rival}: the fair terms put to
+     * him through {@link Signings#decide} (one round; what he asks he is given), or null when he refuses them.
+     */
+    static Integer aiTerms(SaveGame game, Club rival, Player p, LocalDate day, LocalDateTime now, RandomSource root) {
+        com.rndmodgames.futtoboru.data.recruitment.Offer o = Signings.draft(game, rival, p, now);
+        o.setKind(com.rndmodgames.futtoboru.data.recruitment.Offer.PROFESSIONAL);
+        FairOffer.fairTerms(game, rival, p, o, day);
+        o.setClub(rival.getId());
+        o.setPlayer(p.getId());
+        o.setRound(1);
+        Signings.Answer a = Signings.decide(game, rival, o, p, day, root);
+        if (com.rndmodgames.futtoboru.data.recruitment.Offer.ACCEPTED.equals(a.status())
+                || (Signings.REASON_SIGNING_ON.equals(a.reason()))) {
+            return o.getWeeklyPence();
+        }
+        return com.rndmodgames.futtoboru.data.recruitment.Offer.ASKED.equals(a.status()) ? a.askedPence() : null;
     }
 
     /** "Leeds United offer £30,000 for Collins: they have no inside right of their own." */
