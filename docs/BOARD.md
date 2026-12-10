@@ -28,7 +28,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | 4 | TB-R1 (M) | Pitch drawn into a cached texture per skin (full markings), replaces the rectangle lines in TacticBoard.draw | Sonnet | §3, after TB-R0 sign-off |
 | 5 | TB-R2 (M) | Round player tokens (club colours, place word, name plate, role pill), selected ring/shadow, drag ghost, radial fit-glow sprite, swap tween; replaces the VisTable discs | Sonnet | §3, after TB-R1 |
 | 6 | TB-R3 (M) | Panels to the mock: squad rows, inspector card, slim gauges, spacing grid + type sizes; headless screenshots at 3 sizes + layout tests | Sonnet | §3, after TB-R2 |
-| 7 | CT-01 (M) | Continue progress sink: the day loop posts day/fixtures planned/fixture done (result)/events, AI fixtures too; estimate = days and fixtures | Sonnet | §2; producer bug 3 |
+| 7 | CT-01 (M) | Continue progress sink: the day loop posts day/fixtures planned/fixture done (result)/events, AI fixtures too; estimate = days and fixtures | Sonnet | §2; producer bug 3 · claimed B3 `b3/CT-01` |
 | 8 | CT-02 (M) | Continue ticker panel: target line, estimated bar, live feed (results, events) at a readable pace that skips to the end; preference to hide | Sonnet | §2, after CT-01 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
@@ -170,7 +170,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
-| ARG67-08c | sourced Primera line-ups replace carried-forward 1967 squads (research HOLD 70 club-seasons) | M · claimed B3 `b3/ARG67-08c` |
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
