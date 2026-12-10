@@ -101,6 +101,7 @@ public class PeriodWordsGuardTest {
             Map.entry("tip_sub_tactical", "SUB-07: shown only when the laws allow a tactical change (1967 on)"),
             Map.entry("who_holder_coach", "MGR-05: the coach holds a power only once a club keeps one (later eras)"),
             Map.entry("who_why_coach", "MGR-05: the coach holds a power only once a club keeps one (later eras)"),
+            Map.entry("brief_holder_coach", "BRIEF-01: the coach holds the fees power only once a club keeps one (later eras)"),
             Map.entry("handover_letter_secretary", "MGR-07: written only when a committee offers a manager's post"),
             Map.entry("handover_letter_secretary@argentina", "MGR-07: written only when a committee offers a manager's post (FIX-ARG-COMMITTEE)"),
             Map.entry("position_striker", "TAC65-01: a 1958-70 place, in the slots of the modern shapes only"),

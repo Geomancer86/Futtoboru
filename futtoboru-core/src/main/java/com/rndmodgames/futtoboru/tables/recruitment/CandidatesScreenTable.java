@@ -601,9 +601,10 @@ public class CandidatesScreenTable extends VisTable {
                 club.setColor(UiTheme.color("text.secondary"));
                 clickToOpen(club, p);
                 put(club, 4);
-                VisLabel from = oneLine(origin(c, person));
+                // FIX-FONT-LEAK: the origin wraps in its column (at the real fonts the longest needs 342 of 270 px)
+                VisLabel from = new WrapLabel(origin(c, person));
+                from.setWrap(true);
                 from.setColor(UiTheme.color("text.secondary"));
-                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(from, origin(c, person));
                 clickToOpen(from, p);
                 put(from, 5);
             }
