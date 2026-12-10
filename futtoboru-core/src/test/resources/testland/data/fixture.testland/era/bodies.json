@@ -22,7 +22,7 @@
       {"from": "1899-03-01", "majority": 0.5, "voters": [
        {"kind": "bloc", "of": "big", "weight": 1},
        {"kind": "bloc", "of": "small-top", "weight": 1},
-       {"kind": "bloc", "of": "lower", "weight": 1},
+       {"kind": "bloc", "of": "lower", "weight": 3},
        {"kind": "bloc", "of": "regions", "weight": 1}
       ]}
      ],
@@ -37,7 +37,7 @@
       {"from": "1899-03-01", "majority": 0.5, "voters": [
        {"kind": "bloc", "of": "big", "weight": 1},
        {"kind": "bloc", "of": "small-top", "weight": 1},
-       {"kind": "bloc", "of": "lower", "weight": 1},
+       {"kind": "bloc", "of": "lower", "weight": 3},
        {"kind": "bloc", "of": "regions", "weight": 1}
       ]}
      ],

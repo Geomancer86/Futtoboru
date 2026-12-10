@@ -165,9 +165,8 @@ class TestlandSeasonTest {
         }
         long elections = game.getAllMessages().stream()
                 .filter(m -> m != null && OfficeHolders.MSG_ELECTION.equals(m.getMessageType())).count();
-        long formats = game.getAllMessages().stream()
-                .filter(m -> m != null && FormatProposal.MSG_RESULT.equals(m.getMessageType())).count();
-        notes.add("authority letters: " + elections + " election(s), " + formats + " format vote(s)");
+        long formats = FormatProposal.minutes(game).size();
+        notes.add("authority: " + elections + " election letter(s), format minutes " + FormatProposal.minutes(game));
         gap("president-elected", elections > 0);
         gap("format-voted", formats > 0);
     }
