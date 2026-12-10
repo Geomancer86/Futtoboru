@@ -559,6 +559,7 @@ public class MainMenuManager {
     /** UX-01: draws the breadcrumb of the history now */
     private void refreshBreadcrumb() {
         if (breadcrumbBar != null) {
+            breadcrumbBar.setHelpScreen(history.current()); // HELP-CTX-01
             breadcrumbBar.show(Breadcrumb.crumbs(history.entries(), this::pageTitle, Breadcrumb.MAX_CRUMBS));
         }
     }
