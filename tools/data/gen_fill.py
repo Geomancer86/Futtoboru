@@ -18,6 +18,9 @@ RATING_SOURCE = "generated D65: placeholder band (RAT-02)"
 BIRTH_NOTE = "Birth date generated (D65, tools/data/gen_fill.py); replace when research finds the real one."
 MEN_TARGET = 11  # the L1/L2 gate: a squad is topped up to 11 men
 MIN_AGE, MAX_AGE = 20, 28
+# FIX-DATA-1210 (placeholder, D30): a club's director tecnico or president with no printed birth is drawn 38-58, the
+# band fill_arg67_people gives a generated trainer; the player band made sourced 1967 trainers 18-27 years old
+STAFF_AGES = (38, 58)
 TIERS = (2, 3)
 POSITION_SOURCE = "placeholder"  # the squad_position source the validator already knows for a generated slot
 
@@ -31,15 +34,16 @@ def is_generated(p: dict) -> bool:
     return p.get("generated") is True or p.get("confidence") == GENERATED
 
 
-def birth_for(p: dict, season: str):
+def birth_for(p: dict, season: str, ages: tuple = (MIN_AGE, MAX_AGE)):
     """A generated exact birth date for a man without one, else None (a sourced exact date is never replaced).
-    A real birth year (not the bare 1865 placeholder) is kept; only month and day are drawn."""
+    A real birth year (not the bare 1865 placeholder) is kept; only month and day are drawn. `ages` is the age band an
+    unknown year is drawn from (a player's by default; STAFF_AGES for a director tecnico or president)."""
     if exact_birth(p):
         return None
     rng = random.Random(f"gen_birth|{p.get('id')}|{season}")
     b = str(p.get("born") or "")
     m = re.match(r"^(\d{4})", b)
-    year = int(m.group(1)) if m and b[:4] != "1865" else int(season[:4]) - rng.randint(MIN_AGE, MAX_AGE)
+    year = int(m.group(1)) if m and b[:4] != "1865" else int(season[:4]) - rng.randint(*ages)
     month, day = rng.randint(1, 12), rng.randint(1, 28)
     if (month, day) == (1, 1):
         day = 2

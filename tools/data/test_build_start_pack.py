@@ -1028,3 +1028,14 @@ def test_country_start_packs_default_their_country():
     start packs now default to the country their build test uses."""
     import test_built_files_match_builder as t
     assert {season: country for _, season, country in t.PACKS} == bsp.START_COUNTRIES
+
+
+def test_a_staff_man_without_a_printed_birth_is_drawn_as_a_grown_man():
+    """FIX-DATA-1210 (D31): a director tecnico whose birth no source prints (staging's 1865) is drawn from the staff band,
+    never the player band (sourced 1967 trainers shipped 18-27 years old); a player keeps the player band."""
+    import gen_fill
+    people = [{"id": "x-coach", "born": "1865", "notes": ""}, {"id": "y-player", "born": "1865", "notes": ""}]
+    bsp.placeholder_people(people, "1967", {}, set(), {"x-coach"})
+    lo, hi = gen_fill.STAFF_AGES
+    assert 1967 - hi <= int(people[0]["born"][:4]) <= 1967 - lo
+    assert 1967 - gen_fill.MAX_AGE <= int(people[1]["born"][:4]) <= 1967 - gen_fill.MIN_AGE
