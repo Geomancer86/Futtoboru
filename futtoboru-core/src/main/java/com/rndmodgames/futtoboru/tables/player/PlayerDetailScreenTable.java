@@ -1547,13 +1547,16 @@ public class PlayerDetailScreenTable extends VisTable {
         block.add(Cards.titleLabelKey("player_season_block")).colspan(2).left().padBottom(UiTheme.space("xs"));
         block.row();
         PlayerDetailData.Season season = PlayerDetailData.season(club, currentPlayer, save.getGameDate().toLocalDate());
+        // FIX-PERC-NAV (D46): another club's man is seen only through our observers, his own men are known
+        PerceivedMarks view = PerceivedMarks.of(save, currentPlayer, futtoboru.random());
+        java.util.List<Double> lastRatings = view.perceive(season.lastRatings);
         VisTable seasonFacts = new VisTable(true); // UXP-03: the label column carries tooltips (Cards.pair with a tip key)
         Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_apps"),
                 new WrapLabel(PlayerDetailData.appsText(season.apps, season.subApps, LanguageModLoader::getValue)),
                 "tip_uxp_player_season_apps"); // SUB-06
         Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_goals"),
                 new WrapLabel(String.valueOf(season.goals)), "tip_uxp_player_season_goals");
-        Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_rating"), markVerdict(season.average),
+        Cards.pair(seasonFacts, LanguageModLoader.getValue("player_season_rating"), markVerdict(view.perceive(season.average), view),
                 "tip_uxp_player_season_rating"); // STARS-01
         block.add(seasonFacts).left().colspan(2);
         block.row();
@@ -1572,24 +1575,24 @@ public class PlayerDetailScreenTable extends VisTable {
         block.add(Cards.dim(LanguageModLoader.getValue("player_last_ratings"))).left().width(UiTheme.size("col.label"));
         VisTable spark = new VisTable();
         float maxH = UiTheme.size("spark.bar.h");
-        for (double r : season.lastRatings) {
+        for (double r : lastRatings) {
             // STARS-02 (D46): each bar says its mark in words and stars on hover
             Image bar = new Image(VisUI.getSkin().newDrawable("white", UiTheme.color(PlayerDetailData.ratingBandToken(r))));
             com.rndmodgames.futtoboru.ui.UiTooltips.tipText(bar, LanguageModLoader.format("stars_word_tip",
                     LanguageModLoader.getValue(PlayerDetailData.markWord(r).key()),
-                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsTip(PlayerDetailData.markStars(r))));
+                    com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsTip(view.stars(r))));
             spark.add(bar).size(UiTheme.size("spark.bar.w"), Math.max(1f, (float) (maxH * r / 10.0))).bottom()
                     .padRight(UiTheme.space("xs"));
         }
         // STARS-02: the graph labelled in words: the word of the bars' mean and their direction
-        PlayerDetailData.MarkWord sparkWord = PlayerDetailData.sparkWord(season.lastRatings);
+        PlayerDetailData.MarkWord sparkWord = PlayerDetailData.sparkWord(lastRatings);
         VisLabel caption = Cards.dim(sparkWord == null ? LanguageModLoader.getValue("player_spark_none")
                 : LanguageModLoader.format("player_spark_caption", LanguageModLoader.getValue(sparkWord.key()),
-                        LanguageModLoader.getValue(PlayerDetailData.trend(season.lastRatings).key())));
+                        LanguageModLoader.getValue(PlayerDetailData.trend(lastRatings).key())));
         spark.add(caption).bottom().left().padLeft(UiTheme.space("sm"));
         block.add(spark).left().height(maxH);
         block.row();
-        java.util.List<Double> form = PlayerDetailData.lastMarks(club, currentPlayer);
+        java.util.List<Double> form = view.perceive(PlayerDetailData.lastMarks(club, currentPlayer));
         if (!form.isEmpty()) {
             StringBuilder words = new StringBuilder();
             for (double mark : form) {
@@ -1626,7 +1629,7 @@ public class PlayerDetailScreenTable extends VisTable {
             log.add(result).left().width(UiTheme.size("col.score"));
             // STARS-01 (D46): his mark as stars, its word on hover (a figure only with "Show figures" on)
             if (row.rating > 0) {
-                log.add(markStarsCell(row.rating)).left();
+                log.add(markStarsCell(view.perceive(row.rating), view)).left();
             } else {
                 log.add(new WrapLabel("")).left();
             }
@@ -1664,9 +1667,7 @@ public class PlayerDetailScreenTable extends VisTable {
         block.add(Cards.dim(LanguageModLoader.getValue("player_career_apps"))).left().width(UiTheme.size("col.short"));
         block.add(Cards.dim(LanguageModLoader.getValue("player_career_goals"))).left().width(UiTheme.size("col.short"));
         block.add(Cards.dim(LanguageModLoader.getValue("player_career_mark"))).left();
-        double spread = com.rndmodgames.futtoboru.engine.recruitment.Perception.isOwn(save, currentPlayer) ? 0
-                : PlayerDetailData.markSpread(com.rndmodgames.futtoboru.engine.recruitment.Perception.report(save,
-                        currentPlayer, futtoboru.random()));
+        PerceivedMarks view = PerceivedMarks.of(save, currentPlayer, futtoboru.random());
         for (PlayerDetailData.CareerRow row : rows) {
             block.row();
             VisLabel season = new WrapLabel(row.current
@@ -1680,16 +1681,17 @@ public class PlayerDetailScreenTable extends VisTable {
                     .width(UiTheme.size("col.club")); // UXP-03: his clubs are links
             block.add(new WrapLabel(PlayerDetailData.appsShort(row.apps, row.subApps, LanguageModLoader::getValue))).left().width(UiTheme.size("col.short")); // SUB-06
             block.add(new WrapLabel(String.valueOf(row.goals))).left().width(UiTheme.size("col.short"));
-            if (row.average > 0) {
+            double average = view.perceive(row.average);
+            if (average > 0) {
                 // D46: the word of his average mark with stars as sure as our view of him
                 VisTable mark = new VisTable();
                 mark.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
-                        LanguageModLoader.getValue(PlayerDetailData.markWord(row.average).key()),
-                        PlayerDetailData.careerStars(row.average, spread))).left();
-                mark.add(new WrapLabel(LanguageModLoader.getValue(PlayerDetailData.markWord(row.average).key()))).left()
+                        LanguageModLoader.getValue(PlayerDetailData.markWord(average).key()),
+                        view.stars(average))).left();
+                mark.add(new WrapLabel(LanguageModLoader.getValue(PlayerDetailData.markWord(average).key()))).left()
                         .padLeft(UiTheme.space("xs"));
                 if (com.rndmodgames.futtoboru.system.GameOptions.showFigures()) {
-                    mark.add(new WrapLabel(GameFormat.decimal(row.average, 1))).left().padLeft(UiTheme.space("xs"));
+                    mark.add(new WrapLabel(GameFormat.decimal(average, 1))).left().padLeft(UiTheme.space("xs"));
                 }
                 block.add(mark).left();
             } else {
@@ -1704,19 +1706,34 @@ public class PlayerDetailScreenTable extends VisTable {
      * figures" on; "not rated yet" when there is none.
      */
     public static com.badlogic.gdx.scenes.scene2d.Actor markVerdict(double mark) {
+        return markVerdict(mark, PerceivedMarks.known());
+    }
+
+    /** FIX-PERC-NAV: {@code mark} is already perceived through {@code view}; its stars are as sure as the view */
+    public static com.badlogic.gdx.scenes.scene2d.Actor markVerdict(double mark, PerceivedMarks view) {
         if (mark <= 0) {
             return new WrapLabel(LanguageModLoader.getValue("player_season_rating_none"));
         }
         return com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
-                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), PlayerDetailData.markStars(mark),
+                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), starsOf(mark, view),
                 GameFormat.decimal(mark, 1), false);
     }
 
     /** STARS-01 (D46): a mark in a dense row: the stars, the word on hover, the figure beside only with "Show figures" */
     public static com.badlogic.gdx.scenes.scene2d.Actor markStarsCell(double mark) {
+        return markStarsCell(mark, PerceivedMarks.known());
+    }
+
+    private static com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating starsOf(double mark,
+            PerceivedMarks view) {
+        return view.isKnown() ? PlayerDetailData.markStars(mark) : view.stars(mark);
+    }
+
+    /** FIX-PERC-NAV: a mark already perceived through {@code view}, as stars (and the figure with "Show figures") */
+    public static com.badlogic.gdx.scenes.scene2d.Actor markStarsCell(double mark, PerceivedMarks view) {
         VisTable cell = new VisTable();
         cell.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.starsWithWord(
-                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), PlayerDetailData.markStars(mark)))
+                LanguageModLoader.getValue(PlayerDetailData.markWord(mark).key()), starsOf(mark, view)))
                 .left();
         if (com.rndmodgames.futtoboru.system.GameOptions.showFigures()) {
             cell.add(new WrapLabel(GameFormat.decimal(mark, 1))).left().padLeft(UiTheme.space("xs"));
