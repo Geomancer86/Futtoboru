@@ -22,10 +22,7 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | LOAD-H1 (D31, M) | Start-up never freezes: the splash/save-load build steps (people, seasons, clubs) run off the render thread or in <=50 ms sub-steps; the bar names the step + counts; seeded build unchanged | Opus (threads + determinism) | docs/design/PLAYTEST_70816602.md §1; producer playtest bugs 1-2 · claimed B3 `b3/LOAD-H1-H2` |
-| 2 | LOAD-H2 (D31, S) | Per-man DEBUG lines of data.generation off by default; one INFO line per load step with count + ms | Sonnet | same §1 · claimed B3 `b3/LOAD-H1-H2` |
-| 3 | TB-R0 (M) | Static mock of the final tactics board look (layout A; drawn pitch, round tokens, glow sprites, panel styling) for producer sign-off before TB-R1..R3 | Opus | §3; futtoboru-private/tactics-ui/ · done B3: futtoboru-private tactics-ui/mock-final.html + NOTES.md (e57b768), waiting producer sign-off (9 decisions in NOTES.md) |
-| 4 | TB-R1 (M) | Pitch drawn into a cached texture per skin (full markings), replaces the rectangle lines in TacticBoard.draw | Sonnet | §3, after TB-R0 sign-off |
+| 4 | TB-R1 (M) | Pitch drawn into a cached texture per skin (full markings), replaces the rectangle lines in TacticBoard.draw | Sonnet | §3, after TB-R0 sign-off · claimed B3 `b3/TB-R1` |
 | 5 | TB-R2 (M) | Round player tokens (club colours, place word, name plate, role pill), selected ring/shadow, drag ghost, radial fit-glow sprite, swap tween; replaces the VisTable discs | Sonnet | §3, after TB-R1 |
 | 6 | TB-R3 (M) | Panels to the mock: squad rows, inspector card, slim gauges, spacing grid + type sizes; headless screenshots at 3 sizes + layout tests | Sonnet | §3, after TB-R2 |
 | 2b | SIGN-E2E (D31, M) | Headless flow tests: the player signs a man end to end (1965 England, 1967 Argentina, 1888 committee route): search -> club talks -> fee -> personal terms -> registered -> in squad/team sheet, money + letters; AI rival bid. Fix every break in the lane | Opus (saves + money) | docs/design/QOL_SIGNINGS_1210.md §1; producer: "we never signed a player" |
@@ -37,7 +34,6 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | 6g | LINK-ALL-02 (M) | Guard test: no screen shows a known entity name as a plain label; convert the offenders it finds | Sonnet | §4, fix-UI-classes-at-root |
 | 6h | HELP-CTX-01 (M) | "?" panel per screen (what / what you can do / why) from language fragments + tooltips on every column header, gauge and greyed action | Sonnet | §4 |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox, Squad, Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
-| 8 | CT-02 (M) | Continue ticker panel: target line, estimated bar, live feed (results, events) at a readable pace that skips to the end; preference to hide | Sonnet | §2, after CT-01 · claimed B3 `b3/CT-02` |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
