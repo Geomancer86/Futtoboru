@@ -211,6 +211,7 @@ public class MainMenuManager {
         historyScreenTable.setMenuManager(this);
         clubInfoScreenTable = new ClubInfoScreenTable(game);
         financesScreenTable = new FinancesScreenTable(game);
+        financesScreenTable.setMenuManager(this); // UXP-08
         committeeScreenTable = new com.rndmodgames.futtoboru.tables.club.CommitteeScreenTable(game);
         trainingScreenTable = new com.rndmodgames.futtoboru.tables.club.TrainingScreenTable(game);
         competitionsScreenTable = new CompetitionsScreenTable(game);

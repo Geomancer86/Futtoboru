@@ -64,6 +64,15 @@ public class FinancesScreenTable extends VisTable {
         return currentGame != null ? currentGame.getCurrentClub() : null;
     }
 
+    /** UXP-08: where the helpers put what they build: the page itself, or one of its two columns */
+    private VisTable page = this;
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menu;
+
+    /** UXP-08: the menu, for the action card's way to the gate prices (the Fixtures page) */
+    public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
+        this.menu = menu;
+    }
+
     // keep track for easy access
     Futtoboru game;
     SaveGame currentGame;
@@ -89,18 +98,25 @@ public class FinancesScreenTable extends VisTable {
 
         this.clear();
         this.top().left();
+        page = this;
 
         Club club = game.getSession().getGame().getCurrentClub();
         if (club == null) {
-            this.add(new WrapLabel(LanguageModLoader.getValue("finances_no_club"))).left().pad(UiTheme.space("lg")).row();
+            page.add(new WrapLabel(LanguageModLoader.getValue("finances_no_club"))).left().pad(UiTheme.space("lg")).row();
             return;
         }
         float gap = UiTheme.space("sm");
+        VisTable left = new VisTable(); // UXP-08: the summary and the charts; the ledger beside them from 1600
+        left.top().left();
+        VisTable right = new VisTable();
+        right.top().left();
+        page.add(deskHead(club)).left().growX().pad(gap).row();
+        page = left;
 
         // ======================================== SUMMARY
-        this.add(Cards.heading(LanguageModLoader.getValue("finances_summary"), "title")).left().pad(gap).row();
+        page.add(Cards.heading(LanguageModLoader.getValue("finances_summary"), "title")).left().pad(gap).row();
         // FIN-WORDS (D46): the head line, health and wage bill in words + stars with a why
-        this.add(FinanceReadout.card(FinanceWords.of(club, getCurrentSeasonStart()), true)).left().growX().pad(gap)
+        page.add(FinanceReadout.card(FinanceWords.of(club, getCurrentSeasonStart()), true)).left().growX().pad(gap)
                 .row();
         String priceText = currentGame != null && currentGame.getGameDate() != null // PRESS-FIN: prices since the start season
                 ? com.rndmodgames.futtoboru.engine.messages.PriceLine.sinceOrNull(currentGame,
@@ -109,9 +125,9 @@ public class FinancesScreenTable extends VisTable {
             VisLabel prices = Cards.tinted(priceText, "text.secondary");
             prices.setName("finance-prices");
             prices.setWrap(true);
-            this.add(prices).left().growX().padLeft(gap).padRight(gap).row();
+            page.add(prices).left().growX().padLeft(gap).padRight(gap).row();
         }
-        this.add(summaryCard(club)).left().growX().pad(gap).row();
+        page.add(summaryCard(club)).left().growX().pad(gap).row();
         com.rndmodgames.futtoboru.engine.finances.WageBudget wages = // MGR65-DESK: the board's wage budget
                 com.rndmodgames.futtoboru.engine.finances.WageBudget.of(currentGame, club);
         if (wages != null) {
@@ -120,7 +136,7 @@ public class FinancesScreenTable extends VisTable {
                     LanguageModLoader.getValue(wages.over() ? "finances_wage_budget_over"
                             : "finances_wage_budget_within")));
             budget.setName(WAGE_BUDGET_NAME);
-            this.add(budget).left().growX().padLeft(gap).padRight(gap).row();
+            page.add(budget).left().growX().padLeft(gap).padRight(gap).row();
             java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
                     com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
             if (transfers != null) {
@@ -129,25 +145,26 @@ public class FinancesScreenTable extends VisTable {
                         LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(com.rndmodgames.futtoboru.engine.club.BoardAsks.TRAIT_PREFIX,
                                 com.rndmodgames.futtoboru.engine.club.BoardTraits.chairmanOf(club)))));
                 line.setName(TRANSFER_BUDGET_NAME);
-                this.add(line).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
-                this.add(purseCard(club)).left().growX().padLeft(gap).padRight(gap).row(); // GP-09b
+                page.add(line).left().growX().minWidth(WrapLabel.narrowest()).padLeft(gap).padRight(gap).row();
+                page.add(purseCard(club)).left().growX().padLeft(gap).padRight(gap).row(); // GP-09b
             }
         }
-        this.add(seasonForecastCard(club)).left().growX().pad(gap).row(); // GP-11
-        this.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
-        this.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
+        page.add(seasonForecastCard(club)).left().growX().pad(gap).row(); // GP-11
+        page.add(forecastCard(club)).left().growX().pad(gap).row(); // FIN-02
+        page.add(WeeklyChart.card(club, getCurrentSeasonStart(), currentGame.getGameDate())).left().growX().pad(gap)
                 .row(); // FIN-CHART
-        this.add(travelPolicyCard(club)).left().growX().pad(gap).row(); // TRAVEL-01
+        page.add(travelPolicyCard(club)).left().growX().pad(gap).row(); // TRAVEL-01
         VisTable menExpenses = menExpensesCard(club); // SCOT-PLAY-2: a strictly amateur Scottish club only
         if (menExpenses != null) {
-            this.add(menExpenses).left().growX().pad(gap).row();
+            page.add(menExpenses).left().growX().pad(gap).row();
         }
         VisTable members = membersCard(club); // ECO-15: socios and election risk, or the board's loans and dividend
         if (members != null) {
-            this.add(members).left().growX().pad(gap).row();
+            page.add(members).left().growX().pad(gap).row();
         }
 
         // ======================================== INCOME
+        page = right;
         section(LanguageModLoader.getValue("finances_income_season"));
         sub(LanguageModLoader.getValue("finances_match_income"));
         VisTable income = new VisTable(true);
@@ -187,10 +204,10 @@ public class FinancesScreenTable extends VisTable {
         }
         BigDecimal matchDay = calculateMatchDayIncome(club);
         totalRow(income, LanguageModLoader.getValue("finances_total_match_income"), matchDay, null, 4);
-        this.add(income).left().pad(gap).row();
+        page.add(income).left().pad(gap).row();
         VisLabel awayNote = Cards.prose(LanguageModLoader.getValue("finances_away_note"), "text.secondary");
         awayNote.setName("finance-away-note");
-        this.add(awayNote).left().padLeft(gap).padRight(gap).row();
+        page.add(awayNote).left().padLeft(gap).padRight(gap).row();
         // GATE65-01: what the gate rules took and gave this season (levy, visitors' shares), when any rule ran
         com.rndmodgames.futtoboru.engine.finances.GateRuleTotals rules =
                 com.rndmodgames.futtoboru.engine.finances.GateRuleTotals.of(club, getCurrentSeasonStart(), null);
@@ -198,7 +215,7 @@ public class FinancesScreenTable extends VisTable {
             VisLabel gateRules = Cards.prose(LanguageModLoader.format("finances_gate_rules", books(rules.levy()),
                     books(rules.shareGiven()), books(rules.shareTaken())), "text.secondary");
             gateRules.setName("finance-gate-rules-line");
-            this.add(gateRules).left().padLeft(gap).padRight(gap).row();
+            page.add(gateRules).left().padLeft(gap).padRight(gap).row();
         }
 
         // G-13: friendly guarantees, season and month; then the season's whole income
@@ -249,23 +266,23 @@ public class FinancesScreenTable extends VisTable {
         }
         totalRow(ledger, LanguageModLoader.getValue("finances_total_income"), club.getSeasonIncome(),
                 null, 3);
-        this.add(ledger).left().pad(gap).row();
+        page.add(ledger).left().pad(gap).row();
         // GATE-02: the season tickets sold at the start of the season (in other income), and who passes the gate free
         VisLabel tickets = Cards.tinted(com.rndmodgames.futtoboru.engine.finances.SeasonTickets.line(club,
                 currentGame.getGameDate().toLocalDate()), "text.secondary");
         tickets.setName("finance-tickets");
         sourceOfEconomy(tickets, club); // FILLER-MARK: where the season-ticket price comes from
         tickets.setWrap(true);
-        this.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
+        page.add(tickets).left().growX().padLeft(gap).padRight(gap).row();
         // POL-07: the season's fees that crossed moneys, ours in normal type and theirs in small
         VisTable fees = feesAcrossMoneys(club);
         if (fees != null) {
-            this.add(fees).left().padLeft(gap).padRight(gap).row();
+            page.add(fees).left().padLeft(gap).padRight(gap).row();
         }
         // POL-09: the pools and television money still to come at season end, from last year's share
         VisLabel coming = distributionForecast(club);
         if (coming != null) {
-            this.add(coming).left().growX().padLeft(gap).padRight(gap).row();
+            page.add(coming).left().growX().padLeft(gap).padRight(gap).row();
         }
         // VH-4b: what illness, hurt and drink did to the books, in words (doctor's bills, fines, wages to men abed)
         String vices = vicesLine(club);
@@ -273,7 +290,7 @@ public class FinancesScreenTable extends VisTable {
             VisLabel v = Cards.tinted(vices, "text.secondary");
             v.setName("finance-vices");
             v.setWrap(true);
-            this.add(v).left().growX().padLeft(gap).padRight(gap).row();
+            page.add(v).left().growX().padLeft(gap).padRight(gap).row();
         }
 
         // ======================================== EXPENDITURE
@@ -324,13 +341,65 @@ public class FinancesScreenTable extends VisTable {
         BigDecimal totalExpenditure = seasonExpenditure;
         totalRow(expenses, LanguageModLoader.getValue("finances_total_expenditure"), totalExpenditure,
                 totalExpenditure.signum() > 0 ? "state.negative" : null, 2);
-        this.add(expenses).left().pad(gap).row();
+        page.add(expenses).left().pad(gap).row();
 
         // G-04: what the engagements cost each week
         displayWageBill(club);
 
         // G-12: the season's budget against what happened, and the debt
         displayBudget(club);
+
+        page = this;
+        if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) { // 1600 design pixels and more: the ledger beside the charts
+            VisTable body = new VisTable();
+            body.top().left();
+            body.add(left).top().left().growX().uniformX().padRight(UiTheme.space("lg"));
+            body.add(right).top().left().growX().uniformX();
+            body.setName(BODY_NAME);
+            page.add(body).left().growX().row();
+        } else {
+            page.add(left).left().growX().row();
+            page.add(right).left().growX().row();
+        }
+    }
+
+    public static final String BODY_NAME = "uxp08.body";
+
+    /** UXP-08: the action card and the summary strip */
+    private VisTable deskHead(Club club) {
+        FinanceWords.Reading reading = FinanceWords.of(club, getCurrentSeasonStart());
+        boolean askAvailable = false;
+        boolean purseSpent = false;
+        if (currentGame.getGameDate() != null && club.getBoard() != null) {
+            com.rndmodgames.futtoboru.engine.finances.TransferBudget.Purse purse =
+                    com.rndmodgames.futtoboru.engine.finances.TransferBudget.purse(currentGame, club,
+                            DatabaseLoader.getInstance().getGameData());
+            askAvailable = purse != null && club.getBoard().getMoneyAskedSeason() != com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                    .footballYear(currentGame.getGameDate());
+            purseSpent = purse != null && purse.left().signum() <= 0;
+        }
+        VisTable head = new VisTable(true);
+        head.top().left();
+        head.add(FinanceDesk.actions(com.rndmodgames.futtoboru.tables.club.ClubActions.bodyWord(currentGame, club),
+                reading.health(), askAvailable, purseSpent, calculateMatchDayIncome(club), club.getSeasonIncome(),
+                () -> askMoney(club), () -> {
+                    if (menu != null) {
+                        menu.setActiveMainScreen(com.rndmodgames.futtoboru.menu.GameScreenId.SCHEDULE);
+                    }
+                })).left().growX().row();
+        com.rndmodgames.futtoboru.engine.finances.WageBudget wages = com.rndmodgames.futtoboru.engine.finances.WageBudget
+                .of(currentGame, club);
+        head.add(FinanceDesk.strip(club, currentGame.getGameDate(), getCurrentSeasonStart(), balanceBlock(club), wages,
+                ContractTerms.wageBill(club, false), reading.wageBill())).left().growX().row();
+        return head;
+    }
+
+    /** UXP-08: the chairman is asked for money for a signing (once a football year, the same as the purse's button) */
+    private void askMoney(Club club) {
+        com.rndmodgames.futtoboru.engine.finances.TransferBudget.request(currentGame, club,
+                com.rndmodgames.futtoboru.engine.finances.TransferBudget.MONEY, DatabaseLoader.getInstance().getGameData(),
+                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
+        updateDynamicComponents();
     }
 
     // ------------------------------------------------------------------ U-20 lane D: layout helpers
@@ -509,11 +578,11 @@ public class FinancesScreenTable extends VisTable {
         return amount != null && amount.signum() < 0 ? "state.negative" : "state.positive";
     }
 
-    /** the summary card: the balance large in its state colour, the month's and the season's profit or loss */
-    private VisTable summaryCard(Club club) {
-        VisTable card = Cards.card();
+    /** the balance large in its state colour, with its quiet lines (UXP-08: the first cell of the summary strip) */
+    private VisTable balanceBlock(Club club) {
         BigDecimal balance = club.getClubBalance() != null ? club.getClubBalance() : BigDecimal.ZERO;
         VisTable left = new VisTable();
+        left.top().left();
         left.add(tipped(Cards.header(bare(LanguageModLoader.getValue("finances_balance"))), "finances_balance")).left().row();
         VisLabel balanceLabel = hover(new WrapLabel(books(balance)), balance);
         balanceLabel.setFontScale(UiTheme.fontScale("display"));
@@ -532,8 +601,12 @@ public class FinancesScreenTable extends VisTable {
             left.row();
             left.add(goldLine).left();
         }
-        card.add(left).left().top().expandX().padRight(UiTheme.space("xl"));
+        return left;
+    }
 
+    /** the summary card: the month's and the season's profit or loss */
+    private VisTable summaryCard(Club club) {
+        VisTable card = Cards.card();
         BigDecimal month = club.getMonthIncome().subtract(club.getMonthExpenditure());
         BigDecimal season = club.getSeasonIncome().subtract(club.getSeasonExpenditure());
         card.add(stat(LanguageModLoader.getValue("finances_profit_month"), month)).left().top()
@@ -753,10 +826,10 @@ public class FinancesScreenTable extends VisTable {
             String text = LanguageModLoader.format("eco15_socios_line", GameFormat.integer(socios), trend)
                     + " " + (last != null ? LanguageModLoader.format("eco15_dues_last", books(last.getAmount()))
                             : LanguageModLoader.getValue("eco15_dues_none"));
-            VisLabel line = new WrapLabel(text);
+            VisLabel line = WrapLabel.wrapped(text);
             line.setName(MEMBERS_SOCIOS);
             line.setColor(UiTheme.color("text.secondary"));
-            card.add(line).left().growX().colspan(3).row();
+            card.add(line).left().growX().minWidth(WrapLabel.narrowest()).colspan(3).row();
             com.rndmodgames.futtoboru.engine.finances.MemberClubs.Risk risk = m != null && m.getElectionWhy() != null
                     ? new com.rndmodgames.futtoboru.engine.finances.MemberClubs.Risk(m.getElectionRisk(),
                             m.getElectionWhy())
@@ -770,10 +843,10 @@ public class FinancesScreenTable extends VisTable {
             words.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(
                     com.rndmodgames.futtoboru.engine.finances.MemberClubs.riskStars(risk.points()))).left();
             card.add(words).left().colspan(2).row();
-            VisLabel why = new WrapLabel(LanguageModLoader.getValue(risk.whyKey()));
+            VisLabel why = WrapLabel.wrapped(LanguageModLoader.getValue(risk.whyKey()));
             why.setName(MEMBERS_RISK + "-why");
             why.setColor(UiTheme.color("text.secondary"));
-            card.add(why).left().growX().colspan(3).row();
+            card.add(why).left().growX().minWidth(WrapLabel.narrowest()).colspan(3).row();
         } else {
             Cards.section(card, LanguageModLoader.getValue("eco15_board_heading"), 3);
             BigDecimal loans = m != null ? m.getDirectorsLoans() : BigDecimal.ZERO;
@@ -787,10 +860,10 @@ public class FinancesScreenTable extends VisTable {
                     + (m != null && m.getLastDividendOn() != null
                             ? " " + LanguageModLoader.format("eco15_board_dividend", books(m.getLastDividend()))
                             : "");
-            VisLabel line = new WrapLabel(text);
+            VisLabel line = WrapLabel.wrapped(text);
             line.setName(MEMBERS_BOARD);
             line.setColor(UiTheme.color("text.secondary"));
-            card.add(line).left().growX().colspan(3).row();
+            card.add(line).left().growX().minWidth(WrapLabel.narrowest()).colspan(3).row();
         }
         return card;
     }
@@ -926,7 +999,7 @@ public class FinancesScreenTable extends VisTable {
 
     /** a section: the heading font in the heading colour, left, air above */
     private void section(String title) {
-        this.add(tipped(Cards.heading(bare(title), "heading"), title)).left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("md"))
+        page.add(tipped(Cards.heading(bare(title), "heading"), title)).left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("md"))
                 .row();
     }
 
@@ -946,7 +1019,7 @@ public class FinancesScreenTable extends VisTable {
 
     /** a sub-title of a section */
     private void sub(String title) {
-        this.add(tipped(Cards.tinted(bare(title), "text.secondary"), title)).left().padLeft(UiTheme.space("sm")).row();
+        page.add(tipped(Cards.tinted(bare(title), "text.secondary"), title)).left().padLeft(UiTheme.space("sm")).row();
     }
 
     /** a header over a column of money or counts: right-aligned */
@@ -1188,7 +1261,7 @@ public class FinancesScreenTable extends VisTable {
         }
         t.add(men)
                 .colspan(2).left().padTop(UiTheme.space("xxs")).row();
-        this.add(t).left().pad(UiTheme.space("sm")).row();
+        page.add(t).left().pad(UiTheme.space("sm")).row();
     }
 
     private static final String[] DEBT_LEVEL = { null, "finances_debt_level1", "finances_debt_level2",
@@ -1199,7 +1272,7 @@ public class FinancesScreenTable extends VisTable {
         Budget b = club.getBudget();
         section(LanguageModLoader.getValue("finances_budget"));
         if (b == null || !b.isPlanned()) {
-            this.add(Cards.prose(LanguageModLoader.getValue("finances_budget_none"), "text.secondary")).left()
+            page.add(Cards.prose(LanguageModLoader.getValue("finances_budget_none"), "text.secondary")).left()
                     .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm")).row();
             return;
         }
@@ -1237,7 +1310,7 @@ public class FinancesScreenTable extends VisTable {
             t.add(l).right().minWidth(moneyMin(l));
         }
         t.row();
-        this.add(t).left().pad(UiTheme.space("sm")).row();
+        page.add(t).left().pad(UiTheme.space("sm")).row();
 
         // the debt
         section(LanguageModLoader.getValue("finances_debt"));
@@ -1303,7 +1376,7 @@ public class FinancesScreenTable extends VisTable {
             d.add(Cards.tinted(LanguageModLoader.getValue("finances_debt_concern"), "state.negative")).colspan(2).left()
                     .row();
         }
-        this.add(d).left().pad(UiTheme.space("sm")).row();
+        page.add(d).left().pad(UiTheme.space("sm")).row();
     }
 
     /** One line of the budget table: the category dim, the money right, the actual green on budget, red over */

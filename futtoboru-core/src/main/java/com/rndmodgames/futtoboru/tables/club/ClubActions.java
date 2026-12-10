@@ -76,7 +76,7 @@ public final class ClubActions {
     }
 
     /** the era's word for the club's committee or board ("the committee", "the board", "the comision directiva") */
-    static String bodyWord(SaveGame game, Club club) {
+    public static String bodyWord(SaveGame game, Club club) {
         String kind = CommitteeBodies.kindOf(game, club);
         return t(WhoDecidesPanel.key("who_body_", CommitteeBodies.BOARD.equals(kind)
                 || CommitteeBodies.COMISION_DIRECTIVA.equals(kind) ? kind : CommitteeBodies.MEMBERS_COMMITTEE));
