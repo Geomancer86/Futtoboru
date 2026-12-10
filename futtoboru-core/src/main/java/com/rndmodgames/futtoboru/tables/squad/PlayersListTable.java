@@ -8,8 +8,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
 
-import com.kotcrab.vis.ui.widget.LinkLabel;
-import com.kotcrab.vis.ui.widget.LinkLabel.LinkLabelListener;
 import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
@@ -82,6 +80,16 @@ public class PlayersListTable extends VisTable {
     private final ListControls<Column> controls = new ListControls<>(null, PlayersListData::defaultDescending,
             false);
 
+    /** UXP-02: the availability choice of the filter (kept while the screen is refreshed) */
+    private PlayersListData.Avail avail = PlayersListData.Avail.ALL;
+    /** UXP-02: the club whose men are listed (the era's places and "is it ours" come from it) */
+    private Club club;
+    /** name of the "Show everyone" button of an empty filter, and of the sort line (the tests find them by it) */
+    public static final String SHOW_ALL = "squad-show-all";
+    public static final String SORT_LINE = "squad-sort-line";
+    public static final String EMPTY_LINE = "squad-empty";
+    public static final String OPEN_CANDIDATES = "squad-open-candidates";
+
     public PlayersListTable(Futtoboru parent) {
         super(true);
         this.game = parent;
@@ -98,15 +106,34 @@ public class PlayersListTable extends VisTable {
         this.clear();
         int columnCount = FIXED_COLUMNS + ATTRIBUTES.size() * 2;
         if (currentPlayers == null || currentPlayers.isEmpty()) {
-            this.row();
-            this.add(new WrapLabel(LanguageModLoader.getValue("no_registered_players_at_club"))).colspan(columnCount);
+            emptySquad(columnCount);
             return;
         }
         LocalDateTime today = game.getSession().getGame().getGameDate();
 
-        // QOL-04: the line filter over the list
+        List<Row<Player>> rows = new ArrayList<>();
+        for (Player p : currentPlayers) {
+            if (p != null && p.getPerson() != null) {
+                rows.add(row(p, today));
+            }
+        }
+        List<Row<Player>> shown = PlayersListData.apply(rows, controls.column(), controls.descending(),
+                controls.line(), controls.placeId(), avail);
+
+        // QOL-04: the place filter over the list (UXP-02: the day's places in a modern era, and availability)
         this.row();
-        this.add(controls.filterBar(this::updateDynamicComponents)).left().colspan(columnCount);
+        Club listed = club != null ? club : clubOf(currentPlayers.get(0));
+        VisTable bar = controls.filterBar(this::updateDynamicComponents, today != null ? today.toLocalDate() : null,
+                com.rndmodgames.futtoboru.engine.country.CountryContext.of(listed));
+        List<String> availNames = new ArrayList<>();
+        for (PlayersListData.Avail a : PlayersListData.Avail.values()) {
+            availNames.add(LanguageModLoader.getValue(a.key()));
+        }
+        ListControls.choice(bar, "squad_filter_avail", availNames, avail.ordinal(),
+                i -> avail = PlayersListData.Avail.values()[i], this::updateDynamicComponents);
+        this.add(bar).left().colspan(columnCount);
+        this.row();
+        this.add(sortLine(shown.size(), rows.size())).left().colspan(columnCount);
 
         // header row: every heading sorts
         Runnable refresh = this::updateDynamicComponents;
@@ -134,18 +161,14 @@ public class PlayersListTable extends VisTable {
         this.row();
         this.addSeparator().colspan(columnCount).getActor().setName(UiFit.SCROLLS); // as wide as the whole list
 
-        List<Row<Player>> rows = new ArrayList<>();
-        for (Player p : currentPlayers) {
-            if (p != null && p.getPerson() != null) {
-                rows.add(row(p, today));
-            }
-        }
-        List<Row<Player>> shown = PlayersListData.apply(rows, controls.column(), controls.descending(),
-                controls.line());
         if (shown.isEmpty()) {
             this.row();
-            VisLabel none = new WrapLabel(LanguageModLoader.getValue("candidates_filter_none"));
-            none.setColor(UiTheme.color("text.muted"));
+            VisTable none = new VisTable(true);
+            VisLabel text = new WrapLabel(LanguageModLoader.getValue("candidates_filter_none"));
+            text.setName(EMPTY_LINE);
+            text.setColor(UiTheme.color("text.muted"));
+            none.add(text).left();
+            none.add(showEveryone()).left();
             this.add(none).left().colspan(columnCount);
             return;
         }
@@ -153,20 +176,11 @@ public class PlayersListTable extends VisTable {
             Player player = r.ref();
             this.row();
 
-            LinkLabel playerDetailLink = new LinkLabel(r.name());
-            playerDetailLink.setListener(new LinkLabelListener() {
-                @Override
-                public void clicked(String url) {
-                    com.rndmodgames.futtoboru.menu.MainMenuManager menuManager =
-                            game.getGameEngine().getMainMenuManager();
-                    if (menuManager != null) {
-                        menuManager.setSelectedPlayer(player);
-                        menuManager.setActiveMainScreen(GameScreenId.PLAYER_DETAIL);
-                    } else {
-                        Log.error(Log.UI_CLUB, "PlayersListTable", "MainMenuManager is null, cannot open player detail");
-                    }
-                }
-            });
+            // UXP-02: his name is an EntityLink (right-click or C compares), the same link every screen uses
+            com.rndmodgames.futtoboru.menu.MainMenuManager menuManager = game.getGameEngine() == null ? null
+                    : game.getGameEngine().getMainMenuManager();
+            VisLabel playerDetailLink = menuManager == null ? new WrapLabel(r.name())
+                    : com.rndmodgames.futtoboru.tables.widgets.EntityLink.mention(menuManager, game, player, r.name());
             VisTable nameCell = new VisTable();
             nameCell.add(thumbnail(player)).size(UiTheme.size("portrait.thumb.w"), UiTheme.size("portrait.thumb.h"))
                     .padRight(UiTheme.space("xs"));
@@ -183,8 +197,7 @@ public class PlayersListTable extends VisTable {
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
 
             this.add(new WrapLabel(PersonDisplay.ageText(player.getPerson(), today))).width(UiTheme.size("table.squad.age"));
-            this.add(new WrapLabel(r.country() != null ? r.country() : LanguageModLoader.getValue("not_available")))
-                    .width(UiTheme.size("table.squad.country"));
+            this.add(countryCell(player, r.country())).width(UiTheme.size("table.squad.country"));
             this.add(positionCell(player, today)).left();
             this.add(new WrapLabel(wageText(player))).left();
             this.add(new WrapLabel(contractText(player))).left();
@@ -198,6 +211,103 @@ public class PlayersListTable extends VisTable {
                 addAttributeCell(player, a.change(), a.value().apply(player));
             }
         }
+    }
+
+    /** UXP-02: the club whose men are listed (null = the first man's club) */
+    public void setClub(Club club) {
+        this.club = club;
+    }
+
+    /** UXP-02: his country as a link to its page, plain text without a menu or a country */
+    private VisLabel countryCell(Player p, String name) {
+        String text = name != null ? name : LanguageModLoader.getValue("not_available");
+        com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() == null ? null
+                : game.getGameEngine().getMainMenuManager();
+        return com.rndmodgames.futtoboru.tables.widgets.EntityLink.toCountry(menu, p.getPerson().getCountry(), text);
+    }
+
+    /** UXP-02: "Show everyone": clears the place and availability filters and draws the list again */
+    private com.kotcrab.vis.ui.widget.VisTextButton showEveryone() {
+        com.kotcrab.vis.ui.widget.VisTextButton b = new com.kotcrab.vis.ui.widget.VisTextButton(
+                LanguageModLoader.getValue("uxp_squad_show_all"));
+        b.setName(SHOW_ALL);
+        b.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                controls.clearFilters();
+                avail = PlayersListData.Avail.ALL;
+                updateDynamicComponents();
+            }
+        });
+        return b;
+    }
+
+    /** UXP-02: an empty squad says what to do: our own club is pointed at Candidates, another club's just says so */
+    private void emptySquad(int columnCount) {
+        this.row();
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        boolean ours = club != null && save != null
+                && com.rndmodgames.futtoboru.engine.team.TeamSheets.isManaged(club, save);
+        VisTable box = new VisTable(true);
+        VisLabel text = new WrapLabel(LanguageModLoader.getValue(ours ? "uxp_squad_empty" : "no_registered_players_at_club"));
+        text.setName(EMPTY_LINE);
+        box.add(text).left().growX().minWidth(com.badlogic.gdx.scenes.scene2d.ui.Value.zero);
+        if (ours) {
+            com.kotcrab.vis.ui.widget.VisTextButton go = new com.kotcrab.vis.ui.widget.VisTextButton(
+                    LanguageModLoader.getValue("uxp_squad_open_candidates"), UiTheme.style("button.primary"));
+            go.setName(OPEN_CANDIDATES);
+            go.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
+                    com.rndmodgames.futtoboru.menu.MainMenuManager menu = game.getGameEngine() == null ? null
+                            : game.getGameEngine().getMainMenuManager();
+                    if (menu != null) {
+                        menu.setActiveMainScreen(GameScreenId.CANDIDATES);
+                    }
+                }
+            });
+            box.row();
+            box.add(go).left();
+        }
+        this.add(box).left().colspan(columnCount);
+    }
+
+    /** the heading key of a column (what the sort line names) */
+    static String headingKey(Column c) {
+        return switch (c) {
+            case NAME -> "squad_col_name";
+            case AGE -> "squad_col_age";
+            case COUNTRY -> "squad_col_country";
+            case POSITION -> "squad_col_position";
+            case WAGE -> "squad_col_wage";
+            case CONTRACT -> "squad_col_contract";
+            case CONDITION -> "squad_col_condition";
+            case INJURY -> "squad_col_injury";
+            case FAN -> "squad_col_fan";
+            case SPIRITS -> "squad_col_spirits";
+            default -> ATTRIBUTES.stream().filter(a -> a.column() == c).map(Attribute::key).findFirst()
+                    .orElse("squad_col_name");
+        };
+    }
+
+    /** UXP-02: what the list is sorted by and how many of the men show ("Sorted by Wage, highest first. 12 of 22 men.") */
+    private VisLabel sortLine(int shown, int total) {
+        Column c = controls.column();
+        String count = LanguageModLoader.format("uxp_squad_showing", shown, total);
+        String text;
+        if (c == null) {
+            text = LanguageModLoader.getValue("uxp_squad_sort_hint") + " " + count;
+        } else {
+            boolean alpha = c == Column.NAME || c == Column.COUNTRY;
+            String way = LanguageModLoader.getValue(alpha ? (controls.descending() ? "uxp_squad_sort_za" : "uxp_squad_sort_az")
+                    : (controls.descending() ? "uxp_squad_sort_high" : "uxp_squad_sort_low"));
+            text = LanguageModLoader.format("uxp_squad_sorted", LanguageModLoader.getValue(headingKey(c)), way) + " "
+                    + count;
+        }
+        VisLabel line = new WrapLabel(text);
+        line.setName(SORT_LINE);
+        line.setColor(UiTheme.color("text.secondary"));
+        return line;
     }
 
     /** CMP-UI-01: the small "vs" on a row opens "compare with..." for that man */
@@ -263,9 +373,13 @@ public class PlayersListTable extends VisTable {
         }
         String country = p.getPerson().getCountry() != null ? p.getPerson().getCountry().getCommonName() : null;
         int fan = com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, club); // G-10: the runtime meter
+        Availability.Status status = Availability.of(p, today);
+        com.rndmodgames.futtoboru.engine.positions.Place place = com.rndmodgames.futtoboru.engine.positions.Places.of(p,
+                club, today != null ? today.toLocalDate() : null);
         return new Row<>(p, name(p), (int) PersonDisplay.age(p.getPerson(), today), country, p.getPosition(), weekly,
-                end, Training.conditionOf(p, TrainingRules.of(game.getSession().database())), Availability.of(p, today).getDaysLeft(), fan, attributes,
-                com.rndmodgames.futtoboru.engine.morale.Spirits.of(p));
+                end, Training.conditionOf(p, TrainingRules.of(game.getSession().database())), status.getDaysLeft(), fan,
+                attributes, com.rndmodgames.futtoboru.engine.morale.Spirits.of(p), status.getReason(),
+                place == null ? null : place.id());
     }
 
     private Club clubOf(Player p) {
@@ -320,9 +434,20 @@ public class PlayersListTable extends VisTable {
         if (status.isAvailable()) {
             return new WrapLabel("");
         }
-        String markKey = status.getInjury() == null ? "squad_unregistered_mark" : "squad_injury_mark"; // R-07
-        VisLabel label = new WrapLabel(LanguageModLoader.format(markKey, status.getDaysLeft()));
+        // R-07: a registration pending counts down; UXP-02: any other reason (away with his country, suspended, gone
+        // home...) says its own words, not "Reg. 1d"
+        Availability.Reason why = status.getReason();
+        String text;
+        if (why == Availability.Reason.INJURED) {
+            text = LanguageModLoader.format("squad_injury_mark", status.getDaysLeft());
+        } else if (why == Availability.Reason.UNREGISTERED) {
+            text = LanguageModLoader.format("squad_unregistered_mark", status.getDaysLeft());
+        } else {
+            text = LanguageModLoader.getValue(why.labelKey());
+        }
+        VisLabel label = new WrapLabel(text);
         label.setColor(UiTheme.color("state.injured"));
+        UiTooltips.tipText(label, LanguageModLoader.getValue(why.labelKey()));
         return label;
     }
 

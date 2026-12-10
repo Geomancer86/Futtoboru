@@ -7,6 +7,7 @@ import java.util.List;
 import java.util.Map;
 
 import com.rndmodgames.futtoboru.data.Position;
+import com.rndmodgames.futtoboru.engine.injuries.Availability;
 
 /**
  * QOL-04: sorting and filtering of the squad list. Pure: the table maps each man to a {@link Row}, calls
@@ -43,7 +44,16 @@ public final class PlayersListData {
      * @param spirits     0..100 (MOR-01b), sorted by the figure behind the word
      */
     public record Row<T>(T ref, String name, int age, String country, Position position, int weeklyPence,
-            long contractEnd, double condition, int injuryDays, int fan, Map<Column, Float> attributes, double spirits) {
+            long contractEnd, double condition, int injuryDays, int fan, Map<Column, Float> attributes, double spirits,
+            Availability.Reason reason, String placeId) {
+
+        /** UXP-02: a row that is out for an injury when it has days left, else available; no modern place. */
+        public Row(T ref, String name, int age, String country, Position position, int weeklyPence,
+                long contractEnd, double condition, int injuryDays, int fan, Map<Column, Float> attributes,
+                double spirits) {
+            this(ref, name, age, country, position, weeklyPence, contractEnd, condition, injuryDays, fan, attributes,
+                    spirits, injuryDays > 0 ? Availability.Reason.INJURED : Availability.Reason.AVAILABLE, null);
+        }
 
         /** A row without spirits (level, 50). */
         public Row(T ref, String name, int age, String country, Position position, int weeklyPence,
@@ -63,11 +73,51 @@ public final class PlayersListData {
         return new EnumMap<>(Column.class);
     }
 
+    /** UXP-02: the availability choices of the list's filter, in the order of the box. */
+    public enum Avail {
+        ALL("squad_avail_all"), FIT("squad_avail_fit"), INJURED("squad_avail_injured"),
+        CALLED_UP("squad_avail_called_up"), UNREGISTERED("squad_avail_unregistered"), OTHER("squad_avail_other");
+
+        private final String key;
+
+        Avail(String key) {
+            this.key = key;
+        }
+
+        public String key() {
+            return key;
+        }
+
+        /** @return true when a man with this availability reason is shown under this choice */
+        public boolean shows(Availability.Reason reason) {
+            Availability.Reason r = reason == null ? Availability.Reason.AVAILABLE : reason;
+            return switch (this) {
+                case ALL -> true;
+                case FIT -> r == Availability.Reason.AVAILABLE;
+                case INJURED -> r == Availability.Reason.INJURED;
+                case CALLED_UP -> r == Availability.Reason.CALLED_UP;
+                case UNREGISTERED -> r == Availability.Reason.UNREGISTERED;
+                case OTHER -> r != Availability.Reason.AVAILABLE && r != Availability.Reason.INJURED
+                        && r != Availability.Reason.CALLED_UP && r != Availability.Reason.UNREGISTERED;
+            };
+        }
+    }
+
     /** The rows of {@code line} (null = every line), in the sort order; a null column keeps the order given. */
     public static <T> List<Row<T>> apply(List<Row<T>> rows, Column column, boolean descending, Position.Line line) {
+        return apply(rows, column, descending, line, null, Avail.ALL);
+    }
+
+    /**
+     * UXP-02: as above, also of one modern place ({@code placeId}, null = every place) and one availability choice.
+     */
+    public static <T> List<Row<T>> apply(List<Row<T>> rows, Column column, boolean descending, Position.Line line,
+            String placeId, Avail avail) {
+        Avail choice = avail == null ? Avail.ALL : avail;
         List<Row<T>> out = new ArrayList<>();
         for (Row<T> r : rows) {
-            if (line == null || (r.position() != null && r.position().getLine() == line)) {
+            if ((line == null || (r.position() != null && r.position().getLine() == line))
+                    && (placeId == null || placeId.equals(r.placeId())) && choice.shows(r.reason())) {
                 out.add(r);
             }
         }
