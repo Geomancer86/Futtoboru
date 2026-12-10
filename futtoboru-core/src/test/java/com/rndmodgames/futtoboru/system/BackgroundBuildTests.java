@@ -59,7 +59,7 @@ class BackgroundBuildTests {
     }
 
     /** the steps run a frame budget at a time, as the splash does; the longest call in ms */
-    private static long longestFrame(LoadProgress steps) throws InterruptedException {
+    static long longestFrame(LoadProgress steps) throws InterruptedException {
         long longest = 0;
         boolean finished;
         do {

@@ -510,7 +510,8 @@ public class DatabaseLoader {
     /**
      * LOAD-H1: {@link #loadSteps()}; with {@code offRender} every build step is a background step (its own thread, one
      * after the other, the same code and so the same {@code random.fork} order), so a frame never waits on a step. Only
-     * where nothing reads the database until the last step is done: the splash (the menu opens after it).
+     * where nothing reads the database until the last step is done: the splash (the menu opens after it), and New
+     * Career's builds behind a held screen (LOAD-H3, {@link com.rndmodgames.futtoboru.ui.LoadingOverlay#runHeld}).
      */
     public static synchronized LoadProgress loadSteps(boolean offRender) {
         DatabaseLoader db = holder();

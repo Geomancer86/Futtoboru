@@ -216,7 +216,12 @@ public final class NewCareerBuilder {
 
     /** FIX-LOADING: the rebuild of {@link #useSeason} as steps for a loading overlay (same seed, same world) */
     public LoadProgress useSeasonSteps(Season season) {
-        return app.newGameSteps(app.getSeed(), true, season.getDataId());
+        return useSeasonSteps(season, false);
+    }
+
+    /** LOAD-H3: {@link #useSeasonSteps(Season)}; {@code offRender}: the build steps off the render thread */
+    public LoadProgress useSeasonSteps(Season season, boolean offRender) {
+        return app.newGameSteps(app.getSeed(), true, season.getDataId(), offRender);
     }
 
     /**
