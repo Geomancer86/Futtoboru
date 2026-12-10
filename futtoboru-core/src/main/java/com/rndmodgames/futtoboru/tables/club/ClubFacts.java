@@ -68,6 +68,26 @@ final class ClubFacts {
         return card;
     }
 
+    /** RIVAL-MONEY: the Balance row(s): exact for the viewer's own club, else a word and a band, and the last published report's figure */
+    static final String BALANCE_NAME = "club_balance_fact";
+    static final String REPORT_NAME = "club_report_fact";
+
+    static void balanceFacts(Table table, com.rndmodgames.futtoboru.game.Futtoboru game,
+            com.rndmodgames.futtoboru.system.SaveGame save, Club club) {
+        if (club.getClubBalance() == null) {
+            return;
+        }
+        Club viewer = save == null ? null : save.getCurrentClub();
+        boolean own = viewer != null && club.getId() != null && club.getId().equals(viewer.getId());
+        String text = com.rndmodgames.futtoboru.engine.finances.PerceivedMoney.balance(save,
+                com.rndmodgames.futtoboru.game.Futtoboru.randomOf(game), viewer, club);
+        Cards.fact(table, LanguageModLoader.getValue("club_balance"), text,
+                own && club.getClubBalance().signum() < 0 ? "state.negative" : null).setName(BALANCE_NAME);
+        String report = own ? null : com.rndmodgames.futtoboru.engine.finances.PerceivedMoney.lastReport(save, club);
+        if (report != null) {
+            Cards.fact(table, "", report, null).setName(REPORT_NAME);
+        }
+    }
     /** the club's facts (name, full name, its country or state on {@code today} (W65-15, null = its own), founded) */
     static void clubFacts(Table table, Club club, java.time.LocalDate today) {
         Cards.fact(table, t("club_label_club"), club.getName());
