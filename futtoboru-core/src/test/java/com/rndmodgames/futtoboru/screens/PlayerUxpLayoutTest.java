@@ -149,6 +149,25 @@ class PlayerUxpLayoutTest extends SaveScreenHarness {
         threeCases("1965 England");
     }
 
+    /** FIX-SV-1280: the SigningView Target (era gates, steps) of another club's man fits at 1280, 1920 and 2560 */
+    @Test
+    void signingTargetFits() {
+        Career1965 run = Career1965.start();
+        game = run.game;
+        NewGameFixture.bind(application, game);
+        Player other = theirs();
+        for (int[] size : new int[][] { { 1280, 720 }, { 1920, 1080 }, { 2560, 1440 } }) {
+            String where = "target " + size[0] + "x" + size[1];
+            application.getSession().navigation().reset();
+            openScreen(size[0], size[1]);
+            show(other);
+            assertNotNull(find(SigningView.NAME), where + ": the signing view");
+            assertNotNull(find(SigningView.GATES), where + ": the Target step's gates");
+            assertFits(where);
+            noErrors(where);
+        }
+    }
+
     @Test
     void boca1965() {
         Career1965 run = Career1965.start("1965", "argentina", "boca-juniors", List.of("argentina"), false);
