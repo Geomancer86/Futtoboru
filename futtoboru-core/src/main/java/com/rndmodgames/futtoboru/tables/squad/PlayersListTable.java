@@ -150,8 +150,9 @@ public class PlayersListTable extends VisTable {
         // U-20: injury then fans, the order of the cells in the rows
         this.add(controls.heading("squad_col_injury", Column.INJURY, refresh)).width(UiTheme.size("table.squad.injury"));
         this.add(controls.heading("squad_col_fan", Column.FAN, refresh)).width(UiTheme.size("table.squad.fan")); // G-10
-        this.add(UiTooltips.tip(controls.heading("squad_col_spirits", Column.SPIRITS, refresh), // MOR-01b
-                "tip_team_sheet_spirits")).left().width(UiTheme.size("col.value"));
+        // FIX-FONT-LEAK: from Spirits on the columns scroll at 1280x720 (at the real fonts they pass the viewport)
+        this.add(UiFit.scrolling(UiTooltips.tip(controls.heading("squad_col_spirits", Column.SPIRITS, refresh), // MOR-01b
+                "tip_team_sheet_spirits"))).left().width(UiTheme.size("col.value"));
         for (Attribute a : ATTRIBUTES) {
             // U-20: an attribute is two columns, the sortable name over the value and an empty header over the change
             this.add(UiFit.scrolling(UiTooltips.tip(controls.heading(a.key(), a.column(), refresh),
@@ -206,7 +207,7 @@ public class PlayersListTable extends VisTable {
             this.add(injuryCell(player)).width(UiTheme.size("table.squad.injury"));
             // G-10, STARS-02: fan-love tier (0-5) as the crowd's stars, the tier word on hover
             this.add(fanMarker(r.fan())).left().minWidth(UiTheme.size("table.squad.fan"));
-            this.add(TeamSheetEditor.spirits(player)).left();
+            this.add(UiFit.scrolling(TeamSheetEditor.spirits(player))).left();
             for (Attribute a : ATTRIBUTES) {
                 addAttributeCell(player, a.change(), a.value().apply(player));
             }
