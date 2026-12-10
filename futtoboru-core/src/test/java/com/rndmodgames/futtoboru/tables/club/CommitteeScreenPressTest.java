@@ -169,7 +169,9 @@ class CommitteeScreenPressTest extends BaseTest {
         }
     }
 
-    /** ARG-PLAY-5: a club in Buenos Aires picks among The Standard and the Herald only, The Standard first */
+    /** ARG-PLAY-5: a club in Buenos Aires picks among the papers dated to the career year, The Standard first.
+     * The test career is 1889: The Standard (1861), La Prensa (1869), La Nacion (1870) and the Herald (1876) all
+     * existed (ARGD-06 sourced records, from/until); Clarin, Cronica, La Razon, El Grafico (1905+) did not. */
     @Test
     void anArgentineClubsPressCardListsTheBuenosAiresPapers() {
         com.rndmodgames.futtoboru.data.Country argentina = new com.rndmodgames.futtoboru.data.Country();
@@ -182,7 +184,7 @@ class CommitteeScreenPressTest extends BaseTest {
             java.util.List<String> papers = new java.util.ArrayList<>();
             String[] selected = new String[1];
             boxes(screen, papers, selected);
-            assertEquals(java.util.List.of("The Standard", "The Buenos Aires Herald"), papers);
+            assertEquals(java.util.List.of("The Standard", "La Nación", "La Prensa", "The Buenos Aires Herald"), papers);
             assertEquals("The Standard", selected[0]);
         } finally {
             stage.dispose();
