@@ -78,6 +78,9 @@ public final class SaveMigrations {
         // BRIEF-01: v19 -> v20 adds the optional game.signingBriefs (the signing briefs filed with a club's fee holder);
         // an older save holds none
         STEPS.put(19, UnaryOperator.identity());
+        // SIGN-FIX-04: v20 -> v21 adds the optional game.bidTalks (bid forms and agreed fees awaiting terms, once
+        // static memory); an older save holds none and its forms open fresh
+        STEPS.put(20, UnaryOperator.identity());
     }
 
     private SaveMigrations() {

@@ -40,6 +40,7 @@ import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.system.data.RecruitmentData;
 import com.rndmodgames.futtoboru.tables.player.Cards;
+import com.rndmodgames.futtoboru.engine.recruitment.BidTalks;
 import com.rndmodgames.futtoboru.tables.widgets.PlayerLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.localization.GameFormat;
@@ -98,6 +99,8 @@ public class CandidatesScreenTable extends VisTable {
     private boolean helpOpen;
     /** QOL2-U8: the full report of the man in the panel is open */
     private boolean reportOpen;
+    /** SIGN-FIX-01: the man whose bid form is open in the detail panel, or null */
+    private Long bidOpen;
 
     public void updateDynamicComponents() {
         this.clear();
@@ -713,12 +716,20 @@ public class CandidatesScreenTable extends VisTable {
             }
         });
         actions.add(report).left();
-        if (onList) {
+        String whyOffer = Signings.whyNot(save, currentClub, p, today.toLocalDate());
+        boolean bidRoute = Signings.bidRoute(whyOffer);
+        if (onList || bidRoute) {
             VisTextButton offer = new VisTextButton(text("signing_offer"));
             offer.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
-                    openShortlist();
+                    if (bidRoute) { // SIGN-FIX-01: another club's man is bid for: the bid form opens here, at once
+                        selected = p.getId();
+                        bidOpen = !p.getId().equals(bidOpen) ? p.getId() : null;
+                        updateDynamicComponents();
+                    } else {
+                        openShortlist();
+                    }
                 }
             });
             actions.add(offer).left();
@@ -729,6 +740,21 @@ public class CandidatesScreenTable extends VisTable {
             updateDynamicComponents();
         })).left();
         t.add(actions).left().padTop(UiTheme.space("sm")).row();
+        String pending = BidTalks.pendingLine(save, currentClub, p); // SIGN-FIX-03
+        if (pending != null) {
+            VisLabel pl = new WrapLabel(pending);
+            pl.setWrap(true);
+            pl.setName("pending-answer");
+            pl.setColor(UiTheme.color("accent"));
+            t.add(pl).left().width(inner).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+        }
+        if (bidRoute && (p.getId().equals(bidOpen) || BidTalks.agreed(save, currentClub, p) != null)) {
+            VisTable bid = BidForm.form(save, currentClub, p, today, game.random(), this::updateDynamicComponents);
+            if (bid != null) {
+                t.add(Cards.wrap(bid)).left().width(inner).minWidth(WrapLabel.narrowest())
+                        .padTop(UiTheme.space("xs")).row();
+            }
+        }
         t.add(TrialControl.build(game, save, currentClub, p, today, this::updateDynamicComponents)).left()
                 .padTop(UiTheme.space("xs")).row();
         if (reportOpen) {
