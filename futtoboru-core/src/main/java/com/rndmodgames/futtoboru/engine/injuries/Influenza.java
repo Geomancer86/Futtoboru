@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.injuries;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.temporal.ChronoUnit;
@@ -169,7 +170,7 @@ public final class Influenza {
                         Message letter = letter(club, place, struck, day, arrived);
                         String notes = constitutionNotes(game, struck);
                         if (!notes.isEmpty()) {
-                            letter.setPlainTextMessage(letter.getPlainTextMessage() + "\n" + notes);
+                            LetterTokens.append(letter, "\n" + notes);
                         }
                         messages.deliverMessage(letter);
                     }

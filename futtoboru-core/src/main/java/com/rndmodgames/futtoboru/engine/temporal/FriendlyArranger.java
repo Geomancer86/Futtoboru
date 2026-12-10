@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.temporal;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -381,7 +382,7 @@ public class FriendlyArranger {
         message.setTitle(fill(LanguageModLoader.getValue("fixture_offer_title"), from.getName(), date));
         LocalDate answerBy = com.rndmodgames.futtoboru.engine.messages.ReplyMarks
                 .invitationReplyBy(match.getMatchDateTime());
-        message.setPlainTextMessage(fill(LanguageModLoader.getValue("fixture_offer_body"), from.getName(), date,
+        LetterTokens.set(message, fill(LanguageModLoader.getValue("fixture_offer_body"), LetterTokens.club(from), date,
                 ground, FixtureOffers.describe(match.getFriendlyTerms()),
                 answerBy != null ? formatDate(answerBy.atStartOfDay()) : "")
                 + ExhibitionLetters.offerLine(DatabaseLoader.getInstance().getGameData(), match, from) // E-05 S11
@@ -1032,7 +1033,7 @@ public class FriendlyArranger {
         message.setTitle(fill(LanguageModLoader.getValue("fixture_counter_title"), from.getName(), date));
         String body = agreed ? LanguageModLoader.getValue("fixture_counter_agreed_body")
                 : LanguageModLoader.getValue("fixture_counter_refused_body");
-        message.setPlainTextMessage(fill(body, from.getName(), date, ground, agreed
+        LetterTokens.set(message, fill(body, LetterTokens.club(from), date, ground, agreed
                 ? FixtureOffers.describe(match.getFriendlyTerms())
                 : LanguageModLoader.getValue(reasonKey != null ? reasonKey : Reason.TOO_LATE.key)));
         message.setIsRead(false);
@@ -1059,7 +1060,7 @@ public class FriendlyArranger {
         message.setMessageType(type);
         message.setPriority(MessagePriority.NORMAL);
         message.setTitle(fill(LanguageModLoader.getValue(titleKey), opponent.getName(), date));
-        message.setPlainTextMessage(fill(LanguageModLoader.getValue(bodyKey), opponent.getName(), date, ground,
+        LetterTokens.set(message, fill(LanguageModLoader.getValue(bodyKey), LetterTokens.club(opponent), date, ground,
                 reason != null ? LanguageModLoader.getValue(reason.key) : ""));
         message.setIsRead(false);
         message.setIsDeleted(false);

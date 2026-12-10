@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.season;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -1042,7 +1043,7 @@ public class ReElectionManager {
         if (own != null && candidates.contains(own.getId())) {
             Message result = resultMessage(league, season, vote, own, now);
             if (!campaignLine.isEmpty()) {
-                result.setPlainTextMessage(result.getPlainTextMessage() + "\n\n" + campaignLine); // ELECT-92
+                LetterTokens.append(result, "\n\n" + campaignLine); // ELECT-92
             }
             messages.deliverMessage(result);
         } else if (own != null && !campaignLine.isEmpty()) {

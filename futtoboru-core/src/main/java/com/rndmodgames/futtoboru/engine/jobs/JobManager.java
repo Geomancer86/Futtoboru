@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.jobs;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.time.LocalDateTime;
@@ -798,7 +799,7 @@ public class JobManager {
         int standing = "job_refused_standing".equals(reasonKey)
                 ? com.rndmodgames.futtoboru.engine.career.AbroadMoves.fameAbroad(currentGame, applicant, club)
                 : applicant.getReputation();
-        message.setPlainTextMessage(LanguageModLoader.format(reasonKey, club.getName(),
+        LetterTokens.set(message, LanguageModLoader.format(reasonKey, LetterTokens.club(club),
                 standing, asked) +(why.isEmpty() ? "" : "\n\n" + why));
         message.setIsRead(false);
         message.setIsDeleted(false);
@@ -1264,13 +1265,13 @@ public class JobManager {
         if (offer.isApproach()) {
             // CAREER-03: a plain approach letter through the committee, with why they want him and the day to answer by
             message.setTitle(LanguageModLoader.format("approach_title", club.getName()));
-            message.setPlainTextMessage(LanguageModLoader.format("approach_letter", club.getName(),
+            LetterTokens.set(message, LanguageModLoader.format("approach_letter", LetterTokens.club(club),
                     Money.format(offer.getSalary()), offer.getContractLengthMonths(), approachWhy(offer),
                     com.rndmodgames.localization.GameFormat.mediumDate(offer.getExpirationDate().toLocalDate())));
         } else {
             message.setTitle(LanguageModLoader.getValue("jobs_msg_offer_title"));
-            message.setPlainTextMessage(LanguageModLoader.format("msg_job_offer_text",
-                    club.getName(), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
+            LetterTokens.set(message, LanguageModLoader.format("msg_job_offer_text",
+                    LetterTokens.club(club), Money.format(offer.getSalary()), offer.getContractLengthMonths()));
         }
         message.setIsRead(false);
         message.setIsDeleted(false);

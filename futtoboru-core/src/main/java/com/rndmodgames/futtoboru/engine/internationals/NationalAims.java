@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.internationals;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.util.List;
@@ -212,7 +213,7 @@ public final class NationalAims {
         String name = CallUps.countryName(p.country());
         Message m = letter(MSG_AIM, "nat_aim_title", "nat_aim_text", name);
         m.setTitle(LanguageModLoader.format("nat_aim_title", name, edition));
-        m.setPlainTextMessage(LanguageModLoader.format("nat_aim_text", name, edition,
+        LetterTokens.set(m, LanguageModLoader.format("nat_aim_text", CallUps.linked(p.country()), edition,
                 LanguageModLoader.getValue(levelKey(p.aimLevel()))));
         return m;
     }

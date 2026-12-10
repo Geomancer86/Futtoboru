@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.util.List;
@@ -456,7 +457,7 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                     edition, standings, currentGame.getGameDate());
             if (summary != null) {
                 // PRESS-FIN: the price line under the World option (engine/season is BOOK3PRO's: added here)
-                summary.setPlainTextMessage(summary.getPlainTextMessage() + "\n"
+                LetterTokens.append(summary, "\n" // LINK-ALL-03: keeps the spans the summary already has
                         + com.rndmodgames.futtoboru.engine.messages.PriceLine.seasonEnd(currentGame,
                                 currentGame.getGameDate().toLocalDate(),
                                 com.rndmodgames.localization.LanguageModLoader::getValue));
@@ -654,15 +655,16 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         message.setTitle(LanguageModLoader.format("msg_golden_boot_title", seasonName, scorerName));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_golden_boot_text", scorerName, league.getName(), goals))
+        content.append(LanguageModLoader.format("msg_golden_boot_text", LetterTokens.person(scorer, scorerName),
+                LetterTokens.league(league, league.getName()), goals))
                .append("\n\n");
 
         Club club = currentGame.getClubById(scorer.getCurrentClubId());
         if (club != null) {
-            content.append(LanguageModLoader.format("msg_golden_boot_club", club.getName()));
+            content.append(LanguageModLoader.format("msg_golden_boot_club", LetterTokens.club(club)));
         }
         
-        message.setPlainTextMessage(content.toString());
+        LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);
         message.setIsDeleted(false);
         
@@ -680,12 +682,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         message.setTitle(LanguageModLoader.format("msg_best_defence_title", seasonName, club.getName()));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_best_defence_text", club.getName(), league.getName()))
+        content.append(LanguageModLoader.format("msg_best_defence_text", LetterTokens.club(club),
+                LetterTokens.league(league, league.getName())))
                .append("\n\n");
         content.append(LanguageModLoader.format("msg_best_defence_conceded", club.getGoalsConceded(),
                club.getMatchesPlayed()));
         
-        message.setPlainTextMessage(content.toString());
+        LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);
         message.setIsDeleted(false);
         
@@ -703,12 +706,13 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         message.setTitle(LanguageModLoader.format("msg_league_complete_title", seasonName));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_league_complete_text", league.getName())).append("\n\n");
+        content.append(LanguageModLoader.format("msg_league_complete_text",
+                LetterTokens.league(league, league.getName()))).append("\n\n");
         content.append(LanguageModLoader.getValue("msg_final_standings")).append("\n");
 
         for (int i = 0; i < Math.min(5, standings.size()); i++) {
             Club c = standings.get(i);
-            content.append(LanguageModLoader.format("msg_standings_row", i + 1, c.getName(), c.getPoints()))
+            content.append(LanguageModLoader.format("msg_standings_row", i + 1, LetterTokens.club(c), c.getPoints()))
                    .append("\n");
         }
 
@@ -717,9 +721,9 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
 
         content.append("\n").append(LanguageModLoader.format("msg_league_complete_champions",
-                standings.get(0).getName()));
+                LetterTokens.club(standings.get(0))));
         
-        message.setPlainTextMessage(content.toString());
+        LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);
         message.setIsDeleted(false);
         
@@ -743,13 +747,14 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 dataId != null ? DatabaseLoader.getInstance().getGameData() : null, dataId);
         if ("flag".equals(honour) && (prize == null || prize.signum() == 0)) {
             // ALL-01c: the Alliance gives no money, its champions a blue silk flag
-            content.append(LanguageModLoader.format("msg_champion_flag_text", champion.getName(), league.getName()));
+            content.append(LanguageModLoader.format("msg_champion_flag_text", LetterTokens.club(champion),
+                    LetterTokens.league(league, league.getName())));
         } else {
-            content.append(LanguageModLoader.format("msg_champion_text", champion.getName(), league.getName(),
-                    Money.format(prize)));
+            content.append(LanguageModLoader.format("msg_champion_text", LetterTokens.club(champion),
+                    LetterTokens.league(league, league.getName()), Money.format(prize)));
         }
 
-        message.setPlainTextMessage(content.toString());
+        LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);
         message.setIsDeleted(false);
         
@@ -1621,8 +1626,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         msg.setMessageType("CUP_ROUND_DRAWN");
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(LanguageModLoader.format("msg_cup_round_drawn_title", name, roundName));
-        msg.setPlainTextMessage(LanguageModLoader.format("msg_cup_round_drawn_text", name, roundName, n)
-                + "\n\n" + lines.toString().trim());
+        LetterTokens.set(msg, LanguageModLoader.format("msg_cup_round_drawn_text",
+                LetterTokens.cup(cup, name), roundName, n) + "\n\n" + lines.toString().trim());
         msg.setIsRead(false);
         msg.setIsDeleted(false);
         messageManager.deliverMessage(msg);
@@ -2472,9 +2477,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
                 edition != null && edition.getName() != null ? edition.getName() : cup.getName()));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_cup_complete_text", cup.getName(), winner.getName()));
+        content.append(LanguageModLoader.format("msg_cup_complete_text", LetterTokens.cup(cup, cup.getName()),
+                LetterTokens.club(winner)));
         
-        message.setPlainTextMessage(content.toString());
+        LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);
         message.setIsDeleted(false);
         
@@ -2644,10 +2650,10 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         message.setTitle(LanguageModLoader.format("msg_cup_replay_title", cup.getName()));
 
         StringBuilder content = new StringBuilder();
-        content.append(LanguageModLoader.format("msg_cup_replay_text", cup.getName(), homeClub.getName(),
-                awayClub.getName(), formatDate(replayDate)));
+        content.append(LanguageModLoader.format("msg_cup_replay_text", LetterTokens.cup(cup, cup.getName()),
+                LetterTokens.club(homeClub), LetterTokens.club(awayClub), formatDate(replayDate)));
         
-        message.setPlainTextMessage(content.toString());
+        LetterTokens.set(message, content.toString()); // LINK-ALL-03
         message.setIsRead(false);
         message.setIsDeleted(false);
         
@@ -2751,8 +2757,8 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         msg.setMessageType(MSG_LEAGUE_DISSOLVED);
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(LanguageModLoader.format("league_dissolved_title", league.getName()));
-        msg.setPlainTextMessage(LanguageModLoader.format("league_dissolved_text", league.getName(),
-                String.valueOf(day.getYear())));
+        LetterTokens.set(msg, LanguageModLoader.format("league_dissolved_text",
+                LetterTokens.league(league, league.getName()), String.valueOf(day.getYear())));
         msg.setIsRead(false);
         msg.setIsDeleted(false);
         game.getGameEngine().getMessageManager().deliverMessage(msg);
@@ -3072,14 +3078,14 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
             com.rndmodgames.futtoboru.data.Country country = cup.getCountryId() != null
                     ? DatabaseLoader.getInstance().getCountryById(cup.getCountryId()) : null;
             String where = country != null ? country.getCommonName() : "";
-            text = LanguageModLoader.format("msg_cup_entry_other_country", edition.getName(),
-                    entry.entrants().size(), where, own.getName());
+            text = LanguageModLoader.format("msg_cup_entry_other_country", LetterTokens.cup(cup, edition.getName()),
+                    entry.entrants().size(), LetterTokens.country(country, where), LetterTokens.club(own));
             Message msg = new Message();
             msg.setCategory(MessageCategory.CUP);
             msg.setMessageType("CUP_OPENS_ABROAD");
             msg.setPriority(MessagePriority.LOW);
             msg.setTitle(LanguageModLoader.format("msg_cup_entry_title", edition.getName()));
-            msg.setPlainTextMessage(text);
+            LetterTokens.set(msg, text);
             msg.setIsRead(false);
             msg.setIsDeleted(false);
             messageManager.deliverMessage(msg);
@@ -3087,29 +3093,34 @@ Log.info(Log.ENGINE_AUTHORITY, "AuthorityManager", "Updated league edition " + e
         }
         switch (entry.reasonFor(own)) {
         case EXEMPT:
-            text = LanguageModLoader.format("msg_cup_entry_exempt", own.getName(), edition.getName(),
+            text = LanguageModLoader.format("msg_cup_entry_exempt", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()),
                     entry.qualifyingRounds(), entry.entrants().size());
             break;
         case QUALIFYING:
-            text = LanguageModLoader.format("msg_cup_entry_qualifying", own.getName(), edition.getName(),
+            text = LanguageModLoader.format("msg_cup_entry_qualifying", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()),
                     entry.qualifyingRounds(), entry.entrants().size() - entry.exempt().size(), entry.places());
             break;
         case DIRECT:
-            text = LanguageModLoader.format("msg_cup_entry_direct", own.getName(), edition.getName(),
+            text = LanguageModLoader.format("msg_cup_entry_direct", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()),
                     entry.entrants().size());
             break;
         case CUT:
-            text = LanguageModLoader.format("msg_cup_entry_cut", own.getName(), edition.getName());
+            text = LanguageModLoader.format("msg_cup_entry_cut", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()));
             break;
         default:
-            text = LanguageModLoader.format("msg_cup_entry_none", own.getName(), edition.getName());
+            text = LanguageModLoader.format("msg_cup_entry_none", LetterTokens.club(own),
+                    LetterTokens.cup(cup, edition.getName()));
             break;
         }
         Message msg = new Message();
         msg.setCategory(MessageCategory.CUP);
         msg.setPriority(MessagePriority.NORMAL);
         msg.setTitle(LanguageModLoader.format("msg_cup_entry_title", edition.getName()));
-        msg.setPlainTextMessage(text);
+        LetterTokens.set(msg, text);
         msg.setIsRead(false);
         msg.setIsDeleted(false);
         messageManager.deliverMessage(msg);

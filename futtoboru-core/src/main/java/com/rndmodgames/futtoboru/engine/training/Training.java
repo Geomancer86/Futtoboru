@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.training;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.math.BigDecimal;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
@@ -698,7 +699,7 @@ public final class Training {
                 int days = recoveryDays(game, club, lo + rng.nextInt(hi - lo + 1), rules);
                 p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
                 report.addInjury();
-                hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                hurt.add(LanguageModLoader.format("msg_training_injury_line", LetterTokens.player(p, nameOf(p)), days,
                         GameFormat.mediumDate(day.plusDays(days))));
             }
             if (fit && pmRng != null && Availability.isAvailable(p) && pmRng.nextDouble() < pmChance && pmOn) {
@@ -707,7 +708,7 @@ public final class Training {
                 int days = recoveryDays(game, club, lo + pmRng.nextInt(hi - lo + 1), rules);
                 p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
                 report.addInjury();
-                hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                hurt.add(LanguageModLoader.format("msg_training_injury_line", LetterTokens.player(p, nameOf(p)), days,
                         GameFormat.mediumDate(day.plusDays(days))));
             }
             if (ip != null && ip.chance() > 0 && Availability.isAvailable(p)) { // TR-IND: his own session's knock
@@ -718,7 +719,7 @@ public final class Training {
                     int days = recoveryDays(game, club, lo + indRng.nextInt(hi - lo + 1), rules);
                     p.setInjury(new PlayerInjury(InjuryKind.KNOCK, day.atStartOfDay(), days, null));
                     report.addInjury();
-                    hurt.add(LanguageModLoader.format("msg_training_injury_line", nameOf(p), days,
+                    hurt.add(LanguageModLoader.format("msg_training_injury_line", LetterTokens.player(p, nameOf(p)), days,
                             GameFormat.mediumDate(day.plusDays(days))));
                 }
             }
@@ -732,14 +733,14 @@ public final class Training {
             if (messages != null && club == game.getCurrentClub() && !spree.isEmpty()) {
                 StringBuilder names = new StringBuilder();
                 for (Player p : spree) {
-                    names.append(names.length() > 0 ? ", " : "").append(nameOf(p));
+                    names.append(names.length() > 0 ? ", " : "").append(LetterTokens.player(p, nameOf(p)));
                 }
                 Message m = new Message();
                 m.setCategory(MessageCategory.MATCH);
                 m.setMessageType(MSG_TRAINING_SPREE);
                 m.setPriority(MessagePriority.NORMAL);
                 m.setTitle(LanguageModLoader.format("msg_training_spree_title", GameFormat.mediumDate(day)));
-                m.setPlainTextMessage(LanguageModLoader.format("msg_training_spree_text", names.toString(),
+                LetterTokens.set(m, LanguageModLoader.format("msg_training_spree_text", names.toString(),
                         GameFormat.mediumDate(day)));
                 m.setIsRead(false);
                 m.setIsDeleted(false);
@@ -758,7 +759,7 @@ public final class Training {
             m.setMessageType(MSG_TRAINING_INJURY);
             m.setPriority(MessagePriority.NORMAL);
             m.setTitle(LanguageModLoader.format("msg_training_injury_title", GameFormat.mediumDate(day)));
-            m.setPlainTextMessage(text.toString());
+            LetterTokens.set(m, text.toString()); // LINK-ALL-03
             m.setIsRead(false);
             m.setIsDeleted(false);
             messages.deliverMessage(m);

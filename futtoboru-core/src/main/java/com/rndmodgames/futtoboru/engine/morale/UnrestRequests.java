@@ -1,5 +1,6 @@
 package com.rndmodgames.futtoboru.engine.morale;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -491,6 +492,7 @@ public final class UnrestRequests {
 
     private static Message letter(UnrestRequest r, Player p, LocalDateTime today) {
         String name = TeamSheets.nameOf(p);
+        String linked = LetterTokens.player(p, name); // LINK-ALL-03
         Message m = new Message();
         m.setCategory(MessageCategory.MATCH);
         m.setMessageType(MSG_REQUEST);
@@ -498,13 +500,13 @@ public final class UnrestRequests {
         String reason = reasonText(r.getReason());
         if (UnrestRequest.TRANSFER.equals(r.getKind())) {
             m.setTitle(LanguageModLoader.format("gp02_title", name));
-            m.setPlainTextMessage(LanguageModLoader.format(requestTextKey(reason), name, reason));
+            LetterTokens.set(m, LanguageModLoader.format(requestTextKey(reason), linked, reason));
         } else if (UnrestRequest.HOME.equals(r.getKind())) {
             m.setTitle(LanguageModLoader.format("unrest_title_home", name));
-            m.setPlainTextMessage(LanguageModLoader.format("unrest_text_home", name, reason));
+            LetterTokens.set(m, LanguageModLoader.format("unrest_text_home", linked, reason));
         } else {
             m.setTitle(LanguageModLoader.format("unrest_title_release", name));
-            m.setPlainTextMessage(LanguageModLoader.format("unrest_text_release", name, reason));
+            LetterTokens.set(m, LanguageModLoader.format("unrest_text_release", linked, reason));
         }
         m.setMessageTime(today);
         m.setIsRead(false);
