@@ -12,8 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-RED-SLOW-1210 (D31) | BOOK3PRO | `b3/FIX-RED-SLOW-1210` | 2026-12-10 |
-| SIGN-FIX-01..04 (B3 next 2c) | BOOK3PRO | `b3/SIGN-FIX` | 2026-12-10 |
-| HELP-CTX-03 (B3 next 6h) | BOOK3PRO | `b3/HELP-CTX-03` | 2026-12-10 |
+| SIGN-UX-01 (B3 next 6d) | BOOK3PRO | `b3/SIGN-UX-01` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -25,9 +24,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 2c | SIGN-FIX-01..04 (M) | From SIGN-E2E: 01 offer form from Candidates for another club's man; 02 Offer disabled for another club's man with "bid for him on his page"; 03 pending-answer line; 04 BidForm state (counter, walked away) saved, not static; plus decision 7: after an agreed fee a personal-terms step with a fair default (no silent 1.15x) | Sonnet | QOL_SIGNINGS_1210 §2, SIGN-E2E merge line |
 | 6d | SIGN-UX-01 (M) | One Signing view as a stepper (Target, Club talks, Player talks, Done), words + stars, why lines, era gates greyed with a why | Sonnet | §2, after SIGN-E2E |
-| 6h | HELP-CTX-03 (M) | After HELP-CTX-02 (19 screens with help, header tooltips + TooltipCoverageGuardTest): help for the 29 screens in help-allowlist.txt; why-aware greyed tips on Boys, Marron, ScotchProfessors, Shortlist, Trial controls; gauges/card labels on Player, Inbox, Club, Finances, Transfers; en_us/sp fragments for HELP-CTX-01/02 | Sonnet | §4 |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox, Squad, Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
