@@ -245,9 +245,71 @@ public class TeamSheetEditor extends VisTable {
         VisTable wrap = new VisTable();
         wrap.setName(BOARD_NAME);
         wrap.add(boardPanel).left();
-        add(wrap).left().colspan(2).padBottom(UiTheme.space("sm")).row();
+        VisTable into = stack != null ? stack : this;
+        into.add(wrap).left().colspan(2).padBottom(UiTheme.space("sm")).row();
         if (hadFocus && getStage() != null) {
             getStage().setKeyboardFocus(boardPanel);
+        }
+    }
+
+    /** RES-03b: where the board and the cards go while the wide layout holds them in one column beside the opponent */
+    private VisTable stack;
+
+    /** RES-03b: the next opponent beside the pitch (from 1600 design px): shape and style, form, the men to fear and out */
+    private VisTable opponentCard() {
+        if (!com.rndmodgames.futtoboru.ui.UiScale.isWide() || !editable || benchMatch == null || game == null
+                || random == null || club == null) {
+            return null;
+        }
+        boolean home = club.getId() != null && club.getId().equals(benchMatch.getHomeClubId());
+        Long otherId = home ? benchMatch.getAwayClubId() : benchMatch.getHomeClubId();
+        Club other = otherId != null ? game.getClubById(otherId) : null;
+        if (other == null) {
+            return null;
+        }
+        TeamSheet theirs = TeamSheets.preview(benchMatch, other, !home, game, random);
+        com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Card c =
+                com.rndmodgames.futtoboru.tables.match.preview.OppositionData.of(
+                        com.rndmodgames.futtoboru.engine.recruitment.ClubJudges.of(game, club, random), benchMatch, other,
+                        theirs, id -> {
+                            Club x = game.getClubById(id);
+                            return x != null ? x.getName() : null;
+                        }, p -> com.rndmodgames.futtoboru.engine.fans.FanMeter.tierOf(p, other));
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        card.setName(OPPONENT_NAME);
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(
+                LanguageModLoader.format("opp_title", c.clubName()), "subheading")).left().row();
+        float w = UiTheme.size("text.wrap.narrow");
+        if (c.shape() != null) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(LanguageModLoader.format("opp_shape_style",
+                    com.rndmodgames.futtoboru.tables.match.preview.MatchHub.shapeWord(c.shape()),
+                    LanguageModLoader.getValue(c.style().labelKey())), "text.primary")).left().width(w)
+                    .minWidth(WrapLabel.narrowest()).row();
+        }
+        oppSection(card, "opp_form", w, c.form(), c.results());
+        oppSection(card, "opp_fear", w, null, c.toFear());
+        oppSection(card, "opp_out", w, null, c.out());
+        return card;
+    }
+
+    /** the actor name of the opponent card (tests) */
+    public static final String OPPONENT_NAME = "team-sheet-opponent";
+
+    private static void oppSection(VisTable card, String headKey, float w,
+            com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text first,
+            List<com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text> more) {
+        VisLabel head = new WrapLabel(LanguageModLoader.getValue(headKey));
+        head.setColor(UiTheme.color("text.heading"));
+        card.add(head).left().padTop(UiTheme.space("sm")).row();
+        if (first != null) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(
+                    com.rndmodgames.futtoboru.tables.match.preview.OppositionData.render(first), "text.primary"))
+                    .left().width(w).minWidth(WrapLabel.narrowest()).row();
+        }
+        for (com.rndmodgames.futtoboru.tables.match.preview.OppositionData.Text t : more) {
+            card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(
+                    com.rndmodgames.futtoboru.tables.match.preview.OppositionData.render(t), "text.secondary"))
+                    .left().width(w).minWidth(WrapLabel.narrowest()).row();
         }
     }
 
@@ -268,6 +330,12 @@ public class TeamSheetEditor extends VisTable {
             return;
         }
         Map<Long, Player> squad = TeamSheets.squadById(club);
+        VisTable opponent = opponentCard(); // RES-03b
+        stack = opponent != null ? new VisTable(true) : null;
+        if (stack != null) {
+            stack.top().left();
+        }
+        VisTable into = null;
 
         // U-20: two columns of cards: the eleven and then the reserves (the squad men not on the sheet) on the left;
         // shape, style and captain with the warnings on the right
@@ -508,13 +576,14 @@ public class TeamSheetEditor extends VisTable {
             addBoard();
         }
         // FIX-FITPANE: the tactics move under the eleven when the panel is too narrow for both (960x540)
-        add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
+        into = stack != null ? stack : this;
+        into.add(new com.rndmodgames.futtoboru.ui.SideBySide(main, tactics, UiTheme.space("sm"), 0, false)).top().left()
                 .colspan(2);
         // RES-01: the second eleven of the player's club, picked by the committee unless he takes it over. Its table
         // is ~850 px wide, so it sits under both columns (beside the tactics it pushed them past a 1280x720 window)
         if (editable) {
-            row();
-            add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
+            into.row();
+            into.add(new SecondElevenCard(club, lawsDate, clubNames, () -> {
                 sheet = TeamSheets.standing(club);
                 rebuild();
                 if (onChange != null) {
@@ -523,9 +592,13 @@ public class TeamSheetEditor extends VisTable {
             }).withGame(game)).colspan(2).top().left().padTop(UiTheme.space("sm"));
             // XI2-FR: friendlies for the second eleven (arrange, cancel, how the reserves looked)
             if (game != null && game.getGameDate() != null) {
-                row();
-                add(new ReserveFriendliesCard(game, club)).colspan(2).top().left().padTop(UiTheme.space("sm"));
+                into.row();
+                into.add(new ReserveFriendliesCard(game, club)).colspan(2).top().left().padTop(UiTheme.space("sm"));
             }
+        }
+        if (stack != null) { // RES-03b: the pitch and the cards in one column, the next opponent beside them
+            add(new com.rndmodgames.futtoboru.ui.SideBySide(stack, opponent, UiTheme.space("md"), 0, false)).top().left()
+                    .colspan(2);
         }
     }
 

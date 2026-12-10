@@ -147,6 +147,13 @@ public class HistoryScreenTable extends VisTable {
             none.setWrap(true);
             none.setColor(UiTheme.color("text.secondary"));
             content.add(none).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm")).row();
+            // RES-03c: a club's first season has its own record, founding, ground and results to show
+            SaveGame first = game.getSession().getGame();
+            com.rndmodgames.futtoboru.ui.CardFlow own = com.rndmodgames.futtoboru.tables.club.FirstSeasonCards.build(
+                    game.getSession(), first != null ? first.getCurrentClub() : null, menuManager);
+            if (own != null) {
+                content.add(own).left().growX().pad(UiTheme.space("sm")).row();
+            }
             addMeetings(); // LG-1892g: a meeting is on the record before the first table is final
             return;
         }
@@ -163,13 +170,18 @@ public class HistoryScreenTable extends VisTable {
             detail.add(detailHeading(selected)).left().growX().row();
             detail.add(selected.cup ? ties(selected) : table(selected)).left().pad(UiTheme.space("xs")).row();
             com.rndmodgames.futtoboru.ui.UiFit.fit(detail); // the fixed columns give way in a 960x540 window
-            content.add(detail).left().growX().row();
-            addOfficials(selected.season);
-            content.addSeparator().pad(UiTheme.space("xs")).row();
+            if (!sideBySide()) {
+                content.add(detail).left().growX().row();
+                addOfficials(selected.season);
+                content.addSeparator().pad(UiTheme.space("xs")).row();
+            }
         }
-        heading(LanguageModLoader.getValue("history_honours"));
+        // RES-03a: from 1600 design pixels the table sits beside the honours list (no empty right half)
+        VisTable honoursBlock = sideBySide() && selected != null ? new VisTable() : content;
+        honoursBlock.top().left();
+        heading(honoursBlock, LanguageModLoader.getValue("history_honours"));
         if (shown.isEmpty()) {
-            content.add(prose(t("history_filter_none"), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs")).row();
+            honoursBlock.add(prose(t("history_filter_none"), "text.secondary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs")).row();
         }
         VisTable honours = new VisTable(true);
         List<HistoryEntry> winners = HistoryProvider.winners(shown);
@@ -221,7 +233,13 @@ public class HistoryScreenTable extends VisTable {
             }
         }
         com.rndmodgames.futtoboru.ui.UiFit.fit(honours);
-        content.add(honours).left().pad(UiTheme.space("xs")).row();
+        honoursBlock.add(honours).left().pad(UiTheme.space("xs")).row();
+        if (honoursBlock != content) {
+            content.add(new com.rndmodgames.futtoboru.ui.SideBySide(detail, honoursBlock, UiTheme.space("lg"), 0f, false))
+                    .left().growX().row();
+            addOfficials(selected.season);
+            content.addSeparator().pad(UiTheme.space("xs")).row();
+        }
         addSeasonPages();
         addMeetings(); // LG-1892g
     }
@@ -433,21 +451,30 @@ public class HistoryScreenTable extends VisTable {
     }
 
     private void heading(String text) {
+        heading(content, text);
+    }
+
+    private void heading(VisTable into, String text) {
         VisLabel label = new WrapLabel(text);
         label.setFontScale(UiTheme.fontScale("subheading"));
         label.setColor(UiTheme.color("text.heading"));
         label.setWrap(true);
-        content.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs"))
+        into.add(label).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs"))
                 .padTop(UiTheme.space("md")).padBottom(UiTheme.space("xs")).row();
+    }
+
+    /** RES-03a: the detail and the honours list side by side (a window of 1600 design pixels or more) */
+    private static boolean sideBySide() {
+        return com.rndmodgames.futtoboru.ui.UiScale.isWide();
     }
 
     /** FIX-HISTORY: column widths that sum to less than a 960x540 window's pane (the theme's widths, capped) */
     private static float club() {
-        return Math.min(UiTheme.size("col.club"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 260f : 140f) /* RES-01: room at 1600+ */;
+        return Math.min(UiTheme.size("col.club"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 190f : 140f) /* RES-01: room at 1600+ */;
     }
 
     private static float wide() {
-        return Math.min(UiTheme.size("col.wide"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 240f : 130f);
+        return Math.min(UiTheme.size("col.wide"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 200f : 130f);
     }
 
     private static float venue() {
@@ -455,7 +482,7 @@ public class HistoryScreenTable extends VisTable {
     }
 
     private static float source() {
-        return Math.max(UiTheme.size("col.short"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 140f : 80f);
+        return Math.max(UiTheme.size("col.short"), com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 110f : 80f);
     }
 
     private static String sourceLabel(HistoryEntry e) {
