@@ -22,6 +22,14 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| 1 | LOAD-H1 (D31, M) | Start-up never freezes: the splash/save-load build steps (people, seasons, clubs) run off the render thread or in <=50 ms sub-steps; the bar names the step + counts; seeded build unchanged | Opus (threads + determinism) | docs/design/PLAYTEST_70816602.md §1; producer playtest bugs 1-2 |
+| 2 | LOAD-H2 (D31, S) | Per-man DEBUG lines of data.generation off by default; one INFO line per load step with count + ms | Sonnet | same §1 |
+| 3 | TB-R0 (M) | Static mock of the final tactics board look (layout A; drawn pitch, round tokens, glow sprites, panel styling) for producer sign-off before TB-R1..R3 | Opus | §3; futtoboru-private/tactics-ui/ |
+| 4 | TB-R1 (M) | Pitch drawn into a cached texture per skin (full markings), replaces the rectangle lines in TacticBoard.draw | Sonnet | §3, after TB-R0 sign-off |
+| 5 | TB-R2 (M) | Round player tokens (club colours, place word, name plate, role pill), selected ring/shadow, drag ghost, radial fit-glow sprite, swap tween; replaces the VisTable discs | Sonnet | §3, after TB-R1 |
+| 6 | TB-R3 (M) | Panels to the mock: squad rows, inspector card, slim gauges, spacing grid + type sizes; headless screenshots at 3 sizes + layout tests | Sonnet | §3, after TB-R2 |
+| 7 | CT-01 (M) | Continue progress sink: the day loop posts day/fixtures planned/fixture done (result)/events, AI fixtures too; estimate = days and fixtures | Sonnet | §2; producer bug 3 |
+| 8 | CT-02 (M) | Continue ticker panel: target line, estimated bar, live feed (results, events) at a readable pace that skips to the end; preference to hide | Sonnet | §2, after CT-01 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
