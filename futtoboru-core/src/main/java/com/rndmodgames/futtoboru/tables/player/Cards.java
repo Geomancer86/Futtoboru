@@ -89,6 +89,16 @@ public final class Cards {
         table.row();
     }
 
+    /** UXP-03: a label: value row whose label carries the tooltip {@code tipKey} (a null key: none, as {@link #pair(VisTable, String, Actor)}) */
+    public static void pair(VisTable table, String label, Actor value, String tipKey) {
+        VisLabel key = dim(label);
+        key.setWrap(true);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(key, tipKey);
+        table.add(key).left().minWidth(UiTheme.size("col.label"));
+        table.add(value).left();
+        table.row();
+    }
+
     /** "+1.5" for "[+1.5]", "-2.0" for "[-2.0]", nothing for "[=]" (no change) or no data */
     public static String change(String display) {
         String t = display == null ? "" : display.trim();
