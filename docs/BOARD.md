@@ -22,8 +22,7 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 4 | TB-R1 (M) | Pitch drawn into a cached texture per skin (full markings), replaces the rectangle lines in TacticBoard.draw | Sonnet | §3, after TB-R0 sign-off · claimed B3 `b3/TB-R1` |
-| 5 | TB-R2 (M) | Round player tokens (club colours, place word, name plate, role pill), selected ring/shadow, drag ghost, radial fit-glow sprite, swap tween; replaces the VisTable discs | Sonnet | §3, after TB-R1 |
+| 5 | TB-R2 (M) | Round player tokens (club colours, place word, name plate, role pill), selected ring/shadow, drag ghost, radial fit-glow sprite, swap tween; replaces the VisTable discs | Sonnet | §3, after TB-R1 · claimed B3 `b3/TB-R2` |
 | 6 | TB-R3 (M) | Panels to the mock: squad rows, inspector card, slim gauges, spacing grid + type sizes; headless screenshots at 3 sizes + layout tests | Sonnet | §3, after TB-R2 |
 | 7 | ARG67-HB (D85, M) | Argentina 1967 league-size change as sourced dated format data from the folded FMT/FMT2 AFA rulings, so a seated player meets the ASM-19 HIST-BLOCK vote in a 1967 Argentina career; end-to-end test · claimed B3 `b3/ARG67-HB` | Sonnet | ASM-19 merge line; staging RB3-ARG-FMT/FMT2 |
 | 2b | SIGN-E2E (D31, M) | Headless flow tests: the player signs a man end to end (1965 England, 1967 Argentina, 1888 committee route): search -> club talks -> fee -> personal terms -> registered -> in squad/team sheet, money + letters; AI rival bid. Fix every break in the lane | Opus (saves + money) | docs/design/QOL_SIGNINGS_1210.md §1; producer: "we never signed a player" |
