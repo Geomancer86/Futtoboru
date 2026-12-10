@@ -9,6 +9,9 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.SigningBrief;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
+import com.rndmodgames.futtoboru.engine.random.RandomSource;
+import com.rndmodgames.futtoboru.engine.recruitment.BriefDesk;
 import com.rndmodgames.futtoboru.engine.recruitment.SigningBriefs;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -26,12 +29,20 @@ public final class BriefsPanel {
     public static final String NEW = "briefs-new";
     public static final String ROW_PREFIX = "briefs-row-";
     public static final String WITHDRAW_PREFIX = "briefs-withdraw-";
+    /** BRIEF-02: {@code briefs-approve-<brief>-<man>}, one click on a shortlisted man */
+    public static final String APPROVE_PREFIX = "briefs-approve-";
+    public static final String MAN_PREFIX = "briefs-man-";
 
     private BriefsPanel() {
     }
 
     /** @return the panel for the club; {@code refresh} redraws the screen after a brief is filed or withdrawn */
     public static VisTable panel(SaveGame save, Club club, Runnable refresh) {
+        return panel(save, club, com.rndmodgames.futtoboru.system.DatabaseLoader.getRandom(), refresh);
+    }
+
+    /** @return the panel for the club; the shortlist's Approve buttons work through {@code root} (BRIEF-02) */
+    public static VisTable panel(SaveGame save, Club club, RandomSource root, Runnable refresh) {
         VisTable t = new VisTable(true);
         t.setName(NAME);
         VisLabel title = new WrapLabel(LanguageModLoader.getValue("brief_panel_title"));
@@ -60,6 +71,7 @@ public final class BriefsPanel {
                 }
             });
             t.add(withdraw).right().row();
+            shortlist(t, save, b, root, refresh);
         }
         VisTextButton file = new VisTextButton(LanguageModLoader.getValue("brief_panel_new"));
         file.setName(NEW);
@@ -71,5 +83,34 @@ public final class BriefsPanel {
         });
         t.add(file).left().colspan(2).row();
         return t;
+    }
+
+    /** the desk's shortlist under a brief: each man with his stars and why, and one Approve click */
+    private static void shortlist(VisTable t, SaveGame save, SigningBrief b, RandomSource root, Runnable refresh) {
+        List<Long> men = b.shortlistIds();
+        if (men.isEmpty()) {
+            return;
+        }
+        VisLabel head = new WrapLabel(LanguageModLoader.getValue(b.isAutoSign() ? "brief_panel_auto" : "brief_panel_pick"));
+        head.setColor(UiTheme.color("text.secondary"));
+        t.add(head).left().colspan(2).growX().row();
+        for (int i = 0; i < men.size(); i++) {
+            long man = men.get(i);
+            String why = i < b.getShortlistWhy().size() ? LetterTokens.strip(b.getShortlistWhy().get(i)) : "" + man;
+            VisLabel line = new WrapLabel(why);
+            line.setName(MAN_PREFIX + b.getId() + "-" + man);
+            line.setWrap(true);
+            t.add(line).left().width(UiTheme.size("col.xwide") + UiTheme.size("col.wide")).minWidth(WrapLabel.narrowest());
+            VisTextButton approve = new VisTextButton(LanguageModLoader.getValue("brief_panel_approve"));
+            approve.setName(APPROVE_PREFIX + b.getId() + "-" + man);
+            approve.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    BriefDesk.approve(save, b, man, save.getGameDate(), root);
+                    refresh.run();
+                }
+            });
+            t.add(approve).right().row();
+        }
     }
 }

@@ -47,6 +47,18 @@ public class SigningBrief implements Serializable {
     private String holder;
     private String filedOn;
     private String status = OPEN;
+    /** BRIEF-02: the men the desk put to the secretary (player ids as text; optional on the save, none = not yet) */
+    private List<String> shortlist = new ArrayList<>();
+    /** BRIEF-02: men who refused, were lost or were passed over, never put again (player ids as text) */
+    private List<String> passed = new ArrayList<>();
+    /** BRIEF-02: the why line (marked text) of each shortlisted man, in the shortlist's order */
+    private List<String> shortlistWhy = new ArrayList<>();
+    /** BRIEF-02: the man the desk is signing now (player id as text), null when none */
+    private String chosen;
+    /** BRIEF-02: the day of the desk's last search (ISO date) */
+    private String lastSearch;
+    /** BRIEF-02: the desk has said once that it found nobody */
+    private boolean noneTold;
 
     public SigningBrief() {
     }
@@ -196,6 +208,83 @@ public class SigningBrief implements Serializable {
 
     public void setStatus(String status) {
         this.status = status;
+    }
+
+    /** @return the shortlisted men's ids, best first (never null) */
+    public List<Long> shortlistIds() {
+        return ids(shortlist);
+    }
+
+    public List<Long> passedIds() {
+        return ids(passed);
+    }
+
+    private static List<Long> ids(List<String> texts) {
+        List<Long> out = new ArrayList<>();
+        if (texts != null) {
+            for (String t : texts) {
+                out.add(Long.valueOf(t));
+            }
+        }
+        return out;
+    }
+
+    public void setShortlistIds(List<Long> men) {
+        shortlist = new ArrayList<>();
+        for (Long m : men) {
+            shortlist.add(String.valueOf(m));
+        }
+    }
+
+    /** the desk gives a man up: off the shortlist, never put again, no longer the one it is signing */
+    public void pass(Long man) {
+        if (passed == null) {
+            passed = new ArrayList<>();
+        }
+        if (!passed.contains(String.valueOf(man))) {
+            passed.add(String.valueOf(man));
+        }
+        if (shortlist != null) {
+            shortlist.remove(String.valueOf(man));
+        }
+        if (String.valueOf(man).equals(chosen)) {
+            chosen = null;
+        }
+    }
+
+    public List<String> getShortlistWhy() {
+        if (shortlistWhy == null) {
+            shortlistWhy = new ArrayList<>();
+        }
+        return shortlistWhy;
+    }
+
+    public void setShortlistWhy(List<String> whys) {
+        this.shortlistWhy = whys == null ? new ArrayList<>() : new ArrayList<>(whys);
+    }
+
+    public Long getChosen() {
+        return chosen == null ? null : Long.valueOf(chosen);
+    }
+
+    public void setChosen(Long man) {
+        this.chosen = man == null ? null : String.valueOf(man);
+    }
+
+    public String getLastSearch() {
+        return lastSearch;
+    }
+
+    public void setLastSearch(String lastSearch) {
+        this.lastSearch = lastSearch;
+    }
+
+    public boolean isNoneTold() {
+        return noneTold;
+    }
+
+    public void setNoneTold(boolean noneTold) {
+        this.noneTold = noneTold;
     }
 
     public boolean isOpen() {

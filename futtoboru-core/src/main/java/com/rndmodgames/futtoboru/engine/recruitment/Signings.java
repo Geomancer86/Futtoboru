@@ -607,6 +607,7 @@ public final class Signings {
             BetterTerms.aiDaily(game, now, root); // AIP-03 (D31): AI clubs reward a deserving regular by the same raise
             OpenToOffers.aiDaily(game, now); // SQD-03 (D31): AI clubs list a surplus man; rivals approach through Poaching
         }
+        BriefDesk.daily(game, now, root); // BRIEF-02: the recruitment desk works the open signing briefs
         keepEleven(game, now, root); // FIX-SCOTREG (D31): after the day's moves, no club is left under eleven men
     }
 

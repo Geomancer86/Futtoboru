@@ -126,14 +126,29 @@ public final class AiOffers {
         targets.sort(Comparator.comparingDouble((Target t) -> -appeal(rival, t, day)).thenComparing(t -> t.man().getId()));
     }
 
+    /**
+     * BRIEF-02 (D31, one search for every buyer): true when {@code own} is a club {@code buyer} may buy men from on the
+     * day (another club with men, a fee asked between them). The player's recruitment desk reads this too.
+     */
+    static boolean sellsTo(SaveGame game, Club buyer, Club own, LocalDate day) {
+        return own.getId() != null && !own.getId().equals(buyer.getId()) && LeagueDetail.hasMen(game, own)
+                && Poaching.feeAsked(game, buyer, own, day);
+    }
+
+    /** BRIEF-02: true when {@code p} of {@code own} may be bought by {@code buyer} (on the market, not agreed away, the gates open) */
+    static boolean buyable(SaveGame game, Club buyer, Club own, Player p, LocalDate day) {
+        return p != null && p.getId() != null && p.getPosition() != null && Poaching.onMarket(game, own, p)
+                && Registrations.pendingOf(game, p.getId()) == null // SIGN-E2E: his move is agreed already
+                && TransferGates.allowed(p, own, buyer, day);
+    }
+
     /** the men of other clubs {@code rival} needs and could bid for on the day */
     static List<Target> targets(SaveGame game, Club rival, ClubJudges judges, LocalDate day) {
         List<Target> out = new ArrayList<>();
         Club human = game.getCurrentClub();
         boolean humanFull = human != null && openTo(game, human) >= MAX_OPEN_TO_PLAYER;
         for (Club own : ContractManager.uniqueClubs(game)) {
-            if (own.getId() == null || own.getId().equals(rival.getId()) || !LeagueDetail.hasMen(game, own)
-                    || !Poaching.feeAsked(game, rival, own, day)) {
+            if (!sellsTo(game, rival, own, day)) {
                 continue;
             }
             boolean mine = Shortlists.isHuman(game, own);
@@ -141,9 +156,7 @@ public final class AiOffers {
                 continue;
             }
             for (Player p : own.getPlayers()) {
-                if (p == null || p.getId() == null || p.getPosition() == null || !Poaching.onMarket(game, own, p)
-                        || Registrations.pendingOf(game, p.getId()) != null // SIGN-E2E: his move is agreed already
-                        || !TransferGates.allowed(p, own, rival, day)) {
+                if (!buyable(game, rival, own, p, day)) {
                     continue;
                 }
                 // the player's man: only his own "will not sell" stops a bid; an AI club's: its asking price's answer
