@@ -841,6 +841,9 @@ public class GameData {
         // SUCC-01 (D83): one succession / family rule number by country and from-year (placeholder, D30)
         spec("succession_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
                 "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        // ENGREV-21b (D80, D30): the board's aims by country and from-year, the shape of a succession rule
+        spec("aims_rule", "id", "str!", "group", "str!", "key", "str!", "value", "num!", "country", "ref:country",
+                "from", "int!", "to", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         // ASM-03 (D89): a bloc rule (a club falls in the bloc when every row of that bloc holds) or a non-voting stakeholder
         spec("bloc_rule", "id", "str!", "type", "str!", "bloc", "str!", "criterion", "str", "op", "str", "value", "num",
                 "disposition", "num", "body", "str", "country", "ref:country", "from", "int!", "to", "int", "confidence",
@@ -1093,6 +1096,7 @@ public class GameData {
         PACK_FILES.put("health/treatments.json", new String[] { "treatment_option", null });
         PACK_FILES.put("career/difficulty.json", new String[] { "difficulty_mod", null });
         PACK_FILES.put("career/language_use.json", new String[] { "language_use", null });
+        PACK_FILES.put("committee/aims.json", new String[] { "aims_rule", null });
         PACK_FILES.put("career/succession.json", new String[] { "succession_rule", null });
         PACK_FILES.put("people/family.json", new String[] { "succession_rule", null });
         PACK_FILES.put("politics/blocs.json", new String[] { "bloc_rule", null });
@@ -3579,6 +3583,7 @@ public class GameData {
         case "difficulty_mod":
         case "language_use":
         case "succession_rule":
+        case "aims_rule":
         case "career_background":
         case "charity_tuning":
         case "travel_tuning":

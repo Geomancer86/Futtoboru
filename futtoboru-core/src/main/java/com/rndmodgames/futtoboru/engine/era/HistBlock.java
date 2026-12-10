@@ -169,8 +169,8 @@ public final class HistBlock {
         }
         Integer after = sourced.apply(l, meeting);
         Integer before = sourced.apply(l, meeting.minusYears(1));
-        if (after == null || after.equals(before)) {
-            return null; // no sourced change dated this year
+        if (after == null || before == null || after.equals(before)) {
+            return null; // no sourced change dated this year (the year before the data begins is no change either)
         }
         int current = l.getLeagueClubs().size();
         Proposal p = new Proposal(body.id(), comp, year, after, 1, 0, 0, 0, null);
