@@ -38,6 +38,19 @@ class ScreenUsageTest extends SaveScreenHarness {
     static final Map<String, String> NOT_YET = Map.ofEntries(
             Map.entry("match hub", "RES-03c: 76% of 1920x1080 (the hub, elevens and cards leave 1616-1920 empty); was 83% at RES-03a"));
 
+    /** RES-04: the same at 2560x1440 (1440p at 1x): at least this share */
+    static final int MIN_USE_PERCENT_1440 = 75;
+
+    /** screens not yet at 75% at 2560x1440 (few cards, so a third column has nothing to fill it); shrink-only */
+    static final Map<String, String> NOT_YET_1440 = Map.ofEntries(
+            Map.entry("menu candidates", "65%: the table ends at 1456, nothing beside it"),
+            Map.entry("menu competitions", "67%: three sections, two columns of cards"),
+            Map.entry("menu registrations", "72%: sections narrower than the stage"),
+            Map.entry("menu season_laws_menu", "66%: two or three law cards only"),
+            Map.entry("menu staff_overview_menu", "64%: two or three staff cards only"),
+            Map.entry("team sheet", "70%: XI and bench end at 1856 (FIX-RED-1210b owns the board)"),
+            Map.entry("match result with ticker", "66%: RES-03d"));
+
     private static final Set<String> EXTRA = Set.of("match hub", "match result with ticker", "team sheet",
             GameScreenId.PLAYER_DETAIL.name(), GameScreenId.LEAGUE_DETAIL.name(), GameScreenId.TACTICS.name());
 
@@ -102,8 +115,8 @@ class ScreenUsageTest extends SaveScreenHarness {
                 float top = panel.localToStageCoordinates(new Vector2(0, panel.getHeight())).y;
                 StringBuilder gaps = new StringBuilder();
                 out.put(target.name(), usePercent(stage().getRoot(), stage().getWidth(), top, gaps));
-                if (Boolean.getBoolean("res.print") && w == 1920) {
-                    System.out.println("GAPS " + target.name() + gaps);
+                if (Boolean.getBoolean("res.print") && w >= 1920) {
+                    System.out.println("GAPS " + w + " " + target.name() + gaps);
                 }
                 if (w == 1280) {
                     List<String> clipped = clippedByPanes(stage().getRoot());
@@ -133,6 +146,16 @@ class ScreenUsageTest extends SaveScreenHarness {
         for (Map.Entry<String, Integer> e : fhd.entrySet()) {
             if (e.getValue() < MIN_USE_PERCENT && !NOT_YET.containsKey(e.getKey())) {
                 errors.add(e.getKey() + " uses " + e.getValue() + "% of a 1920x1080 stage (< " + MIN_USE_PERCENT + "%)");
+            }
+        }
+        for (Map.Entry<String, Integer> e : qhd.entrySet()) {
+            if (e.getValue() < MIN_USE_PERCENT_1440 && !NOT_YET_1440.containsKey(e.getKey())) {
+                errors.add(e.getKey() + " uses " + e.getValue() + "% of a 2560x1440 stage (< " + MIN_USE_PERCENT_1440 + "%)");
+            }
+        }
+        for (String known : NOT_YET_1440.keySet()) {
+            if (qhd.getOrDefault(known, 0) >= MIN_USE_PERCENT_1440) {
+                errors.add(known + " now passes at 1440p: remove it from NOT_YET_1440");
             }
         }
         for (String known : NOT_YET.keySet()) {
