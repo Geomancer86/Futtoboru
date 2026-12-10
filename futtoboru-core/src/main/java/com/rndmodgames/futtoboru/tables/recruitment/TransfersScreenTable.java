@@ -72,7 +72,7 @@ public class TransfersScreenTable extends VisTable {
         door("registrations", "registrations", LanguageModLoader.getValue("transfers_door_registrations"),
                 GameScreenId.REGISTRATIONS);
         door("bids", "transfers_btn_bids", bidsLine, GameScreenId.REGISTRATIONS);
-        add(BriefsPanel.panel(save, currentClub, Futtoboru.randomOf(game), this::updateDynamicComponents)).left()
+        add(BriefsPanel.panel(save, currentClub, Futtoboru.randomOf(game), menuManager, this::updateDynamicComponents)).left()
                 .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("lg")).row();
     }
 

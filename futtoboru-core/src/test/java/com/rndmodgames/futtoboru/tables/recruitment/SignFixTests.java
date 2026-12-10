@@ -180,7 +180,7 @@ class SignFixTests extends ScreenHarness {
     }
 
     @Test
-    void theShortlistsOfferForAnotherClubsManIsGreyedWithAWayForward() {
+    void theShortlistsOfferForAnotherClubsManOpensTheSigningViewAtTheTarget() {
         assertTrue(Shortlists.add(game, mine, theirs, DAY));
         String why = Signings.whyNot(game, mine, theirs, DAY.toLocalDate());
         if (!Signings.bidRoute(why)) {
@@ -196,10 +196,12 @@ class SignFixTests extends ScreenHarness {
                 String where = where("shortlist offer", size);
                 VisTextButton offer = (VisTextButton) buttonLabelled(screen, LanguageModLoader.getValue("signing_offer"));
                 assertNotNull(offer, where);
-                assertTrue(offer.isDisabled(), where + ": Offer is greyed");
-                assertTrue(text(screen).contains(LanguageModLoader.getValue("signfix_offer_off")), where);
-                assertTrue(text(screen).contains(LanguageModLoader.getValue("signfix_offer_page")), where
-                        + ": a link to his page");
+                // SIGN-UX-01: one entry for every route: Offer opens the Signing view, which starts at the Target
+                assertFalse(offer.isDisabled(), where + ": Offer opens the view");
+                press(offer);
+                settle(stage);
+                assertNotNull(screen.findActor(SigningView.NAME), where + ": the Signing view");
+                assertNotNull(screen.findActor(SigningView.BEGIN), where);
                 assertFits(stage, screen, where);
             } finally {
                 stage.dispose();

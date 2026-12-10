@@ -160,8 +160,8 @@ public class PlayerDetailScreenTable extends VisTable {
             contentTable.row();
             contentTable.add(signingWhyNotCard(save, shown)).left().top().growX().pad(UiTheme.space("xs"));
             // GP-01b: the bid form: offer a fee for any registered man of another club
-            VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.BidForm.form(save, save.getCurrentClub(), shown,
-                    save.getGameDate(), futtoboru.random(), () -> updateDynamicComponents(shown));
+            VisTable bid = com.rndmodgames.futtoboru.tables.recruitment.SigningView.view(save, save.getCurrentClub(), shown,
+                    save.getGameDate(), futtoboru.random(), () -> updateDynamicComponents(shown)); // SIGN-UX-01
             if (bid != null) {
                 contentTable.row();
                 contentTable.add(Cards.wrap(bid)).left().top().growX().pad(UiTheme.space("xs"));

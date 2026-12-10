@@ -92,8 +92,7 @@ public final class BidForm {
         }
         VisTable t = new VisTable(true);
         t.setName(NAME);
-        VisLabel heading = new WrapLabel(LanguageModLoader.format("gp01b_form_title",
-                CandidateSources.name(man.getPerson()), seller.getName()));
+        VisLabel heading = new WrapLabel(LanguageModLoader.getValue("signux01_bid_head")); // no plain club/man name: the Signing view names them (LINK-ALL guard)
         heading.setColor(UiTheme.color("text.heading"));
         t.add(heading).left().colspan(3).growX().row();
         if (s.isDone()) {
@@ -169,7 +168,7 @@ public final class BidForm {
         LocalDate day = today.toLocalDate();
         String name = CandidateSources.name(man.getPerson());
         t.setName(TERMS);
-        t.add(new WrapLabel(LanguageModLoader.format("signfix_terms_head", seller.getName(), name,
+        t.add(new WrapLabel(LanguageModLoader.format("signux01_terms_head",
                 TransferMoney.sellerText(buyer, seller, s.getFee(), day),
                 s.getTermsDue() != null ? GameFormat.mediumDate(s.getTermsDue().toLocalDate()) : "?")))
                 .left().colspan(3).growX().row();
