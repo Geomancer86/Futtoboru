@@ -75,6 +75,9 @@ public final class SaveMigrations {
         // NAT-ARG67 (D88): v18 -> v19 adds the optional game.cappedHolder (the holding club of the sourced capped men);
         // an older save holds none and the holder is made lazily the first day a side's sourced pool needs it
         STEPS.put(18, UnaryOperator.identity());
+        // BRIEF-01: v19 -> v20 adds the optional game.signingBriefs (the signing briefs filed with a club's fee holder);
+        // an older save holds none
+        STEPS.put(19, UnaryOperator.identity());
     }
 
     private SaveMigrations() {
