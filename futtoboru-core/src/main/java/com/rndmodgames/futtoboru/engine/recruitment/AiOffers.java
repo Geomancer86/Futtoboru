@@ -142,6 +142,7 @@ public final class AiOffers {
             }
             for (Player p : own.getPlayers()) {
                 if (p == null || p.getId() == null || p.getPosition() == null || !Poaching.onMarket(game, own, p)
+                        || Registrations.pendingOf(game, p.getId()) != null // SIGN-E2E: his move is agreed already
                         || !TransferGates.allowed(p, own, rival, day)) {
                     continue;
                 }

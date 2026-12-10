@@ -1409,6 +1409,8 @@ public final class NewCareerBuilder {
         DatabaseLoader packDb = DatabaseLoader.getInstance();
         com.rndmodgames.futtoboru.engine.finances.PackBooks.apply(currentGame, packDb.getPackBooks(),
                 packDb::getPersonByDataId);
+        // SIGN-E2E (D31): each committee's wage band from day one, in its club's own money (a 1965 board read 40s)
+        com.rndmodgames.futtoboru.engine.committee.CommitteeManager.startBands(currentGame);
 
         // FIX-ARGREV-01 (ARGREV-12, D31): the player's club starts with the staff an AI club has (trainer, coaching posts)
         try {

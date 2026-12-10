@@ -169,6 +169,14 @@ public final class OpenBid {
             return new Answer(Outcome.GONE, null, null, LanguageModLoader.getValue("poach_counter_result_gone"));
         }
         String name = CandidateSources.name(man.getPerson());
+        // SIGN-E2E (D31): his move to another club is agreed and waits for its registration (the Council's consent):
+        // a second fee would be agreed and paid for the same man, and the later move found him gone
+        Registration agreed = Registrations.pendingOf(game, man.getId());
+        if (agreed != null && !buyer.getId().equals(agreed.getClub())) {
+            Club other = game.getClubById(agreed.getClub());
+            return reply(game, buyer, seller, man, now, name, new Answer(Outcome.GONE, null, null,
+                    LanguageModLoader.format(KEY + "agreed_elsewhere", name, other != null ? other.getName() : "?")));
+        }
         AskingPrice.Ask ask = AskingPrice.answer(game, seller, man, now);
         if (ask.pence() == null) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.NO_FEE, null, null, ask.why()));

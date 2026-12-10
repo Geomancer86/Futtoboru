@@ -35,13 +35,6 @@ public class BreadcrumbBar extends VisTable {
         left();
     }
 
-    private com.rndmodgames.futtoboru.menu.GameScreenId helpScreen;
-
-    /** HELP-CTX-01: the screen whose "?" button ends the bar (null: none); takes effect at the next {@link #show} */
-    public void setHelpScreen(com.rndmodgames.futtoboru.menu.GameScreenId screen) {
-        this.helpScreen = screen;
-    }
-
     /** Shows {@code crumbs}, oldest first. */
     public void show(List<Crumb> crumbs) {
         clearChildren();
@@ -56,10 +49,6 @@ public class BreadcrumbBar extends VisTable {
             add(label(crumb)).minWidth(UiTheme.space("none")).left();
         }
         add().growX();
-        com.kotcrab.vis.ui.widget.VisTextButton help = HelpPanel.button(helpScreen);
-        if (help != null) {
-            add(help).right().padLeft(UiTheme.space("xs"));
-        }
         invalidateHierarchy();
     }
 
