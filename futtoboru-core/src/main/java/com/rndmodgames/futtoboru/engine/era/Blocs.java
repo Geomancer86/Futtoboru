@@ -256,7 +256,20 @@ public final class Blocs {
         return refresh(game, data(), country, day);
     }
 
+    /**
+     * ASM-25 (D31): a start season's clubs may have no {@code currentLeague} set (a data-only country's, Testland's);
+     * the league that lists them is the same answer {@link Leagues#of} gives, so seat it before blocs and needs read it.
+     */
+    static void seatLeagues(SaveGame game, String country) {
+        for (Club c : clubsOf(game, country)) {
+            if (c.getCurrentLeague() == null) {
+                c.setCurrentLeague(com.rndmodgames.futtoboru.engine.season.Leagues.of(game, c));
+            }
+        }
+    }
+
     static Map<String, List<Long>> refresh(SaveGame game, Table table, String country, LocalDate day) {
+        seatLeagues(game, country);
         Map<String, List<Long>> blocs = compute(table, country, clubsOf(game, country), day);
         Map<String, String> saved = game.getBlocs();
         saved.keySet().removeIf(k -> k.startsWith(country + "/"));

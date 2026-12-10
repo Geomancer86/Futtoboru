@@ -349,6 +349,7 @@ public final class FormatProposal {
         double growth = AI_GROWTH * PresidentTraits.growth(vision);
         int size = Math.min(MAX_SIZE, base + Math.max(2, (int) Math.round(base * growth / 2) * 2));
         size -= size % 2;
+        size = Math.max(size, MIN_SIZE); // ASM-25 (D31): a league under the smallest legal size grows to it, not never
         Proposal p = new Proposal(body.id(), id, fromYear, size, 1, 0, 2, 2, null);
         // ASM-18 (D31): he weighs the same forecast the player reads, and does not table what costs more than it buys
         return FormatForecast.aiAccepts(FormatForecast.of(p, base)) ? p : null;
