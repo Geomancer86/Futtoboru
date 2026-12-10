@@ -259,6 +259,7 @@ public final class MarronCard {
         }
         VisTextButton ride = new VisTextButton(text("marron_let_ride"));
         ride.setName("marron-ride");
+        UiTooltips.tip(ride, "marron_ride_tip"); // HELP-CTX-03
         ride.addListener(changed(() -> AmateurismoMarron.letRide(lure), refresh));
         t.add(ride).left();
         return t;

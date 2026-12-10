@@ -51,6 +51,12 @@ public final class Cards {
         table.row();
     }
 
+    /** HELP-CTX-03: a section title label from bundle key {@code titleKey}, with the tip {@code tip_<titleKey>} when there is one */
+    public static VisLabel titleLabelKey(String titleKey) {
+        return com.rndmodgames.futtoboru.ui.UiTooltips.tip(titleLabel(LanguageModLoader.getValue(titleKey)),
+                com.rndmodgames.futtoboru.ui.UiTooltips.conventionTip(titleKey));
+    }
+
     /** a section title label (no hairline): for a title row inside a table of several columns */
     public static VisLabel titleLabel(String text) {
         VisLabel title = new WrapLabel(text);

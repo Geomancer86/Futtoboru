@@ -433,7 +433,7 @@ public class PlayerDetailScreenTable extends VisTable {
      */
     private void buildLanguagesSection() {
         VisTable table = new VisTable(true);
-        table.add(Cards.titleLabel(LanguageModLoader.getValue("player_languages"))).colspan(2).left();
+        table.add(Cards.titleLabelKey("player_languages")).colspan(2).left();
         table.row();
         com.rndmodgames.futtoboru.data.Person person = currentPlayer.getPerson();
         table.add(Cards.dim(LanguageModLoader.getValue("player_home_language"))).left().width(UiTheme.size("col.label"));
@@ -474,7 +474,7 @@ public class PlayerDetailScreenTable extends VisTable {
         VisTable contractTable = new VisTable(true);
         
         contractTable.row();
-        contractTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_contract_details"))).colspan(2).left().padBottom(UiTheme.space("xs"));
+        contractTable.add(Cards.titleLabelKey("player_contract_details")).colspan(2).left().padBottom(UiTheme.space("xs"));
         contractTable.row();
         
         // Get contract
@@ -1009,7 +1009,7 @@ public class PlayerDetailScreenTable extends VisTable {
         VisTable modifiersTable = new VisTable(true);
         
         modifiersTable.row();
-        modifiersTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_modifiers_title"))).colspan(2).left().padBottom(UiTheme.space("xs"));
+        modifiersTable.add(Cards.titleLabelKey("player_modifiers_title")).colspan(2).left().padBottom(UiTheme.space("xs"));
         modifiersTable.row();
         
         // Get nationality modifier
@@ -1156,7 +1156,7 @@ public class PlayerDetailScreenTable extends VisTable {
         physicalAttributesTable.clear();
         
         physicalAttributesTable.row();
-        physicalAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_physical_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        physicalAttributesTable.add(Cards.titleLabelKey("player_physical_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         physicalAttributesTable.row();
         
         addAttributeRow(physicalAttributesTable, "Acceleration", currentPlayer.getAcceleration());
@@ -1177,7 +1177,7 @@ public class PlayerDetailScreenTable extends VisTable {
         mentalAttributesTable.clear();
         
         mentalAttributesTable.row();
-        mentalAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_mental_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        mentalAttributesTable.add(Cards.titleLabelKey("player_mental_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         mentalAttributesTable.row();
         
         addAttributeRow(mentalAttributesTable, "Concentration", currentPlayer.getConcentration());
@@ -1200,7 +1200,7 @@ public class PlayerDetailScreenTable extends VisTable {
         technicalAttributesTable.clear();
         
         technicalAttributesTable.row();
-        technicalAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_technical_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        technicalAttributesTable.add(Cards.titleLabelKey("player_technical_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         technicalAttributesTable.row();
         
         addAttributeRow(technicalAttributesTable, "Dribbling", currentPlayer.getDribbling());
@@ -1227,7 +1227,7 @@ public class PlayerDetailScreenTable extends VisTable {
         goalkeeperAttributesTable.clear();
         
         goalkeeperAttributesTable.row();
-        goalkeeperAttributesTable.add(Cards.titleLabel(LanguageModLoader.getValue("player_goalkeeper_attributes"))).colspan(4).left().padBottom(UiTheme.space("xs"));
+        goalkeeperAttributesTable.add(Cards.titleLabelKey("player_goalkeeper_attributes")).colspan(4).left().padBottom(UiTheme.space("xs"));
         goalkeeperAttributesTable.row();
         
         addAttributeRow(goalkeeperAttributesTable, "Shot Stopping", currentPlayer.getShotStopping());
@@ -1471,7 +1471,7 @@ public class PlayerDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
         VisTable block = new VisTable(true);
-        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_season_block"))).colspan(3).left().padBottom(UiTheme.space("xs"));
+        block.add(Cards.titleLabelKey("player_season_block")).colspan(3).left().padBottom(UiTheme.space("xs"));
         block.row();
         PlayerDetailData.Season season = PlayerDetailData.season(club, currentPlayer, save.getGameDate().toLocalDate());
         block.add(Cards.dim(LanguageModLoader.getValue("player_season_apps"))).left().width(UiTheme.size("col.label"));
@@ -1529,7 +1529,7 @@ public class PlayerDetailScreenTable extends VisTable {
             block.row();
         }
 
-        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_match_log"))).colspan(3).left()
+        block.add(Cards.titleLabelKey("player_match_log")).colspan(3).left()
                 .padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xs"));
         java.util.List<PlayerDetailData.LogRow> rows = PlayerDetailData.log(club, currentPlayer,
                 id -> { com.rndmodgames.futtoboru.data.Club c = save.getClubById(id); return c == null ? "?" : c.getName(); },
@@ -1573,7 +1573,7 @@ public class PlayerDetailScreenTable extends VisTable {
         com.rndmodgames.futtoboru.system.SaveGame save = futtoboru.getSession().getGame();
         com.rndmodgames.futtoboru.data.Club club = squadOf(currentPlayer);
         VisTable block = new VisTable(true);
-        block.add(Cards.titleLabel(LanguageModLoader.getValue("player_career_title"))).colspan(5).left()
+        block.add(Cards.titleLabelKey("player_career_title")).colspan(5).left()
                 .padBottom(UiTheme.space("xs"));
         java.util.List<PlayerDetailData.CareerRow> rows = PlayerDetailData.career(save.getAllClubs(), currentPlayer,
                 club, save.getGameDate().toLocalDate(),

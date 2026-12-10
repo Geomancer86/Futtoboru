@@ -126,7 +126,7 @@ public class CommitteeScreenTable extends VisTable {
 
         // WHY-01b: why they feel as they do (their last causes, the place against the target, the next warning)
         VisTable why = Cards.card();
-        Cards.section(why, LanguageModLoader.getValue("committee_why_heading"), 1);
+        Cards.sectionKey(why, "committee_why_heading", 1);
         for (String line : whyLines(currentGame, club, c)) {
             why.add(Cards.prose(line, "text.primary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
@@ -137,7 +137,7 @@ public class CommitteeScreenTable extends VisTable {
 
         // FAN-01: the supporters' mood in words, with its causes (read only)
         VisTable supporters = Cards.card();
-        Cards.section(supporters, LanguageModLoader.getValue("supporters_heading"), 1);
+        Cards.sectionKey(supporters, "supporters_heading", 1);
         // D46: their mood as word + stars (exact: the crowd is heard at the gate); the figure only with "Show figures"
         int mood = club.getSupporters() != null ? club.getSupporters().getMood()
                 : com.rndmodgames.futtoboru.data.SupportersMood.EVEN;
@@ -202,7 +202,7 @@ public class CommitteeScreenTable extends VisTable {
      */
     private VisTable rulesCard(SaveGame currentGame, Club club) {
         VisTable card = Cards.card();
-        Cards.section(card, LanguageModLoader.getValue("rules_heading"), 2);
+        Cards.sectionKey(card, "rules_heading", 2);
         java.time.LocalDateTime now = currentGame.getGameDate();
         String scale = com.rndmodgames.futtoboru.engine.discipline.RuleBook.scaleOf(club);
         card.add(Cards.prose(LanguageModLoader.format("rules_posted",
@@ -246,7 +246,7 @@ public class CommitteeScreenTable extends VisTable {
         com.rndmodgames.futtoboru.engine.messages.Press.Paper chosen = pressPaperId != null && press.byId(pressPaperId) != null
                 ? press.byId(pressPaperId) : own;
         VisTable card = Cards.card();
-        Cards.section(card, LanguageModLoader.getValue("press_heading"), 2);
+        Cards.sectionKey(card, "press_heading", 2);
         card.add(Cards.prose(LanguageModLoader.getValue("press_intro"), "text.secondary")).colspan(2).left().width(wide).minWidth(WrapLabel.narrowest()).row();
         List<com.rndmodgames.futtoboru.engine.messages.Press.Paper> papers = com.rndmodgames.futtoboru.engine.messages.WeeklyPaper.pressOf(club, press).all(); // ARG-PLAY-5
         if (papers.size() > 1) {
@@ -326,7 +326,7 @@ public class CommitteeScreenTable extends VisTable {
     /** COM-01: the three motions the secretary may put (how the committee leans, or why not), then the minute book. */
     private VisTable motionsCard(SaveGame currentGame, Club club, ClubCommittee c) {
         VisTable card = Cards.card();
-        Cards.section(card, LanguageModLoader.getValue("motion_heading"), 2);
+        Cards.sectionKey(card, "motion_heading", 2);
         java.time.LocalDateTime now = currentGame.getGameDate();
         for (String kind : Motions.KINDS) {
             motionRow(card, currentGame, club, kind, now);
@@ -339,7 +339,7 @@ public class CommitteeScreenTable extends VisTable {
                     .padLeft(UiTheme.space("lg")).padBottom(UiTheme.space("sm")).row();
         }
         // GRD-01a: close-season ground works, each a motion of its own (the same vote, the same minute book)
-        Cards.section(card, LanguageModLoader.getValue("ground_works_heading"), 2);
+        Cards.sectionKey(card, "ground_works_heading", 2);
         GroundWork building = GroundWorks.underWay(club);
         if (building != null) {
             card.add(Cards.prose(LanguageModLoader.format("ground_work_under_way",
@@ -366,7 +366,7 @@ public class CommitteeScreenTable extends VisTable {
         int shown = 0;
         for (CommitteeMotion m : c.getMotions()) {
             if (shown++ == 0) {
-                Cards.section(card, LanguageModLoader.getValue("motion_minutes"), 2);
+                Cards.sectionKey(card, "motion_minutes", 2);
             }
             if (shown > 3) {
                 break;
@@ -400,7 +400,7 @@ public class CommitteeScreenTable extends VisTable {
         float indent = UiTheme.space("lg");
         float wide = UiTheme.size("text.wrap.narrow");
         VisTable card = Cards.card();
-        Cards.section(card, LanguageModLoader.getValue("ground_lease_heading"), 2);
+        Cards.sectionKey(card, "ground_lease_heading", 2);
         String who = GroundLeases.landlordText(lease);
         if (GroundLeases.owned(club)) {
             card.add(Cards.prose(LanguageModLoader.getValue("ground_lease_owned"), "text.primary")).colspan(2).left().width(wide).minWidth(WrapLabel.narrowest()).row();
@@ -508,7 +508,7 @@ public class CommitteeScreenTable extends VisTable {
         float indent = UiTheme.space("lg");
         float wide = UiTheme.size("text.wrap.narrow");
         VisTable card = Cards.card();
-        Cards.section(card, LanguageModLoader.getValue("company_heading"), 2);
+        Cards.sectionKey(card, "company_heading", 2);
         com.rndmodgames.futtoboru.data.LimitedCompany co = LimitedCompanies.of(club);
         if (co != null) {
             card.add(Cards.prose(LanguageModLoader.format("company_is", GameFormat.mediumDate(co.getIncorporatedOn().toLocalDate())),

@@ -76,7 +76,7 @@ public class ClubElectionCard {
     public VisTable build() {
         VisTable card = Cards.card();
         float wide = UiTheme.size("text.wrap.narrow");
-        Cards.section(card, LanguageModLoader.getValue("asm_club_heading"), 2);
+        Cards.sectionKey(card, "asm_club_heading", 2);
         String why = whyNot(game, club);
         if (!ClubBoardElection.elects(game, club)) {
             line(card, LanguageModLoader.getValue(why), WHY, wide);

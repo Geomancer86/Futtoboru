@@ -23,7 +23,7 @@ import com.rndmodgames.futtoboru.menu.GameScreenId;
 class HelpCoverageGuardTest extends com.rndmodgames.futtoboru.tables.ScreenHarness {
 
     /** the allowlist's size when the guard began; lower it as screens get their help, never raise it */
-    private static final int ALLOWLIST_MAX = 29;
+    private static final int ALLOWLIST_MAX = 0;
 
     private static Set<GameScreenId> allowlist() throws IOException {
         Set<GameScreenId> out = EnumSet.noneOf(GameScreenId.class);
@@ -78,6 +78,6 @@ class HelpCoverageGuardTest extends com.rndmodgames.futtoboru.tables.ScreenHarne
         bar.setHelpScreen(GameScreenId.NONE);
         bar.show(List.of());
         assertNull(bar.findActor(HelpPanel.BUTTON_NAME));
-        assertEquals(19, HelpPanel.COVERED.size());
+        assertEquals(GameScreenId.values().length - 1, HelpPanel.COVERED.size());
     }
 }

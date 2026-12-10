@@ -78,7 +78,7 @@ public class ClubDetailScreenTable extends VisTable {
         // U-20 lane D: the club's facts and the ground's facts as aligned rows in two cards, the ground's history as
         // prose, the staff posts (with status chips and Apply) on a card; below the front page (F-18)
         VisTable clubCard = Cards.card();
-        Cards.section(clubCard, LanguageModLoader.getValue("club_information"), 2);
+        Cards.sectionKey(clubCard, "club_information", 2);
         ClubFacts.clubFacts(clubCard, club, currentGame == null || currentGame.getGameDate() == null ? null
                 : currentGame.getGameDate().toLocalDate());
         if (club.getClubBalance() != null) {
@@ -92,7 +92,7 @@ public class ClubDetailScreenTable extends VisTable {
 
         VisTable details = Cards.card();
         // Staff Positions: the post, its state as a chip, Apply (or the state of the player's application)
-        Cards.section(details, LanguageModLoader.getValue("club_staff_positions"), 3);
+        Cards.sectionKey(details, "club_staff_positions", 3);
 
         if (clubStaffManager != null) {
             List<Profession> vacantPositions = clubStaffManager.getVacantPositions(club);

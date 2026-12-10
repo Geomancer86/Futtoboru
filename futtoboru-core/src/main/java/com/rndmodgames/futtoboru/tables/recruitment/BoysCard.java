@@ -111,11 +111,11 @@ public final class BoysCard {
         }
 
         VisTextButton eye = button(EYE_BUTTON, "rg16_eye", !Boy.NONE.equals(b.getStatus()),
-                () -> BoyWatch.keepAnEye(club, b), refresh);
+                () -> BoyWatch.keepAnEye(club, b), refresh, "tip_boys_eye_off", "tip_boys_eye_on");
         VisTextButton letter = button(LETTER_BUTTON, "rg16_letter", Boy.WRITTEN.equals(b.getStatus()),
-                () -> BoyWatch.writeToSchoolmaster(club, b, root), refresh);
+                () -> BoyWatch.writeToSchoolmaster(club, b, root), refresh, "tip_boys_letter_off", "tip_boys_letter_on");
         VisTextButton leave = button(LEAVE_BUTTON, "rg16_leave", Boy.NONE.equals(b.getStatus()),
-                () -> BoyWatch.leave(club, b), refresh);
+                () -> BoyWatch.leave(club, b), refresh, "tip_boys_leave_off", "tip_boys_leave_on");
         // the buttons wrap (a pair under a button) rather than ask for the width of all three
         row.add(new SideBySide(eye, new SideBySide(letter, leave, UiTheme.space("xs"), 0f, false),
                 UiTheme.space("xs"), 0f, false)).left().colspan(2).row();
@@ -123,10 +123,11 @@ public final class BoysCard {
     }
 
     private static VisTextButton button(String name, String key, boolean disabled, java.util.function.BooleanSupplier act,
-            Runnable refresh) {
+            Runnable refresh, String offKey, String onKey) {
         VisTextButton b = new VisTextButton(text(key));
         b.setName(name);
         b.setDisabled(disabled);
+        com.rndmodgames.futtoboru.ui.UiTooltips.whyOff(b, offKey, onKey); // HELP-CTX-03: why it is greyed
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
