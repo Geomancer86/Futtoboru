@@ -255,6 +255,10 @@ public class MatchPreviewScreenTable extends VisTable {
         if (extra != null) {
             extra.top().left();
         }
+        if (extra != null && opposition != null) {
+            // RES-03d: the other side at a glance, in the third pane (their form, the men to fear, the men out)
+            extra.add(otherSideGlance(opposition)).top().left().width(UiTheme.size("col.xwide") * 2f);
+        }
         cards.row();
         cards.add(OfficialsCard.card(save, match)).center().padTop(UiTheme.space("sm"));
 
@@ -285,6 +289,40 @@ public class MatchPreviewScreenTable extends VisTable {
         }
         page.row();
         page.add(new com.rndmodgames.futtoboru.ui.SideBySide(homeColumn, awayColumn, 0f, 0f, false)).center().top().padTop(UiTheme.space("sm"));
+    }
+
+    /** RES-03d: a short card of the other side for a wide window: shape and style, form, men to fear, men out */
+    private VisTable otherSideGlance(OppositionData.Card card) {
+        VisTable body = new VisTable(true);
+        body.setBackground(CompetitionUi.card());
+        body.pad(UiTheme.space("sm"));
+        body.top().left();
+        float w = UiTheme.size("col.xwide") * 2f - 2 * UiTheme.space("sm");
+        VisLabel title = new WrapLabel(LanguageModLoader.format("opp_title", card.clubName()));
+        title.setWrap(true);
+        title.setFontScale(UiTheme.fontScale("subheading"));
+        title.setColor(UiTheme.color("text.heading"));
+        body.add(title).left().width(w).row();
+        if (card.shape() != null && card.style() != null) {
+            body.add(wrapped(LanguageModLoader.format("opp_shape_style", MatchHub.shapeWord(card.shape()),
+                    LanguageModLoader.getValue(card.style().labelKey())), "text.secondary")).left().width(w).row();
+        }
+        body.add(section("opp_form")).left().row();
+        body.add(wrapped(OppositionData.render(card.form()), "text.primary")).left().width(w).row();
+        for (OppositionData.Text t : card.results()) {
+            body.add(wrapped(OppositionData.render(t), "text.secondary")).left().width(w).row();
+        }
+        body.add(section("opp_fear")).left().padTop(UiTheme.space("sm")).row();
+        for (OppositionData.Text t : card.toFear()) {
+            body.add(wrapped(OppositionData.render(t), "text.primary")).left().width(w).row();
+        }
+        if (!card.out().isEmpty()) {
+            body.add(section("opp_out")).left().padTop(UiTheme.space("sm")).row();
+            for (OppositionData.Text t : card.out()) {
+                body.add(wrapped(OppositionData.render(t), "text.primary")).left().width(w).row();
+            }
+        }
+        return body;
     }
 
     /** Competition, round, date, the ground picture, the venue and the kick-off forecast. */
