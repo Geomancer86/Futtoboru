@@ -13,7 +13,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-RED-SLOW-1210 (D31) | BOOK3PRO | `b3/FIX-RED-SLOW-1210` | 2026-12-10 |
 | RES-01 (B3 next 1) | BOOK3PRO | `b3/RES-01` | 2026-12-10 |
-| UXP-03 Player (B3 next 6i) | BOOK3PRO | `b3/UXP-03` | 2026-12-10 |
+| FIX-PERC-NAV (D31) | BOOK3PRO | `b3/FIX-PERC-NAV` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -27,7 +27,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 1 | RES-01 (M, first) | UI at 1080p and up: audit every main screen at logical 1920x1080 and 2560x1440 (headless, real careers); fix at the root: panels/tables capped near 1280 that leave empty space, type that reads tiny at 1x on 1080p, lists that hide columns they now have room for (e.g. Inbox sender, squad attributes); check Auto scale picks well on 1080p/1440p/4K monitors; a guard/layout test that main screens use >= ~80% of a 1920x1080 stage; layout tests move to 1920/2560/3840 (+1280 smoke) | Sonnet | producer 10 Dec resolution line above |
-| 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
+| 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
