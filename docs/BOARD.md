@@ -20,6 +20,7 @@ merges a card deletes its row (CLAUDE.md "Before you start"). Old rows ECO-16, C
 MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: drop it). Sources: the 1965 review gaps
 (open bugs, QoL, UI/UX per area) and MATCH_VIEWER_PLAN / MATCH_ERA_ATMOSPHERE. Numbers are `placeholder` (D30); every
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
+**OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 2b | SIGN-E2E (D31, M) | Headless flow tests: the player signs a man end to end (1965 England, 1967 Argentina, 1888 committee route): search -> club talks -> fee -> personal terms -> registered -> in squad/team sheet, money + letters; AI rival bid. Fix every break in the lane | Opus (saves + money) | docs/design/QOL_SIGNINGS_1210.md §1; producer: "we never signed a player" |

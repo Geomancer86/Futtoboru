@@ -39,3 +39,18 @@ later -> a director of football where the era has one), the player files a **bri
 - **UXP**: a pass per screen, in playtest order: Inbox, Squad, Player, Transfers/Signing, Club, League table,
   Fixtures/Results, Finances, Tactics (TB-R). Each pass: one obvious primary action, empty states that say what to do,
   consistent layout to INTERFACE_GUIDE, a headless layout test (D46).
+
+## Producer decisions (10 Dec, review round on futtoboru-private/ux-review-1210)
+Decided; build to these (no more choices pending):
+1. The brief goes to the holder of the club's transfer-fees power in that era (ClubPowers/ClubRoles): committee, chairman/board, director.
+2. The brief form shows every filter at once (position, role, age, nationality/region, attributes, fee + wage caps, deadline).
+3. The desk sends a shortlist of up to 3 (stars + why); approve in one click; "sign automatically" is a per-brief option.
+4. It reports by letters plus a "Briefs" panel on the Transfers screen.
+5. Signing is a 4-step stepper: Target, talks with his club, talks with him, Done, with a "fair offer" click.
+6. One Target entry for every route (free man, man at a home club, man abroad) plus a domestic Market tab.
+7. After an agreed fee, a personal-terms step with a fair default (no silent 1.15x wage).
+8. Links in letter text come from tokens set by the letter builders, rendered as EntityLinks (no name matching).
+9. Help is a "?" panel per screen (what / what you can do / why) plus tooltips on columns, gauges and greyed actions.
+10. Per-screen passes go in playtest order, the shared link and help widgets first.
+The review page also proposes SIGN-FIX-01..04 (offer form from Candidates, disabled Offer with a why and a way forward, pending-answer line, bid state saved) and MKT-01 (domestic Market tab): take them with SIGN-E2E.
+
