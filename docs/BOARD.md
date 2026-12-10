@@ -12,8 +12,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-RED-SLOW-1210 (D31) | BOOK3PRO | `b3/FIX-RED-SLOW-1210` | 2026-12-10 |
-| RES-01 (B3 next 1) | BOOK3PRO | `b3/RES-01` | 2026-12-10 |
 | FIX-PERC-NAV (D31) | BOOK3PRO | `b3/FIX-PERC-NAV` | 2026-12-10 |
+| RES-02 (B3 next 1) | BOOK3PRO | `b3/RES-02` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -26,7 +26,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
-| 1 | RES-01 (M, first) | UI at 1080p and up: audit every main screen at logical 1920x1080 and 2560x1440 (headless, real careers); fix at the root: panels/tables capped near 1280 that leave empty space, type that reads tiny at 1x on 1080p, lists that hide columns they now have room for (e.g. Inbox sender, squad attributes); check Auto scale picks well on 1080p/1440p/4K monitors; a guard/layout test that main screens use >= ~80% of a 1920x1080 stage; layout tests move to 1920/2560/3840 (+1280 smoke) | Sonnet | producer 10 Dec resolution line above |
+| 1 | RES-02 (M, first) | After RES-01 (CardFlow, Auto scale 1x at 1440p@100%, ScreenUsageTest >= 80% at 1920x1080 with NOT_YET allowlist): bring the 14 NOT_YET screens to 80% (Competitions, Training, Match hub, Match result, Match history, Player detail, Registrations, Authority, Candidates, Committee, Team sheet, History, Squad borderline...) with CardFlow/breakpoints; move ~30 layout tests pinned at 960x540 to 1920/2560/3840 + 1280 smoke; audit a 1965 career + New Game + Transfers | Sonnet | RES-01 merge line |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
