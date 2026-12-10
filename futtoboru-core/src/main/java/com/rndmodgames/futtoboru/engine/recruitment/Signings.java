@@ -134,8 +134,15 @@ public final class Signings {
     static final int AI_IMPROVE_ROOM = 6;
     /** AIP-02: ... and has signed fewer than this many men this season (placeholder, D30; aims at 2-5 a season) */
     static final int AI_SIGNINGS_A_SEASON = 5;
-    /** AIP-02: how much better (ability, 0-1) its judges must rate a man than the weakest regular of his line */
-    static final double AI_IMPROVE_MARGIN = 0.01;
+    /**
+     * AIP-02: how much better (ability, 0-1) its judges must rate a man than the weakest regular of his line
+     * (placeholder, D30). FIX-RED-SLOW-1210: 0.01 -> 0.005. ENGREV-17 (ba91caa6b, 9 Dec) took the gatemen's expected loss
+     * off every gate forecast, so the AI's forecasts now match the takings it books; its money and its weekly lists moved
+     * and the seeded 1888 run's League clubs fell to 1.92 men a season (23 of 24 needed), below AIP-02's 2-5 aim; the
+     * forecast change kept as right, the margin recalibrated to the aim (seed 1: 1.92 and 2.25 men a club, 2.08 a
+     * season; AI debt within FIX-AIDEBT's caps).
+     */
+    static final double AI_IMPROVE_MARGIN = 0.005;
 
     private Signings() {
     }
