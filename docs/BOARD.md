@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-RED-SLOW-1210 (D31) | BOOK3PRO | `b3/FIX-RED-SLOW-1210` | 2026-12-10 |
 | SIGN-UX-01 (B3 next 6d) | BOOK3PRO | `b3/SIGN-UX-01` | 2026-12-10 |
-| UXP-01 Inbox (B3 next 6i) | BOOK3PRO | `b3/UXP-01` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -26,7 +25,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
 | 6d | SIGN-UX-01 (M) | One Signing view as a stepper (Target, Club talks, Player talks, Done), words + stars, why lines, era gates greyed with a why | Sonnet | §2, after SIGN-E2E |
-| 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox, Squad, Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
+| 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad, Player, Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 
 ## B3 research: Argentina 1965 and after (producer 2026-12-09)
 Producer: BOOK3PRO helps the research track as much as it can, on **Argentina 1965-66 and the seasons after**, beside its 3 code lanes.
