@@ -22,6 +22,7 @@ MGR-12, C2-15 were already merged by WS (`b3/ECO-16` duplicates `ws/ECO-16`: dro
 screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards from what it finds and adds them here.
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| 1 | NAT-ARG67b (D88, S) | Capped club men shown as capped (badge + caps count) in squad lists and the national pool; selector 'why' line names the sourced caps; en_us/sp fragments for NAT-ARG67 keys · claimed B3 `b3/NAT-ARG67b` | Sonnet | NAT-ARG67 merge line |
 | 2b | SIGN-E2E (D31, M) | Headless flow tests: the player signs a man end to end (1965 England, 1967 Argentina, 1888 committee route): search -> club talks -> fee -> personal terms -> registered -> in squad/team sheet, money + letters; AI rival bid. Fix every break in the lane | Opus (saves + money) | docs/design/QOL_SIGNINGS_1210.md §1; producer: "we never signed a player" |
 | 6b | BRIEF-01 (M) | Signing brief model + form (position, role, age, nationality/region, min attributes as words/stars, fee + wage caps inside TransferBudget, deadline); filed with the era's body (committee / chairman / director) | Sonnet | §3 |
 | 6c | BRIEF-02 (M) | The recruitment desk works a brief with the AI clubs' logic (AiOffers, TransferMarkets, Signings): search, rank, negotiate inside the caps; shortlist letter (up to 3, stars + why), approve in one click or auto-sign; DelegateTrust judges it | Sonnet | §3, after BRIEF-01 + SIGN-E2E |
