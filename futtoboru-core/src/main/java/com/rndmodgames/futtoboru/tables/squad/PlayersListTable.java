@@ -180,6 +180,7 @@ public class PlayersListTable extends VisTable {
                 nameCell.add(com.rndmodgames.futtoboru.ui.FillerMark.mark()).padLeft(UiTheme.space("xs"));
             }
             nameCell.add(noteMark(player)).padLeft(UiTheme.space("xs"));
+            nameCell.add(cappedBadge(player, today.toLocalDate())).padLeft(UiTheme.space("xs")); // NAT-ARG67b
             nameCell.add(compareButton(player)).padLeft(UiTheme.space("xs")); // CMP-UI-01
             this.add(nameCell).left().width(UiTheme.size("table.squad.name"));
 
@@ -221,6 +222,15 @@ public class PlayersListTable extends VisTable {
     /** FILLER-MARK: the game data the world was built from (null in a bare test world) */
     private com.rndmodgames.futtoboru.system.data.GameData gameData() {
         return game.getSession().database() == null ? null : game.getSession().database().getGameData();
+    }
+
+    /** NAT-ARG67b: a small badge with the sourced caps a man has by the game date (empty for any other man). */
+    static VisLabel cappedBadge(Player p, java.time.LocalDate day) {
+        String text = com.rndmodgames.futtoboru.engine.internationals.NationalCapped.badge(p, day);
+        VisLabel mark = new WrapLabel(text);
+        mark.setName("capped-badge");
+        mark.setColor(UiTheme.color("text.muted"));
+        return mark;
     }
 
     /** QOL-12: a small "note" mark on a man the secretary has written about; the note is its tooltip. */

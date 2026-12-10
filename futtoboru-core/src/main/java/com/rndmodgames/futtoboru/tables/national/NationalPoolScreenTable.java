@@ -209,6 +209,11 @@ public class NationalPoolScreenTable extends VisTable {
                 save.getGameDate().toLocalDate());
         String text = LanguageModLoader.format("nat_pool_man", name(p), position, r.age(),
                 r.club() == null ? "" : r.club().getName(), PerceptionStars.withText(word, r.rating()), form);
+        String badge = com.rndmodgames.futtoboru.engine.internationals.NationalCapped.badge(p,
+                save.getGameDate().toLocalDate());
+        if (!badge.isEmpty()) { // NAT-ARG67b
+            text = text + " (" + badge + ")";
+        }
         VisLabel label = prose(text, r.named() ? "text.primary" : "text.secondary");
         row.add(label).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         row.add(new StarRating(r.rating())).left();

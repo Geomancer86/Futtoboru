@@ -270,6 +270,56 @@ public final class NationalData {
         return Collections.unmodifiableList(capped.getOrDefault(country, List.of()));
     }
 
+    /**
+     * NAT-ARG67b: how many printed line-ups (eleven and subs) up to and including {@code day} name the man with this
+     * data id, as his own capped record ({@code person}) or as the club man a record links to ({@code link}); 0 for
+     * any other man. Counted from the line-ups' dates only: a later cap is never shown.
+     */
+    public int sourcedCapsUpTo(String dataId, LocalDate day) {
+        if (dataId == null || day == null) {
+            return 0;
+        }
+        int n = 0;
+        for (LocalDate d : capDates().getOrDefault(dataId, List.of())) {
+            if (!d.isAfter(day)) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    private Map<String, List<LocalDate>> capDatesIndex;
+
+    private synchronized Map<String, List<LocalDate>> capDates() {
+        if (capDatesIndex == null) {
+            Map<String, Capped> byId = new java.util.HashMap<>();
+            for (List<Capped> list : capped.values()) {
+                for (Capped c : list) {
+                    byId.put(c.id(), c);
+                }
+            }
+            Map<String, List<LocalDate>> idx = new java.util.HashMap<>();
+            for (List<Lineup> list : lineups.values()) {
+                for (Lineup l : list) {
+                    List<String> all = new ArrayList<>(l.xi());
+                    all.addAll(l.subs());
+                    for (String capId : new java.util.LinkedHashSet<>(all)) {
+                        Capped c = byId.get(capId);
+                        if (c == null) {
+                            continue;
+                        }
+                        idx.computeIfAbsent(c.person(), k -> new ArrayList<>()).add(l.date());
+                        if (c.link() != null) {
+                            idx.computeIfAbsent(c.link(), k -> new ArrayList<>()).add(l.date());
+                        }
+                    }
+                }
+            }
+            capDatesIndex = idx;
+        }
+        return capDatesIndex;
+    }
+
     /** NAT-ARG67: the printed line-ups of {@code country} up to and including {@code day}, newest first. */
     public List<Lineup> lineupsUpTo(String country, LocalDate day) {
         List<Lineup> out = new ArrayList<>();

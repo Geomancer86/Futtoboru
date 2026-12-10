@@ -304,6 +304,14 @@ public class PlayerDetailScreenTable extends VisTable {
             infoTable.add(new WrapLabel(String.join("\n", caps))).left().growX();
             infoTable.row();
         }
+        // NAT-ARG67b: the caps the sourced line-ups print for him, counted up to today
+        String sourced = com.rndmodgames.futtoboru.engine.internationals.NationalCapped.capsLine(currentPlayer,
+                futtoboru.getSession().getGame().getGameDate().toLocalDate());
+        if (!sourced.isEmpty()) {
+            infoTable.add(Cards.dim(LanguageModLoader.getValue("nat67b_label"))).left().width(UiTheme.size("col.label"));
+            infoTable.add(new WrapLabel(sourced)).left().growX();
+            infoTable.row();
+        }
         // TRF-03: a bar on the man says who laid it, since when and why
         java.util.List<String> bars = PlayerDetailData.barLines(currentPlayer, futtoboru.getSession().getGame().getGameDate());
         if (!bars.isEmpty()) {
