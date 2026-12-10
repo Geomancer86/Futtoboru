@@ -12,7 +12,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | SIGN-FOLLOW (SigningView state saved, where-line links) | BOOK3PRO | `b3/SIGN-FOLLOW` | 2026-12-10 |
-| RES-04b (1440p: the NOT_YET_1440 screens) | BOOK3PRO | `b3/RES-04b` | 2026-12-10 |
+| RES-04c (player detail 1440p column, candidates asked wage, card tests) | BOOK3PRO | `b3/RES-04c` | 2026-12-10 |
 | FIX-FONT-LEAK (harness/skin font state leaks between screens) | BOOK3PRO | `b3/FIX-FONT-LEAK` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
