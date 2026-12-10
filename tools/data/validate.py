@@ -6403,9 +6403,15 @@ def check_board_skins(data, where: str, rep: Report):
         na = r.get("netAlpha")
         if na is not None and (not isinstance(na, (int, float)) or isinstance(na, bool) or not 0 <= na <= 1):
             rep.error(w, "`netAlpha` must be a number 0..1")
-        for k in ("chalk", "frame"):
+        for k in ("chalk", "frame", "glowAdditive"):
             if k in r and not isinstance(r[k], bool):
                 rep.error(w, f"`{k}` must be true or false")
+        for k in ("plate", "plateInk"):  # TB-R2: the name plate and its ink
+            if k in r and not (isinstance(r[k], str) and colour.fullmatch(r[k])):
+                rep.error(w, f"`{k}` must be #RRGGBB or token:<name>")
+        sf = r.get("shirtFade")  # TB-R2: how far the club's shirt fades into the ground (chalk tokens)
+        if sf is not None and (not isinstance(sf, (int, float)) or isinstance(sf, bool) or not 0 <= sf <= 1):
+            rep.error(w, "`shirtFade` must be a number 0..1")
         st = r.get("stripes")
         if st is not None and not (isinstance(st, dict) and isinstance(st.get("count"), int) and st["count"] > 0
                                    and isinstance(st.get("color"), str) and colour.fullmatch(st["color"])

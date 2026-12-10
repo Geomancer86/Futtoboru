@@ -63,6 +63,9 @@ class TacticBoardOffsetTest extends ScreenHarness {
                 // a short drag right and down the board: wider to the right (negative lateral) and deeper
                 panel.nudgeBy(SLOT, 12f, -10f);
                 settle(stage);
+                assertTrue(panel.board().token(SLOT).getActions().size > 0, where + ": the token slides (TB-R2)");
+                stage.act(1f); // TB-R2: a moved token slides over 0.15 s
+                settle(stage);
                 assertTrue(t.offsetLateral(SLOT) < 0, where + " lateral " + t.offsetLateral(SLOT));
                 assertTrue(t.offsetDepth(SLOT) < 0, where + " depth " + t.offsetDepth(SLOT));
                 assertTrue(panel.board().disc(SLOT).getX() > x0, where + ": the disc moved right");
