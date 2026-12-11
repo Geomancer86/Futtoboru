@@ -125,6 +125,9 @@ public class LoadGameDialog extends VisDialog {
             deletedAt = -1;
         } else {
             selected = SaveList.indexOf(saves, keep);
+            if (keep == null && newest() >= 0) {
+                selected = newest(); // UXP-21: the newest save that opens is the one the dialog offers first
+            }
         }
 
         build();
@@ -163,7 +166,23 @@ public class LoadGameDialog extends VisDialog {
         list.top();
         list.defaults().growX().padBottom(UiTheme.space("xxs"));
         if (saves.isEmpty()) {
-            list.add(new WrapLabel(t("load_empty"), skin.dimStyle)).pad(UiTheme.space("md"));
+            // UXP-21: an empty list says what to do: start a career
+            VisTable empty = new VisTable();
+            empty.setName("load-empty");
+            empty.defaults().left().growX();
+            empty.add(new WrapLabel(t("load_empty"), skin.headingTextStyle)).row();
+            Label hint = new WrapLabel(t("uxp21_load_empty_why"), skin.dimStyle);
+            hint.setWrap(true);
+            empty.add(hint).padTop(UiTheme.space("xs")).row();
+            TextButton fresh = skin.primary(new VisTextButton(t("uxp21_load_new_career")));
+            fresh.setName("load-new-career");
+            fresh.addListener(changed(() -> {
+                hide();
+
+                ((Futtoboru) game).changeScreen(Futtoboru.NEW_GAME_SCREEN);
+            }));
+            empty.add(fresh).left().padTop(UiTheme.space("md"));
+            list.add(empty).pad(UiTheme.space("md"));
         }
         for (int i = 0; i < saves.size(); i++) {
             list.add(row(i)).row();
@@ -239,7 +258,14 @@ public class LoadGameDialog extends VisDialog {
         String line = save.isLoadable() ? SaveSlotRow.compact(SaveSlotsData.of(save)) : reason(save.getStatus());
         Label sub = new WrapLabel(line, save.isLoadable() ? skin.smallDimStyle : skin.smallDangerStyle);
         sub.setEllipsis(true);
-        row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs"));
+        row.add(sub).left().growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("xxs")).row();
+        String played = save.isLoadable() ? SaveSlotRow.savedLine(save) : null; // UXP-21: when it was last played
+        if (played != null) {
+            Label last = new WrapLabel(played, skin.smallDimStyle);
+            last.setName("saved-line");
+            last.setEllipsis(true);
+            row.add(last).left().growX().minWidth(UiTheme.space("none"));
+        }
 
         row.addListener(new ClickListener() {
             @Override
@@ -274,6 +300,7 @@ public class LoadGameDialog extends VisDialog {
         details.defaults().left();
         SaveSummary save = current();
         loadButton.setDisabled(save == null || !save.isLoadable());
+        loadButton.setText(continueText(save)); // UXP-21: the newest save is "Continue at X, Sat 14 Sep 1965"
         deleteButton.setDisabled(save == null);
         if (save == null) {
             return;
@@ -308,6 +335,12 @@ public class LoadGameDialog extends VisDialog {
             }
             head.add(who).growX();
             details.add(head).growX().row();
+            if (selected == newest()) {
+                Label why = new WrapLabel(t("uxp21_load_newest_why"), skin.smallAccentStyle);
+                why.setName("load-primary-why");
+                why.setWrap(true);
+                details.add(why).growX().minWidth(UiTheme.space("none")).padTop(UiTheme.space("sm")).row();
+            }
         } else {
             Label name = new WrapLabel(save.getName(), skin.headingTextStyle);
             name.setEllipsis(true);
@@ -362,6 +395,27 @@ public class LoadGameDialog extends VisDialog {
     }
 
     // ------------------------------------------------------------------ actions
+
+    /** UXP-21: the row of the newest save that can be loaded (the list is newest first), -1 when none */
+    private int newest() {
+        for (int i = 0; i < saves.size(); i++) {
+            if (saves.get(i).isLoadable()) {
+                return i;
+            }
+        }
+        return -1;
+    }
+
+    /** UXP-21: "Continue at Liverpool, Sat 14 Sep 1965" on the newest save, else "Load" */
+    private String continueText(SaveSummary save) {
+        if (save == null || !save.isLoadable() || selected != newest()) {
+            return t("load");
+        }
+        String club = save.getClub() != null && !save.getClub().isEmpty() ? save.getClub() : t("menu_no_club");
+        return save.getGameDate() != null
+                ? LanguageModLoader.format("uxp21_continue_at", club, GameFormat.weekdayDate(save.getGameDate()))
+                : LanguageModLoader.format("uxp21_continue_club", club);
+    }
 
     private SaveSummary current() {
         return selected >= 0 && selected < saves.size() ? saves.get(selected) : null;

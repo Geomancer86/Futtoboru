@@ -492,7 +492,8 @@ public class SettingsScreen implements Screen {
         }
         uiScaleChoice = skin.segmented(scales, uiScaleIndex(Float.parseFloat(model.get(UI_SCALE))),
                 i -> change(UI_SCALE, scaleValue(i <= 0 ? UiScale.AUTO : UiScale.PRESET_SCALES[i - 1])));
-        row(pane, UI_SCALE, text("ui_scale"), uiScaleChoice, text("ui_scale_help"));
+        row(pane, UI_SCALE, text("ui_scale"), uiScaleChoice, // UXP-21: the why of Auto, with what it picks now
+                LanguageModLoader.format("uxp21_scale_why", UiScale.formatPercent(UiScale.currentAutoScale())));
 
         // SET-QOL: VSync and the frame limit (applied live)
         row(pane, VSYNC, text("settings_vsync"), toggle(VSYNC), text("settings_vsync_help"));
