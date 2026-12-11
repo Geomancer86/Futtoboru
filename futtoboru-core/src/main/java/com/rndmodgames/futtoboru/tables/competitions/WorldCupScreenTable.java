@@ -16,7 +16,15 @@ import com.rndmodgames.futtoboru.engine.internationals.RoundRobinTable;
 import com.rndmodgames.futtoboru.engine.internationals.Tournament;
 import com.rndmodgames.futtoboru.engine.internationals.TournamentCallUps;
 import com.rndmodgames.futtoboru.engine.internationals.WorldCupView;
+import com.rndmodgames.futtoboru.engine.internationals.NationalJob;
 import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.tables.national.NationalUx;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+import com.rndmodgames.futtoboru.ui.CardFlow;
+import com.rndmodgames.futtoboru.ui.EmptyState;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
@@ -42,11 +50,21 @@ public class WorldCupScreenTable extends VisTable {
     public static final String RR_NAME = "rr-";
     public static final String RR_CHAMPIONS_NAME = "rr-champions-";
     public static final String RR_SHARED_NAME = "rr-shared-";
+    /** UXP-30: the headline card, its primary button, its why line and its next-tie row */
+    public static final String HEAD_NAME = "wc-head";
+    public static final String PRIMARY_NAME = "wc-primary";
+    public static final String WHY_NAME = "wc-why";
+    public static final String NEXT_NAME = "wc-next";
+
+    private static final String[] FORM_KEYS = { "nat23_form_1", "nat23_form_2", "nat23_form_3", "nat23_form_4", "nat23_form_5" };
 
     private final Game game;
     private final VisTable content = new VisTable(false);
     /** a test's own tournament in place of the loaded data's */
     private Tournament.Result override;
+    private MainMenuManager menuManager;
+    /** the cards of the page being built, set side by side where the window is wide */
+    private CardFlow flow;
     /** a test's own round-robin tournaments in place of the loaded data's */
     private List<Tournament.Result> overrideRoundRobins;
 
@@ -57,6 +75,10 @@ public class WorldCupScreenTable extends VisTable {
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         add(scroll).grow().fill();
+    }
+
+    public void setMenuManager(MainMenuManager menuManager) {
+        this.menuManager = menuManager;
     }
 
     /** headless tests: show this tournament instead of the loaded data's */
@@ -83,12 +105,16 @@ public class WorldCupScreenTable extends VisTable {
         content.add(CompetitionUi.title(cup == null ? LanguageModLoader.getValue("wc_title") : cup.name(day))).padLeft(pad)
                 .padTop(pad).row();
         if (save == null || cup == null || save.getGameDate() == null) {
-            content.add(prose(LanguageModLoader.getValue("wc_none"), "text.secondary")).padLeft(pad).row();
+            content.add(new EmptyState(LanguageModLoader.getValue("wc_none"), LanguageModLoader.getValue("uxp30_wc_none_why"),
+                    menuManager == null ? null : LanguageModLoader.getValue("uxp30_wc_none_go"),
+                    () -> menuManager.setActiveMainScreen(GameScreenId.COMPETITIONS))).padLeft(pad).padTop(pad).left().row();
             return;
         }
         LocalDate today = save.getGameDate().toLocalDate();
+        flow = new CardFlow(UiTheme.space("sm")).columnCap(640f);
         if (cup.roundRobin()) {
             roundRobins(save, today, pad);
+            content.add(flow).padLeft(pad).padTop(UiTheme.space("md")).left().growX().row();
             content.add().height(UiTheme.space("lg")).row();
             return; // only round-robins in the data: their tables are the page
         }
@@ -102,32 +128,25 @@ public class WorldCupScreenTable extends VisTable {
             champions.setName(CHAMPIONS_NAME);
             content.add(champions).padLeft(pad).padTop(UiTheme.space("xs")).row();
         }
-        roundRobins(save, today, pad);
+        headline(save, view, today);
         yourMen(save, view, pad);
         for (WorldCupView.Group g : view.groups()) {
-            VisTable card = new VisTable(true);
-            card.setName(GROUP_NAME + g.name());
-            card.top().left();
-            card.add(CompetitionUi.heading(LanguageModLoader.format("wc_group", g.name()))).growX().left().row();
+            VisTable card = NationalUx.card(GROUP_NAME + g.name(), LanguageModLoader.format("wc_group", g.name()));
             card.add(table(g)).left().padTop(UiTheme.space("xxs")).row();
             for (WorldCupView.Line l : g.lines()) {
-                card.add(line(l)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                        .padLeft(UiTheme.space("md")).row();
+                card.add(line(l)).left().growX().minWidth(WrapLabel.narrowest()).row();
             }
-            content.add(card).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            flow.with(card);
         }
         for (WorldCupView.Stage s : view.stages()) {
-            VisTable card = new VisTable(true);
-            card.setName(STAGE_NAME + s.stage());
-            card.top().left();
-            card.add(CompetitionUi.heading(stageTitle(s.stage()))).growX()
-                    .left().row();
+            VisTable card = NationalUx.card(STAGE_NAME + s.stage(), stageTitle(s.stage()));
             for (WorldCupView.Line l : s.lines()) {
-                card.add(line(l)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                        .padLeft(UiTheme.space("md")).row();
+                card.add(line(l)).left().growX().minWidth(WrapLabel.narrowest()).row();
             }
-            content.add(card).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            flow.with(card);
         }
+        roundRobins(save, today, pad);
+        content.add(flow).padLeft(pad).padTop(UiTheme.space("md")).left().growX().row();
         content.add().height(UiTheme.space("lg")).row();
     }
 
@@ -139,10 +158,7 @@ public class WorldCupScreenTable extends VisTable {
                 continue;
             }
             RoundRobinTable table = RoundRobinTable.of(r, today);
-            VisTable block = new VisTable(true);
-            block.setName(RR_NAME + r.competition());
-            block.top().left();
-            block.add(CompetitionUi.heading(r.name(today))).growX().left().row();
+            VisTable block = NationalUx.card(RR_NAME + r.competition(), r.name(today));
             block.add(rrTable(r, table)).left().padTop(UiTheme.space("xxs")).row();
             if (table.complete()) {
                 List<String> names = new ArrayList<>();
@@ -151,29 +167,24 @@ public class WorldCupScreenTable extends VisTable {
                         ? LanguageModLoader.format("nat10_shared", String.join(", ", names))
                         : LanguageModLoader.format("nat10_champions", String.join(", ", names)), "state.winner");
                 champions.setName(RR_CHAMPIONS_NAME + r.competition());
-                block.add(champions).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                        .padLeft(UiTheme.space("md")).row();
-            } else {
-                block.add(prose(LanguageModLoader.getValue("nat10_unfinished"), "text.secondary")).left()
-                        .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md"))
+                block.add(champions).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX()
                         .row();
+            } else {
+                NationalUx.line(block, LanguageModLoader.getValue("nat10_unfinished"), "text.secondary");
             }
             boolean goals = table.goalsDecide();
-            block.add(prose(LanguageModLoader.format("nat10_rule_points", table.pointsForWin()) + " "
-                    + LanguageModLoader.getValue(goals ? "nat10_rule_goals" : "nat10_rule_shared"), "text.secondary"))
-                    .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                    .padLeft(UiTheme.space("md")).row();
+            NationalUx.line(block, LanguageModLoader.format("nat10_rule_points", table.pointsForWin()) + " "
+                    + LanguageModLoader.getValue(goals ? "nat10_rule_goals" : "nat10_rule_shared"), "text.secondary");
             for (WorldCupView.Group g : WorldCupView.of(r, today).groups()) {
                 for (WorldCupView.Line l : g.lines()) {
-                    block.add(line(l)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                            .padLeft(UiTheme.space("md")).row();
+                    block.add(line(l)).left().growX().minWidth(WrapLabel.narrowest()).row();
                 }
             }
-            content.add(block).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+            flow.with(block);
         }
     }
 
-    private static VisTable rrTable(Tournament.Result r, RoundRobinTable table) {
+    private VisTable rrTable(Tournament.Result r, RoundRobinTable table) {
         VisTable t = new VisTable();
         t.add(CompetitionUi.header("", Align.left)).width(UiTheme.size("col.label")).left();
         for (String h : new String[] { "wc_col_p", "wc_col_w", "wc_col_d", "wc_col_l", "wc_col_f", "wc_col_a", "wc_col_pts" }) {
@@ -183,7 +194,7 @@ public class WorldCupScreenTable extends VisTable {
         for (RoundRobinTable.Line l : table.lines()) {
             Tournament.Row row = l.row();
             VisTable name = new VisTable();
-            name.add(new WrapLabel(CallUps.countryName(row.country()))).left();
+            name.add(NationalUx.side(menuManager, row.country())).left();
             if (l.shared()) {
                 VisLabel mark = prose(LanguageModLoader.getValue("nat10_shared_tag"), "state.winner");
                 mark.setName(RR_SHARED_NAME + r.competition() + "-" + row.country());
@@ -199,34 +210,142 @@ public class WorldCupScreenTable extends VisTable {
         return t;
     }
 
-    /** "Your men": the called-up men of the player's club, their side, played or not */
+    /** "Your men": the called-up men of the player's club as links, their side, played or not */
     private void yourMen(SaveGame save, WorldCupView view, float pad) {
         Club club = save.getCurrentClub();
-        List<String> lines = new ArrayList<>();
+        VisTable card = NationalUx.card(MEN_NAME, LanguageModLoader.getValue("wc_men"));
+        int count = 0;
         if (club != null && club.getPlayers() != null) {
             for (Player p : club.getPlayers()) {
                 if (p != null && p.getWorldCupSide() != null) {
-                    lines.add(LanguageModLoader.format(p.isWorldCupPlayed() ? "wc_man_played" : "wc_man_squad",
-                            TournamentCallUps.full(p), CallUps.countryName(p.getWorldCupSide())));
+                    count++;
+                    NationalUx.row(card, EntityLink.toPlayer(menuManager, p, TournamentCallUps.full(p)),
+                            NationalUx.piece(LanguageModLoader.getValue(p.isWorldCupPlayed() ? "uxp30_man_played"
+                                    : "uxp30_man_squad"), "text.secondary"),
+                            NationalUx.side(menuManager, p.getWorldCupSide()));
                 }
             }
         }
-        VisTable card = new VisTable(true);
-        card.setName(MEN_NAME);
-        card.top().left();
-        card.add(CompetitionUi.heading(LanguageModLoader.getValue("wc_men"))).growX().left().row();
-        if (lines.isEmpty()) {
-            card.add(prose(LanguageModLoader.getValue("wc_men_none"), "text.secondary")).left()
-                    .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("md")).row();
+        if (count == 0) {
+            NationalUx.line(card, LanguageModLoader.getValue("wc_men_none"), "text.secondary");
+            NationalUx.line(card, LanguageModLoader.getValue("uxp30_wc_men_why"), "text.secondary");
+        } else {
+            NationalUx.line(card, LanguageModLoader.format("uxp30_wc_men_cost", count, club.getName()), "text.secondary");
         }
-        for (String l : lines) {
-            card.add(prose(l, "text.primary")).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                    .padLeft(UiTheme.space("md")).row();
-        }
-        content.add(card).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(card);
     }
 
-    private static VisTable table(WorldCupView.Group g) {
+    /** UXP-30: the side the career follows: its post, else its club's country */
+    private static String followed(SaveGame save) {
+        String country = NationalJob.country(save);
+        if (country == null && save.getCurrentClub() != null && save.getCurrentClub().getCountry() != null) {
+            country = save.getCurrentClub().getCountry().getDataId();
+        }
+        return country;
+    }
+
+    private static boolean in(WorldCupView.Line l, String country) {
+        return country.equals(l.home()) || country.equals(l.away());
+    }
+
+    /** the first card: where the followed side stands, what it needs, its next tie, and the one button */
+    private void headline(SaveGame save, WorldCupView view, LocalDate today) {
+        String country = followed(save);
+        boolean post = NationalJob.country(save) != null;
+        WorldCupView.Group group = null;
+        if (country != null) {
+            for (WorldCupView.Group g : view.groups()) {
+                for (Tournament.Row r : g.table()) {
+                    if (r.country().equals(country)) {
+                        group = g;
+                    }
+                }
+            }
+        }
+        String side = country == null ? "" : CallUps.countryName(country);
+        VisTable card = NationalUx.card(HEAD_NAME, LanguageModLoader.format("uxp30_wc_head", side));
+        String why;
+        if (group == null) {
+            NationalUx.line(card, LanguageModLoader.format("uxp30_wc_absent", side), "text.primary");
+            why = LanguageModLoader.getValue("uxp30_wc_absent_why");
+        } else {
+            List<Tournament.Row> table = group.table();
+            int pos = 0;
+            Tournament.Row mine = null;
+            for (int i = 0; i < table.size(); i++) {
+                if (table.get(i).country().equals(country)) {
+                    pos = i + 1;
+                    mine = table.get(i);
+                }
+            }
+            int size = table.size();
+            int stars = size < 2 ? 3 : 5 - Math.round((pos - 1) * 4f / (size - 1));
+            String word = LanguageModLoader.getValue(FORM_KEYS[stars - 1]);
+            NationalUx.line(card, LanguageModLoader.format("uxp30_wc_stand", side, pos, size, group.name(), mine.points(),
+                    mine.played()) + " " + PerceptionStars.withText(word, PerceptionStars.whole(stars)), "text.primary");
+            int advance = advancing(view);
+            boolean done = table.stream().allMatch(r -> r.played() >= size - 1);
+            boolean knockout = view.stages().stream().anyMatch(st -> st.lines().stream().anyMatch(l -> l.home() != null));
+            if (advance > 0 && done && knockout) {
+                boolean through = view.stages().stream().anyMatch(st -> st.lines().stream().anyMatch(l -> in(l, country)));
+                NationalUx.line(card, LanguageModLoader.format(through ? "uxp30_wc_through" : "uxp30_wc_out", side),
+                        through ? "state.winner" : "text.secondary");
+            } else if (advance > 0) {
+                NationalUx.line(card, LanguageModLoader.format("uxp30_wc_need", advance, size - 1 - mine.played(),
+                        LanguageModLoader.getValue(pos <= advance ? "uxp30_wc_need_in" : "uxp30_wc_need_out")),
+                        "text.secondary");
+            }
+            WorldCupView.Line next = nextTie(view, country);
+            if (next != null) {
+                String other = country.equals(next.home()) ? next.away() : next.home();
+                VisLabel when = NationalUx.piece(LanguageModLoader.format("uxp30_wc_next", next.date().toString()),
+                        "text.primary");
+                when.setName(NEXT_NAME);
+                NationalUx.row(card, when, other == null
+                        ? NationalUx.piece(LanguageModLoader.getValue("wc_tbd"), "text.secondary")
+                        : NationalUx.side(menuManager, other),
+                        NationalUx.piece(next.venue() == null ? "" : next.venue(), "text.secondary"));
+            }
+            why = LanguageModLoader.getValue(post ? "uxp30_wc_why_post" : "uxp30_wc_why_nopost");
+        }
+        VisLabel whyLabel = NationalUx.prose(why, "text.secondary");
+        whyLabel.setName(WHY_NAME);
+        card.add(whyLabel).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
+        if (menuManager != null) {
+            card.add(NationalUx.primary(PRIMARY_NAME, LanguageModLoader.getValue("uxp30_wc_go"),
+                    () -> menuManager.setActiveMainScreen(GameScreenId.NATIONAL_DESK))).left().row();
+        }
+        flow.with(card);
+    }
+
+    /** how many of a group go through: the sides of the first knockout round over the groups, from the data */
+    private static int advancing(WorldCupView view) {
+        if (view.groups().isEmpty() || view.stages().isEmpty()) {
+            return 0;
+        }
+        return view.stages().get(0).lines().size() * 2 / view.groups().size();
+    }
+
+    /** the first match not yet played of {@code country}, groups first */
+    private static WorldCupView.Line nextTie(WorldCupView view, String country) {
+        for (WorldCupView.Group g : view.groups()) {
+            for (WorldCupView.Line l : g.lines()) {
+                if (!l.played() && in(l, country)) {
+                    return l;
+                }
+            }
+        }
+        for (WorldCupView.Stage st : view.stages()) {
+            for (WorldCupView.Line l : st.lines()) {
+                if (!l.played() && l.home() != null && in(l, country)) {
+                    return l;
+                }
+            }
+        }
+        return null;
+    }
+
+    private VisTable table(WorldCupView.Group g) {
         VisTable t = new VisTable();
         t.add(CompetitionUi.header("", Align.left)).width(UiTheme.size("col.label")).left();
         for (String h : new String[] { "wc_col_p", "wc_col_w", "wc_col_d", "wc_col_l", "wc_col_f", "wc_col_a", "wc_col_pts" }) {
@@ -234,7 +353,7 @@ public class WorldCupScreenTable extends VisTable {
         }
         t.row();
         for (Tournament.Row r : g.table()) {
-            t.add(new WrapLabel(CallUps.countryName(r.country()))).width(UiTheme.size("col.label")).left();
+            t.add(NationalUx.side(menuManager, r.country())).width(UiTheme.size("col.label")).left();
             for (int v : new int[] { r.played(), r.won(), r.drawn(), r.lost(), r.goalsFor(), r.goalsAgainst(), r.points() }) {
                 t.add(new WrapLabel(String.valueOf(v), Align.right)).width(UiTheme.size("col.short")).right();
             }
@@ -243,26 +362,29 @@ public class WorldCupScreenTable extends VisTable {
         return t;
     }
 
-    /** one match: the result once played, else the day and venue (sides "to be decided" while unknown) */
-    private static VisLabel line(WorldCupView.Line l) {
-        String home = l.home() == null ? LanguageModLoader.getValue("wc_tbd") : CallUps.countryName(l.home());
-        String away = l.away() == null ? LanguageModLoader.getValue("wc_tbd") : CallUps.countryName(l.away());
-        String text;
+    /** one match: the day, the two sides as links and the result once played, else the venue (sides "to be decided") */
+    private VisTable line(WorldCupView.Line l) {
+        VisLabel home = l.home() == null ? NationalUx.piece(LanguageModLoader.getValue("wc_tbd"), "text.secondary")
+                : NationalUx.side(menuManager, l.home());
+        VisLabel away = l.away() == null ? NationalUx.piece(LanguageModLoader.getValue("wc_tbd"), "text.secondary")
+                : NationalUx.side(menuManager, l.away());
+        String color = l.played() ? "text.primary" : "text.secondary";
+        VisTable out = new VisTable();
+        String tail;
+        VisLabel middle;
         if (l.played()) {
-            text = LanguageModLoader.format("wc_result", l.date().toString(), home, l.homeGoals(), l.awayGoals(), away);
-            if (l.lots()) {
-                text += " " + LanguageModLoader.format("wc_lots", CallUps.countryName(l.winner()));
-            } else if (l.replay()) {
-                text += " " + LanguageModLoader.getValue("wc_replay");
-            } else if (l.extraTime()) {
-                text += " " + LanguageModLoader.getValue("wc_aet");
-            }
+            middle = NationalUx.piece(l.homeGoals() + "-" + l.awayGoals(), color);
+            tail = l.lots() ? LanguageModLoader.format("wc_lots", CallUps.countryName(l.winner()))
+                    : l.replay() ? LanguageModLoader.getValue("wc_replay")
+                            : l.extraTime() ? LanguageModLoader.getValue("wc_aet") : "";
         } else {
-            text = LanguageModLoader.format("wc_fixture", l.date().toString(), home, away, l.venue() == null ? "" : l.venue());
+            middle = NationalUx.piece(LanguageModLoader.getValue("uxp30_wc_v"), color);
+            tail = l.venue() == null ? "" : l.venue();
         }
-        VisLabel label = prose(text, l.played() ? "text.primary" : "text.secondary");
-        label.setName(LINE_NAME + l.id());
-        return label;
+        NationalUx.row(out, NationalUx.piece(l.date().toString() + ":", color), home, middle, away,
+                NationalUx.piece(tail, "text.secondary"));
+        out.setName(LINE_NAME + l.id());
+        return out;
     }
 
     private static String stageTitle(String stage) {
