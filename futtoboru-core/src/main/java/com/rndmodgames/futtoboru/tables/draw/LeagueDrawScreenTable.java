@@ -40,6 +40,10 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
  */
 public class LeagueDrawScreenTable extends VisTable {
 
+    /** UXP-29b: the card of the clubs in the bag (tests) */
+    public static final String BAG_NAME = "draw-bag";
+    public static final String DECIDES_NAME = "draw-decides";
+
     private Futtoboru game;
     private SaveGame currentGame;
     private MainMenuManager menuManager;
@@ -293,6 +297,11 @@ public class LeagueDrawScreenTable extends VisTable {
             .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
         com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
         flow.setName(DrawTie.FLOW_NAME);
+        if (!allRevealed) { // UXP-29b: what the draw decides, before it is made
+            flow.columnCap(780f);
+            flow.with(decidesCard());
+            flow.with(bagCard(currentGame.getCurrentClub()));
+        }
         if (tieCard != null) {
             flow.with(tieCard);
         }
@@ -329,6 +338,52 @@ public class LeagueDrawScreenTable extends VisTable {
         contentTable.add().height(UiTheme.space("lg")).row();
     }
     
+    /** UXP-29b: what the draw decides: the first match day, how many clubs are in the bag, and the way on */
+    private VisTable decidesCard() {
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        card.setName(DECIDES_NAME);
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(LanguageModLoader.getValue("uxp27b_draw_bag_title"),
+                "heading")).left().row();
+        Match firstDay = allFixtures.get(0);
+        int count = 0;
+        for (Club c : selectedLeague.getLeagueClubs()) {
+            count += c != null && c.getName() != null ? 1 : 0;
+        }
+        for (String line : new String[] {
+                LanguageModLoader.format("uxp27b_draw_bag_first", firstDay.getMatchDateTime() != null
+                        ? GameFormat.mediumDate(firstDay.getMatchDateTime()) : LanguageModLoader.getValue("draw_tba")),
+                LanguageModLoader.format("uxp27b_draw_bag_clubs", count) }) {
+            card.add(new WrapLabel(line)).left().growX().minWidth(WrapLabel.narrowest()).row();
+        }
+        return card;
+    }
+
+    /** UXP-29b: the clubs in the bag as links with their standing (words + stars), and the first match day */
+    private VisTable bagCard(Club own) {
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        card.setName(BAG_NAME);
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.heading(LanguageModLoader.getValue("uxp27b_draw_bag_clubs_title"),
+                "heading")).colspan(4).left().row();
+        List<Club> clubs = new ArrayList<>();
+        for (Club c : selectedLeague.getLeagueClubs()) {
+            if (c != null && c.getName() != null) {
+                clubs.add(c);
+            }
+        }
+        int i = 0;
+        for (Club c : clubs) {
+            card.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, c, c.getName())).left().top().growX()
+                    .padRight(UiTheme.space("sm"));
+            card.add(own != null && own.getId() != null && own.getId().equals(c.getId()) ? new VisTable()
+                    : com.rndmodgames.futtoboru.tables.jobs.JobBoardScreenTable.standing(currentGame, own, c)).left().growX()
+                    .padRight(UiTheme.space("md"));
+            if (++i % 2 == 0) {
+                card.row();
+            }
+        }
+        return card;
+    }
+
     /**
      * Mark the draw message as read and non-mandatory
      * This allows time advancement to continue

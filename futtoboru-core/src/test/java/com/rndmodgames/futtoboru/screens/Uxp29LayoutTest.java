@@ -172,9 +172,12 @@ class Uxp29LayoutTest extends SaveScreenHarness {
             VisTextButton primary = find(DrawTie.PRIMARY_NAME);
             if (primary != null) {
                 assertNull(find(DrawTie.TIE_NAME), where + ": no tie before the bag is opened");
-                // before the bag is opened there is no list to lay out: no floor yet, the floor holds once the ties are out
+                // UXP-29b: the bag card (clubs as links, the first match day) fills the page before the draw is made
+                assertNotNull(find(com.rndmodgames.futtoboru.tables.draw.LeagueDrawScreenTable.BAG_NAME), where + ": the bag");
+                assertTrue(visible(stage().getRoot(), EntityLink.class).size() >= 3, where + ": the clubs are links");
                 assertFits(where);
                 noErrors(where);
+                use(where + " before the draw", size[0]);
                 press(primary);
                 frame();
             }

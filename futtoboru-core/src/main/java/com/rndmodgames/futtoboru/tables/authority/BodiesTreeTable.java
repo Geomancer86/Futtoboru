@@ -333,6 +333,7 @@ public class BodiesTreeTable extends VisTable {
         t.defaults().left();
         float w = CompetitionUi.PARAGRAPH_WIDTH;
         float used = 0;
+        int inRow = 0;
         for (String action : lobbying.actions()) {
             VisTextButton button = new VisTextButton(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.era.Lobby.buttonKey(action)));
             button.setName(LOBBY_BUTTON + b.id() + "/" + bloc + "/" + action);
@@ -346,11 +347,13 @@ public class BodiesTreeTable extends VisTable {
                     }
                 }
             });
-            if (used + button.getPrefWidth() > w && used > 0) { // wrap into the next row, never wider than the box
+            if ((used + button.getPrefWidth() > w || inRow >= 3) && used > 0) { // UXP-27b: three to a row; the skin widens the buttons after this measure // wrap into the next row, never wider than the box
                 t.row();
                 used = 0;
+                inRow = 0;
             }
             t.add(button).left();
+            inRow++;
             used += button.getPrefWidth() + UiTheme.space("xs");
         }
         return t;
