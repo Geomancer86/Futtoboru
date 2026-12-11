@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.data.Message;
 import com.rndmodgames.futtoboru.engine.discipline.DisciplineCases;
 import com.rndmodgames.futtoboru.engine.finances.Money;
+import com.rndmodgames.futtoboru.tables.inbox.LetterNotes;
 import com.rndmodgames.futtoboru.engine.messages.MessageManager;
 import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -28,6 +29,9 @@ public final class DisciplineLetterActions {
     public static final String DRINK_BUTTON = "drink-";
     /** Actor name of the settled drink case's line. */
     public static final String DRINK_DONE = "drink-done";
+
+    /** Actor name of a plain case's button: this + the answer's name. */
+    public static final String BUTTON = "discipline-";
 
     private DisciplineLetterActions() {
     }
@@ -56,12 +60,15 @@ public final class DisciplineLetterActions {
         if (c.isDrinkChoice()) {
             return drinkChoices(game, c, letter, messages, refresh);
         }
-        t.add(button(LanguageModLoader.getValue("discipline_accept"), DisciplineCases.Answer.ACCEPT, game, c, letter,
-                messages, refresh));
-        t.add(button(LanguageModLoader.format("discipline_fine", Money.format(c.getFine())),
-                DisciplineCases.Answer.FINE, game, c, letter, messages, refresh));
-        t.add(button(LanguageModLoader.getValue("discipline_leave_out"), DisciplineCases.Answer.LEAVE_OUT, game, c,
-                letter, messages, refresh));
+        // UXP-15b: three answers stack, each with what it does to the man, the purse and his place
+        t.add(LetterNotes.choice(button(LanguageModLoader.getValue("discipline_accept"), DisciplineCases.Answer.ACCEPT,
+                game, c, letter, messages, refresh), LanguageModLoader.getValue("uxp15b_disc_accept"))).left().row();
+        t.add(LetterNotes.choice(button(LanguageModLoader.format("discipline_fine", Money.format(c.getFine())),
+                DisciplineCases.Answer.FINE, game, c, letter, messages, refresh),
+                LanguageModLoader.format("uxp15b_disc_fine", Money.format(c.getFine())))).left().row();
+        t.add(LetterNotes.choice(button(LanguageModLoader.getValue("discipline_leave_out"),
+                DisciplineCases.Answer.LEAVE_OUT, game, c, letter, messages, refresh),
+                LanguageModLoader.getValue("uxp15b_disc_leave_out"))).left().row();
         return t;
     }
 
@@ -108,6 +115,7 @@ public final class DisciplineLetterActions {
             VisLabel why = new WrapLabel(o.possible() ? LanguageModLoader.getValue(DrinkHabits.whyKey(choice))
                     : LanguageModLoader.getValue(o.whyNot()));
             why.setColor(UiTheme.color("text.secondary"));
+            why.setName(LetterNotes.NOTE_PREFIX + b.getName()); // UXP-15b: this is the button's consequence line
             box.add(why).left().colspan(5).padBottom(UiTheme.space("xs")).row();
         }
         DisciplineCases.Answer advice = DrinkHabits.advise(club, p);
@@ -121,6 +129,7 @@ public final class DisciplineLetterActions {
     private static VisTextButton button(String text, DisciplineCases.Answer answer, SaveGame game, DisciplineCase c,
             Message letter, MessageManager messages, Runnable refresh) {
         VisTextButton b = new VisTextButton(text);
+        b.setName(BUTTON + answer.name());
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

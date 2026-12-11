@@ -21,6 +21,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class UnrestLetterActions {
 
+    /** Actor name of an answer's button: this + the answer's name. */
+    public static final String BUTTON_NAME = "unrest-";
+
     private UnrestLetterActions() {
     }
 
@@ -38,20 +41,32 @@ public final class UnrestLetterActions {
         }
         VisLabel note = new WrapLabel();
         if (UnrestRequest.TRANSFER.equals(r.getKind())) { // GP-02: only list him or refuse
-            t.add(button("gp02_btn_list", UnrestRequests.Answer.LIST, game, r, letter, messages, refresh, note));
-            t.add(button("unrest_btn_refuse", UnrestRequests.Answer.REFUSE, game, r, letter, messages, refresh, note));
-            t.row();
-            t.add(note).colspan(2).left();
+            stack(t, "gp02_btn_list", UnrestRequests.Answer.LIST, game, r, letter, messages, refresh, note);
+            stack(t, "unrest_btn_refuse", UnrestRequests.Answer.REFUSE, game, r, letter, messages, refresh, note);
+            t.add(note).left();
             return t;
         }
-        t.add(button("unrest_btn_release", UnrestRequests.Answer.RELEASE, game, r, letter, messages, refresh, note));
-        t.add(button("unrest_btn_terms", UnrestRequests.Answer.TERMS, game, r, letter, messages, refresh, note));
-        t.add(button("unrest_btn_promise", UnrestRequests.Answer.PROMISE, game, r, letter, messages, refresh, note));
-        t.add(button("unrest_btn_list", UnrestRequests.Answer.LIST, game, r, letter, messages, refresh, note));
-        t.add(button("unrest_btn_refuse", UnrestRequests.Answer.REFUSE, game, r, letter, messages, refresh, note));
-        t.row();
-        t.add(note).colspan(5).left();
+        for (UnrestRequests.Answer a : new UnrestRequests.Answer[] { UnrestRequests.Answer.RELEASE,
+                UnrestRequests.Answer.TERMS, UnrestRequests.Answer.PROMISE, UnrestRequests.Answer.LIST,
+                UnrestRequests.Answer.REFUSE }) {
+            stack(t, "unrest_btn_" + a.name().toLowerCase(java.util.Locale.ROOT), a, game, r, letter, messages, refresh,
+                    note);
+        }
+        t.add(note).left();
         return t;
+    }
+
+    /** UXP-15b: the answers stack, each with what it does (fixed text per answer) */
+    private static void stack(VisTable t, String textKey, UnrestRequests.Answer a, SaveGame game, UnrestRequest r,
+            Message letter, MessageManager messages, Runnable refresh, VisLabel note) {
+        t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(button(textKey, a, game, r, letter, messages, refresh, note),
+                LanguageModLoader.getValue(switch (a) {
+                    case RELEASE -> "uxp15b_unrest_release";
+                    case TERMS -> "uxp15b_unrest_terms";
+                    case PROMISE -> "uxp15b_unrest_promise";
+                    case LIST -> "uxp15b_unrest_list";
+                    default -> "uxp15b_unrest_refuse";
+                }))).left().row();
     }
 
     private static String done(String answer) {
@@ -71,6 +86,7 @@ public final class UnrestLetterActions {
     private static VisTextButton button(String textKey, UnrestRequests.Answer answer, SaveGame game, UnrestRequest r,
             Message letter, MessageManager messages, Runnable refresh, VisLabel note) {
         VisTextButton b = new VisTextButton(LanguageModLoader.getValue(textKey));
+        b.setName(BUTTON_NAME + answer.name());
         b.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {

@@ -312,7 +312,8 @@ public final class SigningForm {
             t.add(c).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
         int counter = TransferMoney.pence(rival, own, a.getOfferedPence()) + COUNTER_OVER * 12; // TRF-09: our money
-        t.add(button(LanguageModLoader.format("poach_counter", termsMoney(counter)),
+        t.add(noted("approach-counter", "uxp15b_poach_counter", LanguageModLoader.format("poach_counter",
+                termsMoney(counter)), // UXP-15b: what each answer does, under its button
                 () -> {
                     String result = Poaching.counter(save, a, counter, today);
                     int shown = Signings.SENT_BAND.equals(result) && a.getCounterPence() != null
@@ -323,7 +324,8 @@ public final class SigningForm {
                         toaster.accept(text);
                     }
                 }, refresh)).left();
-        t.add(button(text("poach_let_go"), () -> Poaching.letGo(a), refresh)).left();
+        t.add(noted("approach-let-go", "uxp15b_poach_let_go", text("poach_let_go"), () -> Poaching.letGo(a),
+                refresh)).left().top();
         return t;
     }
 
@@ -399,24 +401,27 @@ public final class SigningForm {
                     toaster.accept(said);
                 }
             };
-            buttons.add(button(text("fee_accept"), () -> say.accept(AiOffers.accept(save, a, today)), refresh)).left();
-            buttons.add(button(LanguageModLoader.format("fee_ask", fee.apply(ask)),
-                    () -> say.accept(AiOffers.counter(save, a, ask, today)), refresh)).left();
-            buttons.add(button(text("gp01c_will_not_sell_button"),
-                    () -> say.accept(AiOffers.willNotSell(save, a, today)), refresh)).left();
+            buttons.add(noted("fee-accept", "uxp15b_fee_accept_offer", text("fee_accept"),
+                    () -> say.accept(AiOffers.accept(save, a, today)), refresh)).left().top();
+            buttons.add(noted("fee-ask", "uxp15b_fee_ask", LanguageModLoader.format("fee_ask", fee.apply(ask)),
+                    () -> say.accept(AiOffers.counter(save, a, ask, today)), refresh)).left().top();
+            buttons.add(noted("fee-will-not-sell", "uxp15b_fee_will_not_sell", text("gp01c_will_not_sell_button"),
+                    () -> say.accept(AiOffers.willNotSell(save, a, today)), refresh)).left().top();
             t.add(buttons).left().colspan(4).row();
             return;
         }
-        buttons.add(button(text("fee_accept"), () -> Poaching.letGo(a), refresh)).left();
-        buttons.add(button(LanguageModLoader.format("fee_ask", fee.apply(ask)), () -> {
+        buttons.add(noted("fee-accept", "uxp15b_fee_accept", text("fee_accept"), () -> Poaching.letGo(a), refresh))
+                .left().top();
+        buttons.add(noted("fee-ask", "uxp15b_fee_ask", LanguageModLoader.format("fee_ask", fee.apply(ask)), () -> {
             String result = Poaching.askFee(save, a, ask, day);
             String said = Poaching.askAnswer(result, fee.apply(ask), day);
             ANSWERS.put(a.getId(), said);
             if (toaster != null) {
                 toaster.accept(said);
             }
-        }, refresh)).left();
-        buttons.add(button(text("fee_refuse"), () -> Poaching.refuseFee(a), refresh)).left();
+        }, refresh)).left().top();
+        buttons.add(noted("fee-refuse", "uxp15b_fee_refuse", text("fee_refuse"), () -> Poaching.refuseFee(a), refresh))
+                .left().top();
         t.add(buttons).left().colspan(4).row();
     }
 
@@ -591,6 +596,13 @@ public final class SigningForm {
             }
         });
         return b;
+    }
+
+    /** UXP-15b: a named button with its one-line consequence under it (three across the letter's reading width) */
+    private static VisTable noted(String name, String noteKey, String label, Runnable action, Runnable refresh) {
+        VisTextButton b = button(label, action, refresh);
+        b.setName(name);
+        return com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(b, LanguageModLoader.getValue(noteKey), UiTheme.size("text.wrap") / 3f);
     }
 
     private static String money(int pence) {

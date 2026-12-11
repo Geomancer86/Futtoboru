@@ -180,22 +180,70 @@ final class LetterContext {
             date.setColor(UiTheme.color("text.secondary"));
             t.add(date).left().colspan(3);
         }
+        VisLabel competition = competitionLink(game, match, menu); // UXP-15b: the league or cup it counts for
+        if (competition != null) {
+            t.row();
+            t.add(competition).left().colspan(3);
+        }
         return t;
     }
 
-    /** the match a friendly invitation letter is about (its action data is the match's id), or null */
-    private static Match matchOf(SaveGame game, Message m) {
-        if (!com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.MESSAGE_INVITATION.equals(m.getMessageType())
+    /** the match's league or cup as a link, or null for a friendly (it belongs to no competition) */
+    private static VisLabel competitionLink(SaveGame game, Match match, MessageView.Opener menu) {
+        Long id = match.getCompetitionId();
+        if (id == null) {
+            return null;
+        }
+        if (game.getAllCups() != null) {
+            for (com.rndmodgames.futtoboru.data.Competition cup : game.getAllCups()) {
+                if (cup != null && id.equals(cup.getId()) && cup.getName() != null) {
+                    return new EntityLink(cup.getName(), () -> {
+                        if (menu != null) {
+                            menu.cup(cup);
+                        }
+                    });
+                }
+            }
+        }
+        for (com.rndmodgames.futtoboru.data.League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(game)) {
+            if (league != null && id.equals(league.getId()) && league.getName() != null) {
+                return new EntityLink(league.getName(), () -> {
+                    if (menu != null) {
+                        menu.league(league);
+                    }
+                });
+            }
+        }
+        return null;
+    }
+
+    /** the letters whose action data is a match's id: the friendly's offer and its answers, a result and a preview */
+    private static final java.util.Set<String> MATCH_LETTERS = java.util.Set.of(
+            com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.MESSAGE_INVITATION,
+            com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.MESSAGE_ACCEPTED,
+            com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.MESSAGE_DECLINED,
+            com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.MESSAGE_CANCELLED,
+            com.rndmodgames.futtoboru.engine.temporal.FriendlyArranger.MESSAGE_LAPSED, "MATCH_RESULT", "MATCH_PREVIEW");
+
+    /** the match a fixture or result letter is about (its action data is the match's id, played or not), or null */
+    static Match matchOf(SaveGame game, Message m) {
+        if (m.getMessageType() == null || !MATCH_LETTERS.contains(m.getMessageType())
                 || !(m.getActionData() instanceof Number id)) {
             return null;
         }
         for (Club club : game.getAllClubs()) {
-            if (club == null || club.getProposedMatches() == null) {
+            if (club == null) {
                 continue;
             }
-            for (Match x : club.getProposedMatches()) {
-                if (x != null && x.getId() != null && x.getId() == id.longValue()) {
-                    return x;
+            for (java.util.List<Match> list : java.util.Arrays.asList(club.getProposedMatches(),
+                    club.getScheduledMatches(), club.getPlayedMatches())) {
+                if (list == null) {
+                    continue;
+                }
+                for (Match x : list) {
+                    if (x != null && x.getId() != null && x.getId() == id.longValue()) {
+                        return x;
+                    }
                 }
             }
         }

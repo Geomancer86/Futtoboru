@@ -50,8 +50,11 @@ public final class ClubRescueActions {
             return t;
         }
         VisTable buttons = new VisTable(true);
-        buttons.add(button(game, era, true, "club_rescue_accept", letter, staff, refresh));
-        buttons.add(button(game, era, false, "club_rescue_refuse", letter, staff, refresh));
+        float half = UiTheme.size("text.wrap") / 2f;
+        buttons.add(LetterNotes.choice(button(game, era, true, "club_rescue_accept", letter, staff, refresh),
+                LanguageModLoader.getValue("uxp15b_rescue_accept"), half)).left().top();
+        buttons.add(LetterNotes.choice(button(game, era, false, "club_rescue_refuse", letter, staff, refresh),
+                LanguageModLoader.getValue("uxp15b_rescue_refuse"), half)).left().top();
         t.add(buttons).left().row();
         VisLabel why = new WrapLabel(LanguageModLoader.getValue("club_rescue_why"));
         why.setWrap(true);
