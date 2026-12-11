@@ -11,9 +11,10 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| UXP-27 Last menu screens: job board, applications, club browser, authorities, national desk | BOOK3PRO | `b3/UXP-27` | 2026-12-11 |
 | UXP-29b (offers + league/cup draw usage to the 80% floor, cup draw stars) | BOOK3PRO | `b3/UXP-29b` | 2026-12-11 |
 | ARG67-20 (D85 REG-FEED: regional league places earn the Regional, as sourced) | BOOK3PRO | `b3/ARG67-20` | 2026-12-11 |
+| ARG67-21 (D85 REG-DATA-FULL: sourced regional club lists 1967-68, held-out interior clubs) | BOOK3PRO | `b3/ARG67-21` | 2026-12-11 |
+| RB3-ARG-PLAZAS (D85 research: how each liga chose its Torneo Regional plazas 1967-72) | BOOK3PRO | `b3/RB3-ARG-PLAZAS` | 2026-12-11 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS

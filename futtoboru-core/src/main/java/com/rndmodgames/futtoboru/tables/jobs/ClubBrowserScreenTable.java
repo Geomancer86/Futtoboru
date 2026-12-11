@@ -22,6 +22,7 @@ import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Country;
+import com.rndmodgames.futtoboru.data.Person;
 import com.rndmodgames.futtoboru.engine.jobs.ClubStaffManager;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -41,7 +42,7 @@ import com.rndmodgames.futtoboru.ui.UiTheme;
 public class ClubBrowserScreenTable extends VisTable {
 
     /** STARS-03: name, country, standing, open posts, actions */
-    private static final int COLUMNS = 5;
+    private static final int COLUMNS = 6;
     
     Game game;
     SaveGame currentGame;
@@ -50,16 +51,22 @@ public class ClubBrowserScreenTable extends VisTable {
     MainMenuManager menuManager;
     
     /** UX-02: one club's line, with the figure behind its standing words (sort key only, never shown) */
-    record ClubRow(Club club, String name, String country, float standing, int open) {
+    record ClubRow(Club club, String name, String country, String league, float standing, int open) {
     }
 
     private final SortableList<ClubRow> sorter = new SortableList<>(List.of(
             SortableList.Column.<ClubRow>of("name", "jobs_club_name", Comparator.comparing(ClubRow::name, String.CASE_INSENSITIVE_ORDER)),
             SortableList.Column.<ClubRow>of("country", "jobs_country", Comparator.comparing(ClubRow::country, String.CASE_INSENSITIVE_ORDER)),
+            SortableList.Column.<ClubRow>of("league", "jobs_division", Comparator.comparing(ClubRow::league, String.CASE_INSENSITIVE_ORDER)),
             SortableList.Column.<ClubRow>high("standing", "jobs_standing", Comparator.comparingDouble(ClubRow::standing)),
             SortableList.Column.<ClubRow>high("open", "jobs_open_positions", Comparator.comparingInt(ClubRow::open))),
             r -> r.name() + " " + r.country());
     private final List<ClubRow> rows = new ArrayList<>();
+    /** UXP-27: the filters (country, league, only clubs with open posts), kept while the screen lives */
+    private String countryFilter;
+    private String leagueFilter;
+    private boolean openOnly;
+    private boolean orderedOnce;
     VisTable clubsListTable;
     VisScrollPane clubsScrollPane;
     
@@ -112,8 +119,18 @@ public class ClubBrowserScreenTable extends VisTable {
                 Country country = club.getCountry();
                 String countryName = country != null ? country.getCommonName() : LanguageModLoader.getValue("unknown");
                 int open = (clubStaffManager != null) ? clubStaffManager.getVacantPositions(club).size() : 0;
-                rows.add(new ClubRow(club, club.getName() == null ? "" : club.getName(), countryName,
+                com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.committee.CommitteeManager
+                        .leagueOf(currentGame, club);
+                String leagueName = league != null && league.getName() != null ? league.getName()
+                        : LanguageModLoader.getValue("jobs_no_division");
+                rows.add(new ClubRow(club, club.getName() == null ? "" : club.getName(), countryName, leagueName,
                         standingValue(observer, club), open));
+            }
+        }
+        if (!orderedOnce) { // UXP-27: with no club, the clubs with open posts come first
+            orderedOnce = true;
+            if (observer == null) {
+                sorter.click("open");
             }
         }
         render();
@@ -142,18 +159,39 @@ public class ClubBrowserScreenTable extends VisTable {
                     .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).pad(UiTheme.space("sm"));
             return;
         }
+        // UXP-27: the primary (open posts first when jobless, else the next opponent), then the filters
+        Person owner = currentGame.getOwner();
+        List<Club> listed = new ArrayList<>();
+        java.util.Map<Club, Integer> openOf = new java.util.HashMap<>();
+        for (ClubRow r : rows) {
+            listed.add(r.club());
+            openOf.put(r.club(), r.open());
+        }
+        clubsListTable.row();
+        clubsListTable.add(primaryCard(JobsActions.browserPick(currentGame, owner, listed,
+                c -> openOf.getOrDefault(c, 0)))).colspan(COLUMNS).left().padBottom(UiTheme.space("xs"));
+        clubsListTable.row();
+        clubsListTable.add(filterBar()).colspan(COLUMNS).left().padBottom(UiTheme.space("xs"));
+
         // Header
         clubsListTable.row();
         clubsListTable.add(sorter.heading("name", this::render)).width(UiTheme.size("col.club"));
-        clubsListTable.add(sorter.heading("country", this::render)).width(UiTheme.size("col.label"));
-        clubsListTable.add(sorter.heading("standing", this::render)).width(UiTheme.size("col.wide"));
-        clubsListTable.add(sorter.heading("open", this::render)).width(UiTheme.size("col.label"));
+        clubsListTable.add(sorter.heading("country", this::render)).width(UiTheme.size("col.label")).expandX();
+        clubsListTable.add(sorter.heading("league", this::render)).width(UiTheme.size("col.wide")).expandX().fillX();
+        clubsListTable.add(sorter.heading("standing", this::render)).width(UiTheme.size("col.wide")).expandX().fillX();
+        clubsListTable.add(sorter.heading("open", this::render)).width(UiTheme.size("col.label")).expandX();
         UiFit.pinRight(clubsListTable.add(new WrapLabel(LanguageModLoader.getValue("jobs_actions"), Align.right))
                 .width(UiTheme.size("col.wide")));
         clubsListTable.row();
         clubsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
 
-        List<ClubRow> shown = sorter.view(rows);
+        List<ClubRow> shown = new ArrayList<>();
+        for (ClubRow r : sorter.view(rows)) {
+            if ((countryFilter == null || countryFilter.equals(r.country()))
+                    && (leagueFilter == null || leagueFilter.equals(r.league())) && (!openOnly || r.open() > 0)) {
+                shown.add(r);
+            }
+        }
         if (shown.isEmpty()) {
             clubsListTable.row();
             clubsListTable.add(com.rndmodgames.futtoboru.tables.recruitment.ListControls.noneLine("list_filter_none"))
@@ -187,13 +225,16 @@ public class ClubBrowserScreenTable extends VisTable {
                 }
             });
             clubsListTable.add(clubNameLabel).width(UiTheme.size("col.club"));
-            clubsListTable.add(new WrapLabel(countryName)).width(UiTheme.size("col.label"));
+            clubsListTable.add(new WrapLabel(countryName)).width(UiTheme.size("col.label")).expandX().fillX();
+            clubsListTable.add(new WrapLabel(cr.league())).width(UiTheme.size("col.wide")).expandX().fillX(); // UXP-27
             // STARS-03 (D46): the club's standing as he hears it, in words and stars
             clubsListTable.add(JobBoardScreenTable.standing(currentGame, observer, club)).left()
-                    .width(UiTheme.size("col.wide"));
+                    .width(UiTheme.size("col.wide")).expandX().fillX();
             // U-20 lane D: the open posts as a chip (vacant in the vacant colour, none muted)
-            clubsListTable.add(new StatusChip(LanguageModLoader.format("jobs_vacant", openPositions),
-                    openPositions > 0 ? "status.vacant" : "text.muted")).left();
+            VisTable chipBox = new VisTable();
+            chipBox.add(new StatusChip(LanguageModLoader.format("jobs_vacant", openPositions),
+                    openPositions > 0 ? "status.vacant" : "text.muted")).left().expandX().fillX();
+            clubsListTable.add(chipBox).left().growX();
             
             // Action buttons
             VisTable actionButtons = new VisTable(true);
@@ -215,7 +256,7 @@ public class ClubBrowserScreenTable extends VisTable {
                     }
                 }
             });
-            actionButtons.add(viewButton).pad(UiTheme.space("xxs"));
+            actionButtons.add(viewButton).pad(UiTheme.space("xxs")).expandX().fillX();
             
             // Apply for Job button (only if open positions exist)
             if (openPositions > 0) {
@@ -236,13 +277,79 @@ public class ClubBrowserScreenTable extends VisTable {
                         }
                     }
                 });
-                actionButtons.add(applyButton).pad(UiTheme.space("xxs"));
+                actionButtons.add(applyButton).pad(UiTheme.space("xxs")).expandX().fillX();
             }
             
             UiFit.pinRight(clubsListTable.add(actionButtons).width(UiTheme.size("col.wide")));
         }
     }
     
+    /** UXP-27: filters by country and league and, when ticked, only clubs with open posts */
+    private VisTable filterBar() {
+        VisTable bar = com.rndmodgames.futtoboru.tables.recruitment.ListControls.bar();
+        List<String> countries = new ArrayList<>();
+        List<String> leagues = new ArrayList<>();
+        for (ClubRow r : rows) {
+            if (!countries.contains(r.country())) {
+                countries.add(r.country());
+            }
+            if (!leagues.contains(r.league())) {
+                leagues.add(r.league());
+            }
+        }
+        countries.sort(String.CASE_INSENSITIVE_ORDER);
+        leagues.sort(String.CASE_INSENSITIVE_ORDER);
+        if (countryFilter != null && !countries.contains(countryFilter)) {
+            countryFilter = null;
+        }
+        if (leagueFilter != null && !leagues.contains(leagueFilter)) {
+            leagueFilter = null;
+        }
+        List<String> countryNames = new ArrayList<>();
+        countryNames.add(LanguageModLoader.getValue("uxp27_cb_every_country"));
+        countryNames.addAll(countries);
+        List<String> leagueNames = new ArrayList<>();
+        leagueNames.add(LanguageModLoader.getValue("jobs_filter_every_division"));
+        leagueNames.addAll(leagues);
+        com.rndmodgames.futtoboru.tables.recruitment.ListControls.choice(bar, "jobs_country", countryNames,
+                countryFilter == null ? 0 : countries.indexOf(countryFilter) + 1,
+                i -> countryFilter = i == 0 ? null : countries.get(i - 1), this::render);
+        com.rndmodgames.futtoboru.tables.recruitment.ListControls.choice(bar, "jobs_division", leagueNames,
+                leagueFilter == null ? 0 : leagues.indexOf(leagueFilter) + 1,
+                i -> leagueFilter = i == 0 ? null : leagues.get(i - 1), this::render);
+        com.rndmodgames.futtoboru.tables.recruitment.ListControls.check(bar, "uxp27_cb_open_only", openOnly,
+                on -> openOnly = on, this::render);
+        return bar;
+    }
+
+    /** UXP-27: the card: the pick as one press to its club page (or the job board) with a line on why */
+    private VisTable primaryCard(JobsActions.BrowserPick pick) {
+        if (pick.kind() == JobsActions.BrowserKind.BOARD) {
+            return JobsActions.card(JobsActions.BROWSER_CARD, JobsActions.BROWSER_PRIMARY, JobsActions.BROWSER_WHY,
+                    LanguageModLoader.getValue("uxp27_cb_board"), "tip_uxp27_cb_board",
+                    LanguageModLoader.getValue(currentGame.getCurrentClub() == null ? "uxp27_cb_why_none"
+                            : "uxp27_cb_why_no_match"), () -> {
+                        if (menuManager != null) {
+                            menuManager.openMenuEntry(GameScreenId.JOB_BOARD);
+                        }
+                    });
+        }
+        Club club = pick.club();
+        boolean post = pick.kind() == JobsActions.BrowserKind.OPEN_POST;
+        String date = post || pick.match().getMatchDateTime() == null ? ""
+                : com.rndmodgames.localization.GameFormat.mediumDate(pick.match().getMatchDateTime().toLocalDate());
+        return JobsActions.card(JobsActions.BROWSER_CARD, JobsActions.BROWSER_PRIMARY, JobsActions.BROWSER_WHY,
+                LanguageModLoader.format(post ? "uxp27_cb_open" : "uxp27_cb_opponent", club.getName(), pick.open(), date),
+                post ? "tip_uxp27_cb_open" : "tip_uxp27_cb_opponent",
+                LanguageModLoader.format(post ? "uxp27_cb_why_open" : "uxp27_cb_why_opponent", club.getName(),
+                        pick.open(), date), () -> {
+                            if (menuManager != null) {
+                                menuManager.setSelectedClubForDetail(club);
+                                menuManager.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
+                            }
+                        });
+    }
+
     public void setMenuManager(MainMenuManager menuManager) {
         this.menuManager = menuManager;
     }
