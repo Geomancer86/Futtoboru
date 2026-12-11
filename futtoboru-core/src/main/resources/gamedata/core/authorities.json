@@ -664,5 +664,37 @@
       "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
     ],
     "notes": "NAT-D-ROI (D88): founded in Dublin on 2 September 1921 by the Leinster FA (the FAI page prints the day; the team page the year only). Admitted to FIFA in 1923 as the Football Association of the Irish Free State (two pages; day not printed); the FAI name again from 1936 (year only, day a placeholder; dated names on the era body `fai`). UEFA affiliation 15 June 1954 = UEFA's inauguration day (infobox; the UEFA page does not name Ireland a founder, so 'founding member' is unconfirmed): the parent link. The FIFA membership is on the country (countries.json). Seat: only the present National Sports Campus, Abbotstown, Dublin is printed (the historic seat is NOT FOUND): none stored. The FAI name for 1921-23 is not printed (the FAIFS name is tied to the 1923 FIFA admission): no 1921 FAIFS start is invented."
+  },
+  {
+    "id": "cbd",
+    "name": "Confederacao Brasileira de Desportos",
+    "shortName": "CBD",
+    "country": "brazil",
+    "parent": "conmebol",
+    "parentFrom": "1916-07-09T00:00:00",
+    "level": 2,
+    "founded": "1914-06-08T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Brazilian_Football_Confederation",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the authority row of era body `cbd` so Brazil's national posts and windows have a body (the CBD became the CBF in 1979). Founding day 8 Jun 1914 is the era body's placeholder (unverified)."
+  },
+  {
+    "id": "auf",
+    "name": "Asociacion Uruguaya de Futbol",
+    "shortName": "AUF",
+    "country": "uruguay",
+    "parent": "conmebol",
+    "parentFrom": "1916-07-09T00:00:00",
+    "level": 2,
+    "founded": "1900-03-30T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Uruguayan_Football_Association",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-D-BR-URU (D88): the authority row of era body `auf` so Uruguay's national posts and windows have a body. Founding day 30 Mar 1900 is the era body's date (unverified)."
   }
 ]

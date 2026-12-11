@@ -1215,5 +1215,139 @@
         "size": 11
       }
     ]
+  },
+  {
+    "id": "selection-brazil-1914",
+    "country": "brazil",
+    "from": "1914-09-20",
+    "until": "1964-05-30",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+    ],
+    "notes": "NAT-D-BR-URU (D30): placeholder before the sourced span; who picked the side (CBD commission or coach) is not researched.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1964-feola",
+    "country": "brazil",
+    "from": "1964-05-30",
+    "until": "1966-07-19",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+    ],
+    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). Vicente Feola 30 May 1964 to 19 Jul 1966. The list also prints Filpo Nunez, Osvaldo Brandao, Aymore Moreira and Carlos Froner as one-match stand-ins (1965-66): not modelled.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Vicente Feola"
+  },
+  {
+    "id": "selection-brazil-1966-interim",
+    "country": "brazil",
+    "from": "1966-07-19",
+    "until": "1969-04-07",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+    ],
+    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). No single manager: the list prints short spells (Aymore Moreira 1967-68 several times, Zagallo for the state team, Yustrich Dec 1968, press committees of Minas Gerais). Person left empty: a placeholder gap, to research.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1969-saldanha",
+    "country": "brazil",
+    "from": "1969-04-07",
+    "until": "1970-03-22",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+    ],
+    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). Joao Saldanha 7 Apr 1969 to 8 Mar 1970 (his end printed 8 Mar; the row runs to Zagallo's first day, 22 Mar).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Joao Saldanha"
+  },
+  {
+    "id": "selection-brazil-1970-zagallo",
+    "country": "brazil",
+    "from": "1970-03-22",
+    "until": "1974-07-07",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+    ],
+    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). Mario Zagallo 22 Mar 1970 to 6 Jul 1974 (World Cups 1970 and 1974); the row ends the day after.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mario Zagallo"
+  },
+  {
+    "id": "selection-brazil-1974",
+    "country": "brazil",
+    "from": "1974-07-07",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+    ],
+    "notes": "NAT-D-BR-URU (D30): placeholder after Zagallo, not researched.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
   }
 ]

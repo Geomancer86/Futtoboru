@@ -70,7 +70,7 @@ class NationalDataTests {
     void homeChampionshipIsStillRead() {
         GameData data = shipped();
         List<DataRecord> fixtures = data.records("international_match", null);
-        assertEquals(125, fixtures.size()); // 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 (NAT-D-ROI)
+        assertEquals(135, fixtures.size()); // 24 Home Championship + 63 Argentina + 38 Republic of Ireland 1965-72 + 10 Sudamericano 1967 (NAT-D-BR-URU)
         assertEquals("hc-1889-02-23-england-v-wales", fixtures.get(0).str("id"));
     }
 
@@ -85,7 +85,7 @@ class NationalDataTests {
         assertFalse(n.selection("scotland", LocalDate.of(1890, 1, 1)).picksAbroad());
         assertEquals("selection-scotland-1954", n.selection("scotland", LocalDate.of(1954, 1, 1)).id());
         assertNull(n.selection("england", LocalDate.of(1880, 1, 1)), "before the first row");
-        assertNull(n.selection("brazil", LocalDate.of(1966, 1, 1)), "no row: the caller's default");
+        assertNull(n.selection("chile", LocalDate.of(1966, 1, 1)), "no row: the caller's default");
     }
 
     @Test
