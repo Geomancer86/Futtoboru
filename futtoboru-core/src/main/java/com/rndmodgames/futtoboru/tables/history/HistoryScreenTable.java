@@ -142,6 +142,7 @@ public class HistoryScreenTable extends VisTable {
         content.add(title).left().pad(UiTheme.space("sm")).row();
         content.addSeparator().pad(UiTheme.space("xs")).row();
 
+        addYours(); // UXP-23: your club first: the primary action, its honours, its records
         if (entries.isEmpty()) {
             VisLabel none = new WrapLabel(LanguageModLoader.getValue("history_none"));
             none.setWrap(true);
@@ -154,6 +155,7 @@ public class HistoryScreenTable extends VisTable {
             if (own != null) {
                 content.add(own).left().growX().pad(UiTheme.space("sm")).row();
             }
+            addYours(true);
             addMeetings(); // LG-1892g: a meeting is on the record before the first table is final
             return;
         }
@@ -240,8 +242,22 @@ public class HistoryScreenTable extends VisTable {
             addOfficials(selected.season);
             content.addSeparator().pad(UiTheme.space("xs")).row();
         }
+        addYours(true); // UXP-23: the honours and records cards under the list
         addSeasonPages();
         addMeetings(); // LG-1892g
+    }
+
+    /** UXP-23: the top of the screen is the player's own club (see {@link HistoryYours}) */
+    private void addYours() {
+        addYours(false);
+    }
+
+    private void addYours(boolean cardsPart) {
+        SaveGame save = game.getSession().getGame();
+        Club club = save != null ? save.getCurrentClub() : null;
+        if (club != null) {
+            content.add(HistoryYours.build(save, club, HistoryProvider.filter(entries, countryFilter, kindFilter, tierFilter), menuManager, this::select, cardsPart)).left().growX().row();
+        }
     }
 
     /** @return the entries the screen holds (the ones {@link #select} takes) */
