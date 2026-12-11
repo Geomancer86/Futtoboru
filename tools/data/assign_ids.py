@@ -68,6 +68,7 @@ def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list
             taken.append((first, first + validate.BLOCK - 1))
     changed: dict[str, dict] = {}
     added: list[str] = []
+    last_max: dict[str, int] = {}  # per pack: the highest number in its last range (kept up to date, not rescanned)
     for pack, kind, low, _where in s.records:
         if (kind, low) in numbers or (s.mod_packs and pack not in s.mod_packs):
             continue
@@ -76,15 +77,18 @@ def assign(root: Path, write: bool = True, strict: bool = True, mods=()) -> list
             taken.extend(validate.ranges_of(reg))
             s.registries[pack] = (reg, f"{pack}/ids.json")
         reg = s.registries[pack][0]
-        used = [n for t in reg["ids"].values() for n in t.values()]
         rngs = validate.ranges_of(reg)
-        used_last = [u for u in used if rngs[-1][0] <= u <= rngs[-1][1]]
-        n = next_number(rngs, max([reg["next"]] + [u + 1 for u in used_last]))
+        if pack not in last_max:
+            lo, hi = rngs[-1]
+            last_max[pack] = max([-1] + [u for t in reg["ids"].values() for u in t.values() if lo <= u <= hi])
+        n = next_number(rngs, max(reg["next"], last_max[pack] + 1))
         if n is None:
             raise SystemExit(f"pack `{pack}` has no free number left in its range {reg['range']} "
                              f"(add a block: add_block in assign_ids.py)")
         reg["ids"].setdefault(kind, {})[low] = n
         reg["next"] = n + 1
+        if rngs[-1][0] <= n <= rngs[-1][1]:
+            last_max[pack] = max(last_max[pack], n)
         numbers[(kind, low)] = n
         changed[pack] = reg
         added.append(f"{pack} {kind} `{low}` -> {n}")

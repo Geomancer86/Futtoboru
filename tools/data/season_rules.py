@@ -88,6 +88,23 @@ def first_league_day(sid: str, seasons: dict) -> datetime.date | None:
     return d or datetime.date(y, 9, 1)
 
 
+_EVENTS_CACHE: dict = {}  # id(events) -> (events, sorted (day, event) list): era_param runs once per edition
+
+
+def _sorted_events(events: list) -> list:
+    hit = _EVENTS_CACHE.get(id(events))
+    if hit is not None and hit[0] is events and hit[2] == [id(d) for d, _w in events]:
+        return hit[1]
+    evs = []
+    for data, _w in events:
+        for ev in data if isinstance(data, list) else []:
+            if isinstance(ev, dict) and parse_day(ev.get("effective")):
+                evs.append((parse_day(ev["effective"]), ev))
+    evs.sort(key=lambda e: e[0])
+    _EVENTS_CACHE[id(events)] = (events, evs, [id(d) for d, _w in events])
+    return evs
+
+
 def era_param(param: str, day: datetime.date, baselines: list, events: list):
     """The value of an era parameter ("league.topDivisionClubs") on `day`: baseline, then the events in effective
     order (`set`/`add`/`scale`; an `adoption` ramp is not applied: it has no bearing on a count of chairs)."""
@@ -96,12 +113,7 @@ def era_param(param: str, day: datetime.date, baselines: list, events: list):
     for data, _w in baselines:
         if isinstance(data, dict):
             val = ((data.get("parameters") or {}).get(group) or {}).get(name)
-    evs = []
-    for data, _w in events:
-        for ev in data if isinstance(data, list) else []:
-            if isinstance(ev, dict) and parse_day(ev.get("effective")):
-                evs.append((parse_day(ev["effective"]), ev))
-    for eff, ev in sorted(evs, key=lambda e: e[0]):
+    for eff, ev in _sorted_events(events):
         if eff > day:
             break
         for ef in ev.get("effects") or []:
