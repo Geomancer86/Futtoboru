@@ -118,6 +118,13 @@ public class AuthorityScreenTable extends VisTable {
         facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
         facts.add(new WrapLabel(seasonLabel(currentGame))).left().row();
         content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
+        nextMeeting = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(currentGame);
+        if (today != null) { // UXP-23: the one rule that matters next, with its why
+            content.add(com.rndmodgames.futtoboru.tables.laws.NextRule.widget(
+                    com.rndmodgames.futtoboru.tables.laws.NextRule.of(currentGame, today), GameScreenId.LAWS,
+                    club != null ? GameScreenId.COMMITTEE : GameScreenId.LAWS, menuManager))
+                .left().padLeft(pad()).padTop(UiTheme.space("sm")).row();
+        }
         content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
 
         flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md")).columnCap(780f);
@@ -215,6 +222,10 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     private VisTable cur;
+    /** UXP-23: the next meeting card of the day (null: none), for the body rows' meeting dates */
+    private com.rndmodgames.futtoboru.engine.era.MeetingCard nextMeeting;
+    /** UXP-23: the name of a body row's next-meeting line */
+    public static final String BODY_MEETING_PREFIX = "authority-body-meeting-";
     private com.rndmodgames.futtoboru.ui.CardFlow flow;
 
     private VisTable actions(Club club) {
@@ -255,6 +266,13 @@ public class AuthorityScreenTable extends VisTable {
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
             .padLeft(UiTheme.space("lg"));
+        if (nextMeeting != null && body.equals(nextMeeting.bodyId()) && nextMeeting.next() != null) { // UXP-23
+            VisLabel meets = CompetitionUi.dim(LanguageModLoader.format("uxp23_body_meets",
+                    GameFormat.weekdayDate(nextMeeting.next())));
+            meets.setName(BODY_MEETING_PREFIX + body);
+            t.row();
+            t.add(meets).left().colspan(3).padTop(UiTheme.space("xxs"));
+        }
         return t;
     }
 

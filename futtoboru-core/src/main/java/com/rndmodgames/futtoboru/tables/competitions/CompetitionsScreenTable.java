@@ -12,6 +12,7 @@ import com.badlogic.gdx.scenes.scene2d.Actor;
 import com.badlogic.gdx.scenes.scene2d.utils.ChangeListener;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Authority;
+import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.Competition;
 import com.rndmodgames.futtoboru.data.CompetitionEdition;
 import com.rndmodgames.futtoboru.data.Country;
@@ -78,6 +79,11 @@ public class CompetitionsScreenTable extends VisTable {
     public static final String WORLD_CUP_LINK = "competitions-world-cup";
     /** UXP-06: the primary action's name (layout tests) */
     public static final String OPEN_MINE = "competitions-open-mine";
+    /** UXP-23: the stake line under the primary action, and the prefix of a row's own-club line (layout tests) */
+    public static final String STAKE_NAME = "competitions-stake";
+    public static final String DETAIL_PREFIX = "competitions-detail-";
+    /** UXP-23: the line under each competition, by its row */
+    private final java.util.Map<CompetitionListing.Row, String> details = new java.util.IdentityHashMap<>();
     /** UXP-06: the cards (leagues, cups, history...) lay out side by side where the window is wide */
     private CardFlow cards;
     public static final String FILTER_ALL = "competitions-filter-all";
@@ -144,24 +150,9 @@ public class CompetitionsScreenTable extends VisTable {
             this.add(CompetitionUi.dim(LanguageModLoader.format("competitions_your_league", yours.getName())))
                 .padLeft(pad).row();
         }
-        if (yours != null && yours.getName() != null) { // UXP-06: the one obvious action, the table of his own league
-            VisTextButton open = new VisTextButton(LanguageModLoader.format("uxp_comp_open_mine",
-                Leagues.shownTitle(currentGame, yours)), CompetitionUi.PRIMARY);
-            open.setName(OPEN_MINE);
-            com.rndmodgames.futtoboru.ui.UiTooltips.tip(open, "tip_uxp_comp_open_mine");
-            final League mine = yours;
-            open.addListener(new ChangeListener() {
-                @Override
-                public void changed(ChangeEvent event, Actor actor) {
-                    if (menuManager != null) {
-                        menuManager.setSelectedLeague(mine);
-                        menuManager.setActiveMainScreen(GameScreenId.LEAGUE_DETAIL);
-                    }
-                }
-            });
-            this.add(open).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
-        }
+        addPrimary(yours, pad);
         // MC-05: the rows of both sections first, so the country filter knows every country
+        details.clear();
         List<CompetitionListing.Row> leagueRows = new ArrayList<>();
         for (League league : leagues) {
             if (league == null) {
@@ -171,7 +162,7 @@ public class CompetitionsScreenTable extends VisTable {
             int clubCount = (league.getLeagueClubs() != null) ? league.getLeagueClubs().size() : 0;
             Competition record = dataCompetition(Leagues.dataIdOf(currentGame, league));
             Country country = league.getCountry() != null ? league.getCountry() : countryOf(record);
-            leagueRows.add(new CompetitionListing.Row(
+            CompetitionListing.Row leagueRow = new CompetitionListing.Row(
                 league.getName() != null ? Leagues.shownTitle(currentGame, league) // FIX-ARGREV-07
                         : LanguageModLoader.getValue("competitions_unnamed_league"),
                 clubCount, country, authorityOf(record), () -> {
@@ -179,7 +170,10 @@ public class CompetitionsScreenTable extends VisTable {
                         menuManager.setSelectedLeague(leagueForClick);
                         menuManager.setActiveMainScreen(GameScreenId.LEAGUE_DETAIL);
                     }
-                }));
+                });
+            leagueRows.add(leagueRow);
+            details.put(leagueRow, CompetitionStand.leagueLine(currentGame, league, currentGame.getCurrentClub(), dateFormat(),
+                country)); // UXP-23
         }
         java.util.Map<String, Country> abroad = foreignRows(leagueRows);
         List<CompetitionListing.Row> cupRows = new ArrayList<>();
@@ -197,14 +191,17 @@ public class CompetitionsScreenTable extends VisTable {
                 }
                 Competition record = cup.getAuthorityId() != null || cup.getCountryId() != null ? cup
                     : dataCompetition(cup.getDataId());
-                cupRows.add(new CompetitionListing.Row(
+                CompetitionListing.Row cupRow = new CompetitionListing.Row(
                     cup.getName() != null ? cup.getName() : LanguageModLoader.getValue("competitions_unnamed_cup"),
                     participantCount, countryOf(record), authorityOf(record), () -> {
                         if (menuManager != null) {
                             menuManager.setSelectedCup(cupForClick);
                             menuManager.setActiveMainScreen(GameScreenId.CUP_DETAIL);
                         }
-                    }));
+                    });
+                cupRows.add(cupRow);
+                details.put(cupRow, CompetitionStand.cupLine(currentGame, cup, currentGame.getCurrentClub(), dateFormat(),
+                    countryOf(record))); // UXP-23
             }
         }
         List<CompetitionListing.Row> everything = new ArrayList<>(leagueRows);
@@ -350,6 +347,10 @@ public class CompetitionsScreenTable extends VisTable {
                     updateDynamicComponents();
                 });
             rows.add(row);
+            Club mine = currentGame.getCurrentClub();
+            details.put(row, mine != null && mine.getCountry() != null
+                ? LanguageModLoader.format("uxp23_why_abroad_bg", AuthorityDirectory.countryName(country),
+                    AuthorityDirectory.countryName(mine.getCountry())) : null); // UXP-23: why your club is not in it
             foreignRows.put(row, league);
             out.put(league, country);
         }
@@ -522,7 +523,7 @@ public class CompetitionsScreenTable extends VisTable {
             }
             lastKey = key;
             String league = foreignRows.get(row);
-            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager);
+            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager, details.get(row));
         }
         com.rndmodgames.futtoboru.ui.UiFit.fit(rows); // W65-14: the fixed columns give way in a 960x540 window
     }
@@ -589,7 +590,7 @@ public class CompetitionsScreenTable extends VisTable {
 
     /** a competition row: the name as a link to its detail screen, the count right, the country, the governing body */
     private static void addRow(VisTable rows, CompetitionListing.Row row, String linkName,
-            com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu, String detail) {
         com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(row.name());
         link.setName(linkName);
         link.setListener(url -> row.open().run());
@@ -601,5 +602,64 @@ public class CompetitionsScreenTable extends VisTable {
         rows.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toAuthority(menu, row.authority(),
                 row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
             .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
+        if (detail != null && !detail.isBlank()) { // UXP-23: your club's place or round, the next date, or why it is not in
+            WrapLabel line = new WrapLabel(detail, UiTheme.style("label.small"));
+            line.setColor(UiTheme.color("text.secondary"));
+            line.setName(DETAIL_PREFIX + row.name());
+            rows.add(line).colspan(4).growX().minWidth(UiTheme.space("none")).left().row();
+        }
+    }
+
+    /** UXP-23: the date format of the game's language */
+    private static java.time.format.DateTimeFormatter dateFormat() {
+        return com.rndmodgames.localization.GameFormat.formatter(com.rndmodgames.localization.GameFormat.MEDIUM);
+    }
+
+    /** UXP-23: the primary action, with the stake of the race it opens in one line, and its why */
+    private void addPrimary(League yours, float pad) {
+        Club own = currentGame.getCurrentClub();
+        if (own == null || yours == null || yours.getName() == null) {
+            return;
+        }
+        String stake = CompetitionStand.leagueStake(currentGame, yours, own);
+        String open = Leagues.shownTitle(currentGame, yours);
+        Competition inCup = null;
+        if (CompetitionStand.nextLeagueMatch(currentGame, yours, own, currentGame.getGameDate()) == null
+                && currentGame.getAllCups() != null) { // the league is done for the season: the cup he is still in
+            for (Competition cup : currentGame.getAllCups()) {
+                String cupStake = cup == null ? null : CompetitionStand.cupStake(currentGame, cup, own, dateFormat());
+                if (cupStake != null) {
+                    inCup = cup;
+                    stake = cupStake;
+                    open = cup.getName();
+                    break;
+                }
+            }
+        }
+        VisTextButton button = new VisTextButton(LanguageModLoader.format("uxp_comp_open_mine", open), CompetitionUi.PRIMARY);
+        button.setName(OPEN_MINE);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, "tip_uxp_comp_open_mine");
+        final League mine = yours;
+        final Competition cupToOpen = inCup;
+        button.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (menuManager == null) {
+                    return;
+                }
+                if (cupToOpen != null) {
+                    menuManager.setSelectedCup(cupToOpen);
+                    menuManager.setActiveMainScreen(GameScreenId.CUP_DETAIL);
+                } else {
+                    menuManager.setSelectedLeague(mine);
+                    menuManager.setActiveMainScreen(GameScreenId.LEAGUE_DETAIL);
+                }
+            }
+        });
+        this.add(button).padLeft(pad).padTop(UiTheme.space("xs")).left().row();
+        WrapLabel line = new WrapLabel(stake);
+        line.setColor(UiTheme.color("text.secondary"));
+        line.setName(STAKE_NAME);
+        this.add(line).padLeft(pad).padTop(UiTheme.space("xxs")).growX().minWidth(UiTheme.space("none")).left().row();
     }
 }

@@ -142,6 +142,7 @@ public class HistoryScreenTable extends VisTable {
         content.add(title).left().pad(UiTheme.space("sm")).row();
         content.addSeparator().pad(UiTheme.space("xs")).row();
 
+        addYours(); // UXP-23: your club first: the primary action, its honours, its records
         if (entries.isEmpty()) {
             VisLabel none = new WrapLabel(LanguageModLoader.getValue("history_none"));
             none.setWrap(true);
@@ -242,6 +243,15 @@ public class HistoryScreenTable extends VisTable {
         }
         addSeasonPages();
         addMeetings(); // LG-1892g
+    }
+
+    /** UXP-23: the top of the screen is the player's own club (see {@link HistoryYours}) */
+    private void addYours() {
+        SaveGame save = game.getSession().getGame();
+        Club club = save != null ? save.getCurrentClub() : null;
+        if (club != null) {
+            content.add(HistoryYours.build(save, club, entries, menuManager, this::select)).left().growX().row();
+        }
     }
 
     /** @return the entries the screen holds (the ones {@link #select} takes) */
