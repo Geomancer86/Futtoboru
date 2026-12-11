@@ -1178,16 +1178,10 @@ public class JobManager {
         originalOffer.setNegotiationRound(round);
         originalOffer.setCounterOfferId(null);
 
-        BigDecimal advertised = jobOpening != null && jobOpening.getSalary() != null ? jobOpening.getSalary()
-                : originalOffer.getSalary();
-        Integer advertisedLength = jobOpening != null && jobOpening.getContractLengthMonths() != null
-                ? jobOpening.getContractLengthMonths() : originalOffer.getContractLengthMonths();
-        BigDecimal margin = advertised.multiply(BigDecimal.valueOf(JobConstants.AI_NEGOTIATION_TOLERANCE));
-        boolean salaryAcceptable = salary.compareTo(advertised.add(margin)) <= 0;
-        boolean lengthAcceptable = advertisedLength == null || Math.abs(newContractLength - advertisedLength) <= 3;
-        counterWhy = salaryAcceptable ? (lengthAcceptable ? null : "jobs_counter_why_length") : "jobs_counter_why_salary";
+        counterWhy = counterRefusal(advertisedSalary(jobOpening, originalOffer),
+                advertisedLength(jobOpening, originalOffer), salary, newContractLength);
 
-        if (salaryAcceptable && lengthAcceptable) {
+        if (counterWhy == null) {
             originalOffer.setSalary(salary);
             originalOffer.setContractLengthMonths(newContractLength);
             counterOffer.setStatus(OfferStatus.ACCEPTED);
@@ -1198,6 +1192,28 @@ public class JobManager {
         Log.info(Log.ENGINE_JOBS, "JobManager", "Counter-offer " + counterOffer.getStatus() + " (round " + round + "): "
                 + Money.format(salary) + ", " + newContractLength + " months");
         return counterOffer;
+    }
+
+    /** UXP-28: the salary the club advertised (the offer's own when the opening is gone). */
+    public static BigDecimal advertisedSalary(JobOpening opening, JobOffer offer) {
+        return opening != null && opening.getSalary() != null ? opening.getSalary() : offer.getSalary();
+    }
+
+    /** UXP-28: the contract length the club advertised, or null when none is known. */
+    public static Integer advertisedLength(JobOpening opening, JobOffer offer) {
+        return opening != null && opening.getContractLengthMonths() != null ? opening.getContractLengthMonths()
+                : offer.getContractLengthMonths();
+    }
+
+    /**
+     * UXP-28: the one rule of a counter-offer, read by {@link #submitCounterOffer} and by the button's consequence
+     * note: null when the club takes the terms, else the bundle key of what it refuses (the salary first).
+     */
+    public static String counterRefusal(BigDecimal advertised, Integer advertisedLength, BigDecimal salary, int months) {
+        BigDecimal margin = advertised.multiply(BigDecimal.valueOf(JobConstants.AI_NEGOTIATION_TOLERANCE));
+        boolean salaryAcceptable = salary.compareTo(advertised.add(margin)) <= 0;
+        boolean lengthAcceptable = advertisedLength == null || Math.abs(months - advertisedLength) <= 3;
+        return salaryAcceptable ? (lengthAcceptable ? null : "jobs_counter_why_length") : "jobs_counter_why_salary";
     }
 
     // ========== Utility Methods ==========
