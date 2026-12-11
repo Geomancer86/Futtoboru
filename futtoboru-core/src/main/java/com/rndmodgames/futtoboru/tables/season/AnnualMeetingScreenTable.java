@@ -86,13 +86,27 @@ public class AnnualMeetingScreenTable extends VisTable {
         VisTable body = new VisTable(true);
         body.defaults().left();
         body.align(Align.topLeft);
-        addAccounts(body, page);
-        addResult(body, page);
-        addQuestions(body, page);
-        addNext(body, page);
-        addTickets(body, page);
+        VisTable accounts = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        VisTable result = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        VisTable questions = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        VisTable next = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        VisTable tickets = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        addAccounts(accounts, page);
+        addResult(result, page);
+        addQuestions(questions, page);
+        addNext(next, page);
+        addTickets(tickets, page);
+        // UXP-28: cards in a flow (never more columns than cards), the motion that concerns the club first
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("sm")).columnCap(640f);
+        flow.with(motionCard(page)).with(questions).with(result).with(accounts).with(next);
+        if (tickets.getChildren().size > 0) {
+            flow.with(tickets);
+        }
+        body.add(flow).growX().left().row();
         VisScrollPane scroll = UiScroll.vertical(body);
         scroll.setFadeScrollBars(false);
+        this.scroll = scroll;
+        this.body = body;
         this.add(scroll).grow().row();
         addButtons(page);
         this.align(Align.top);
@@ -147,12 +161,12 @@ public class AnnualMeetingScreenTable extends VisTable {
                         ? " " + LanguageModLoader.format("agm_screen_votes", page.votesFor) : ""));
         vote.setWrap(true);
         vote.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_OUT.equals(page.vote) ? "state.negative" : "text.primary"));
-        body.add(vote).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        body.add(vote).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
         if (page.leagueGrowsTo != null && page.extraPlaces != null) { // LG-14: the meeting grew the League
             VisLabel grows = new WrapLabel(LanguageModLoader.format("agm_screen_league_grows", page.leagueGrowsTo,
                     page.extraPlaces));
             grows.setWrap(true);
-            body.add(grows).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+            body.add(grows).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
         }
         String second = page.secondBallotLine();
         if (second != null) { // LG-1892b: the second ballot, for the Second Division
@@ -161,7 +175,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             ballot.setWrap(true);
             ballot.setColor(UiTheme.color(AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot) ? "state.positive"
                     : page.secondBallot != null ? "state.negative" : "text.primary"));
-            body.add(ballot).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+            body.add(ballot).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
         }
         String company = page.companyLine();
         if (company != null) { // GRD-03c: the limited-company motion, in the minutes
@@ -169,12 +183,12 @@ public class AnnualMeetingScreenTable extends VisTable {
             motion.setName(COMPANY_MOTION_NAME);
             motion.setWrap(true);
             motion.setColor(UiTheme.color(AnnualMeetingRecord.MOTION_CARRIED.equals(page.companyMotion) ? "state.positive" : "state.negative"));
-            body.add(motion).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+            body.add(motion).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
         }
         if (page.supporters != null) { // FAN-01: the supporters are heard
             VisLabel heard = new WrapLabel(LanguageModLoader.format("agm_screen_supporters", page.supporters));
             heard.setWrap(true);
-            body.add(heard).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+            body.add(heard).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
         }
     }
 
@@ -184,15 +198,24 @@ public class AnnualMeetingScreenTable extends VisTable {
             VisLabel hint = new WrapLabel(text("agm_screen_hint"));
             hint.setColor(UiTheme.color("text.muted"));
             hint.setWrap(true);
-            body.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            body.add(hint).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
         }
         for (int q = 0; q < page.questions.size(); q++) {
             Question question = page.questions.get(q);
             VisLabel ask = new WrapLabel(LanguageModLoader.format(AnnualMeetingPage.questionKey(question),
                     question.getMember().isEmpty() ? text("agm_screen_a_member") : question.getMember(),
                     com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(question.getAmount())));
+            com.rndmodgames.futtoboru.data.CommitteeMember who = memberOf(question.getMember());
+            if (who != null && menuManager != null) { // UXP-28: the member who asks is a person
+                body.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menuManager,
+                        com.rndmodgames.futtoboru.engine.committee.CommitteeFolk.personOf(club, who), who.getFullName()))
+                        .left().padTop(UiTheme.space("xs")).row();
+            }
             ask.setWrap(true);
-            body.add(ask).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+            if (q == 0) {
+                firstQuestion = ask;
+            }
+            body.add(ask).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
             VisTable options = new VisTable(true);
             ButtonGroup<VisTextButton> group = new ButtonGroup<>();
             group.setMinCheckCount(0);
@@ -225,11 +248,11 @@ public class AnnualMeetingScreenTable extends VisTable {
         VisLabel next = new WrapLabel(page.nextTarget != null
                 ? LanguageModLoader.format("agm_screen_next_target", page.nextTarget) : text("agm_screen_next_none"));
         next.setWrap(true);
-        body.add(next).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        body.add(next).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
         VisLabel terms = new WrapLabel(text(page.termsKey()));
         terms.setWrap(true);
         terms.setColor(UiTheme.color(page.termsOffered ? "state.positive" : "state.negative"));
-        body.add(terms).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+        body.add(terms).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
     }
 
     /** GATE-02: the season-ticket line (tests find it by name). */
@@ -254,7 +277,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             row.add(ticketButton("gate_price_more", 1, text)).left();
         }
         row.add(text).left().growX().minWidth(UiTheme.space("none"));
-        body.add(row).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        body.add(row).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
         // DEPTH-TICKETS: the committee's view, then the bands and the perks to choose before answering
         String committee = page.committeeLine();
         if (committee != null) {
@@ -262,7 +285,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             view.setName(TICKETS_COMMITTEE_NAME);
             view.setWrap(true);
             view.setColor(UiTheme.color("text.secondary"));
-            body.add(view).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            body.add(view).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
         }
         if (!page.settled && page.ticketBand != null) {
             VisTable choices = new VisTable(true);
@@ -389,7 +412,7 @@ public class AnnualMeetingScreenTable extends VisTable {
             this.add(bottom).left().row();
             return;
         }
-        accept = new VisTextButton(text("agm_screen_accept"), UiTheme.style("button.primary"));
+        accept = new VisTextButton(text("agm_screen_accept"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(accept, "tip_ux_agm_accept");
         accept.setDisabled(true);
         accept.addListener(new ChangeListener() {
@@ -428,6 +451,7 @@ public class AnnualMeetingScreenTable extends VisTable {
 
     private void updateButtons() {
         boolean ready = picked() != null;
+        refreshPrimary(ready);
         if (accept != null) {
             accept.setDisabled(!ready);
         }
@@ -448,6 +472,149 @@ public class AnnualMeetingScreenTable extends VisTable {
         updateDynamicComponents();
         if (menuManager != null) {
             menuManager.updateDynamicComponents();
+        }
+    }
+
+    // ------------------------------------------------------------------------------------------------ UXP-28
+
+    /** UXP-28: actor names (tests) */
+    public static final String PRIMARY_NAME = "agm-primary";
+    public static final String WHY_NAME = "agm-primary-why";
+    public static final String MOTION_NAME = "agm-motion";
+    public static final String VOTES_NAME = "agm-votes";
+
+    private VisScrollPane scroll;
+    private VisTable body;
+    private Actor firstQuestion;
+    private VisTextButton primary;
+    private AnnualMeetingPage shown;
+
+    private com.rndmodgames.futtoboru.data.CommitteeMember memberOf(String fullName) {
+        if (club == null || club.getCommittee() == null || fullName == null || fullName.isEmpty()) {
+            return null;
+        }
+        for (com.rndmodgames.futtoboru.data.CommitteeMember m : club.getCommittee().getMembers()) {
+            if (fullName.equals(m.getFullName())) {
+                return m;
+            }
+        }
+        return null;
+    }
+
+    /** The motion that concerns the club most: its seat lost, a ballot, the company motion, its seat, its engagement. */
+    private static String motionKind(AnnualMeetingPage page) {
+        if (AnnualMeetingRecord.VOTE_OUT.equals(page.vote)) {
+            return "out";
+        }
+        if (AnnualMeetingRecord.VOTE_OUT.equals(page.secondBallot) || AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot)) {
+            return "second";
+        }
+        if (page.companyLine() != null) {
+            return "company";
+        }
+        if (page.vote != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)) {
+            return "seat";
+        }
+        return "terms";
+    }
+
+    private static String motionKey(String kind) {
+        switch (kind) {
+        case "out": return "uxp28_agm_motion_out";
+        case "second": return "uxp28_agm_motion_second";
+        case "company": return "uxp28_agm_motion_company";
+        case "seat": return "uxp28_agm_motion_seat";
+        default: return "uxp28_agm_motion_terms";
+        }
+    }
+
+    private static String stakeKey(String kind) {
+        switch (kind) {
+        case "out": return "uxp28_agm_stake_out";
+        case "second": return "uxp28_agm_stake_second";
+        case "company": return "uxp28_agm_stake_company";
+        case "seat": return "uxp28_agm_stake_seat";
+        default: return "uxp28_agm_stake_terms";
+        }
+    }
+
+    /** UXP-28: the motion or vote that concerns the club, its stake, its why, its links and the one primary. */
+    private VisTable motionCard(AnnualMeetingPage page) {
+        this.shown = page;
+        VisTable card = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        String kind = motionKind(page);
+        VisLabel head = com.rndmodgames.futtoboru.tables.club.Cards.heading(text(motionKey(kind)), "subheading");
+        head.setName(MOTION_NAME);
+        card.add(head).left().row();
+        VisTable who = new VisTable(true);
+        if (menuManager != null && club != null) {
+            who.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, club, club.getName())).left();
+        } else {
+            who.add(new WrapLabel(page.clubName)).left();
+        }
+        card.add(who).left().row();
+        card.add(com.rndmodgames.futtoboru.tables.club.Cards.prose(text(stakeKey(kind)), "text.primary")).left()
+                .prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
+        if (page.votesFor != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)) {
+            VisLabel votes = com.rndmodgames.futtoboru.tables.club.Cards.prose(
+                    LanguageModLoader.format("uxp28_agm_votes", page.votesFor, page.leagueName != null ? page.leagueName
+                            : text("uxp28_agm_the_league")), "text.secondary");
+            votes.setName(VOTES_NAME);
+            card.add(votes).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
+        }
+        primary = new VisTextButton("", UiTheme.style("button.primary"));
+        primary.setName(PRIMARY_NAME);
+        primary.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                pressPrimary();
+            }
+        });
+        refreshPrimary(page.settled || picked() != null);
+        card.add(primary).left().padTop(UiTheme.space("sm")).row();
+        VisLabel why = com.rndmodgames.futtoboru.tables.club.Cards.prose(whyLine(page), "text.secondary");
+        why.setName(WHY_NAME);
+        card.add(why).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().padTop(UiTheme.space("xs")).row();
+        return card;
+    }
+
+    private String whyLine(AnnualMeetingPage page) {
+        if (page.place == null) {
+            return text("uxp28_agm_why_none");
+        }
+        int size = page.leagueSize != null ? page.leagueSize : page.place;
+        return page.targetPosition != null
+                ? LanguageModLoader.format("agm_screen_place_target", page.place, size, page.targetPosition)
+                : LanguageModLoader.format("agm_screen_place", page.place, size);
+    }
+
+    /** The primary says the next step: read the page after the meeting, answer the questions, then the terms. */
+    private void refreshPrimary(boolean answered) {
+        if (primary == null || shown == null) {
+            return;
+        }
+        String key = shown.settled ? "uxp28_agm_primary_season" : !answered
+                ? "uxp28_agm_primary_answer" : shown.termsOffered ? "agm_screen_accept" : shown.leaveKey();
+        primary.setText(shown.settled || answered ? text(key)
+                : LanguageModLoader.format(key, shown.questions.size()));
+        primary.setDisabled(shown.settled && menuManager == null);
+    }
+
+    private void pressPrimary() {
+        if (shown == null) {
+            return;
+        }
+        if (shown.settled) {
+            if (menuManager != null) {
+                menuManager.openSeasonPage(shown.seasonYear);
+            }
+        } else if (picked() == null) {
+            if (scroll != null && firstQuestion != null) { // the page takes him to the questions
+                com.badlogic.gdx.math.Vector2 at = firstQuestion.localToAscendantCoordinates(body, new com.badlogic.gdx.math.Vector2(0, 0));
+                scroll.scrollTo(0, at.y, 0, firstQuestion.getHeight());
+            }
+        } else {
+            answer(shown.termsOffered);
         }
     }
 
