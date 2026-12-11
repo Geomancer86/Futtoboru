@@ -118,6 +118,13 @@ public class CardFlow extends WidgetGroup {
         int cols = columnsFor(width, colW, gap);
         int fit = cols;
         cols = moreColumns(width, cols, gap);
+        int shown = 0;
+        for (int i = 0; i < children.size; i++) {
+            shown += children.get(i).isVisible() ? 1 : 0;
+        }
+        if (shown > 0 && cols > shown) { // UXP-23: two cards share the width in two columns, not two of three
+            cols = shown;
+        }
         if (cols > fit) { // RES-04: extra columns narrow the cards to an equal share of the width
             colW = (width - (cols - 1) * gap) / cols;
         } else if (cols > 1) { // UXP-05: the columns share the whole width, so the page has no empty strip on its right

@@ -35,6 +35,19 @@ public class SaveSummary {
     /** W-11: "Sandbox: the penalty kick from 1888" when the career is a Sandbox one, else null */
     private String sandboxTag;
     private boolean finished;
+    /** UXP-25: the player's post in the era's words ("Secretary", "Manager"); null in a save written before it */
+    private String role;
+
+    /** UXP-25: the role the header names (optional; an older save has none and shows none). */
+    public SaveSummary withRole(String role) {
+        this.role = role == null || role.isBlank() ? null : role;
+        return this;
+    }
+
+    /** @return the player's post in the era's words, or null when the save does not say */
+    public String getRole() {
+        return role;
+    }
 
     /** SUCC-09: the career was ended by the player: the Load screen lists the save as finished */
     public SaveSummary withFinished(boolean finished) {

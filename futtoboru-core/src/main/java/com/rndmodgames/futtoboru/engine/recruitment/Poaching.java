@@ -79,6 +79,14 @@ public final class Poaching {
         return ContractCalendar.isCloseSeason(day) && Registrations.freeBetweenSeasons(day);
     }
 
+    /**
+     * FIX-1211a (D80): the same for {@code club}'s country: its close season and its own rules (no pase in force: an
+     * Argentine club of 1965 has no poaching season, its men are held by the pase).
+     */
+    public static boolean season(Club club, LocalDate day) {
+        return ContractCalendar.isCloseSeason(day) && Registrations.freeBetweenSeasons(Registrations.countryOf(club), day);
+    }
+
     /** The day: approaches due are decided; on Mondays of the poaching season new ones are made. */
     static void daily(SaveGame game, LocalDateTime now, RandomSource root) {
         resolve(game, now, root);
@@ -86,7 +94,7 @@ public final class Poaching {
         OutlawLeagues.daily(game, now.toLocalDate()); // TRF-14: the Pact of Lima amnesty on its day
         LocalDate day = now.toLocalDate();
         if (day.getDayOfWeek() == DayOfWeek.MONDAY) {
-            if (season(day)) {
+            if (season(game.getCurrentClub(), day)) {
                 approach(game, now, root);
             }
             approachesBetweenClubs(game, now, root);
@@ -139,7 +147,7 @@ public final class Poaching {
             if (others.isEmpty()) {
                 continue;
             }
-            Club browsed = season(day) || dorado ? others.get(rng.nextInt(others.size())) : null;
+            Club browsed = season(rival, day) || dorado ? others.get(rng.nextInt(others.size())) : null;
             for (Club own : others) {
                 for (Player p : own.getPlayers()) {
                     // POL-08 (D31): the check the Abroad list shows; a fee refusal is answered by his club (answerAsClub)
@@ -676,7 +684,7 @@ public final class Poaching {
                 a.setStatus(Approach.LEFT);
                 int season = CandidatePools.poolSeason(game, today);
                 boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today,
-                        true) != null;
+                        true, rival) != null;
                 Registration r = new Registration(p.getId(), rival.getId(), season, now);
                 r.setProfessional(true);
                 r.setFromClub(own.getId());
@@ -964,7 +972,7 @@ public final class Poaching {
             // TRF-08: the man's share of the fee, paid by the buyer (none before the market names one)
             TransferTerms.book(to, from, p, c, a.getFeePence(), now); // ARGD-07: or the seller, by its law
         }
-        int fee = Registrations.retainingFeePence(now.toLocalDate());
+        int fee = Registrations.retainingFeePence(Registrations.countryOf(to), now.toLocalDate());
         if (fee > 0) {
             Shortlists.book(to, fee, now);
             Shortlists.receive(from, fee, now);

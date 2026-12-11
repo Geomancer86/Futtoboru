@@ -90,7 +90,9 @@ class ClubUxpLayoutTest extends SaveScreenHarness {
             frame();
             assertEquals(GameScreenId.CLUB_DETAIL, current());
             VisTextButton squad = primary(where + " other");
-            assertEquals(LanguageModLoader.getValue("uxp_club_squad"), squad.getText().toString(), where);
+            if (ClubActions.nextAgainst(game, theirs) == null && ClubActions.watchedMen(game, theirs) == 0) { // UXP-26
+                assertEquals(LanguageModLoader.getValue("uxp_club_squad"), squad.getText().toString(), where);
+            }
             assertNotNull(find(ClubFrontPage.SQUAD_NAME), where + ": the squad block");
             assertNotNull(find(ClubFrontPage.SECRETARY_NAME), where + ": the secretary is a link");
             press(squad);

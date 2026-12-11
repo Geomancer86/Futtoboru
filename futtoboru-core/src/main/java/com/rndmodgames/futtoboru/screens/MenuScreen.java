@@ -190,30 +190,36 @@ public class MenuScreen implements Screen {
         column.add(skin.spaced(text("menu_wordmark"), skin.displayStyle, UiTheme.size("menu.wordmark.gap"))).row();
         column.add(skin.rule()).width(UiTheme.size("menu.column.w")).height(UiTheme.size("menu.rule.h"))
                 .padTop(UiTheme.space("xs")).row();
-        column.add(new WrapLabel(text(look.caption()), skin.headingDimStyle)).padTop(UiTheme.space("sm"))
-                .padBottom(UiTheme.space("xl")).row();
-
         float width = UiTheme.size("menu.column.w");
+        column.add(new WrapLabel(text(look.caption()), skin.headingDimStyle)).padTop(UiTheme.space("sm")).row();
+        // UXP-25: one line on what the game is, in the era's voice
+        Label tagline = new WrapLabel(text(look.tagline()), skin.dimStyle);
+        tagline.setName("menu-tagline");
+        tagline.setWrap(true);
+        column.add(tagline).width(width).padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xl")).row();
         float gap = UiTheme.size("menu.button.gap");
         float group = UiTheme.size("menu.group.gap");
 
-        // group 1: Continue (the latest save), New career, Load game
+        // group 1: the primary (Continue the newest save, else Start a career), then the quiet New career and Load game
         if (latest != null) {
             column.add(item(continueButton(), this::continueGame)).width(width).padBottom(gap).row();
+            column.add(item(skin.quiet(new VisTextButton(text("menu_new_career"))), this::newCareer)).width(width)
+                    .padBottom(gap).row();
+        } else {
+            TextButton start = skin.primary(new VisTextButton(text("uxp21_load_new_career"))); // no save: start one
+            start.setName("menu-start-career");
+            column.add(item(start, this::newCareer)).width(width).padBottom(gap).row();
         }
-        TextButton newCareer = new VisTextButton(text("menu_new_career"));
-        if (latest == null) {
-            skin.primary(newCareer); // no save: starting a career is the main action
-        }
-        column.add(item(newCareer, this::newCareer)).width(width).padBottom(gap).row();
-        column.add(item(new VisTextButton(text("menu_load_game")), this::openLoad)).width(width).padBottom(group).row();
+        column.add(item(skin.quiet(new VisTextButton(text("menu_load_game"))), this::openLoad)).width(width)
+                .padBottom(group).row();
 
         // group 2: Settings, Credits
-        column.add(item(new VisTextButton(text("settings")), () -> game.changeScreen(Futtoboru.SETTINGS_SCREEN)))
+        column.add(item(skin.quiet(new VisTextButton(text("settings"))),
+                () -> game.changeScreen(Futtoboru.SETTINGS_SCREEN))).width(width).padBottom(gap).row();
+        column.add(item(skin.quiet(new VisTextButton(text("menu_hall"))), () -> game.changeScreen(Futtoboru.HALL_SCREEN)))
                 .width(width).padBottom(gap).row();
-        column.add(item(new VisTextButton(text("menu_hall")), () -> game.changeScreen(Futtoboru.HALL_SCREEN)))
-                .width(width).padBottom(gap).row();
-        column.add(item(new VisTextButton(text("menu_credits")), () -> game.changeScreen(Futtoboru.CREDITS_SCREEN)))
+        column.add(item(skin.quiet(new VisTextButton(text("menu_credits"))),
+                () -> game.changeScreen(Futtoboru.CREDITS_SCREEN)))
                 .width(width).padBottom(group).row();
 
         // group 3: Quit to desktop (asks first)
@@ -238,15 +244,24 @@ public class MenuScreen implements Screen {
     private Button continueButton() {
 
         Button button = new Button(skin.primaryStyle);
-        Label title = new WrapLabel(text("menu_continue"), skin.onAccentStyle);
-        StringBuilder detail = new StringBuilder(latest.getName());
+        // UXP-25: "Continue at Preston", the game date and the post under it
+        String club = latest.getClub() != null && !latest.getClub().isEmpty() ? latest.getClub() : text("menu_no_club");
+        Label title = new WrapLabel(LanguageModLoader.format("uxp21_continue_club", club), skin.onAccentStyle);
+        title.setName("menu-continue-title");
+        title.setEllipsis(true);
+        String who = LoadGameDialog.managerAndRole(latest);
+        StringBuilder detail = new StringBuilder();
         if (latest.getGameDate() != null) {
-            detail.append(" · ").append(GameFormat.mediumDate(latest.getGameDate()));
+            detail.append(GameFormat.mediumDate(latest.getGameDate()));
         }
-        Label sub = new WrapLabel(detail.toString(), skin.onAccentSmallStyle);
+        if (who != null && !who.isEmpty()) {
+            detail.append(detail.length() > 0 ? " · " : "").append(who);
+        }
+        Label sub = new WrapLabel(detail.length() > 0 ? detail.toString() : latest.getName(), skin.onAccentSmallStyle);
+        sub.setName("menu-continue-sub");
         sub.setEllipsis(true);
 
-        button.add(title).left().growX().row();
+        button.add(title).left().growX().minWidth(UiTheme.space("none")).row();
         button.add(sub).left().growX().minWidth(UiTheme.space("none"));
         return button;
     }

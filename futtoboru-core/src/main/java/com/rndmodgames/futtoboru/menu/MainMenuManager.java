@@ -185,8 +185,10 @@ public class MainMenuManager {
         countryScreenTable = new com.rndmodgames.futtoboru.tables.country.CountryScreenTable(game);
         countryScreenTable.setMenuManager(this);
         lawsScreenTable = new com.rndmodgames.futtoboru.tables.laws.LawsScreenTable(game); // POL-06
+        lawsScreenTable.setMenuManager(this); // UXP-23
         staffScreenTable = new com.rndmodgames.futtoboru.tables.club.StaffScreenTable(game); // POL-10
         worldCupScreenTable = new com.rndmodgames.futtoboru.tables.competitions.WorldCupScreenTable(game); // H-14c
+        worldCupScreenTable.setMenuManager(this); // UXP-30
         nationalDeskScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalDeskScreenTable(game); // NAT-14a
         nationalDeskScreenTable.setMenuManager(this);
         nationalPoolScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalPoolScreenTable(game); // NAT-15
@@ -194,6 +196,7 @@ public class MainMenuManager {
         nationalMatchScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalMatchScreenTable(game); // NAT-19
         nationalMatchScreenTable.setMenuManager(this);
         nationalHistoryScreenTable = new com.rndmodgames.futtoboru.tables.national.NationalHistoryScreenTable(game); // NAT-23
+        nationalHistoryScreenTable.setMenuManager(this); // UXP-30
         authoritiesScreenTable = new com.rndmodgames.futtoboru.tables.authority.AuthoritiesScreenTable(game);
         authoritiesScreenTable.setMenuManager(this);
         authorityScreenTable = new AuthorityScreenTable(game);

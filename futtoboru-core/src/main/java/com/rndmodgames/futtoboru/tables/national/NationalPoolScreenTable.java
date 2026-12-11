@@ -30,9 +30,14 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.CompetitionUi;
 import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
 import com.rndmodgames.futtoboru.tables.recruitment.StarRating;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+import com.rndmodgames.futtoboru.ui.CardFlow;
+import com.rndmodgames.futtoboru.ui.EmptyState;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import com.rndmodgames.futtoboru.ui.WrapRow;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -58,6 +63,10 @@ public class NationalPoolScreenTable extends VisTable {
     public static final String FILTER_AGE = "nat-pool-f-age";
     public static final String FILTER_FORM = "nat-pool-f-form";
     public static final String FILTER_WATCH = "nat-pool-f-watch";
+    /** UXP-30: the primary button, the cost line and the next-fixture row of the summary card */
+    public static final String PRIMARY_NAME = "nat-pool-primary";
+    public static final String COST_NAME = "nat-pool-cost";
+    public static final String NEXT_NAME = "nat-pool-next";
 
     /** the men shown at once (the rest are reached by the filters) */
     static final int SHOWN = 40;
@@ -107,9 +116,12 @@ public class NationalPoolScreenTable extends VisTable {
         String country = save == null ? null : NationalJob.country(save);
         if (country == null || day == null) {
             content.add(CompetitionUi.title(LanguageModLoader.getValue("nat_pool_title_none"))).padLeft(pad).padTop(pad).row();
-            VisLabel none = prose(LanguageModLoader.getValue("nat_desk_none"), "text.secondary");
+            EmptyState none = new EmptyState(LanguageModLoader.getValue("nat_desk_none"),
+                    LanguageModLoader.getValue("uxp30_pool_none_why"),
+                    menuManager == null ? null : LanguageModLoader.getValue("uxp30_pool_none_go"),
+                    () -> menuManager.setActiveMainScreen(GameScreenId.NATIONAL_DESK));
             none.setName(NONE_NAME);
-            content.add(none).padLeft(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            content.add(none).padLeft(pad).padTop(pad).left().row();
             return;
         }
         String side = CallUps.countryName(country);
@@ -122,29 +134,9 @@ public class NationalPoolScreenTable extends VisTable {
         int named = state == null ? 0 : state.squad().size();
         int inXi = state == null ? 0 : state.xi().size();
 
-        VisTable top = new VisTable(true);
-        VisTextButton back = new VisTextButton(LanguageModLoader.getValue("nat_pool_back"));
-        back.setName(BACK_NAME);
-        back.addListener(new ChangeListener() {
-            @Override
-            public void changed(ChangeEvent event, Actor actor) {
-                if (menuManager != null) {
-                    // NAT-19: on the day of his international the sheet goes back to the match
-                    menuManager.setActiveMainScreen(NationalMatchDay.today(save, day) != null
-                            ? GameScreenId.NATIONAL_MATCH : GameScreenId.NATIONAL_DESK);
-                }
-            }
-        });
-        top.add(back).left();
-        content.add(top).padLeft(pad).padTop(UiTheme.space("sm")).left().row();
-
-        VisTable summary = card(SUMMARY_NAME, LanguageModLoader.getValue("nat_pool_summary"));
-        line(summary, LanguageModLoader.format("nat_pool_count", named, size, inXi, NationalPool.XI), "text.primary");
-        line(summary, LanguageModLoader.getValue(named == 0 ? "nat_pool_why_auto" : "nat_pool_why_named"),
-                "text.secondary");
-        content.add(summary).padLeft(pad).padTop(UiTheme.space("md")).left().row();
-
         List<NationalPool.Row> all = NationalPool.pool(save, country, day, NationalPool.Filter.NONE);
+        CardFlow flow = new CardFlow(UiTheme.space("sm")).columnCap(760f);
+        flow.with(summary(save, country, day, next, size, named, inXi, all));
         Map<Long, Club> clubs = new LinkedHashMap<>();
         for (NationalPool.Row r : all) {
             if (r.club() != null && r.club().getId() != null) {
@@ -178,13 +170,23 @@ public class NationalPoolScreenTable extends VisTable {
         bar.add(cycle(FILTER_WATCH, LanguageModLoader.format("nat_pool_f_watch", LanguageModLoader.getValue(
                 watchedOnly ? "nat_pool_watch_only" : "nat_pool_any")), () -> watchedOnly = !watchedOnly));
         filters.add(bar).left().row();
-        content.add(filters).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(filters);
 
         List<NationalPool.Row> rows = NationalPool.pool(save, country, day,
                 new NationalPool.Filter(line, clubPick == null ? null : clubPick.getId(), age, inForm, watchedOnly));
         VisTable list = card(LIST_NAME, LanguageModLoader.format("nat_pool_list", rows.size()));
         if (rows.isEmpty()) {
-            line(list, LanguageModLoader.getValue("nat_pool_empty"), "text.secondary");
+            boolean filtered = lineIx != 0 || clubIx != 0 || age != NationalPool.AgeBand.ANY || inForm || watchedOnly;
+            list.add(new EmptyState(LanguageModLoader.getValue("nat_pool_empty"),
+                    LanguageModLoader.getValue(filtered ? "uxp30_pool_empty_why" : "uxp30_pool_empty_none"),
+                    filtered ? LanguageModLoader.getValue("uxp30_pool_empty_go") : null, () -> {
+                        lineIx = 0;
+                        clubIx = 0;
+                        age = NationalPool.AgeBand.ANY;
+                        inForm = false;
+                        watchedOnly = false;
+                        updateDynamicComponents();
+                    })).left().row();
         }
         for (int i = 0; i < Math.min(SHOWN, rows.size()); i++) {
             list.add(row(save, country, size, rows.get(i))).left().row();
@@ -192,8 +194,88 @@ public class NationalPoolScreenTable extends VisTable {
         if (rows.size() > SHOWN) {
             line(list, LanguageModLoader.format("nat_pool_more", SHOWN, rows.size()), "text.secondary");
         }
-        content.add(list).padLeft(pad).padTop(UiTheme.space("md")).left().row();
+        flow.with(list);
+        content.add(flow).padLeft(pad).padTop(UiTheme.space("md")).left().growX().row();
         content.add().height(UiTheme.space("lg")).row();
+    }
+
+    /** UXP-30: the squad count, the next tie, the club-versus-country cost and the one button */
+    private VisTable summary(SaveGame save, String country, LocalDate day, CallUps.Fixture next, int size, int named,
+            int inXi, List<NationalPool.Row> all) {
+        VisTable summary = NationalUx.card(SUMMARY_NAME, LanguageModLoader.getValue("nat_pool_summary"));
+        NationalUx.line(summary, LanguageModLoader.format("nat_pool_count", named, size, inXi, NationalPool.XI),
+                "text.primary");
+        if (next != null) {
+            String other = country.equals(next.home()) ? next.away() : next.home();
+            VisLabel when = NationalUx.piece(LanguageModLoader.format("uxp30_pool_next", GameFormat.mediumDate(next.date())),
+                    "text.primary");
+            when.setName(NEXT_NAME);
+            NationalUx.row(summary, when, NationalUx.side(menuManager, other),
+                    NationalUx.piece(next.venue() == null ? "" : next.venue(), "text.secondary"));
+        }
+        NationalUx.line(summary, LanguageModLoader.getValue(named == 0 ? "nat_pool_why_auto" : "nat_pool_why_named"),
+                "text.secondary");
+        // the cost to the clubs: the men named (or, with none named, the best the selectors would send)
+        List<NationalPool.Row> going = new ArrayList<>();
+        for (NationalPool.Row r : all) {
+            if (named > 0 ? r.named() : going.size() < size) {
+                going.add(r);
+            }
+        }
+        java.util.Set<Long> clubs = new java.util.HashSet<>();
+        int mine = 0;
+        Club own = save.getCurrentClub();
+        for (NationalPool.Row r : going) {
+            if (r.club() != null && r.club().getId() != null) {
+                clubs.add(r.club().getId());
+                if (own != null && r.club().getId().equals(own.getId())) {
+                    mine++;
+                }
+            }
+        }
+        VisLabel cost = NationalUx.prose(mine == 0
+                ? LanguageModLoader.format("uxp30_pool_cost_none", going.size(), clubs.size())
+                : LanguageModLoader.format("uxp30_pool_cost", going.size(), clubs.size(), mine, own.getName()),
+                mine == 0 ? "text.secondary" : "text.primary");
+        cost.setName(COST_NAME);
+        summary.add(cost).left().prefWidth(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).growX().row();
+        VisTable buttons = new VisTable(true);
+        boolean open = named < size && !all.isEmpty();
+        if (open) {
+            buttons.add(NationalUx.primary(PRIMARY_NAME, LanguageModLoader.format("uxp30_pool_fill",
+                    Math.min(size - named, (int) all.stream().filter(r -> !r.named()).count())), () -> {
+                        for (NationalPool.Row r : all) {
+                            if (!r.named()) {
+                                NationalPool.toggleSquad(save, country, r.player().getId(), size);
+                            }
+                        }
+                        NationalPool.refresh(save, day);
+                        updateDynamicComponents();
+                    })).left();
+        }
+        String backText = LanguageModLoader.getValue("nat_pool_back");
+        VisTextButton back = open ? new VisTextButton(backText)
+                : NationalUx.primary(PRIMARY_NAME, backText, () -> goBack(save, day));
+        if (open) {
+            back.setName(BACK_NAME);
+            back.addListener(new ChangeListener() {
+                @Override
+                public void changed(ChangeEvent event, Actor actor) {
+                    goBack(save, day);
+                }
+            });
+        }
+        buttons.add(back).left();
+        summary.add(buttons).left().row();
+        return summary;
+    }
+
+    private void goBack(SaveGame save, LocalDate day) {
+        if (menuManager != null) {
+            // NAT-19: on the day of his international the sheet goes back to the match
+            menuManager.setActiveMainScreen(NationalMatchDay.today(save, day) != null
+                    ? GameScreenId.NATIONAL_MATCH : GameScreenId.NATIONAL_DESK);
+        }
     }
 
     private VisTable row(SaveGame save, String country, int size, NationalPool.Row r) {
@@ -207,15 +289,19 @@ public class NationalPoolScreenTable extends VisTable {
                 : LanguageModLoader.getValue(r.form() >= NationalPool.IN_FORM ? "nat_pool_form_good" : "nat_pool_form_poor");
         String position = com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p.getPosition(), country,
                 save.getGameDate().toLocalDate());
-        String text = LanguageModLoader.format("nat_pool_man", name(p), position, r.age(),
-                r.club() == null ? "" : r.club().getName(), PerceptionStars.withText(word, r.rating()), form);
+        String view = LanguageModLoader.format("uxp30_pool_view", PerceptionStars.withText(word, r.rating()), form);
         String badge = com.rndmodgames.futtoboru.engine.internationals.NationalCapped.badge(p,
                 save.getGameDate().toLocalDate());
         if (!badge.isEmpty()) { // NAT-ARG67b
-            text = text + " (" + badge + ")";
+            view = view + " (" + badge + ")";
         }
-        VisLabel label = prose(text, r.named() ? "text.primary" : "text.secondary");
-        row.add(label).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
+        String color = r.named() ? "text.primary" : "text.secondary";
+        WrapRow facts = new WrapRow(UiTheme.space("xs"));
+        facts.with(EntityLink.toPlayer(menuManager, p, name(p)));
+        facts.with(NationalUx.piece(LanguageModLoader.format("uxp30_pool_pos", position, r.age()), color));
+        facts.with(r.club() == null ? NationalUx.piece("", color) : EntityLink.toClub(menuManager, r.club(), r.club().getName()));
+        facts.with(NationalUx.piece(view, color));
+        row.add(facts).left().prefWidth(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         row.add(new StarRating(r.rating())).left();
         row.add(button(WATCH_PREFIX + id, LanguageModLoader.getValue(r.watched() ? "nat_pool_unwatch" : "nat_pool_watch"),
                 () -> NationalPool.toggleWatch(save, country, id)));
@@ -261,16 +347,11 @@ public class NationalPoolScreenTable extends VisTable {
     }
 
     private static VisTable card(String name, String heading) {
-        VisTable card = new VisTable(true);
-        card.setName(name);
-        card.top().left();
-        card.add(CompetitionUi.heading(heading)).growX().left().row();
-        return card;
+        return NationalUx.card(name, heading);
     }
 
     private static void line(VisTable card, String text, String color) {
-        card.add(prose(text, color)).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest())
-                .padLeft(UiTheme.space("md")).row();
+        NationalUx.line(card, text, color);
     }
 
     private static VisLabel prose(String text, String color) {

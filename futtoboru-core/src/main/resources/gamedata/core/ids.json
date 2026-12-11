@@ -3,7 +3,7 @@
     1,
     89999
   ],
-  "next": 2699,
+  "next": 2701,
   "ids": {
     "continent": {
       "africa": 38,
@@ -2090,7 +2090,9 @@
       "league-registration-wait-1890": 983,
       "sfa-professional-ban": 984,
       "league-retain-and-transfer-1893": 985,
-      "fa-maximum-wage-1901": 986
+      "fa-maximum-wage-1901": 986,
+      "afa-professional-registration-1931": 2699,
+      "afa-pase-1931": 2700
     },
     "wage": {
       "holt-everton-1888": 987,

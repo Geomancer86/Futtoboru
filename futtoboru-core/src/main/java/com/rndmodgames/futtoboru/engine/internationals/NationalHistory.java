@@ -17,7 +17,10 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 public final class NationalHistory {
 
     /** One man of the caps table. */
-    public record Man(String name, int caps, int goals) {
+    public record Man(String name, int caps, int goals, Player player) {
+        public Man(String name, int caps, int goals) {
+            this(name, caps, goals, null);
+        }
     }
 
     /** One honour: the edition's name, its end year and whether the side won it or was the runner-up. */
@@ -149,7 +152,7 @@ public final class NationalHistory {
         for (Player p : players) {
             for (CapRecord r : p.getCapRecords()) {
                 if (country.equals(r.getCountry()) && r.getCaps() > 0) {
-                    men.add(new Man(name(p.getPerson(), p.getId()), r.getCaps(), r.getGoals()));
+                    men.add(new Man(name(p.getPerson(), p.getId()), r.getCaps(), r.getGoals(), p));
                 }
             }
         }

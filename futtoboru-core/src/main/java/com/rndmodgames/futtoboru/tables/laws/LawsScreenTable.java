@@ -55,7 +55,14 @@ public class LawsScreenTable extends VisTable {
     }
 
     /** one card's scope: the names it is titled with and the laws read for them */
-    record Group(List<String> names, Laws laws) {
+    record Group(List<String> names, Laws laws, String competition, String country, boolean table) {
+    }
+
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menuManager;
+
+    /** UXP-23: the menu the primary action opens screens through */
+    public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
+        this.menuManager = menuManager;
     }
 
     /** rebuilds the page from the game's date and the club it plays for */
@@ -76,6 +83,8 @@ public class LawsScreenTable extends VisTable {
                 GameFormat.longDate(today)));
         intro.setWrap(true);
         content.add(intro).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padLeft(pad).padBottom(pad).row();
+        content.add(NextRule.widget(NextRule.of(save, today), com.rndmodgames.futtoboru.menu.GameScreenId.AUTHORITY, // UXP-23
+                com.rndmodgames.futtoboru.menu.GameScreenId.AUTHORITY, menuManager)).left().padLeft(pad).padBottom(pad).row();
         int index = 0;
         com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(pad); // RES-01: side by side when wide
         VisTable fresh = newThisSeason(save, today); // RES-04b: the new-this-season block is one of the cards
@@ -184,7 +193,7 @@ public class LawsScreenTable extends VisTable {
             if (same != null) {
                 same.names().add(s[1]);
             } else {
-                groups.add(new Group(new ArrayList<>(List.of(s[1])), laws));
+                groups.add(new Group(new ArrayList<>(List.of(s[1])), laws, s[0], country, "league".equals(s[2])));
             }
         }
         return groups;
@@ -225,6 +234,7 @@ public class LawsScreenTable extends VisTable {
         card.addSeparator().padBottom(UiTheme.space("xs")).colspan(2);
         card.row();
         Laws laws = group.laws();
+        LawsPage.Marks marks = LawsPage.marks(laws, group.competition(), group.country(), group.table()); // UXP-23
         for (String topic : LawsPage.TOPICS) {
             List<Line> lines = laws.topic(topic);
             if (lines.isEmpty()) {
@@ -235,9 +245,18 @@ public class LawsScreenTable extends VisTable {
             VisTable words = new VisTable();
             words.defaults().left();
             for (Line line : lines) {
-                words.add(wrapped(text(line, laws.seasonEnd()))).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+                words.add(wrapped(text(line, laws.seasonEnd()))).prefWidth(UiTheme.size("text.wrap.narrow")).growX()
+                        .minWidth(WrapLabel.narrowest()).row();
+                String when = whenLine(marks, line);
+                if (when != null) { // UXP-23: when it came in, and that it ends this season
+                    VisLabel note = wrapped(when);
+                    note.setColor(UiTheme.color(marks.endsOn().containsKey(line) ? "accent" : "text.secondary"));
+                    note.setName(WHEN_NAME + index + "-" + line.key());
+                    words.add(note).prefWidth(UiTheme.size("text.wrap.narrow")).growX().minWidth(WrapLabel.narrowest())
+                            .padBottom(UiTheme.space("xxs")).row();
+                }
             }
-            card.add(words).left().top().padLeft(UiTheme.space("sm")).row();
+            card.add(words).left().top().growX().padLeft(UiTheme.space("sm")).row();
         }
         card.addSeparator().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).colspan(2);
         card.row();
@@ -257,6 +276,20 @@ public class LawsScreenTable extends VisTable {
             card.add(label).colspan(2).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         }
         return card;
+    }
+
+    /** UXP-23: the name of a rule's dating line (headless tests) */
+    public static final String WHEN_NAME = "laws-when-";
+
+    /** UXP-23: "In force from 1 Sep 1891" and, for a rule that ends in the season, "Changes on 1 Mar" (null: no dating) */
+    static String whenLine(LawsPage.Marks marks, Line line) {
+        java.time.LocalDate since = marks.since().get(line);
+        java.time.LocalDate ends = marks.endsOn().get(line);
+        if (ends != null) {
+            return since == null ? LanguageModLoader.format("uxp23_law_ends", GameFormat.mediumDate(ends))
+                    : LanguageModLoader.format("uxp23_law_since_ends", GameFormat.mediumDate(since), GameFormat.mediumDate(ends));
+        }
+        return since == null ? null : LanguageModLoader.format("uxp23_law_since", GameFormat.mediumDate(since));
     }
 
     private static VisLabel wrapped(String text) {

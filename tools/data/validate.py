@@ -126,7 +126,7 @@ UNSOURCED_OK = {"estimate", "placeholder"}   # the only grades that may have an 
 RULE_KINDS = {"registration", "residence", "second-registration-consent", "registration-wait",
               "scottish-professional-ban", "retain-and-transfer", "max-wage"}
 RULE_VALUES = {"residence": ("miles", "years"), "registration-wait": ("days",), "max-wage": ("pence",)}
-RULE_BODIES = {"fa", "fa-council", "football-league", "sfa"}
+RULE_BODIES = {"fa", "fa-council", "football-league", "sfa", "aafl"}  # era/bodies.json ids (FIX-1211a: the AFA line)
 APPLIES_TO = {"professional", "amateur", "all"}
 WAGE_TYPES = {"example", "band", "cap"}
 STANDINGS = {"leading", "middling", "small", "any"}
@@ -381,6 +381,9 @@ SPECS = {
                 # DC-06r: the day the poachers' clubs are first pointed at its men (SCOT-PRO2 letter)
                 "poachPointerFrom": ("date", False),
                 "namesFrom": ("ref:country", False),  # ENG65-POOLS (D80): whose name pool its men take
+                # FIX-1211a (D80, D30 placeholder): whose recruitment/rules.json rows its clubs read for a kind it has
+                # no row of its own (the home nations read England's until their associations' rules are researched)
+                "registrationRulesFrom": ("ref:country", False),
                 # ARG-PLAY-4 (D71 Q3): the country's own money; engine pounds show as currencyPerPound of it, and
                 # goldPerPound gold units make a pound sterling (the £ comparison line at the dated gold premium)
                 "currencySymbol": ("str", False), "currencyCode": ("str", False),
@@ -687,7 +690,10 @@ SPECS = {
                 "confidence": ("enum:confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): registration rules by date, wages, origin backstories and
     # clubs. Money in pence (240 to the pound).
-    "rule": {"id": ("str", True), "rule": ("enum:rule_kind", True), "from": ("date", True), "until": ("date", False),
+    # FIX-1211a (D80): every rule names the country whose clubs it binds (a country with none of its own reads its
+    # countries.json `registrationRulesFrom` country's, kind by kind; with neither it has no such rule)
+    "rule": {"id": ("str", True), "rule": ("enum:rule_kind", True), "country": ("ref:country", True),
+             "from": ("date", True), "until": ("date", False),
              "body": ("enum:rule_body", True), "appliesTo": ("enum:applies_to", True), "days": ("int", False),
              "miles": ("int", False), "years": ("int", False), "pence": ("int", False),
              "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},

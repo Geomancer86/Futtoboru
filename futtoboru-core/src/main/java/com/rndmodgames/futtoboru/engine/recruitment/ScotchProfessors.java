@@ -114,9 +114,15 @@ public final class ScotchProfessors {
 
     // ------------------------------------------------------------------------------------------------ who, when
 
-    /** @return true while the SFA bars professionals and England allows them (1885 to May 1893) */
+    /**
+     * @return true while the SFA bars professionals and England allows them (1885 to May 1893): the ban's country's
+     *         poacher ({@code countries.json poachedBy}) registers professionals by its own rules (FIX-1211a)
+     */
     public static boolean season(LocalDate day) {
-        return day != null && Registrations.scottishBan(day) && Registrations.professionalsAllowed(day);
+        com.rndmodgames.futtoboru.data.recruitment.RegistrationRule ban = day != null ? Registrations.scottishBanRule(day)
+                : null;
+        String poacher = ban != null ? com.rndmodgames.futtoboru.engine.country.CountryFacts.poachedBy(ban.getCountry()) : null;
+        return poacher != null && Registrations.professionalsAllowed(poacher, day);
     }
 
     public static boolean isScottishClub(Club c) {

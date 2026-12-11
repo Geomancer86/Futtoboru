@@ -326,7 +326,7 @@ public class LoadGameDialog extends VisDialog {
                     skin.headingTextStyle);
             clubLabel.setWrap(true);
             who.add(clubLabel).growX().row();
-            String sub = join(save.getManager(), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
+            String sub = join(managerAndRole(save), save.getGameDate() != null ? GameFormat.longDate(save.getGameDate()) : null);
             if (!sub.isEmpty()) {
                 who.add(new WrapLabel(sub, skin.dimStyle)).padTop(UiTheme.space("xxs")).row();
             }
@@ -406,12 +406,27 @@ public class LoadGameDialog extends VisDialog {
         return -1;
     }
 
+    /** UXP-25: "A B, Secretary" when the save names the role, else the manager alone */
+    public static String managerAndRole(SaveSummary save) {
+        String manager = save.getManager();
+        String role = save.getRole();
+        if (role == null || manager == null || manager.isEmpty()) {
+            return manager != null ? manager : role;
+        }
+        return LanguageModLoader.format("uxp25_manager_role", manager, role);
+    }
+
     /** UXP-21: "Continue at Liverpool, Sat 14 Sep 1965" on the newest save, else "Load" */
     private String continueText(SaveSummary save) {
         if (save == null || !save.isLoadable() || selected != newest()) {
             return t("load");
         }
-        String club = save.getClub() != null && !save.getClub().isEmpty() ? save.getClub() : t("menu_no_club");
+        return continueLine(save, t("menu_no_club"));
+    }
+
+    /** UXP-25: "Continue at Liverpool, Sat 14 Sep 1965" for a save (the main menu's primary says the same) */
+    public static String continueLine(SaveSummary save, String noClub) {
+        String club = save.getClub() != null && !save.getClub().isEmpty() ? save.getClub() : noClub;
         return save.getGameDate() != null
                 ? LanguageModLoader.format("uxp21_continue_at", club, GameFormat.weekdayDate(save.getGameDate()))
                 : LanguageModLoader.format("uxp21_continue_club", club);

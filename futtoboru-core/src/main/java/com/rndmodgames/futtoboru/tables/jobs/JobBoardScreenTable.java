@@ -436,7 +436,7 @@ public class JobBoardScreenTable extends VisTable {
      * STARS-03 (D46): a club's standing by hearsay ({@link ClubHearsay}) as its word and stars, the figure only with
      * "Show figures", the sources on hover (also the club browser's column).
      */
-    static VisTable standing(SaveGame game, Club observer, Club club) {
+    public static VisTable standing(SaveGame game, Club observer, Club club) {
         ClubHearsay.Facts facts = ClubHearsay.factsOf(game, observer, club);
         com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r = ClubHearsay.of(game, observer, club); // D60 P6: stature behind it
         VisTable cell = PerceptionCard.verdict(LanguageModLoader.getValue(ClubHearsay.wordKey(r)),

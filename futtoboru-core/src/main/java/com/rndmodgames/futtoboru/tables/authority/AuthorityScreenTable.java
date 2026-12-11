@@ -118,6 +118,13 @@ public class AuthorityScreenTable extends VisTable {
         facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
         facts.add(new WrapLabel(seasonLabel(currentGame))).left().row();
         content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
+        nextMeeting = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(currentGame);
+        if (today != null) { // UXP-23: the one rule that matters next, with its why
+            content.add(com.rndmodgames.futtoboru.tables.laws.NextRule.widget(
+                    com.rndmodgames.futtoboru.tables.laws.NextRule.of(currentGame, today), GameScreenId.LAWS,
+                    club != null ? GameScreenId.COMMITTEE : GameScreenId.LAWS, menuManager))
+                .left().padLeft(pad()).padTop(UiTheme.space("sm")).row();
+        }
         content.add(AuthorityActions.card(currentGame, club, menuManager, actions(club))).padLeft(pad()) // UXP-24
                 .padTop(UiTheme.space("sm")).left().row();
 
@@ -216,6 +223,10 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     private VisTable cur;
+    /** UXP-23: the next meeting card of the day (null: none), for the body rows' meeting dates */
+    private com.rndmodgames.futtoboru.engine.era.MeetingCard nextMeeting;
+    /** UXP-23: the name of a body row's next-meeting line */
+    public static final String BODY_MEETING_PREFIX = "authority-body-meeting-";
     private com.rndmodgames.futtoboru.ui.CardFlow flow;
 
     private VisTable actions(Club club) {
@@ -256,6 +267,13 @@ public class AuthorityScreenTable extends VisTable {
         t.add(role).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().top();
         t.add(CompetitionUi.dim(LanguageModLoader.format("authority_circulars_count", circulars))).left().top()
             .padLeft(UiTheme.space("lg"));
+        if (nextMeeting != null && body.equals(nextMeeting.bodyId()) && nextMeeting.next() != null) { // UXP-23
+            VisLabel meets = CompetitionUi.dim(LanguageModLoader.format("uxp23_body_meets",
+                    GameFormat.weekdayDate(nextMeeting.next())));
+            meets.setName(BODY_MEETING_PREFIX + body);
+            t.row();
+            t.add(meets).left().colspan(3).padTop(UiTheme.space("xxs"));
+        }
         return t;
     }
 
@@ -558,15 +576,16 @@ public class AuthorityScreenTable extends VisTable {
     private VisTable rules(LocalDate today) {
         VisTable t = new VisTable(true);
         t.defaults().left();
-        List<RegistrationRule> rules = AuthorityOverview.rules(
-                ((Futtoboru) game).getSession().database().getRecruitmentData(), today);
+        List<RegistrationRule> rules = AuthorityOverview.rules( // FIX-1211a: the club's own country's rules
+                ((Futtoboru) game).getSession().database().getRecruitmentData(), today,
+                com.rndmodgames.futtoboru.engine.recruitment.Registrations.countryOf(currentGame.getCurrentClub()));
         int shown = 0;
         for (RegistrationRule r : rules) {
             if (r.getKind() == null) {
                 continue;
             }
             // TEST-01: wrapped columns (five fixed ones ran 150 px past a 1280x720 window)
-            t.add(wrapped(CompetitionUi.dim(text(BODY_KEY + r.getBody())))).width(UiTheme.size("col.wide")).left().top();
+            t.add(wrapped(CompetitionUi.dim(bodyText(BODY_KEY, r.getBody(), today)))).width(UiTheme.size("col.wide")).left().top();
             t.add(wrapped(new WrapLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
             t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
                 .width(UiTheme.size("col.long")).left().top();
@@ -601,6 +620,11 @@ public class AuthorityScreenTable extends VisTable {
     /** UXP-22: the words of a rule's body and of its kind, as the Authorities screen shows them */
     public static String bodyWord(String body) {
         return text(BODY_KEY + body);
+    }
+
+    /** FIX-1211a: a rule's body by its name of the day (the aafl reads the AFA from 1934; era/bodies.json) */
+    public static String bodyWord(String body, LocalDate day) {
+        return bodyText(BODY_KEY, body, day);
     }
 
     public static String ruleWord(RegistrationRule r) {
