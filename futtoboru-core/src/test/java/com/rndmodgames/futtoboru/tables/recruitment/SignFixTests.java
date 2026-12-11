@@ -96,7 +96,7 @@ class SignFixTests extends ScreenHarness {
         LoadResult old = SaveCodec.decode(v20);
         assertTrue(old.isLoaded(), old.toString());
         assertTrue(old.getGame().getBidTalks().isEmpty());
-        assertEquals(21, SaveCodec.SAVE_VERSION);
+        assertTrue(SaveCodec.SAVE_VERSION >= 21); // SIGN-FOLLOW: v22 adds the signing steps
     }
 
     private SaveGame cleanGame() {

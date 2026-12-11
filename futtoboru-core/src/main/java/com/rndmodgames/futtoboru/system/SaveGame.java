@@ -405,6 +405,8 @@ public class SaveGame implements Serializable {
     private List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs = new ArrayList<>();
     /** SIGN-FIX-04 (save v21): the player's talks with other clubs over a man (bid, agreed fee, terms); older saves have none */
     private List<com.rndmodgames.futtoboru.data.BidTalk> bidTalks = new ArrayList<>();
+    /** SIGN-FOLLOW (save v22): where the player's Signing view stands on each man (begun, a free man's draft) */
+    private List<com.rndmodgames.futtoboru.data.SigningStepState> signingSteps = new ArrayList<>();
     /** W65-10: the squads of AI-only clubs, made once when their league first runs and then kept (optional, no bump) */
     private List<com.rndmodgames.futtoboru.data.AiSquad> aiSquads = new ArrayList<>();
     /** LD-08: the clubs raised from Squads to Full detail, each once, with what was generated (optional, no bump) */
@@ -783,6 +785,18 @@ public class SaveGame implements Serializable {
 
     public void setBidTalks(List<com.rndmodgames.futtoboru.data.BidTalk> bidTalks) {
         this.bidTalks = bidTalks;
+    }
+
+    /** SIGN-FOLLOW: the Signing views' steps and drafts (never null; empty in older saves) */
+    public List<com.rndmodgames.futtoboru.data.SigningStepState> getSigningSteps() {
+        if (signingSteps == null) {
+            signingSteps = new ArrayList<>();
+        }
+        return signingSteps;
+    }
+
+    public void setSigningSteps(List<com.rndmodgames.futtoboru.data.SigningStepState> signingSteps) {
+        this.signingSteps = signingSteps;
     }
 
     public void setSigningBriefs(List<com.rndmodgames.futtoboru.data.SigningBrief> signingBriefs) {

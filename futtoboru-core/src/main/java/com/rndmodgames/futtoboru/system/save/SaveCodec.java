@@ -109,9 +109,11 @@ public final class SaveCodec {
      * 20: the game holds its optional {@code signingBriefs} (the signing briefs filed with a club's transfer-fees
      * holder); an older save has none, BRIEF-01);
      * 21: the game holds its optional {@code bidTalks} (the player's bid forms and fee agreements waiting for terms);
-     * an older save has none and its bid forms open fresh, SIGN-FIX-04).
+     * an older save has none and its bid forms open fresh, SIGN-FIX-04);
+     * 22: the game holds its optional {@code signingSteps} (each Signing view's step and a free man's drafted terms);
+     * an older save has none and its views open at the Target step, SIGN-FOLLOW).
      */
-    public static final int SAVE_VERSION = 21;
+    public static final int SAVE_VERSION = 22;
 
     /** NAT-08: a save older than this version has no tournament state; an edition under way on its day stays seeded */
     public static final int TOURNAMENT_STATE_BEFORE = 15;
