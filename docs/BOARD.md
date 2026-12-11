@@ -11,8 +11,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| UXP-12 Staff + Committee (B3 next 1) | BOOK3PRO | `b3/UXP-12` | 2026-12-10 |
-| UXP-13 Inbox letters (B3 next 1) | BOOK3PRO | `b3/UXP-13` | 2026-12-10 |
+| UXP-15 Letter consequence lines (B3 next 1) | BOOK3PRO | `b3/UXP-15` | 2026-12-10 |
+| UXP-16 Personal details (B3 next 1) | BOOK3PRO | `b3/UXP-16` | 2026-12-10 |
+| RES-05 (ticker result 1440p, 4K sweep) | BOOK3PRO | `b3/RES-05` | 2026-12-10 |
 | UXP-14 Cup detail + Statistics (B3 next 1) | BOOK3PRO | `b3/UXP-14` | 2026-12-10 |
 | FIX-HOME65-TABLE (D31: Home1965WeekTests table line; combined-run fork death) | BOOK3PRO | `b3/FIX-HOME65-TABLE` | 2026-12-10 |
 
