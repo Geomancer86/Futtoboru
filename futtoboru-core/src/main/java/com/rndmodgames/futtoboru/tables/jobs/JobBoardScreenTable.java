@@ -31,6 +31,7 @@ import com.rndmodgames.futtoboru.engine.jobs.ClubHearsay;
 import com.rndmodgames.futtoboru.engine.jobs.JobManager;
 import com.rndmodgames.futtoboru.game.Futtoboru;
 import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.futtoboru.menu.GameScreenId;
 import com.rndmodgames.futtoboru.tables.club.Cards;
 import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Column;
 import com.rndmodgames.futtoboru.tables.jobs.JobBoardData.Row;
@@ -69,6 +70,7 @@ public class JobBoardScreenTable extends VisTable {
     private final ListControls<Column> controls = new ListControls<>(null, JobBoardData::defaultDescending, false);
     private String division;
     private boolean canApplyOnly;
+    private final java.util.Map<Object, List<Club>> peerMap = new java.util.HashMap<>();
 
     Game game;
     SaveGame currentGame;
@@ -157,6 +159,17 @@ public class JobBoardScreenTable extends VisTable {
             division = null;
         }
 
+        // UXP-27: the post that best suits his standing, one press to apply, with the why
+        jobsListTable.row();
+        jobsListTable.add(primaryCard(owner)).colspan(COLUMNS).growX().left().padBottom(UiTheme.space("xs"));
+        // UXP-27: each club's money and what its board expects, judged among its own country's clubs
+        peerMap.clear();
+        for (Club c : currentGame.getAllClubs()) {
+            if (c != null) {
+                peerMap.computeIfAbsent(c.getCountry(), k -> new ArrayList<>()).add(c);
+            }
+        }
+
         // QOL-13: the filter row (division, posts I can apply for), remembered for the session
         Runnable refresh = this::updateDynamicComponents;
         VisTable bar = ListControls.bar();
@@ -226,6 +239,7 @@ public class JobBoardScreenTable extends VisTable {
             if (application != null) {
                 // one application per post: its state (a chip) instead of Apply
                 jobsListTable.add(StatusChip.of(application.getStatus())).left().width(UiTheme.size("col.number"));
+                factsRow(club);
                 powersRow(club, profession, owner);
                 continue;
             } else {
@@ -241,11 +255,43 @@ public class JobBoardScreenTable extends VisTable {
                 });
             }
             jobsListTable.add(applyButton).width(UiTheme.size("col.number"));
+            factsRow(club);
             powersRow(club, profession, owner);
         }
         // FIX-FITPANE: the eight fixed columns ran 41 px past the list's pane at 1280x720 (cut off, not scrolled):
         // they shrink with the panel (the club, division and post cut with an ellipsis), as every other data table
         UiFit.fit(jobsListTable);
+    }
+
+    /** UXP-27: under a post, its club's money and what its board expects, in words and stars */
+    private void factsRow(Club club) {
+        VisLabel facts = Cards.prose(JobsActions.facts(club, peerMap.getOrDefault(club.getCountry(), List.of(club))),
+                "text.secondary");
+        facts.setName("job-facts");
+        jobsListTable.row();
+        jobsListTable.add(facts).colspan(COLUMNS).left().growX()
+                .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm"));
+    }
+
+    /** UXP-27: the card with the best-suited post as the primary action, or the club browser when none is open to him */
+    private VisTable primaryCard(Person owner) {
+        JobsActions.BoardPick pick = JobsActions.boardPick(currentGame, jobManager, owner,
+                job -> ((Futtoboru) game).getSession().database().getProfessionById(job.getProfessionId()));
+        if (pick == null) {
+            return JobsActions.card(JobsActions.BOARD_CARD, JobsActions.BOARD_PRIMARY, JobsActions.BOARD_WHY,
+                    LanguageModLoader.getValue("uxp27_jb_browse"), "tip_uxp27_jb_browse",
+                    LanguageModLoader.getValue("uxp27_jb_why_none"), () -> {
+                        if (menuManager != null) {
+                            menuManager.openMenuEntry(GameScreenId.CLUB_BROWSER);
+                        }
+                    });
+        }
+        String post = RoleTitles.postName(currentGame, pick.club(), pick.profession());
+        return JobsActions.card(JobsActions.BOARD_CARD, JobsActions.BOARD_PRIMARY, JobsActions.BOARD_WHY,
+                LanguageModLoader.format("uxp27_jb_apply", pick.club().getName(), post), "tip_uxp27_jb_apply",
+                LanguageModLoader.format(pick.stepUp() ? "uxp27_jb_why_step" : "uxp27_jb_why_fit",
+                        pick.club().getName(), post),
+                () -> apply(pick.job().getId(), pick.club(), pick.profession()));
     }
 
     /** the actor name of a national post's row and its why line (NAT-14b) */
