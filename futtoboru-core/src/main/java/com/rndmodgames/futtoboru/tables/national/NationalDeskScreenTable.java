@@ -395,23 +395,16 @@ public class NationalDeskScreenTable extends VisTable {
         return (first + " " + last).trim();
     }
 
+    /** UXP-30's shared card, line and prose (NationalUx), so the desk looks like the other national screens */
     private static VisTable card(String name, String heading) {
-        VisTable card = new VisTable(true);
-        card.setName(name);
-        card.top().left();
-        card.add(CompetitionUi.heading(heading)).growX().minWidth(760f).left().row(); // UXP-27: cards of one width for the flow
-        return card;
+        return NationalUx.card(name, heading);
     }
 
     private static void line(VisTable card, String text, String color) {
-        card.add(prose(text, color)).left().growX().minWidth(WrapLabel.narrowest())
-                .padLeft(UiTheme.space("md")).row(); // UXP-27: the line takes the card's width
+        NationalUx.line(card, text, color);
     }
 
     private static VisLabel prose(String text, String color) {
-        VisLabel label = new WrapLabel(text);
-        label.setWrap(true);
-        label.setColor(UiTheme.color(color));
-        return label;
+        return NationalUx.prose(text, color);
     }
 }

@@ -119,11 +119,14 @@ public final class JobsActions {
         return best;
     }
 
+    private static final String[] MONEY_KEYS = { "uxp21_money_1", "uxp21_money_2", "uxp21_money_3", "uxp21_money_4",
+            "uxp21_money_5" };
+
     /** "Money: Comfortable (4 stars). The board expects: a place in the top half." (the club among its country's) */
     public static String facts(Club club, List<Club> peers) {
         StartClubWords.Card c = StartClubWords.of(club, peers);
         return LanguageModLoader.format("uxp27_club_facts",
-                PerceptionStars.withText(LanguageModLoader.getValue("uxp21_money_" + c.money()),
+                PerceptionStars.withText(LanguageModLoader.getValue(MONEY_KEYS[c.money() - 1]),
                         PerceptionStars.whole(c.money())),
                 c.expectsWord());
     }
