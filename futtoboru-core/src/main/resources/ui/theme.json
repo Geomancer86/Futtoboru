@@ -336,6 +336,7 @@
     "inbox.date.w": 90,
     "inbox.sender.w": 110,
     "inbox.letter.w": 720,
+    "inbox.side.w": 280,
     "calendar.strip.w": 3,
     "calendar.day.h": 66,
     "fixtures.row.min.h": 56,

@@ -54,13 +54,21 @@ public final class ApplicationLetterActions {
             return t;
         }
         if (vote.hasSecondBallot() && !seek) { // LG-1892b: the form's Second Division clause, three answers
-            t.add(button(game, ReElection.APPLY, "reelection_apply_first_else_second", letter, refresh));
-            t.add(button(game, ReElection.FIRST_ONLY, "reelection_apply_first_only", letter, refresh));
+            t.add(noted(button(game, ReElection.APPLY, "reelection_apply_first_else_second", letter, refresh), ReElection.APPLY, seek, true)).top();
+            t.add(noted(button(game, ReElection.FIRST_ONLY, "reelection_apply_first_only", letter, refresh), ReElection.FIRST_ONLY, seek, true)).top();
         } else {
-            t.add(button(game, ReElection.APPLY, seek ? "reelection_seek_place" : "reelection_apply", letter, refresh));
+            t.add(noted(button(game, ReElection.APPLY, seek ? "reelection_seek_place" : "reelection_apply", letter, refresh), ReElection.APPLY, seek, false)).top();
         }
-        t.add(button(game, ReElection.DECLINE, "reelection_not_this_year", letter, refresh));
+        t.add(noted(button(game, ReElection.DECLINE, "reelection_not_this_year", letter, refresh), ReElection.DECLINE, seek, false)).top();
         return t;
+    }
+
+    /** UXP-13: the button with the one line of what it does */
+    private static VisTable noted(VisTextButton button, String answer, boolean seek, boolean two) {
+        String key = ReElection.DECLINE.equals(answer) ? "reelection_note_decline"
+                : ReElection.FIRST_ONLY.equals(answer) ? "reelection_note_first_only"
+                : two ? "reelection_note_first_else_second" : seek ? "reelection_note_seek" : "reelection_note_apply";
+        return LetterNotes.choice(button, LanguageModLoader.getValue(key), UiTheme.size("text.wrap.narrow") / 2f);
     }
 
     private static VisTextButton button(SaveGame game, String answer, String key, Message letter, Runnable refresh) {
