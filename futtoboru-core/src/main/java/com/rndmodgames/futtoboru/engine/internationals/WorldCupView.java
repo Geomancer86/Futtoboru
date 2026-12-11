@@ -28,6 +28,12 @@ public final class WorldCupView {
     }
 
     private final List<Group> groups = new ArrayList<>();
+    private final java.util.Set<String> secondGroups = new java.util.LinkedHashSet<>();
+
+    /** NAT-FMT: true for a group of a later group stage (a second group stage), not of the first. */
+    public boolean secondStageGroup(String name) {
+        return secondGroups.contains(name);
+    }
     private final List<Stage> stages = new ArrayList<>();
     private String winner;
     private String runnerUp;
@@ -88,6 +94,11 @@ public final class WorldCupView {
             return v;
         }
         v.opens = r.opens();
+        for (Tournament.Fixture f : r.schedule()) {
+            if (Tournament.groupLike(f.stage()) && !"group".equals(f.stage())) {
+                v.secondGroups.add(f.group());
+            }
+        }
         Map<String, Boolean> stageDone = new LinkedHashMap<>();
         for (Tournament.Fixture f : r.schedule()) {
             Tournament.Played p = r.played(f.id());
@@ -102,12 +113,12 @@ public final class WorldCupView {
                 acc.put(row.country(), new int[6]);
             }
             for (Tournament.Fixture f : r.schedule()) {
-                if (!"group".equals(f.stage()) || !g.getKey().equals(f.group())) {
+                if (!Tournament.groupLike(f.stage()) || !g.getKey().equals(f.group())) {
                     continue;
                 }
                 Tournament.Played p = r.played(f.id());
                 if (p == null) {
-                    lines.add(unplayed(f, f.home(), f.away()));
+                    lines.add(unplayed(f, r.side(f, true), r.side(f, false)));
                     continue;
                 }
                 boolean done = f.date().isBefore(today);
@@ -119,7 +130,7 @@ public final class WorldCupView {
             }
             List<Tournament.Row> rows = new ArrayList<>();
             acc.forEach((c, a) -> rows.add(new Tournament.Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
-            if (rows.stream().allMatch(x -> x.played() == 3)) { // the final table, with the tie-breaks the tournament used
+            if (rows.stream().allMatch(x -> x.played() == rows.size() - 1)) { // the final table, with the tie-breaks the tournament used
                 rows.sort(Comparator.comparingInt(x -> order.indexOf(x.country())));
             } else {
                 rows.sort(Comparator.comparingInt(Tournament.Row::points).reversed()
@@ -128,10 +139,21 @@ public final class WorldCupView {
             }
             v.groups.add(new Group(g.getKey(), rows, lines));
         }
-        for (String stage : new String[] { "quarter-final", "semi-final", "third-place", "final" }) {
-            String before = "third-place".equals(stage) || "final".equals(stage) ? "semi-final"
-                    : "semi-final".equals(stage) ? "quarter-final" : "group";
-            boolean known = Boolean.TRUE.equals(stageDone.get(before));
+        List<String> order = new ArrayList<>(); // the stages in the order of their days
+        for (Tournament.Fixture f : r.schedule()) {
+            if (!order.contains(f.stage())) {
+                order.add(f.stage());
+            }
+        }
+        for (String stage : order) {
+            if (Tournament.groupLike(stage)) {
+                continue; // a group stage is shown as group cards
+            }
+            int at = order.indexOf(stage);
+            if ("final".equals(stage) && at > 0 && "third-place".equals(order.get(at - 1))) {
+                at--; // the final follows the round before the third-place match
+            }
+            boolean known = at > 0 && Boolean.TRUE.equals(stageDone.get(order.get(at - 1)));
             List<Line> lines = new ArrayList<>();
             for (Tournament.Fixture f : r.schedule()) {
                 if (!stage.equals(f.stage())) {
@@ -170,7 +192,7 @@ public final class WorldCupView {
     }
 
     private static void tally(Map<String, int[]> acc, String c, int gf, int ga) {
-        int[] a = acc.get(c);
+        int[] a = acc.computeIfAbsent(c, k -> new int[6]);
         a[0]++;
         a[gf > ga ? 1 : gf == ga ? 2 : 3]++;
         a[4] += gf;

@@ -188,6 +188,7 @@ public final class TournamentGen {
             if (s.get("groups") != null) { // NAT-11c: the qualifying groups as printed (which sides in which group)
                 Set<String> single = new LinkedHashSet<>();
                 List<String> provisional = new ArrayList<>();
+                List<String> everyone = new ArrayList<>();
                 List<String> names = new ArrayList<>();
                 int n = 0;
                 for (JsonValue g = s.get("groups").child; g != null; g = g.next) {
@@ -210,6 +211,7 @@ public final class TournamentGen {
                         known.sort(Comparator.comparingDouble((String c2) -> strength.get(c2)).reversed()
                                 .thenComparing(c2 -> c2));
                         provisional.add(known.get(0));
+                        everyone.addAll(known.subList(1, known.size()));
                     }
                 }
                 Set<String> direct = new LinkedHashSet<>();
@@ -224,6 +226,15 @@ public final class TournamentGen {
                 int need = Math.max(0, s.getInt("count", 0) - direct.size());
                 if (!names.isEmpty()) {
                     List<String> through = new ArrayList<>(provisional.subList(0, Math.min(need, provisional.size())));
+                    // the strength pick of a data-only view: winners first, then the strongest of the other places
+                    everyone.sort(Comparator.comparingDouble((String c2) -> strength.get(c2)).reversed()
+                            .thenComparing(c2 -> c2));
+                    for (String c2 : everyone) {
+                        if (through.size() >= need) {
+                            break;
+                        }
+                        through.add(c2);
+                    }
                     field.addAll(through);
                     planSlots.add(new Slot(body, need, names, through));
                 }
@@ -304,6 +315,19 @@ public final class TournamentGen {
         }
     }
 
+    /** The tie-breaks of an edition: its format block's when it names some, else the competition's. */
+    private static List<String> tieBreaks(NationalData.Competition c, NationalData.Block format) {
+        JsonValue t = format.fields().get("tieBreaks");
+        if (t == null) {
+            return c.tieBreaks();
+        }
+        List<String> out = new ArrayList<>();
+        for (JsonValue x = t.child; x != null; x = x.next) {
+            out.add(x.asString());
+        }
+        return out;
+    }
+
     /** The finals of an edition for a field (the weakest non-host sides dropped to fill the groups); null if too few. */
     private static Generated finals(String id, Plan plan, List<String> field, long worldSeed,
             Map<String, Double> strength) {
@@ -330,7 +354,7 @@ public final class TournamentGen {
         Integer pts = plan.format().fields().has("pointsForWin") ? plan.format().fields().getInt("pointsForWin") : null;
         return new Generated(id, new NationalData.Competition(id, year == c.from() ? c.name()
                 : c.name().replace(String.valueOf(c.from()), String.valueOf(year)), c.kind(), year, year,
-                finalists.size(), groupCount, pts == null ? c.pointsForWin() : pts, c.tieBreaks(), List.of(),
+                finalists.size(), groupCount, pts == null ? c.pointsForWin() : pts, tieBreaks(c, plan.format()), List.of(),
                 c.rules(), c.body(), c.format(), c.entry()), out, plan);
     }
 
@@ -538,6 +562,72 @@ public final class TournamentGen {
         return made;
     }
 
+    /**
+     * NAT-FMT: the stages after the first group stage, from the format's data: a second group stage
+     * ({@code secondGroups}: each group's slots such as "1:2" = runner-up of first-stage group 2, played once by the
+     * circle method) and the knock-out rounds of {@code bracket} (stage, key, home and away slots such as "1:A",
+     * "T:1" = best third, "W:qf1", "L:sf1"), in the order of {@code stages}. Days run on from the first stage; the
+     * last day is the edition record's closing day when that is later.
+     */
+    private static void later(String id, NationalData.Block format, List<String> stages, int groupCount, LocalDate last,
+            NationalData.Edition record, String venue, List<Tournament.Fixture> out) {
+        List<Tournament.Fixture> later = new ArrayList<>();
+        LocalDate day = last.plusDays(3);
+        LocalDate end = day;
+        for (int s = 1; s < stages.size(); s++) {
+            String stage = stages.get(s);
+            String next = s + 1 < stages.size() ? stages.get(s + 1) : null;
+            int gap = "third-place".equals(stage) && "final".equals(next) ? 1 : 3;
+            LocalDate stageEnd = day;
+            if (Tournament.groupLike(stage)) {
+                JsonValue groups = format.fields().get("secondGroups");
+                int g = 0;
+                for (JsonValue grp = groups == null ? null : groups.child; grp != null; grp = grp.next, g++) {
+                    List<String> slots = new ArrayList<>();
+                    for (JsonValue t = grp.get("slots").child; t != null; t = t.next) {
+                        slots.add(t.asString());
+                    }
+                    String name = String.valueOf((char) ('A' + g));
+                    List<List<String[]>> legs = rounds(slots);
+                    for (int md = 0; md < legs.size(); md++) {
+                        LocalDate d = day.plusDays(md * 4L);
+                        stageEnd = d.isAfter(stageEnd) ? d : stageEnd;
+                        int n = 0;
+                        for (String[] m : legs.get(md)) {
+                            later.add(new Tournament.Fixture(id + "-g2" + name.toLowerCase() + md + (n++), id, stage, name, d,
+                                    null, null, m[0], m[1], venue));
+                        }
+                    }
+                }
+            } else {
+                List<JsonValue> rows = new ArrayList<>();
+                JsonValue bracket = format.fields().get("bracket");
+                for (JsonValue r = bracket == null ? null : bracket.child; r != null; r = r.next) {
+                    if (stage.equals(r.getString("stage"))) {
+                        rows.add(r);
+                    }
+                }
+                int perDay = Math.max(1, (rows.size() + 1) / 2); // a round of many matches runs over two days
+                for (int i = 0; i < rows.size(); i++) {
+                    LocalDate d = rows.size() <= 2 ? day : day.plusDays(i / perDay);
+                    stageEnd = d.isAfter(stageEnd) ? d : stageEnd;
+                    JsonValue r = rows.get(i);
+                    later.add(new Tournament.Fixture(id + "-" + r.getString("key"), id, stage, null, d, null, null,
+                            r.getString("home"), r.getString("away"), venue));
+                }
+            }
+            end = stageEnd;
+            day = stageEnd.plusDays(gap);
+        }
+        long shift = record != null && record.closes() != null && record.closes().isAfter(end)
+                ? java.time.temporal.ChronoUnit.DAYS.between(end, record.closes()) : 0;
+        for (Tournament.Fixture f : later) {
+            out.add(new Tournament.Fixture(f.id(), f.competition(), f.stage(), f.group(), f.date().plusDays(shift),
+                    f.home(), f.away(), f.homeSlot(), f.awaySlot(), f.venue()));
+        }
+        out.sort(Comparator.comparing(Tournament.Fixture::date).thenComparing(Tournament.Fixture::id));
+    }
+
     private static void finals(String id, NationalData.Competition c, NationalData.Block format, List<String> finalists,
             int groupCount, String host, LocalDate open, NationalData.Edition record, Map<String, Double> strength,
             List<NationalData.Side> sides, RandomSource rnd, List<Tournament.Fixture> out) {
@@ -595,7 +685,10 @@ public final class TournamentGen {
         for (JsonValue x = st == null ? null : st.child; x != null; x = x.next) {
             stages.add(x.asString());
         }
-        if (!roundRobin && (groupCount == 4 || groupCount == 2) && stages.contains("final")) {
+        if (!roundRobin && (format.fields().has("bracket") || format.fields().has("secondGroups"))
+                && stages.contains("final")) {
+            later(id, format, stages, groupCount, last, record, venueHost == null ? "" : venueHost, out);
+        } else if (!roundRobin && (groupCount == 4 || groupCount == 2) && stages.contains("final")) {
             LocalDate end = record != null && record.closes() != null ? record.closes() : open.plusDays(21);
             if (end.isBefore(last.plusDays(9))) {
                 end = last.plusDays(9);

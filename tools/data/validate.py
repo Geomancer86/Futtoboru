@@ -1073,7 +1073,16 @@ SPECS = {
                           "cycleYears": ("int", False), "open": ("str", False), "matchdayGapDays": ("int", False),
                           "qualifyingOpen": ("str", False), "qualifyingYearsBefore": ("int", False),
                           "qualifyingGroupSize": ("int", False), "qualifyingGapDays": ("int", False),
-                          "drawDay": ("str", False)},
+                          "drawDay": ("str", False),
+                          # NAT-FMT (D88): a second group stage (`secondGroups`: the slots of each group, "1:2" =
+                          # runner-up... of first-stage group 2), the best third-placed sides that go through
+                          # (slots "T:1".."T:n") and the knock-out `bracket` rows (stage, key, home/away slots such as
+                          # "1:A", "W:qf1", "L:sf1")
+                          "secondGroups": ("list:tournament_second_group", False), "bestThirds": ("int", False),
+                          "bracket": ("list:tournament_bracket", False)},
+    "tournament_second_group": {"slots": ("strs", True)},
+    "tournament_bracket": {"stage": ("str", True), "key": ("str", True), "home": ("str", True),
+                           "away": ("str", True)},
     "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
                          "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
                          "seeded": ("bool", False), "sources": ("strs", True)},
