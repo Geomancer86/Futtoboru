@@ -75,23 +75,27 @@ public final class SigningForm {
 
     public static VisTable form(SaveGame save, Club club, Player man, Offer draft, String result, LocalDateTime today,
             RandomSource root, Consumer<String> sent, Runnable cancel, Runnable refresh) {
-        VisTable t = new VisTable(true);
+        VisTable t = card("signing-terms-card"); // UXP-31: four cards in a CardFlow: the deal, the terms, the views, the offer
+        VisTable deal = card("signing-deal-card");
+        VisTable views = card("signing-views-card");
+        VisTable offer = card("signing-offer-card");
         VisLabel heading = new WrapLabel(LanguageModLoader.format("signing_form_title",
                 CandidateSourcesText.name(man.getPerson())));
         heading.setColor(UiTheme.color("text.heading"));
-        t.add(heading).left().colspan(4).row();
+        deal.add(heading).left().colspan(4).row();
+        dealLines(deal, save, club, man, today.toLocalDate());
         VisLabel band = new WrapLabel(LanguageModLoader.format("signing_form_band",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(Committee.bandWeekly(club))));
         band.setColor(UiTheme.color("text.muted"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(band, "negotiation_help_band");
-        t.add(band).left().colspan(4).row();
+        deal.add(band).left().colspan(4).row();
         // RULE-WAGE: the League's maximum wage, when one binds the club
         java.math.BigDecimal cap = Signings.wageCap(save, club, today.toLocalDate());
         if (cap != null) {
             VisLabel capLine = new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.WageCap.line(cap));
             capLine.setName("wage-cap");
             capLine.setColor(UiTheme.color("text.secondary"));
-            t.add(capLine).left().colspan(4).row();
+            deal.add(capLine).left().colspan(4).row();
         }
 
         t.add(new WrapLabel(text("signing_form_kind"))).left();
@@ -172,6 +176,10 @@ public final class SigningForm {
             help(t, "rec_read_help_expenses");
         }
         fairOffer(t, save, club, man, draft, today, root, refresh);
+        com.rndmodgames.futtoboru.engine.recruitment.FairOffer.Read read = com.rndmodgames.futtoboru.engine.recruitment.FairOffer
+                .termsRead(save, club, man, draft, today.toLocalDate(), root);
+        SigningNote.ClubRead clubRead = SigningNote.clubRead(save, club, draft);
+        views(views, read, clubRead);
         talks(t, save, club, man, draft, refresh);
         VisLabel terms = new WrapLabel(Signings.terms(draft));
         terms.setWrap(true);
@@ -180,16 +188,20 @@ public final class SigningForm {
         if (result != null) {
             VisLabel r = new WrapLabel(text(Signings.resultKey(result)));
             r.setColor(UiTheme.color("state.injured"));
-            t.add(r).left().colspan(4).row();
+            offer.add(r).left().colspan(4).row();
             String whyKey = NegotiationView.resultWhyKey(result, save, club, draft.getWeeklyPence());
             if (whyKey != null) {
                 VisLabel why = new WrapLabel(LanguageModLoader.format(whyKey, com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(Committee.bandWeekly(club))));
                 why.setWrap(true);
                 why.setName("negotiation-why");
                 why.setColor(UiTheme.color("text.secondary"));
-                t.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+                offer.add(why).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             }
         }
+        VisLabel note = new WrapLabel(SigningNote.note(CandidateSourcesText.name(man.getPerson()), read, clubRead));
+        note.setWrap(true);
+        note.setName(NOTE);
+        note.setColor(UiTheme.color("text.secondary"));
         VisTable buttons = new VisTable(true);
         VisTextButton send = new VisTextButton(text("signing_send"));
         com.rndmodgames.futtoboru.ui.UiTooltips.tip(send, "tip_ux_signing_send");
@@ -199,10 +211,89 @@ public final class SigningForm {
                 sent.accept(Signings.send(save, club, copy(draft), today, root));
             }
         });
+        send.setName(SEND);
         buttons.add(send).left();
-        buttons.add(button(text("signing_cancel"), () -> { }, cancel)).left();
-        t.add(buttons).left().colspan(4).row();
-        return t;
+        VisTextButton walk = button(text("uxp31_walk"), () -> { }, cancel);
+        walk.setName(WALK);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(walk, "uxp31_walk_tip");
+        buttons.add(walk).left();
+        offer.add(buttons).left().colspan(4).row();
+        offer.add(note).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        VisLabel walkWhy = new WrapLabel(text("uxp31_walk_why"));
+        walkWhy.setWrap(true);
+        walkWhy.setColor(UiTheme.color("text.muted"));
+        offer.add(walkWhy).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        VisTable page = new VisTable(true);
+        page.setName(PAGE);
+        page.add(new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md")).with(deal).with(t).with(views).with(offer))
+                .left().growX().row();
+        return page;
+    }
+
+    public static final String PAGE = "signing-page";
+    public static final String VIEWS_MAN = FairOfferView.ODDS;
+    public static final String VIEWS_CLUB = "signing-club-view";
+    public static final String NOTE = "signing-note";
+    public static final String SEND = "signing-send";
+    public static final String WALK = "signing-walk";
+    public static final String DEAL_LINE = "signing-deal-line";
+    public static final String ERA_FORM = "signing-era-form";
+
+    private static VisTable card(String name) {
+        VisTable c = new VisTable(true);
+        c.setName(name);
+        c.defaults().left();
+        return c;
+    }
+
+    /** UXP-31: the man and the clubs as links, and the era's form of the deal, in the deal card */
+    private static void dealLines(VisTable deal, SaveGame save, Club club, Player man, LocalDate day) {
+        Long id = man.getPerson() != null ? man.getPerson().getCurrentClubId() : null;
+        Club seller = id != null && save != null ? save.getClubById(id) : null;
+        if (seller != null && seller.getId() != null && seller.getId().equals(club.getId())) {
+            seller = null;
+        }
+        String name = CandidateSourcesText.name(man.getPerson());
+        String marked = seller == null
+                ? LanguageModLoader.format("uxp31_deal_free", com.rndmodgames.futtoboru.engine.messages.LetterTokens.player(man, name),
+                        com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club))
+                : LanguageModLoader.format("uxp31_deal_held", com.rndmodgames.futtoboru.engine.messages.LetterTokens.player(man, name),
+                        com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(seller),
+                        com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club));
+        deal.add(com.rndmodgames.futtoboru.tables.widgets.MarkedText.line(save, marked, "text.secondary", DEAL_LINE, opener))
+                .left().colspan(4).growX().row();
+        VisLabel form = new WrapLabel(SigningNote.eraForm(save, club, seller, day));
+        form.setName(ERA_FORM);
+        form.setWrap(true);
+        form.setColor(UiTheme.color("text.secondary"));
+        deal.add(form).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+    }
+
+    /** UXP-31: his view and the club's view of the terms in the form, each a word, stars and a why line */
+    private static void views(VisTable views, com.rndmodgames.futtoboru.engine.recruitment.FairOffer.Read read,
+            SigningNote.ClubRead club) {
+        views.add(viewBlock(VIEWS_MAN, "uxp31_man_head", SigningNote.manView(read), SigningNote.manStars(read), read.why(), FairOfferView.WHY))
+                .left().colspan(4).row();
+        views.add(viewBlock(VIEWS_CLUB, "uxp31_club_head", SigningNote.clubView(club), club.stars(), club.why(), "signing-club-why"))
+                .left().colspan(4).row();
+    }
+
+    private static VisTable viewBlock(String name, String headKey, String word, int stars, String why, String whyName) {
+        VisTable v = new VisTable(true);
+        v.setName(name);
+        VisLabel head = new WrapLabel(text(headKey));
+        head.setColor(UiTheme.color("text.heading"));
+        v.add(head).left().colspan(2).row();
+        VisLabel w = new WrapLabel(word);
+        w.setColor(UiTheme.color(stars >= 4 ? "state.positive" : "state.warning"));
+        v.add(w).left();
+        v.add(PerceptionCard.stars(PerceptionStars.whole(stars))).left().row();
+        VisLabel y = new WrapLabel(why);
+        y.setWrap(true);
+        y.setName(whyName);
+        y.setColor(UiTheme.color("text.secondary"));
+        v.add(y).left().colspan(2).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        return v;
     }
 
     /** the approaches to the club's men and the registrations pending (an empty table when there are none) */
@@ -510,8 +601,6 @@ public final class SigningForm {
             length.setColor(UiTheme.color("text.secondary"));
             t.add(length).left().colspan(4).width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
         }
-        t.add(FairOfferView.odds(com.rndmodgames.futtoboru.engine.recruitment.FairOffer.termsRead(save, club, man, draft,
-                day, root))).left().colspan(4).row();
     }
 
     /** REC-READ: a short muted help line under a term's row, the width of the form */
