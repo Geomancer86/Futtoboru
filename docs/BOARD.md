@@ -163,6 +163,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | NAT-FMT-COPA (D88: Copa America 1975-89 with 10 sides: 5 CONMEBOL sides, home-away groups, holder bye, two-leg KO, 1989 final round robin) | BOOK3PRO | `b3/NAT-FMT-COPA` | 2026-12-11 |
 | FIX-WIN6572 (D88/D31: 1965-72 placeholder friendly windows run 47-61 days; check player holds, draw from match dates) | BOOK3PRO | `b3/FIX-WIN6572` | 2026-12-11 |
+| ARG67-25 (D85: Tucuman 1965-72 from RB3-ARG-TUC: Sportivo Guzman in the world and the Federacion Tucumana editions, route stories 1967-72, champions as history) | BOOK3PRO | `b3/ARG67-25` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
