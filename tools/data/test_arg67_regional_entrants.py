@@ -25,7 +25,8 @@ def test_every_entrant_is_a_club_with_a_squad_in_both_packs():
 def test_every_entrant_is_named_by_its_groups_edge_and_has_a_source():
     rows = {int(q["from"]): q for q in json.loads(ent.QUAL.read_text(encoding="utf-8")) if q["to"] == ent.REGIONAL}
     for e in _doc()["entrants"]:
-        edge = next(x for x in rows[e["year"]]["edges"] if x.get("stage") == e["group"])
+        # ARG67-22: a group may also hold a LEAGUE_PLACE edge (the Liga Mendocina's place): the invitation names them
+        edge = next(x for x in rows[e["year"]]["edges"] if x.get("stage") == e["group"] and x["source"] == "INVITATION")
         assert e["club"] in edge["clubs"] and e["sources"]
     for h in _doc()["held"]:
         assert h["why"] and h["name"] in rows[h["year"]]["notes"]
