@@ -227,7 +227,8 @@ final class LetterContext {
 
     /** the match a fixture or result letter is about (its action data is the match's id, played or not), or null */
     static Match matchOf(SaveGame game, Message m) {
-        if (!MATCH_LETTERS.contains(m.getMessageType()) || !(m.getActionData() instanceof Number id)) {
+        if (m.getMessageType() == null || !MATCH_LETTERS.contains(m.getMessageType())
+                || !(m.getActionData() instanceof Number id)) {
             return null;
         }
         for (Club club : game.getAllClubs()) {
