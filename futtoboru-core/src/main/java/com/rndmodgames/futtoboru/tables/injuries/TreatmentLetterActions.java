@@ -98,6 +98,7 @@ public final class TreatmentLetterActions {
             box.row();
             VisLabel why = WrapLabel.wrapped(Treatments.whyLine(tr, o));
             why.setColor(UiTheme.color("text.secondary"));
+            why.setName(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.NOTE_PREFIX + b.getName()); // UXP-15b
             box.add(why).left().colspan(5).padBottom(UiTheme.space("xs")).row();
         }
         Treatments.Advice advice = Treatments.advise(game, tr, today);

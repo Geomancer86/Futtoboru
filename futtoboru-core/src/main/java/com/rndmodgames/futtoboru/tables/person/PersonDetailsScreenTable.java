@@ -369,7 +369,7 @@ public class PersonDetailsScreenTable extends VisTable {
             if (d.wageBandPence != null) {
                 pair(card, "pd_wage_limit", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(d.club,
                         com.rndmodgames.futtoboru.engine.committee.Committee.bandWeekly(d.club))); // ARGREV-13: the one figure the letters give, in club money
-                Cards.paragraph(card, LanguageModLoader.getValue("uxp16_wage_why"), paragraph()).colspan(2); // UXP-16
+                Cards.paragraph(card, LanguageModLoader.format("uxp16_wage_why", com.rndmodgames.futtoboru.tables.club.ClubActions.bodyWord(save, d.club)), paragraph()).colspan(2); // UXP-16
                 card.row();
             }
         }

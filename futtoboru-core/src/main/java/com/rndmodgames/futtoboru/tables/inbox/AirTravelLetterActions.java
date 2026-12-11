@@ -95,6 +95,7 @@ public final class AirTravelLetterActions {
             VisLabel line = new WrapLabel(LanguageModLoader.format("cont_travel_option_line", AirTravel.hours(trip.leg()),
                     Money.format(Shortlists.pounds(trip.costPence())), trip.daysAway(), word));
             line.setWrap(true);
+            line.setName(LetterNotes.NOTE_PREFIX + b.getName()); // UXP-15b: this is the button's consequence line
             t.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
             t.add(PerceptionCard.starsWithWord(word, Fatigue.freshStars(base + trip.fatigueAdd()))).left().row();
         }
