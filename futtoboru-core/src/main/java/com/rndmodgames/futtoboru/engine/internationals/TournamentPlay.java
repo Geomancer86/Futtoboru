@@ -128,7 +128,8 @@ public final class TournamentPlay {
             if (clubs == null) {
                 clubs = NationalCapped.uniqueClubs(game, day);
             }
-            TournamentState.Match m = play(game, root, f, home, away, now.host(), strength, finalReplay, clubs);
+            TournamentState.Match m = play(game, root, f, home, away, now.host(), strength, finalReplay, clubs,
+                    firstLeg(state, f));
             state.getPlayed().add(m);
             out.add(m);
             now = Tournament.fromState(data, competition, state, seed);
@@ -137,19 +138,28 @@ public final class TournamentPlay {
 
     /** One fixture: 90 minutes, then extra time, a replay of the final and lots for a level knock-out tie. */
     private static TournamentState.Match play(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
-            String away, String host, Map<String, Double> strength, boolean finalReplay, List<Club> clubs) {
+            String away, String host, Map<String, Double> strength, boolean finalReplay, List<Club> clubs,
+            TournamentState.Match firstLeg) {
         NationalSelection.Squad hs = NationalPool.order(game, home, squad(clubs, home, f.date()));
         NationalSelection.Squad as = NationalPool.order(game, away, squad(clubs, away, f.date()));
-        boolean neutral = !home.equals(host);
+        boolean neutral = host != null && !home.equals(host);
         Score s = match(game, root, root.fork("tour:" + f.competition() + ":" + f.id()), f, f.id(), home, away, hs, as,
                 neutral, host, strength);
-        return settle(game, root, f, home, away, host, strength, finalReplay, hs, as, neutral, s);
+        return settle(game, root, f, home, away, host, strength, finalReplay, hs, as, neutral, s, firstLeg);
     }
 
-    /** The 90 minutes of a fixture given; extra time, the replay of the final and lots for a level knock-out tie. */
+    /** NAT-FMT-COPA: the saved first leg of the tie whose second leg is {@code f}, null otherwise. */
+    static TournamentState.Match firstLeg(TournamentState state, Tournament.Fixture f) {
+        return state == null || f.leg() == null || f.firstLeg() ? null : state.match(Tournament.firstLegId(f));
+    }
+
+    /**
+     * The 90 minutes of a fixture given; extra time, the replay of the final and lots for a level knock-out tie;
+     * NAT-FMT-COPA: a first leg stands as played, a second leg decides the tie by its rules ({@link Tournament#decideTie}).
+     */
     private static TournamentState.Match settle(SaveGame game, RandomSource root, Tournament.Fixture f, String home,
             String away, String host, Map<String, Double> strength, boolean finalReplay, NationalSelection.Squad hs,
-            NationalSelection.Squad as, boolean neutral, Score s) {
+            NationalSelection.Squad as, boolean neutral, Score s, TournamentState.Match firstLeg) {
         RandomSource own = root.fork("tour:" + f.competition() + ":" + f.id());
         int hEt = s.home;
         int aEt = s.away;
@@ -157,6 +167,29 @@ public final class TournamentPlay {
         boolean replay = false;
         boolean lots = false;
         String winner = s.home > s.away ? home : s.away > s.home ? away : null;
+        if (f.leg() != null) {
+            if (!f.firstLeg()) {
+                int[] one = firstLeg == null ? new int[] { 0, 0 }
+                        : new int[] { firstLeg.homeGoals(), firstLeg.awayGoals() };
+                Tournament.TieOutcome t = Tournament.decideTie(f.leg().decide(), away, home, one,
+                        new int[] { s.home, s.away }, () -> {
+                            // the play-off on neutral ground: 90 minutes and extra time by the sides' strengths
+                            int[] r = Tournament.goals(null, strength, away, home, Tournament.MEAN_GOALS,
+                                    own.fork("playoff"));
+                            if (r[0] == r[1]) {
+                                int[] x = Tournament.goals(null, strength, away, home,
+                                        Tournament.MEAN_GOALS * EXTRA_TIME_SHARE, own.fork("playoff-et"));
+                                r = new int[] { r[0] + x[0], r[1] + x[1] };
+                            }
+                            return r[0] > r[1] ? away : r[1] > r[0] ? home : null;
+                        }, () -> own.fork("lots").nextBoolean());
+                winner = t.winner();
+                replay = t.playoff();
+                lots = t.lots();
+            }
+            return new TournamentState.Match(f.id(), home, away, s.home, s.away, hEt, aEt, false, replay, lots, winner,
+                    s.engine);
+        }
         boolean knockout = !Tournament.groupLike(f.stage());
         if (knockout && winner == null) {
             et = true;
@@ -253,7 +286,7 @@ public final class TournamentPlay {
         if (now != null) {
             for (Tournament.Fixture x : now.schedule()) {
                 if (x.id().equals(f.id())) {
-                    return !Tournament.groupLike(x.stage());
+                    return x.decides(); // NAT-FMT-COPA: a first leg settles nothing
                 }
             }
         }
@@ -264,7 +297,7 @@ public final class TournamentPlay {
     static boolean neutral(SaveGame game, CallUps.Fixture f) {
         DatabaseLoader db = DatabaseLoader.loadedOrNull();
         Tournament.Result now = db == null || f == null ? null : live(game, db.getGameData(), f.competition());
-        return now != null && !f.home().equals(now.host());
+        return now != null && now.host() != null && !f.home().equals(now.host());
     }
 
     /**
@@ -294,8 +327,9 @@ public final class TournamentPlay {
         NationalData.Competition meta = Tournament.meta(data, cf.competition());
         boolean finalReplay = meta != null && meta.rules().finalReplay();
         TournamentState.Match m = settle(game, root, f, cf.home(), cf.away(), now.host(),
-                strengths(NationalData.of(data)), finalReplay, sides.home(), sides.away(), !cf.home().equals(now.host()),
-                new Score(r.homeGoals(), r.awayGoals(), r.engine()));
+                strengths(NationalData.of(data)), finalReplay, sides.home(), sides.away(),
+                now.host() != null && !cf.home().equals(now.host()),
+                new Score(r.homeGoals(), r.awayGoals(), r.engine()), firstLeg(state, f));
         state.getPlayed().add(m);
         return m;
     }

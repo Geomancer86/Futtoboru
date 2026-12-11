@@ -59,7 +59,7 @@ class NationalDataTests {
         assertEquals(16, n.competition("world-cup-1966").sides());
         assertEquals(4, n.competition("world-cup-1966").groups());
         assertEquals(8, n.competition("european-nations-cup-1968").groups());
-        assertEquals(28, n.sides().size()); // NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
+        assertEquals(33, n.sides().size()); // NAT-FMT-COPA: + Bolivia, Colombia, Ecuador, Paraguay, Venezuela; NAT-11c: + 8 1970 finalists; H-14a (bb9040f1f): + the 13 other 1966 World Cup finalists; NAT-D-ROI: + the Republic of Ireland
         assertEquals(1, n.side("england").tier());
         assertEquals(3, n.side("uruguay").tier());
         assertEquals(3, n.side("brazil").tier());

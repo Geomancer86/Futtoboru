@@ -129,6 +129,9 @@ class NationalEditions1974Tests extends BaseTest {
             assertEquals("Copa América " + y, c.nameOn(LocalDate.of(y, 7, 1)));
             assertNotNull(n.edition("copa-america-" + y));
             assertFalse(Tournament.fixtures(DATA, "copa-america-" + y).isEmpty());
+            // NAT-FMT-COPA: the real field of ten CONMEBOL sides (no longer the five modelled ones)
+            assertEquals(10, c.sides(), "" + y);
+            assertEquals(10, Tournament.play(DATA, "copa-america-" + y, 1L).sides().size(), "" + y);
         }
         assertEquals("Campeonato Sudamericano 1967",
                 n.competition("campeonato-sudamericano-1967").nameOn(LocalDate.of(1967, 1, 20)));

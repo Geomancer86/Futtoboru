@@ -1446,6 +1446,7 @@
       "from": "1906-06-18",
       "kind": "national",
       "country": "paraguay",
+      "authority": "apf",
       "parents": [
         {
           "id": "conmebol",
@@ -1488,6 +1489,7 @@
       "from": "1925-09-12",
       "kind": "national",
       "country": "bolivia",
+      "authority": "fbf",
       "parents": [
         {
           "id": "conmebol",
@@ -1509,6 +1511,7 @@
       "from": "1925-05-30",
       "kind": "national",
       "country": "ecuador",
+      "authority": "fef",
       "parents": [
         {
           "id": "conmebol",
@@ -1530,6 +1533,7 @@
       "from": "1924-10-12",
       "kind": "national",
       "country": "colombia",
+      "authority": "fcf",
       "parents": [
         {
           "id": "conmebol",
@@ -1551,6 +1555,7 @@
       "from": "1926-12-01",
       "kind": "national",
       "country": "venezuela",
+      "authority": "fvf",
       "parents": [
         {
           "id": "conmebol",

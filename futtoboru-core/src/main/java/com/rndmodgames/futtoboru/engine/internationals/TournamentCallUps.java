@@ -38,7 +38,21 @@ public final class TournamentCallUps {
     /** Placeholder (D30) default, overridden by the competition record: days between the selectors' letter and the first day. */
     static final int NOTICE_DAYS = NationalData.Rules.DEFAULT.noticeDays();
 
+    /**
+     * Placeholder (D30): an edition longer than this many days (home and away over months) is not one long hold: its
+     * men are away from {@link #ASSEMBLE_DAYS} before each of their side's matches to the match day, and play for
+     * their clubs in between.
+     */
+    static final int SPREAD_DAYS = 31;
+    /** Placeholder (D30): days the men join their side before a match of a spread edition. */
+    static final int ASSEMBLE_DAYS = 2;
+
     private TournamentCallUps() {
+    }
+
+    /** NAT-FMT-COPA: true when the edition runs over more than {@link #SPREAD_DAYS} days. */
+    static boolean spread(Tournament.Result cup) {
+        return java.time.temporal.ChronoUnit.DAYS.between(cup.opens(), cup.closes()) > SPREAD_DAYS;
     }
 
     public static void daily(SaveGame game, LocalDateTime today, MessageManager messages) {
@@ -70,6 +84,12 @@ public final class TournamentCallUps {
                 LocalDate out = exit(cup, side);
                 if (out == null || day.isAfter(out)) {
                     returned(game, club, p, cup, side, messages, countryName);
+                } else if (spread(cup)) {
+                    // NAT-FMT-COPA: an edition spread over months holds its men only around each match day
+                    LocalDate next = cup.nextMatch(side, day);
+                    if (next != null && !day.isBefore(next.minusDays(ASSEMBLE_DAYS))) {
+                        p.setAwayUntil(next.atTime(23, 59, 59));
+                    }
                 } else if (!day.isBefore(opens)) {
                     p.setAwayUntil(out.atTime(23, 59, 59));
                 }

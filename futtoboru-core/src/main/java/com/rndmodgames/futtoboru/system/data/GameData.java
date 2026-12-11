@@ -915,9 +915,13 @@ public class GameData {
                 "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str",
                 // NAT-FMT: a second group stage, the best third-placed sides and the knock-out bracket
                 "secondGroups", "list:tournament_second_group", "bestThirds", "int",
-                "bracket", "list:tournament_bracket");
+                "bracket", "list:tournament_bracket",
+                // NAT-FMT-COPA: fixed first-stage groups, home-and-away groups and the gaps between days
+                "firstGroups", "list:tournament_slot_group", "legs", "int", "groupGapDays", "int", "stageGapDays", "int",
+                "group2GapDays", "int", "legGapDays", "int");
         spec("tournament_second_group", "slots", "strs!");
-        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!");
+        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!", "legs", "int",
+                "decide", "strs"); // NAT-FMT-COPA: a two-leg tie and how it is decided
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",
