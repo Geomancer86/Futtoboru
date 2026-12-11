@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
+import com.rndmodgames.futtoboru.tables.widgets.MarkedText;
 import com.rndmodgames.futtoboru.ui.UiScroll;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
@@ -211,7 +213,7 @@ public class CupDetailScreenTable extends VisTable {
                 id -> {
                     Club c = currentGame != null ? currentGame.getClubById(id) : null;
                     return c != null ? c.getName() : LanguageModLoader.getValue("unknown");
-                }, ownClub != null ? ownClub.getId() : null)).padLeft(pad).padRight(pad).row();
+                }, ownClub != null ? ownClub.getId() : null, (id, token) -> clubLink(id, token))).padLeft(pad).padRight(pad).row();
         }
 
         // UXP-14: the era's cup rules in words, from the competition's dated tie blocks
@@ -349,11 +351,13 @@ public class CupDetailScreenTable extends VisTable {
                     VisLabel seasonLabel = CompetitionUi.dim(seasonInfo);
                     seasonLabel.setWrap(true); // POL-23b: "East of Scotland Charity Cup 1964-65" wraps in its column
                     historyRow.add(seasonLabel).width(UiTheme.size("col.label")).left();
-                    VisLabel champ = new WrapLabel(LanguageModLoader.format("competitions_champion", championName));
-                    champ.setColor(UiTheme.color("state.winner"));
-                    historyRow.add(champ).width(UiTheme.size("col.club")).left();
+                    // UXP-17: the champion and the runner-up are club links
+                    String championMark = champion != null ? LetterTokens.club(champion) : championName;
+                    historyRow.add(MarkedText.line(currentGame, LanguageModLoader.format("competitions_champion", championMark),
+                            "state.winner", "cupChampion", MarkedText.via(menuManager))).width(UiTheme.size("col.club")).left();
                     if (runnerUp != null) {
-                        historyRow.add(new WrapLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
+                        historyRow.add(MarkedText.line(currentGame, LanguageModLoader.format("competitions_runner_up",
+                                LetterTokens.club(runnerUp)), "text.primary", "cupRunnerUp", MarkedText.via(menuManager))).left();
                     }
                     side.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
                 } else if (edition.isAbandoned()) { // ARG67-19: never finished, no champion
@@ -612,6 +616,22 @@ public class CupDetailScreenTable extends VisTable {
      */
     public static VisTable sectionsTable(List<com.rndmodgames.futtoboru.data.CupSection> sections,
             java.util.function.Function<Long, String> name, Long ownId) {
+        return sectionsTable(sections, name, ownId, null);
+    }
+
+    /** a club as a link in the given colour token (null when it has no page: the row stays plain text) */
+    private EntityLink clubLink(Long id, String token) {
+        Club club = id != null && currentGame != null ? currentGame.getClubById(id) : null;
+        if (club == null || club.getName() == null) {
+            return null;
+        }
+        return new EntityLink(club.getName(), () -> EntityLink.openClub(menuManager, club), token);
+    }
+
+    /** UXP-17: as above, the club names as links built by {@code link} (id, colour token), or plain text when it gives null */
+    public static VisTable sectionsTable(List<com.rndmodgames.futtoboru.data.CupSection> sections,
+            java.util.function.Function<Long, String> name, Long ownId,
+            java.util.function.BiFunction<Long, String, EntityLink> link) {
         VisTable out = new VisTable();
         out.setName(SECTIONS_NAME);
         out.defaults().left();
@@ -642,9 +662,11 @@ public class CupDetailScreenTable extends VisTable {
                     : through ? UiTheme.color("state.winner") : null;
                 t.add(cell(String.valueOf(r.getPosition()), Align.left, colour)).width(UiTheme.size("table.league.pos"))
                     .padRight(UiTheme.space("xs"));
-                VisLabel club = new WrapLabel(name.apply(r.getClubId()), Align.left);
+                EntityLink linked = link != null ? link.apply(r.getClubId(),
+                        mine ? "accent" : through ? "state.winner" : "text.primary") : null;
+                VisLabel club = linked != null ? linked : new WrapLabel(name.apply(r.getClubId()), Align.left);
                 club.setEllipsis(true);
-                if (colour != null) {
+                if (colour != null && linked == null) {
                     club.setColor(colour);
                 }
                 t.add(club).width(UiTheme.size("table.league.club"));
