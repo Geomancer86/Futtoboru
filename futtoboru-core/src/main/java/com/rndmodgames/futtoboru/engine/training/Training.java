@@ -881,13 +881,11 @@ public final class Training {
     }
 
     /**
-     * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
-     * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
-     * already booked for it, when the tie is tomorrow, or when the club cannot pay. TR-4b: no vote and no full house
-     * here (those are {@link #requestWeek}); the committee's carried motion and the tests book through this.
+     * UXP-18: why a week away cannot be booked now (the one check {@link #bookSpecialWeek} and the Training screen's
+     * greyed offer both use), or null when it can: no such week, no tie in the window, one already booked for it, the
+     * tie is tomorrow, or the club cannot pay.
      */
-    public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
-            TrainingRules rules) {
+    public static Booking whyNotBook(Club club, String weekId, LocalDateTime today, TrainingRules rules) {
         TrainingRules.Week w = AwayVenues.week(rules, weekId);
         if (w == null || club == null || today == null) {
             return Booking.UNKNOWN;
@@ -904,9 +902,24 @@ public final class Training {
             return Booking.TOO_LATE;
         }
         BigDecimal balance = com.rndmodgames.futtoboru.engine.finances.BookMoney.balancePounds(club);
-        if (balance.compareTo(Shortlists.pounds(q.totalPence())) < 0) {
-            return Booking.NO_MONEY;
+        return balance.compareTo(Shortlists.pounds(q.totalPence())) < 0 ? Booking.NO_MONEY : null;
+    }
+
+    /**
+     * Books a week away of that kind before the club's next cup tie: the men go tomorrow and stay until the eve of the
+     * tie (at most the week's days); its cost is booked once, today. Refused without a tie in the window, when one is
+     * already booked for it, when the tie is tomorrow, or when the club cannot pay. TR-4b: no vote and no full house
+     * here (those are {@link #requestWeek}); the committee's carried motion and the tests book through this.
+     */
+    public static Booking bookSpecialWeek(SaveGame game, Club club, String weekId, LocalDateTime today,
+            TrainingRules rules) {
+        Booking no = whyNotBook(club, weekId, today, rules);
+        if (no != null) {
+            return no;
         }
+        TrainingRules.Week w = AwayVenues.week(rules, weekId);
+        Quote q = quote(club, weekId, today, rules);
+        Match tie = q.tie();
         LocalDate start = today.toLocalDate().plusDays(1);
         SpecialTrainingWeek booked = new SpecialTrainingWeek(w.id(), tie.getId(), today, start.atStartOfDay(),
                 start.plusDays(q.days() - 1L).atStartOfDay(), q.stayPence());

@@ -274,12 +274,22 @@ public class TrainingScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 indMan = Math.max(0, man.getSelectedIndex());
+                updateDynamicComponents();
             }
         });
+        // UXP-18: Set greyed, with the one check Set itself makes and its words
+        IndividualTraining.Outcome blocked = IndividualTraining.whyNot(club,
+                men.get(Math.min(indMan, men.size() - 1)), kinds.get(Math.min(indKind, kinds.size() - 1)).id());
+        if (blocked != null) {
+            set.setName("lock.ind");
+            set.setDisabled(true);
+            com.rndmodgames.futtoboru.ui.UiTooltips.tipText(set, IndividualWorkPanel.refusal(blocked));
+        }
         kind.addListener(new ChangeListener() {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 indKind = Math.max(0, kind.getSelectedIndex());
+                updateDynamicComponents();
             }
         });
         length.addListener(new ChangeListener() {
@@ -300,7 +310,14 @@ public class TrainingScreenTable extends VisTable {
             }
         });
         pair(body, text("training_ind_man"), pick);
-        if (indRefused[0] != null) {
+        if (blocked != null && IndividualWorkPanel.refusal(blocked) != null) {
+            VisLabel why = new WrapLabel(IndividualWorkPanel.refusal(blocked));
+            why.setName("lockwhy.ind");
+            why.setWrap(true);
+            why.setColor(UiTheme.color("text.muted"));
+            body.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
+            body.row();
+        } else if (indRefused[0] != null) {
             VisLabel no = new WrapLabel(indRefused[0]);
             no.setName("indRefused");
             no.setWrap(true);
@@ -679,15 +696,11 @@ public class TrainingScreenTable extends VisTable {
             // TR-7a: a method of a later year is shown locked, with the year it reaches this club and why not yet
             for (TrainingMethods.Method later : MethodArrivals.locked(club, kind, year)) {
                 String key = keyOf(later.id());
-                VisLabel locked = new WrapLabel(LanguageModLoader.format("training_method_locked",
-                        text(METHOD + key), MethodArrivals.arrivalYear(club, later),
+                // UXP-18: a greyed pick with a tooltip and its why line (the same arrival check that hides it)
+                lockedPick(body, "method." + later.id(), text(METHOD + key), LanguageModLoader.format(
+                        "training_method_locked", text(METHOD + key), MethodArrivals.arrivalYear(club, later),
                         MethodArrivals.districtName(game.getSession().database(), MethodArrivals.originOf(later)),
                         text(METHOD_LATER + key)));
-                locked.setName("locked_" + later.id());
-                locked.setWrap(true);
-                locked.setColor(UiTheme.color("text.secondary"));
-                body.add(locked).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
-                body.row();
             }
         }
         int cost = TrainingMethods.weekCostPence(club, year);
@@ -718,6 +731,8 @@ public class TrainingScreenTable extends VisTable {
             });
             advice.add(take).left();
             pair(body, text("training_regime_advice"), advice);
+        } else {
+            lockedPick(body, "advice", text("training_regime_take"), text("uxp18_lock_advice"));
         }
     }
 
@@ -968,12 +983,12 @@ public class TrainingScreenTable extends VisTable {
         Match tie = Training.bookableTie(club, current.getGameDate().toLocalDate(), rules);
         if (tie == null) {
             wrap(body, text("training_week_no_tie"));
-            return;
+        } else {
+            Long otherId = club.getId().equals(tie.getHomeClubId()) ? tie.getAwayClubId() : tie.getHomeClubId();
+            Club other = current.getClubById(otherId);
+            wrap(body, LanguageModLoader.format("training_week_tie", other != null ? other.getName() : "",
+                    GameFormat.mediumDate(tie.getMatchDateTime().toLocalDate())));
         }
-        Long otherId = club.getId().equals(tie.getHomeClubId()) ? tie.getAwayClubId() : tie.getHomeClubId();
-        Club other = current.getClubById(otherId);
-        wrap(body, LanguageModLoader.format("training_week_tie", other != null ? other.getName() : "",
-                GameFormat.mediumDate(tie.getMatchDateTime().toLocalDate())));
         SpecialTrainingWeek booked = Training.bookedFor(club, tie);
         if (booked != null) {
             wrap(body, LanguageModLoader.format("training_week_booked",
@@ -997,6 +1012,14 @@ public class TrainingScreenTable extends VisTable {
             line.add(name).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
             VisTextButton book = new VisTextButton(text("training_week_book"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(book, "tip_ux_training_week_book");
+            // UXP-18: the offer stays, greyed, with what it needs (the check the booking itself makes)
+            Training.Booking no = Training.whyNotBook(club, w.id(), current.getGameDate(), rules);
+            if (no != null) {
+                book.setName("lock.away." + w.id());
+                book.setDisabled(true);
+                com.rndmodgames.futtoboru.ui.UiTooltips.tipText(book, text("uxp18_lock_away") + " "
+                        + text(BOOKING + no.name().toLowerCase()));
+            }
             book.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
@@ -1008,6 +1031,14 @@ public class TrainingScreenTable extends VisTable {
             line.add(book).left();
             body.add(line).colspan(2).left();
             body.row();
+            if (no != null) {
+                VisLabel why = new WrapLabel(text("uxp18_lock_away") + " " + text(BOOKING + no.name().toLowerCase()));
+                why.setName("lockwhy.away." + w.id());
+                why.setWrap(true);
+                why.setColor(UiTheme.color("text.muted"));
+                body.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
+                body.row();
+            }
         }
     }
 
@@ -1155,6 +1186,25 @@ public class TrainingScreenTable extends VisTable {
         VisTable c = Cards.card();
         flow.with(c);
         return c;
+    }
+
+    /**
+     * UXP-18: a pick the secretary cannot make now: a greyed button (named {@code lock.<id>}) with a tooltip and the
+     * why line under it (named {@code lockwhy.<id>}), so a locked pick never vanishes without a word.
+     */
+    private static void lockedPick(VisTable body, String id, String pick, String why) {
+        VisTextButton button = new VisTextButton(pick);
+        button.setName("lock." + id);
+        button.setDisabled(true);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tipText(button, why);
+        body.add(button).colspan(2).left();
+        body.row();
+        VisLabel line = new WrapLabel(why);
+        line.setName("lockwhy." + id);
+        line.setWrap(true);
+        line.setColor(UiTheme.color("text.muted"));
+        body.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
+        body.row();
     }
 
     private static void section(VisTable body, String title) {
