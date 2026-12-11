@@ -118,7 +118,8 @@ public class AuthorityScreenTable extends VisTable {
         facts.add(CompetitionUi.dim(text("authority_season"))).width(UiTheme.size("col.label")).left();
         facts.add(new WrapLabel(seasonLabel(currentGame))).left().row();
         content.add(facts).padLeft(pad()).padTop(UiTheme.space("xs")).row();
-        content.add(actions(club)).padLeft(pad()).padTop(UiTheme.space("sm")).row();
+        content.add(AuthorityActions.card(currentGame, club, menuManager, actions(club))).padLeft(pad()) // UXP-24
+                .padTop(UiTheme.space("sm")).left().row();
 
         flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md")).columnCap(780f);
         content.add(flow).growX().padLeft(pad()).padRight(pad()).padBottom(UiTheme.space("lg")).row();
@@ -406,28 +407,33 @@ public class AuthorityScreenTable extends VisTable {
         }
         int year = today == null ? 0 : Committee.lastElection(currentGame, today.getYear());
         if (year > 0) {
-            StringBuilder names = new StringBuilder();
-            for (Long id : Committee.members(currentGame, year)) {
-                Club c = currentGame.getClubById(id);
-                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
-            }
-            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year,
-                    names.toString())));
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_committee_members", year, "")));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
+            t.add(clubLinks(Committee.members(currentGame, year))).left().row(); // UXP-24: every club a link
         }
         int councilYear = today == null || council == null ? 0
                 : Council.FA.lastElection(currentGame, today.getYear());
         if (councilYear > 0) { // GB-3: the club men on the council, while he sits there
-            StringBuilder names = new StringBuilder();
-            for (Long id : Council.FA.members(currentGame, councilYear)) {
-                Club c = currentGame.getClubById(id);
-                names.append(names.length() == 0 ? "" : ", ").append(c == null ? String.valueOf(id) : c.getName());
-            }
-            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear,
-                    names.toString())));
+            VisLabel line = wrapped(new WrapLabel(LanguageModLoader.format("gb_council_members", councilYear, "")));
             t.add(line).width(CompetitionUi.PARAGRAPH_WIDTH).minWidth(WrapLabel.narrowest()).left().padTop(UiTheme.space("xs")).row();
+            t.add(clubLinks(Council.FA.members(currentGame, councilYear))).left().row();
         }
         return t;
+    }
+
+    /** UXP-24: clubs by id as links to their pages, three to a row (a club not in the game stays plain text) */
+    private VisTable clubLinks(java.util.Collection<Long> ids) {
+        VisTable grid = new VisTable();
+        grid.defaults().left().padRight(UiTheme.space("md"));
+        int n = 0;
+        for (Long id : ids) {
+            Club c = currentGame.getClubById(id);
+            grid.add(EntityLink.toClub(menuManager, c, c == null ? String.valueOf(id) : c.getName())).left();
+            if (++n % 3 == 0) {
+                grid.row();
+            }
+        }
+        return grid;
     }
 
     /** ASM-13: the five vision axes as the world reads them: words + stars, the trend and the why; his stated ones marked */
@@ -660,7 +666,7 @@ public class AuthorityScreenTable extends VisTable {
         List<Club> clubs = seasonClubs(currentGame, () -> ((Futtoboru) game).getSession().database().getSeasons());
         float gap = UiTheme.space("xxs");
         for (Club club : clubs) {
-            teamsListTable.add(WrapLabel.wrapped(club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap); // POL-23: a long full name wraps
+            teamsListTable.add(EntityLink.toClub(menuManager, currentGame.getClubById(club.getId()), club.getFullName())).width(UiTheme.size("col.xwide")).left().padTop(gap); // POL-23: a long full name wraps
             teamsListTable.add(new WrapLabel(club.getYear() != null ? club.getYear().toString() : "-", com.badlogic.gdx.utils.Align.right))
                 .width(UiTheme.size("col.mid")).right().padTop(gap);
             if (club.getUrlSource() != null) {
