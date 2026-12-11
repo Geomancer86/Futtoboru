@@ -14,7 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UXP-15b Letter consequence lines, rest (B3 next 1) | BOOK3PRO | `b3/UXP-15b` | 2026-12-10 |
 | UXP-18 Training locks + Tactics flank read (B3 next 1) | BOOK3PRO | `b3/UXP-18` | 2026-12-10 |
 | FIX-RED-1210c (4 screen reds on develop) | BOOK3PRO | `b3/FIX-RED-1210c` | 2026-12-10 |
-| SP-TU (Spanish usted sweep) | BOOK3PRO | `b3/SP-TU` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
