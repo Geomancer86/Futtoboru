@@ -27,6 +27,8 @@ public class ClubInfoScreenTable extends VisTable {
     public static final String TICKETS_NAME = "club-tickets";
     /** UXP-05: the league link of the club card (tests find it by name) */
     public static final String LEAGUE_NAME = "club-info-league";
+    /** UXP-20: the chairman or president, a link to his committee page */
+    public static final String CHAIR_NAME = "club-info-chair";
 
 
     // keep track for easy access
@@ -115,6 +117,19 @@ public class ClubInfoScreenTable extends VisTable {
             trainerLink.setColor(UiTheme.color("status.vacant"));
         }
         Cards.fact(clubCard, LanguageModLoader.getValue("club_trainer"), trainerLink);
+        // UXP-20: the man in the chair, a link to his person page (UXP-19); his seat is named in the era's words
+        com.rndmodgames.futtoboru.data.ClubCommittee committee = club.getCommittee();
+        com.rndmodgames.futtoboru.data.CommitteeMember chair = committee == null || committee.getMembers() == null ? null
+                : com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.chair(committee.getMembers());
+        if (chair != null) {
+            String kind = com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.kindOf(currentGame, club);
+            VisLabel chairLink = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu(),
+                    com.rndmodgames.futtoboru.engine.committee.CommitteeFolk.personOf(club, chair), chair.getFullName());
+            chairLink.setName(CHAIR_NAME);
+            Cards.fact(clubCard, LanguageModLoader.getValue(
+                    com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.roleKey(kind, chair.getRole())) + ":",
+                    chairLink);
+        }
 
         VisTable stadiumCard = ClubFacts.stadiumCard(club, club,
                 game.getSession().database() == null ? null : game.getSession().database().getGameData(),

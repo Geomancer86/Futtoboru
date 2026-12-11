@@ -117,7 +117,11 @@ public final class TrialMatchLetterActions {
                 String next = e == null ? TrialMatch.RESERVES : e.isFirst() ? null : TrialMatch.FIRST;
                 TrialMatches.setSide(game, t, man.getId(), next);
             }, refresh));
-            table.add(side).right().row();
+            String nextKey = e == null ? "trialmatch_side_reserves" : e.isFirst() ? "trialmatch_side_none"
+                    : "trialmatch_side_first";
+            String note = side.isDisabled() ? LanguageModLoader.getValue("trialmatch_picker_full")
+                    : LanguageModLoader.format("uxp20_trial_next", LanguageModLoader.getValue(nextKey));
+            table.add(LetterNotes.choice(side, note, UiTheme.size("col.wide"))).right().row();
         }
         if (full) {
             table.add(small(LanguageModLoader.getValue("trialmatch_picker_full"), null)).left().growX().colspan(2);
