@@ -93,6 +93,25 @@ class BusyWorkTest {
         assertFalse(busy.poll(), "handed back once");
     }
 
+    /** FIX-HOME65-TABLE: a disposed bar stops its worker: a running step is interrupted and no thread lives on */
+    @Test
+    void shutdownStopsTheWorker() throws Exception {
+        assertTrue(busy.begin(0));
+        CountDownLatch started = new CountDownLatch(1);
+        busy.offThread(() -> {
+            started.countDown();
+            Thread.sleep(60_000);
+            return 1;
+        }, r -> {
+        }, e -> {
+        });
+        assertTrue(started.await(5, TimeUnit.SECONDS));
+        busy.shutdown();
+        assertTrue(worker.awaitTermination(5, TimeUnit.SECONDS), "the worker thread is gone");
+        assertFalse(busy.busy());
+        assertFalse(busy.working());
+    }
+
     @Test
     void aFailureReachesTheErrorHandler() {
         assertTrue(busy.begin(0));

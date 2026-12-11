@@ -96,6 +96,12 @@ final class BusyWork {
         };
     }
 
+    /** FIX-HOME65-TABLE: the table is gone (its screen disposed): the worker thread stops, a running step is interrupted */
+    void shutdown() {
+        worker.shutdownNow();
+        end();
+    }
+
     /** Each frame: when the off-thread work is done, its continuation runs here. True when one ran. */
     boolean poll() {
         if (pending == null || !pending.isDone()) {

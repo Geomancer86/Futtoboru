@@ -541,6 +541,20 @@ public class MainGameMenuTable extends VisTable {
         return name.isEmpty() ? null : name;
     }
 
+    /**
+     * FIX-HOME65-TABLE: the screen that owns this bar is disposed: the fail-safe timer is cancelled and the day's
+     * worker thread stops, so nothing of this bar runs on after it (a later screen, or a later test in the same JVM).
+     */
+    public void release() {
+        if (failsafeTask != null) {
+            failsafeTask.cancel();
+            failsafeTask = null;
+        }
+        busy.shutdown();
+        autoAdvancing = false;
+        autoStopRequested = false;
+    }
+
     /** U-20h: true while a day is processed (the screen is not rebuilt meanwhile) */
     public boolean isBusy() {
         return busy.busy() || autoAdvancing || com.rndmodgames.futtoboru.system.save.SaveJob.worldFrozen();

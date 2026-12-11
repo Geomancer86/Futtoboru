@@ -42,12 +42,16 @@ class StaffHire1965Tests extends BaseTest {
         LocalDateTime today = run.game.getGameDate();
         river.setClubBalance(new BigDecimal("100000000"));
 
+        // FIX-ARGREV-01 (ARGREV-12, e21e1915c): the player's club starts with every open post filled; the coach and
+        // the trainer leave, and their posts are the empty ones
+        assertFalse(StaffPosts.offeredPosts(run.game, river).isEmpty(), "1965 Argentina keeps coaching posts");
+        for (String post : List.of(Profession.COACH, Profession.TRAINER)) {
+            river.setStaffId(DatabaseLoader.getInstance().getProfessionByDataId(post).getId(), null);
+        }
         List<String> empty = StaffHire.emptyPosts(run.game, river);
-        assertFalse(empty.isEmpty(), "1965 Argentina keeps coaching posts, and a new club has none filled: " + empty);
+        assertTrue(empty.contains(Profession.COACH), "the coach's post is empty once he leaves: " + empty);
 
         // the coach, and the trainer once his post is empty
-        Profession trainer = DatabaseLoader.getInstance().getProfessionByDataId(Profession.TRAINER);
-        river.setStaffId(trainer.getId(), null);
         for (String post : List.of(Profession.COACH, Profession.TRAINER)) {
             assertNull(StaffPosts.holderOf(run.game, river, post), post + " is empty");
             List<StaffHire.Candidate> men = StaffHire.candidates(run.game, river, post, today, run.app.random());

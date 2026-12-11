@@ -50,6 +50,11 @@ class Home1965WeekTests extends ScreenHarness {
         int season = ContractCalendar.seasonOf(club, run.game.getGameDate().toLocalDate());
         LocalDate day = ContractCalendar.seasonEnd(club, season).toLocalDate().minusDays(20);
         run.game.setGameDate(day.atTime(9, 0));
+        // ENGREV-19 shows the table place only once a league match is played: twenty days from the end the club has
+        // played most of its fixtures, so record them as other table tests do
+        if (club.getMatchesPlayed() == null || club.getMatchesPlayed() == 0) {
+            club.setMatchesPlayed(36);
+        }
         Player p = club.getPlayers().get(0);
         com.rndmodgames.futtoboru.data.PlayerContract c = club.getContractForPlayer(p.getId());
         assertNotNull(c, "the man has an engagement");
