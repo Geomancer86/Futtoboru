@@ -1293,8 +1293,11 @@ public class NewCareerScreen implements Screen {
 
     /** W-01: the why line of the world setting; Living History and Sandbox say their rules arrive as today */
     private String worldModeWhyText() {
-        String why = text(choices.worldMode().whyKey());
         String sub = choices.worldMode().subtitleKey();
+        if (choices.worldMode() == WorldMode.SANDBOX) { // UXP-25: the pitch of a sandbox, like the pitch of a start
+            return text(sub) + ". " + text("uxp25_pitch_sandbox");
+        }
+        String why = text(choices.worldMode().whyKey());
         return sub == null ? why : text(sub) + ". " + why;
     }
 

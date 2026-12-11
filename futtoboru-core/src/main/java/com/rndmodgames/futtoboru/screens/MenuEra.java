@@ -20,8 +20,11 @@ import com.rndmodgames.futtoboru.system.save.SaveSummary;
 public final class MenuEra {
 
     /** one era's look: the {@code art/grounds} picture id and the language key of the caption */
-    public record Look(LocalDate from, String ground, String caption) {
+    public record Look(LocalDate from, String ground, String caption, String tagline) {
     }
+
+    /** UXP-25: the language key of the line under the caption that says what the game is, in the era's voice */
+    public static final String BASE_TAGLINE = "uxp25_menu_tagline";
 
     private static final String PATH = "/art/menu/looks.json";
 
@@ -90,13 +93,14 @@ public final class MenuEra {
         try {
             JsonValue root = new JsonReader().parse(json);
             for (JsonValue v = root.get("looks").child; v != null; v = v.next) {
-                out.add(new Look(LocalDate.parse(v.getString("from")), v.getString("ground"), v.getString("caption")));
+                out.add(new Look(LocalDate.parse(v.getString("from")), v.getString("ground"), v.getString("caption"),
+                        v.getString("tagline", BASE_TAGLINE)));
             }
         } catch (RuntimeException e) {
             out.clear();
         }
         if (out.isEmpty()) {
-            out.add(new Look(LocalDate.MIN, "deepdale", "menu_subtitle")); // unreadable data: the base look
+            out.add(new Look(LocalDate.MIN, "deepdale", "menu_subtitle", BASE_TAGLINE)); // unreadable data: the base look
         }
         out.sort(Comparator.comparing(Look::from));
         return out;
