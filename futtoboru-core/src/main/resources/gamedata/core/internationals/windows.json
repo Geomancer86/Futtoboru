@@ -1010,19 +1010,37 @@
     "id": "win-fa-1947-nov",
     "body": "football-association",
     "from": "1947-11-05",
-    "until": "1947-11-19",
+    "until": "1947-11-06",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 5 Nov; SWE 19 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 5 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1947-nov-2",
+    "body": "football-association",
+    "from": "1947-11-19",
+    "until": "1947-11-20",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SWE 19 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1948-apr",
@@ -1064,20 +1082,37 @@
     "id": "win-fa-1948-sep",
     "body": "football-association",
     "from": "1948-09-26",
-    "until": "1948-10-09",
+    "until": "1948-09-27",
     "kind": "friendly",
     "months": [
-      9,
-      10
+      9
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): DEN 26 Sep; IRE 9 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): DEN 26 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1948-oct",
+    "body": "football-association",
+    "from": "1948-10-09",
+    "until": "1948-10-10",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 9 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1948-nov",
@@ -1191,19 +1226,38 @@
     "id": "win-fa-1949-nov",
     "body": "football-association",
     "from": "1949-11-16",
-    "until": "1949-11-30",
+    "until": "1949-11-17",
     "kind": "qualifier",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 16 Nov; ITA 30 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 16 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1949-nov-2",
+    "body": "football-association",
+    "from": "1949-11-30",
+    "until": "1949-12-01",
+    "kind": "friendly",
+    "months": [
+      11,
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ITA 30 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1950-apr",
@@ -1372,19 +1426,37 @@
     "id": "win-fa-1951-nov",
     "body": "football-association",
     "from": "1951-11-14",
-    "until": "1951-11-28",
+    "until": "1951-11-15",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 14 Nov; AUT 28 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 14 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1951-nov-2",
+    "body": "football-association",
+    "from": "1951-11-28",
+    "until": "1951-11-29",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): AUT 28 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1952-apr",
@@ -1444,19 +1516,37 @@
     "id": "win-fa-1952-nov",
     "body": "football-association",
     "from": "1952-11-12",
-    "until": "1952-11-26",
+    "until": "1952-11-13",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 12 Nov; BEL 26 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 12 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1952-nov-2",
+    "body": "football-association",
+    "from": "1952-11-26",
+    "until": "1952-11-27",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): BEL 26 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1953-apr",
@@ -1499,37 +1589,73 @@
     "id": "win-fa-1953-oct",
     "body": "football-association",
     "from": "1953-10-10",
-    "until": "1953-10-21",
+    "until": "1953-10-11",
     "kind": "qualifier",
     "months": [
       10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 10 Oct; [[Europe XI|The Rest of Europe]]{{efn|name=XIs}} 21 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 10 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1953-oct-2",
+    "body": "football-association",
+    "from": "1953-10-21",
+    "until": "1953-10-22",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): [[Europe XI|The Rest of Europe]]{{efn|name=XIs}} 21 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1953-nov",
     "body": "football-association",
     "from": "1953-11-11",
-    "until": "1953-11-25",
+    "until": "1953-11-12",
     "kind": "qualifier",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 11 Nov; HUN 25 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): IRE 11 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1953-nov-2",
+    "body": "football-association",
+    "from": "1953-11-25",
+    "until": "1953-11-26",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): HUN 25 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1954-apr",
@@ -1697,23 +1823,40 @@
     "id": "win-fa-1955-oct-2",
     "body": "football-association",
     "from": "1955-10-22",
-    "until": "1955-11-02",
+    "until": "1955-10-23",
     "kind": "friendly",
     "months": [
-      10,
-      11
+      10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 22 Oct; NIR 2 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 22 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1955-nov",
+    "body": "football-association",
+    "from": "1955-11-02",
+    "until": "1955-11-03",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 2 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1955-nov-2",
     "body": "football-association",
     "from": "1955-11-30",
     "until": "1955-12-01",
@@ -1789,6 +1932,24 @@
     "id": "win-fa-1956-nov",
     "body": "football-association",
     "from": "1956-11-14",
+    "until": "1956-11-15",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 14 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1956-nov-2",
+    "body": "football-association",
+    "from": "1956-11-28",
     "until": "1956-12-05",
     "kind": "qualifier",
     "months": [
@@ -1797,12 +1958,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 3,
+    "maxMatches": 2,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 14 Nov; YUG 28 Nov; DEN 5 Dec. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): YUG 28 Nov; DEN 5 Dec. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1957-apr",
@@ -2042,19 +2203,37 @@
     "id": "win-fa-1959-oct",
     "body": "football-association",
     "from": "1959-10-17",
-    "until": "1959-10-28",
+    "until": "1959-10-18",
     "kind": "friendly",
     "months": [
       10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 17 Oct; SWE 28 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 17 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1959-oct-2",
+    "body": "football-association",
+    "from": "1959-10-28",
+    "until": "1959-10-29",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SWE 28 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1959-nov",
@@ -2114,6 +2293,24 @@
     "id": "win-fa-1960-oct",
     "body": "football-association",
     "from": "1960-10-08",
+    "until": "1960-10-09",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 8 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1960-oct-2",
+    "body": "football-association",
+    "from": "1960-10-19",
     "until": "1960-10-26",
     "kind": "qualifier",
     "months": [
@@ -2121,12 +2318,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 3,
+    "maxMatches": 2,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 8 Oct; LUX 19 Oct; ESP 26 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): LUX 19 Oct; ESP 26 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1960-nov",
@@ -2168,6 +2365,24 @@
     "id": "win-fa-1961-may",
     "body": "football-association",
     "from": "1961-05-10",
+    "until": "1961-05-11",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): MEX 10 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1961-may-2",
+    "body": "football-association",
+    "from": "1961-05-21",
     "until": "1961-05-27",
     "kind": "qualifier",
     "months": [
@@ -2175,12 +2390,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): MEX 10 May; POR 21 May; ITA 24 May; AUT 27 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): POR 21 May; ITA 24 May; AUT 27 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1961-sep",
@@ -2204,19 +2419,37 @@
     "id": "win-fa-1961-oct",
     "body": "football-association",
     "from": "1961-10-14",
-    "until": "1961-10-25",
+    "until": "1961-10-15",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 14 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1961-oct-2",
+    "body": "football-association",
+    "from": "1961-10-25",
+    "until": "1961-10-26",
     "kind": "qualifier",
     "months": [
       10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 14 Oct; POR 25 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): POR 25 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1961-nov",
@@ -2258,6 +2491,42 @@
     "id": "win-fa-1962-may",
     "body": "football-association",
     "from": "1962-05-09",
+    "until": "1962-05-10",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 9 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1962-may-2",
+    "body": "football-association",
+    "from": "1962-05-20",
+    "until": "1962-05-21",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): PER 20 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1962-may-3",
+    "body": "football-association",
+    "from": "1962-05-31",
     "until": "1962-06-07",
     "kind": "tour",
     "months": [
@@ -2266,12 +2535,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 5,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 9 May; PER 20 May; HUN 31 May; ARG 2 Jun; BUL 7 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): HUN 31 May; ARG 2 Jun; BUL 7 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1962-oct",
@@ -2404,19 +2673,37 @@
     "id": "win-fa-1963-oct",
     "body": "football-association",
     "from": "1963-10-12",
-    "until": "1963-10-23",
+    "until": "1963-10-13",
     "kind": "friendly",
     "months": [
       10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 12 Oct; [[World XI|Rest of World]]{{efn|name=XIs}} 23 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 12 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1963-oct-2",
+    "body": "football-association",
+    "from": "1963-10-23",
+    "until": "1963-10-24",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): [[World XI|Rest of World]]{{efn|name=XIs}} 23 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1963-nov",
@@ -2458,6 +2745,24 @@
     "id": "win-fa-1964-may",
     "body": "football-association",
     "from": "1964-05-06",
+    "until": "1964-05-07",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): URU 6 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1964-may-2",
+    "body": "football-association",
+    "from": "1964-05-17",
     "until": "1964-06-06",
     "kind": "finals",
     "months": [
@@ -2466,12 +2771,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 7,
+    "maxMatches": 6,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): URU 6 May; POR 17 May; IRL 24 May; USA 27 May; BRA 30 May; POR 4 Jun; ARG 6 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): POR 17 May; IRL 24 May; USA 27 May; BRA 30 May; POR 4 Jun; ARG 6 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1964-oct",
@@ -2585,20 +2890,37 @@
     "id": "win-fa-1973-may",
     "body": "football-association",
     "from": "1973-05-12",
-    "until": "1973-06-14",
+    "until": "1973-05-27",
     "kind": "friendly",
     "months": [
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 7,
+    "maxMatches": 4,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 12 May; WAL 15 May; SCO 19 May; TCH 27 May; POL 6 Jun; URS 10 Jun; ITA 14 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 12 May; WAL 15 May; SCO 19 May; TCH 27 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1973-jun",
+    "body": "football-association",
+    "from": "1973-06-06",
+    "until": "1973-06-14",
+    "kind": "tour",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): POL 6 Jun; URS 10 Jun; ITA 14 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1973-sep",
@@ -2676,7 +2998,7 @@
     "id": "win-fa-1974-may",
     "body": "football-association",
     "from": "1974-05-11",
-    "until": "1974-06-05",
+    "until": "1974-06-01",
     "kind": "friendly",
     "months": [
       5,
@@ -2684,12 +3006,30 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 7,
+    "maxMatches": 6,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 11 May; NIR 15 May; SCO 18 May; ARG 22 May; DDR 29 May; BUL 1 Jun; YUG 5 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 11 May; NIR 15 May; SCO 18 May; ARG 22 May; DDR 29 May; BUL 1 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1974-jun",
+    "body": "football-association",
+    "from": "1974-06-05",
+    "until": "1974-06-06",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): YUG 5 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1974-oct",
@@ -2857,7 +3197,25 @@
     "id": "win-fa-1976-may",
     "body": "football-association",
     "from": "1976-05-08",
-    "until": "1976-06-13",
+    "until": "1976-05-28",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 8 May; NIR 11 May; SCO 15 May; BRA 23 May; ITA 28 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1976-may-2",
+    "body": "football-association",
+    "from": "1976-05-31",
+    "until": "1976-06-01",
     "kind": "friendly",
     "months": [
       5,
@@ -2865,12 +3223,30 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 7,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 8 May; NIR 11 May; SCO 15 May; BRA 23 May; ITA 28 May; [[Team America (NASL)|Team America]] {{flagicon|United States}} 31 May; FIN 13 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): [[Team America (NASL)|Team America]] {{flagicon|United States}} 31 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1976-jun",
+    "body": "football-association",
+    "from": "1976-06-13",
+    "until": "1976-06-14",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): FIN 13 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1976-sep",
@@ -3165,20 +3541,37 @@
     "id": "win-fa-1979-may",
     "body": "football-association",
     "from": "1979-05-19",
-    "until": "1979-06-13",
-    "kind": "qualifier",
+    "until": "1979-05-26",
+    "kind": "friendly",
     "months": [
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 6,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 19 May; WAL 23 May; SCO 26 May; BUL 6 Jun; SWE 10 Jun; AUT 13 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 19 May; WAL 23 May; SCO 26 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1979-jun",
+    "body": "football-association",
+    "from": "1979-06-06",
+    "until": "1979-06-13",
+    "kind": "qualifier",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): BUL 6 Jun; SWE 10 Jun; AUT 13 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1979-sep",
@@ -3274,20 +3667,37 @@
     "id": "win-fa-1980-may",
     "body": "football-association",
     "from": "1980-05-13",
-    "until": "1980-06-18",
+    "until": "1980-05-31",
     "kind": "friendly",
     "months": [
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 8,
+    "maxMatches": 5,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/England_national_football_team_results_(1980%E2%80%931999)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ARG 13 May; WAL 17 May; NIR 20 May; SCO 24 May; AUS 31 May; BEL 12 Jun; ITA 15 Jun; ESP 18 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ARG 13 May; WAL 17 May; NIR 20 May; SCO 24 May; AUS 31 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fa-1980-jun",
+    "body": "football-association",
+    "from": "1980-06-12",
+    "until": "1980-06-18",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/England_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): BEL 12 Jun; ITA 15 Jun; ESP 18 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-fa-1980-sep",
@@ -3617,19 +4027,37 @@
     "id": "win-sfa-1950-apr",
     "body": "scottish-fa",
     "from": "1950-04-15",
-    "until": "1950-04-26",
+    "until": "1950-04-16",
     "kind": "friendly",
     "months": [
       4
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 15 Apr; SUI 26 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 15 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1950-apr-2",
+    "body": "scottish-fa",
+    "from": "1950-04-26",
+    "until": "1950-04-27",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 26 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1950-may",
@@ -3653,20 +4081,37 @@
     "id": "win-sfa-1950-oct",
     "body": "scottish-fa",
     "from": "1950-10-21",
-    "until": "1950-11-01",
+    "until": "1950-10-22",
     "kind": "friendly",
     "months": [
-      10,
-      11
+      10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 21 Oct; NIR 1 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 21 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1950-nov",
+    "body": "scottish-fa",
+    "from": "1950-11-01",
+    "until": "1950-11-02",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 1 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1950-dec",
@@ -3943,19 +4388,37 @@
     "id": "win-sfa-1954-may",
     "body": "scottish-fa",
     "from": "1954-05-05",
-    "until": "1954-05-25",
-    "kind": "tour",
+    "until": "1954-05-06",
+    "kind": "friendly",
     "months": [
       5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 3,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NOR 5 May; NOR 19 May; FIN 25 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NOR 5 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1954-may-2",
+    "body": "scottish-fa",
+    "from": "1954-05-19",
+    "until": "1954-05-25",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NOR 19 May; FIN 25 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1954-jun",
@@ -4051,6 +4514,24 @@
     "id": "win-sfa-1955-may",
     "body": "scottish-fa",
     "from": "1955-05-04",
+    "until": "1955-05-05",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): POR 4 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1955-may-2",
+    "body": "scottish-fa",
+    "from": "1955-05-15",
     "until": "1955-05-29",
     "kind": "tour",
     "months": [
@@ -4058,12 +4539,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): POR 4 May; YUG 15 May; AUT 19 May; HUN 29 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): YUG 15 May; AUT 19 May; HUN 29 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1955-oct",
@@ -4159,19 +4640,37 @@
     "id": "win-sfa-1956-nov",
     "body": "scottish-fa",
     "from": "1956-11-07",
-    "until": "1956-11-21",
+    "until": "1956-11-08",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 7 Nov; YUG 21 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 7 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1956-nov-2",
+    "body": "scottish-fa",
+    "from": "1956-11-21",
+    "until": "1956-11-22",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): YUG 21 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1957-apr",
@@ -4195,6 +4694,24 @@
     "id": "win-sfa-1957-may",
     "body": "scottish-fa",
     "from": "1957-05-08",
+    "until": "1957-05-09",
+    "kind": "qualifier",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ESP 8 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1957-may-2",
+    "body": "scottish-fa",
+    "from": "1957-05-19",
     "until": "1957-05-26",
     "kind": "qualifier",
     "months": [
@@ -4202,12 +4719,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1940%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ESP 8 May; SUI 19 May; FRG 22 May; ESP 26 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 19 May; FRG 22 May; ESP 26 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1957-oct",
@@ -4557,20 +5074,37 @@
     "id": "win-sfa-1961-sep",
     "body": "scottish-fa",
     "from": "1961-09-26",
-    "until": "1961-10-07",
+    "until": "1961-09-27",
     "kind": "qualifier",
     "months": [
-      9,
-      10
+      9
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): TCH 26 Sep; NIR 7 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): TCH 26 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1961-oct",
+    "body": "scottish-fa",
+    "from": "1961-10-07",
+    "until": "1961-10-08",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 7 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1961-nov",
@@ -4756,19 +5290,37 @@
     "id": "win-sfa-1963-nov",
     "body": "scottish-fa",
     "from": "1963-11-07",
-    "until": "1963-11-20",
+    "until": "1963-11-08",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NOR 7 Nov; WAL 20 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NOR 7 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1963-nov-2",
+    "body": "scottish-fa",
+    "from": "1963-11-20",
+    "until": "1963-11-21",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 20 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1964-apr",
@@ -4990,20 +5542,37 @@
     "id": "win-sfa-1974-may",
     "body": "scottish-fa",
     "from": "1974-05-11",
-    "until": "1974-06-22",
-    "kind": "finals",
+    "until": "1974-05-18",
+    "kind": "friendly",
     "months": [
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 8,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 11 May; WAL 14 May; ENG 18 May; BEL 1 Jun; NOR 6 Jun; ZAI 14 Jun; BRA 18 Jun; YUG 22 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 11 May; WAL 14 May; ENG 18 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1974-jun",
+    "body": "scottish-fa",
+    "from": "1974-06-01",
+    "until": "1974-06-22",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): BEL 1 Jun; NOR 6 Jun; ZAI 14 Jun; BRA 18 Jun; YUG 22 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1974-oct",
@@ -5262,7 +5831,7 @@
     "id": "win-sfa-1977-may",
     "body": "scottish-fa",
     "from": "1977-05-28",
-    "until": "1977-06-23",
+    "until": "1977-06-04",
     "kind": "friendly",
     "months": [
       5,
@@ -5270,30 +5839,66 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 6,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 28 May; NIR 1 Jun; ENG 4 Jun; CHI 15 Jun; ARG 18 Jun; BRA 23 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 28 May; NIR 1 Jun; ENG 4 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1977-jun",
+    "body": "scottish-fa",
+    "from": "1977-06-15",
+    "until": "1977-06-23",
+    "kind": "tour",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): CHI 15 Jun; ARG 18 Jun; BRA 23 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1977-sep",
     "body": "scottish-fa",
     "from": "1977-09-07",
-    "until": "1977-09-21",
+    "until": "1977-09-08",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): DDR 7 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1977-sep-2",
+    "body": "scottish-fa",
+    "from": "1977-09-21",
+    "until": "1977-09-22",
     "kind": "qualifier",
     "months": [
       9
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): DDR 7 Sep; TCH 21 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): TCH 21 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1977-oct",
@@ -5335,20 +5940,37 @@
     "id": "win-sfa-1978-may",
     "body": "scottish-fa",
     "from": "1978-05-13",
-    "until": "1978-06-11",
-    "kind": "finals",
+    "until": "1978-05-20",
+    "kind": "friendly",
     "months": [
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 6,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 13 May; WAL 17 May; ENG 20 May; PER 3 Jun; IRN 7 Jun; NED 11 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 13 May; WAL 17 May; ENG 20 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-sfa-1978-jun",
+    "body": "scottish-fa",
+    "from": "1978-06-03",
+    "until": "1978-06-11",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Scotland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): PER 3 Jun; IRN 7 Jun; NED 11 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-sfa-1978-sep",
@@ -5769,19 +6391,37 @@
     "id": "win-faw-1949-nov",
     "body": "fa-wales",
     "from": "1949-11-09",
-    "until": "1949-11-23",
+    "until": "1949-11-10",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1946%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 9 Nov; BEL 23 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 9 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-faw-1949-nov-2",
+    "body": "fa-wales",
+    "from": "1949-11-23",
+    "until": "1949-11-24",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1946%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): BEL 23 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1950-mar",
@@ -6166,19 +6806,37 @@
     "id": "win-faw-1955-nov",
     "body": "fa-wales",
     "from": "1955-11-09",
-    "until": "1955-11-23",
+    "until": "1955-11-10",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1946%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 9 Nov; AUT 23 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 9 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-faw-1955-nov-2",
+    "body": "fa-wales",
+    "from": "1955-11-23",
+    "until": "1955-11-24",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1946%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): AUT 23 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1956-apr",
@@ -6706,38 +7364,73 @@
     "id": "win-faw-1962-nov",
     "body": "fa-wales",
     "from": "1962-11-07",
-    "until": "1962-11-21",
+    "until": "1962-11-08",
     "kind": "qualifier",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): HUN 7 Nov; ENG 21 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): HUN 7 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-faw-1962-nov-2",
+    "body": "fa-wales",
+    "from": "1962-11-21",
+    "until": "1962-11-22",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 21 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1963-mar",
     "body": "fa-wales",
     "from": "1963-03-20",
-    "until": "1963-04-03",
+    "until": "1963-03-21",
     "kind": "qualifier",
     "months": [
-      3,
-      4
+      3
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): HUN 20 Mar; NIR 3 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): HUN 20 Mar. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-faw-1963-apr",
+    "body": "fa-wales",
+    "from": "1963-04-03",
+    "until": "1963-04-04",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): NIR 3 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1963-oct",
@@ -7103,20 +7796,37 @@
     "id": "win-faw-1976-apr",
     "body": "fa-wales",
     "from": "1976-04-24",
-    "until": "1976-05-22",
+    "until": "1976-04-25",
     "kind": "qualifier",
     "months": [
-      4,
-      5
+      4
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 5,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): YUG 24 Apr; SCO 6 May; ENG 8 May; NIR 14 May; YUG 22 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): YUG 24 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-faw-1976-may",
+    "body": "fa-wales",
+    "from": "1976-05-06",
+    "until": "1976-05-22",
+    "kind": "qualifier",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 6 May; ENG 8 May; NIR 14 May; YUG 22 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1976-oct",
@@ -7195,19 +7905,37 @@
     "id": "win-faw-1977-sep",
     "body": "fa-wales",
     "from": "1977-09-06",
-    "until": "1977-09-20",
+    "until": "1977-09-07",
     "kind": "friendly",
     "months": [
       9
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): KUW 6 Sep; KUW 20 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): KUW 6 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-faw-1977-sep-2",
+    "body": "fa-wales",
+    "from": "1977-09-20",
+    "until": "1977-09-21",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Wales_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): KUW 20 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1977-oct",
@@ -8243,19 +8971,37 @@
     "id": "win-ifa-1958-oct",
     "body": "irish-fa",
     "from": "1958-10-04",
-    "until": "1958-10-15",
+    "until": "1958-10-05",
     "kind": "friendly",
     "months": [
       10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 4 Oct; ESP 15 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 4 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1958-oct-2",
+    "body": "irish-fa",
+    "from": "1958-10-15",
+    "until": "1958-10-16",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1930%E2%80%931959)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ESP 15 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1958-nov",
@@ -8369,25 +9115,60 @@
     "id": "win-ifa-1960-oct-2",
     "body": "irish-fa",
     "from": "1960-10-26",
-    "until": "1960-11-09",
+    "until": "1960-10-27",
     "kind": "qualifier",
     "months": [
-      10,
-      11
+      10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): FRG 26 Oct; SCO 9 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): FRG 26 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1960-nov",
+    "body": "irish-fa",
+    "from": "1960-11-09",
+    "until": "1960-11-10",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 9 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1961-apr",
     "body": "irish-fa",
     "from": "1961-04-12",
+    "until": "1961-04-13",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 12 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1961-apr-2",
+    "body": "irish-fa",
+    "from": "1961-04-25",
     "until": "1961-05-10",
     "kind": "qualifier",
     "months": [
@@ -8396,12 +9177,12 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 12 Apr; ITA 25 Apr; GRE 3 May; FRG 10 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ITA 25 Apr; GRE 3 May; FRG 10 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1961-oct",
@@ -8623,55 +9404,109 @@
     "id": "win-ifa-1964-apr",
     "body": "irish-fa",
     "from": "1964-04-15",
-    "until": "1964-04-29",
+    "until": "1964-04-16",
     "kind": "friendly",
     "months": [
       4
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 15 Apr; URU 29 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): WAL 15 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1964-apr-2",
+    "body": "irish-fa",
+    "from": "1964-04-29",
+    "until": "1964-04-30",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): URU 29 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1964-oct",
     "body": "irish-fa",
     "from": "1964-10-03",
-    "until": "1964-10-14",
+    "until": "1964-10-04",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 3 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1964-oct-2",
+    "body": "irish-fa",
+    "from": "1964-10-14",
+    "until": "1964-10-15",
     "kind": "qualifier",
     "months": [
       10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 3 Oct; SUI 14 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 14 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1964-nov",
     "body": "irish-fa",
     "from": "1964-11-14",
-    "until": "1964-11-25",
+    "until": "1964-11-15",
     "kind": "qualifier",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 14 Nov; SCO 25 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SUI 14 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1964-nov-2",
+    "body": "irish-fa",
+    "from": "1964-11-25",
+    "until": "1964-11-26",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): SCO 25 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1973-feb",
@@ -9182,20 +10017,37 @@
     "id": "win-ifa-1979-may-2",
     "body": "irish-fa",
     "from": "1979-05-19",
-    "until": "1979-06-06",
-    "kind": "qualifier",
+    "until": "1979-05-26",
+    "kind": "tour",
     "months": [
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "low",
     "sources": [
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 19 May; SCO 22 May; WAL 26 May; DEN 6 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): ENG 19 May; SCO 22 May; WAL 26 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ifa-1979-jun",
+    "body": "irish-fa",
+    "from": "1979-06-06",
+    "until": "1979-06-07",
+    "kind": "qualifier",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): single read of the Wikipedia results page; the window is drawn around the printed dates (opponent, day): DEN 6 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-ifa-1979-oct",
@@ -9384,21 +10236,39 @@
     "id": "win-afa-1973-sep",
     "body": "argentine-association-football-league",
     "from": "1973-09-09",
-    "until": "1973-10-07",
+    "until": "1973-09-23",
     "kind": "finals",
     "months": [
-      9,
-      10
+      9
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Bolivia 9 Sep; Paraguay 16 Sep; Bolivia 23 Sep; Paraguay 7 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Bolivia 9 Sep; Paraguay 16 Sep; Bolivia 23 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1973-oct",
+    "body": "argentine-association-football-league",
+    "from": "1973-10-07",
+    "until": "1973-10-08",
+    "kind": "finals",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Paraguay 7 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1974-apr",
@@ -9480,20 +10350,39 @@
     "id": "win-afa-1974-nov",
     "body": "argentine-association-football-league",
     "from": "1974-11-06",
-    "until": "1974-11-20",
+    "until": "1974-11-07",
     "kind": "friendly",
     "months": [
       11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Chile 6 Nov; Chile 20 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Chile 6 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1974-nov-2",
+    "body": "argentine-association-football-league",
+    "from": "1974-11-20",
+    "until": "1974-11-21",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Chile 20 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1975-jun",
@@ -9574,24 +10463,42 @@
     "id": "win-afa-1976-mar",
     "body": "argentine-association-football-league",
     "from": "1976-03-20",
-    "until": "1976-04-08",
+    "until": "1976-03-27",
     "kind": "tour",
     "months": [
-      3,
-      4
+      3
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 3,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): USSR 20 Mar; Poland 24 Mar; Hungary 27 Mar; Uruguay 8 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): USSR 20 Mar; Poland 24 Mar; Hungary 27 Mar. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1976-apr",
+    "body": "argentine-association-football-league",
+    "from": "1976-04-08",
+    "until": "1976-04-09",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Uruguay 8 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1976-apr-2",
     "body": "argentine-association-football-league",
     "from": "1976-04-28",
     "until": "1976-04-29",
@@ -9670,24 +10577,42 @@
     "id": "win-afa-1976-oct-2",
     "body": "argentine-association-football-league",
     "from": "1976-10-28",
-    "until": "1976-11-10",
+    "until": "1976-10-29",
     "kind": "friendly",
     "months": [
-      10,
-      11
+      10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Peru 28 Oct; Peru 10 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Peru 28 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1976-nov",
+    "body": "argentine-association-football-league",
+    "from": "1976-11-10",
+    "until": "1976-11-11",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Peru 10 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1976-nov-2",
     "body": "argentine-association-football-league",
     "from": "1976-11-28",
     "until": "1976-11-29",
@@ -9787,22 +10712,41 @@
     "id": "win-afa-1978-mar",
     "body": "argentine-association-football-league",
     "from": "1978-03-19",
-    "until": "1978-05-03",
+    "until": "1978-04-05",
     "kind": "tour",
     "months": [
       3,
-      4,
-      5
+      4
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 7,
+    "maxMatches": 4,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Peru 19 Mar; Peru 23 Mar; Bulgaria 29 Mar; Romania 5 Apr; Ireland 19 Apr; Uruguay 25 Apr; Uruguay 3 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Peru 19 Mar; Peru 23 Mar; Bulgaria 29 Mar; Romania 5 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1978-apr",
+    "body": "argentine-association-football-league",
+    "from": "1978-04-19",
+    "until": "1978-05-03",
+    "kind": "tour",
+    "months": [
+      4,
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Ireland 19 Apr; Uruguay 25 Apr; Uruguay 3 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1978-jun",
@@ -9960,21 +10904,40 @@
     "id": "win-afa-1980-apr",
     "body": "argentine-association-football-league",
     "from": "1980-04-30",
-    "until": "1980-05-21",
-    "kind": "tour",
+    "until": "1980-05-01",
+    "kind": "friendly",
     "months": [
       4,
       5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 1,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Ireland 30 Apr; England 13 May; Ireland 16 May; Austria 21 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Ireland 30 Apr. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1980-may",
+    "body": "argentine-association-football-league",
+    "from": "1980-05-13",
+    "until": "1980-05-21",
+    "kind": "tour",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): England 13 May; Ireland 16 May; Austria 21 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1980-sep",
@@ -10018,20 +10981,39 @@
     "id": "win-afa-1980-dec",
     "body": "argentine-association-football-league",
     "from": "1980-12-04",
-    "until": "1980-12-16",
+    "until": "1980-12-05",
     "kind": "friendly",
     "months": [
       12
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): USSR 4 Dec; Switzerland 16 Dec. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): USSR 4 Dec. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1980-dec-2",
+    "body": "argentine-association-football-league",
+    "from": "1980-12-16",
+    "until": "1980-12-17",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Switzerland 16 Dec. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1981-jan",
@@ -10056,21 +11038,39 @@
     "id": "win-afa-1981-oct",
     "body": "argentine-association-football-league",
     "from": "1981-10-28",
-    "until": "1981-11-11",
+    "until": "1981-10-29",
     "kind": "friendly",
     "months": [
-      10,
-      11
+      10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
+    "maxMatches": 1,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Poland 28 Oct; Czechoslovakia 11 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Poland 28 Oct. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1981-nov",
+    "body": "argentine-association-football-league",
+    "from": "1981-11-11",
+    "until": "1981-11-12",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Czechoslovakia 11 Nov. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1982-mar",
@@ -10229,21 +11229,58 @@
     "id": "win-afa-1983-aug",
     "body": "argentine-association-football-league",
     "from": "1983-08-10",
-    "until": "1983-09-14",
+    "until": "1983-08-11",
     "kind": "finals",
     "months": [
-      8,
-      9
+      8
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 4,
+    "maxMatches": 1,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Ecuador 10 Aug; Brazil 24 Aug; Ecuador 7 Sep; Brazil 14 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Ecuador 10 Aug. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1983-aug-2",
+    "body": "argentine-association-football-league",
+    "from": "1983-08-24",
+    "until": "1983-08-25",
+    "kind": "finals",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Brazil 24 Aug. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1983-sep",
+    "body": "argentine-association-football-league",
+    "from": "1983-09-07",
+    "until": "1983-09-14",
+    "kind": "finals",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Ecuador 7 Sep; Brazil 14 Sep. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1984-jan",
@@ -10363,22 +11400,41 @@
     "id": "win-afa-1985-apr",
     "body": "argentine-association-football-league",
     "from": "1985-04-28",
-    "until": "1985-06-30",
-    "kind": "finals",
+    "until": "1985-05-14",
+    "kind": "tour",
     "months": [
       4,
-      5,
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 10,
+    "maxMatches": 4,
     "confidence": "medium",
     "sources": [
       "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
       "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
     ],
-    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Paraguay 28 Apr; Brazil 5 May; Paraguay 9 May; Chile 14 May; Venezuela 26 May; Colombia 2 Jun; Venezuela 9 Jun; Colombia 16 Jun; Peru 23 Jun; Peru 30 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Paraguay 28 Apr; Brazil 5 May; Paraguay 9 May; Chile 14 May. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1985-may",
+    "body": "argentine-association-football-league",
+    "from": "1985-05-26",
+    "until": "1985-06-30",
+    "kind": "finals",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 6,
+    "confidence": "medium",
+    "sources": [
+      "https://albicelestes.com/ (year index pages 1973-1989, RB3-NAT-ARG3 and RB3-NAT-ARG4)",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1980%E2%80%931999)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): the window is drawn around the match dates of the staged list (RB3-NAT-ARG3/4, albicelestes.com; all dates agree with the Wikipedia results page (two reads); opponent, day): Venezuela 26 May; Colombia 2 Jun; Venezuela 9 Jun; Colombia 16 Jun; Peru 23 Jun; Peru 30 Jun. Kind from the printed competition; assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1985-nov",
