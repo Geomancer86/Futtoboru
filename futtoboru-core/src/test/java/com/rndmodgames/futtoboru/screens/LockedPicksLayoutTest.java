@@ -87,7 +87,8 @@ class LockedPicksLayoutTest extends SaveScreenHarness {
             assertFalse(locked.isEmpty(), where + ": a locked pick is shown, not gone");
             for (Actor a : locked) {
                 assertTrue(a instanceof Button && ((Button) a).isDisabled(), where + ": " + a.getName() + " is greyed");
-                Label why = find("lockwhy." + a.getName().substring("lock.".length()));
+                String id = a.getName().substring("lock.".length());
+                Label why = find(id.startsWith("method.") ? "locked_" + id.substring("method.".length()) : "lockwhy." + id);
                 assertNotNull(why, where + ": " + a.getName() + " has a why line");
                 assertFalse(why.getText().toString().isBlank(), where + ": " + a.getName());
                 assertFalse(why.getText().toString().contains("uxp18_"), where + ": a raw key");
@@ -142,7 +143,7 @@ class LockedPicksLayoutTest extends SaveScreenHarness {
         SelectBox<String> kind = find("indKind");
         kind.setSelectedIndex(keeperKind);
         frame();
-        Button set = find("lock.ind");
+        Button set = find("indSet");
         assertNotNull(set, "Set is greyed for goalkeeping practice on an outfield man");
         assertTrue(set.isDisabled());
         Label why = find("lockwhy.ind");

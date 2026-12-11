@@ -193,6 +193,17 @@ public class TrainingScreenTable extends VisTable {
     private int indKind;
     private int indLength;
     private final String[] indRefused = new String[1];
+    /** UXP-18: whether Set was greyed when the section was built */
+    private boolean indLocked;
+
+    /** UXP-18: the man or kind picked; the page is rebuilt only when Set turns locked or open */
+    private void lockChanged(Club club, List<Player> men, List<IndividualTraining.Kind> kinds) {
+        boolean now = IndividualTraining.whyNot(club, men.get(Math.min(indMan, men.size() - 1)),
+                kinds.get(Math.min(indKind, kinds.size() - 1)).id()) != null;
+        if (now != indLocked) {
+            updateDynamicComponents();
+        }
+    }
 
     /**
      * TR-IND: the men on work of their own (the work, until when, a Stop button, the week's forecast in words and
@@ -274,14 +285,14 @@ public class TrainingScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 indMan = Math.max(0, man.getSelectedIndex());
-                updateDynamicComponents();
+                lockChanged(club, men, kinds);
             }
         });
         // UXP-18: Set greyed, with the one check Set itself makes and its words
         IndividualTraining.Outcome blocked = IndividualTraining.whyNot(club,
                 men.get(Math.min(indMan, men.size() - 1)), kinds.get(Math.min(indKind, kinds.size() - 1)).id());
+        indLocked = blocked != null;
         if (blocked != null) {
-            set.setName("lock.ind");
             set.setDisabled(true);
             com.rndmodgames.futtoboru.ui.UiTooltips.tipText(set, IndividualWorkPanel.refusal(blocked));
         }
@@ -289,7 +300,7 @@ public class TrainingScreenTable extends VisTable {
             @Override
             public void changed(ChangeEvent event, Actor actor) {
                 indKind = Math.max(0, kind.getSelectedIndex());
-                updateDynamicComponents();
+                lockChanged(club, men, kinds);
             }
         });
         length.addListener(new ChangeListener() {
@@ -697,7 +708,7 @@ public class TrainingScreenTable extends VisTable {
             for (TrainingMethods.Method later : MethodArrivals.locked(club, kind, year)) {
                 String key = keyOf(later.id());
                 // UXP-18: a greyed pick with a tooltip and its why line (the same arrival check that hides it)
-                lockedPick(body, "method." + later.id(), text(METHOD + key), LanguageModLoader.format(
+                lockedPick(body, "method." + later.id(), "locked_" + later.id(), text(METHOD + key), LanguageModLoader.format(
                         "training_method_locked", text(METHOD + key), MethodArrivals.arrivalYear(club, later),
                         MethodArrivals.districtName(game.getSession().database(), MethodArrivals.originOf(later)),
                         text(METHOD_LATER + key)));
@@ -732,7 +743,7 @@ public class TrainingScreenTable extends VisTable {
             advice.add(take).left();
             pair(body, text("training_regime_advice"), advice);
         } else {
-            lockedPick(body, "advice", text("training_regime_take"), text("uxp18_lock_advice"));
+            lockedPick(body, "advice", "lockwhy.advice", text("training_regime_take"), text("uxp18_lock_advice"));
         }
     }
 
@@ -1192,7 +1203,7 @@ public class TrainingScreenTable extends VisTable {
      * UXP-18: a pick the secretary cannot make now: a greyed button (named {@code lock.<id>}) with a tooltip and the
      * why line under it (named {@code lockwhy.<id>}), so a locked pick never vanishes without a word.
      */
-    private static void lockedPick(VisTable body, String id, String pick, String why) {
+    private static void lockedPick(VisTable body, String id, String whyName, String pick, String why) {
         VisTextButton button = new VisTextButton(pick);
         button.setName("lock." + id);
         button.setDisabled(true);
@@ -1200,7 +1211,7 @@ public class TrainingScreenTable extends VisTable {
         body.add(button).colspan(2).left();
         body.row();
         VisLabel line = new WrapLabel(why);
-        line.setName("lockwhy." + id);
+        line.setName(whyName);
         line.setWrap(true);
         line.setColor(UiTheme.color("text.muted"));
         body.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
