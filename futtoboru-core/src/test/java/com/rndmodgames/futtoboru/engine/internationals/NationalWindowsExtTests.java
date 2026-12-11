@@ -65,7 +65,7 @@ class NationalWindowsExtTests extends BaseTest {
         assertEquals("Danny Blanchflower", w.national().selection("ireland", LocalDate.of(1978, 1, 1)).person());
     }
 
-    /** A NAT-D-WIN-EXT friendly or qualifier window keeps players from their clubs: never longer than 21 days (a tour or finals may be). */
+    /** A friendly or qualifier window of a body keeps players from their clubs: never longer than 21 days (a tour or finals may be). */
     @Test
     void noFriendlyOrQualifierWindowRunsOverThreeWeeks() {
         String json = new GameData.ClasspathSource("gamedata").read("core/internationals/windows.json");
@@ -73,7 +73,7 @@ class NationalWindowsExtTests extends BaseTest {
         for (JsonValue r = new JsonReader().parse(json).child; r != null; r = r.next) {
             String kind = r.getString("kind");
             if (r.has("until") && ("friendly".equals(kind) || "qualifier".equals(kind))
-                    && r.has("body") && r.getString("notes", "").startsWith("NAT-D-WIN-EXT")) {
+                    && r.has("body")) { // every body row (FIX-WIN6572: the 1965-72 month slots too)
                 long days = java.time.temporal.ChronoUnit.DAYS.between(LocalDate.parse(r.getString("from")),
                         LocalDate.parse(r.getString("until")));
                 assertTrue(days <= 21, r.getString("id") + " runs " + days + " days");
