@@ -40,6 +40,10 @@ public class AuthoritiesScreenTable extends VisTable {
     /** the names of the pieces, for the headless tests */
     public static final String ROW_NAME = "authorities-row-";
     public static final String ALL_BUTTON = "authorities-all";
+    /** UXP-27: the action card, its primary button and its why line */
+    public static final String CARD_NAME = "au-actions";
+    public static final String PRIMARY_NAME = "au-primary";
+    public static final String WHY_NAME = "au-primary-why";
     private static final int COMPETITION_COLUMNS = 3;
 
     private final Game game;
@@ -66,9 +70,17 @@ public class AuthoritiesScreenTable extends VisTable {
         content.clear();
         content.top().left();
         content.defaults().left();
+        if (save != null && save.getGameDate() != null && menuManager != null) { // UXP-27
+            content.add(card(save)).left().padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
+        }
+        // UXP-27: the bodies tree and the page of the bodies' competitions side by side where the window is wide
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(780f);
+        content.add(flow).growX().padLeft(UiTheme.space("sm")).padRight(UiTheme.space("sm"))
+                .padTop(UiTheme.space("sm")).row();
         if (selected == null && save != null && save.getGameDate() != null) { // GBH-05: the bodies as of today
             java.time.LocalDate today = save.getGameDate().toLocalDate();
-            content.add(new BodiesTreeTable(Meetings.data(), today, body -> Meetings.clubsOf(save, body, today),
+            flow.with(new BodiesTreeTable(Meetings.data(), today, body -> Meetings.clubsOf(save, body, today),
                     (club, text) -> EntityLink.toClub(menuManager, club, text),
                     (body, office) -> com.rndmodgames.futtoboru.engine.era.OfficeHolders.holderOf(save, Meetings.data(),
                             body, office, today, Futtoboru.randomOf((Futtoboru) game)),
@@ -76,11 +88,43 @@ public class AuthoritiesScreenTable extends VisTable {
                 .withLobbying(lobbying(save, today, Futtoboru.randomOf((Futtoboru) game)))
                 .withFormatting(formatting(save, today, Futtoboru.randomOf((Futtoboru) game),
                         ((Futtoboru) game).getGameEngine() != null
-                                ? ((Futtoboru) game).getGameEngine().getMessageManager() : null))).left()
-                .padLeft(UiTheme.space("sm")).padTop(UiTheme.space("sm")).row();
+                                ? ((Futtoboru) game).getGameEngine().getMessageManager() : null)));
         }
-        content.add(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
-                (competition, text) -> competitionLink(menuManager, save, competition, text))).grow().left();
+        flow.with(page(db.getAuthorities(), db.getCompetitions(), selected, menuManager,
+                (competition, text) -> competitionLink(menuManager, save, competition, text)));
+    }
+
+    /** UXP-27: the primary: your club's body and its next meeting (the Authority page holds the motions) */
+    private VisTable card(SaveGame save) {
+        com.rndmodgames.futtoboru.data.Club club = save.getCurrentClub();
+        com.rndmodgames.futtoboru.engine.era.MeetingCard meeting = com.rndmodgames.futtoboru.engine.era.MeetingCard.of(save);
+        String label;
+        String why;
+        String tip;
+        com.rndmodgames.futtoboru.menu.GameScreenId go = com.rndmodgames.futtoboru.menu.GameScreenId.AUTHORITY;
+        if (club == null) {
+            label = LanguageModLoader.getValue("uxp27_au_board");
+            why = LanguageModLoader.getValue("uxp27_au_why_board");
+            tip = "tip_uxp27_au_board";
+            go = com.rndmodgames.futtoboru.menu.GameScreenId.JOB_BOARD;
+        } else {
+            League league = com.rndmodgames.futtoboru.engine.committee.CommitteeManager.leagueOf(save, club);
+            String body = league != null && league.getName() != null ? league.getName() : club.getName();
+            if (meeting != null && meeting.next() != null) {
+                String date = GameFormat.mediumDate(meeting.next());
+                label = LanguageModLoader.format("uxp27_au_meeting", meeting.bodyName(), date);
+                why = LanguageModLoader.format("uxp27_au_why_meeting", body, meeting.bodyName(), date,
+                        meeting.motions().size());
+                tip = "tip_uxp27_au_meeting";
+            } else {
+                label = LanguageModLoader.getValue("uxp27_au_dealings");
+                why = LanguageModLoader.format("uxp27_au_why_dealings", body);
+                tip = "tip_uxp27_au_dealings";
+            }
+        }
+        com.rndmodgames.futtoboru.menu.GameScreenId target = go;
+        return com.rndmodgames.futtoboru.tables.jobs.JobsActions.card(CARD_NAME, PRIMARY_NAME, WHY_NAME, label, tip, why,
+                () -> menuManager.openMenuEntry(target));
     }
 
     /** ASM-17: the player-president's format form: offered at a body he chairs, tabled through the bloc vote */

@@ -88,13 +88,17 @@ public class MyApplicationsScreenTable extends VisTable {
             return;
         }
         
+        // UXP-27: the offer waiting for his answer, else the job board
+        applicationsListTable.row();
+        applicationsListTable.add(primaryCard(applications)).colspan(COLUMNS).growX().left().padBottom(UiTheme.space("xs"));
+
         // Header
         applicationsListTable.row();
-        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide"));
-        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label"));
-        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_status"))).width(UiTheme.size("col.label"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("table_club"))).width(UiTheme.size("col.wide")).expandX();
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_position"))).width(UiTheme.size("col.label")).expandX();
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_status"))).width(UiTheme.size("col.label")).expandX();
         applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_match_percent"))).left().minWidth(UiTheme.size("col.number"));
-        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.long"));
+        applicationsListTable.add(Cards.header(LanguageModLoader.getValue("jobs_actions"))).width(UiTheme.size("col.long")).expandX();
         applicationsListTable.row();
         applicationsListTable.addSeparator().colspan(COLUMNS); // V-01: full width, not the first column only
         
@@ -113,13 +117,13 @@ public class MyApplicationsScreenTable extends VisTable {
             }
             
             applicationsListTable.row();
-            applicationsListTable.add(EntityLink.toClub(menuManager, club, club.getName())).width(UiTheme.size("col.wide"));
+            applicationsListTable.add(EntityLink.toClub(menuManager, club, club.getName())).width(UiTheme.size("col.wide")).expandX();
             applicationsListTable.add(new WrapLabel(
-                    com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession))).width(UiTheme.size("col.label"));
+                    com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession))).width(UiTheme.size("col.label")).expandX();
             
             // Status with color
             // U-20 lane D: the state as a chip (offer green, refused red, waiting amber)
-            applicationsListTable.add(StatusChip.of(application.getStatus())).left();
+            applicationsListTable.add(StatusChip.of(application.getStatus())).left().expandX();
             
             // STARS-02 (D46): the fit to the post in words and stars; the percentage only with "Show figures" on
             Integer fit = application.getMatchPercentage();
@@ -163,11 +167,49 @@ public class MyApplicationsScreenTable extends VisTable {
                     }
                 });
                 // in the row of its application (the primary action of the screen)
-                applicationsListTable.add(viewOfferButton).left();
+                applicationsListTable.add(viewOfferButton).left().expandX();
             } else {
                 applicationsListTable.add();
             }
+            // UXP-27: what happens next, with its dates
+            com.kotcrab.vis.ui.widget.VisLabel next = Cards.prose(
+                    JobsActions.nextStep(jobManager, currentGame.getOwner(), application), "text.secondary");
+            next.setName("app-next");
+            applicationsListTable.row();
+            applicationsListTable.add(next).colspan(COLUMNS).left().growX()
+                    .minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("sm"));
         }
+    }
+
+    private VisTable primaryCard(List<JobApplication> applications) {
+        JobsActions.AppsPick pick = JobsActions.appsPick(currentGame, jobManager, currentGame.getOwner());
+        String club = pick.club() == null ? "" : pick.club().getName();
+        switch (pick.kind()) {
+        case OFFER:
+            String until = pick.offer().getExpirationDate() == null ? "-"
+                    : com.rndmodgames.localization.GameFormat.mediumDate(pick.offer().getExpirationDate().toLocalDate());
+            return JobsActions.card(JobsActions.APPS_CARD, JobsActions.APPS_PRIMARY, JobsActions.APPS_WHY,
+                    LanguageModLoader.format("uxp27_app_offer", club), "tip_uxp27_app_offer",
+                    LanguageModLoader.format("uxp27_app_why_offer", club, until), () -> {
+                        if (menuManager != null) {
+                            menuManager.setCurrentNegotiationOffer(pick.offer());
+                            menuManager.setActiveMainScreen(GameScreenId.JOB_OFFER);
+                        }
+                    });
+        case WAITING:
+            return board(LanguageModLoader.format("uxp27_app_why_waiting", pick.waiting()));
+        default:
+            return board(LanguageModLoader.getValue("uxp27_app_why_closed"));
+        }
+    }
+
+    private VisTable board(String why) {
+        return JobsActions.card(JobsActions.APPS_CARD, JobsActions.APPS_PRIMARY, JobsActions.APPS_WHY,
+                LanguageModLoader.getValue("uxp27_app_board"), "tip_uxp27_app_board", why, () -> {
+                    if (menuManager != null) {
+                        menuManager.openMenuEntry(GameScreenId.JOB_BOARD);
+                    }
+                });
     }
     
     public void setMenuManager(MainMenuManager menuManager) {
