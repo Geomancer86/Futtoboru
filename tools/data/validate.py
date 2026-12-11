@@ -262,7 +262,9 @@ NATIONAL_POST_ROLES = {"manager", "coach", "selector", "assistant", "trainer", "
 POST_APPOINTERS = {"committee", "council", "president"}
 DUAL_ROLES = {"allowed", "forbidden", "part-time"}
 FRIENDLY_RULES = {"body-arranges", "manager-proposes", "committee-approves"}
-ENUMS = {"era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
+MINI_CHAMPION = {"previous", "current"}  # ARG67-23
+MINI_FORMAT = {"knockout", "roundRobin"}  # ARG67-23
+ENUMS = {"mini_champion": MINI_CHAMPION, "mini_format": MINI_FORMAT, "era_atmo_rarity": ERA_ATMO_RARITY, "era_atmo_status": ERA_ATMO_STATUS, "data_confidence": DATA_CONFIDENCE,
          "era_kind": ERA_KINDS, "era_authority": ERA_AUTHORITIES, "era_confidence": ERA_CONFIDENCE, "era_activation": ERA_ACTIVATIONS,
          "era_certainty": ERA_CERTAINTY, "era_op": ERA_OPS, "era_club_op": ERA_CLUB_OPS, "era_category": ERA_CATEGORIES,
          "era_priority": ERA_PRIORITIES, "confidence": CONFIDENCE, "occupation_category": OCCUPATION_CATEGORIES, "competition_type": COMPETITION_TYPES,
@@ -459,7 +461,9 @@ SPECS = {
                     "depth": ("list:depth_block", False),
                     # ARG67-19: an edition that was never finished (the 1970 Copa Argentina): season start year, the stage
                     # after which it stopped, a dated note
-                    "abandoned": ("list:cup_abandoned", False)},
+                    "abandoned": ("list:cup_abandoned", False),
+                    # ARG67-23: a league's dated mini-tournament (the Torneo de los 4), read by MiniTournament
+                    "miniTournaments": ("list:mini_tournament", False)},
     "cup_abandoned": {"season": ("int", True), "after": ("str", True), "note": ("str", True),
                       "sources": ("strs", True), "confidence": ("enum:confidence", False)},
     "authority": {"id": ("str", True), "name": ("str", True), "shortName": ("str", False),
@@ -1277,6 +1281,12 @@ SPECS.update({
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
     # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
     "depth_block": {**_DATED, "depth": ("enum:league_depth", True), **_GRADE},
+    # ARG67-23: a league's mini-tournament block (MiniTournament): the league and round its entrants are read at (0: the
+    # final table), how many, which champion waits for the final, the format, the final's legs, history's champion
+    "mini_tournament": {**_DATED, "league": ("ref:competition", True), "afterRound": ("int", True),
+                        "places": ("int", True), "champion": ("enum:mini_champion", True),
+                        "format": ("enum:mini_format", True), "finalLegs": ("int", True), "holder": ("ref:club", False),
+                        **_GRADE},
     "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
                   "awayGoalsFrom": ("seasonkey", False), **_GRADE},
     # C2-11: a dated cup structure block (CupStructure): the draw of each round range, who enters at which round,
@@ -1983,6 +1993,8 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
         elif src == "FIXED":  # ARG67-12: named clubs, or a league's clubs at its places
             if not rec.get("clubs") and not _table_entrants(rec):
                 rep.error(where, "a `FIXED` edge names `clubs` or one table (`competition` / `pyramid` + `level`) with `places`")
+        elif src == "PLAYOFF" and _mini_playoff(rec):  # ARG67-23: a mini-tournament's winner; its block decides
+            pass
         elif src == "PLAYOFF":  # ARG67-12: two entrants and a rule for a level match
             if rec.get("tieRule") is None:
                 rep.error(where, "a `PLAYOFF` edge needs `tieRule`")
@@ -2001,10 +2013,15 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(f"{where}.fill", "`fill` is a `LEAGUE_PLACE` edge's")
         if rec.get("perSection") and (src != "LEAGUE_PLACE" or rec.get("fill")):
             rep.error(f"{where}.perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`")
-        if rec.get("season") is not None and src != "LEAGUE_PLACE":
-            rep.error(f"{where}.season", "`season` is a `LEAGUE_PLACE` edge's")
+        if rec.get("season") is not None and src != "LEAGUE_PLACE" and not (src == "PLAYOFF" and _mini_playoff(rec)):
+            rep.error(f"{where}.season", "`season` is a `LEAGUE_PLACE` edge's (or a mini-tournament `PLAYOFF`'s)")
         if (rec.get("tieRule") is not None or rec.get("venue") is not None) and src != "PLAYOFF":
             rep.error(f"{where}.tieRule", "`tieRule` and `venue` are a `PLAYOFF` edge's")
+
+
+def _mini_playoff(rec) -> bool:
+    """ARG67-23: a `PLAYOFF` edge read from a league mini-tournament: a `competition`, no table places, no pyramid."""
+    return rec.get("competition") is not None and not rec.get("places") and rec.get("pyramid") is None
 
 
 def _table_entrants(rec) -> bool:

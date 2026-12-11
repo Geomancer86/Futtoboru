@@ -45,3 +45,17 @@ def test_a_second_run_changes_nothing():
     before = (s67.STAGING / "seasons" / "1967" / "season.json").read_bytes()
     doc = s67.build(write=False)
     assert s67.st.dump(doc) == before.decode("utf-8")
+
+
+def test_champion_rows_do_not_shrink_a_names_only_edition():
+    """ARG67-23 (D31): the Liga Cordobesa rows are a champions list (no played or points), not a club list: no full
+    edition is built from them, and the 1967 edition keeps its names-only participants."""
+    assert not s67._full_table([{"position": "1", "played": "", "points": ""},
+                                {"position": "2", "played": "", "points": ""}])
+    eds = {e["id"]: e for e in s67.member_editions(write_clubs=False)}
+    assert "liga-cordobesa-primera-1967" not in eds
+    season = _read(s67.STAGING / "seasons" / "1967" / "season.json")
+    cba = next(e for e in season["editions"] if e["id"] == "liga-cordobesa-primera-1967")
+    for c in ("racing-cordoba-1965", "instituto-atletico-central-cordoba", "talleres-cordoba", "club-atletico-belgrano"):
+        assert c in cba["participants"], c
+    assert "played in full" not in cba["notes"]

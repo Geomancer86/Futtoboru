@@ -72,7 +72,7 @@ public final class RouteGoal {
                 if (!previous && Qualification.PREVIOUS.equals(e.season())) {
                     continue;
                 }
-                Goal g = goal(r.to(), e, clubDataId, in, targetPlace);
+                Goal g = goal(r.to(), e, clubDataId, in, targetPlace, r.from());
                 if (g != null) {
                     return g;
                 }
@@ -95,7 +95,7 @@ public final class RouteGoal {
         return out;
     }
 
-    private static Goal goal(String target, Edge e, String club, Set<String> in, Integer targetPlace) {
+    private static Goal goal(String target, Edge e, String club, Set<String> in, Integer targetPlace, int year) {
         String src = e.source();
         if (src == null || e.fill()) {
             return null;
@@ -120,6 +120,11 @@ public final class RouteGoal {
             return comp != null && in.contains(comp) && e.stage() != null
                     ? new Goal(target, src, comp, 0, false, e.stage()) : null;
         case Qualification.PLAYOFF:
+            if (Qualification.miniPlayoff(e)) { // ARG67-23: the clubs of the mini-tournament's league aim at its places
+                MiniTournament m = MiniTournament.at(comp, Qualification.miniSeason(e, year));
+                return m != null && m.league() != null && in.contains(m.league())
+                        ? new Goal(target, src, comp, m.places(), false, e.stage(), e.season()) : null;
+            }
             return e.clubs() != null && e.clubs().contains(club) ? new Goal(target, src, null, 0, false, null) : null;
         default:
             return null; // FIXED: a place by right is no aim; the rest name no route of a club's own

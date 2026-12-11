@@ -142,6 +142,18 @@ public final class QualificationWorld implements Qualification.Outcomes {
         return out;
     }
 
+    /** ARG67-23: the mini-tournament's winner of the season, as this save played it */
+    @Override
+    public Long seasonWinner(String competition, int seasonYear) {
+        return com.rndmodgames.futtoboru.engine.season.LeagueMiniTournaments.winner(game, competition, seasonYear);
+    }
+
+    /** ARG67-23: true while this save will still play the season's mini-tournament */
+    @Override
+    public boolean seasonPending(String competition, int seasonYear) {
+        return com.rndmodgames.futtoboru.engine.season.LeagueMiniTournaments.pending(game, competition, seasonYear);
+    }
+
     /** ARG67-04: the regional division at a level of a pyramid in a season (data order), or null */
     private static String divisionAt(String pyramid, int level, int seasonYear) {
         com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader.loadedOrNull();
