@@ -105,11 +105,11 @@ public final class TurnProfessional {
         if (c == null || !c.isAmateur() || !Boolean.TRUE.equals(c.getIsActive())) {
             return NOT_AMATEUR;
         }
-        if (!Registrations.professionalsAllowed(day)) {
-            return NO_PROFESSIONALS;
-        }
-        if (!Registrations.professionalsAllowed(game, club, day)) {
+        if (com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day)) {
             return AMATEUR_BODY; // ARG-PLAY-3 (D71 Q4): a strictly amateur body: members only
+        }
+        if (!Registrations.professionalsAllowed(Registrations.countryOf(club), day)) {
+            return NO_PROFESSIONALS; // FIX-1211a (D80): by the club's own country's rules
         }
         if (Signings.gentleman(game, p)) {
             return GENTLEMAN;

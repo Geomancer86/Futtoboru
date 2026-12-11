@@ -86,10 +86,14 @@ class RegSheetHistoryUxpLayoutTest extends SaveScreenHarness {
                 assertNotNull(find(EmptyState.NAME), where + ": the empty state");
             }
             assertNotNull(find(RegistrationsScreenTable.RULES_NAME), where + ": the rules of the day");
+            // FIX-1211a: signing today and who may play fill the empty screen with the day's rules, not padding
+            assertNotNull(find(RegistrationsScreenTable.SIGNING_NAME), where + ": signing a man today");
+            assertNotNull(find(RegistrationsScreenTable.ELIGIBLE_NAME), where + ": who may play");
+            assertFalse(text(stage().getRoot()).contains("fix1211a_"), where + ": a raw key");
             noRawKeys(where);
             assertFits(where);
             noErrors(where);
-            // the empty state is four idle cards of prose: the usage floor applies to a screen with rows (below)
+            use(where, size[0]);
         }
         // a signing waiting for the Association: it is the primary action
         Player man = null;
@@ -232,15 +236,34 @@ class RegSheetHistoryUxpLayoutTest extends SaveScreenHarness {
         historyPass(who);
     }
 
+    /** FIX-1211a (D80): the rules of the day on Registrations are the club's own country's */
+    private String rulesText() {
+        fresh(WINDOWS[0], GameScreenId.REGISTRATIONS);
+        Actor rules = find(RegistrationsScreenTable.RULES_NAME);
+        assertNotNull(rules);
+        return text(rules);
+    }
+
     @Test
     void liverpool1965() {
         bind(Career1965.start());
+        String rules = rulesText();
+        assertTrue(rules.contains(com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord("fa-council",
+                game.getGameDate().toLocalDate())), "the FA Council's consent: " + rules);
         all("1965 England");
     }
 
     @Test
     void boca1965() {
         bind(Career1965.start("1965", "argentina", "boca-juniors", List.of("argentina"), false));
+        java.time.LocalDate day = game.getGameDate().toLocalDate();
+        String rules = rulesText();
+        assertFalse(rules.contains(com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord("fa-council",
+                day)), "no FA Council in Argentina: " + rules);
+        assertFalse(rules.contains(com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord(
+                "football-league", day)), "no Football League wait in Argentina: " + rules);
+        assertTrue(rules.contains(com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord("aafl", day)),
+                "the AFA's rules: " + rules);
         all("1965 Argentina");
     }
 

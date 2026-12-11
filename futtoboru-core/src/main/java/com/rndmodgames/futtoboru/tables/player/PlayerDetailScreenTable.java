@@ -290,7 +290,7 @@ public class PlayerDetailScreenTable extends VisTable {
             line.setColor(UiTheme.color("state.negative"));
         } else {
             String era = day == null ? null
-                    : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNoProfessional(day);
+                    : com.rndmodgames.futtoboru.engine.recruitment.Signings.whyNoProfessional(mine, day);
             line = new WrapLabel(era != null ? LanguageModLoader.getValue(era)
                     : LanguageModLoader.getValue("signing_why_may_offer"));
             line.setColor(UiTheme.color("text.secondary"));
