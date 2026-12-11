@@ -166,7 +166,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT-D-BR-URU (D88: Brazil + Uruguay selection, posts, windows as data; NationalDeskCareerTest tagged slow) | BOOK3PRO | `b3/NAT-D-BR-URU` | 2026-12-11 |
 | NAT-D-ED74 (D88: World Cup 1974-86 and Copa America 1975-89 editions + qualifiers as data) | BOOK3PRO | `b3/NAT-D-ED74` | 2026-12-11 |
 | ARG67-23 (D85: Mendoza Torneo de los 4 + champion playoff 1968-72 as data, earned Regional/Nacional place) | BOOK3PRO | `b3/ARG67-23` | 2026-12-11 |
-| RB3-NAT-WC74V (D88 research: verify World Cup 1974-86 + Copa America 1975-89 hosts, dates, slots, qualifier groups) | BOOK3PRO | `b3/RB3-NAT-WC74V` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
