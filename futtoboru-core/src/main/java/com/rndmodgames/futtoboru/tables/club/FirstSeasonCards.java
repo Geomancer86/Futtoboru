@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.system.SaveGame;
 import com.rndmodgames.futtoboru.tables.competitions.LeagueTableData;
 import com.rndmodgames.futtoboru.ui.CardFlow;
 import com.rndmodgames.futtoboru.ui.UiTheme;
+import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
@@ -84,7 +85,7 @@ public final class FirstSeasonCards {
         }
         if (own == null || own.played() == 0) {
             card.add(Cards.prose(t("history_first_record_none"), "text.secondary")).colspan(2).left()
-                    .width(UiTheme.size("text.wrap")).row();
+                    .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             return card;
         }
         Cards.fact(card, t("history_first_league"), Leagues.shownName(save, league));
@@ -114,7 +115,7 @@ public final class FirstSeasonCards {
         played.sort(Comparator.comparing(Match::getMatchDateTime).reversed());
         if (played.isEmpty()) {
             card.add(Cards.prose(t("history_first_results_none"), "text.secondary")).colspan(3).left()
-                    .width(UiTheme.size("text.wrap")).row();
+                    .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
             return card;
         }
         int shown = 0;
@@ -145,7 +146,7 @@ public final class FirstSeasonCards {
         card.setName(HONOURS);
         Cards.sectionKey(card, "history_first_honours_heading", 2);
         card.add(Cards.prose(t("history_first_honours_none"), "text.secondary")).colspan(2).left()
-                .width(UiTheme.size("text.wrap")).row();
+                .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
         return card;
     }
 }
