@@ -1368,6 +1368,15 @@ public class MainGameMenuTable extends VisTable {
      * Called by the continue button listener for an accepted click: marks the advance as in progress
      * (later clicks are ignored until resetProcessingState()) and starts it.
      */
+    /** UXP-09: Home's primary button: the same day advance as the Continue button; false while one runs or the button is off */
+    public boolean continueOneDay() {
+        if (busy.busy() || continueGameButton.isDisabled()) {
+            return false;
+        }
+        startContinueGame();
+        return true;
+    }
+
     private void startContinueGame() {
         if (!beginBusy()) {
             return;
