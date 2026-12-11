@@ -1,0 +1,74 @@
+record,field,value_on_branch,value_in_source,match,source_url,quote,confidence
+world-cup-1974,hosts,west-germany,west-germany,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup,Host nation,sourced
+world-cup-1974,opens/closes,1974-06-13 to 1974-07-07,1974-06-13 to 1974-07-07,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup,dates 06-13 to 07-07 as printed,sourced
+world-cup-1974,tieBreaks,goal-average,goal-difference,no,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup,goal difference used to separate teams level on points,sourced
+world-cup-1978,hosts,argentina,argentina,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup,Host nation,sourced
+world-cup-1978,opens/closes,1978-06-01 to 1978-06-25,1978-06-01 to 1978-06-25,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup,dates 06-01 to 06-25 as printed,sourced
+world-cup-1978,tieBreaks,goal-average,goal-difference,no,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup,goal difference used to separate teams level on points,sourced
+world-cup-1982,hosts,spain,spain,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup,Host nation,sourced
+world-cup-1982,opens/closes,1982-06-13 to 1982-07-11,1982-06-13 to 1982-07-11,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup,dates 06-13 to 07-11 as printed,sourced
+world-cup-1982,tieBreaks,goal-average,goal-difference,no,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup,goal difference used to separate teams level on points,sourced
+world-cup-1986,hosts,mexico,mexico,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup,Host nation,sourced
+world-cup-1986,opens/closes,1986-05-31 to 1986-06-29,1986-05-31 to 1986-06-29,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup,dates 05-31 to 06-29 as printed,sourced
+world-cup-1986,tieBreaks,goal-average,goal-difference,no,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup,goal difference used to separate teams level on points,sourced
+world-cup-1974,format.stages,"group,quarter-final,semi-final,final","group,second-group (2 groups of 4),final",no,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup,"The eight advancing teams played in a second group stage, in two groups of four",sourced
+world-cup-1978,format.stages,"group,quarter-final,semi-final,final","group,second-group (2 groups of 4),final",no,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup,top two from each group split into two groups of four,sourced
+world-cup-1982,format.stages,"group,second-group,semi-final,final",same,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup,12 remaining teams split into four groups of three; winners to semi-finals,sourced
+world-cup-1986,format.stages,"group,round-of-16,quarter-final,semi-final,final",same,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup,second round knockout from round of 16,sourced
+world-cup-1974,sides/groups,16/4,16/4,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup,teams in groups of four,sourced
+world-cup-1978,sides/groups,16/4,16/4,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup,teams in groups of four,sourced
+world-cup-1982,sides/groups,24/6,24/6,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup,teams in groups of four,sourced
+world-cup-1986,sides/groups,24/6,24/6,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup,teams in groups of four,sourced
+world-cup-1974,qualifying.uefa.count,9,9,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,UEFA 9.5 incl host WG; 0.5 playoff won by Chile so 9 UEFA,sourced
+world-cup-1974,qualifying.conmebol.count,4,4,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,CONMEBOL 3.5 incl holder Brazil + Chile via playoff,sourced
+world-cup-1974,qualifying.concacaf.count,1,1,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1974,qualifying.caf.count,1,1,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1974,qualifying.afc.count,1,1,yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,AFC/OFC 1,sourced
+world-cup-1978,qualifying.uefa.count,10,10,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,WG holders + 9 (Hungary won playoff v Bolivia 9-2 agg),sourced
+world-cup-1978,qualifying.conmebol.count,3,3,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,"Argentina host, Brazil, Peru",sourced
+world-cup-1978,qualifying.concacaf.count,1,1,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1978,qualifying.caf.count,1,1,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1978,qualifying.afc.count,1,1,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1982,qualifying.uefa.count,14,14,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification,14 incl host Spain,sourced
+world-cup-1982,qualifying.conmebol.count,4,4,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification,incl holder Argentina,sourced
+world-cup-1982,qualifying.concacaf.count,2,2,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1982,qualifying.caf.count,2,2,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1982,qualifying.afc.count,2,2,yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification,AFC/OFC 2,sourced
+world-cup-1986,qualifying.uefa.count,14,14,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification,13.5 + Italy holders; Scotland via OFC playoff,sourced
+world-cup-1986,qualifying.conmebol.count,4,4,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1986,qualifying.concacaf.count,2,2,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification,incl host Mexico,sourced
+world-cup-1986,qualifying.caf.count,2,2,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1986,qualifying.afc.count,2,2,yes,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification,slots table,sourced
+world-cup-1974,entry.groups (UEFA/CONMEBOL),each branch group checked team by team,"UEFA G1 SWE/AUT/HUN/MLT; G2 ITA/TUR/SUI/LUX; G3 NED/BEL/NOR/ISL; G4 GDR/ROU/FIN/ALB; G5 POL/ENG/WAL; G6 BUL/POR/NIR/CYP; G7 YUG/ESP/GRE; G8 SCO/TCH/DEN; G9 URS/FRA/IRL; CONMEBOL G1 URU/COL/ECU, G2 ARG/PAR/BOL, G3 CHI/PER/VEN",yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,every branch group (modelled sides only) is a subset of the real group,sourced
+world-cup-1978,entry.groups (UEFA/CONMEBOL),each branch group checked team by team,UEFA G1 POL/POR/DEN/CYP; G2 ITA/ENG/FIN/LUX; G3 AUT/GDR/TUR/MLT; G4 NED/BEL/NIR/ISL; G5 FRA/BUL/IRL; G6 SWE/NOR/SUI; G7 SCO/TCH/WAL; G8 ESP/ROU/YUG; G9 HUN/URS/GRE; CONMEBOL final round BRA/PER/BOL,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,every branch group (modelled sides only) is a subset of the real group,sourced
+world-cup-1982,entry.groups (UEFA/CONMEBOL),each branch group checked team by team,"UEFA G1 FRG/AUT/BUL/ALB/FIN; G2 BEL/FRA/IRL/NED/CYP; G3 URS/TCH/WAL/ISL/TUR; G4 HUN/ENG/ROU/SUI/NOR; G5 YUG/ITA/DEN/GRE/LUX; G6 SCO/NIR/SWE/POR/ISR; G7 POL/GDR/MLT; CONMEBOL G1 BRA/BOL/VEN, G2 PER/URU/COL, G3 CHI/ECU/PAR",yes,https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification,every branch group (modelled sides only) is a subset of the real group,sourced
+world-cup-1986,entry.uefa.groups,none stored,"UEFA G1 POL/BEL/ALB/GRE; G2 FRG/POR/SWE/TCH/MLT; G3 ENG/NIR/ROU/FIN/TUR; G4 FRA/BUL/GDR/YUG/LUX; G5 HUN/NED/AUT/CYP; G6 DEN/URS/SUI/IRL/NOR; G7 ESP/SCO/WAL/ISL; CONMEBOL G1 ARG/PER/COL/VEN, G2 URU/CHI/ECU, G3 BRA/PAR/BOL",no,https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification,"branch stores no 1986 qualifier groups; Belgium beat Netherlands in UEFA playoff, Scotland beat Australia",sourced
+world-cup-1974,entry.conmebol.teams,brazil (holder) + groups,"Brazil holder; Chile beat USSR (2nd leg scratched, awarded 2-0)",yes,https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification,Chile were awarded the match 2-0,sourced
+world-cup-1978,entry.conmebol,"brazil, peru",Brazil and Peru qualified; Bolivia lost playoff to Hungary,yes,https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification,Hungary beat Bolivia 9-2 agg,sourced
+copa-america-1975,opens,1975-08-03,1975-07-17,no,https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica,first match 1975-07-17; es wiki agrees,sourced
+copa-america-1975,closes,1975-10-28,1975-10-28,yes,https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica,last match 1975-10-28,sourced
+copa-america-1975,sides/format,sides 5 in competition record; editions.json qualifying 10,10 sides; 3 groups of 3 home and away; Uruguay (holder) bye; no host (A ARG/BRA/VEN; B BOL/CHI/PER; C COL/ECU/PAR),no,https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica,"10 teams, all CONMEBOL",sourced
+copa-america-1975,hosts,[],no fixed host,yes,https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica,host line,sourced
+copa-america-1975,semi-final seeding,not modelled,holder bye; group winners to semis; pairing rule not described in en/es wiki,n/a,https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica,unspecified,low
+copa-america-1979,opens,1979-07-18,1979-07-18,yes,https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica,first match 1979-07-18; es wiki agrees,sourced
+copa-america-1979,closes,1979-12-05,1979-12-11,no,https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica,last match 1979-12-11,sourced
+copa-america-1979,sides/format,sides 5 in competition record; editions.json qualifying 10,"10 sides; 3 groups of 3 home and away; Peru (holder) bye; semis Peru v Chile, Paraguay v Brazil; no host (A CHI/COL/VEN; B ARG/BOL/BRA; C ECU/PAR/URU)",no,https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica,"10 teams, all CONMEBOL",sourced
+copa-america-1979,hosts,[],no fixed host,yes,https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica,host line,sourced
+copa-america-1979,semi-final seeding,not modelled,holder bye; group winners to semis; pairing rule not described in en/es wiki,n/a,https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica,unspecified,low
+copa-america-1983,opens,1983-08-10,1983-08-10,yes,https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica,first match 1983-08-10; es wiki agrees,sourced
+copa-america-1983,closes,1983-10-16,1983-11-04,no,https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica,last match 1983-11-04,sourced
+copa-america-1983,sides/format,sides 5 in competition record; editions.json qualifying 10,"10 sides; 3 groups of 3 home and away; Paraguay (holder) bye; no host; semis Peru v Uruguay, Paraguay v Brazil (groups of three)",no,https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica,"10 teams, all CONMEBOL",sourced
+copa-america-1983,hosts,[],no fixed host,yes,https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica,host line,sourced
+copa-america-1983,semi-final seeding,not modelled,holder bye; group winners to semis; pairing rule not described in en/es wiki,n/a,https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica,unspecified,low
+copa-america-1987,opens,1987-06-25,1987-06-27,no,https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica,first match 1987-06-27; es wiki agrees,sourced
+copa-america-1987,closes,1987-07-12,1987-07-12,yes,https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica,last match 1987-07-12,sourced
+copa-america-1987,sides/format,sides 5 in competition record; editions.json qualifying 10,"10 sides; host Argentina; 3 groups of 3, single round robin; Uruguay (holder) bye; semis + 3rd place + final (groups of three)",no,https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica,"10 teams, all CONMEBOL",sourced
+copa-america-1987,hosts,argentina,Argentina,yes,https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica,host line,sourced
+copa-america-1987,semi-final seeding,not modelled,holder bye; group winners to semis; pairing rule not described in en/es wiki,n/a,https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica,unspecified,low
+copa-america-1989,opens,1989-07-01,1989-07-01,yes,https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica,first match 1989-07-01,sourced
+copa-america-1989,closes,1989-07-16,1989-07-16,yes,https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica,last match 1989-07-16,sourced
+copa-america-1989,sides/format,sides 5 in competition record; editions.json qualifying 10,"10 sides; host Brazil; 2 groups of 5, top two to a final round-robin of four (two groups of five)",no,https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica,"10 teams, all CONMEBOL",sourced
+copa-america-1989,hosts,brazil,Brazil,yes,https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica,host line,sourced
+copa-america-1989,semi-final seeding,not modelled,holder bye; group winners to semis; pairing rule not described in en/es wiki,n/a,https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica,unspecified,low
+copa-america-1975,groups (es wiki),n/a,A ARG/BRA/VEN; B BOL/CHI/PER; C COL/ECU/PAR,n/a,https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1975,"Grupo A: Argentina, Brasil y Venezuela",sourced
+copa-america-1979,closes (note),1979-12-05,"11 Dec (en infobox 11, intro 12; es: final stage 28 Nov to 11 Dec)",no,https://es.wikipedia.org/wiki/Copa_Am%C3%A9rica_1979,play-off at Amalfitani 11 December,sourced
