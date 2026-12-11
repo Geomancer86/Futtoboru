@@ -10,6 +10,17 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.rndmodgames.futtoboru.data.Club;
 import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.engine.recruitment.ClubJudges;
+import com.rndmodgames.futtoboru.engine.recruitment.Perception;
+import com.rndmodgames.futtoboru.game.Futtoboru;
+import com.rndmodgames.futtoboru.menu.MainMenuManager;
+import com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
+import com.rndmodgames.futtoboru.ui.CardFlow;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.localization.LanguageModLoader;
@@ -29,78 +40,308 @@ public final class LeagueStatsView extends VisTable {
     public static final String TEAMS_NAME = "stats-teams";
     public static final String SORT_PREFIX = "stats-sort-";
 
+    /** UXP-14: the primary action (filter to the player's club), the records card, the appearances and the rated column */
+    public static final String FILTER_NAME = "stats-filter-mine";
+    public static final String FILTER_WHY_NAME = "stats-filter-why";
+    public static final String APPEARANCES_NAME = "stats-appearances";
+    public static final String RECORDS_NAME = "stats-records";
+    public static final String CARDS_NAME = "stats-cards";
+
     private final java.util.List<LeagueTeamStats.Row> teamRows;
     private final java.util.List<LeagueTeamStats.Col> teamCols;
     private final VisTable teamHolder = new VisTable();
     private LeagueTeamStats.Col sortBy;
+    private final League league;
+    private final LocalDate today;
+    private final Club own;
+    private final MainMenuManager menu;
+    private final ClubJudges judges;
+    private boolean mineOnly;
 
     public LeagueStatsView(League league, LocalDate today) {
+        this(league, today, null, null, null);
+    }
+
+    /**
+     * @param own  the player's club (the filter and its records), or null
+     * @param menu where the links go, or null for plain names
+     * @param game for the club's eyes that rate the men; null: no rating column
+     */
+    public LeagueStatsView(League league, LocalDate today, Club own, MainMenuManager menu, Futtoboru game) {
         super(true);
         setName(NAME);
+        this.league = league;
+        this.today = today;
+        this.own = own;
+        this.menu = menu;
+        ClubJudges eyes = null;
+        if (game != null && own != null && game.getSession() != null && game.getSession().getGame() != null) {
+            eyes = ClubJudges.of(game.getSession().getGame(), own, Futtoboru.randomOf(game));
+        }
+        this.judges = eyes;
         this.teamRows = LeagueTeamStats.of(league, today);
         this.teamCols = LeagueTeamStats.columns(league, today);
+        build();
+    }
+
+    /** UXP-14: true when the player's club plays in this division (the filter has something to narrow to) */
+    private boolean ownInLeague() {
+        return own != null && league != null && league.getLeagueClubs() != null && league.getLeagueClubs().contains(own);
+    }
+
+    public boolean mineOnly() {
+        return mineOnly;
+    }
+
+    /** UXP-14: narrow every table to the player's club (or back to the whole division) */
+    public void setMineOnly(boolean mine) {
+        this.mineOnly = mine && ownInLeague();
+        build();
+    }
+
+    private boolean shown(Club c) {
+        return !mineOnly || c == own;
+    }
+
+    private void build() {
+        clearChildren();
         top().left();
         defaults().left().growX();
         LeagueStatsData.Stats stats = LeagueStatsData.of(league, today);
         float pad = UiTheme.space("sm");
         float name = UiTheme.size("table.league.club");
         float num = UiTheme.size("table.league.club") * 0.5f;
+        float gap = UiTheme.space("lg");
 
-        section(LanguageModLoader.getValue("stats_teams"));
+        // UXP-14: the primary action first: narrow everything to your club, with the why
+        VisTable bar = new VisTable(true);
+        VisTextButton filter = new VisTextButton(LanguageModLoader.format(mineOnly ? "uxp14_stats_all" : "uxp14_stats_mine",
+                own != null && own.getName() != null ? own.getName() : ""), CompetitionUi.PRIMARY);
+        filter.setName(FILTER_NAME);
+        filter.setDisabled(!ownInLeague());
+        UiTooltips.whyOff(filter, "tip_uxp14_stats_off", mineOnly ? "tip_uxp14_stats_all" : "tip_uxp14_stats_mine");
+        filter.addListener(new ClickListener() {
+            @Override
+            public void clicked(InputEvent event, float x, float y) {
+                if (ownInLeague()) {
+                    setMineOnly(!mineOnly);
+                }
+            }
+        });
+        bar.add(filter).left();
+        add(bar).padLeft(pad).padTop(UiTheme.space("xs")).left().fill(false, false).row();
+        VisLabel why = CompetitionUi.dim(LanguageModLoader.getValue(!ownInLeague() ? "uxp14_stats_why_off"
+                : mineOnly ? "uxp14_stats_why_on" : "uxp14_stats_why"));
+        why.setName(FILTER_WHY_NAME);
+        why.setWrap(true);
+        add(why).padLeft(pad).padTop(UiTheme.space("xxs")).growX().minWidth(UiTheme.space("none"))
+                .prefWidth(UiTheme.size("col.wide") * 2f).row();
+
+        CardFlow cards = new CardFlow(gap);
+        cards.setName(CARDS_NAME);
+
+        VisTable teams = card(LanguageModLoader.getValue("stats_teams"));
         buildTeams();
-        add(teamHolder).padLeft(pad).left().fill(false, false).row();
+        teams.add(teamHolder).left().fill(false, false).row();
+        cards.with(teams);
 
-        section(LanguageModLoader.getValue("stats_scorers"));
-        if (stats.scorers().isEmpty()) {
-            none(pad);
+        VisTable scorersCard = card(LanguageModLoader.getValue("stats_scorers"));
+        java.util.List<LeagueStatsData.Scorer> scorers = mineOnly ? stats.scorersOf(own) : stats.scorers();
+        if (scorers.isEmpty()) {
+            none(scorersCard);
         } else {
             VisTable t = table(SCORERS_NAME);
-            float[] w = { name, name, num };
-            row(t, true, w, "stats_player", "stats_club", "stats_goals");
-            for (LeagueStatsData.Scorer s : stats.scorers()) {
-                row(t, false, w, s.name(), clubName(s.club()), String.valueOf(s.goals()));
+            float[] w = { name, name, num, name };
+            boolean rated = judges != null;
+            row(t, true, w, rated ? new String[] { "stats_player", "stats_club", "stats_goals", "uxp14_stats_rated" }
+                    : new String[] { "stats_player", "stats_club", "stats_goals" });
+            for (LeagueStatsData.Scorer s : scorers) {
+                t.add(playerCell(s.player(), s.name())).width(name).left().padRight(UiTheme.space("xs"));
+                t.add(clubCell(s.club())).width(name).left().padRight(UiTheme.space("xs"));
+                t.add(numberCell(String.valueOf(s.goals()))).width(num).right().padRight(UiTheme.space("xs"));
+                if (rated) {
+                    t.add(ratedCell(s.player())).width(name).left();
+                }
+                t.row();
             }
-            add(t).padLeft(pad).left().fill(false, false).row();
+            scorersCard.add(t).left().fill(false, false).row();
+        }
+        cards.with(scorersCard);
+
+        VisTable appsCard = card(LanguageModLoader.getValue("uxp14_stats_appearances"));
+        java.util.List<LeagueStatsData.Appearance> apps = new java.util.ArrayList<>();
+        for (LeagueStatsData.Appearance a : LeagueStatsData.appearances(league, today)) {
+            if (shown(a.club())) {
+                apps.add(a);
+            }
+        }
+        if (apps.isEmpty()) {
+            appsCard.add(CompetitionUi.dim(LanguageModLoader.getValue("uxp14_stats_apps_none"))).left().row();
+        } else {
+            VisTable t = table(APPEARANCES_NAME);
+            float[] w = { name, name, num, name };
+            boolean rated = judges != null;
+            row(t, true, w, rated ? new String[] { "stats_player", "stats_club", "uxp14_stats_apps", "uxp14_stats_rated" }
+                    : new String[] { "stats_player", "stats_club", "uxp14_stats_apps" });
+            for (LeagueStatsData.Appearance a : apps) {
+                t.add(playerCell(a.player(), a.name())).width(name).left().padRight(UiTheme.space("xs"));
+                t.add(clubCell(a.club())).width(name).left().padRight(UiTheme.space("xs"));
+                t.add(numberCell(String.valueOf(a.apps()))).width(num).right().padRight(UiTheme.space("xs"));
+                if (rated) {
+                    t.add(ratedCell(a.player())).width(name).left();
+                }
+                t.row();
+            }
+            appsCard.add(t).left().fill(false, false).row();
+        }
+        cards.with(appsCard);
+
+        if (own != null) {
+            cards.with(recordsCard(name));
         }
 
-        section(LanguageModLoader.getValue("stats_form"));
+        VisTable formCard = card(LanguageModLoader.getValue("stats_form"));
         VisTable form = table(FORM_NAME);
         for (LeagueStatsData.Form f : stats.form()) {
-            VisLabel n = new WrapLabel(clubName(f.club()));
-            n.setEllipsis(true);
-            form.add(n).width(name).left();
+            if (!shown(f.club())) {
+                continue;
+            }
+            form.add(clubCell(f.club())).width(name).left();
             form.add(LeagueDetailScreenTable.formChips(f.results())).left().padLeft(UiTheme.space("sm")).row();
         }
-        add(form).padLeft(pad).left().fill(false, false).row();
+        formCard.add(form).left().fill(false, false).row();
+        cards.with(formCard);
 
-        section(LanguageModLoader.getValue("stats_crowds"));
-        if (stats.crowds().isEmpty()) {
-            none(pad);
+        VisTable crowdsCard = card(LanguageModLoader.getValue("stats_crowds"));
+        java.util.List<LeagueStatsData.Crowd> crowds = new java.util.ArrayList<>();
+        for (LeagueStatsData.Crowd c : stats.crowds()) {
+            if (shown(c.club())) {
+                crowds.add(c);
+            }
+        }
+        if (crowds.isEmpty()) {
+            none(crowdsCard);
         } else {
             VisTable t = table(CROWDS_NAME);
             float[] w = { name, num, num, num };
             row(t, true, w, "stats_club", "stats_crowd_avg", "stats_crowd_high", "stats_crowd_low");
-            for (LeagueStatsData.Crowd c : stats.crowds()) {
+            for (LeagueStatsData.Crowd c : crowds) {
                 row(t, false, w, clubName(c.club()), String.valueOf(c.average()), String.valueOf(c.highest()),
                         String.valueOf(c.lowest()));
             }
-            add(t).padLeft(pad).left().fill(false, false).row();
+            crowdsCard.add(t).left().fill(false, false).row();
         }
+        cards.with(crowdsCard);
 
         if (stats.hasDiscipline()) {
-            section(LanguageModLoader.getValue("stats_discipline"));
+            VisTable fouls = card(LanguageModLoader.getValue("stats_discipline"));
             VisTable t = table(DISCIPLINE_NAME);
             float[] w = { name, num, num };
             row(t, true, w, "stats_club", "stats_fouls", "stats_fouls_per");
             for (LeagueStatsData.Fouls f : stats.fouls()) {
+                if (!shown(f.club())) {
+                    continue;
+                }
                 row(t, false, w, clubName(f.club()), String.valueOf(f.fouls()),
                         String.format(Locale.ROOT, "%.1f", (double) f.fouls() / f.games()));
             }
-            add(t).padLeft(pad).left().fill(false, false).row();
-            add(CompetitionUi.dim(LanguageModLoader.getValue("stats_discipline_note"))).padLeft(pad)
-                    .padTop(UiTheme.space("xxs")).row();
+            fouls.add(t).left().fill(false, false).row();
+            VisLabel note = CompetitionUi.dim(LanguageModLoader.getValue("stats_discipline_note"));
+            note.setWrap(true);
+            fouls.add(note).growX().minWidth(UiTheme.space("none")).prefWidth(name * 2f).padTop(UiTheme.space("xxs")).row();
+            cards.with(fouls);
         }
+        add(cards).padLeft(pad).padTop(UiTheme.space("sm")).growX().row();
         add().height(UiTheme.space("lg")).row();
+    }
+
+    /** UXP-14: the player's club's records of the season's league matches, each with the match it came from */
+    private VisTable recordsCard(float name) {
+        VisTable card = card(LanguageModLoader.getValue("uxp14_stats_records"));
+        card.setName(RECORDS_NAME);
+        LeagueStatsData.Records r = LeagueStatsData.records(league, today, own);
+        if (r.empty()) {
+            card.add(CompetitionUi.dim(LanguageModLoader.getValue("uxp14_stats_records_none"))).left().row();
+            return card;
+        }
+        VisTable t = new VisTable();
+        record(t, "uxp14_stats_rec_win", r.biggestWin(), name);
+        record(t, "uxp14_stats_rec_defeat", r.heaviestDefeat(), name);
+        record(t, "uxp14_stats_rec_goals", r.highestScoring(), name);
+        if (r.biggestCrowd() != null) {
+            record(t, "uxp14_stats_rec_crowd", r.biggestCrowd(), name);
+        }
+        card.add(t).left().fill(false, false).row();
+        return card;
+    }
+
+    /** one record line: its name, the score (opens the result), the other club (a link) */
+    private void record(VisTable t, String key, Match m, float name) {
+        t.add(CompetitionUi.dim(LanguageModLoader.getValue(key))).width(name).left().padRight(UiTheme.space("xs"));
+        if (m == null) {
+            t.add(CompetitionUi.dim("-")).left().colspan(2).row();
+            return;
+        }
+        com.kotcrab.vis.ui.widget.LinkLabel score = new com.kotcrab.vis.ui.widget.LinkLabel(
+                m.getHomeGoals() + " - " + m.getAwayGoals());
+        score.setListener(url -> {
+            if (menu != null) {
+                menu.showMatchResult(m);
+            }
+        });
+        t.add(score).left().padRight(UiTheme.space("xs"));
+        boolean home = own.getId().equals(m.getHomeClubId());
+        Club other = null;
+        for (Club c : league.getLeagueClubs()) {
+            if (c.getId() != null && c.getId().equals(home ? m.getAwayClubId() : m.getHomeClubId())) {
+                other = c;
+            }
+        }
+        t.add(clubCell(other)).width(name).left().row();
+    }
+
+    private VisLabel playerCell(Player p, String text) {
+        VisLabel l = EntityLink.toPlayer(menu, p, text);
+        l.setEllipsis(true);
+        return l;
+    }
+
+    private VisLabel clubCell(Club c) {
+        VisLabel l = EntityLink.toClub(menu, c, clubName(c));
+        l.setEllipsis(true);
+        return l;
+    }
+
+    private static VisLabel numberCell(String text) {
+        VisLabel l = new WrapLabel(text, Align.right);
+        l.setEllipsis(true);
+        return l;
+    }
+
+    /** D46: how our club's eyes judge a man, in words with the stars; the goal and appearance counts stay exact */
+    private VisLabel ratedCell(Player p) {
+        String text = "-";
+        if (p != null && judges != null) {
+            Perception.Range q = judges.quality(p);
+            text = PerceptionStars.withText(LanguageModLoader.getValue(Perception.bandKey(q)), PerceptionStars.of(q));
+        }
+        VisLabel l = new WrapLabel(text, Align.left);
+        l.setEllipsis(true);
+        return l;
+    }
+
+    /** a card: a rimmed table with its heading, its content added by the caller */
+    private VisTable card(String title) {
+        VisTable c = new VisTable();
+        c.top().left();
+        c.setBackground(CompetitionUi.card());
+        c.pad(UiTheme.space("sm"));
+        c.add(CompetitionUi.heading(title)).left().growX().padBottom(UiTheme.space("xs")).row();
+        return c;
+    }
+
+    private void none(VisTable card) {
+        card.add(CompetitionUi.dim(LanguageModLoader.getValue("stats_none_yet"))).left().row();
     }
 
     /** GP-08b: a click on a column heading sorts the team table by it (highest first, "-" last); again restores */
@@ -141,6 +382,9 @@ public final class LeagueStatsView extends VisTable {
         t.add(hs).width(scorer).left();
         t.row();
         for (LeagueTeamStats.Row r : LeagueTeamStats.sorted(teamRows, sortBy)) {
+            if (!shown(r.club())) {
+                continue;
+            }
             VisLabel n = new WrapLabel(clubName(r.club()), Align.left);
             n.setEllipsis(true);
             t.add(n).width(club).left().padRight(gap);
@@ -165,15 +409,6 @@ public final class LeagueStatsView extends VisTable {
         note.setWrap(true);
         teamHolder.add(note).left().width(club + scorer + (num + gap) * teamCols.size() + gap)
                 .padTop(UiTheme.space("xxs")).row();
-    }
-
-    private void section(String title) {
-        add(CompetitionUi.heading(title)).pad(UiTheme.space("md"), UiTheme.space("sm"), UiTheme.space("xs"),
-                UiTheme.space("sm")).row();
-    }
-
-    private void none(float pad) {
-        add(CompetitionUi.dim(LanguageModLoader.getValue("stats_none_yet"))).padLeft(pad).row();
     }
 
     private static VisTable table(String name) {

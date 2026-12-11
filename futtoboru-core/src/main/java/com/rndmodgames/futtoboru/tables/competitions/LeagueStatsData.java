@@ -31,7 +31,110 @@ public final class LeagueStatsData {
     private LeagueStatsData() {
     }
 
-    public record Scorer(String name, Club club, int goals) {
+    /** UXP-14: {@code player} is the man (for his link and his rating); null when he has left the game's rosters */
+    public record Scorer(String name, Club club, int goals, Player player) {
+        public Scorer(String name, Club club, int goals) {
+            this(name, club, goals, null);
+        }
+    }
+
+    /** UXP-14: first-team appearances counted from the stored team sheets of the season's league matches */
+    public record Appearance(String name, Club club, int apps, Player player) {
+    }
+
+    /** UXP-14: a club's records of the season's league matches, null where there is nothing to say yet */
+    public record Records(Match biggestWin, Match heaviestDefeat, Match highestScoring, Match biggestCrowd,
+            int played) {
+        public boolean empty() {
+            return played == 0;
+        }
+    }
+
+    /** the appearances listed */
+    public static final int TOP_APPEARANCES = 10;
+
+    /**
+     * UXP-14: the most appearances of the division's men this season, counted from the stored sheets of its league
+     * matches (a match whose sheet was not stored counts for nobody), most first.
+     */
+    public static List<Appearance> appearances(League league, LocalDate today) {
+        List<Club> clubs = league == null || league.getLeagueClubs() == null ? List.of() : league.getLeagueClubs();
+        Map<Long, Club> byId = new HashMap<>();
+        Map<Long, Player> players = new HashMap<>();
+        for (Club c : clubs) {
+            byId.put(c.getId(), c);
+            if (c.getPlayers() != null) {
+                for (Player p : c.getPlayers()) {
+                    if (p != null && p.getId() != null) {
+                        players.putIfAbsent(p.getId(), p);
+                    }
+                }
+            }
+        }
+        Map<Long, int[]> apps = new HashMap<>();
+        Map<Long, Club> appsClub = new HashMap<>();
+        for (Match m : matches(league, today)) {
+            count(apps, appsClub, m.getHomeSheet(), byId.get(m.getHomeClubId()));
+            count(apps, appsClub, m.getAwaySheet(), byId.get(m.getAwayClubId()));
+        }
+        List<Appearance> out = new ArrayList<>();
+        for (Map.Entry<Long, int[]> e : apps.entrySet()) {
+            Player p = players.get(e.getKey());
+            out.add(new Appearance(nameOf(p), appsClub.get(e.getKey()), e.getValue()[0], p));
+        }
+        out.sort(Comparator.comparingInt(Appearance::apps).reversed().thenComparing(Appearance::name));
+        return out.size() > TOP_APPEARANCES ? new ArrayList<>(out.subList(0, TOP_APPEARANCES)) : out;
+    }
+
+    private static void count(Map<Long, int[]> apps, Map<Long, Club> clubs, com.rndmodgames.futtoboru.data.TeamSheet sheet,
+            Club club) {
+        if (sheet == null) {
+            return;
+        }
+        for (Long id : sheet.selectedIds()) {
+            apps.computeIfAbsent(id, k -> new int[1])[0]++;
+            clubs.putIfAbsent(id, club);
+        }
+    }
+
+    /** UXP-14: {@code club}'s records over the stored league matches of the season in {@code league} */
+    public static Records records(League league, LocalDate today, Club club) {
+        Match win = null;
+        Match defeat = null;
+        Match goals = null;
+        Match crowd = null;
+        int played = 0;
+        if (club == null || club.getId() == null) {
+            return new Records(null, null, null, null, 0);
+        }
+        for (Match m : matches(league, today)) {
+            boolean home = club.getId().equals(m.getHomeClubId());
+            if (!home && !club.getId().equals(m.getAwayClubId())) {
+                continue;
+            }
+            played++;
+            int diff = (home ? m.getHomeGoals() : m.getAwayGoals()) - (home ? m.getAwayGoals() : m.getHomeGoals());
+            if (diff > 0 && (win == null || diff > margin(win, club))) {
+                win = m;
+            }
+            if (diff < 0 && (defeat == null || -diff > -margin(defeat, club))) {
+                defeat = m;
+            }
+            if (goals == null || m.getHomeGoals() + m.getAwayGoals() > goals.getHomeGoals() + goals.getAwayGoals()) {
+                goals = m;
+            }
+            if (home && m.getAttendance() != null && m.getAttendance() > 0
+                    && (crowd == null || m.getAttendance() > crowd.getAttendance())) {
+                crowd = m;
+            }
+        }
+        return new Records(win, defeat, goals, crowd, played);
+    }
+
+    /** the goals {@code club} won the match by (negative: lost by) */
+    private static int margin(Match m, Club club) {
+        boolean home = club.getId().equals(m.getHomeClubId());
+        return (home ? m.getHomeGoals() : m.getAwayGoals()) - (home ? m.getAwayGoals() : m.getHomeGoals());
     }
 
     /** a club's crowd at home: average, highest, lowest, over {@code games} home matches with a gate */
@@ -45,7 +148,19 @@ public final class LeagueStatsData {
     public record Fouls(Club club, int games, int fouls) {
     }
 
-    public record Stats(List<Scorer> scorers, List<Form> form, List<Crowd> crowds, List<Fouls> fouls) {
+    public record Stats(List<Scorer> scorers, List<Form> form, List<Crowd> crowds, List<Fouls> fouls,
+            List<Scorer> everyScorer) {
+        /** UXP-14: the division's scorers of one club only, most goals first, at most {@link #TOP_SCORERS} */
+        public List<Scorer> scorersOf(Club club) {
+            List<Scorer> out = new ArrayList<>();
+            for (Scorer s : everyScorer) {
+                if (s.club() == club && out.size() < TOP_SCORERS) {
+                    out.add(s);
+                }
+            }
+            return out;
+        }
+
         /** true when any stored match counted fouls, so the discipline section is worth showing */
         public boolean hasDiscipline() {
             return !fouls.isEmpty();
@@ -109,9 +224,10 @@ public final class LeagueStatsData {
         List<Scorer> scorers = new ArrayList<>();
         for (Map.Entry<Long, int[]> e : goals.entrySet()) {
             Player p = players.get(e.getKey());
-            scorers.add(new Scorer(nameOf(p), scorerClub.get(e.getKey()), e.getValue()[0]));
+            scorers.add(new Scorer(nameOf(p), scorerClub.get(e.getKey()), e.getValue()[0], p));
         }
         scorers.sort(Comparator.comparingInt(Scorer::goals).reversed().thenComparing(Scorer::name));
+        List<Scorer> every = scorers;
         if (scorers.size() > TOP_SCORERS) {
             scorers = new ArrayList<>(scorers.subList(0, TOP_SCORERS));
         }
@@ -158,7 +274,7 @@ public final class LeagueStatsData {
         }
         crowds.sort(Comparator.comparingInt(Crowd::average).reversed());
         fouls.sort(Comparator.comparingInt(Fouls::fouls).reversed());
-        return new Stats(scorers, form, crowds, fouls);
+        return new Stats(scorers, form, crowds, fouls, every);
     }
 
     private static void tally(Map<Long, int[]> goals, Map<Long, Club> clubs, List<Long> ids, Club club) {

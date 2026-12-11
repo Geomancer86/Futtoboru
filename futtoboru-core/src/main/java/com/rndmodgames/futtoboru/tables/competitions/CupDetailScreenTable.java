@@ -1,6 +1,12 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
 import com.rndmodgames.futtoboru.ui.UiScroll;
+import com.rndmodgames.futtoboru.ui.UiScale;
+import com.rndmodgames.futtoboru.ui.UiTooltips;
+import com.rndmodgames.futtoboru.ui.SideBySide;
+import com.rndmodgames.futtoboru.engine.cup.CupBracketManager;
+import com.rndmodgames.futtoboru.engine.cup.TieRules;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
 import com.rndmodgames.futtoboru.menu.GameScreenId;
 
@@ -166,60 +172,68 @@ public class CupDetailScreenTable extends VisTable {
             contentTable.add(whyLine).padLeft(pad).padTop(tight).row();
         }
 
-        // View Bracket Button
-        VisTextButton bracketButton = new VisTextButton(LanguageModLoader.getValue("cup_view_bracket"));
-        com.rndmodgames.futtoboru.ui.UiTooltips.tip(bracketButton, "tip_ux_cup_bracket");
-        bracketButton.addListener(new InputListener() {
-            @Override
-            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                return true;
+        // UXP-14: the matches of the edition, grouped by round, before the primary action reads them
+        List<Match> matches = getEditionMatches();
+        java.util.TreeMap<Integer, List<Match>> matchesByRound = new java.util.TreeMap<>();
+        for (Match m : matches) {
+            if (m.getRound() != null) {
+                matchesByRound.computeIfAbsent(m.getRound(), k -> new java.util.ArrayList<>()).add(m);
             }
+        }
+        for (List<Match> roundMatches : matchesByRound.values()) {
+            roundMatches.sort((m1, m2) -> {
+                Integer pos1 = m1.getBracketPosition();
+                Integer pos2 = m2.getBracketPosition();
+                if (pos1 == null && pos2 == null) return 0;
+                if (pos1 == null) return 1;
+                if (pos2 == null) return -1;
+                return pos1.compareTo(pos2);
+            });
+        }
+        TieRows ties = matches.isEmpty() ? null : new TieRows(currentGame, matches, Futtoboru.randomOf(game)); // POL-11
+        Club ownClub = currentGame != null ? currentGame.getCurrentClub() : null;
 
-            @Override
-            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                if (menuManager != null) {
-                    menuManager.setActiveMainScreen(GameScreenId.CUP_PLAYOFFS);
-                }
-            }
-        });
-        contentTable.add(bracketButton).padLeft(pad).padTop(UiTheme.space("sm")).fill(false, false).row();
+        // UXP-14: the primary action with its why line (your tie / out / through / the draw is not made)
+        addPrimary(matches, matchesByRound, ties, ownClub, pad);
+
+        // the draw as rounds on the left; on a wide window the rules, the groups and the past champions beside it
+        VisTable left = new VisTable();
+        left.top().left();
+        left.defaults().left();
+        VisTable side = new VisTable();
+        side.top().left();
+        side.defaults().left().growX();
 
         // C2-12: a groups stage's sections, each a little table, before the knock-out schedule
         if (currentEdition != null && !currentEdition.getSections().isEmpty()) {
-            contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_sections"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
-            Club own = currentGame != null ? currentGame.getCurrentClub() : null;
-            contentTable.add(sectionsTable(currentEdition.getSections(),
+            side.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_sections"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
+            side.add(sectionsTable(currentEdition.getSections(),
                 id -> {
                     Club c = currentGame != null ? currentGame.getClubById(id) : null;
                     return c != null ? c.getName() : LanguageModLoader.getValue("unknown");
-                }, own != null ? own.getId() : null)).padLeft(pad).padRight(pad).row();
+                }, ownClub != null ? ownClub.getId() : null)).padLeft(pad).padRight(pad).row();
         }
 
-        // Fixtures and Results - Show ALL rounds (complete schedule)
-        contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_schedule"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
-        List<Match> matches = getEditionMatches();
-        if (!matches.isEmpty()) {
-            TieRows ties = new TieRows(currentGame, matches, Futtoboru.randomOf(game)); // POL-11
-            // Group matches by round
-            java.util.Map<Integer, List<Match>> matchesByRound = new java.util.HashMap<>();
-            int maxRound = 0;
-            for (Match m : matches) {
-                if (m.getRound() == null) continue;
-                int r = m.getRound();
-                matchesByRound.computeIfAbsent(r, k -> new java.util.ArrayList<>()).add(m);
-                if (r > maxRound) maxRound = r;
-            }
+        // UXP-14: the era's cup rules in words, from the competition's dated tie blocks
+        addRules(side, pad, gap);
 
-            // Sort matches within each round by bracket position
-            for (List<Match> roundMatches : matchesByRound.values()) {
-                roundMatches.sort((m1, m2) -> {
-                    Integer pos1 = m1.getBracketPosition();
-                    Integer pos2 = m2.getBracketPosition();
-                    if (pos1 == null && pos2 == null) return 0;
-                    if (pos1 == null) return 1;
-                    if (pos2 == null) return -1;
-                    return pos1.compareTo(pos2);
-                });
+        left.add(CompetitionUi.heading(LanguageModLoader.getValue("cup_schedule"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
+        if (!matches.isEmpty()) {
+            int maxRound = matchesByRound.isEmpty() ? 0 : matchesByRound.lastKey();
+            java.util.Map<Long, Integer> firstRound = new java.util.HashMap<>();
+            int minRound = maxRound;
+            for (java.util.Map.Entry<Integer, List<Match>> e : matchesByRound.entrySet()) {
+                minRound = Math.min(minRound, e.getKey());
+                for (Match m : e.getValue()) {
+                    for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
+                        if (id != null) {
+                            firstRound.merge(id, e.getKey(), Math::min);
+                        }
+                    }
+                }
+            }
+            if (ownClub != null && firstRound.containsKey(ownClub.getId())) {
+                left.add(CompetitionUi.dim(LanguageModLoader.getValue("uxp14_cup_path"))).padLeft(pad).padBottom(tight).row();
             }
 
             // Display rounds in order
@@ -228,22 +242,39 @@ public class CupDetailScreenTable extends VisTable {
                 if (roundMatches == null || roundMatches.isEmpty()) continue;
 
                 // Round header
-                String roundName = getRoundName(round, roundMatches.size() * 2);
+                String roundName = roundNameOf(round, matchesByRound);
                 VisLabel roundLabel = new WrapLabel(LanguageModLoader.format("cup_round_heading", roundName, round));
                 roundLabel.setColor(UiTheme.color("text.heading"));
-                contentTable.add(roundLabel).padLeft(pad).padTop(UiTheme.space("sm")).padBottom(tight).row();
+                left.add(roundLabel).padLeft(pad).padTop(UiTheme.space("sm")).padBottom(tight).row();
+                // UXP-14: the clubs that come in at this round without having played the earlier ones, and why
+                if (round > minRound) {
+                    int joining = 0;
+                    boolean ownJoins = false;
+                    for (java.util.Map.Entry<Long, Integer> e : firstRound.entrySet()) {
+                        if (e.getValue() == round) {
+                            joining++;
+                            ownJoins |= ownClub != null && e.getKey().equals(ownClub.getId());
+                        }
+                    }
+                    if (joining > 0) {
+                        VisLabel bye = CompetitionUi.dim(ownJoins ? LanguageModLoader.getValue("uxp14_cup_bye_own")
+                            : GameFormat.plural("uxp14_cup_bye_n", joining, joining));
+                        bye.setWrap(true);
+                        bye.setName(BYE_NAME);
+                        left.add(bye).padLeft(pad).padBottom(tight).growX().minWidth(UiTheme.space("none"))
+                            .prefWidth(UiTheme.size("col.wide") * 2f).row();
+                    }
+                }
 
                 // Matches in this round
                 for (Match match : roundMatches) {
                     VisTable row = new VisTable();
-                    boolean played = match.getIsPlayed() != null && match.getIsPlayed()
-                        && match.getHomeGoals() != null && match.getAwayGoals() != null;
+                    boolean played = playedOut(match);
 
                     // Date
                     String dateStr = match.getMatchDateTime() != null ? match.getMatchDateTime().format(dateFormatter) : LanguageModLoader.getValue("competitions_tbd");
                     row.add(CompetitionUi.dim(dateStr)).width(UiTheme.size("col.label")).left();
 
-                    // Home team or "Winner of X"
                     // Home, score or vs, away (QOL-DASH: one shared fixture row, the middle centred)
                     com.badlogic.gdx.scenes.scene2d.Actor middle;
                     if (played) {
@@ -261,27 +292,50 @@ public class CupDetailScreenTable extends VisTable {
                         middle = CompetitionUi.dim(LanguageModLoader.getValue("match_vs"));
                     }
                     Long went = played ? ties.winner(match) : null;
-                    CompetitionUi.fixtureRow(row, teamLabel(match, true, went, Align.right), middle,
-                        teamLabel(match, false, went, Align.left), UiTheme.size("col.wide"), 0f);
+                    CompetitionUi.fixtureRow(row, teamActor(match, true, went, Align.right), middle,
+                        teamActor(match, false, went, Align.left), UiTheme.size("col.wide"), 0f);
+                    // UXP-14: a replay or a second leg says why it exists
+                    if (CupBracketManager.isFollowUp(match)) {
+                        boolean replay = match.getBracketPath() != null && match.getBracketPath().endsWith("R");
+                        VisLabel tag = CompetitionUi.dim(LanguageModLoader.getValue(replay ? "uxp14_cup_replay" : "uxp14_cup_leg2"));
+                        tag.setName(FOLLOW_UP_NAME);
+                        UiTooltips.tip(tag, replay ? "tip_uxp14_cup_replay" : "tip_uxp14_cup_leg2");
+                        row.add(tag).padLeft(UiTheme.space("sm")).left();
+                    }
+                    // UXP-14: the player's own ties stand out: the path through the cup
+                    if (isOwn(match, ownClub)) {
+                        row.setBackground(CompetitionUi.card(UiTheme.color("accent")));
+                        row.setName(OWN_TIE_PREFIX + match.getId());
+                    }
 
-                    contentTable.add(row).padLeft(pad).padTop(tight).fill(false, false).row();
+                    left.add(row).padLeft(pad).padTop(tight).fill(false, false).row();
                     // POL-11: the tie's aggregate, and how a level tie was settled, under its latest match
                     String tieLine = ties.line(match);
                     if (tieLine != null) {
                         VisLabel tieLabel = CompetitionUi.dim(tieLine);
                         tieLabel.setName(TIE_LINE_NAME);
                         tieLabel.setWrap(true);
-                        contentTable.add(tieLabel).width(UiTheme.size("col.wide") * 2f).padLeft(pad).padTop(UiTheme.space("xxs")).row();
+                        left.add(tieLabel).width(UiTheme.size("col.wide") * 2f).padLeft(pad).padTop(UiTheme.space("xxs")).row();
                     }
                 }
             }
         } else {
-            contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_no_matches"))).padLeft(pad).row();
+            // UXP-14: before the draw
+            VisTable empty = new VisTable();
+            empty.setName(EMPTY_NAME);
+            empty.top().left();
+            VisLabel title = new WrapLabel(LanguageModLoader.getValue("uxp14_cup_empty_title"));
+            title.setFontScale(UiTheme.fontScale("subheading"));
+            empty.add(title).left().row();
+            VisLabel emptyWhy = CompetitionUi.dim(LanguageModLoader.getValue(why != null ? "uxp14_cup_empty_out" : "uxp14_cup_empty_why"));
+            emptyWhy.setWrap(true);
+            empty.add(emptyWhy).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.size("col.wide") * 2f).row();
+            left.add(empty).padLeft(pad).padTop(tight).growX().row();
         }
 
         // Past Champions Section
         if (selectedCup.getEditions() != null && !selectedCup.getEditions().isEmpty()) {
-            contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("competitions_past_champions"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
+            side.add(CompetitionUi.heading(LanguageModLoader.getValue("competitions_past_champions"))).pad(gap, pad, UiTheme.space("xs"), pad).row();
             int completedCount = 0;
             int abandonedCount = 0;
             for (CompetitionEdition edition : selectedCup.getEditions()) {
@@ -301,22 +355,247 @@ public class CupDetailScreenTable extends VisTable {
                     if (runnerUp != null) {
                         historyRow.add(new WrapLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
                     }
-                    contentTable.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
+                    side.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
                 } else if (edition.isAbandoned()) { // ARG67-19: never finished, no champion
                     abandonedCount++;
                     VisTable historyRow = new VisTable();
                     historyRow.add(CompetitionUi.dim(edition.getName() != null ? edition.getName() : "")).width(UiTheme.size("col.label")).left();
                     historyRow.add(new WrapLabel(LanguageModLoader.format("cup_edition_not_completed", edition.getAbandonedNote()))).width(UiTheme.size("col.club")).left();
-                    contentTable.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
+                    side.add(historyRow).padLeft(pad).padTop(tight).fill(false, false).row();
                 }
             }
             if (completedCount == 0 && abandonedCount == 0) {
-                contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_no_completed"))).padLeft(pad).row();
+                side.add(CompetitionUi.dim(LanguageModLoader.getValue("cup_no_completed"))).padLeft(pad).row();
             }
         }
 
+        if (UiScale.isWide()) { // 1600 logical and more: the rounds, then the rules and the champions beside them
+            contentTable.add(new SideBySide(left, side, UiTheme.space("lg"), UiTheme.size("table.league.side"), false))
+                .growX().row();
+        } else {
+            contentTable.add(left).growX().row();
+            contentTable.add(side).growX().row();
+        }
         contentTable.add().height(UiTheme.space("lg")).row();
 
+    }
+
+    /** UXP-14: the actor names of the primary action, its why line, the empty state, the rules card, own ties (tests) */
+    public static final String PRIMARY_NAME = "cup-primary";
+    public static final String PRIMARY_WHY_NAME = "cup-primary-why";
+    public static final String EMPTY_NAME = "cup-empty";
+    public static final String RULES_NAME = "cup-rules";
+    public static final String OWN_TIE_PREFIX = "cup-own-tie-";
+    public static final String FOLLOW_UP_NAME = "cup-follow-up";
+    public static final String BYE_NAME = "cup-bye";
+
+    private static boolean isOwn(Match m, Club own) {
+        return own != null && own.getId() != null
+            && (own.getId().equals(m.getHomeClubId()) || own.getId().equals(m.getAwayClubId()));
+    }
+
+    private static boolean playedOut(Match m) {
+        return m.getIsPlayed() != null && m.getIsPlayed() && m.getHomeGoals() != null && m.getAwayGoals() != null;
+    }
+
+    /** the round's name from its bracket slots (a replay or a second leg is no slot of its own) */
+    private String roundNameOf(int round, java.util.Map<Integer, List<Match>> byRound) {
+        List<Match> in = byRound.get(round);
+        int slots = 0;
+        if (in != null) {
+            for (Match m : in) {
+                slots += CupBracketManager.isFollowUp(m) ? 0 : 1;
+            }
+        }
+        return getRoundName(round, Math.max(slots, 1) * 2);
+    }
+
+    /**
+     * UXP-14: the primary action. The player's next tie ("Your tie: Third round v X at home, 8 Jan: pick the side"),
+     * or what became of him ("Out in the second round: see who is left"), or the way forward before the draw.
+     */
+    private void addPrimary(List<Match> matches, java.util.TreeMap<Integer, List<Match>> byRound, TieRows ties, Club own,
+            float pad) {
+        VisTable bar = new VisTable(true);
+        VisTextButton primary;
+        String why;
+        Match next = null;
+        Match last = null;
+        for (Match m : matches) {
+            if (!isOwn(m, own)) {
+                continue;
+            }
+            if (!playedOut(m)) {
+                if (m.getMatchDateTime() != null && (next == null || m.getMatchDateTime().isBefore(next.getMatchDateTime()))) {
+                    next = m;
+                }
+            } else if (last == null || (m.getMatchDateTime() != null && last.getMatchDateTime() != null
+                    && m.getMatchDateTime().isAfter(last.getMatchDateTime()))) {
+                last = m;
+            }
+        }
+        if (matches.isEmpty()) {
+            primary = new VisTextButton(LanguageModLoader.getValue("uxp14_cup_inbox"), CompetitionUi.PRIMARY);
+            primary.addListener(click(() -> {
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(GameScreenId.INBOX);
+                }
+            }));
+            UiTooltips.tip(primary, "tip_uxp14_cup_inbox");
+            why = LanguageModLoader.getValue("uxp14_cup_why_draw");
+        } else if (next != null) {
+            final Match tie = next;
+            boolean home = own.getId().equals(next.getHomeClubId());
+            Club other = currentGame.getClubById(home ? next.getAwayClubId() : next.getHomeClubId());
+            String opponent = other != null && other.getName() != null ? other.getName()
+                : LanguageModLoader.getValue("competitions_tbd");
+            primary = new VisTextButton(LanguageModLoader.format(home ? "uxp14_cup_next_home" : "uxp14_cup_next_away",
+                roundNameOf(next.getRound() != null ? next.getRound() : 1, byRound), opponent,
+                next.getMatchDateTime().format(dateFormatter)), CompetitionUi.PRIMARY);
+            primary.addListener(click(() -> {
+                if (menuManager != null) {
+                    menuManager.showMatchPreview(tie);
+                }
+            }));
+            UiTooltips.tip(primary, "tip_uxp14_cup_next");
+            why = LanguageModLoader.getValue("uxp14_cup_why_next");
+        } else {
+            String round = last != null && last.getRound() != null ? roundNameOf(last.getRound(), byRound) : "";
+            String key;
+            if (last == null) {
+                key = "uxp14_cup_not_in"; // no tie of the club in this edition (why: the line under the title)
+                why = LanguageModLoader.getValue("uxp14_cup_why_not_in");
+            } else {
+                boolean through = own.getId().equals(ties.winner(last));
+                boolean finalRound = last.getRound() != null && last.getRound() == byRound.lastKey()
+                    && round.equals(LanguageModLoader.getValue("cup_round_final"));
+                key = through ? (finalRound ? "uxp14_cup_won" : "uxp14_cup_through") : "uxp14_cup_out";
+                why = LanguageModLoader.getValue(through ? (finalRound ? "uxp14_cup_why_won" : "uxp14_cup_why_through")
+                    : "uxp14_cup_why_out");
+            }
+            primary = new VisTextButton(LanguageModLoader.format(key, round), CompetitionUi.PRIMARY);
+            primary.addListener(click(() -> {
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(GameScreenId.CUP_PLAYOFFS);
+                }
+            }));
+            UiTooltips.tip(primary, "tip_uxp14_cup_bracket");
+        }
+        primary.setName(PRIMARY_NAME);
+        bar.add(primary).left();
+        if (next != null) { // the bracket stays one click away
+            VisTextButton bracket = new VisTextButton(LanguageModLoader.getValue("cup_view_bracket"));
+            UiTooltips.tip(bracket, "tip_ux_cup_bracket");
+            bracket.addListener(click(() -> {
+                if (menuManager != null) {
+                    menuManager.setActiveMainScreen(GameScreenId.CUP_PLAYOFFS);
+                }
+            }));
+            bar.add(bracket).left();
+        }
+        contentTable.add(bar).padLeft(pad).padTop(UiTheme.space("sm")).left().fill(false, false).row();
+        VisLabel line = CompetitionUi.dim(why);
+        line.setName(PRIMARY_WHY_NAME);
+        line.setWrap(true);
+        contentTable.add(line).padLeft(pad).padTop(UiTheme.space("xxs")).growX().minWidth(UiTheme.space("none"))
+            .prefWidth(UiTheme.size("col.wide") * 2f).row();
+    }
+
+    private static InputListener click(Runnable action) {
+        return new InputListener() {
+            @Override
+            public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
+                return true;
+            }
+
+            @Override
+            public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+                action.run();
+            }
+        };
+    }
+
+    /** UXP-14: the rules card: how a tie is settled, from the competition's dated {@code ties} blocks */
+    private void addRules(VisTable into, float pad, float gap) {
+        java.time.LocalDate on = currentEdition != null && currentEdition.getStartDate() != null
+            ? currentEdition.getStartDate().toLocalDate()
+            : currentGame != null && currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
+        TieRules rules = TieRules.at(currentGame, on, selectedCup.getDataId());
+        VisTable card = new VisTable();
+        card.setName(RULES_NAME);
+        card.top().left();
+        card.defaults().left().growX();
+        card.add(CompetitionUi.heading(LanguageModLoader.getValue("uxp14_rules_heading"))).padBottom(UiTheme.space("xs")).row();
+        for (String line : ruleLines(rules)) {
+            VisLabel l = new WrapLabel(line);
+            l.setWrap(true);
+            card.add(l).growX().minWidth(UiTheme.space("none")).prefWidth(UiTheme.size("col.wide")).padTop(UiTheme.space("xxs")).row();
+        }
+        into.add(card).padLeft(pad).padTop(gap).growX().row();
+    }
+
+    /** UXP-14: a tie's rules in words, one line each: the legs, then each step tried in turn (unit tested) */
+    public static List<String> ruleLines(TieRules rules) {
+        List<String> out = new java.util.ArrayList<>();
+        if (rules == null) {
+            return out;
+        }
+        out.add(LanguageModLoader.getValue(rules.legs() >= 2 ? "uxp14_rule_legs_two" : "uxp14_rule_legs_one"));
+        int n = 0;
+        for (TieRules.Rule r : rules.steps()) {
+            String line = stepWords(r);
+            if (line != null) {
+                out.add(LanguageModLoader.format("uxp14_rule_step", ++n, line));
+            }
+        }
+        if (rules.shootout()) {
+            out.add(LanguageModLoader.getValue("uxp14_rule_shootout"));
+        }
+        return out;
+    }
+
+    private static String stepWords(TieRules.Rule r) {
+        switch (r.step) {
+        case EXTRA_TIME:
+            return LanguageModLoader.getValue("uxp14_rule_extra_time");
+        case AWAY_GOALS:
+            return LanguageModLoader.getValue("uxp14_rule_away_goals");
+        case REPLAY: {
+            String key = r.venue == TieRules.Venue.NEUTRAL ? "uxp14_rule_replay_neutral"
+                : r.venue == TieRules.Venue.SAME ? "uxp14_rule_replay_same" : "uxp14_rule_replay_swap";
+            String words = LanguageModLoader.getValue(key);
+            return r.repeat ? LanguageModLoader.format("uxp14_rule_again", words) : words;
+        }
+        case PLAYOFF_NEUTRAL:
+            return LanguageModLoader.getValue("uxp14_rule_playoff_neutral");
+        case COIN_TOSS:
+            return LanguageModLoader.getValue("uxp14_rule_coin");
+        case LOTS:
+            return LanguageModLoader.getValue("uxp14_rule_lots");
+        case PENALTIES:
+            return LanguageModLoader.getValue("uxp14_rule_penalties");
+        case UPPER_STAYS:
+            return LanguageModLoader.getValue("uxp14_rule_upper_stays");
+        case SHARED:
+            return LanguageModLoader.getValue("uxp14_rule_shared");
+        default:
+            return null;
+        }
+    }
+
+    /** a side of a tie as a link to its club: the winner of a played tie in the winner colour, the player's club in the accent */
+    private com.badlogic.gdx.scenes.scene2d.Actor teamActor(Match match, boolean home, Long went, int align) {
+        Long id = home ? match.getHomeClubId() : match.getAwayClubId();
+        Club club = id != null ? currentGame.getClubById(id) : null;
+        if (club == null || club.getName() == null) {
+            return teamLabel(match, home, went, align);
+        }
+        Club own = currentGame.getCurrentClub();
+        String token = id.equals(went) ? "state.winner"
+            : own != null && id.equals(own.getId()) ? "accent" : "text.primary";
+        EntityLink link = new EntityLink(club.getName(), () -> EntityLink.openClub(menuManager, club), token);
+        link.setAlignment(align);
+        return link;
     }
 
     /** POL-11: the actor name of a tie's aggregate line under its latest match (tests) */
