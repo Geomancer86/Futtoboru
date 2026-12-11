@@ -76,6 +76,15 @@ public class StaffScreenTable extends VisTable {
         }
         content.add(Cards.prose(LanguageModLoader.format("staff_overview_intro", club.getName()), "text.secondary"))
                 .padLeft(pad).padBottom(pad).width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        MainMenuManager menu = game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null
+                ? ((Futtoboru) game).getGameEngine().getMainMenuManager() : null;
+        if (menu != null) { // UXP-12: one primary action with its why line
+            content.add(StaffActions.card(save, club, menu, post -> {
+                open.add(post);
+                answers.remove(post);
+                updateDynamicComponents();
+            })).left().padLeft(pad).padBottom(pad).row();
+        }
         List<Row> rows = StaffOverview.rows(save, club);
         com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(pad).columnCap(900f); // RES-01: side by side when wide
         for (int i = 0; i < rows.size(); i++) {
@@ -161,14 +170,29 @@ public class StaffScreenTable extends VisTable {
         }
     }
 
+    private Actor holderLink(Row row) {
+        SaveGame save = saveOf();
+        MainMenuManager menu = game instanceof Futtoboru && ((Futtoboru) game).getGameEngine() != null
+                ? ((Futtoboru) game).getGameEngine().getMainMenuManager() : null;
+        if (save != null && row.holderId() != null) {
+            for (com.rndmodgames.futtoboru.data.Person p : save.getAllPersons()) {
+                if (p != null && row.holderId().equals(p.getId())) {
+                    return com.rndmodgames.futtoboru.tables.widgets.EntityLink.toPerson(menu, p, row.holder());
+                }
+            }
+        }
+        return Cards.prose(row.holder(), "text.primary");
+    }
+
     private VisTable card(Row row, int index) {
         VisTable card = Cards.card();
         float wide = UiTheme.size("text.wrap.narrow") - 60; // RES-03b: cards 470 px wide, three across at 1920
         // RES-03b: at 1080p and up the post and its man sit beside what he does for the club (one row, not three)
         boolean beside = com.rndmodgames.futtoboru.ui.UiScale.isWide();
         VisTable who = new VisTable(true);
-        who.add(Cards.prose(row.holder() != null ? row.holder() : LanguageModLoader.getValue("staff_overview_vacant"),
-                row.vacant() ? "state.warning" : "text.primary")).left();
+        // UXP-12: the man is a person link
+        who.add(row.holder() != null ? holderLink(row)
+                : Cards.prose(LanguageModLoader.getValue("staff_overview_vacant"), "state.warning")).left();
         if (beside) {
             who.row(); // FIX-FONT-LEAK: name and verdict side by side need 271 of the 240 px column at the real fonts
         }
