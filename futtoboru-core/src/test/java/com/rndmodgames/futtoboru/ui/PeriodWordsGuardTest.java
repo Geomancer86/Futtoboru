@@ -88,6 +88,7 @@ public class PeriodWordsGuardTest {
             Map.entry("tip_team_sheet_bench_keeper", "SUB-02: shown only when the era names a bench (1965-66 on)"),
             Map.entry("paper_intl_manager_in", "NAT-13: written only when a national side gets a manager (dated selection rows; committee-picked sides have none)"),
             Map.entry("paper_intl_manager_out", "NAT-13: written only when a national side dismisses its manager (dated selection rows; committee-picked sides have none)"),
+            Map.entry("uxp21_pitch_1965_66", "UXP-21: the 1965-66 start pitch says it is the first League season with a substitute"),
             Map.entry("hurt_call_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
             Map.entry("hurt_tip_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),
             Map.entry("hurt_advice_substitute", "SUB-04: offered only when the era allows a substitute (1965-66 on)"),

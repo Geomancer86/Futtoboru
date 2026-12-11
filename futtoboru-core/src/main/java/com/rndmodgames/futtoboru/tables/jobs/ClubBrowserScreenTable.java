@@ -168,29 +168,21 @@ public class ClubBrowserScreenTable extends VisTable {
             
             // Club name with right-click support
             final Club currentClub = club; // Make final for inner class
-            VisLabel clubNameLabel = new WrapLabel(club.getName());
+            // UXP-20: the name is a link to the club page; the right click (apply, when posts are open) stays
+            VisLabel clubNameLabel = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, club,
+                    club.getName());
             clubNameLabel.setName("club-row");
             clubNameLabel.addCaptureListener(new InputListener() {
                 @Override
                 public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
+                    return button == Input.Buttons.RIGHT;
                 }
-                
+
                 @Override
                 public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
-                    // Left click: view details
-                    if (button == Input.Buttons.LEFT) {
-                        if (menuManager != null) {
-                            menuManager.setSelectedClubForDetail(currentClub);
-                            menuManager.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
-                        }
-                    }
-                    // Right click: apply for job (if positions available)
-                    else if (button == Input.Buttons.RIGHT && openPositions > 0) {
-                        if (menuManager != null) {
-                            menuManager.setSelectedClubForDetail(currentClub);
-                            menuManager.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
-                        }
+                    if (button == Input.Buttons.RIGHT && openPositions > 0 && menuManager != null) {
+                        menuManager.setSelectedClubForDetail(currentClub);
+                        menuManager.setActiveMainScreen(GameScreenId.CLUB_DETAIL);
                     }
                 }
             });

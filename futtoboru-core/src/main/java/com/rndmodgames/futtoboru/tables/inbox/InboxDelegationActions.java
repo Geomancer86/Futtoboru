@@ -136,11 +136,15 @@ public final class InboxDelegationActions {
         String roleWord = roleWord(InboxDelegate.roleOf(o));
         VisTextButton button = new VisTextButton(o.name()); // the man's name; his role and stars sit beside it
         button.setName(DELEGATE_NAME + o.key());
-        row.add(button).left().padRight(UiTheme.space("xs"));
+        InboxDelegate.Choice preview = InboxDelegate.choose(game, club, o, letter, root);
+        // UXP-20: what he would do, from the same choice his button applies
+        String what = preview != null && preview.whyKey() != null ? LanguageModLoader.getValue(preview.whyKey()) : "";
+        row.add(LetterNotes.choice(button, what.isEmpty() ? LanguageModLoader.format("uxp20_deleg_pick_open", o.name())
+                : LanguageModLoader.format("uxp20_deleg_pick", o.name(), what), UiTheme.size("text.wrap") / 2f))
+                .left().top().padRight(UiTheme.space("xs"));
         if (!roleWord.isEmpty()) {
             row.add(new WrapLabel(roleWord)).left().padRight(UiTheme.space("xs"));
         }
-        InboxDelegate.Choice preview = InboxDelegate.choose(game, club, o, letter, root);
         if (preview != null && preview.score() != null && preview.score().seen()) {
             row.add(com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.stars(preview.score())).left();
         }
@@ -251,7 +255,7 @@ public final class InboxDelegationActions {
             });
             VisTable wrap = new VisTable();
             wrap.left();
-            wrap.add(undo).left();
+            wrap.add(LetterNotes.choice(undo, LanguageModLoader.getValue("uxp20_deleg_myself_note"))).left();
             return wrap;
         }
         VisLabel label = new WrapLabel(LanguageModLoader.format("inbox_deleg_cannot_undo",

@@ -69,6 +69,14 @@ public class MatchHistoryScreenTable extends VisTable {
     private String competition;
     private MatchHistoryData.Venue venue;
     private MatchHistoryData.Result result;
+    /** UXP-22: the season shown (its start year), null = every season; kept for the session */
+    private Integer season;
+
+    /** UXP-22: actor names of the primary action, its why line, the record lines, the season bar (tests) */
+    public static final String PRIMARY_NAME = "history-primary";
+    public static final String PRIMARY_WHY_NAME = "history-primary-why";
+    public static final String COMPETITION_RECORDS_NAME = "history-competition-records";
+    public static final String SEASON_BOX_NAME = "history-season";
 
     // Dynamic Components
     VisTable mainTable = new VisTable(true);
@@ -105,8 +113,12 @@ public class MatchHistoryScreenTable extends VisTable {
         this.clear();
         
         if (currentClub.getPlayedMatches() == null || currentClub.getPlayedMatches().isEmpty()) {
+            // UXP-22: an empty state says what fills the list and where the next match is
+            this.top().left();
             this.row();
-            this.add(LanguageModLoader.getValue("match_none_played"));
+            this.add(new com.rndmodgames.futtoboru.ui.EmptyState(LanguageModLoader.getValue("match_none_played"),
+                    LanguageModLoader.getValue("uxp22_history_none_why"), null, null)).top().left()
+                    .pad(UiTheme.space("sm"));
             return;
         }
         
@@ -122,16 +134,45 @@ public class MatchHistoryScreenTable extends VisTable {
         if (competition != null && !competitions.contains(competition)) {
             competition = null;
         }
+        // UXP-22: the seasons played, newest first, from the club's own calendar
+        List<Integer> seasons = new ArrayList<>();
+        for (Row<Match> r : all) {
+            Integer sn = seasonOf(r);
+            if (sn != null && !seasons.contains(sn)) {
+                seasons.add(sn);
+            }
+        }
+        seasons.sort(java.util.Comparator.reverseOrder());
+        if (season != null && !seasons.contains(season)) {
+            season = null;
+        }
+        List<Row<Match>> inSeason = new ArrayList<>();
+        for (Row<Match> r : all) {
+            if (season == null || season.equals(seasonOf(r))) {
+                inSeason.add(r);
+            }
+        }
 
         // Header
         this.row().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("sm"));
         VisLabel headerLabel = new WrapLabel(LanguageModLoader.getValue("match_history_title"));
         headerLabel.setFontScale(UiTheme.fontScale("title"));
-        this.add(headerLabel).colspan(COLUMNS).left().padBottom(UiTheme.space("md")); // U-20 polish: left, like every title
+        this.add(headerLabel).colspan(COLUMNS).left().padBottom(UiTheme.space("xs")); // U-20 polish: left, like every title
+        addPrimary(all);
 
         // QOL-13: the filter row (competition, ground, result), remembered for the session
         Runnable refresh = this::updateDynamicComponents;
         VisTable bar = ListControls.bar();
+        bar.setName(SEASON_BOX_NAME);
+        if (seasons.size() > 1) { // UXP-22: the season, newest first
+            List<String> seasonNames = new ArrayList<>();
+            seasonNames.add(LanguageModLoader.getValue("uxp22_history_every_season"));
+            for (Integer sn : seasons) {
+                seasonNames.add(com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonName(currentClub, sn));
+            }
+            ListControls.choice(bar, "uxp22_history_season", seasonNames, season == null ? 0 : seasons.indexOf(season) + 1,
+                    i -> season = i == 0 ? null : seasons.get(i - 1), refresh);
+        }
         List<String> names = new ArrayList<>();
         names.add(LanguageModLoader.getValue("list_filter_every_competition"));
         names.addAll(competitions);
@@ -147,8 +188,12 @@ public class MatchHistoryScreenTable extends VisTable {
         this.row();
         this.add(bar).colspan(COLUMNS).left().padBottom(UiTheme.space("xs"));
 
-        List<Row<Match>> shown = MatchHistoryData.apply(all, controls.column(), controls.descending(), competition,
+        List<Row<Match>> shown = MatchHistoryData.apply(inSeason, controls.column(), controls.descending(), competition,
                 venue, result);
+        if (!inSeason.isEmpty()) { // UXP-22: the record of each competition of the season shown
+            this.row();
+            this.add(competitionRecords(inSeason)).colspan(COLUMNS).left().growX().padBottom(UiTheme.space("sm"));
+        }
         if (com.rndmodgames.futtoboru.ui.UiScale.isWide() && !shown.isEmpty()) {
             // RES-03a: from 1600 design pixels the record of the matches listed stands above them, one card per figure
             this.row();
@@ -187,11 +232,10 @@ public class MatchHistoryScreenTable extends VisTable {
             String matchDate = r.date() != null
                 ? r.date().format(dateFormatter)
                 : LanguageModLoader.getValue("unknown");
-            VisLabel dateLabel = new WrapLabel(matchDate);
+            VisLabel dateLabel = matchLink(matchDate, match);
             dateLabel.setColor(UiTheme.color("text.secondary"));
             this.add(dateLabel).width(UiTheme.size("col.long")).left();
-            VisLabel comp = new WrapLabel(r.competition());
-            comp.setColor(UiTheme.color("text.secondary"));
+            VisLabel comp = competitionLink(r.competition(), match);
             comp.setEllipsis(true);
             if (com.rndmodgames.futtoboru.engine.schedule.FixtureTags.isContinental(match)) {
                 // CONT-07: a continental tie carries its badge before the competition's name
@@ -207,7 +251,7 @@ public class MatchHistoryScreenTable extends VisTable {
             }
 
             // Opponent, score and result open the match result and report (G-03)
-            VisLabel opponent = matchLink(r.opponent(), match);
+            VisLabel opponent = opponentLink(r.opponent(), match); // UXP-22: the club, its page
             opponent.setName("history-row");
             this.add(opponent).expandX().fillX().left();
             this.add(new WrapLabel(LanguageModLoader.getValue(r.home() ? GROUND_KEYS[1] : GROUND_KEYS[2])))
@@ -234,6 +278,106 @@ public class MatchHistoryScreenTable extends VisTable {
                 this.add();
             }
         }
+    }
+
+    /** UXP-22: the club's season (start year) of a row, null for a match without a date */
+    private Integer seasonOf(Row<Match> r) {
+        return r.date() == null ? null
+                : com.rndmodgames.futtoboru.engine.contracts.ContractCalendar.seasonOf(currentClub, r.date().toLocalDate());
+    }
+
+    /** UXP-22: the club's goals and the opponent's in a played match */
+    private int goalsFor(Row<Match> r) {
+        Integer g = r.home() ? r.ref().getHomeGoals() : r.ref().getAwayGoals();
+        return g != null ? g : 0;
+    }
+
+    private int goalsAgainst(Row<Match> r) {
+        Integer g = r.home() ? r.ref().getAwayGoals() : r.ref().getHomeGoals();
+        return g != null ? g : 0;
+    }
+
+    /**
+     * UXP-22: the primary action: open the last match (its goals with minutes and report), with the result in the
+     * button and a why line under it.
+     */
+    private void addPrimary(List<Row<Match>> all) {
+        Row<Match> last = MatchHistoryData.latest(all);
+        if (last == null) {
+            return;
+        }
+        Match match = last.ref();
+        String score = goalsFor(last) + " - " + goalsAgainst(last); // our goals first
+        String date = last.date() != null ? GameFormat.mediumDate(last.date().toLocalDate())
+                : LanguageModLoader.getValue("unknown");
+        VisTextButton primary = new VisTextButton(LanguageModLoader.format("uxp22_history_primary",
+                LanguageModLoader.getValue(RESULT_KEYS[last.result().ordinal() + 1]), score, last.opponent(), date),
+                com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.PRIMARY);
+        primary.setName(PRIMARY_NAME);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(primary, "tip_uxp22_history_primary");
+        primary.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                viewMatchDetails(match);
+            }
+        });
+        this.row();
+        this.add(primary).colspan(COLUMNS).left().padBottom(UiTheme.space("xxs"));
+        VisLabel why = new WrapLabel(LanguageModLoader.getValue("uxp22_history_primary_why"));
+        why.setName(PRIMARY_WHY_NAME);
+        why.setWrap(true);
+        why.setColor(UiTheme.color("text.secondary"));
+        this.row();
+        this.add(why).colspan(COLUMNS).left().growX().minWidth(UiTheme.space("none")).padBottom(UiTheme.space("sm"));
+    }
+
+    /** UXP-22: one line per competition of the rows: its name (a link) and played, won, drawn, lost, goals */
+    private VisTable competitionRecords(List<Row<Match>> rows) {
+        VisTable box = new VisTable(true);
+        box.setName(COMPETITION_RECORDS_NAME);
+        box.defaults().left();
+        for (String name : MatchHistoryData.competitions(rows)) {
+            List<Row<Match>> ofIt = MatchHistoryData.ofCompetition(rows, name);
+            MatchHistoryData.Tally t = MatchHistoryData.tally(ofIt, this::goalsFor, this::goalsAgainst);
+            box.add(competitionLink(name, ofIt.get(0).ref())).width(UiTheme.size("col.wide")).left();
+            VisLabel line = new WrapLabel(LanguageModLoader.format("uxp22_history_record", t.played(), t.won(),
+                    t.drawn(), t.lost(), t.goalsFor(), t.goalsAgainst()));
+            line.setColor(UiTheme.color("text.secondary"));
+            box.add(line).left().growX().minWidth(UiTheme.space("none")).row();
+        }
+        return box;
+    }
+
+    /** UXP-22: the competition's name as a link to its page when the game knows it, else plain text */
+    private VisLabel competitionLink(String name, Match match) {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        Long id = match.getCompetitionId();
+        if (save != null && id != null && match.getMatchType() != null && match.getMatchType() != Match.FRIENDLY_MATCH) {
+            for (com.rndmodgames.futtoboru.data.League league : com.rndmodgames.futtoboru.engine.season.Leagues.all(save)) {
+                if (league != null && id.equals(league.getId())) {
+                    return com.rndmodgames.futtoboru.tables.widgets.EntityLink.toLeague(mainMenuManager, league, name);
+                }
+            }
+            if (save.getAllCups() != null) {
+                for (com.rndmodgames.futtoboru.data.Competition cup : save.getAllCups()) {
+                    if (cup != null && id.equals(cup.getId())) {
+                        return com.rndmodgames.futtoboru.tables.widgets.EntityLink.toCup(mainMenuManager, cup, name);
+                    }
+                }
+            }
+        }
+        VisLabel plain = new WrapLabel(name);
+        plain.setColor(UiTheme.color("text.secondary"));
+        return plain;
+    }
+
+    /** UXP-22: the opponent's name as a link to his club; the score still opens the match */
+    private VisLabel opponentLink(String name, Match match) {
+        com.rndmodgames.futtoboru.system.SaveGame save = game.getSession().getGame();
+        Long id = currentClub.getId().equals(match.getHomeClubId()) ? match.getAwayClubId() : match.getHomeClubId();
+        Club other = save != null ? save.getClubById(id) : null;
+        return other != null ? com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(mainMenuManager, other, name)
+                : matchLink(name, match);
     }
 
     /** RES-03a: played, won, drawn, lost, goals for and against of the rows shown, one card each across the width */

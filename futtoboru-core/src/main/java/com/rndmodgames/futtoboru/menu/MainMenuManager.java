@@ -275,6 +275,7 @@ public class MainMenuManager {
 
         // Set menu manager references
         clubBrowserScreenTable.setMenuManager(this);
+        jobBoardScreenTable.setMenuManager(this);
         clubDetailScreenTable.setMenuManager(this);
         jobOfferScreenTable.setMenuManager(this);
         negotiationScreenTable.setMenuManager(this);

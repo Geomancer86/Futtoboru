@@ -185,7 +185,8 @@ class TeamSheetBoardTest extends BaseTest {
                 // the board is the first thing on the sheet: nothing of the sheet sits above it
                 float boardTop = left.y + board.getHeight();
                 for (Actor c : editor.getChildren()) {
-                    if (c != board) {
+                    boolean primary = c.getName() != null && c.getName().startsWith("team-sheet-primary"); // UXP-22: the primary action and its why line head the sheet
+                    if (c != board && !primary) {
                         Vector2 at = c.localToStageCoordinates(new Vector2(0, 0));
                         assertTrue(at.y + c.getHeight() <= boardTop - board.getHeight() + 0.5f,
                                 "the board on top, " + c + " sits above it");

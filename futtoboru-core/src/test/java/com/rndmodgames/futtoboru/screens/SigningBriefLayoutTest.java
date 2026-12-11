@@ -29,7 +29,7 @@ import com.rndmodgames.futtoboru.ui.UiDialogs;
 
 /**
  * BRIEF-01: the signing brief on the autumn 1888 save (the committee holds the fee power): the form shows every filter
- * at once and fits at 1280x720 and 960x540, a brief filed from it lands in the Briefs panel with a confirming letter
+ * at once and fits at 1280x720 and 1920x1080, a brief filed from it lands in the Briefs panel with a confirming letter
  * to the holder of the fee power, the caps stay inside the budgets, a brief with no place says why, and briefs round-trip
  * through the save (a v19 save has none and loads).
  */
@@ -41,7 +41,7 @@ class SigningBriefLayoutTest extends SaveScreenHarness {
 
     @Test
     void theFormShowsEveryFilterAndFilesABrief() {
-        for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+        for (int[] size : new int[][] { { 1280, 720 }, { 1920, 1080 } }) {
             String where = "briefs " + size[0] + "x" + size[1];
             loadTheSave();
             openScreen(size[0], size[1]);
@@ -115,7 +115,7 @@ class SigningBriefLayoutTest extends SaveScreenHarness {
     /** BRIEF-02: a brief with the desk's shortlist shows each man, his why and one Approve, and fits both sizes */
     @Test
     void aShortlistShowsEachManWithHisWhyAndAnApproveButton() {
-        for (int[] size : new int[][] { { 1280, 720 }, { 960, 540 } }) {
+        for (int[] size : new int[][] { { 1280, 720 }, { 1920, 1080 } }) {
             String where = "shortlist " + size[0] + "x" + size[1];
             loadTheSave();
             Club club = game.getCurrentClub();

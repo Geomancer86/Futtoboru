@@ -239,6 +239,36 @@ class LetterConsequenceNotesTest extends ScreenHarness {
         assertNull(LetterContext.matchOf(save, other), "only match letters name a match");
     }
 
+    // ---------------------------------------------------------------------------------------------- UXP-20
+
+    /** the last letters' keys read as words in all four languages; the vision answers name their axes in words */
+    @Test
+    void uxp20NotesReadAsWordsAndVisionAnswersNameTheirAxes() throws Exception {
+        for (String lang : new String[] { "en_uk", "en_us", "sp_la", "sp_sp" }) {
+            Properties p = new Properties();
+            try (InputStream in = getClass().getResourceAsStream(
+                    "/mods/language/fragments/" + lang + "/UXP-20.properties")) {
+                assertNotNull(in, lang);
+                p.load(new java.io.InputStreamReader(in, StandardCharsets.UTF_8));
+            }
+            for (String key : new String[] { "uxp20_vision_leans", "uxp20_vision_none", "uxp20_trial_next",
+                    "uxp20_spare_ask", "uxp20_spare_grant", "uxp20_spare_keep", "uxp20_deleg_pick",
+                    "uxp20_deleg_pick_open", "uxp20_deleg_myself_note" }) {
+                String v = p.getProperty(key);
+                assertTrue(v != null && !v.isBlank() && !v.startsWith("uxp20_"), lang + ": " + key);
+            }
+        }
+        for (com.rndmodgames.futtoboru.engine.era.VisionQuiz.Question q
+                : com.rndmodgames.futtoboru.engine.era.VisionQuiz.questions()) {
+            for (String option : new String[] { com.rndmodgames.futtoboru.engine.era.VisionQuiz.A,
+                    com.rndmodgames.futtoboru.engine.era.VisionQuiz.B }) {
+                String axes = com.rndmodgames.futtoboru.engine.era.VisionQuiz.leans(q, option);
+                assertFalse(axes.isEmpty() || axes.contains("vision_axis_") || axes.contains("???"),
+                        q.id() + "/" + option + ": " + axes);
+            }
+        }
+    }
+
     private static void collectLabels(com.badlogic.gdx.scenes.scene2d.Actor a, List<Label> out) {
         if (a instanceof Label l) {
             out.add(l);

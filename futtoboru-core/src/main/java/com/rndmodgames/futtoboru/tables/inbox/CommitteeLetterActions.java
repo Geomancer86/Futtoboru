@@ -246,7 +246,9 @@ public final class CommitteeLetterActions {
                     }
                 }
             });
-            t.add(b).left().width(w).row();
+            String leans = VisionQuiz.leans(q, option);
+            t.add(LetterNotes.choice(b, leans.isEmpty() ? LanguageModLoader.getValue("uxp20_vision_none")
+                    : LanguageModLoader.format("uxp20_vision_leans", leans), w)).left().width(w).row();
         }
     }
 
