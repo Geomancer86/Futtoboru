@@ -132,10 +132,10 @@ public class TransfersScreenTable extends VisTable {
         door(doors, "bids", "transfers_btn_bids", bidsLine, GameScreenId.REGISTRATIONS);
         add(doors).left().growX().padTop(UiTheme.space("lg")).row();
 
-        VisTable columns = new VisTable(true);
-        columns.add(business(save)).top().left().growX().uniformX().padRight(UiTheme.space("xl"));
-        columns.add(BriefsPanel.panel(save, currentClub, Futtoboru.randomOf(game), menuManager,
-                this::updateDynamicComponents)).top().left().growX().uniformX();
+        // FIX-RED-1210c: the two panels stack when the content panel is too narrow for both (1280x720 clipped by 8)
+        VisTable columns = new com.rndmodgames.futtoboru.ui.SideBySide(business(save),
+                BriefsPanel.panel(save, currentClub, Futtoboru.randomOf(game), menuManager,
+                        this::updateDynamicComponents), UiTheme.space("xl"), 0f, true);
         add(columns).left().growX().padTop(UiTheme.space("lg")).row();
     }
 
