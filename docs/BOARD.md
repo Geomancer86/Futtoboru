@@ -11,7 +11,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| UXP-22 Registrations, Team sheet, Match history (B3 next 1) | BOOK3PRO | `b3/UXP-22` | 2026-12-10 |
+| FIX-1211a (per-country rules, flaky New Career test, empty Registrations) | BOOK3PRO | `b3/FIX-1211a` | 2026-12-11 |
 | UXP-23 Competitions, History, Laws (B3 next 1) | BOOK3PRO | `b3/UXP-23` | 2026-12-10 |
 | UXP-24 Unpolished screens, top 3 (B3 next 1) | BOOK3PRO | `b3/UXP-24` | 2026-12-10 |
 
