@@ -17,6 +17,7 @@ import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.ui.UiTheme;
 import com.rndmodgames.futtoboru.ui.UiTooltips;
 import com.rndmodgames.futtoboru.ui.WrapLabel;
+import com.rndmodgames.localization.GameFormat;
 import com.rndmodgames.localization.LanguageModLoader;
 
 /**
@@ -114,9 +115,26 @@ public final class ClubActions {
         VisTable buttons = new VisTable(true);
         boolean jobless = game.getOwner() != null && game.getOwner().getCurrentClubId() == null;
         String why;
+        com.rndmodgames.futtoboru.data.Match meet = nextAgainst(game, club);
+        int watched = watchedMen(game, club);
+        boolean squadSecondary = false;
+        boolean postsSecondary = false;
         if (jobless && toPosts != null) {
             buttons.add(button(t("uxp_club_posts"), PRIMARY, true, "tip_uxp_club_posts", toPosts));
             why = LanguageModLoader.format("uxp_club_why_jobless", club.getName());
+        } else if (meet != null && menu != null) { // UXP-26: they are the next opponent
+            boolean home = game.getCurrentClub().getId().equals(meet.getHomeClubId());
+            String date = meet.getMatchDateTime() == null ? "-" : GameFormat.mediumDate(meet.getMatchDateTime().toLocalDate());
+            buttons.add(button(LanguageModLoader.format(home ? "uxp26_club_meet_home" : "uxp26_club_meet_away",
+                    club.getName(), date), PRIMARY, true, "tip_uxp26_club_meet",
+                    () -> menu.setActiveMainScreen(GameScreenId.MAIN_SQUAD)));
+            why = LanguageModLoader.format("uxp26_club_why_meet", club.getName(), date);
+            squadSecondary = toSquad != null;
+        } else if (watched > 0 && menu != null) { // UXP-26: men of theirs on your list
+            buttons.add(button(LanguageModLoader.format("uxp26_club_watch", watched), PRIMARY, true,
+                    "tip_uxp26_club_watch", () -> menu.setActiveMainScreen(GameScreenId.SHORTLIST)));
+            why = LanguageModLoader.format("uxp26_club_why_watch", club.getName());
+            squadSecondary = toSquad != null;
         } else if (toSquad != null) {
             buttons.add(button(t("uxp_club_squad"), PRIMARY, true, "tip_uxp_club_squad", toSquad));
             why = LanguageModLoader.format("uxp_club_why_squad", club.getName());
@@ -125,10 +143,83 @@ public final class ClubActions {
                     () -> menu.setActiveMainScreen(GameScreenId.CANDIDATES)));
             why = LanguageModLoader.format("uxp_club_why_no_squad", club.getName());
         }
+        if (squadSecondary) {
+            buttons.add(button(t("uxp_club_squad"), SECONDARY, false, "tip_uxp_club_squad", toSquad));
+        }
+        postsSecondary = !jobless && toPosts != null;
+        if (postsSecondary) { // UXP-26: staff as a link too
+            buttons.add(button(t("uxp26_club_staff"), STAFF, false, "tip_uxp26_club_staff", toPosts));
+        }
         if (league != null && menu != null) {
             buttons.add(button(LanguageModLoader.format("uxp_club_league", league.getName()), SECONDARY, false,
                     "tip_uxp_club_league", () -> EntityLink.openLeague(menu, league)));
         }
-        return withWhy(buttons, why);
+        VisTable card = withWhy(buttons, why);
+        addJudged(card, game, club, league, menu);
+        return card;
+    }
+
+    /** UXP-26: the name of the staff button, of the judged line and of the chairman's link (tests) */
+    public static final String STAFF = "club-staff";
+    public static final String WORDS = "club-words";
+    public static final String CHAIR = "club-chair";
+
+    /** UXP-26: the player's club's next unplayed match against {@code club}, or null */
+    public static com.rndmodgames.futtoboru.data.Match nextAgainst(SaveGame game, Club club) {
+        Club own = game.getCurrentClub();
+        if (own == null || club == null || club.getId() == null || own.getId() == null || own.getId().equals(club.getId())
+                || own.getScheduledMatches() == null) {
+            return null;
+        }
+        com.rndmodgames.futtoboru.data.Match best = null;
+        for (com.rndmodgames.futtoboru.data.Match m : own.getScheduledMatches()) {
+            if (m == null || Boolean.TRUE.equals(m.getIsPlayed())
+                    || m.getMatchDateTime() == null) {
+                continue;
+            }
+            boolean ours = club.getId().equals(m.getHomeClubId()) || club.getId().equals(m.getAwayClubId());
+            if (ours && (best == null || m.getMatchDateTime().isBefore(best.getMatchDateTime()))) {
+                best = m;
+            }
+        }
+        return best;
+    }
+
+    /** UXP-26: how many of the club's men are on the player's list */
+    public static int watchedMen(SaveGame game, Club club) {
+        int n = 0;
+        if (club == null || club.getId() == null || game.getShortlist() == null) {
+            return 0;
+        }
+        for (com.rndmodgames.futtoboru.data.recruitment.ShortlistEntry e : game.getShortlist()) {
+            if (e != null && club.getId().equals(e.getClub()) && e.isListed()) {
+                n++;
+            }
+        }
+        return n;
+    }
+
+    /** UXP-26: standing, ground and money as words with stars (against the club's league) and the man in the chair */
+    private static void addJudged(VisTable card, SaveGame game, Club club, League league, MainMenuManager menu) {
+        List<Club> peers = league != null && league.getLeagueClubs() != null && league.getLeagueClubs().size() > 1
+                ? league.getLeagueClubs() : game.getAllClubs();
+        com.rndmodgames.futtoboru.engine.club.StartClubWords.Card words =
+                com.rndmodgames.futtoboru.engine.club.StartClubWords.of(club, peers == null ? List.of(club) : peers);
+        WrapLabel line = new WrapLabel(words.line());
+        line.setName(WORDS);
+        card.add(line).left().row();
+        com.rndmodgames.futtoboru.data.ClubCommittee committee = club.getCommittee();
+        com.rndmodgames.futtoboru.data.CommitteeMember chair = committee == null || committee.getMembers() == null ? null
+                : CommitteeBodies.chair(committee.getMembers());
+        if (chair != null) {
+            String kind = CommitteeBodies.kindOf(game, club);
+            VisTable row = new VisTable(true);
+            row.add(new WrapLabel(t(CommitteeBodies.roleKey(kind, chair.getRole())) + ":")).left();
+            com.badlogic.gdx.scenes.scene2d.ui.Label who = EntityLink.toPerson(menu,
+                    com.rndmodgames.futtoboru.engine.committee.CommitteeFolk.personOf(club, chair), chair.getFullName());
+            who.setName(CHAIR);
+            row.add(who).left();
+            card.add(row).left().row();
+        }
     }
 }

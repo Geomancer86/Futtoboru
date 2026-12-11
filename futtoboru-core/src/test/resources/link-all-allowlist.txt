@@ -9,4 +9,3 @@ tables/recruitment/BoysCard.java=2
 tables/recruitment/CandidatesScreenTable.java=1
 tables/recruitment/RegistrationsScreenTable.java=1
 tables/recruitment/ShortlistScreenTable.java=1
-tables/season/SeasonPageScreenTable.java=1
