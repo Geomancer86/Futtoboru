@@ -634,23 +634,56 @@ public final class SplitYear {
         return true;
     }
 
-    /** the Regional's edition: its groups from the rows' clubs that are in the world, and their home-and-away matches */
-    private static CompetitionEdition openRegional(SaveGame game, Competition record, Qualification.Rule entry, int year,
-            RegionalStage stage, LocalDate by) {
+    /**
+     * ARG67-20: the Regional's groups (group stage {@code G<letter>} to its clubs, in group order) from its entry rule:
+     * the clubs an {@code INVITATION} edge names that are in the world, then the clubs a {@code LEAGUE_PLACE} edge
+     * earns (its league's places in the season it reads, {@link Qualification#resolve}), each into the edge's group.
+     * Every club placed is put in {@code picks} with the edge that placed it (the route goals read them).
+     */
+    static Map<String, List<Long>> regionalGroups(Qualification.Rule entry, int year, Function<String, Long> club,
+            Qualification.Outcomes world, Map<Long, Qualification.Edge> picks) {
         Map<String, List<Long>> groups = new java.util.TreeMap<>();
-        Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
         for (Qualification.Edge e : entry.edges(Qualification.INVITATION)) {
-            if (e.stage() == null || e.stage().length() < 2 || e.clubs() == null) {
+            if (!isGroup(e.stage()) || e.clubs() == null) {
                 continue;
             }
             for (String d : e.clubs()) {
-                Long c = worldClub(game, d);
+                Long c = club.apply(d);
                 if (c != null) {
                     groups.computeIfAbsent(e.stage(), k -> new ArrayList<>()).add(c);
                     picks.putIfAbsent(c, e);
                 }
             }
         }
+        List<Qualification.Edge> earned = new ArrayList<>();
+        for (Qualification.Edge e : entry.edges(Qualification.LEAGUE_PLACE)) {
+            if (isGroup(e.stage())) {
+                earned.add(e);
+            }
+        }
+        if (!earned.isEmpty()) {
+            Qualification.Rule leagues = new Qualification.Rule(entry.to(), entry.from(), entry.until(),
+                    entry.qualificationDay(), earned, entry.constraints(), entry.excludeIfIn(), entry.fallback(), null,
+                    entry.closed());
+            Qualification.resolve(leagues, world, year, c -> !picks.containsKey(c), 0).picks().forEach((c, e) -> {
+                groups.computeIfAbsent(e.stage(), k -> new ArrayList<>()).add(c);
+                picks.putIfAbsent(c, e);
+            });
+        }
+        return groups;
+    }
+
+    /** a group stage of the Regional: {@code G} then its letter */
+    private static boolean isGroup(String stage) {
+        return stage != null && stage.length() >= 2;
+    }
+
+    /** the Regional's edition: its groups from the rows' clubs that are in the world, and their home-and-away matches */
+    private static CompetitionEdition openRegional(SaveGame game, Competition record, Qualification.Rule entry, int year,
+            RegionalStage stage, LocalDate by) {
+        Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
+        Map<String, List<Long>> groups = regionalGroups(entry, year, d -> worldClub(game, d),
+                new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null, null, null), picks);
         com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, picks); // ARG67-10b
         if (groups.isEmpty()) {
             return null;
