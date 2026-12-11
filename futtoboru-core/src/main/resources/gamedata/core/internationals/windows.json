@@ -1,20 +1,69 @@
 [
   {
-    "id": "win-afa-1965-friendly",
+    "id": "win-afa-1965-jun",
     "body": "argentine-association-football-league",
-    "from": "1965-06-01",
-    "until": "1965-08-01",
+    "from": "1965-06-03",
+    "until": "1965-06-10",
     "kind": "friendly",
     "months": [
-      6,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1965/brazil-argentina/",
+      "https://albicelestes.com/1965/france-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): France 3 Jun; Brazil 9 Jun. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1965-jul",
+    "body": "argentine-association-football-league",
+    "from": "1965-07-14",
+    "until": "1965-07-22",
+    "kind": "friendly",
+    "months": [
       7
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1965/argentina-chile/",
+      "https://albicelestes.com/1965/chile-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "https://www.rsssf.org/tablesd/dittborndet.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 14 Jul; Chile 21 Jul. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1965-dec",
+    "body": "argentine-association-football-league",
+    "from": "1965-12-01",
+    "until": "1965-12-02",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1965/argentina-russia/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Soviet Union 1 Dec. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-afa-1966-europe-tour",
@@ -37,112 +86,535 @@
     "notes": "NAT-D-ARG-FIX (D88): the 1966 pre-World Cup Europe tour ('desastrosa', 0-3 v Italy; AFA interventor Valentin Suarez travelled). Printed dates: Copenhagen 17 Jun (RSSSF unofficial list, one read), Turin 22 Jun v Italy (official, two reads), Vienna 25 Jun (one read), Krems 29 Jun (one read): the tour spans at least 17-29 Jun 1966 (sourced). The start before 17 Jun is not printed: 12 Jun (the day after the 11 Jun friendly v Poland in Buenos Aires) is a placeholder (D30); the old 1 May-21 Jun span was wrong at the end. The World Cup opened 13 Jul. maxMatches 4 = the four printed games."
   },
   {
-    "id": "win-afa-1967-friendly",
+    "id": "win-afa-1967-aug",
     "body": "argentine-association-football-league",
-    "from": "1967-06-01",
-    "until": "1967-08-01",
+    "from": "1967-08-15",
+    "until": "1967-08-23",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      8
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1967/chile-argentina/",
+      "https://albicelestes.com/1967/mexico-argentina-2/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 15 Aug; Mexico 22 Aug. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-afa-1968-friendly",
+    "id": "win-afa-1967-oct",
     "body": "argentine-association-football-league",
-    "from": "1968-06-01",
-    "until": "1968-08-01",
+    "from": "1967-10-13",
+    "until": "1967-10-14",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      10
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1967/paraguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 13 Oct. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-afa-1969-friendly",
+    "id": "win-afa-1967-nov",
     "body": "argentine-association-football-league",
-    "from": "1969-06-01",
-    "until": "1969-08-01",
+    "from": "1967-11-08",
+    "until": "1967-11-09",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1967/chile-argentina-2/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 8 Nov. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-afa-1970-friendly",
+    "id": "win-afa-1968-may",
     "body": "argentine-association-football-league",
-    "from": "1970-06-01",
-    "until": "1970-08-01",
+    "from": "1968-05-15",
+    "until": "1968-05-16",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1968/paraguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 15 May. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-afa-1971-friendly",
+    "id": "win-afa-1968-jun",
     "body": "argentine-association-football-league",
-    "from": "1971-06-01",
-    "until": "1971-08-01",
+    "from": "1968-06-05",
+    "until": "1968-06-06",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1968/argentina-uruguay/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Uruguay 5 Jun. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-afa-1972-friendly",
+    "id": "win-afa-1968-jun-2",
     "body": "argentine-association-football-league",
-    "from": "1972-06-01",
-    "until": "1972-08-01",
+    "from": "1968-06-20",
+    "until": "1968-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1968/uruguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Uruguay 20 Jun. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1968-aug",
+    "body": "argentine-association-football-league",
+    "from": "1968-08-07",
+    "until": "1968-08-12",
+    "kind": "friendly",
+    "months": [
+      8
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) friendly window, June-July: the research found no AFA window; the 1965, 1966 and 1969 league rounds leave a gap in July-August (RES-NAT-ARG2)."
+    "confidence": "low",
+    "sources": [
+      "https://albicelestes.com/1968/brazil-argentina-2/",
+      "https://albicelestes.com/1968/brazil-argentina/",
+      "https://www.rsssf.org/tablesa/arg-unoff-intres-det.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Brazil (RSSSF official list) / Rio de Janeiro Combined (RSSSF unofficial list) 7 Aug; Brazil (RSSSF official list) / Minas Gerais Select (RSSSF unofficial list) 11 Aug. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1968-aug-2",
+    "body": "argentine-association-football-league",
+    "from": "1968-08-29",
+    "until": "1968-09-02",
+    "kind": "friendly",
+    "months": [
+      8,
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1968/peru-argentina-2/",
+      "https://albicelestes.com/1968/peru-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Peru 29 Aug; Peru 1 Sep. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1968-nov",
+    "body": "argentine-association-football-league",
+    "from": "1968-11-27",
+    "until": "1968-12-05",
+    "kind": "friendly",
+    "months": [
+      11,
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1968/argentina-chile/",
+      "https://albicelestes.com/1968/chile-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "https://www.rsssf.org/tablesd/dittborndet.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 27 Nov; Chile 4 Dec. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1968-dec",
+    "body": "argentine-association-football-league",
+    "from": "1968-12-17",
+    "until": "1968-12-23",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1968/argentina-poland/",
+      "https://albicelestes.com/1968/argentina-serbia/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Poland 17 Dec; Yugoslavia 22 Dec. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1969-mar",
+    "body": "argentine-association-football-league",
+    "from": "1969-03-19",
+    "until": "1969-03-20",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1969/argentina-paraguay/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 19 Mar. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1969-apr",
+    "body": "argentine-association-football-league",
+    "from": "1969-04-09",
+    "until": "1969-04-10",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1969/paraguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 9 Apr. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1969-may",
+    "body": "argentine-association-football-league",
+    "from": "1969-05-28",
+    "until": "1969-05-29",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1969/chile-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 28 May. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1969-jun",
+    "body": "argentine-association-football-league",
+    "from": "1969-06-11",
+    "until": "1969-06-12",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1969/argentina-chile/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 11 Jun. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1970-mar",
+    "body": "argentine-association-football-league",
+    "from": "1970-03-04",
+    "until": "1970-03-09",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1970/brazil-argentina-2/",
+      "https://albicelestes.com/1970/brazil-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Brazil 4 Mar; Brazil 8 Mar. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1970-apr",
+    "body": "argentine-association-football-league",
+    "from": "1970-04-08",
+    "until": "1970-04-16",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1970/argentina-uruguay/",
+      "https://albicelestes.com/1970/uruguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Uruguay 8 Apr; Uruguay 15 Apr. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1970-oct",
+    "body": "argentine-association-football-league",
+    "from": "1970-10-22",
+    "until": "1970-10-23",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1970/paraguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 22 Oct. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1971-jan",
+    "body": "argentine-association-football-league",
+    "from": "1971-01-08",
+    "until": "1971-01-14",
+    "kind": "friendly",
+    "months": [
+      1
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1971/argentina-france-2/",
+      "https://albicelestes.com/1971/argentina-france/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): France 8 Jan; France 13 Jan. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1971-jul",
+    "body": "argentine-association-football-league",
+    "from": "1971-07-04",
+    "until": "1971-07-22",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1971/argentina-paraguay/",
+      "https://albicelestes.com/1971/argentina-uruguay/",
+      "https://albicelestes.com/1971/chile-argentina/",
+      "https://albicelestes.com/1971/paraguay-argentina/",
+      "https://albicelestes.com/1971/uruguay-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "https://www.rsssf.org/tablesd/dittborndet.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 4 Jul; Paraguay 9 Jul; Uruguay 14 Jul; Uruguay 18 Jul; Chile 21 Jul. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1971-jul-2",
+    "body": "argentine-association-football-league",
+    "from": "1971-07-28",
+    "until": "1971-08-05",
+    "kind": "friendly",
+    "months": [
+      7,
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1971/argentina-brazil-2/",
+      "https://albicelestes.com/1971/argentina-brazil/",
+      "https://albicelestes.com/1971/argentina-chile/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "https://www.rsssf.org/tablesd/dittborndet.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Brazil 28 Jul; Brazil 31 Jul; Chile 4 Aug. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1972-may",
+    "body": "argentine-association-football-league",
+    "from": "1972-05-25",
+    "until": "1972-06-01",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1972/argentina-paraguay/",
+      "https://albicelestes.com/1972/chile-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "https://www.rsssf.org/tablesd/dittborndet.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Paraguay 25 May; Chile 31 May. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1972-sep",
+    "body": "argentine-association-football-league",
+    "from": "1972-09-27",
+    "until": "1972-09-28",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1972/argentina-chile/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html",
+      "https://www.rsssf.org/tablesd/dittborndet.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Chile 27 Sep. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1972-oct",
+    "body": "argentine-association-football-league",
+    "from": "1972-10-11",
+    "until": "1972-10-12",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1972/spain-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Spain 11 Oct. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-afa-1972-oct-2",
+    "body": "argentine-association-football-league",
+    "from": "1972-10-25",
+    "until": "1972-10-26",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RES_NAT_ARG6572.md (RES-NAT-ARG6572, D88)",
+      "https://albicelestes.com/1972/peru-argentina/",
+      "https://en.wikipedia.org/wiki/Argentina_national_football_team_results_(1960%E2%80%931979)",
+      "https://www.rsssf.org/tablesa/arg-intres.html"
+    ],
+    "notes": "NAT-D-WIN6572 (D88): the window is drawn around the printed match dates of lineups.json/home_championship.json (opponent, day): Peru 25 Oct. Replaces the 1 Jun-1 Aug month slot (61 days); chain gap 10 days, at most 21 days. assembleDays and releaseDays are placeholders (D30)."
   },
   {
     "id": "win-faw-1965-friendly",
     "body": "fa-wales",
     "from": "1965-05-15",
-    "until": "1965-07-01",
+    "until": "1965-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -153,13 +625,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-faw-1966-friendly",
     "body": "fa-wales",
     "from": "1966-05-15",
-    "until": "1966-07-01",
+    "until": "1966-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -170,13 +642,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-faw-1967-friendly",
     "body": "fa-wales",
     "from": "1967-05-15",
-    "until": "1967-07-01",
+    "until": "1967-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -187,13 +659,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-faw-1968-friendly",
     "body": "fa-wales",
     "from": "1968-05-15",
-    "until": "1968-07-01",
+    "until": "1968-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -204,7 +676,7 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-faw-1969-home-championship",
@@ -246,7 +718,7 @@
     "id": "win-faw-1971-friendly",
     "body": "fa-wales",
     "from": "1971-05-15",
-    "until": "1971-07-01",
+    "until": "1971-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -257,13 +729,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-faw-1972-friendly",
     "body": "fa-wales",
     "from": "1972-05-15",
-    "until": "1972-07-01",
+    "until": "1972-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -274,7 +746,7 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-fa-1965-tour",
@@ -480,7 +952,7 @@
     "id": "win-fa-1971-friendly",
     "body": "football-association",
     "from": "1971-05-15",
-    "until": "1971-07-01",
+    "until": "1971-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -491,13 +963,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-fa-1972-friendly",
     "body": "football-association",
     "from": "1972-05-15",
-    "until": "1972-07-01",
+    "until": "1972-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -508,13 +980,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-ifa-1965-friendly",
     "body": "irish-fa",
     "from": "1965-05-15",
-    "until": "1965-07-01",
+    "until": "1965-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -525,13 +997,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-ifa-1966-friendly",
     "body": "irish-fa",
     "from": "1966-05-15",
-    "until": "1966-07-01",
+    "until": "1966-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -542,13 +1014,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-ifa-1967-friendly",
     "body": "irish-fa",
     "from": "1967-05-15",
-    "until": "1967-07-01",
+    "until": "1967-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -559,13 +1031,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-ifa-1968-friendly",
     "body": "irish-fa",
     "from": "1968-05-15",
-    "until": "1968-07-01",
+    "until": "1968-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -576,7 +1048,7 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-ifa-1969-home-championship",
@@ -618,7 +1090,7 @@
     "id": "win-ifa-1971-friendly",
     "body": "irish-fa",
     "from": "1971-05-15",
-    "until": "1971-07-01",
+    "until": "1971-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -629,13 +1101,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-ifa-1972-friendly",
     "body": "irish-fa",
     "from": "1972-05-15",
-    "until": "1972-07-01",
+    "until": "1972-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -646,13 +1118,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-sfa-1965-friendly",
     "body": "scottish-fa",
     "from": "1965-05-15",
-    "until": "1965-07-01",
+    "until": "1965-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -663,7 +1135,7 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-sfa-1966-may",
@@ -832,7 +1304,7 @@
     "id": "win-sfa-1971-friendly",
     "body": "scottish-fa",
     "from": "1971-05-15",
-    "until": "1971-07-01",
+    "until": "1971-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -843,13 +1315,13 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-sfa-1972-friendly",
     "body": "scottish-fa",
     "from": "1972-05-15",
-    "until": "1972-07-01",
+    "until": "1972-06-05",
     "kind": "friendly",
     "months": [
       5,
@@ -860,7 +1332,7 @@
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 15 May-5 Jun (was 15 May-1 Jul, 47 days: a month slot, not drawn round match dates); no printed match of this body in the year is held in lineups.json/home_championship.json, so the slot stays a guess, at most 21 days."
   },
   {
     "id": "win-fa-1946-sep",
@@ -11961,272 +12433,256 @@
     "id": "win-cbd-1965-friendly",
     "body": "cbd",
     "from": "1965-06-01",
-    "until": "1965-08-01",
+    "until": "1965-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1966-friendly",
     "body": "cbd",
     "from": "1966-06-01",
-    "until": "1966-08-01",
+    "until": "1966-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1967-friendly",
     "body": "cbd",
     "from": "1967-06-01",
-    "until": "1967-08-01",
+    "until": "1967-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1968-friendly",
     "body": "cbd",
     "from": "1968-06-01",
-    "until": "1968-08-01",
+    "until": "1968-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1969-friendly",
     "body": "cbd",
     "from": "1969-06-01",
-    "until": "1969-08-01",
+    "until": "1969-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1970-friendly",
     "body": "cbd",
     "from": "1970-06-01",
-    "until": "1970-08-01",
+    "until": "1970-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1971-friendly",
     "body": "cbd",
     "from": "1971-06-01",
-    "until": "1971-08-01",
+    "until": "1971-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-cbd-1972-friendly",
     "body": "cbd",
     "from": "1972-06-01",
-    "until": "1972-08-01",
+    "until": "1972-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1965-friendly",
     "body": "auf",
     "from": "1965-06-01",
-    "until": "1965-08-01",
+    "until": "1965-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1966-friendly",
     "body": "auf",
     "from": "1966-06-01",
-    "until": "1966-08-01",
+    "until": "1966-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1967-friendly",
     "body": "auf",
     "from": "1967-06-01",
-    "until": "1967-08-01",
+    "until": "1967-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1968-friendly",
     "body": "auf",
     "from": "1968-06-01",
-    "until": "1968-08-01",
+    "until": "1968-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1969-friendly",
     "body": "auf",
     "from": "1969-06-01",
-    "until": "1969-08-01",
+    "until": "1969-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1970-friendly",
     "body": "auf",
     "from": "1970-06-01",
-    "until": "1970-08-01",
+    "until": "1970-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1971-friendly",
     "body": "auf",
     "from": "1971-06-01",
-    "until": "1971-08-01",
+    "until": "1971-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   },
   {
     "id": "win-auf-1972-friendly",
     "body": "auf",
     "from": "1972-06-01",
-    "until": "1972-08-01",
+    "until": "1972-06-21",
     "kind": "friendly",
     "months": [
-      6,
-      7
+      6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
     "confidence": "placeholder",
     "sources": [],
-    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
   }
 ]
