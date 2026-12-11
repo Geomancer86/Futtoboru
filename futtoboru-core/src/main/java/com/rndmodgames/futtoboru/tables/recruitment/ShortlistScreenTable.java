@@ -102,13 +102,34 @@ public class ShortlistScreenTable extends VisTable {
         VisLabel hint = new WrapLabel(text("shortlist_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        // UXP-24: the action, the notes and the controls are three cards that sit side by side where the window is wide
+        com.rndmodgames.futtoboru.ui.CardFlow head = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(720f);
+        VisTable notes = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        notes.add(hint).left().growX().minWidth(WrapLabel.narrowest()).row();
         // REC-READ: the order of the steps, once, above the list
         VisLabel steps = new WrapLabel(text("rec_read_steps_order"));
         steps.setWrap(true);
         steps.setName("rec-read-steps");
         steps.setColor(UiTheme.color("text.secondary"));
-        this.add(steps).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        VisTable stepsCard = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        stepsCard.add(steps).left().growX().minWidth(WrapLabel.narrowest()).row();
+
+        // UXP-24: the one thing to do first, with why
+        head.with(ShortlistActions.card(ShortlistActions.pick(save, currentClub, list, today),
+                () -> {
+                    if (menuManager != null) {
+                        menuManager.setActiveMainScreen(GameScreenId.CANDIDATES);
+                    }
+                }, man -> {
+                    selected = man.getId();
+                    updateDynamicComponents();
+                }, man -> {
+                    signing = man.getId();
+                    updateDynamicComponents();
+                }));
+        head.with(notes);
+        head.with(stepsCard);
 
         VisTable top = new VisTable(true);
         VisTextButton back = new VisTextButton(text("shortlist_back"));
@@ -127,6 +148,7 @@ public class ShortlistScreenTable extends VisTable {
         top.add(count).left();
         top.add(PerceptionCard.toggle(game.getSession(), this::updateDynamicComponents)).left()
                 .padLeft(UiTheme.space("lg"));
+        this.add(head).growX().left().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
         this.add(top).left().row();
         this.add(controls.filterBar(this::updateDynamicComponents, today.toLocalDate(), // POS-c
                 com.rndmodgames.futtoboru.engine.country.CountryContext.of(currentClub))).left().row();
@@ -135,9 +157,10 @@ public class ShortlistScreenTable extends VisTable {
         for (ShortlistEntry e : list) {
             Player p = Shortlists.manOrClub(save, e.getPlayer());
             if (p != null && p.getPerson() != null && e.getPlayer().equals(selected)) {
-                content.add(PerceptionCard.card(game.getSession(), CandidateSourcesText.name(p.getPerson()), p,
-                        Perception.report(save, p, game.random()), this::updateDynamicComponents)).left()
-                        .padBottom(UiTheme.space("lg")).row();
+                VisTable report = PerceptionCard.card(game.getSession(), CandidateSourcesText.name(p.getPerson()), p,
+                        Perception.report(save, p, game.random()), this::updateDynamicComponents);
+                report.setName(REPORT_NAME);
+                content.add(report).left().padBottom(UiTheme.space("lg")).row();
             }
         }
         for (ShortlistEntry e : list) {
@@ -159,18 +182,30 @@ public class ShortlistScreenTable extends VisTable {
             if (view == null) {
                 signing = null;
             } else {
+                view.setName(SIGNING_NAME);
                 content.add(view).left().padBottom(UiTheme.space("lg")).row();
             }
         }
         content.add(com.rndmodgames.futtoboru.ui.UiFit.fit(rows(save, list, today))).left().top().row();
-        content.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top()
-                .padTop(UiTheme.space("lg")).row();
-        content.add(adverts(save, today)).left().top().padTop(UiTheme.space("lg")).row();
+        // UXP-24: the approaches and the adverts are cards that sit side by side where the window is wide
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(780f);
+        VisTable approaches = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        approaches.add(SigningForm.approaches(save, currentClub, today, this::updateDynamicComponents)).left().top();
+        flow.with(approaches);
+        VisTable adverts = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        adverts.add(adverts(save, today)).left().top();
+        flow.with(adverts);
+        content.add(flow).growX().left().top().padTop(UiTheme.space("lg")).row();
         VisScrollPane scroll = UiScroll.vertical(content);
         scroll.setFadeScrollBars(false);
         this.add(scroll).grow().row();
         this.align(Align.top);
     }
+
+    /** the actor names of the open report and signing view (the headless tests find them) */
+    public static final String REPORT_NAME = "sl-report-card";
+    public static final String SIGNING_NAME = "sl-signing-view";
 
     /** ROLL-FLOW: the heading index of the source column, and how many headings stack in it (source, suggested, since) */
     static final int SOURCE_COL = 4;
@@ -253,7 +288,10 @@ public class ShortlistScreenTable extends VisTable {
             String playsFor = c != null && c.getPlaysFor() != null ? c.getPlaysFor() : text("candidates_no_club");
             // ROLL-FLOW: the free-text columns wrap in a narrow column; the source, who suggested him and since
             // when are stacked in one (see the headings)
-            rows.add(WrapLabel.wrapped(playsFor)).left().width(UiTheme.size("col.number"));
+            Club playsForClub = person.getCurrentClubId() == null ? null : save.getClubById(person.getCurrentClubId());
+            rows.add(playsForClub != null && playsFor.equals(playsForClub.getName()) // UXP-24: his club is a link
+                    ? com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, playsForClub, playsFor)
+                    : WrapLabel.wrapped(playsFor)).left().width(UiTheme.size("col.number"));
             VisTable source = new VisTable();
             source.add(WrapLabel.wrapped(CandidateSourcesText.source(e))).left().width(UiTheme.size("col.long")).row();
             VisLabel by = WrapLabel.wrapped(CandidateSourcesText.suggestedBy(e));
