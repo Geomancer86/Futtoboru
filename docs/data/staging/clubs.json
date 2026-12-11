@@ -95253,5 +95253,30 @@
     "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970, 1972). Town: Punta Alta, Buenos Aires. Founded 3 Apr 1920 (es Wikipedia club article).",
     "fullName": "Club Rosario Puerto Belgrano",
     "founded": 1920
+  },
+  {
+    "id": "boca-juniors-mendoza",
+    "name": "Boca Juniors (Mendoza)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza1967.html"
+    ],
+    "notes": "ARG67-21 (D85): printed 'Boca Juniors' in the Liga Mendocina 1967 final table (https://rsssf.org/tablesa/arg-mendoza1967.html; research id boca-juniors-mendoza-ar-unresolved, RB3-ARG-REG67B, one read: unverified). Province Mendoza; town, founding, colours and ground not printed. Research note: Printed \"Boca Juniors\" in the Liga Mendocina 1967-68 tables (relegated 1968); town not printed, province from the league. Not matched to a staged Boca Juniors."
+  },
+  {
+    "id": "americo-tesorieri-la-rioja",
+    "name": "Américo Tesorieri (La Rioja)",
+    "fullName": "Club Atlético Américo Tesorieri",
+    "founded": 1926,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri",
+      "https://www.rsssf.org/tablesa/argint67.html",
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://www.rsssf.org/tablesa/argcup69.html"
+    ],
+    "notes": "ARG67-21 (D85): the La Rioja club, founded 31 Oct 1926 (es Wikipedia club article; RB3-ARG67F staged it as tesorieri-la-rioja). RSSSF prints 'Tesorieri (La Rioja)' among the Torneo Regional 1967 entrants (group B) and again in 1970; Liga Riojana champion 1967 and 1969 (es Liga Riojana, one read). RB3-ARG-CLUBIDS2 rules two clubs: this one and Club Deportivo Americo Tesorieri of Catamarca (1933, americo-tesorieri-catamarca, the Copa Argentina 1969 region A club); the Copa 1969 region C club that met San Lorenzo is this one. Not yet in a pack: the Liga Riojana is not a league of the game and its 1967 club list is not printed; the group B edge of the Torneo Regional 1967 (qualification.json) is ARG67-20's. Ground not printed."
   }
 ]

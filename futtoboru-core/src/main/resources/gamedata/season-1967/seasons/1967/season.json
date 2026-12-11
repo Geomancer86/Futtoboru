@@ -289,6 +289,29 @@
         "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
       ],
       "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); the 1967 champion is not read for this league."
+    },
+    {
+      "id": "liga-mendocina-primera-1967",
+      "competition": "liga-mendocina-primera",
+      "name": "1967 Liga Mendocina",
+      "participants": [
+        "club-sportivo-independiente-rivadavia",
+        "club-atletico-san-martin-mendoza",
+        "godoy-cruz-antonio-tomba",
+        "huracan-las-heras-mendoza",
+        "andes-talleres-mendoza",
+        "club-deportivo-maipu",
+        "atletico-argentino-mendoza",
+        "lujan-sport-club-mendoza",
+        "gimnasia-y-esgrima-de-mendoza",
+        "boca-juniors-mendoza",
+        "gutierrez-sport-club-mendoza",
+        "atletico-palmira-mendoza"
+      ],
+      "sources": [
+        "https://rsssf.org/tablesa/arg-mendoza1967.html"
+      ],
+      "notes": "ARG67-21 (D85): the 12 clubs of the printed 1967 first-division final table, in table order (https://rsssf.org/tablesa/arg-mendoza1967.html; RB3-ARG-REG67B, one read: unverified); champion Independiente Rivadavia (49 points from 33). Every club is in the world, so the league is played in full."
     }
   ],
   "countryTiers": {
