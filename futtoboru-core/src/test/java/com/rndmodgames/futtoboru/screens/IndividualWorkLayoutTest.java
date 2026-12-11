@@ -132,8 +132,9 @@ class IndividualWorkLayoutTest extends SaveScreenHarness {
         VisSelectBox<String> man = find("indMan");
         man.setSelectedIndex(man.getItems().size - 1);
         frame();
-        pressAndFrame(find("indSet"));
-        assertNotNull(find("indRefused"), "the refusal in words");
+        // UXP-18: the refusal is shown up front: Set is greyed and the why line says it in words
+        assertTrue(((com.badlogic.gdx.scenes.scene2d.ui.Button) find("indSet")).isDisabled(), "Set is greyed");
+        assertNotNull(find("lockwhy.ind"), "the refusal in words");
         assertEquals(IndividualTraining.maxMen(), mine.getTraining().getIndividual().size());
         assertSound("full");
     }

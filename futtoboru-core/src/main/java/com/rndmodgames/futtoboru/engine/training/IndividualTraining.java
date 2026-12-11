@@ -250,6 +250,27 @@ public final class IndividualTraining {
 
     // -------------------------------------------------------------------------------------------- set, stop
 
+    /**
+     * UXP-18: why this work cannot be given to this man now (the one check {@link #set} and the Training screen's
+     * greyed Set button both use), or null when it can: not his club's man, goalkeeping practice for a man not in goal,
+     * or {@link #maxMen()} other men already at work of their own.
+     */
+    public static Outcome whyNot(Club club, Player p, String kindId) {
+        Kind k = kind(kindId);
+        if (club == null || p == null || p.getId() == null || k == null || club.getPlayers() == null
+                || !club.getPlayers().contains(p)) {
+            return Outcome.NOT_HIS;
+        }
+        if (k.keeper() && !isKeeper(p)) {
+            return Outcome.KEEPER_ONLY;
+        }
+        int others = 0;
+        for (IndividualWork w : Training.of(club).getIndividual()) {
+            others += p.getId().equals(w.getPlayer()) ? 0 : 1;
+        }
+        return others >= maxMen() ? Outcome.FULL : null;
+    }
+
     /** What became of a request for individual work. */
     public enum Outcome {
         SET, FULL, KEEPER_ONLY, NOT_HIS
@@ -261,22 +282,12 @@ public final class IndividualTraining {
      * when he is not the club's.
      */
     public static Outcome set(Club club, Player p, String kindId, int weeks, LocalDateTime today) {
+        Outcome no = whyNot(club, p, kindId);
+        if (no != null) {
+            return no;
+        }
         Kind k = kind(kindId);
-        if (club == null || p == null || p.getId() == null || k == null || club.getPlayers() == null
-                || !club.getPlayers().contains(p)) {
-            return Outcome.NOT_HIS;
-        }
-        if (k.keeper() && !isKeeper(p)) {
-            return Outcome.KEEPER_ONLY;
-        }
         ClubTraining t = Training.of(club);
-        int others = 0;
-        for (IndividualWork w : t.getIndividual()) {
-            others += p.getId().equals(w.getPlayer()) ? 0 : 1;
-        }
-        if (others >= maxMen()) {
-            return Outcome.FULL;
-        }
         LocalDateTime start = today.toLocalDate().atStartOfDay();
         IndividualWork w = new IndividualWork(p.getId(), kindId, start, weeks > 0 ? start.plusWeeks(weeks) : null);
         IndividualWork old = t.workOf(p.getId());
