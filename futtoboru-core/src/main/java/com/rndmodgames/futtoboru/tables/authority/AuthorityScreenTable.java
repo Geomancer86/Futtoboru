@@ -592,7 +592,16 @@ public class AuthorityScreenTable extends VisTable {
     }
 
     /** the number a rule carries (days, miles, years, money), or "" */
-    static String ruleFigure(RegistrationRule r) {
+    /** UXP-22: the words of a rule's body and of its kind, as the Authorities screen shows them */
+    public static String bodyWord(String body) {
+        return text(BODY_KEY + body);
+    }
+
+    public static String ruleWord(RegistrationRule r) {
+        return text(RULE_KEY + r.getKind().dataId());
+    }
+
+    public static String ruleFigure(RegistrationRule r) {
         if (r.getDays() != null) {
             return LanguageModLoader.format("authority_rule_days", r.getDays());
         }
