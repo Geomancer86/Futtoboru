@@ -289,6 +289,9 @@ public class GameData {
             depths.add(d.id());
         }
         ENUMS.put("league_depth", depths);
+        // ARG67-23: a league mini-tournament's waiting champion and format (MiniTournament)
+        ENUMS.put("mini_champion", new TreeSet<>(Arrays.asList("previous", "current")));
+        ENUMS.put("mini_format", new TreeSet<>(Arrays.asList("knockout", "roundRobin")));
         ENUMS.put("detail_scope", new TreeSet<>(Arrays.asList("start", "T1", "T2", "T3", "T4")));
         ENUMS.put("detail_levels", new TreeSet<>(Arrays.asList("all", "top", "lower", "feeders")));
         // C2-01 (D73): pyramids, competition format blocks, qualification edges (same lists as tools/data/validate.py)
@@ -432,7 +435,13 @@ public class GameData {
                 // C2-16: dated simulation depth (full, quick, digest), read by LeagueDepth
                 "depth", "list:depth_block",
                 // ARG67-19: an edition never finished (the 1970 Copa Argentina): season, stage, dated note
-                "abandoned", "list:cup_abandoned");
+                "abandoned", "list:cup_abandoned",
+                // ARG67-23: a league's dated mini-tournament (the Torneo de los 4), read by MiniTournament
+                "miniTournaments", "list:mini_tournament");
+        spec("mini_tournament", "from", "seasonkey!", "until", "seasonkey", "league", "ref:competition!",
+                "afterRound", "int!", "places", "int!", "champion", "enum:mini_champion!", "format", "enum:mini_format!",
+                "finalLegs", "int!", "holder", "ref:club", "sources", "strs", "confidence", "enum:data_confidence",
+                "notes", "str");
         spec("cup_abandoned", "season", "int!", "after", "str!", "note", "str!", "sources", "strs!",
                 "confidence", "enum:confidence");
         spec("depth_block", "from", "seasonkey!", "until", "seasonkey", "depth", "enum:league_depth!",
@@ -903,7 +912,12 @@ public class GameData {
                 // NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; open, qualifyingOpen = MM-DD)
                 "editionsFrom", "int", "editionsUntil", "int", "cycleYears", "int", "open", "str",
                 "matchdayGapDays", "int", "qualifyingOpen", "str", "qualifyingYearsBefore", "int",
-                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str");
+                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str",
+                // NAT-FMT: a second group stage, the best third-placed sides and the knock-out bracket
+                "secondGroups", "list:tournament_second_group", "bestThirds", "int",
+                "bracket", "list:tournament_bracket");
+        spec("tournament_second_group", "slots", "strs!");
+        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!");
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",

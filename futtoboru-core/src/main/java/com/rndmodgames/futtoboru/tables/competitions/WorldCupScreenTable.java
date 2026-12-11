@@ -131,7 +131,7 @@ public class WorldCupScreenTable extends VisTable {
         headline(save, view, today);
         yourMen(save, view, pad);
         for (WorldCupView.Group g : view.groups()) {
-            VisTable card = NationalUx.card(GROUP_NAME + g.name(), LanguageModLoader.format("wc_group", g.name()));
+            VisTable card = NationalUx.card(GROUP_NAME + g.name(), LanguageModLoader.format(view.secondStageGroup(g.name()) ? "wc_group2" : "wc_group", g.name()));
             card.add(table(g)).left().padTop(UiTheme.space("xxs")).row();
             for (WorldCupView.Line l : g.lines()) {
                 card.add(line(l)).left().growX().minWidth(WrapLabel.narrowest()).row();
@@ -389,6 +389,8 @@ public class WorldCupScreenTable extends VisTable {
 
     private static String stageTitle(String stage) {
         switch (stage) {
+        case "round-of-16":
+            return LanguageModLoader.getValue("wc_stage_round_of_16");
         case "quarter-final":
             return LanguageModLoader.getValue("wc_stage_quarter_final");
         case "semi-final":

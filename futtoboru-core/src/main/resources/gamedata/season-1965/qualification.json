@@ -299,11 +299,19 @@
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
-          "club-sportivo-independiente-rivadavia",
           "club-atletico-san-martin-san-juan",
           "union-la-rioja"
         ],
-        "notes": "Independiente Rivadavia (Mendoza) and San Martin (San Juan) of the 5 printed (also Lafinur of San Luis, Tiro y Gimnasia of Centenario, Union of La Rioja, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "Independiente Rivadavia (Mendoza) and San Martin (San Juan) of the 5 printed (also Lafinur of San Luis, Tiro y Gimnasia of Centenario, Union of La Rioja, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant."
+      },
+      {
+        "source": "PLAYOFF",
+        "competition": "liga-mendocina-torneo-de-los-4",
+        "stage": "GC",
+        "clubs": [
+          "club-sportivo-independiente-rivadavia"
+        ],
+        "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's entrant: the Torneo de los 4 winner v the champion of the season before, two legs. History: Independiente Rivadavia (1967 champion) beat Atletico Argentino 1-0, 0-0."
       },
       {
         "source": "INVITATION",
@@ -322,10 +330,11 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1968_(Argentina)",
+      "https://rsssf.org/tablesa/arg-mendoza68.html"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85, RP-ARG65REG): the 21 league winners of the Torneo Regional 1968 by the printed groups A-D (es Wikipedia Torneo_Regional_1968_(Argentina)); the four group winners (San Martin Tucuman A, Belgrano B, Independiente Rivadavia C, Huracan Ingeniero White D) enter the Nacional, the losing finalists (Central Cordoba SdE, Huracan Corrientes, San Martin San Juan, San Lorenzo MdP) the Promocional (not built). Each edge names the printed clubs that are in the world; a club outside it is simply not there and its group is played by those present, so history's winner is not forced. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Urquiza (Parana) (group GB): no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read; Lafinur (San Luis) (group GC): no club record in staging or the pack; Tiro y Gimnasia (Centenario) (group GC): no club record in staging or the pack. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1968: Comferpet came through a Chubut preliminary v Guillermo Brown (one read, return leg not printed): a provincial play-off, not a league place; it is not modelled. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list."
+    "notes": "ARG67-05b (D85, RP-ARG65REG): the 21 league winners of the Torneo Regional 1968 by the printed groups A-D (es Wikipedia Torneo_Regional_1968_(Argentina)); the four group winners (San Martin Tucuman A, Belgrano B, Independiente Rivadavia C, Huracan Ingeniero White D) enter the Nacional, the losing finalists (Central Cordoba SdE, Huracan Corrientes, San Martin San Juan, San Lorenzo MdP) the Promocional (not built). Each edge names the printed clubs that are in the world; a club outside it is simply not there and its group is played by those present, so history's winner is not forced. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Urquiza (Parana) (group GB): no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read; Lafinur (San Luis) (group GC): no club record in staging or the pack; Tiro y Gimnasia (Centenario) (group GC): no club record in staging or the pack. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1968: Comferpet came through a Chubut preliminary v Guillermo Brown (one read, return leg not printed): a provincial play-off, not a league place; it is not modelled. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list. ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before."
   },
   {
     "to": "argentine-torneo-regional",
@@ -363,10 +372,18 @@
         "stage": "GC",
         "clubs": [
           "club-sportivo-desamparados",
-          "club-atletico-san-martin-mendoza",
           "rioja-juniors-la-rioja"
         ],
-        "notes": "Sportivo Desamparados (San Juan) and San Martin (Mendoza) of the 5 printed (also Rioja Juniors, Pacifico of Mendoza, Juventud Unida of San Luis, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "Sportivo Desamparados (San Juan) and San Martin (Mendoza) of the 5 printed (also Rioja Juniors, Pacifico of Mendoza, Juventud Unida of San Luis, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant."
+      },
+      {
+        "source": "PLAYOFF",
+        "competition": "liga-mendocina-torneo-de-los-4",
+        "stage": "GC",
+        "clubs": [
+          "club-atletico-san-martin-mendoza"
+        ],
+        "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's entrant: the Torneo de los 4 winner v the champion of the season before, two legs. History: San Martin beat Godoy Cruz (1968 champion) 1-1, 2-2, kicks."
       },
       {
         "source": "INVITATION",
@@ -386,10 +403,11 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1969_(Argentina)",
+      "https://rsssf.org/tablesa/arg-mendoza69.html"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85): the 22 league winners of the Torneo Regional 1969 by the printed groups A-D (es Wikipedia Torneo_Regional_1969_(Argentina)); 5 qualified for the Nacional (San Martin Tucuman A, Talleres B, San Martin Mendoza C, San Lorenzo MdP D, and the fifth, Desamparados, by the fifth-place phase among the losing finalists because the Promocional was no longer played). Each edge names the printed clubs that are in the world; the groups are played by those present. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Pacifico (group GC): the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts; Juventud Unida (San Luis) (group GC): RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis). ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1969: RSSSF heads a third stage \"Regional Leagues\" (Mendoza and Cordoba ties) with no rule for the entry. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga)."
+    "notes": "ARG67-05b (D85): the 22 league winners of the Torneo Regional 1969 by the printed groups A-D (es Wikipedia Torneo_Regional_1969_(Argentina)); 5 qualified for the Nacional (San Martin Tucuman A, Talleres B, San Martin Mendoza C, San Lorenzo MdP D, and the fifth, Desamparados, by the fifth-place phase among the losing finalists because the Promocional was no longer played). Each edge names the printed clubs that are in the world; the groups are played by those present. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Pacifico (group GC): the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts; Juventud Unida (San Luis) (group GC): RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis). ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1969: RSSSF heads a third stage \"Regional Leagues\" (Mendoza and Cordoba ties) with no rule for the entry. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before."
   },
   {
     "to": "argentine-torneo-regional",
@@ -452,10 +470,18 @@
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
-          "club-atletico-san-martin-mendoza",
           "all-boys-santa-rosa"
         ],
-        "notes": "group 3: San Martin (Mendoza) of All Boys, Petrolero Argentino, San Martin ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "group 3: San Martin (Mendoza) of All Boys, Petrolero Argentino, San Martin ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant."
+      },
+      {
+        "source": "PLAYOFF",
+        "competition": "liga-mendocina-torneo-de-los-4",
+        "stage": "GC",
+        "clubs": [
+          "club-atletico-san-martin-mendoza"
+        ],
+        "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's entrant: the Torneo de los 4 winner v the champion of the season before, two legs. History: San Martin beat Independiente Rivadavia (1970 champion) 0-0, 2-1 after extra time."
       },
       {
         "source": "INVITATION",
@@ -504,10 +530,11 @@
     "sources": [
       "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)"
+      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1971_(Argentina)",
+      "https://rsssf.org/tablesa/arg-mendoza71.html"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85): the 23 league winners of the Torneo Regional 1971 in 7 groups, two of four and five of three (es Wikipedia Torneo_Regional_1971, two reads); a group letter A-G stands for the printed group number 1-7. Each edge names the printed clubs that are in the world; the groups are played by those present. The seven group winners enter the Nacional (Guarani A. Franco, Don Orione, San Martin Mendoza, Central Cordoba SdE, Juventud Antoniana, Huracan Comodoro Rivadavia, Huracan Ingeniero White). Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Union (Santa Fe) (group GB): a club of the AFA pyramid in the world (club-atletico-union-santa-fe): a second competition on its calendar is not modelled; Petrolero Argentino (group GC): no club record in staging or the pack. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1971: Chubut sent Huracan (Comodoro Rivadavia) by a three-club provincial round robin (one read, rounds 4-6 blank), not a league place; the Comodoro league's Clasificatorio champion was Tiro Federal. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list."
+    "notes": "ARG67-05b (D85): the 23 league winners of the Torneo Regional 1971 in 7 groups, two of four and five of three (es Wikipedia Torneo_Regional_1971, two reads); a group letter A-G stands for the printed group number 1-7. Each edge names the printed clubs that are in the world; the groups are played by those present. The seven group winners enter the Nacional (Guarani A. Franco, Don Orione, San Martin Mendoza, Central Cordoba SdE, Juventud Antoniana, Huracan Comodoro Rivadavia, Huracan Ingeniero White). Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Union (Santa Fe) (group GB): a club of the AFA pyramid in the world (club-atletico-union-santa-fe): a second competition on its calendar is not modelled; Petrolero Argentino (group GC): no club record in staging or the pack. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1971: Chubut sent Huracan (Comodoro Rivadavia) by a three-club provincial round robin (one read, rounds 4-6 blank), not a league place; the Comodoro league's Clasificatorio champion was Tiro Federal. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list. ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before."
   },
   {
     "to": "argentine-torneo-regional",
@@ -783,14 +810,21 @@
         "notes": "the Petit Torneo (places 13-16 of the Metropolitano, 2-16 Aug 1970): its two best clubs"
       },
       {
+        "source": "PLAYOFF",
+        "competition": "liga-mendocina-torneo-de-los-4",
+        "clubs": [
+          "gimnasia-y-esgrima-de-mendoza"
+        ],
+        "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's plaza fija: the 1970 Torneo de los 4 winner v the 1969 champion; Gimnasia (champion) beat San Martin 0-0, 1-0; `clubs` is history's winner for a world that plays no such Torneo (D17)."
+      },
+      {
         "source": "FIXED",
         "clubs": [
-          "gimnasia-y-esgrima-de-mendoza",
           "kimberley-mar-del-plata",
           "club-atletico-san-martin-tucuman",
           "talleres-cordoba"
         ],
-        "notes": "the 4 plazas fijas of 1970 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion"
+        "notes": "the 4 plazas fijas of 1970 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club."
       },
       {
         "source": "STAGE",
@@ -818,10 +852,11 @@
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
       "https://es.wikipedia.org/wiki/Anexo:Clasificaci%C3%B3n_al_Campeonato_Nacional_1970_(Argentina)",
       "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
-      "https://www.rsssf.org/tablesa/arg70.html"
+      "https://www.rsssf.org/tablesa/arg70.html",
+      "https://rsssf.org/tablesa/arg-mendoza70.html"
     ],
     "confidence": "high",
-    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1970 Nacional: 'Los 4 equipos del interior clasificados' (plazas fijas, 'directamente a traves de sus ligas respectivas, sin participar del Regional') + 2 from the Torneo Regional; Anexo Clasificacion 1970: '4 plazas fijas y 2 del Torneo Regional'. RSSSF arg70 lists the same six (third read). Plazas fijas began in 1970 (Anexo plazas fijas). Plaza-fija club is the league's representative, not always its champion. Routes (mechanical, one per club): gimnasia-y-esgrima-de-mendoza: route: plaza fija; kimberley-mar-del-plata: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; talleres-cordoba: route: plaza fija; gimnasia-y-esgrima-de-jujuy: route: Regional qualifier; club-atletico-san-martin-san-juan: route: Regional qualifier. Metropolitano places remain single-source (RSSSF arg70, derived from table labels): placeholder until a second source. The format is the split block's stages (ARG67-14). ARG67-14: Metropolitano places are the table's (one table 1970-72); Nacional size from the RSSSF group lists. ARG67-05b (D85): the interim INVITATION edge is gone: the interior clubs enter by the rows of the Torneo Regional 1970 and the plazas fijas by FIXED edges (each names the clubs that are in the world)."
+    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1970 Nacional: 'Los 4 equipos del interior clasificados' (plazas fijas, 'directamente a traves de sus ligas respectivas, sin participar del Regional') + 2 from the Torneo Regional; Anexo Clasificacion 1970: '4 plazas fijas y 2 del Torneo Regional'. RSSSF arg70 lists the same six (third read). Plazas fijas began in 1970 (Anexo plazas fijas). Plaza-fija club is the league's representative, not always its champion. Routes (mechanical, one per club): gimnasia-y-esgrima-de-mendoza: route: plaza fija; kimberley-mar-del-plata: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; talleres-cordoba: route: plaza fija; gimnasia-y-esgrima-de-jujuy: route: Regional qualifier; club-atletico-san-martin-san-juan: route: Regional qualifier. Metropolitano places remain single-source (RSSSF arg70, derived from table labels): placeholder until a second source. The format is the split block's stages (ARG67-14). ARG67-14: Metropolitano places are the table's (one table 1970-72); Nacional size from the RSSSF group lists. ARG67-05b (D85): the interim INVITATION edge is gone: the interior clubs enter by the rows of the Torneo Regional 1970 and the plazas fijas by FIXED edges (each names the clubs that are in the world). ARG67-23 (D85, RB3-ARG-MZA-CBA): the Liga Mendocina's plaza is a PLAYOFF edge read from liga-mendocina-torneo-de-los-4 (the 1970 Torneo de los 4 winner v the 1969 champion; Gimnasia (champion) beat San Martin 0-0, 1-0)."
   },
   {
     "to": "argentine-nacional",
@@ -935,10 +970,18 @@
         "clubs": [
           "club-atletico-belgrano",
           "san-lorenzo-mar-del-plata-1965",
-          "club-atletico-san-martin-tucuman",
+          "club-atletico-san-martin-tucuman"
+        ],
+        "notes": "the 4 plazas fijas of 1972 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club."
+      },
+      {
+        "source": "PLAYOFF",
+        "competition": "liga-mendocina-segundo-torneo-de-los-4",
+        "clubs": [
           "club-atletico-san-martin-mendoza"
         ],
-        "notes": "the 4 plazas fijas of 1972 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion"
+        "season": "previous",
+        "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's plaza fija: the second Torneo of 1971 (places 2-5 of the final table) winner v the 1971 champion; San Martin beat Andes Talleres 1-0, 0-0; `clubs` is history's winner for a world that plays no such Torneo (D17)."
       },
       {
         "source": "STAGE",
@@ -977,10 +1020,11 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
       "https://es.wikipedia.org/wiki/Anexo:Plazas_fijas_en_la_clasificaci%C3%B3n_al_Campeonato_Nacional_de_F%C3%BAtbol_(Argentina)",
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
-      "https://www.rsssf.org/tablesa/arg72.html"
+      "https://www.rsssf.org/tablesa/arg72.html",
+      "https://rsssf.org/tablesa/arg-mendoza71.html"
     ],
     "confidence": "medium",
-    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1972 Nacional + Anexo plazas fijas + Torneo Regional 1972 agree on the set: plazas fijas Belgrano, San Lorenzo (Mar del Plata), San Martin (Tucuman), San Martin (Mendoza); Regional Desamparados (San Juan, group 1 winner), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, listed as the Repechaje participant). RSSSF arg72 lists the same eight. Confidence medium for the route detail: the Regional 1972 page was read to char 100000 of 205160, so the group 2/3 results and the repechaje match were not read (the route of Bartolome Mitre, Independiente and Gimnasia Mendoza rests on the infobox and participants table). Plaza-fija club is not the Liga champion in Mendoza 1972 (San Martin vs Independiente Rivadavia). Routes (mechanical, one per club): club-atletico-belgrano: route: plaza fija; san-lorenzo-mar-del-plata-1965: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; club-atletico-san-martin-mendoza: route: plaza fija; club-sportivo-desamparados: route: Regional group winner; bartolome-mitre-posadas: route: Regional group winner; independiente-trelew: route: Regional group winner; gimnasia-y-esgrima-de-mendoza: route: repechaje. Metropolitano places remain single-source (RSSSF arg72, derived from table labels): placeholder until a second source. The format is the split block's stages (ARG67-14). ARG67-14: Metropolitano places are the table's (one table 1970-72); Nacional size from the RSSSF group lists. ARG67-05b (D85): the interim INVITATION edge is gone: the interior clubs enter by the rows of the Torneo Regional 1972 and the plazas fijas by FIXED edges, the repechaje by a PLAYOFF edge (each names the clubs that are in the world)."
+    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1972 Nacional + Anexo plazas fijas + Torneo Regional 1972 agree on the set: plazas fijas Belgrano, San Lorenzo (Mar del Plata), San Martin (Tucuman), San Martin (Mendoza); Regional Desamparados (San Juan, group 1 winner), Bartolome Mitre (Posadas), Independiente (Trelew), Gimnasia y Esgrima (Mendoza, listed as the Repechaje participant). RSSSF arg72 lists the same eight. Confidence medium for the route detail: the Regional 1972 page was read to char 100000 of 205160, so the group 2/3 results and the repechaje match were not read (the route of Bartolome Mitre, Independiente and Gimnasia Mendoza rests on the infobox and participants table). Plaza-fija club is not the Liga champion in Mendoza 1972 (San Martin vs Independiente Rivadavia). Routes (mechanical, one per club): club-atletico-belgrano: route: plaza fija; san-lorenzo-mar-del-plata-1965: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; club-atletico-san-martin-mendoza: route: plaza fija; club-sportivo-desamparados: route: Regional group winner; bartolome-mitre-posadas: route: Regional group winner; independiente-trelew: route: Regional group winner; gimnasia-y-esgrima-de-mendoza: route: repechaje. Metropolitano places remain single-source (RSSSF arg72, derived from table labels): placeholder until a second source. The format is the split block's stages (ARG67-14). ARG67-14: Metropolitano places are the table's (one table 1970-72); Nacional size from the RSSSF group lists. ARG67-05b (D85): the interim INVITATION edge is gone: the interior clubs enter by the rows of the Torneo Regional 1972 and the plazas fijas by FIXED edges, the repechaje by a PLAYOFF edge (each names the clubs that are in the world). ARG67-23 (D85, RB3-ARG-MZA-CBA): the Liga Mendocina's plaza is a PLAYOFF edge read from liga-mendocina-segundo-torneo-de-los-4 (the second Torneo of 1971 (places 2-5 of the final table) winner v the 1971 champion; San Martin beat Andes Talleres 1-0, 0-0)."
   },
   {
     "to": "copa-argentina",

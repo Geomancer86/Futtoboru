@@ -139,7 +139,9 @@ public final class TournamentCallUps {
         if (p.isWorldCupPlayed() && person != null) {
             int[] g = cup.rules().gain();
             gain = side.equals(cup.winner()) ? g[0] : side.equals(cup.runnerUp()) ? g[1]
-                    : reached(cup, side, "semi-final") ? g[2] : reached(cup, side, "quarter-final") ? g[3] : g[4];
+                    : reached(cup, side, "semi-final") || reached(cup, side, "third-place") ? g[2]
+                            : reached(cup, side, "quarter-final") || reached(cup, side, "group2")
+                                    || reached(cup, side, "round-of-16") ? g[3] : g[4];
             int rep = person.getReputation() != null ? person.getReputation() : 50;
             person.setReputation(Math.min(100, rep + gain));
         }

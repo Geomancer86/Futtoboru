@@ -122,15 +122,62 @@ public final class Tournament {
             return true;
         }
 
-        /** The country a knock-out slot names once it is known ("1:A", "2:B", "W:qf1", "L:sf1"), else null. */
+        /** True when the group has fixtures and every one of them is played (any group stage). */
+        public boolean groupDone(String group) {
+            boolean any = false;
+            for (Fixture f : schedule) {
+                if (groupLike(f.stage()) && group.equals(f.group())) {
+                    any = true;
+                    if (played(f.id()) == null) {
+                        return false;
+                    }
+                }
+            }
+            return any;
+        }
+
+        /** The names of the first group stage's groups, in the data's order. */
+        List<String> firstGroups() {
+            List<String> out = new ArrayList<>();
+            for (Fixture f : schedule) {
+                if ("group".equals(f.stage()) && !out.contains(f.group())) {
+                    out.add(f.group());
+                }
+            }
+            return out;
+        }
+
+        /** The nth (1-based) best third-placed side of the first group stage once it is over, else null. */
+        String bestThird(int n) {
+            List<Row> thirds = new ArrayList<>();
+            for (String g : firstGroups()) {
+                List<Row> t = tables.get(g);
+                if (t == null || !groupDone(g)) {
+                    return null;
+                }
+                if (t.size() > 2) {
+                    thirds.add(t.get(2));
+                }
+            }
+            thirds.sort(thirds(goalDifference(meta)));
+            return n >= 1 && n <= thirds.size() ? thirds.get(n - 1).country() : null;
+        }
+
+        /**
+         * The country a slot names once it is known: "1:A" winner and "2:B" runner-up of a group (either stage),
+         * "T:n" the nth best third-placed side, "W:qf1" and "L:sf1" the winner and loser of a match; else null.
+         */
         public String resolve(String slot) {
             if (slot == null) {
                 return null;
             }
             String[] p = slot.split(":");
+            if ("T".equals(p[0])) {
+                return bestThird(Integer.parseInt(p[1]));
+            }
             if ("1".equals(p[0]) || "2".equals(p[0])) {
                 List<Row> t = tables.get(p[1]);
-                return t == null || !stageDone("group", p[1]) ? null : t.get("1".equals(p[0]) ? 0 : 1).country();
+                return t == null || !groupDone(p[1]) ? null : t.get("1".equals(p[0]) ? 0 : 1).country();
             }
             Played m = byKey(p[1]);
             if (m == null) {
@@ -178,9 +225,22 @@ public final class Tournament {
                 return known.equals(country);
             }
             String[] p = slot.split(":");
+            if ("T".equals(p[0])) {
+                return firstGroups().stream().anyMatch(g -> tables.get(g) != null
+                        && tables.get(g).stream().anyMatch(r -> r.country().equals(country)));
+            }
             if ("1".equals(p[0]) || "2".equals(p[0])) {
                 List<Row> t = tables.get(p[1]);
-                return t != null && t.stream().anyMatch(r -> r.country().equals(country));
+                if (t != null && t.stream().anyMatch(r -> r.country().equals(country))) {
+                    return true;
+                }
+                for (Fixture g : schedule) { // a second-stage group: whoever can still play in it
+                    if (groupLike(g.stage()) && p[1].equals(g.group()) && g.home() == null
+                            && (canBe(g, true, country) || canBe(g, false, country))) {
+                        return true;
+                    }
+                }
+                return false;
             }
             Fixture before = fixtureByKey(p[1]);
             if (before == null) {
@@ -211,10 +271,15 @@ public final class Tournament {
             return null;
         }
 
-        /** The sixteen countries, groups in order. */
+        /** The finalists: the first group stage's sides, groups in order. */
         public List<String> sides() {
             List<String> out = new ArrayList<>();
-            tables.values().forEach(t -> t.forEach(r -> out.add(r.country())));
+            for (String g : firstGroups()) {
+                List<Row> t = tables.get(g);
+                if (t != null) {
+                    t.forEach(r -> out.add(r.country()));
+                }
+            }
             return out;
         }
 
@@ -236,6 +301,29 @@ public final class Tournament {
     }
 
     private Tournament() {
+    }
+
+    /** Best third-placed sides: points, goal average (or difference), goals for, then the country id (a pure order). */
+    private static Comparator<Row> thirds(boolean difference) {
+        return Comparator.comparingInt(Row::points).reversed().thenComparing(goals(difference))
+                .thenComparing(Comparator.comparingInt(Row::goalsFor).reversed()).thenComparing(Row::country);
+    }
+
+    /** The goal tie-break the rules name: goal difference (then goals scored) from 1974, else goal average. */
+    private static Comparator<Row> goals(boolean difference) {
+        return difference ? Comparator.comparingInt((Row r) -> r.goalsFor() - r.goalsAgainst()).reversed()
+                .thenComparing(Comparator.comparingInt(Row::goalsFor).reversed())
+                : Comparator.comparingDouble(Row::goalAverage).reversed();
+    }
+
+    /** True when the competition's tie-breaks name goal difference (FIFA from 1974). */
+    static boolean goalDifference(NationalData.Competition meta) {
+        return meta != null && meta.tieBreaks() != null && meta.tieBreaks().contains("goal-difference");
+    }
+
+    /** NAT-FMT: true for a group stage ("group", "group2"): every side meets every other once, a draw is a draw. */
+    static boolean groupLike(String stage) {
+        return stage != null && stage.startsWith("group");
     }
 
     /** The fixtures of one competition of the loaded data (null: all), by day then id (none when no data). */
@@ -367,38 +455,36 @@ public final class Tournament {
         }
         String host = fixtures.get(0).home();
         List<Played> played = new ArrayList<>();
-        Map<String, List<Fixture>> groups = new LinkedHashMap<>();
-        for (Fixture f : fixtures) {
-            if ("group".equals(f.stage())) {
-                groups.computeIfAbsent(f.group(), k -> new ArrayList<>()).add(f);
-            }
-        }
         Map<String, List<Row>> tables = new LinkedHashMap<>();
-        for (Map.Entry<String, List<Fixture>> g : groups.entrySet()) {
-            Map<String, int[]> acc = new LinkedHashMap<>();
-            for (Fixture f : g.getValue()) {
-                int[] score = goals(host, strength, f.home(), f.away(), MEAN_GOALS, seed, f.id());
-                played.add(new Played(f, f.home(), f.away(), score[0], score[1], score[0], score[1], false, false, false,
-                        score[0] > score[1] ? f.home() : score[1] > score[0] ? f.away() : null));
-                tally(acc, f.home(), score[0], score[1]);
-                tally(acc, f.away(), score[1], score[0]);
-            }
-            List<Row> rows = new ArrayList<>();
-            acc.forEach((c, a) -> rows.add(new Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
-            // 1966: points, then goal average, then lots (a seeded draw, deterministic)
-            rows.sort(Comparator.comparingInt(Row::points).reversed()
-                    .thenComparing(Comparator.comparingDouble(Row::goalAverage).reversed())
-                    .thenComparingLong(r -> mix(seed, "lots:" + g.getKey() + ":" + r.country())));
-            tables.put(g.getKey(), rows);
-        }
         Map<String, String> winners = new LinkedHashMap<>();
         Map<String, String> losers = new LinkedHashMap<>();
+        // NAT-FMT: the first group stage, then every later group stage (its sides named by slots) and the knock-outs
+        // in the data's order of days; a group's table is made once its last match is played
+        boolean gd = goalDifference(meta);
+        Map<String, Map<String, int[]>> acc = new LinkedHashMap<>();
+        Map<String, Integer> left = new LinkedHashMap<>();
         for (Fixture f : fixtures) {
-            if ("group".equals(f.stage())) {
+            if (groupLike(f.stage())) {
+                left.merge(f.group(), 1, Integer::sum);
+            }
+        }
+        for (Fixture f : fixtures) {
+            if (groupLike(f.stage())) {
+                String home = f.home() != null ? f.home() : slot(f.homeSlot(), tables, winners, losers, fixtures, gd);
+                String away = f.away() != null ? f.away() : slot(f.awaySlot(), tables, winners, losers, fixtures, gd);
+                int[] score = goals(host, strength, home, away, MEAN_GOALS, seed, f.id());
+                played.add(new Played(f, home, away, score[0], score[1], score[0], score[1], false, false, false,
+                        score[0] > score[1] ? home : score[1] > score[0] ? away : null));
+                Map<String, int[]> a = acc.computeIfAbsent(f.group(), k -> new LinkedHashMap<>());
+                tally(a, home, score[0], score[1]);
+                tally(a, away, score[1], score[0]);
+                if (left.merge(f.group(), -1, Integer::sum) == 0) {
+                    tables.put(f.group(), table(a, f.group(), seed, gd));
+                }
                 continue;
             }
-            String home = slot(f.homeSlot(), tables, winners, losers);
-            String away = slot(f.awaySlot(), tables, winners, losers);
+            String home = slot(f.homeSlot(), tables, winners, losers, fixtures, gd);
+            String away = slot(f.awaySlot(), tables, winners, losers, fixtures, gd);
             Played p = knockout(host, f, home, away, strength, seed, finalReplay);
             played.add(p);
             winners.put(key(f), p.winner());
@@ -443,9 +529,10 @@ public final class Tournament {
             }
             Played p = m.toPlayed(f);
             played.add(p);
-            if ("group".equals(f.stage())) {
-                tally(acc.get(f.group()), p.home(), p.homeGoals(), p.awayGoals());
-                tally(acc.get(f.group()), p.away(), p.awayGoals(), p.homeGoals());
+            if (groupLike(f.stage())) {
+                Map<String, int[]> g = acc.computeIfAbsent(f.group(), k -> new LinkedHashMap<>());
+                tally(g, p.home(), p.homeGoals(), p.awayGoals());
+                tally(g, p.away(), p.awayGoals(), p.homeGoals());
             } else if ("final".equals(f.stage())) {
                 winner = p.winner();
                 runnerUp = p.winner().equals(p.home()) ? p.away() : p.home();
@@ -453,12 +540,7 @@ public final class Tournament {
         }
         Map<String, List<Row>> tables = new LinkedHashMap<>();
         for (Map.Entry<String, Map<String, int[]>> g : acc.entrySet()) {
-            List<Row> rows = new ArrayList<>();
-            g.getValue().forEach((c, a) -> rows.add(new Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
-            rows.sort(Comparator.comparingInt(Row::points).reversed()
-                    .thenComparing(Comparator.comparingDouble(Row::goalAverage).reversed())
-                    .thenComparingLong(r -> mix(seed, "lots:" + g.getKey() + ":" + r.country())));
-            tables.put(g.getKey(), rows);
+            tables.put(g.getKey(), table(g.getValue(), g.getKey(), seed, goalDifference(meta)));
         }
         return new Result(tables, played, winner, runnerUp, fixtures.get(0).home(), competition, meta,
                 List.copyOf(fixtures));
@@ -544,11 +626,37 @@ public final class Tournament {
         a[5] += ga;
     }
 
-    /** "1:A" winner of group A, "2:B" runner-up, "W:qf1" winner and "L:sf1" loser of a match. */
+    /** A group's table: points, then goal average, then lots (a seeded draw, deterministic). */
+    private static List<Row> table(Map<String, int[]> acc, String group, long seed, boolean difference) {
+        List<Row> rows = new ArrayList<>();
+        acc.forEach((c, a) -> rows.add(new Row(c, a[0], a[1], a[2], a[3], a[4], a[5], a[1] * 2 + a[2])));
+        rows.sort(Comparator.comparingInt(Row::points).reversed()
+                .thenComparing(goals(difference))
+                .thenComparingLong(r -> mix(seed, "lots:" + group + ":" + r.country())));
+        return rows;
+    }
+
+    /**
+     * "1:A" winner of group A, "2:B" runner-up, "T:n" the nth best third-placed side of the first group stage,
+     * "W:qf1" winner and "L:sf1" loser of a match.
+     */
     private static String slot(String s, Map<String, List<Row>> tables, Map<String, String> winners,
-            Map<String, String> losers) {
+            Map<String, String> losers, List<Fixture> fixtures, boolean difference) {
         String[] p = s.split(":");
         switch (p[0]) {
+        case "T": {
+            List<Row> thirds = new ArrayList<>();
+            for (Fixture f : fixtures) {
+                if ("group".equals(f.stage()) && tables.get(f.group()) != null && tables.get(f.group()).size() > 2) {
+                    Row third = tables.get(f.group()).get(2);
+                    if (!thirds.contains(third)) {
+                        thirds.add(third);
+                    }
+                }
+            }
+            thirds.sort(thirds(difference));
+            return thirds.get(Integer.parseInt(p[1]) - 1).country();
+        }
         case "1":
             return tables.get(p[1]).get(0).country();
         case "2":
@@ -651,7 +759,7 @@ public final class Tournament {
     // ------------------------------------------------------------------------------------------------ the paper
 
     /** Rounds in news order: key, last day of the round. */
-    static final String[] ROUNDS = { "group", "quarter-final", "semi-final", "final" };
+    static final String[] ROUNDS = { "group", "group2", "round-of-16", "quarter-final", "semi-final", "final" };
 
     /** The last day of a round (the final round holds the third-place match), null when the data has none. */
     static LocalDate roundEnd(Result r, String round) {
@@ -712,9 +820,13 @@ public final class Tournament {
             if ("group".equals(round)) {
                 for (Map.Entry<String, List<Row>> g : r.tables().entrySet()) {
                     List<Row> t = g.getValue();
+                    if (!r.firstGroups().contains(g.getKey()) || t.size() < 2) {
+                        continue;
+                    }
                     out.add(fill(text.apply("paper_wc_group"), g.getKey(), name.apply(t.get(0).country()),
                             t.get(0).points(), name.apply(t.get(1).country()), t.get(1).points(),
-                            name.apply(t.get(2).country()), name.apply(t.get(3).country())));
+                            t.size() > 2 ? name.apply(t.get(2).country()) : "",
+                            t.size() > 3 ? name.apply(t.get(3).country()) : ""));
                 }
             } else {
                 for (Played p : r.matches()) {
