@@ -128,19 +128,24 @@ public class RetainedListScreenTable extends VisTable {
         VisLabel stateLabel = new WrapLabel(LanguageModLoader.format("retained_open_deadline",
                 ContractManager.formatDate(end), Math.max(0, java.time.temporal.ChronoUnit.DAYS.between(today, end))));
         stateLabel.setColor(UiTheme.color("state.positive"));
-        this.add(stateLabel).left().row();
+        // UXP-24: the header facts, the action and the bulk presses are cards that sit side by side where it is wide
+        com.rndmodgames.futtoboru.ui.CardFlow head = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(720f);
+        VisTable facts = Cards.card();
+        facts.pad(UiTheme.space("sm")); // slim: the open list is tight at 1280x720
+        facts.add(stateLabel).left().row();
 
         RetainedTerms.Counts counts = RetainedTerms.counts(ending);
         VisLabel countsLabel = new WrapLabel(LanguageModLoader.format("retained_open_counts", counts.toDecide(),
                 counts.ready(), counts.sent(), counts.settled()));
         countsLabel.setName("header-counts");
-        this.add(countsLabel).left().row();
+        facts.add(countsLabel).left().row();
 
         VisLabel bill = new WrapLabel(LanguageModLoader.format("retained_open_bill",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, false)), ContractCalendar.seasonName(currentClub, season + 1),
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(RetainedTerms.billAsListStands(currentClub, season))));
         bill.setName("bill-line");
-        this.add(bill).left().row();
+        facts.add(bill).left().row();
 
         // RULE-WAGE: the League's maximum wage for next season, when one binds the club
         java.math.BigDecimal cap = com.rndmodgames.futtoboru.engine.contracts.WageCap.forClub(save, currentClub,
@@ -149,7 +154,7 @@ public class RetainedListScreenTable extends VisTable {
             VisLabel capLine = new WrapLabel(com.rndmodgames.futtoboru.engine.contracts.WageCap.line(cap));
             capLine.setName("wage-cap");
             capLine.setColor(UiTheme.color("text.secondary"));
-            this.add(capLine).left().row();
+            facts.add(capLine).left().row();
         }
         // RULE-FEE: from 1893-94 a League club holds the men it retains (retain and transfer)
         if (com.rndmodgames.futtoboru.engine.contracts.ContractManager.retainsAtRollover(save, currentClub, season)) {
@@ -157,15 +162,36 @@ public class RetainedListScreenTable extends VisTable {
             retain.setName("retain-rule");
             retain.setWrap(true);
             retain.setColor(UiTheme.color("text.secondary"));
-            this.add(retain).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+            facts.add(retain).left().growX().minWidth(WrapLabel.narrowest()).row();
         }
 
         VisLabel hint = new WrapLabel(text("retained_open_hint"));
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
-        this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        facts.add(hint).left().growX().minWidth(WrapLabel.narrowest()).row();
 
-        this.add(bulkBar(manager)).left().row();
+        RetainedActions.Kind first = RetainedActions.pick(counts); // UXP-24: the one thing to do first
+        head.with(RetainedActions.card(first, RetainedActions.count(first, counts), () -> {
+            if (first == RetainedActions.Kind.DECIDE) {
+                FollowAdvice.Result result = manager.followAdvice(currentClub, true);
+                updateDynamicComponents();
+                statusLabel.setColor(UiTheme.color(result.changed() > 0 ? "state.positive" : "text.secondary"));
+                statusLabel.setText(followText(true, result));
+            } else if (first == RetainedActions.Kind.SEND) {
+                int sent = manager.sendTerms(currentClub);
+                updateDynamicComponents();
+                status(sent > 0, sent > 0 ? LanguageModLoader.format("contracts_terms_sent", sent)
+                        : text("contracts_nothing_to_send"));
+            } else if (menuManager != null) {
+                menuManager.openMenuEntry(com.rndmodgames.futtoboru.menu.GameScreenId.MAIN_SQUAD);
+            }
+        }));
+        head.with(facts);
+        VisTable bulk = Cards.card();
+        bulk.pad(UiTheme.space("sm"));
+        bulk.add(bulkBar(manager)).left().row();
+        head.with(bulk);
+        this.add(head).growX().left().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
 
         buildRows(manager, ending);
         UiFit.fit(rows);
@@ -228,12 +254,20 @@ public class RetainedListScreenTable extends VisTable {
         VisTable card = Cards.card(); // a banner card, not a grey line (RETAINED_LIST.md 3.1)
         VisLabel bannerLabel = new WrapLabel(banner);
         bannerLabel.setWrap(true);
-        card.add(bannerLabel).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
-        this.add(card).left().row();
-
-        this.add(new WrapLabel(LanguageModLoader.format("contracts_wage_bill",
+        card.add(bannerLabel).left().growX().minWidth(WrapLabel.narrowest());
+        // UXP-24: the action, the banner and the wage bill are cards that sit side by side where it is wide
+        com.rndmodgames.futtoboru.ui.CardFlow head = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                .columnCap(720f);
+        head.with(RetainedActions.card(RetainedActions.Kind.CLOSED, 0, null));
+        head.with(card);
+        VisTable billCard = Cards.card();
+        VisLabel billLine = new WrapLabel(LanguageModLoader.format("contracts_wage_bill",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, false)),
-                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, true))))).left().row();
+                com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(ContractTerms.wageBill(currentClub, true))));
+        billLine.setWrap(true);
+        billCard.add(billLine).left().growX().minWidth(WrapLabel.narrowest()).row();
+        head.with(billCard);
+        this.add(head).growX().left().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs")).row();
 
         rows.clear();
         // RET-02e: from 1 May until the next list, the settled summary heads the register (inside the scroll)
@@ -407,11 +441,11 @@ public class RetainedListScreenTable extends VisTable {
     private void addRow(ContractManager manager, Player p, PlayerContract c, BigDecimal asking, int columns) {
         LocalDate today = game.getSession().getGame().getGameDate().toLocalDate();
         rows.add(nameLink(p)).left().width(UiTheme.size("col.label"));
-        rows.add(new WrapLabel(com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p)))
+        rows.add(WrapLabel.wrapped(com.rndmodgames.futtoboru.engine.positions.PlaceWords.name(p))) // UXP-24: wraps at 1280
                 .left();
         rows.add(new WrapLabel(String.valueOf(ContractTerms.age(p, today)))).left();
-        rows.add(new WrapLabel(text(ContractType.labelKey(c.getContractType())))).left();
-        rows.add(new WrapLabel(ContractManager.terms(c))).left();
+        rows.add(WrapLabel.wrapped(text(ContractType.labelKey(c.getContractType())))).left();
+        rows.add(WrapLabel.wrapped(ContractManager.terms(c))).left();
         rows.add(new WrapLabel(c.isAmateur() || asking.signum() <= 0 ? text("contracts_terms_amateur_short")
                 : com.rndmodgames.futtoboru.engine.finances.BookMoney.careerText(asking))).left();
 
@@ -811,7 +845,9 @@ public class RetainedListScreenTable extends VisTable {
         bar.add(followButton(manager, false, "retained_follow_committee")).left();
         VisLabel note = new WrapLabel(text("retained_follow_hint"));
         note.setColor(UiTheme.color("text.muted"));
-        bar.add(note).left();
+        note.setWrap(true); // UXP-24: under the buttons, wrapped, so the card can share a row with the others
+        bar.row();
+        bar.add(note).left().colspan(2).growX().minWidth(WrapLabel.narrowest());
         return bar;
     }
 

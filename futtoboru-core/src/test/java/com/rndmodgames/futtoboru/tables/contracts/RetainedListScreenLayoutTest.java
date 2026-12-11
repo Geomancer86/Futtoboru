@@ -422,7 +422,7 @@ class RetainedListScreenLayoutTest extends BaseTest {
     /** The names of every control the open list may draw; a new unnamed or unknown control fails the sweep */
     private static final java.util.Set<String> CONTROLS = java.util.Set.of("offer-asking", "offer-other",
             "change-terms", "withdraw", "meet-terms", "let-go", "keep-after-all", "wage-less", "wage-more", "summer",
-            "send", "follow-trainer", "follow-committee");
+            "send", "follow-trainer", "follow-committee", "ret-primary"); // ret-primary: UXP-24
 
     /** The states the sweep starts from: the list as it opens, and one man in each other state of the table */
     private static final String[] SCENES = { "fresh", "drafted", "declined", "let-go", "sent" };
