@@ -545,6 +545,15 @@ public final class NewCareerBuilder {
                 own = own == null ? c : own;
             }
         }
+        // ARG67-24: a club the rows name with a history line (the Cordoba place of that year) is told how it got there
+        List<String> stories = Qualification.stories(Qualification.rulesAt(year), club.getDataId());
+        if (!stories.isEmpty()) {
+            List<String> told = new ArrayList<>();
+            for (String key : stories) {
+                told.add(LanguageModLoader.format(key));
+            }
+            return String.join(" ", told);
+        }
         Road road = roadOf(club.getDataId(), own, year);
         return road == null ? null
                 : LanguageModLoader.format("newcareer_route_line",

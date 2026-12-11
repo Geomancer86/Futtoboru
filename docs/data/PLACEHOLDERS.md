@@ -834,7 +834,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CupFormat.java` | 13 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/CurrencyChecks.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/EraProfile.java` | 58, 84 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 134, 176, 197, 248, 616, 688, 795, 850, 853, 863, 1003, 1571, 1572, 1576, 1729, 3132, 3136, 3137, 3151, 3281, 3317, 3561, 4403, 4557, 4559, 4560, 4592, 4593 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/GameData.java` | 134, 176, 197, 248, 618, 690, 797, 852, 855, 865, 1005, 1573, 1574, 1578, 1731, 3134, 3138, 3139, 3153, 3283, 3319, 3563, 4405, 4559, 4561, 4562, 4594, 4595 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/Ladder.java` | 44 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/LivingHistoryData.java` | 217, 224 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/system/data/NationalData.java` | 33, 493 |

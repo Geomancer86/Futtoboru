@@ -1319,6 +1319,8 @@ SPECS.update({
                            "league": ("ref:competition", False),
                            # ARG67-01b: a LEAGUE_PLACE edge's places taken in each section (zone) of the table
                            "perSection": ("bool", False),
+                           # ARG67-24: the language key of the edge's history line (a club's real route that year)
+                           "story": ("str", False), "storyClubs": ("refs:club", False),
                            # ARG67-03: which season of the league feeds the entry (a Regional reads the one just played)
                            "season": ("enum:qualification_season", False),
                            # ARG67-12: a PLAYOFF edge's tie rule and venue rule
