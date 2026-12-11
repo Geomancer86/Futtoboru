@@ -340,6 +340,16 @@ public final class SaveCodec {
                 game.getMainAuthority());
     }
 
+    /** UXP-25: the player's post at the club in the era's words, null when it cannot be worked out (never blocks a save) */
+    private static String roleWord(SaveGame game, Club club) {
+        try {
+            String word = com.rndmodgames.futtoboru.engine.club.RoleTitles.shown(game, club);
+            return word == null || word.isBlank() ? null : word;
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
     private static void writeSummary(Json json, SaveGame game, String saveName) {
         json.writeObjectStart("summary");
         json.writeValue("name", saveName);
@@ -354,6 +364,10 @@ public final class SaveCodec {
         if (club != null) {
             json.writeValue("club", club.getName());
             json.writeValue("clubDataId", club.getDataId());
+            String role = roleWord(game, club);
+            if (role != null) {
+                json.writeValue("role", role); // UXP-25: optional header field, no save version change
+            }
         }
         if (game.getGameDate() != null) {
             json.writeValue("gameDate", game.getGameDate().toString());

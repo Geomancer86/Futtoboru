@@ -506,6 +506,7 @@ public class SaveLoadSystem {
                 .withRpgPicks("custom".equals(headerWorld(root, "difficulty")) ? headerWorld(root, "rpgPicks") : null)
                 .withSandboxTag(headerSandboxTag(root))
                 .withFinished(headerFinished(root))
+                .withRole(s != null ? s.getString("role", null) : null)
                 .withPlayed(s != null && s.has("played") && s.get("played").isNumber() ? s.getInt("played") : null);
     }
 

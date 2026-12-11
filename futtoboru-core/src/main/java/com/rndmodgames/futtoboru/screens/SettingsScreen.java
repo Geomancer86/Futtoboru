@@ -396,6 +396,7 @@ public class SettingsScreen implements Screen {
         VisTable pane = new VisTable();
         pane.top().left();
         pane.defaults().left().padTop(UiTheme.space("xs")).padBottom(UiTheme.space("xs"));
+        groupCard(pane, groupKey(tabs.get(tab)), groupKey(tabs.get(tab)) + "_why");
         buildTab(pane, tabs.get(tab));
         VisScrollPane scroll = new VisScrollPane(pane);
         scroll.setStyle(skin.scrollBareStyle);
@@ -436,6 +437,34 @@ public class SettingsScreen implements Screen {
         skin.fadeIn(pane, Motion.FADE_MAX);
         refreshState();
         stage.setDebugAll(Futtoboru.DEBUG_TABLES);
+    }
+
+    /** UXP-25: the group a tab belongs to (Display and scale, Language, Game options) */
+    static String groupKey(String tabName) {
+        switch (tabName) {
+        case TAB_DISPLAY:
+        case TAB_LOOK:
+        case TAB_ACCESS:
+            return "settings_group_display";
+        case TAB_LANGUAGE:
+            return "settings_group_language";
+        default:
+            return "settings_group_game";
+        }
+    }
+
+    /** UXP-25: a card with the group's name and one line on what it holds, at the head of a tab or a run of rows */
+    private void groupCard(Table pane, String titleKey, String whyKey) {
+        VisTable card = new VisTable();
+        card.setName(titleKey);
+        card.setBackground(skin.card);
+        card.defaults().left();
+        card.add(skin.heading(text(titleKey))).growX().row();
+        Label why = new WrapLabel(text(whyKey), skin.smallDimStyle);
+        why.setWrap(true);
+        card.add(why).growX().minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs"));
+        pane.add(card).colspan(3).growX().padBottom(UiTheme.space("sm"));
+        pane.row();
     }
 
     private void buildTab(Table pane, String name) {
@@ -634,16 +663,6 @@ public class SettingsScreen implements Screen {
         // CT-02: the running feed of the Continue ticker
         row(pane, CONTINUE_FEED, text("settings_continue_feed"), toggle(CONTINUE_FEED),
                 text("settings_continue_feed_help"));
-        // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
-        GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
-        String[] autosaveLabels = new String[autosaveModes.length];
-        for (int i = 0; i < autosaveModes.length; i++) {
-            autosaveLabels[i] = text(autosaveModes[i].labelKey());
-        }
-        ShellChoice autosave = skin.segmented(autosaveLabels,
-                GameOptions.AutosaveMode.parse(model.get(AUTOSAVE)).ordinal(),
-                i -> change(AUTOSAVE, autosaveModes[i].name()));
-        row(pane, AUTOSAVE, text("settings_autosave"), autosave, text("settings_autosave_help"));
         // VH-2a: content setting, drink wording shown plainly or softened (the engine runs the same either way)
         GameOptions.ViceMode[] viceModes = GameOptions.ViceMode.values();
         String[] viceLabels = new String[viceModes.length];
@@ -664,6 +683,19 @@ public class SettingsScreen implements Screen {
             row(pane, key, i == 0 ? text("settings_stop_title") : "", box,
                     i == rules.length - 1 ? text("settings_stop_help") : null);
         }
+
+        // UXP-25: the Saves card closes the tab
+        groupCard(pane, "settings_group_saves", "settings_group_saves_why");
+        // SET-QOL: the game saves itself to the two rotating autosave slots (never over a named save)
+        GameOptions.AutosaveMode[] autosaveModes = GameOptions.AutosaveMode.values();
+        String[] autosaveLabels = new String[autosaveModes.length];
+        for (int i = 0; i < autosaveModes.length; i++) {
+            autosaveLabels[i] = text(autosaveModes[i].labelKey());
+        }
+        ShellChoice autosave = skin.segmented(autosaveLabels,
+                GameOptions.AutosaveMode.parse(model.get(AUTOSAVE)).ordinal(),
+                i -> change(AUTOSAVE, autosaveModes[i].name()));
+        row(pane, AUTOSAVE, text("settings_autosave"), autosave, text("settings_autosave_help"));
     }
 
     /**
