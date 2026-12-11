@@ -63,7 +63,7 @@
       "https://en.wikipedia.org/wiki/England_national_football_team",
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): Ramsey agreed to take charge on 25 Oct 1962 and began formally on 1 May 1963; he demanded complete control of squad selection, previously a committee matter. The word 'sole' is not printed in either article (gap kept); the pages differ on the start year (1962 vs 1963), so the row starts 1 May 1963 and the agreement date lives here. Mode manager: he picks. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). clubMustRelease true is still the old placeholder. NAT-17 (D30): matchFee 60 gbp a man in the XI is a placeholder, not researched; the Association's ledger charges it.",
+    "notes": "NAT-D-ENG/SCO (D88): Ramsey agreed to take charge on 25 Oct 1962 and began formally on 1 May 1963; he demanded complete control of squad selection, previously a committee matter. The word 'sole' is not printed in either article (gap kept); the pages differ on the start year (1962 vs 1963), so the row starts 1 May 1963 and the agreement date lives here. Mode manager: he picks. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). clubMustRelease true is still the old placeholder. NAT-17 (D30): matchFee 60 gbp a man in the XI is a placeholder, not researched; the Association's ledger charges it. NAT-D-WIN-EXT (D88): row now ends 1 May 1974, when Ramsey was dismissed (date from memory, one source family; the day is a placeholder).",
     "perClub": 3,
     "squads": [
       {
@@ -74,7 +74,103 @@
     "amateurBonus": 0.05,
     "person": "Alf Ramsey",
     "matchFee": 60,
-    "matchFeeCurrency": "gbp"
+    "matchFeeCurrency": "gbp",
+    "until": "1974-05-01"
+  },
+  {
+    "id": "selection-england-1974-mercer",
+    "country": "england",
+    "from": "1974-05-01",
+    "mode": "manager",
+    "clubMustRelease": true,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_England_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Joe Mercer took control on a caretaker basis for seven matches (en list, read); the start and end days are placeholders (Ramsey out 1 May 1974, Revie in July 1974). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "amateurBonus": 0.05,
+    "until": "1974-07-04",
+    "person": "Joe Mercer"
+  },
+  {
+    "id": "selection-england-1974-revie",
+    "country": "england",
+    "from": "1974-07-04",
+    "mode": "manager",
+    "clubMustRelease": true,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_England_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Don Revie, July 1974 to July 1977 (years from memory, checked against the 1946-1999 results page era only; the days are placeholders). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "amateurBonus": 0.05,
+    "until": "1977-07-12",
+    "person": "Don Revie"
+  },
+  {
+    "id": "selection-england-1977-greenwood",
+    "country": "england",
+    "from": "1977-07-12",
+    "mode": "manager",
+    "clubMustRelease": true,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_England_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Ron Greenwood, 1977 to the 1982 World Cup (the en list text names his 1982 World Cup qualifying run); caretaker first, permanent later in 1977; the days are placeholders. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "amateurBonus": 0.05,
+    "until": "1982-07-07",
+    "person": "Ron Greenwood"
+  },
+  {
+    "id": "selection-england-1982-robson",
+    "country": "england",
+    "from": "1982-07-07",
+    "mode": "manager",
+    "clubMustRelease": true,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_England_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Bobby Robson, 1982 to 1990 (en list, read: managed England from 1982 to 1990); open row, the end and later years are not researched; the start day is a placeholder. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "amateurBonus": 0.05,
+    "person": "Bobby Robson"
   },
   {
     "id": "selection-scotland-1888",
@@ -289,11 +385,83 @@
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Willie Ormond, appointed after Docherty left (Dec 1972) to May 1977 (en list names him as the 1974 World Cup manager); the dates are placeholders. Old open placeholder row cut at 1 May 1977. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). sfaBan: the old placeholder true.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "until": "1977-05-01",
+    "person": "Willie Ormond"
+  },
+  {
+    "id": "selection-scotland-1977-macleod",
+    "country": "scotland",
+    "from": "1977-05-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Ally MacLeod, 1977 to after the 1978 World Cup (en list, read: he took Scotland to the 1978 finals; he beat England at Wembley); the days are placeholders. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "until": "1978-10-01",
+    "person": "Ally MacLeod"
+  },
+  {
+    "id": "selection-scotland-1978-stein",
+    "country": "scotland",
+    "from": "1978-10-01",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Jock Stein, second spell, from late 1978 (en list, read: recruited from Leeds United) to the 1982 World Cup and the 1985 qualifiers; the end 10 Sep 1985 is his death, from memory; the days are placeholders. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "sfaBan": true,
+    "until": "1985-09-10",
+    "person": "Jock Stein"
+  },
+  {
+    "id": "selection-scotland-1985-after",
+    "country": "scotland",
+    "from": "1985-09-10",
+    "mode": "manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
     "confidence": "placeholder",
     "sources": [
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/List_of_Scotland_national_football_team_managers"
     ],
-    "notes": "NAT-D-ENG/SCO: placeholder after Docherty (1973 on is not researched); the old open-ended placeholder values. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "notes": "NAT-D-WIN-EXT (D88): After Stein: not researched, placeholder open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
     "perClub": 3,
     "squads": [
       {
@@ -461,7 +629,7 @@
       "https://en.wikipedia.org/wiki/List_of_Wales_national_football_team_managers",
       "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
     ],
-    "notes": "NAT-D-WALIRL (D88): Mike Smith, manager from 4 Sep 1974 (the list reads 1974-79; one read, his own article not found); open end, later years not researched. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "notes": "NAT-D-WALIRL (D88): Mike Smith, manager from 4 Sep 1974 (the list reads 1974-79; one read, his own article not found); open end, later years not researched. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder. NAT-D-WIN-EXT (D88): the en list reads 1974-79: the row ends 1 Jan 1980 (placeholder day).",
     "perClub": 3,
     "squads": [
       {
@@ -469,7 +637,30 @@
         "size": 11
       }
     ],
-    "person": "Mike Smith"
+    "person": "Mike Smith",
+    "until": "1980-01-01"
+  },
+  {
+    "id": "selection-wales-1980-england",
+    "country": "wales",
+    "from": "1980-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mike_England_(footballer)"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Mike England followed Smith in 1980 (from memory, not read in this lane): the start day is a placeholder, the end and later years are not researched, open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mike England"
   },
   {
     "id": "selection-ireland-1888",
@@ -699,14 +890,127 @@
       "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team",
       "docs/data/staging/RESEARCH_RES_NAT_WALIRL.md (RES-NAT-WALIRL, D88)"
     ],
-    "notes": "NAT-D-WALIRL (D88): After Neill: not researched, placeholder open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30). Selection powers vs the committee and part/full-time: not printed, placeholder.",
+    "notes": "NAT-D-WIN-EXT (D88): the gap between Neill's last match (30 Oct 1974 v Sweden) and Dave Clements' first (16 Apr 1975 v Yugoslavia), both from the manager table on the en team page (read): no manager named, committee-run, placeholder. Was the old open-ended row.",
     "perClub": 3,
     "squads": [
       {
         "kind": "home-championship",
         "size": 11
       }
-    ]
+    ],
+    "until": "1975-04-16"
+  },
+  {
+    "id": "selection-ireland-1975-clements",
+    "country": "ireland",
+    "from": "1975-04-16",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Dave Clements, 16 Apr 1975 (v Yugoslavia) to 14 May 1976 (v Wales): the first and last match of his tenure from the en team page manager table (one read); the appointment and leaving days are not printed. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1976-05-14",
+    "person": "Dave Clements"
+  },
+  {
+    "id": "selection-ireland-1976-gap",
+    "country": "ireland",
+    "from": "1976-05-14",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Gap between Clements' last match and Blanchflower' first (13 Oct 1976 v Netherlands): no manager, placeholder. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1976-10-13"
+  },
+  {
+    "id": "selection-ireland-1976-blanchflower",
+    "country": "ireland",
+    "from": "1976-10-13",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Danny Blanchflower, 13 Oct 1976 (v Netherlands) to 21 Nov 1979 (v Republic of Ireland): first and last match from the en team page manager table (one read). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1979-11-21",
+    "person": "Danny Blanchflower"
+  },
+  {
+    "id": "selection-ireland-1979-gap",
+    "country": "ireland",
+    "from": "1979-11-21",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Gap between Blanchflower' last match and Bingham' first (26 Mar 1980 v Israel): placeholder. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1980-03-26"
+  },
+  {
+    "id": "selection-ireland-1980-bingham",
+    "country": "ireland",
+    "from": "1980-03-26",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Northern_Ireland_national_football_team"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Billy Bingham from 26 Mar 1980 (v Israel; the en team page names him manager for the 1982 and 1986 World Cups); open row, the end is not researched. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Billy Bingham"
   },
   {
     "id": "selection-argentina-1893",
@@ -1051,16 +1355,118 @@
     "id": "selection-argentina-1974",
     "country": "argentina",
     "from": "1974-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://albicelestes.com/ (match pages 1973-1989 print the coach; RB3-NAT-ARG3/4)",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG4.md"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Vladislao Cap: coach of the 1974 World Cup side; the albicelestes match pages print him for 10 games, 22 Apr to 3 Jul 1974 (one read). The start 1 Jan 1974 (after Sivori) is a placeholder; the end is the day Menotti's first printed game is played (12 Oct 1974). Powers, committee and part/full-time: NOT FOUND, so the mode stays the placeholder (D30). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1974-10-12",
+    "person": "Vladislao Cap"
+  },
+  {
+    "id": "selection-argentina-1974-menotti",
+    "country": "argentina",
+    "from": "1974-10-12",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://albicelestes.com/ (match pages 1973-1989 print the coach; RB3-NAT-ARG3/4)",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG4.md"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Cesar Luis Menotti: coach in every match printed from 12 Oct 1974 to 2 Jul 1982 (86 games, albicelestes pages in the staged lists; en list and team page name him for the 1978 World Cup, two reads). The end is the day after his last printed game (placeholder day). Powers and part/full-time: NOT FOUND, so the mode is the placeholder (D30). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1982-07-03",
+    "person": "Cesar Luis Menotti"
+  },
+  {
+    "id": "selection-argentina-1982-gap",
+    "country": "argentina",
+    "from": "1982-07-03",
+    "mode": "committee",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://albicelestes.com/ (match pages 1973-1989 print the coach; RB3-NAT-ARG3/4)",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG4.md"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Gap after the 1982 World Cup before Bilardo: no coach printed (Argentina played no printed match before 12 May 1983); both dates are placeholders. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1983-01-01"
+  },
+  {
+    "id": "selection-argentina-1983-bilardo",
+    "country": "argentina",
+    "from": "1983-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": true,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers",
+      "https://albicelestes.com/ (match pages 1973-1989 print the coach; RB3-NAT-ARG3/4)",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG4.md"
+    ],
+    "notes": "NAT-D-WIN-EXT (D88): Carlos Bilardo: coach in every match printed from 12 May 1983 to 21 Dec 1989 (69 games; en list names him for the 1986 World Cup and the 1990 runner-up, two reads). The start 1 Jan 1983 is a placeholder (first printed game 12 May 1983); the end is the day after the 1990 final (placeholder day). clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "until": "1990-07-09",
+    "person": "Carlos Bilardo"
+  },
+  {
+    "id": "selection-argentina-1990-after",
+    "country": "argentina",
+    "from": "1990-07-09",
     "mode": "technical-commission",
     "clubMustRelease": false,
     "leagueStops": true,
     "picksAbroad": true,
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/Argentina_national_football_team",
-      "docs/design/NATIONAL_SIDES.md"
+      "https://en.wikipedia.org/wiki/List_of_Argentina_national_football_team_managers"
     ],
-    "notes": "NAT-D-ARG: placeholder after Sivori (1974 on is not researched); the old open-ended values. clubMustRelease, leagueStops, picksAbroad, perClub, squads, amateurBonus, sfaBan: not found in the sources read, still the placeholder values (D30). ",
+    "notes": "NAT-D-WIN-EXT (D88): After Bilardo: not researched, placeholder open row. clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found in the sources read, still the placeholder values (D30).",
     "perClub": 3,
     "squads": [
       {
