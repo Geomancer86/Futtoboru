@@ -159,7 +159,7 @@ class Res04cLayoutTest extends SaveScreenHarness {
             openScreen(1920, 1080);
             EntityLink.openPlayer(screen.menuManager, man);
             frame();
-            assertNull(find(FORM_CARD), "no form column below 2000");
+            assertNotNull(find(FORM_CARD), "the form column is on the player page at 1920x1080 too (UXP-29b)");
 
             application.getSession().navigation().reset();
             openScreen(1280, 720);
