@@ -48,6 +48,12 @@ public class JobOfferScreenTable extends VisTable {
     /** CAREER-06: the committee's reaction line, and the button that shows it the letter */
     public static final String NAME_REACTION = "offer.reaction";
     public static final String NAME_SHOW = "offer.showCommittee";
+    /** UXP-29: the consequence line under the answers, the board's expectation in words, the flow of cards */
+    public static final String NAME_NOTE = "offer.note";
+    public static final String NAME_EXPECT = "offer.expect";
+    public static final String NAME_FLOW = "offer.flow";
+    private static final String[] EXPECT_KEYS = { "uxp29_offer_expect_0", "uxp29_offer_expect_1", "uxp29_offer_expect_2",
+            "uxp29_offer_expect_3", "uxp29_offer_expect_4", "uxp29_offer_expect_5" };
     /** ENGREV-18: a day as the game language writes it (day, month, year in en_uk), through the locale formatter */
     static String date(java.time.temporal.TemporalAccessor day) {
         return com.rndmodgames.localization.GameFormat.mediumDate(day);
@@ -108,6 +114,9 @@ public class JobOfferScreenTable extends VisTable {
             return;
         }
 
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
+        flow.setName(NAME_FLOW);
+        Club observer = currentGame.getCurrentClub();
         // U-20 lane D: one card per offer: the club and the post, the terms as aligned rows, the answers bottom-right
         // (Accept the primary action)
         LocalDateTime gameDate = currentGame.getGameDate();
@@ -120,7 +129,9 @@ public class JobOfferScreenTable extends VisTable {
             }
 
             VisTable card = Cards.card();
-            card.add(Cards.heading(club.getName(), "heading")).colspan(2).left().row();
+            // UXP-29: the club is a link
+            card.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, club, club.getName()))
+                    .colspan(2).left().row();
             card.add(Cards.tinted(com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club,
                     profession), "text.secondary")).colspan(2).left()
                     .padBottom(UiTheme.space("xs")).row();
@@ -132,22 +143,32 @@ public class JobOfferScreenTable extends VisTable {
                     offer.getExpirationDate() != null ? date(offer.getExpirationDate())
                             : LanguageModLoader.getValue("not_available"));
 
+            // UXP-29: the club's side in its own card (standing, expectation, why it wrote), beside the terms
+            VisTable about = Cards.card();
+            about.add(Cards.heading(LanguageModLoader.getValue("uxp29_offer_about"), "heading")).colspan(2).left().row();
+            Cards.fact(about, LanguageModLoader.getValue("uxp29_offer_standing"),
+                    JobBoardScreenTable.standing(currentGame, observer, club));
+            int stars = boardStars(observer, club);
+            VisLabel expect = Cards.prose(LanguageModLoader.getValue(EXPECT_KEYS[stars]), "text.primary");
+            expect.setName(NAME_EXPECT);
+            Cards.fact(about, LanguageModLoader.getValue("uxp29_offer_expects"), expect);
+
             // MGR-11 (D73): a post abroad says why it weighs differently (name by distance, months to settle)
-            JobBoardScreenTable.abroadRow(card, currentGame, currentGame.getOwner(), club, 2);
+            JobBoardScreenTable.abroadRow(about, currentGame, currentGame.getOwner(), club, 2);
             if (offer.isApproach()) {
                 // CAREER-03: the club wrote to him; they say why
-                card.add(Cards.prose(LanguageModLoader.getValue("approach_card_note"), "text.secondary")).colspan(2)
+                about.add(Cards.prose(LanguageModLoader.getValue("approach_card_note"), "text.secondary")).colspan(2)
                         .left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
                 VisLabel why = Cards.prose(JobManager.approachWhy(offer), "text.primary");
                 why.setName(NAME_WHY);
-                card.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+                about.add(why).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
                 // CAREER-06: how his own committee took it, and why (words and stars)
                 String reaction = CommitteeReaction.reactionWhy(currentGame, offer);
                 if (!reaction.isEmpty()) {
                     VisLabel line = Cards.prose(CommitteeReaction.reactionHeadline(offer)
                             + " " + reaction, "text.primary");
                     line.setName(NAME_REACTION);
-                    card.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
+                    about.add(line).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xs")).row();
                 }
             }
             VisTable buttonsTable = new VisTable(true);
@@ -175,12 +196,44 @@ public class JobOfferScreenTable extends VisTable {
                     }
                 }));
             }
-            buttonsTable.add(button("jobs_accept", UiTheme.style("button.primary"), () -> accept(offer, club, profession), NAME_ACCEPT));
+            buttonsTable.add(button("uxp29_offer_accept", UiTheme.style("button.primary"),
+                    () -> accept(offer, club, profession), NAME_ACCEPT));
             card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm")).row();
+            // UXP-29: what each answer does
+            VisLabel note = Cards.prose(consequence(offer, club, profession, observer), "text.secondary");
+            note.setName(NAME_NOTE);
+            card.add(note).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest())
+                    .padTop(UiTheme.space("xs")).row();
 
-            offersListTable.row();
-            offersListTable.add(card).left().width(UiTheme.size("dashboard.card.w")).pad(UiTheme.space("sm"));
+            flow.with(card);
+            flow.with(about);
         }
+        offersListTable.row();
+        offersListTable.add(flow).growX().pad(UiTheme.space("sm"));
+    }
+
+    /** UXP-29: 1..5 from the club's standing as he hears it (0 when nobody has seen it); placeholder bands (D30) */
+    private int boardStars(Club observer, Club club) {
+        com.rndmodgames.futtoboru.engine.recruitment.Perception.Range r =
+                com.rndmodgames.futtoboru.engine.jobs.ClubHearsay.of(currentGame, observer, club);
+        com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.Rating rating =
+                com.rndmodgames.futtoboru.tables.recruitment.PerceptionStars.onScale(r,
+                        com.rndmodgames.futtoboru.engine.jobs.ClubHearsay.CUTS);
+        return rating.seen() ? Math.max(1, Math.min(5, (rating.lo() + 1) / 2)) : 0;
+    }
+
+    /** UXP-29: what accepting does (the post, the terms, the post he leaves) and what negotiating does */
+    private String consequence(JobOffer offer, Club club, Profession profession, Club current) {
+        String post = com.rndmodgames.futtoboru.engine.club.RoleTitles.postName(currentGame, club, profession);
+        String take = current != null && !current.equals(club)
+                ? LanguageModLoader.format("uxp29_offer_note_leave", post, club.getName(),
+                        Money.format(offer.getSalary()), offer.getContractLengthMonths(), current.getName())
+                : LanguageModLoader.format("uxp29_offer_note_take", post, club.getName(),
+                        Money.format(offer.getSalary()), offer.getContractLengthMonths());
+        return offer.canNegotiate(currentGame.getGameDate())
+                ? take + " " + LanguageModLoader.format("uxp29_offer_note_negotiate",
+                        com.rndmodgames.futtoboru.data.jobs.JobConstants.MAX_NEGOTIATION_ROUNDS - offer.getNegotiationRound())
+                : take;
     }
     /** Takes the post: the club menu replaces the job-seeker menu and Home opens (J-01). */
     private void accept(JobOffer offer, Club club, Profession profession) {

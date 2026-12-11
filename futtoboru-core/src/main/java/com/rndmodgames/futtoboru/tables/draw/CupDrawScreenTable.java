@@ -306,6 +306,11 @@ public class CupDrawScreenTable extends VisTable {
                 contentTable.add(CompetitionUi.title(name)).padLeft(pad).padTop(pad).row();
                 contentTable.add(new WrapLabel(nextDrawText(next))).growX().padLeft(pad).padTop(UiTheme.space("xs"))
                         .row();
+                // UXP-29: the competition is a link
+                VisLabel cupLink = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toCup(menuManager, currentCup,
+                        currentCup.getName());
+                cupLink.setName(DrawTie.COMPETITION_NAME);
+                contentTable.add(cupLink).padLeft(pad).padTop(UiTheme.space("xs")).row();
                 return;
             }
         }
@@ -317,6 +322,12 @@ public class CupDrawScreenTable extends VisTable {
         if (!allRevealed) {
             contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_cup_hint"))).padLeft(pad).row();
         }
+
+        // UXP-29: the competition is a link
+        VisLabel competition = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toCup(menuManager, currentCup,
+                currentCup.getName());
+        competition.setName(DrawTie.COMPETITION_NAME);
+        contentTable.add(competition).padLeft(pad).padTop(UiTheme.space("xxs")).row();
 
         // Buttons
         VisTable buttonTable = new VisTable();
@@ -338,6 +349,7 @@ public class CupDrawScreenTable extends VisTable {
             buttonTable.add(nextButton).padRight(UiTheme.space("xs"));
 
             drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
+            drawAllButton.setName(DrawTie.PRIMARY_NAME);
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(drawAllButton, "tip_ux_draw_all");
             drawAllButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
@@ -374,7 +386,31 @@ public class CupDrawScreenTable extends VisTable {
         if (allRevealed || (drawOrder != null && drawOrder.size() > 0 && currentRevealedIndex >= drawOrder.size())) {
             markDrawMessageAsComplete();
         }
-        actionBar.add(buttonTable).left();
+        actionBar.add(buttonTable).left().row();
+        // UXP-29: what the primary does, and what comes after it
+        actionBar.add(DrawTie.why(allRevealed ? "uxp29_draw_why_after" : "uxp29_draw_why_before")).left()
+                .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+
+        // UXP-29: his own tie first, once it is out of the bag
+        Club ownClub = currentGame.getCurrentClub();
+        int shown = allRevealed ? (drawOrder != null ? drawOrder.size() : 0) : currentRevealedIndex;
+        if (drawOrder != null && ownClub != null && ownClub.getId() != null) {
+            List<Match> out = new ArrayList<>();
+            for (Match m : roundFixtures) {
+                int h = drawOrder.indexOf(m.getHomeClubId());
+                int a = drawOrder.indexOf(m.getAwayClubId());
+                if (h >= 0 && a >= 0 && h < shown && a < shown) {
+                    out.add(m);
+                }
+            }
+            VisTable tieCard = DrawTie.card(currentGame, menuManager, ownClub, DrawTie.ownTie(ownClub, out));
+            if (tieCard != null) {
+                com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                        .columnCap(780f);
+                flow.with(tieCard);
+                contentTable.add(flow).growX().padLeft(pad).padRight(pad).padTop(UiTheme.space("sm")).row();
+            }
+        }
 
         // The ties: the teams come out of the hat in pairs (home, away), shown as a two-column fixture list
         contentTable.add(CompetitionUi.heading(roundName)).growX().pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();

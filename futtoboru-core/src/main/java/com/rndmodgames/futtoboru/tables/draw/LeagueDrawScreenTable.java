@@ -217,6 +217,12 @@ public class LeagueDrawScreenTable extends VisTable {
         if (!allRevealed) {
             contentTable.add(CompetitionUi.dim(LanguageModLoader.getValue("draw_league_hint"))).padLeft(pad).row();
         }
+        // UXP-29: the competition is a link
+        com.kotcrab.vis.ui.widget.VisLabel competition = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toLeague(
+                menuManager, selectedLeague, selectedLeague.getName() != null ? selectedLeague.getName()
+                        : LanguageModLoader.getValue("draw_fixture_draw"));
+        competition.setName(DrawTie.COMPETITION_NAME);
+        contentTable.add(competition).padLeft(pad).padTop(UiTheme.space("xxs")).row();
 
         // Buttons
         VisTable buttonTable = new VisTable();
@@ -225,14 +231,9 @@ public class LeagueDrawScreenTable extends VisTable {
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
             nextButton = new VisTextButton(LanguageModLoader.getValue("draw_next"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(nextButton, "tip_ux_draw_next");
-            nextButton.addListener(new InputListener() {
+            nextButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     // Reveal next fixture (or next 5 for faster progression)
                     currentRevealedIndex = Math.min(currentRevealedIndex + 5, allFixtures.size());
                     if (currentRevealedIndex >= allFixtures.size()) {
@@ -247,15 +248,11 @@ public class LeagueDrawScreenTable extends VisTable {
         // Draw All button (only show if not all revealed): the primary action
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
             drawAllButton = new VisTextButton(LanguageModLoader.getValue("draw_all"), CompetitionUi.PRIMARY);
+            drawAllButton.setName(DrawTie.PRIMARY_NAME);
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(drawAllButton, "tip_ux_draw_all");
-            drawAllButton.addListener(new InputListener() {
+            drawAllButton.addListener(new com.badlogic.gdx.scenes.scene2d.utils.ChangeListener() {
                 @Override
-                public boolean touchDown(InputEvent event, float x, float y, int pointer, int button) {
-                    return true;
-                }
-
-                @Override
-                public void touchUp(InputEvent event, float x, float y, int pointer, int button) {
+                public void changed(ChangeEvent event, com.badlogic.gdx.scenes.scene2d.Actor actor) {
                     // Reveal all fixtures
                     allRevealed = true;
                     currentRevealedIndex = allFixtures.size();
@@ -270,7 +267,31 @@ public class LeagueDrawScreenTable extends VisTable {
         if (allRevealed) {
             markDrawMessageAsComplete();
         }
-        actionBar.add(buttonTable).left();
+        actionBar.add(buttonTable).left().row();
+        // UXP-29: what the primary does, and what comes after it
+        actionBar.add(DrawTie.why(allRevealed ? "uxp29_draw_why_after" : "uxp29_draw_why_before")).left()
+                .width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).padTop(UiTheme.space("xxs")).row();
+
+        if (allFixtures == null || allFixtures.isEmpty()) {
+            // UXP-29: no tie to show: say why and send the secretary to the league page
+            contentTable.add(new com.rndmodgames.futtoboru.ui.EmptyState(LanguageModLoader.getValue("uxp29_draw_empty"),
+                    LanguageModLoader.getValue("uxp29_draw_empty_why"), menuManager == null ? null
+                            : LanguageModLoader.getValue("uxp29_draw_empty_go"),
+                    () -> com.rndmodgames.futtoboru.tables.widgets.EntityLink.openLeague(menuManager, selectedLeague)))
+                    .top().left().pad(pad).row();
+            return;
+        }
+        // UXP-29: his own tie first, once it is out of the bag
+        Club ownClub = currentGame.getCurrentClub();
+        int shown = allRevealed ? allFixtures.size() : Math.min(currentRevealedIndex, allFixtures.size());
+        com.rndmodgames.futtoboru.data.Match mine = DrawTie.ownTie(ownClub, allFixtures.subList(0, shown));
+        VisTable tieCard = mine == null ? null : DrawTie.card(currentGame, menuManager, ownClub, mine);
+        if (tieCard != null) {
+            com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
+                    .columnCap(780f);
+            flow.with(tieCard);
+            contentTable.add(flow).growX().padLeft(pad).padRight(pad).padTop(UiTheme.space("sm")).row();
+        }
 
         // The fixtures: two columns (home - away) under a heading per match day, the player's club in the accent
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("draw_fixture_draw"))).growX()
