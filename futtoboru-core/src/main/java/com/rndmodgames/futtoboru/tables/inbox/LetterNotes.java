@@ -18,6 +18,11 @@ final class LetterNotes {
     private LetterNotes() {
     }
 
+    /** the same, at the letter's own reading width */
+    static VisTable choice(Button button, String consequence) {
+        return choice(button, consequence, UiTheme.size("text.wrap"));
+    }
+
     /** the button over its consequence line (small, soft ink, wrapped to {@code width}) */
     static VisTable choice(Button button, String consequence, float width) {
         VisTable t = new VisTable();
