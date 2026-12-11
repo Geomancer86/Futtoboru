@@ -31,7 +31,8 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 final class TacticActionCard {
 
-    static final String CARD = "uxp10.card", PRIMARY = "uxp10.primary", WHY = "uxp10.why", SECOND = "uxp10.second";
+    static final String CARD = "uxp10.card", PRIMARY = "uxp10.primary", WHY = "uxp10.why", SECOND = "uxp10.second",
+            FLANK = "uxp18.flank";
 
     private static final String[] DAYS = { "schedule_mon", "schedule_tue", "schedule_wed", "schedule_thu", "schedule_fri",
             "schedule_sat", "schedule_sun" };
@@ -138,6 +139,14 @@ final class TacticActionCard {
         line.setWrap(true);
         line.setColor(UiTheme.color("text.secondary"));
         card.add(line).left().growX().colspan(2).minWidth(WrapLabel.narrowest()).prefWidth(WrapLabel.narrowest());
+        card.row();
+        // UXP-18: the flank read through the club's own scouts, or plainly that the club does not know
+        FlankRead.Read read = FlankRead.of(opponent != null, opposition);
+        VisLabel flank = new WrapLabel(LanguageModLoader.getValue(read.key()));
+        flank.setName(FLANK);
+        flank.setWrap(true);
+        flank.setColor(UiTheme.color(read.unknown() ? "text.muted" : "text.secondary"));
+        card.add(flank).left().growX().colspan(2).minWidth(WrapLabel.narrowest()).prefWidth(WrapLabel.narrowest());
         return card;
     }
 
