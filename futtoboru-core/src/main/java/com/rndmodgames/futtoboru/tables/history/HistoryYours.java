@@ -105,7 +105,7 @@ public final class HistoryYours {
      * @return the top of the page: primary + why, honour cards, records, and the note on the real history
      */
     public static VisTable build(SaveGame save, Club club, List<HistoryEntry> entries, MainMenuManager menu,
-            Consumer<HistoryEntry> select) {
+            Consumer<HistoryEntry> select, boolean cardsPart) {
         VisTable top = new VisTable();
         top.top().left();
         if (club == null) {
@@ -113,6 +113,7 @@ public final class HistoryYours {
         }
         List<HistoryEntry> won = won(entries, club);
         HistoryEntry best = won.isEmpty() ? bestOf(entries, club) : null;
+        if (!cardsPart) {
         String text;
         String why;
         Runnable go;
@@ -158,7 +159,10 @@ public final class HistoryYours {
         whyLine.setName(WHY);
         top.add(whyLine).left().growX().minWidth(WrapLabel.narrowest()).padLeft(UiTheme.space("xs"))
                 .padTop(UiTheme.space("xxs")).row();
-
+        }
+        if (!cardsPart) {
+            return top;
+        }
         CardFlow flow = new CardFlow(UiTheme.space("md"));
         flow.setName(HONOURS);
         flow.with(honoursCard(club, won, save, menu, select));
