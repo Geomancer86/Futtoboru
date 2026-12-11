@@ -52,13 +52,7 @@ class Uxp27LayoutTest extends SaveScreenHarness {
     }
 
     private void checkSize(String where, int[] size) {
-        // the Authorities page is one tall tree of bodies (about 55% at 1920): its width use is left for a later pass
-        if (where.endsWith(" authorities")) {
-            assertFits(where);
-            noErrors(where);
-            return;
-        }
-        if (size[0] == 1920) {
+        if (size[0] == 1920 || size[0] == 3840 && where.endsWith(" authorities")) { // UXP-27b: the floor holds at 4K on the cards
             int use = usage();
             assertTrue(use >= ScreenUsageTest.MIN_USE_PERCENT, where + " uses " + use + "% gaps" + gaps);
         } else if (size[0] == 2560) {
