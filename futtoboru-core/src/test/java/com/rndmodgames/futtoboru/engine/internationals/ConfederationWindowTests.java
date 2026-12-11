@@ -126,12 +126,12 @@ class ConfederationWindowTests extends BaseTest {
         AwayWindows w = shipped();
         assertNotNull(w.friendlyWindow("england", LocalDate.of(1967, 5, 25)), "its own 1967 row");
         assertTrue(w.friendlyWindow("england", LocalDate.of(1967, 5, 25)).confederation() == null, "own row, not a default");
-        boolean any1975 = false;
+        boolean any1985 = false;
         for (int m = 1; m <= 12; m++) {
-            NationalData.Window d = w.friendlyWindow("england", LocalDate.of(1975, m, 10));
-            any1975 |= d != null && "uefa".equals(d.confederation());
+            NationalData.Window d = w.friendlyWindow("england", LocalDate.of(1985, m, 10));
+            any1985 |= d != null && "uefa".equals(d.confederation());
         }
-        assertTrue(any1975, "England in 1975 falls back to the UEFA default");
+        assertTrue(any1985, "England in 1985 (no own rows after 1980) falls back to the UEFA default");
     }
 
     @Test
