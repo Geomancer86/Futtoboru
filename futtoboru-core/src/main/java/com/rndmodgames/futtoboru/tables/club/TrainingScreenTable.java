@@ -66,6 +66,8 @@ public class TrainingScreenTable extends VisTable {
     private static final String ACTIVITY = "training_activity_";
     private static final String INTENSITY = "training_intensity_";
     private static final String TEMPLATE = "training_template_";
+    /** UXP-11: the template's effect in words (keys in all four bundles for every template id) */
+    private static final String TEMPLATE_EFFECT = "uxp11_effect_";
     private static final String METHOD = "training_method_";
     private static final String METHOD_KIND = "training_method_kind_";
     private static final String METHOD_WHY = "training_method_why_";
@@ -131,6 +133,11 @@ public class TrainingScreenTable extends VisTable {
         body.add(flow).colspan(2).growX().left();
         body.row();
         final VisTable whole = body;
+        // UXP-11: the action card (one primary with its why line) and the men who need attention come first
+        com.rndmodgames.futtoboru.menu.MainMenuManager deskMenu = game.getGameEngine() == null ? null
+                : game.getGameEngine().getMainMenuManager();
+        flow.with(TrainingDesk.actions(current, club, deskMenu, rules, this::updateDynamicComponents));
+        flow.with(TrainingDesk.attention(club, deskMenu));
         body = card(flow);
 
         // the trainer and the men
@@ -514,6 +521,8 @@ public class TrainingScreenTable extends VisTable {
         for (TrainingRules.Template tpl : rules.templates()) {
             VisTextButton button = new VisTextButton(text(TEMPLATE + keyOf(tpl.id())));
             button.setDisabled(tpl.id().equals(training.getTemplate()));
+            com.rndmodgames.futtoboru.ui.UiTooltips.tip(button, tpl.id().equals(training.getTemplate())
+                    ? "tip_uxp11_template_now" : "tip_uxp11_template_" + keyOf(tpl.id()));
             button.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
@@ -525,6 +534,14 @@ public class TrainingScreenTable extends VisTable {
             templates.add(button).left();
         }
         pair(body, text("training_template_title"), templates);
+        String shownTemplate = training.getTemplate();
+        if (shownTemplate != null && rules.template(shownTemplate) != null) {
+            VisLabel effect = new WrapLabel(text(TEMPLATE_EFFECT + keyOf(shownTemplate)));
+            effect.setName(TrainingDesk.EFFECT);
+            effect.setColor(UiTheme.color("text.secondary"));
+            body.add(effect).colspan(2).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest());
+            body.row();
+        }
     }
 
     // ------------------------------------------------------------------------------- the captain, the walks
