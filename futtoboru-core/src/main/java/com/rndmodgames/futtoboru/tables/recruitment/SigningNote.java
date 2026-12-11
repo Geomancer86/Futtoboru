@@ -40,7 +40,25 @@ public final class SigningNote {
     /** @return the man's view of the terms: a word and its stars */
     public static String manView(FairOffer.Read read) {
         int s = manStars(read);
-        return PerceptionStars.withText(LanguageModLoader.getValue("uxp31_man_view_" + s), PerceptionStars.whole(s));
+        return PerceptionStars.withText(LanguageModLoader.getValue(MAN_VIEW[s - 1]), PerceptionStars.whole(s));
+    }
+
+    /* Keys named in full, one per star, so LanguageBundleKeysTest can check them. */
+    private static final String[] MAN_VIEW = {
+        "uxp31_man_view_1", "uxp31_man_view_2", "uxp31_man_view_3", "uxp31_man_view_4", "uxp31_man_view_5"
+    };
+    private static final String[] CLUB_VIEW = {
+        "uxp31_club_view_1", "uxp31_club_view_2", "uxp31_club_view_3", "uxp31_club_view_4", "uxp31_club_view_5"
+    };
+
+    private static String noteKey(FairOffer.Odds odds) {
+        switch (odds) {
+            case SURE: return "uxp31_note_sure";
+            case LIKELY: return "uxp31_note_likely";
+            case UNLIKELY: return "uxp31_note_unlikely";
+            case REFUSE: return "uxp31_note_refuse";
+            default: return "uxp31_note_close";
+        }
     }
 
     /** @return his club's (the buyer's committee) view of these terms: stars and why */
@@ -62,13 +80,13 @@ public final class SigningNote {
 
     /** @return the club's view as a word and its stars */
     public static String clubView(ClubRead read) {
-        return PerceptionStars.withText(LanguageModLoader.getValue("uxp31_club_view_" + read.stars()),
+        return PerceptionStars.withText(LanguageModLoader.getValue(CLUB_VIEW[Math.max(1, Math.min(5, read.stars())) - 1]),
                 PerceptionStars.whole(read.stars()));
     }
 
     /** @return the consequence note of "Offer these terms": his likely answer, and the club's vote when it is in doubt */
     public static String note(String name, FairOffer.Read read, ClubRead club) {
-        String text = LanguageModLoader.format("uxp31_note_" + read.odds().name().toLowerCase(Locale.ROOT), name);
+        String text = LanguageModLoader.format(noteKey(read.odds()), name);
         if (club.stars() <= 2) {
             text += " " + LanguageModLoader.getValue("uxp31_note_vote");
         }
