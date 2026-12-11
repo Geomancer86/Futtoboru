@@ -23,6 +23,7 @@ import com.rndmodgames.futtoboru.engine.contracts.ContractTerms;
 import com.rndmodgames.futtoboru.engine.finances.BookMoney;
 import com.rndmodgames.futtoboru.engine.inbox.DelegateTrust;
 import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
+import com.rndmodgames.futtoboru.engine.messages.ReplyMarks;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Attr;
 import com.rndmodgames.futtoboru.engine.recruitment.Perception.Range;
@@ -327,7 +328,12 @@ public final class BriefDesk {
             body.append(n++).append(". ").append(f.why()).append("\n");
         }
         body.append("\n").append(LanguageModLoader.getValue("brief_desk_list_how"));
-        letter(game, club, now, MSG_SHORTLIST, "brief_desk_list_title", body.toString());
+        Message asked = letter(game, club, now, MSG_SHORTLIST, "brief_desk_list_title", body.toString());
+        if (asked != null) { // UXP-13: the letter asks, and the secretary answers inside it
+            asked.setActionData(LETTER_DATA + b.getId());
+            LocalDate by = deadlineOf(b);
+            ReplyMarks.mark(asked, by != null && by.isAfter(day) ? by : day.plusDays(ReplyMarks.CANDIDATE_REPLY_DAYS));
+        }
     }
 
     // ------------------------------------------------------------------------------------------------ approving
@@ -429,7 +435,7 @@ public final class BriefDesk {
     }
 
     /** the man by id: the pools' and free men first, else the squad of the club that holds him */
-    static Player manById(SaveGame game, Long id) {
+    public static Player manById(SaveGame game, Long id) {
         Player p = Shortlists.man(game, id);
         if (p != null || id == null) {
             return p;
@@ -466,11 +472,57 @@ public final class BriefDesk {
     }
 
     /** a letter to the player's club only (an AI club's desk is silent), opening the Transfers screen */
-    private static void letter(SaveGame game, Club club, LocalDateTime now, String type, String titleKey, String body) {
+    private static Message letter(SaveGame game, Club club, LocalDateTime now, String type, String titleKey, String body) {
         if (!Shortlists.isHuman(game, club)) {
-            return;
+            return null;
         }
         Message m = Signings.post(game, club, now, type, LanguageModLoader.getValue(titleKey), body);
         m.setActionScreen(GameScreenId.TRANSFERS);
+        return m;
+    }
+
+    /** UXP-13: the action data of a shortlist letter names its brief: this prefix and the brief's id */
+    public static final String LETTER_DATA = "brief:";
+
+    /** UXP-13: the brief a shortlist letter belongs to, or null (not a shortlist letter, or no such brief) */
+    public static SigningBrief briefOf(SaveGame game, Message letter) {
+        if (game == null || letter == null || !MSG_SHORTLIST.equals(letter.getMessageType())
+                || !(letter.getActionData() instanceof String data) || !data.startsWith(LETTER_DATA)) {
+            return null;
+        }
+        for (SigningBrief b : game.getSigningBriefs()) {
+            if (data.equals(LETTER_DATA + b.getId())) {
+                return b;
+            }
+        }
+        return null;
+    }
+
+    /** UXP-13: the brief's deadline day, or null when it has none */
+    public static LocalDate deadlineOf(SigningBrief b) {
+        try {
+            return b.getDeadline() == null || b.getDeadline().isBlank() ? null : LocalDate.parse(b.getDeadline());
+        } catch (java.time.format.DateTimeParseException e) {
+            return null;
+        }
+    }
+
+    /**
+     * UXP-13: a shortlist letter is answered when the brief is closed, talks are under way, no man is left on the list,
+     * or a newer shortlist letter of the same brief replaced it.
+     */
+    public static boolean answered(SaveGame game, Message letter) {
+        SigningBrief b = briefOf(game, letter);
+        if (b == null || !b.isOpen() || b.getChosen() != null || b.shortlistIds().isEmpty()) {
+            return true;
+        }
+        for (Message m : game.getAllMessages()) {
+            if (m != null && m != letter && MSG_SHORTLIST.equals(m.getMessageType())
+                    && letter.getActionData().equals(m.getActionData()) && m.getId() != null && letter.getId() != null
+                    && m.getId() > letter.getId()) {
+                return true;
+            }
+        }
+        return false;
     }
 }
