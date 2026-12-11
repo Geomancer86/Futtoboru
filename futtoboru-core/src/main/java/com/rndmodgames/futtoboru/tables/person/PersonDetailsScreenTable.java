@@ -118,6 +118,17 @@ public class PersonDetailsScreenTable extends VisTable {
         Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
         LocalDateTime today = save == null ? null : save.getGameDate();
         owner = save == null ? null : save.getOwner();
+        if (person.getSeat() != null) { // UXP-19: a man of a committee, board or comision directiva
+            familyOpen = false;
+            dynastyOpen = false;
+            if (save != null && menuManager != null) {
+                add(PersonActions.other(save, person, club, menuManager)).top().left().growX().padBottom(UiTheme.space("sm")).row();
+            }
+            add(CommitteeSeatPage.of(save, person, club, menuManager)).top().left().growX();
+            row();
+            add().grow();
+            return;
+        }
         boolean family = familyOpen && save != null && person == owner;
         familyOpen = false;
         boolean dynasty = dynastyOpen && save != null && person == owner;
