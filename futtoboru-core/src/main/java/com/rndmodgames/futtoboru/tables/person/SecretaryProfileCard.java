@@ -221,7 +221,7 @@ public final class SecretaryProfileCard {
             Cards.pair(card, com.rndmodgames.futtoboru.engine.team.StyleHabits.name(e.getKey()), PerceptionCard.verdict(
                     LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.Familiarity.word(e.getValue()).key()),
                     com.rndmodgames.futtoboru.engine.team.Familiarity.stars(e.getValue()),
-                    GameFormat.integer((int) Math.round(e.getValue())), false));
+                    GameFormat.integer((int) Math.round(e.getValue())), false), "tip_uxp17_style");
         }
         // the spells
         card.addSeparator().colspan(2).padTop(UiTheme.space("xs"));
