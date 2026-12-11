@@ -152,7 +152,7 @@
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder.",
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder. NAT-D-ED74 block notes: NAT-D-ED74 (D88): real format = 4 groups of 4, then a SECOND GROUP STAGE (2 groups of 4), then the final and a third-place match. The engine has no second group stage: it plays groups then quarter-finals as 1970 (placeholder shape; follow-up card NAT-FMT-GROUP2). | NAT-D-ED74 (D88): as 1974, a second group stage in the real tournament (Argentina played it in Rosario); the engine plays groups then quarter-finals (placeholder shape; NAT-FMT-GROUP2). | NAT-D-ED74 (D88): real format = 6 groups of 4, a second group stage (4 groups of 3), semi-finals, final. The engine only builds knockouts after 2 or 4 groups, so 6 groups give the group stage alone (no champion yet; follow-up NAT-FMT-6GROUPS and NAT-FMT-GROUP2). | NAT-D-ED74 (D88): real format = 6 groups of 4, then a knockout from the round of 16 (winners, runners-up and the four best third-placed sides). The engine only builds knockouts after 2 or 4 groups: 6 groups give the group stage alone (follow-up NAT-FMT-6GROUPS: round of 16 with best thirds). | Entry blocks 1971-1987 (D88, D30): slot counts as printed on the finals pages (host and holders included); zone groups listed from the qualification pages without a second read in this lane (placeholder, verify); a group keeps only the sides the data models, one modelled side goes outright; Haiti, Zaire, Australia, Iran, Tunisia and the other unmodelled sides fill no place.",
     "format": [
       {
         "from": "1970-01-01",
@@ -169,7 +169,7 @@
           "final"
         ],
         "editionsFrom": 1970,
-        "editionsUntil": 1978,
+        "editionsUntil": 1970,
         "cycleYears": 4,
         "open": "05-31",
         "qualifyingOpen": "03-01",
@@ -179,7 +179,125 @@
         "drawDay": "12-01",
         "sources": [
           "docs/design/NATIONAL_SIDES.md"
-        ]
+        ],
+        "until": "1974-01-01"
+      },
+      {
+        "from": "1974-01-01",
+        "sides": 16,
+        "groups": 4,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "stages": [
+          "group",
+          "quarter-final",
+          "semi-final",
+          "final"
+        ],
+        "editionsFrom": 1974,
+        "editionsUntil": 1974,
+        "cycleYears": 4,
+        "open": "06-13",
+        "qualifyingOpen": "03-01",
+        "qualifyingYearsBefore": 1,
+        "qualifyingGroupSize": 4,
+        "qualifyingGapDays": 14,
+        "drawDay": "12-01",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification"
+        ],
+        "until": "1978-01-01"
+      },
+      {
+        "from": "1978-01-01",
+        "sides": 16,
+        "groups": 4,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "stages": [
+          "group",
+          "quarter-final",
+          "semi-final",
+          "final"
+        ],
+        "editionsFrom": 1978,
+        "editionsUntil": 1978,
+        "cycleYears": 4,
+        "open": "06-01",
+        "qualifyingOpen": "03-01",
+        "qualifyingYearsBefore": 1,
+        "qualifyingGroupSize": 4,
+        "qualifyingGapDays": 14,
+        "drawDay": "12-01",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+          "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification"
+        ],
+        "until": "1982-01-01"
+      },
+      {
+        "from": "1982-01-01",
+        "sides": 24,
+        "groups": 6,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "stages": [
+          "group",
+          "second-group",
+          "semi-final",
+          "final"
+        ],
+        "editionsFrom": 1982,
+        "editionsUntil": 1982,
+        "cycleYears": 4,
+        "open": "06-13",
+        "qualifyingOpen": "03-01",
+        "qualifyingYearsBefore": 1,
+        "qualifyingGroupSize": 4,
+        "qualifyingGapDays": 14,
+        "drawDay": "12-01",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup",
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification"
+        ],
+        "until": "1986-01-01"
+      },
+      {
+        "from": "1986-01-01",
+        "sides": 24,
+        "groups": 6,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "stages": [
+          "group",
+          "round-of-16",
+          "quarter-final",
+          "semi-final",
+          "final"
+        ],
+        "editionsFrom": 1986,
+        "editionsUntil": 1986,
+        "cycleYears": 4,
+        "open": "05-31",
+        "qualifyingOpen": "03-01",
+        "qualifyingYearsBefore": 1,
+        "qualifyingGroupSize": 4,
+        "qualifyingGapDays": 14,
+        "drawDay": "12-01",
+        "sources": [
+          "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
+          "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification"
+        ],
+        "until": "1990-01-01"
       }
     ],
     "entry": [
@@ -317,27 +435,307 @@
       },
       {
         "from": "1971-01-01",
+        "until": "1975-01-01",
         "slots": [
           {
             "body": "uefa",
-            "count": 8
+            "count": 9,
+            "groups": [
+              {
+                "teams": [
+                  "sweden",
+                  "hungary"
+                ]
+              },
+              {
+                "teams": [
+                  "italy",
+                  "switzerland"
+                ]
+              },
+              {
+                "teams": [
+                  "spain"
+                ]
+              },
+              {
+                "teams": [
+                  "romania"
+                ]
+              },
+              {
+                "teams": [
+                  "england",
+                  "wales"
+                ]
+              },
+              {
+                "teams": [
+                  "bulgaria",
+                  "portugal",
+                  "ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "belgium"
+                ]
+              },
+              {
+                "teams": [
+                  "scotland",
+                  "czechoslovakia"
+                ]
+              },
+              {
+                "teams": [
+                  "soviet-union",
+                  "france",
+                  "republic-of-ireland"
+                ]
+              }
+            ]
           },
           {
             "body": "conmebol",
-            "count": 3
-          },
-          {
-            "body": "concacaf",
-            "count": 1
+            "count": 4,
+            "teams": [
+              "brazil"
+            ],
+            "groups": [
+              {
+                "teams": [
+                  "argentina"
+                ]
+              },
+              {
+                "teams": [
+                  "uruguay"
+                ]
+              },
+              {
+                "teams": [
+                  "chile",
+                  "peru"
+                ]
+              }
+            ]
           },
           {
             "body": "world",
-            "count": 4
+            "count": 3,
+            "teams": []
           }
         ],
         "hostQualifies": true,
         "sources": [
-          "docs/design/NATIONAL_SIDES.md"
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification",
+          "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+        ]
+      },
+      {
+        "from": "1975-01-01",
+        "until": "1979-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 10,
+            "groups": [
+              {
+                "teams": [
+                  "england",
+                  "italy"
+                ]
+              },
+              {
+                "teams": [
+                  "czechoslovakia",
+                  "scotland",
+                  "wales"
+                ]
+              },
+              {
+                "teams": [
+                  "belgium",
+                  "ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "portugal"
+                ]
+              },
+              {
+                "teams": [
+                  "spain",
+                  "romania"
+                ]
+              },
+              {
+                "teams": [
+                  "hungary",
+                  "soviet-union"
+                ]
+              },
+              {
+                "teams": [
+                  "france",
+                  "bulgaria",
+                  "republic-of-ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "sweden",
+                  "switzerland"
+                ]
+              }
+            ]
+          },
+          {
+            "body": "conmebol",
+            "count": 3,
+            "teams": [
+              "brazil",
+              "peru"
+            ]
+          },
+          {
+            "body": "world",
+            "count": 3,
+            "teams": [
+              "mexico"
+            ]
+          }
+        ],
+        "hostQualifies": true,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification",
+          "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+        ]
+      },
+      {
+        "from": "1979-01-01",
+        "until": "1983-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 14,
+            "groups": [
+              {
+                "teams": [
+                  "bulgaria"
+                ]
+              },
+              {
+                "teams": [
+                  "belgium",
+                  "france",
+                  "republic-of-ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "italy"
+                ]
+              },
+              {
+                "teams": [
+                  "czechoslovakia",
+                  "soviet-union",
+                  "wales"
+                ]
+              },
+              {
+                "teams": [
+                  "hungary",
+                  "england",
+                  "romania",
+                  "switzerland"
+                ]
+              },
+              {
+                "teams": [
+                  "scotland",
+                  "sweden",
+                  "portugal",
+                  "ireland"
+                ]
+              }
+            ]
+          },
+          {
+            "body": "conmebol",
+            "count": 4,
+            "teams": [
+              "argentina"
+            ],
+            "groups": [
+              {
+                "teams": [
+                  "peru",
+                  "uruguay"
+                ]
+              },
+              {
+                "teams": [
+                  "brazil"
+                ]
+              },
+              {
+                "teams": [
+                  "chile"
+                ]
+              }
+            ]
+          },
+          {
+            "body": "world",
+            "count": 6,
+            "teams": [
+              "el-salvador"
+            ]
+          }
+        ],
+        "hostQualifies": true,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification",
+          "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+        ]
+      },
+      {
+        "from": "1983-01-01",
+        "until": "1987-01-01",
+        "slots": [
+          {
+            "body": "uefa",
+            "count": 14,
+            "teams": [
+              "italy"
+            ]
+          },
+          {
+            "body": "conmebol",
+            "count": 4,
+            "teams": [
+              "argentina",
+              "brazil",
+              "uruguay"
+            ]
+          },
+          {
+            "body": "world",
+            "count": 6,
+            "teams": [
+              "mexico",
+              "morocco"
+            ]
+          }
+        ],
+        "hostQualifies": true,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification",
+          "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
         ]
       }
     ]
@@ -651,5 +1049,355 @@
       "docs/data/staging/RESEARCH_RES_NAT_ROI.md (RES-NAT-ROI, D88)"
     ],
     "notes": "NAT-D-ROI (D88, D30): UEFA qualifying Group 9: the Soviet Union, France and the Republic of Ireland (the two games of 1972 are stored; the 1973 ones are later research)."
+  },
+  {
+    "id": "copa-america-1975",
+    "name": "Copa América 1975",
+    "nameHistory": [
+      {
+        "from": "1975-01-01",
+        "until": "1990-01-01",
+        "name": "Copa América 1975",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1975,
+    "until": 1975,
+    "sides": 5,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)"
+    ],
+    "format": [
+      {
+        "from": "1975-01-01",
+        "until": "1976-01-01",
+        "sides": 5,
+        "groups": 1,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "editionsFrom": 1975,
+        "editionsUntil": 1975,
+        "open": "08-03",
+        "matchdayGapDays": 7,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1975-01-01",
+        "until": "1976-01-01",
+        "slots": [
+          {
+            "body": "conmebol",
+            "count": 5,
+            "teams": [
+              "argentina",
+              "brazil",
+              "uruguay",
+              "chile",
+              "peru"
+            ]
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+  },
+  {
+    "id": "copa-america-1979",
+    "name": "Copa América 1979",
+    "nameHistory": [
+      {
+        "from": "1975-01-01",
+        "until": "1990-01-01",
+        "name": "Copa América 1979",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1979,
+    "until": 1979,
+    "sides": 5,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)"
+    ],
+    "format": [
+      {
+        "from": "1979-01-01",
+        "until": "1980-01-01",
+        "sides": 5,
+        "groups": 1,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "editionsFrom": 1979,
+        "editionsUntil": 1979,
+        "open": "07-18",
+        "matchdayGapDays": 7,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1979-01-01",
+        "until": "1980-01-01",
+        "slots": [
+          {
+            "body": "conmebol",
+            "count": 5,
+            "teams": [
+              "argentina",
+              "brazil",
+              "uruguay",
+              "chile",
+              "peru"
+            ]
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+  },
+  {
+    "id": "copa-america-1983",
+    "name": "Copa América 1983",
+    "nameHistory": [
+      {
+        "from": "1975-01-01",
+        "until": "1990-01-01",
+        "name": "Copa América 1983",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1983,
+    "until": 1983,
+    "sides": 5,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)"
+    ],
+    "format": [
+      {
+        "from": "1983-01-01",
+        "until": "1984-01-01",
+        "sides": 5,
+        "groups": 1,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "editionsFrom": 1983,
+        "editionsUntil": 1983,
+        "open": "08-10",
+        "matchdayGapDays": 7,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1983-01-01",
+        "until": "1984-01-01",
+        "slots": [
+          {
+            "body": "conmebol",
+            "count": 5,
+            "teams": [
+              "argentina",
+              "brazil",
+              "uruguay",
+              "chile",
+              "peru"
+            ]
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+  },
+  {
+    "id": "copa-america-1987",
+    "name": "Copa América 1987",
+    "nameHistory": [
+      {
+        "from": "1975-01-01",
+        "until": "1990-01-01",
+        "name": "Copa América 1987",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1987,
+    "until": 1987,
+    "sides": 5,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)"
+    ],
+    "format": [
+      {
+        "from": "1987-01-01",
+        "until": "1988-01-01",
+        "sides": 5,
+        "groups": 1,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "editionsFrom": 1987,
+        "editionsUntil": 1987,
+        "open": "06-25",
+        "matchdayGapDays": 7,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1987-01-01",
+        "until": "1988-01-01",
+        "slots": [
+          {
+            "body": "conmebol",
+            "count": 5,
+            "teams": [
+              "argentina",
+              "brazil",
+              "uruguay",
+              "chile",
+              "peru"
+            ]
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+  },
+  {
+    "id": "copa-america-1989",
+    "name": "Copa América 1989",
+    "nameHistory": [
+      {
+        "from": "1975-01-01",
+        "until": "1990-01-01",
+        "name": "Copa América 1989",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "kind": "round-robin",
+    "from": 1989,
+    "until": 1989,
+    "sides": 5,
+    "groups": 1,
+    "pointsForWin": 2,
+    "tieBreaks": [
+      "goal-average"
+    ],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica",
+      "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)"
+    ],
+    "format": [
+      {
+        "from": "1989-01-01",
+        "until": "1990-01-01",
+        "sides": 5,
+        "groups": 1,
+        "pointsForWin": 2,
+        "tieBreaks": [
+          "goal-average"
+        ],
+        "editionsFrom": 1989,
+        "editionsUntil": 1989,
+        "open": "07-01",
+        "matchdayGapDays": 7,
+        "sources": [
+          "https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "entry": [
+      {
+        "from": "1989-01-01",
+        "until": "1990-01-01",
+        "slots": [
+          {
+            "body": "conmebol",
+            "count": 5,
+            "teams": [
+              "argentina",
+              "brazil",
+              "uruguay",
+              "chile",
+              "peru"
+            ]
+          }
+        ],
+        "sources": [
+          "https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica"
+        ]
+      }
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
   }
 ]

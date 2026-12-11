@@ -36,5 +36,256 @@
         "count": 1
       }
     ]
+  },
+  {
+    "id": "world-cup-1974",
+    "tournament": "world-cup-1970",
+    "hosts": [
+      "west-germany"
+    ],
+    "opens": "1974-06-13",
+    "closes": "1974-07-07",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-D-ED74 (D88): host and dates of the 1974 finals as printed on the finals page (not re-read in this lane: placeholder, verify); `qualifying` = places by confederation as printed. The draw is generated (D17: no real score). ",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "uefa",
+        "count": 9
+      },
+      {
+        "body": "conmebol",
+        "count": 4
+      },
+      {
+        "body": "concacaf",
+        "count": 1
+      },
+      {
+        "body": "caf",
+        "count": 1
+      },
+      {
+        "body": "afc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "world-cup-1978",
+    "tournament": "world-cup-1970",
+    "hosts": [
+      "argentina"
+    ],
+    "opens": "1978-06-01",
+    "closes": "1978-06-25",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-D-ED74 (D88): host and dates of the 1978 finals as printed on the finals page (not re-read in this lane: placeholder, verify); `qualifying` = places by confederation as printed. The draw is generated (D17: no real score). Argentina dates and venues agree with the line-up data (final 25 Jun at the Monumental).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "uefa",
+        "count": 10
+      },
+      {
+        "body": "conmebol",
+        "count": 3
+      },
+      {
+        "body": "concacaf",
+        "count": 1
+      },
+      {
+        "body": "caf",
+        "count": 1
+      },
+      {
+        "body": "afc",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "world-cup-1982",
+    "tournament": "world-cup-1970",
+    "hosts": [
+      "spain"
+    ],
+    "opens": "1982-06-13",
+    "closes": "1982-07-11",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-D-ED74 (D88): host and dates of the 1982 finals as printed on the finals page (not re-read in this lane: placeholder, verify); `qualifying` = places by confederation as printed. The draw is generated (D17: no real score). Argentina opened 13 Jun v Belgium (line-up data).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "uefa",
+        "count": 14
+      },
+      {
+        "body": "conmebol",
+        "count": 4
+      },
+      {
+        "body": "concacaf",
+        "count": 2
+      },
+      {
+        "body": "caf",
+        "count": 2
+      },
+      {
+        "body": "afc",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "world-cup-1986",
+    "tournament": "world-cup-1970",
+    "hosts": [
+      "mexico"
+    ],
+    "opens": "1986-05-31",
+    "closes": "1986-06-29",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
+      "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification"
+    ],
+    "notes": "NAT-D-ED74 (D88): host and dates of the 1986 finals as printed on the finals page (not re-read in this lane: placeholder, verify); `qualifying` = places by confederation as printed. The draw is generated (D17: no real score). Final 29 Jun at the Azteca agrees with the line-up data.",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "uefa",
+        "count": 14
+      },
+      {
+        "body": "conmebol",
+        "count": 4
+      },
+      {
+        "body": "concacaf",
+        "count": 2
+      },
+      {
+        "body": "caf",
+        "count": 2
+      },
+      {
+        "body": "afc",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "copa-america-1975",
+    "tournament": "copa-america-1975",
+    "hosts": [],
+    "opens": "1975-08-03",
+    "closes": "1975-10-28",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica"
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): no single host (home-and-away); dates placeholder (opening = first Argentina match in the line-up data, closing not re-read).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "conmebol",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "copa-america-1979",
+    "tournament": "copa-america-1979",
+    "hosts": [],
+    "opens": "1979-07-18",
+    "closes": "1979-12-05",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica"
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): no single host (home-and-away); dates placeholder (opening = first Argentina match in the line-up data, closing not re-read).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "conmebol",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "copa-america-1983",
+    "tournament": "copa-america-1983",
+    "hosts": [],
+    "opens": "1983-08-10",
+    "closes": "1983-10-16",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica"
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): no single host (home-and-away); dates placeholder (opening = first Argentina match in the line-up data, closing not re-read).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "conmebol",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "copa-america-1987",
+    "tournament": "copa-america-1987",
+    "hosts": [
+      "argentina"
+    ],
+    "opens": "1987-06-25",
+    "closes": "1987-07-12",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica"
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): hosted by argentina; dates placeholder (opening = first Argentina match in the line-up data, closing not re-read).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "conmebol",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "copa-america-1989",
+    "tournament": "copa-america-1989",
+    "hosts": [
+      "brazil"
+    ],
+    "opens": "1989-07-01",
+    "closes": "1989-07-16",
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica"
+    ],
+    "notes": "NAT-D-ED74 (D88, D30): hosted by brazil; dates placeholder (opening = first Argentina match in the line-up data, closing not re-read).",
+    "seeded": true,
+    "qualifying": [
+      {
+        "body": "conmebol",
+        "count": 10
+      }
+    ]
   }
 ]
