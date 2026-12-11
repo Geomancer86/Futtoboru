@@ -203,9 +203,14 @@
         "clubs": [
           "club-atletico-central-cordoba-santiago-del-estero",
           "gimnasia-y-esgrima-de-jujuy",
-          "club-atletico-central-norte-salta"
+          "club-atletico-central-norte-salta",
+          "sportivo-guzman-1965"
         ],
-        "notes": "group A: Central Cordoba (Santiago del Estero, Liga Santiaguena) and Gimnasia y Esgrima (Jujuy, Liga Jujena) of the 4 printed (also Central Norte of Salta and Sportivo Guzman of Tucuman, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "group A: Central Cordoba (Santiago del Estero, Liga Santiaguena) and Gimnasia y Esgrima (Jujuy, Liga Jujena) of the 4 printed (also Central Norte of Salta and Sportivo Guzman of Tucuman, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). Sportivo Guzman (Tucuman) of the 4 printed in group A (RSSSF argint67: beat Central Norte of Salta 0-2, 4-0 aet, then lost to Central Cordoba 1-1, 0-0 aet and on penalties). He was the 1965 Federacion Tucumana champion, not the 1967 one (San Martin): how Tucuman chose its entrant is not stated, so the edge stays an INVITATION.",
+        "story": "route_story_tucuman_1967",
+        "storyClubs": [
+          "sportivo-guzman-1965"
+        ]
       },
       {
         "source": "LEAGUE_PLACE",
@@ -268,7 +273,7 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05a (D85): the 21 league winners of the Torneo Regional 1967 in 4 groups (RP-ARG65REG, es Wikipedia Torneo_Regional_1967_(Argentina); the four qualifiers agree with the second read in Torneo_Regional_(Argentina)). The regional leagues are not in the world until ARG67-07, so each edge names the printed clubs that ARE in the world, by name, with the group (`stage` G<letter>); a club outside the world simply is not there, and its group is played by those that are. Groups B and D have one club in the world and are won by it; groups A and C have two and are played, so history is not forced there. The clubs are placed in the printed group, the league each represents is in the note. Placeholder: home-and-away legs, the dates (the Sundays before the Nacional qualification day) and the venues, none printed for 1967. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Guzman (Tucuman) (group GA): the club is in the 1967 world only: in the 1965 world it would complete the 3-club Federacion Tucumana edition and play a partial league as a full one (ARG67-07 keeps editions without a club list names only); the Tucuman league's club list comes first; Americo Tesorieri (La Rioja) (group GB): two records disagree on the town: staged tesorieri-la-rioja (La Rioja, RB3-ARG67F) and pack americo-tesorieri-catamarca (Catamarca, ARG67-19, a Copa Argentina invitee); one club or two is not settled by a source read. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1967: es Wikipedia prints only \"Veintiun (21) equipos ganadores de las plazas de sus ligas respectivas\"; 8 of the 21 are that year's champions in the staged tables (the plaza is not always the title). ARG67-22 (D85, RB3-ARG-PLAZAS, medium): one league's rule is now read: the Liga Mendocina sent its previous year's champion (RSSSF), so group B's Mendoza entrant is a LEAGUE_PLACE edge (place 1, season previous; history's holder San Martin named for a world with no 1966 table). Cordoba's two entrants (Racing, Instituto) stay invited: why Cordoba had two places is unread (PLAZAS2) and its league is names-only."
+    "notes": "ARG67-05a (D85): the 21 league winners of the Torneo Regional 1967 in 4 groups (RP-ARG65REG, es Wikipedia Torneo_Regional_1967_(Argentina); the four qualifiers agree with the second read in Torneo_Regional_(Argentina)). The regional leagues are not in the world until ARG67-07, so each edge names the printed clubs that ARE in the world, by name, with the group (`stage` G<letter>); a club outside the world simply is not there, and its group is played by those that are. Groups B and D have one club in the world and are won by it; groups A and C have two and are played, so history is not forced there. The clubs are placed in the printed group, the league each represents is in the note. Placeholder: home-and-away legs, the dates (the Sundays before the Nacional qualification day) and the venues, none printed for 1967. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Guzman (Tucuman) (group GA): the club is in the 1967 world only: in the 1965 world it would complete the 3-club Federacion Tucumana edition and play a partial league as a full one (ARG67-07 keeps editions without a club list names only); the Tucuman league's club list comes first; Americo Tesorieri (La Rioja) (group GB): two records disagree on the town: staged tesorieri-la-rioja (La Rioja, RB3-ARG67F) and pack americo-tesorieri-catamarca (Catamarca, ARG67-19, a Copa Argentina invitee); one club or two is not settled by a source read. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1967: es Wikipedia prints only \"Veintiun (21) equipos ganadores de las plazas de sus ligas respectivas\"; 8 of the 21 are that year's champions in the staged tables (the plaza is not always the title). ARG67-22 (D85, RB3-ARG-PLAZAS, medium): one league's rule is now read: the Liga Mendocina sent its previous year's champion (RSSSF), so group B's Mendoza entrant is a LEAGUE_PLACE edge (place 1, season previous; history's holder San Martin named for a world with no 1966 table). Cordoba's two entrants (Racing, Instituto) stay invited: why Cordoba had two places is unread (PLAZAS2) and its league is names-only. ARG67-25 (D85, RB3-ARG-TUC, medium): the held-out note above is history of the card: Sportivo Guzman (Tucuman) is a club of the 1965 world (club record, Federacion Tucumana editions 1965-67) and is named in group A, the Tucuman entrant of 1967 (the league champion 1967 was San Martin: the champion rule fails, RB3-ARG-TUC)."
   },
   {
     "to": "argentine-torneo-regional",
@@ -286,7 +291,11 @@
           "club-atletico-san-martin-tucuman",
           "sarmiento-catamarca"
         ],
-        "notes": "Central Cordoba (Santiago del Estero), Juventud Antoniana (Salta), Gimnasia y Esgrima (Jujuy), San Martin (Tucuman) of the 5 printed (also Sarmiento of Catamarca, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "Central Cordoba (Santiago del Estero), Juventud Antoniana (Salta), Gimnasia y Esgrima (Jujuy), San Martin (Tucuman) of the 5 printed (also Sarmiento of Catamarca, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). San Martin (Tucuman), 1967 Federacion champion, won group A of the Torneo Regional 1968 (Sarmiento of Catamarca 3-0, 0-0; final v Central Cordoba SdE 0-0, 3-0) and entered the Nacional 1968 (RSSSF argint68). Entry rule not stated: INVITATION.",
+        "story": "route_story_tucuman_1968",
+        "storyClubs": [
+          "club-atletico-san-martin-tucuman"
+        ]
       },
       {
         "source": "INVITATION",
@@ -343,7 +352,7 @@
       "https://rsssf.org/tablesa/arg-mendoza68.html"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85, RP-ARG65REG): the 21 league winners of the Torneo Regional 1968 by the printed groups A-D (es Wikipedia Torneo_Regional_1968_(Argentina)); the four group winners (San Martin Tucuman A, Belgrano B, Independiente Rivadavia C, Huracan Ingeniero White D) enter the Nacional, the losing finalists (Central Cordoba SdE, Huracan Corrientes, San Martin San Juan, San Lorenzo MdP) the Promocional (not built). Each edge names the printed clubs that are in the world; a club outside it is simply not there and its group is played by those present, so history's winner is not forced. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Urquiza (Parana) (group GB): no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read; Lafinur (San Luis) (group GC): no club record in staging or the pack; Tiro y Gimnasia (Centenario) (group GC): no club record in staging or the pack. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1968: Comferpet came through a Chubut preliminary v Guillermo Brown (one read, return leg not printed): a provincial play-off, not a league place; it is not modelled. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list. ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before."
+    "notes": "ARG67-05b (D85, RP-ARG65REG): the 21 league winners of the Torneo Regional 1968 by the printed groups A-D (es Wikipedia Torneo_Regional_1968_(Argentina)); the four group winners (San Martin Tucuman A, Belgrano B, Independiente Rivadavia C, Huracan Ingeniero White D) enter the Nacional, the losing finalists (Central Cordoba SdE, Huracan Corrientes, San Martin San Juan, San Lorenzo MdP) the Promocional (not built). Each edge names the printed clubs that are in the world; a club outside it is simply not there and its group is played by those present, so history's winner is not forced. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Sportivo Urquiza (Parana) (group GB): no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read; Lafinur (San Luis) (group GC): no club record in staging or the pack; Tiro y Gimnasia (Centenario) (group GC): no club record in staging or the pack. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1968: Comferpet came through a Chubut preliminary v Guillermo Brown (one read, return leg not printed): a provincial play-off, not a league place; it is not modelled. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list. ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before. ARG67-25 (D85, RB3-ARG-TUC, medium): San Martin of Tucuman is split from its group A edge to carry the history line of its route."
   },
   {
     "to": "argentine-torneo-regional",
@@ -361,7 +370,11 @@
           "independiente-jujuy",
           "villa-cubas-catamarca"
         ],
-        "notes": "Juventud Antoniana (Salta) and San Martin (Tucuman) of the 5 printed (also Mitre of Santiago del Estero, Independiente of Jujuy, Villa Cubas of Catamarca, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "Juventud Antoniana (Salta) and San Martin (Tucuman) of the 5 printed (also Mitre of Santiago del Estero, Independiente of Jujuy, Villa Cubas of Catamarca, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). San Martin (Tucuman) in the Regional final v Juventud Antoniana (Salta): 1-2, 1-0, 3-2 on penalties, to the Nacional 1969 (RSSSF argint69). It was not the 1968 champion (Sportivo Guzman): the entry rule is not stated, INVITATION.",
+        "story": "route_story_tucuman_1969",
+        "storyClubs": [
+          "club-atletico-san-martin-tucuman"
+        ]
       },
       {
         "source": "INVITATION",
@@ -420,7 +433,7 @@
       "https://rsssf.org/tablesa/arg-mendoza69.html"
     ],
     "confidence": "medium",
-    "notes": "ARG67-05b (D85): the 22 league winners of the Torneo Regional 1969 by the printed groups A-D (es Wikipedia Torneo_Regional_1969_(Argentina)); 5 qualified for the Nacional (San Martin Tucuman A, Talleres B, San Martin Mendoza C, San Lorenzo MdP D, and the fifth, Desamparados, by the fifth-place phase among the losing finalists because the Promocional was no longer played). Each edge names the printed clubs that are in the world; the groups are played by those present. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Pacifico (group GC): the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts; Juventud Unida (San Luis) (group GC): RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis). ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1969: RSSSF heads a third stage \"Regional Leagues\" (Mendoza and Cordoba ties) with no rule for the entry. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before."
+    "notes": "ARG67-05b (D85): the 22 league winners of the Torneo Regional 1969 by the printed groups A-D (es Wikipedia Torneo_Regional_1969_(Argentina)); 5 qualified for the Nacional (San Martin Tucuman A, Talleres B, San Martin Mendoza C, San Lorenzo MdP D, and the fifth, Desamparados, by the fifth-place phase among the losing finalists because the Promocional was no longer played). Each edge names the printed clubs that are in the world; the groups are played by those present. Placeholder (D30): the legs, dates and venues are not printed. ARG67-17: each group edge now names every printed entrant that has a sourced club record, so a group is played by all of them and history's winner is not forced (the earlier lines saying a group has one club in the world are history of the card); held out: Pacifico (group GC): the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts; Juventud Unida (San Luis) (group GC): RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis). ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1969: RSSSF heads a third stage \"Regional Leagues\" (Mendoza and Cordoba ties) with no rule for the entry. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-23 (D85, RB3-ARG-MZA-CBA, sourced): the Liga Mendocina's place is a PLAYOFF edge: the winner of the year's Torneo de los 4 (the top 4 of the Liga after the first half, the reigning champion left out) against the champion of the season before, over two legs (liga-mendocina-torneo-de-los-4, played in the world by LeagueMiniTournaments, AI clubs alike); its `clubs` is history's winner, read only where the world plays no such Torneo (D17). RSSSF settles the year question Los Andes raised: the champion of the season before. ARG67-25 (D85, RB3-ARG-TUC, medium): San Martin of Tucuman is split from its group A edge to carry the history line of its route."
   },
   {
     "to": "argentine-torneo-regional",
@@ -834,13 +847,23 @@
         "source": "FIXED",
         "clubs": [
           "kimberley-mar-del-plata",
-          "club-atletico-san-martin-tucuman",
           "talleres-cordoba"
         ],
         "notes": "the 4 plazas fijas of 1970 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club. ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1970: Talleres, after beating Belgrano 2-0, 1-0 in the Cordoba zone tie (previous lane's read). The sources disagree on the 1970 Liga champion (es Wikipedia list: Belgrano; the Talleres page: Talleres won the Oficial): the row picks neither side for the champion, it names the club that took the plaza fija (Anexo plazas fijas).",
         "story": "route_story_cordoba_1970",
         "storyClubs": [
           "talleres-cordoba"
+        ]
+      },
+      {
+        "source": "FIXED",
+        "clubs": [
+          "club-atletico-san-martin-tucuman"
+        ],
+        "notes": "San Martin (Tucuman), plaza fija of the Federacion Tucumana: listed with the clubs classified through their regional leagues (RSSSF); no Regional played (RB3-ARG-TUC).",
+        "story": "route_story_tucuman_1970",
+        "storyClubs": [
+          "club-atletico-san-martin-tucuman"
         ]
       },
       {
@@ -912,13 +935,23 @@
         "clubs": [
           "club-atletico-belgrano",
           "gimnasia-y-esgrima-de-mendoza",
-          "kimberley-mar-del-plata",
-          "club-atletico-san-martin-tucuman"
+          "kimberley-mar-del-plata"
         ],
         "notes": "the 4 plazas fijas of 1971 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1971: Belgrano held Cordoba's fixed place (Liga champion Belgrano, runner-up Racing in the es Wikipedia list; Anexo plazas fijas).",
         "story": "route_story_cordoba_1971",
         "storyClubs": [
           "club-atletico-belgrano"
+        ]
+      },
+      {
+        "source": "FIXED",
+        "clubs": [
+          "club-atletico-san-martin-tucuman"
+        ],
+        "notes": "San Martin (Tucuman), plaza fija of the Federacion Tucumana: listed with the clubs classified through their regional leagues (RSSSF); no Regional played (RB3-ARG-TUC).",
+        "story": "route_story_tucuman_1971",
+        "storyClubs": [
+          "club-atletico-san-martin-tucuman"
         ]
       },
       {
@@ -990,13 +1023,23 @@
         "source": "FIXED",
         "clubs": [
           "club-atletico-belgrano",
-          "san-lorenzo-mar-del-plata-1965",
-          "club-atletico-san-martin-tucuman"
+          "san-lorenzo-mar-del-plata-1965"
         ],
         "notes": "the 4 plazas fijas of 1972 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club. ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1972: the Liga Cordobesa's direct place, Belgrano (Anexo plazas fijas). The sources disagree on the 1972 Liga champion (es Wikipedia list: Instituto; the Belgrano page: Belgrano): the row picks neither side for the champion, it names the club that took the plaza fija.",
         "story": "route_story_cordoba_1972",
         "storyClubs": [
           "club-atletico-belgrano"
+        ]
+      },
+      {
+        "source": "FIXED",
+        "clubs": [
+          "club-atletico-san-martin-tucuman"
+        ],
+        "notes": "San Martin (Tucuman), plaza fija of the Federacion Tucumana: listed with the clubs classified through their regional leagues (RSSSF); no Regional played (RB3-ARG-TUC).",
+        "story": "route_story_tucuman_1972",
+        "storyClubs": [
+          "club-atletico-san-martin-tucuman"
         ]
       },
       {

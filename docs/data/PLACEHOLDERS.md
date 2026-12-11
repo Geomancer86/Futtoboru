@@ -990,7 +990,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/LeagueSectionsTests.java` | 40 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/PyramidLinkKindsTests.java` | 41 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/SecondDivisionTests.java` | 355, 362 |
-| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/SplitYearTests.java` | 415 |
+| `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/SplitYearTests.java` | 417 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/season/TorneoRegionalFormatsTests.java` | 104 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/SeasonGuards.java` | 30, 34 |
 | `futtoboru-core/src/test/java/com/rndmodgames/futtoboru/engine/simulation/AiShape1965EcsTest.java` | 56, 63, 65 |

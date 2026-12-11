@@ -258,9 +258,10 @@ class SplitYearTests {
                     "club-sportivo-independiente-rivadavia", "club-atletico-san-martin-tucuman"),
             1969, List.of("club-sportivo-desamparados", "san-lorenzo-mar-del-plata-1965",
                     "club-atletico-san-martin-tucuman", "club-atletico-san-martin-mendoza", "talleres-cordoba"),
+            // ARG67-25: 1970 re-pinned, San Martin (Tucuman) has a FIXED edge of its own after Talleres (its route story)
             // ARG67-NAC-DATA: 1970-72 are the verified entrants (plazas fijas, then the Torneo Regional's), RP-ARG65REG2
-            1970, List.of("gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata", "club-atletico-san-martin-tucuman",
-                    "talleres-cordoba", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"),
+            1970, List.of("gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata", "talleres-cordoba",
+                    "club-atletico-san-martin-tucuman", "gimnasia-y-esgrima-de-jujuy", "club-atletico-san-martin-san-juan"),
             1971, List.of("club-atletico-belgrano", "gimnasia-y-esgrima-de-mendoza", "kimberley-mar-del-plata",
                     "club-atletico-san-martin-tucuman", "guarani-antonio-franco-posadas", "don-orione-barranqueras",
                     "club-atletico-san-martin-mendoza", "club-atletico-central-cordoba-santiago-del-estero",
@@ -353,7 +354,8 @@ class SplitYearTests {
             Map<String, List<Long>> winners = Map.of(REGIONAL, interior.subList(4, winnersEnd));
             Qualification.Rule row = rows.get(year);
             // ARG67-23: 1970 and 1972 take one plaza by the Liga Mendocina's Torneo de los 4 (a PLAYOFF edge), not a FIXED one
-            assertEquals(year == 1971 ? 4 : 3, row.edges(Qualification.FIXED).get(0).clubs().size(), year + " plazas fijas");
+            // ARG67-25: San Martin (Tucuman) is a FIXED edge of its own (it carries its route story)
+            assertEquals(year == 1971 ? 4 : 3, row.edges(Qualification.FIXED).stream().mapToInt(x -> x.clubs().size()).sum(), year + " plazas fijas");
             assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
             assertEquals(year == 1972 ? 1 : 0, row.edges(Qualification.PLAYOFF).stream()
                     .filter(e -> !Qualification.miniPlayoff(e)).count(), year + " repechaje edge");
@@ -461,7 +463,7 @@ class SplitYearTests {
         assertEquals(List.of("GA", "GB", "GC", "GD"), new ArrayList<>(groups.keySet()));
         // ARG67-17: the printed entrants with a sourced club record join the four first named in ARG67-05a
         assertEquals(List.of("club-atletico-central-cordoba-santiago-del-estero", "gimnasia-y-esgrima-de-jujuy",
-                "club-atletico-central-norte-salta"), groups.get("GA"));
+                "club-atletico-central-norte-salta", "sportivo-guzman-1965"), groups.get("GA")); // ARG67-25: Guzman
         // ARG67-22: San Martin (Mendoza) enters by the Liga Mendocina's place (LEAGUE_PLACE, season previous), not invited
         assertEquals(List.of("atletico-de-la-juventud-alianza-san-juan", "atletico-policial-catamarca",
                 "estudiantes-san-luis"), groups.get("GB"));
