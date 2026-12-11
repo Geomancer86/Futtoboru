@@ -244,6 +244,11 @@ public final class RouteGoals {
         if (Qualification.STAGE.equals(s.source)) {
             key = Qualification.GROUP_WINNERS.equals(s.stage) ? "route_goal_group" : "route_goal_stage";
         } else if (Qualification.PLAYOFF.equals(s.source)) {
+            com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null
+                    ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(s.via, s.year) : null;
+            if (m != null) { // ARG67-23: the league's mini-tournament, then its final against the champion
+                return miniText(game, target, via, m);
+            }
             key = "route_goal_playoff";
         } else if (s.place <= 1) {
             key = "route_goal_win";
@@ -251,6 +256,35 @@ public final class RouteGoals {
             key = s.perSection ? "route_goal_zone" : "route_goal_top";
         }
         return LanguageModLoader.format(key, target, via, Qualification.STAGE.equals(s.source) ? s.stage : s.place);
+    }
+
+    /**
+     * ARG67-23: the road through a league's mini-tournament: "Reach the {target}: finish in the top four of the {league}
+     * at mid-season to play the {mini}; its winner meets last season's champion for the {target} place."
+     */
+    public static String miniText(SaveGame game, String target, String via,
+            com.rndmodgames.futtoboru.engine.cup.MiniTournament m) {
+        return LanguageModLoader.format(m.midSeason() ? "route_goal_mini" : "route_goal_mini_final", target, via,
+                countWord(m.places()), name(game, m.league()), LanguageModLoader.format(
+                        m.previousChampion() ? "mini_champion_previous" : "mini_champion_current"));
+    }
+
+    /** ARG67-23: a small count in words ("four"); the digits past the bundle's words */
+    public static String countWord(int n) {
+        switch (n) {
+        case 2:
+            return LanguageModLoader.format("mini_count_2");
+        case 3:
+            return LanguageModLoader.format("mini_count_3");
+        case 4:
+            return LanguageModLoader.format("mini_count_4");
+        case 5:
+            return LanguageModLoader.format("mini_count_5");
+        case 6:
+            return LanguageModLoader.format("mini_count_6");
+        default:
+            return String.valueOf(n);
+        }
     }
 
     /** The outcome as a word with stars (D46): "Delighted ★★★★★ ...". */

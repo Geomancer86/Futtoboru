@@ -124,9 +124,11 @@ class TorneoRegionalFormatsTests {
         assertEquals(List.of("knockout:QF legs2", "groups 3x8 q1 legs2", "knockout:F legs1"), shapes(1972));
         assertEquals(List.of("GA", "GB", "GC"), groupLetters(1972));
         assertEquals(3, groupWinners(1972).count());
-        Qualification.Edge repechaje = row("argentine-nacional", 1972).edges(Qualification.PLAYOFF).get(0);
+        // ARG67-23: San Martin (Mendoza)'s plaza is now a PLAYOFF edge read from the 1971 second Torneo de los 4
+        Qualification.Edge repechaje = row("argentine-nacional", 1972).edges(Qualification.PLAYOFF).stream()
+                .filter(e -> !Qualification.miniPlayoff(e)).findFirst().orElseThrow();
         assertEquals(List.of("gimnasia-y-esgrima-de-mendoza"), repechaje.clubs());
-        assertEquals(4, row("argentine-nacional", 1972).edges(Qualification.FIXED).get(0).clubs().size());
+        assertEquals(3, row("argentine-nacional", 1972).edges(Qualification.FIXED).get(0).clubs().size());
     }
 
     /** every Regional row's groups hold only clubs of the shipped 1965 world, each once, and no Nacional row invites */

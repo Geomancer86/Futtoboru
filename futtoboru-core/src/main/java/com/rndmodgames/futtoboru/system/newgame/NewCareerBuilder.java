@@ -606,9 +606,16 @@ public final class NewCareerBuilder {
                 way = LanguageModLoader.format(Qualification.GROUP_WINNERS.equals(g.stage()) ? "newcareer_route_group"
                         : "newcareer_route_stage", via, g.stage());
                 break;
-            case Qualification.PLAYOFF:
-                way = LanguageModLoader.format("newcareer_route_playoff");
+            case Qualification.PLAYOFF: {
+                com.rndmodgames.futtoboru.engine.cup.MiniTournament m = g.via() != null
+                        ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(g.via(), year) : null;
+                way = m == null ? LanguageModLoader.format("newcareer_route_playoff")
+                        : LanguageModLoader.format(m.midSeason() ? "newcareer_route_mini" : "newcareer_route_mini_final",
+                                via, com.rndmodgames.futtoboru.engine.committee.RouteGoals.countWord(m.places()),
+                                nameOf(m.league()), LanguageModLoader.format(m.previousChampion()
+                                        ? "mini_champion_previous" : "mini_champion_current"));
                 break;
+            }
             default:
                 if (g.previousSeason()) { // ARG67-22: the place is read in the league's season before the target's
                     way = LanguageModLoader.format(g.place() <= 1 ? "newcareer_route_win_previous"

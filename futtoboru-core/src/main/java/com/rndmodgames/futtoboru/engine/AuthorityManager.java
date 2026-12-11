@@ -205,6 +205,10 @@ public class AuthorityManager {
         // Check league completion and awards
         checkLeagueCompletion();
         
+        // ARG67-23: a league's mini-tournament and its final against the champion (before the places it feeds)
+        com.rndmodgames.futtoboru.engine.season.LeagueMiniTournaments.daily(currentGame,
+                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null,
+                Futtoboru.randomOf(game));
         // ER66-06b: an Argentine career's split year (Metropolitano zones, semi-finals and final; then the Nacional)
         com.rndmodgames.futtoboru.engine.season.SplitYear.daily(currentGame,
                 game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null,

@@ -286,6 +286,37 @@ public final class Qualification {
         default List<Long> seasonTable(String competition, String pyramid, int level, int seasonYear) {
             return pyramid != null ? table(pyramid, level, null) : table(competition, null);
         }
+
+        /**
+         * ARG67-23: the winner of a league mini-tournament's edition of {@code seasonYear} and its final against the
+         * champion ({@link MiniTournament}), or null while it is not decided or the world does not play it.
+         */
+        default Long seasonWinner(String competition, int seasonYear) {
+            return null;
+        }
+
+        /**
+         * ARG67-23: true while the world will still decide that edition (its league is played and the final is not);
+         * false when it is decided or the world does not play it (then history's holders stand, D17).
+         */
+        default boolean seasonPending(String competition, int seasonYear) {
+            return false;
+        }
+    }
+
+    /**
+     * ARG67-23: true for a {@code PLAYOFF} edge whose entrants come out of a league mini-tournament: it names a
+     * {@code competition} and no table places (the Torneo de los 4 and its final against the champion); its winner is
+     * that competition's edition of the edge's {@code season} ({@link #CURRENT} by default).
+     */
+    public static boolean miniPlayoff(Edge e) {
+        return e != null && PLAYOFF.equals(e.source()) && e.competition() != null && e.pyramid() == null
+                && (e.places() == null || e.places().isEmpty());
+    }
+
+    /** ARG67-23: the season a mini-tournament {@code PLAYOFF} edge reads for the target edition of {@code startYear}. */
+    public static int miniSeason(Edge e, int startYear) {
+        return PREVIOUS.equals(e.season()) ? startYear - 1 : startYear;
     }
 
     /** The clubs that qualify, in order, each with the edge that named it. */
@@ -482,6 +513,23 @@ public final class Qualification {
                 break;
             }
             case PLAYOFF: {
+                if (miniPlayoff(e)) { // ARG67-23: the mini-tournament's winner; history's holder where none is played
+                    int season = miniSeason(e, startYear);
+                    Long w = world.seasonWinner(e.competition(), season);
+                    if (w == null && !world.seasonPending(e.competition(), season)) {
+                        for (String d : e.clubs() != null ? e.clubs() : List.<String>of()) {
+                            Long c = world.club(d);
+                            if (free.test(c)) {
+                                w = c;
+                                break;
+                            }
+                        }
+                    }
+                    if (w != null && free.test(w)) {
+                        named.add(w);
+                    }
+                    break;
+                }
                 Long w = playOff(e, world, by, free);
                 if (w != null) {
                     named.add(w);
