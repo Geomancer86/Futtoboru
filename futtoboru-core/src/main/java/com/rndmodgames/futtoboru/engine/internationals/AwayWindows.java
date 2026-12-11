@@ -200,7 +200,83 @@ public final class AwayWindows {
                 }
             }
         }
+        return any != null ? any : confederationWindow(country, day, kind);
+    }
+
+    /**
+     * Q-NAT-9 A (D30): the default window of the side's confederation for a day (same kind first); only for a country
+     * with no window row of its own, so a body's researched rows always win. Null when there is none.
+     */
+    NationalData.Window confederationWindow(String country, LocalDate day, String kind) {
+        if (national == null || country == null || hasOwnFriendlyRows(country)) {
+            return null;
+        }
+        NationalData.Side side = national.side(country);
+        if (side == null || side.confederation() == null || !side.existsOn(day)) {
+            return null;
+        }
+        NationalData.Window any = null;
+        for (NationalData.Window w : national.confederationWindows(side.confederation(), day)) {
+            if (!inSlot(w, day)) {
+                continue;
+            }
+            if (w.kind() != null && w.kind().equals(kind)) {
+                return w;
+            }
+            if (any == null || w.id().compareTo(any.id()) < 0) {
+                any = w;
+            }
+        }
         return any;
+    }
+
+    /** Whether any body of {@code country} has a friendly or tour window row of its own, on any day. */
+    boolean hasOwnFriendlyRows(String country) {
+        for (Map.Entry<String, String> body : bodyCountry.entrySet()) {
+            if (country.equals(body.getValue()) && (national.hasWindows(body.getKey(), AiWindows.KIND_FRIENDLY)
+                    || national.hasWindows(body.getKey(), AiWindows.KIND_TOUR))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * The friendly or tour window open for {@code country} on {@code day}: the first of its own bodies' rows (lowest
+     * id), else its confederation's default; null when none is open.
+     */
+    public NationalData.Window friendlyWindow(String country, LocalDate day) {
+        if (national == null || country == null || day == null) {
+            return null;
+        }
+        NationalData.Window held = null;
+        for (Map.Entry<String, String> body : bodyCountry.entrySet()) {
+            if (!country.equals(body.getValue())) {
+                continue;
+            }
+            for (NationalData.Window w : national.windows(body.getKey(), day)) {
+                if ((AiWindows.KIND_FRIENDLY.equals(w.kind()) || AiWindows.KIND_TOUR.equals(w.kind())) && inSlot(w, day)
+                        && (held == null || w.id().compareTo(held.id()) < 0)) {
+                    held = w;
+                }
+            }
+        }
+        if (held != null || hasOwnFriendlyRows(country)) {
+            return held;
+        }
+        NationalData.Window w = confederationWindow(country, day, AiWindows.KIND_FRIENDLY);
+        return w != null && (AiWindows.KIND_FRIENDLY.equals(w.kind()) || AiWindows.KIND_TOUR.equals(w.kind())) ? w : null;
+    }
+
+    /** Every country that can have a window: those of a body and those with a national side. */
+    public Set<String> windowCountries() {
+        Set<String> out = new TreeSet<>(bodyCountry.values());
+        if (national != null) {
+            for (NationalData.Side side : national.sides()) {
+                out.add(side.country());
+            }
+        }
+        return out;
     }
 
     static boolean inSlot(NationalData.Window w, LocalDate day) {

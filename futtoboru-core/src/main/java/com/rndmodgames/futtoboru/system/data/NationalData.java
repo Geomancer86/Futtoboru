@@ -54,7 +54,7 @@ public final class NationalData {
 
     /** NAT-02: a dated slot in which a body may play friendlies or tour; empty {@code months} = {@code dates} apply. */
     public record Window(String id, String body, LocalDate from, LocalDate until, String kind, List<Integer> months,
-            List<String> dates, int assembleDays, int releaseDays, int maxMatches) {
+            List<String> dates, int assembleDays, int releaseDays, int maxMatches, String confederation) {
 
         boolean covers(LocalDate day) {
             return !day.isBefore(from) && (until == null || day.isBefore(until));
@@ -117,7 +117,8 @@ public final class NationalData {
 
     /** A side: {@code tier} 1 to 4, {@code strength} 0 to 1, the T4 standing squad as person ids. */
     public record Side(String id, String country, int tier, double strength, List<String> colours,
-            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory, LocalDate from) {
+            List<String> homeGrounds, List<String> standingSquad, List<CountryName> nameHistory, LocalDate from,
+            String confederation) {
 
         /** NAT-24b: true when the side had played its first international by {@code day} (no `from`: always). */
         public boolean existsOn(LocalDate day) {
@@ -156,6 +157,7 @@ public final class NationalData {
     private final Map<String, Side> sides = new LinkedHashMap<>();
     private final Map<String, Edition> editions = new LinkedHashMap<>();
     private final Map<String, List<Window>> windows = new LinkedHashMap<>();
+    private final Map<String, List<Window>> confederationWindows = new LinkedHashMap<>();
     private final Map<String, List<Posts>> posts = new LinkedHashMap<>();
 
     private NationalData() {
@@ -203,10 +205,16 @@ public final class NationalData {
                 months.add(m.asInt());
             }
             String until = r.str("until");
-            out.windows.computeIfAbsent(r.str("body"), k -> new ArrayList<>()).add(new Window(r.str("id"),
+            Window row = new Window(r.str("id"),
                     r.str("body"), day(r.str("from")), until == null ? null : day(until), r.str("kind"), months,
                     r.strs("dates"), r.integer("assembleDays"), r.integer("releaseDays"),
-                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches")));
+                    r.integer("maxMatches") == null ? 0 : r.integer("maxMatches"), r.str("confederation"));
+            if (row.body() != null) {
+                out.windows.computeIfAbsent(row.body(), k -> new ArrayList<>()).add(row);
+            }
+            if (row.confederation() != null) { // Q-NAT-9 A: a confederation's default window, for a side with none of its own
+                out.confederationWindows.computeIfAbsent(row.confederation(), k -> new ArrayList<>()).add(row);
+            }
         }
         for (DataRecord r : data.records("national_posts", null)) {
             List<Post> list = new ArrayList<>();
@@ -233,7 +241,7 @@ public final class NationalData {
                     r.integer("tier") == null ? 0 : r.integer("tier"),
                     r.decimal("strength") == null ? 0 : r.decimal("strength").doubleValue(), r.strs("colours"),
                     r.strs("homeGrounds"), r.strs("standingSquad"), data.countryNames(r),
-                    r.str("from") == null ? null : day(r.str("from"))));
+                    r.str("from") == null ? null : day(r.str("from")), r.str("confederation")));
         }
         for (DataRecord r : data.records("national_capped", null)) {
             out.capped.computeIfAbsent(r.str("country"), k -> new ArrayList<>()).add(new Capped(r.str("id"),
@@ -434,6 +442,27 @@ public final class NationalData {
     public List<Window> windows(String body, LocalDate day) {
         List<Window> out = new ArrayList<>();
         for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (w.covers(day)) {
+                out.add(w);
+            }
+        }
+        return out;
+    }
+
+    /** @return whether the body has any window row of {@code kind}, on any day (its own rows win over the defaults) */
+    public boolean hasWindows(String body, String kind) {
+        for (Window w : windows.getOrDefault(body, Collections.emptyList())) {
+            if (kind.equals(w.kind())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /** @return the confederation's default windows that cover the day (Q-NAT-9 A, placeholder rows) */
+    public List<Window> confederationWindows(String confederation, LocalDate day) {
+        List<Window> out = new ArrayList<>();
+        for (Window w : confederationWindows.getOrDefault(confederation, Collections.emptyList())) {
             if (w.covers(day)) {
                 out.add(w);
             }

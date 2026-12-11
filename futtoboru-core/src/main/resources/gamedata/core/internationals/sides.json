@@ -2,6 +2,7 @@
   {
     "id": "side-england",
     "country": "england",
+    "confederation": "uefa",
     "from": "1872-11-30",
     "tier": 1,
     "strength": 0.8,
@@ -23,6 +24,7 @@
   {
     "id": "side-scotland",
     "country": "scotland",
+    "confederation": "uefa",
     "from": "1872-11-30",
     "tier": 1,
     "strength": 0.7,
@@ -44,6 +46,7 @@
   {
     "id": "side-wales",
     "country": "wales",
+    "confederation": "uefa",
     "from": "1876-03-25",
     "tier": 1,
     "strength": 0.55,
@@ -66,6 +69,7 @@
   {
     "id": "side-ireland",
     "country": "ireland",
+    "confederation": "uefa",
     "from": "1882-02-18",
     "tier": 1,
     "strength": 0.5,
@@ -87,6 +91,7 @@
   {
     "id": "side-argentina",
     "country": "argentina",
+    "confederation": "conmebol",
     "from": "1902-07-20",
     "tier": 1,
     "strength": 0.75,
@@ -108,6 +113,7 @@
   {
     "id": "side-uruguay",
     "country": "uruguay",
+    "confederation": "conmebol",
     "from": "1902-07-20",
     "tier": 3,
     "strength": 0.7,
@@ -129,6 +135,7 @@
   {
     "id": "side-west-germany",
     "country": "west-germany",
+    "confederation": "uefa",
     "from": "1908-04-05",
     "tier": 3,
     "strength": 0.78,
@@ -148,6 +155,7 @@
   {
     "id": "side-portugal",
     "country": "portugal",
+    "confederation": "uefa",
     "from": "1921-12-18",
     "tier": 3,
     "strength": 0.7,
@@ -167,6 +175,7 @@
   {
     "id": "side-soviet-union",
     "country": "soviet-union",
+    "confederation": "uefa",
     "from": "1924-11-16",
     "tier": 3,
     "strength": 0.72,
@@ -186,6 +195,7 @@
   {
     "id": "side-hungary",
     "country": "hungary",
+    "confederation": "uefa",
     "from": "1902-10-12",
     "tier": 3,
     "strength": 0.7,
@@ -205,6 +215,7 @@
   {
     "id": "side-italy",
     "country": "italy",
+    "confederation": "uefa",
     "from": "1910-05-15",
     "tier": 3,
     "strength": 0.72,
@@ -224,6 +235,7 @@
   {
     "id": "side-spain",
     "country": "spain",
+    "confederation": "uefa",
     "from": "1920-08-28",
     "tier": 3,
     "strength": 0.66,
@@ -243,6 +255,7 @@
   {
     "id": "side-brazil",
     "country": "brazil",
+    "confederation": "conmebol",
     "from": "1914-09-20",
     "tier": 3,
     "strength": 0.78,
@@ -262,6 +275,7 @@
   {
     "id": "side-mexico",
     "country": "mexico",
+    "confederation": "concacaf",
     "from": "1923-12-09",
     "tier": 3,
     "strength": 0.45,
@@ -281,6 +295,7 @@
   {
     "id": "side-france",
     "country": "france",
+    "confederation": "uefa",
     "from": "1904-05-01",
     "tier": 3,
     "strength": 0.6,
@@ -300,6 +315,7 @@
   {
     "id": "side-chile",
     "country": "chile",
+    "confederation": "conmebol",
     "from": "1910-05-27",
     "tier": 3,
     "strength": 0.55,
@@ -319,6 +335,7 @@
   {
     "id": "side-switzerland",
     "country": "switzerland",
+    "confederation": "uefa",
     "from": "1905-02-12",
     "tier": 3,
     "strength": 0.5,
@@ -338,6 +355,7 @@
   {
     "id": "side-north-korea",
     "country": "north-korea",
+    "confederation": "afc",
     "from": "1956-10-07",
     "tier": 3,
     "strength": 0.4,
@@ -357,6 +375,7 @@
   {
     "id": "side-bulgaria",
     "country": "bulgaria",
+    "confederation": "uefa",
     "from": "1924-05-21",
     "tier": 3,
     "strength": 0.5,
@@ -376,6 +395,7 @@
   {
     "id": "side-republic-of-ireland",
     "country": "republic-of-ireland",
+    "confederation": "uefa",
     "from": "1924-05-28",
     "tier": 1,
     "strength": 0.5,
@@ -423,6 +443,7 @@
   {
     "id": "side-belgium",
     "country": "belgium",
+    "confederation": "uefa",
     "from": "1904-05-01",
     "tier": 3,
     "strength": 0.55,
@@ -442,6 +463,7 @@
   {
     "id": "side-czechoslovakia",
     "country": "czechoslovakia",
+    "confederation": "uefa",
     "from": "1920-08-28",
     "tier": 3,
     "strength": 0.55,
@@ -461,6 +483,7 @@
   {
     "id": "side-romania",
     "country": "romania",
+    "confederation": "uefa",
     "from": "1922-06-08",
     "tier": 3,
     "strength": 0.5,
@@ -480,6 +503,7 @@
   {
     "id": "side-sweden",
     "country": "sweden",
+    "confederation": "uefa",
     "from": "1908-07-12",
     "tier": 3,
     "strength": 0.5,
@@ -499,6 +523,7 @@
   {
     "id": "side-peru",
     "country": "peru",
+    "confederation": "conmebol",
     "from": "1927-11-01",
     "tier": 3,
     "strength": 0.5,
@@ -518,6 +543,7 @@
   {
     "id": "side-el-salvador",
     "country": "el-salvador",
+    "confederation": "concacaf",
     "from": "1921-09-14",
     "tier": 3,
     "strength": 0.35,
@@ -537,6 +563,7 @@
   {
     "id": "side-morocco",
     "country": "morocco",
+    "confederation": "caf",
     "from": "1957-10-19",
     "tier": 3,
     "strength": 0.35,
@@ -556,6 +583,7 @@
   {
     "id": "side-israel",
     "country": "israel",
+    "confederation": "afc",
     "from": "1948-09-26",
     "tier": 3,
     "strength": 0.35,
