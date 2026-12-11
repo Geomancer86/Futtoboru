@@ -157,7 +157,7 @@ public final class TournamentPlay {
         boolean replay = false;
         boolean lots = false;
         String winner = s.home > s.away ? home : s.away > s.home ? away : null;
-        boolean knockout = !"group".equals(f.stage());
+        boolean knockout = !Tournament.groupLike(f.stage());
         if (knockout && winner == null) {
             et = true;
             int[] x = Tournament.goals(host, strength, home, away, Tournament.MEAN_GOALS * EXTRA_TIME_SHARE,
@@ -253,7 +253,7 @@ public final class TournamentPlay {
         if (now != null) {
             for (Tournament.Fixture x : now.schedule()) {
                 if (x.id().equals(f.id())) {
-                    return !"group".equals(x.stage());
+                    return !Tournament.groupLike(x.stage());
                 }
             }
         }

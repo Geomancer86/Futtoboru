@@ -47,19 +47,77 @@ class NationalEditions1974Tests extends BaseTest {
     }
 
     @Test
-    void the1986FormatDeclaresTheRoundOfSixteenAndTheEngineBuildsOnlyGroups() {
+    void everyEditionDeclaresItsRealStagesAndEndsWithAChampion() {
+        assertEquals(List.of("group", "group2", "third-place", "final"), stagesOf("world-cup-1974"));
+        assertEquals(List.of("group", "group2", "third-place", "final"), stagesOf("world-cup-1978"));
+        assertEquals(List.of("group", "group2", "semi-final", "third-place", "final"), stagesOf("world-cup-1982"));
+        assertEquals(List.of("group", "round-of-16", "quarter-final", "semi-final", "third-place", "final"),
+                stagesOf("world-cup-1986"));
+        for (String y : new String[] { "1974", "1978", "1982", "1986" }) {
+            String id = "world-cup-" + y;
+            Tournament.Result r = Tournament.play(DATA, id, 5L);
+            assertNotNull(r, id);
+            assertNotNull(r.winner(), id + " has a champion");
+            assertNotNull(r.runnerUp(), id);
+            assertTrue(r.complete(), id);
+            List<String> seen = new java.util.ArrayList<>();
+            r.schedule().forEach(f -> {
+                if (!seen.contains(f.stage())) {
+                    seen.add(f.stage());
+                }
+            });
+            assertEquals(stagesOf(id), seen, id + " plays the stages the data lists, in order");
+        }
+    }
+
+    private static List<String> stagesOf(String edition) {
         NationalData.Competition c = NationalData.of(DATA).competition("world-cup-1970");
-        NationalData.Block b = c.format().stream().filter(x -> x.fields().getInt("editionsFrom", 0) == 1986)
+        int year = Integer.parseInt(edition.substring(edition.length() - 4));
+        NationalData.Block b = c.format().stream().filter(x -> x.fields().getInt("editionsFrom", 0) == year)
                 .findFirst().orElseThrow();
-        assertEquals(24, b.fields().getInt("sides"));
-        assertEquals(6, b.fields().getInt("groups"));
         List<String> stages = new java.util.ArrayList<>();
         for (var s = b.fields().get("stages").child; s != null; s = s.next) {
             stages.add(s.asString());
         }
-        assertEquals(List.of("group", "round-of-16", "quarter-final", "semi-final", "final"), stages);
-        // format gap (follow-up NAT-FMT-6GROUPS): 6 groups produce no knock-out fixtures yet
-        assertTrue(Tournament.fixtures(DATA, "world-cup-1986").stream().allMatch(x -> "group".equals(x.stage())));
+        return stages;
+    }
+
+    @Test
+    void secondGroupStageAndBestThirdsAreBuiltFromData() {
+        List<Tournament.Fixture> f74 = Tournament.fixtures(DATA, "world-cup-1974");
+        assertEquals(12, f74.stream().filter(x -> "group2".equals(x.stage())).count(), "2 groups of 4, 6 matches each");
+        assertEquals(1, f74.stream().filter(x -> "final".equals(x.stage())).count());
+        assertEquals(1, f74.stream().filter(x -> "third-place".equals(x.stage())).count());
+        assertEquals("1:A", f74.stream().filter(x -> "final".equals(x.stage())).findFirst().get().homeSlot());
+        List<Tournament.Fixture> f86 = Tournament.fixtures(DATA, "world-cup-1986");
+        assertEquals(8, f86.stream().filter(x -> "round-of-16".equals(x.stage())).count());
+        assertEquals(4, f86.stream().filter(x -> "quarter-final".equals(x.stage())).count());
+        assertTrue(f86.stream().anyMatch(x -> "T:4".equals(x.awaySlot())), "the four best third-placed sides go through");
+        Tournament.Result r = Tournament.play(DATA, "world-cup-1986", 9L);
+        assertEquals(16, r.stage("round-of-16").size() * 2, "16 sides in the round of 16");
+        assertEquals(LocalDate.of(1986, 6, 29), r.closes());
+    }
+
+    @Test
+    void anAiOnlyCareerPlaysEachEditionToTheEnd() {
+        int[][] spans = { { 1973, 1974 }, { 1977, 1978 }, { 1981, 1982 }, { 1985, 1986 } };
+        for (int[] span : spans) {
+            String id = "world-cup-" + span[1];
+            com.rndmodgames.futtoboru.system.SaveGame game = new com.rndmodgames.futtoboru.system.SaveGame();
+            game.setSeed(21L);
+            com.rndmodgames.futtoboru.engine.random.RandomSource root =
+                    com.rndmodgames.futtoboru.engine.random.RandomSource.seeded(21L);
+            LocalDate day = LocalDate.of(span[0], 1, 1);
+            while (day.isBefore(LocalDate.of(span[1], 7, 15))) {
+                TournamentPlay.daily(game, day.atStartOfDay(), root, DATA, c -> false);
+                day = day.plusDays(1);
+            }
+            TournamentState st = TournamentState.find(game, id);
+            assertNotNull(st, id);
+            Tournament.Result cup = Tournament.fromState(DATA, id, st, 21L);
+            assertTrue(cup.complete(), id + " ran to the end: " + cup.matches().size() + " of " + cup.schedule().size());
+            assertNotNull(cup.winner(), id);
+        }
     }
 
     @Test

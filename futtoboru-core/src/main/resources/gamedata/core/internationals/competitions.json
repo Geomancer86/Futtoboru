@@ -152,7 +152,7 @@
       "docs/data/staging/RESEARCH_RES_NAT_ENGSCO.md (RES-NAT-ENGSCO, D88)",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder. NAT-D-ED74 block notes: NAT-D-ED74 (D88): real format = 4 groups of 4, then a SECOND GROUP STAGE (2 groups of 4), then the final and a third-place match. The engine has no second group stage: it plays groups then quarter-finals as 1970 (placeholder shape; follow-up card NAT-FMT-GROUP2). | NAT-D-ED74 (D88): as 1974, a second group stage in the real tournament (Argentina played it in Rosario); the engine plays groups then quarter-finals (placeholder shape; NAT-FMT-GROUP2). | NAT-D-ED74 (D88): real format = 6 groups of 4, a second group stage (4 groups of 3), semi-finals, final. The engine only builds knockouts after 2 or 4 groups, so 6 groups give the group stage alone (no champion yet; follow-up NAT-FMT-6GROUPS and NAT-FMT-GROUP2). | NAT-D-ED74 (D88): real format = 6 groups of 4, then a knockout from the round of 16 (winners, runners-up and the four best third-placed sides). The engine only builds knockouts after 2 or 4 groups: 6 groups give the group stage alone (follow-up NAT-FMT-6GROUPS: round of 16 with best thirds). | Entry blocks 1971-1987 (D88, D30): slot counts as printed on the finals pages (host and holders included); zone groups listed from the qualification pages without a second read in this lane (placeholder, verify); a group keeps only the sides the data models, one modelled side goes outright; Haiti, Zaire, Australia, Iran, Tunisia and the other unmodelled sides fill no place.",
+    "notes": "NAT-D-ENG/SCO (D88): squad limit 22 (RES-NAT-ENGSCO, one read); the first World Cup with substitutes (first used: Puzach), but how many a team may use is not printed (the en World Cup page implies two per team, placeholder; the schema has no substitutes field yet). Shape (16 sides, 4 groups) as 1966, placeholder; England qualified automatically as holders, Scotland finished second in UEFA Group 7 behind West Germany (7 pts from 6). No fixtures: the engine does not play it. NAT-11 (D30): the 1970 qualifying (1969) and finals are generated from `format` + `entry` (slots by confederation are placeholders; the 1970 holders, England, are a direct entry), and so are the 1974 and 1978 editions. NAT-11b: the finals field is the hosts, the holders and the qualifiers of each slot's qualifying groups, drawn on `drawDay` (MM-DD of the qualifying year, placeholder) once the qualifiers end. NAT-11c (D31): the 1970 entry slots are the printed ones (two reads: the qualification page and the finals page): Europe 9 (England the holders in outright, 8 group winners of 8 groups), South America 3 (3 group winners), CONCACAF 1 plus the hosts Mexico, Africa 1, Asia/Oceania 1 = 16. A slot's `groups` are the qualifying groups as printed (the sides the data models play them; a group with one modelled side sends it outright); `count` equals the number of groups, so only group winners go through. The CONCACAF, CAF and AFC rounds and play-offs (El Salvador beat Haiti in a play-off; Morocco won the African final group; Israel won the Asian final over Australia) are not modelled: the printed winner is the slot's direct entrant; no scores (D17). The 1974 and 1978 slots stay placeholder. NAT-D-ED74 (D88, D30): the 1974-86 formats are the real ones as data (stages, `secondGroups`, `bestThirds`, `bracket`): 1974 and 1978 = 4 groups, a second group stage of 2 groups of 4 (winners play the final, runners-up the third-place match); 1982 = 6 groups, a second stage of 4 groups of 3, semi-finals, third-place match, final; 1986 = 6 groups, round of 16 with the four best third-placed sides, quarter-finals, semi-finals, third-place match, final. The second-stage group slots and the round-of-16 pairings are placeholders (no real draw read), and the modelled field is smaller than the real one while sides.json lacks sides (groups of 3 instead of 4 when fewer than 24 sides qualify). Entry blocks 1971-1987: slot counts and the UEFA and CONMEBOL qualifier groups 1974, 1978, 1982 and 1986 were checked against en/es Wikipedia (RB3-NAT-WC74V; each stored group is a subset of the real one, modelled sides only); the 1986 groups come from that check; a group keeps only the sides the data models, one modelled side goes outright; Haiti, Zaire, Australia, Iran, Tunisia and the other unmodelled sides fill no place. Tie-breaks 1974-86: goal difference, then goals scored, then lots (RB3-NAT-WC74V). Copa America 1975-89: the real 10-side formats (3 groups of 3 home and away with the holder bye 1975, 1979, 1983; 3 groups of 3 single round robin 1987; 2 groups of 5 and a final round of four 1989) need the five missing CONMEBOL sides in sides.json (NAT-D-CONF owns that file) and legs/bye/two-leg support: follow-up NAT-FMT-COPA; until then one round robin of the five modelled sides (placeholder).",
     "format": [
       {
         "from": "1970-01-01",
@@ -188,12 +188,14 @@
         "groups": 4,
         "pointsForWin": 2,
         "tieBreaks": [
-          "goal-average"
+          "goal-difference",
+          "goals-scored",
+          "lots"
         ],
         "stages": [
           "group",
-          "quarter-final",
-          "semi-final",
+          "group2",
+          "third-place",
           "final"
         ],
         "editionsFrom": 1974,
@@ -209,7 +211,39 @@
           "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
           "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_qualification"
         ],
-        "until": "1978-01-01"
+        "until": "1978-01-01",
+        "secondGroups": [
+          {
+            "slots": [
+              "1:2",
+              "1:3",
+              "2:1",
+              "2:4"
+            ]
+          },
+          {
+            "slots": [
+              "1:1",
+              "1:4",
+              "2:2",
+              "2:3"
+            ]
+          }
+        ],
+        "bracket": [
+          {
+            "stage": "third-place",
+            "key": "third",
+            "home": "2:A",
+            "away": "2:B"
+          },
+          {
+            "stage": "final",
+            "key": "final",
+            "home": "1:A",
+            "away": "1:B"
+          }
+        ]
       },
       {
         "from": "1978-01-01",
@@ -217,12 +251,14 @@
         "groups": 4,
         "pointsForWin": 2,
         "tieBreaks": [
-          "goal-average"
+          "goal-difference",
+          "goals-scored",
+          "lots"
         ],
         "stages": [
           "group",
-          "quarter-final",
-          "semi-final",
+          "group2",
+          "third-place",
           "final"
         ],
         "editionsFrom": 1978,
@@ -238,7 +274,39 @@
           "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
           "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_qualification"
         ],
-        "until": "1982-01-01"
+        "until": "1982-01-01",
+        "secondGroups": [
+          {
+            "slots": [
+              "1:1",
+              "2:2",
+              "1:3",
+              "2:4"
+            ]
+          },
+          {
+            "slots": [
+              "2:1",
+              "1:2",
+              "2:3",
+              "1:4"
+            ]
+          }
+        ],
+        "bracket": [
+          {
+            "stage": "third-place",
+            "key": "third",
+            "home": "2:A",
+            "away": "2:B"
+          },
+          {
+            "stage": "final",
+            "key": "final",
+            "home": "1:A",
+            "away": "1:B"
+          }
+        ]
       },
       {
         "from": "1982-01-01",
@@ -246,12 +314,15 @@
         "groups": 6,
         "pointsForWin": 2,
         "tieBreaks": [
-          "goal-average"
+          "goal-difference",
+          "goals-scored",
+          "lots"
         ],
         "stages": [
           "group",
-          "second-group",
+          "group2",
           "semi-final",
+          "third-place",
           "final"
         ],
         "editionsFrom": 1982,
@@ -267,7 +338,63 @@
           "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup",
           "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_qualification"
         ],
-        "until": "1986-01-01"
+        "until": "1986-01-01",
+        "secondGroups": [
+          {
+            "slots": [
+              "1:1",
+              "2:2",
+              "1:3"
+            ]
+          },
+          {
+            "slots": [
+              "2:1",
+              "1:2",
+              "2:3"
+            ]
+          },
+          {
+            "slots": [
+              "1:4",
+              "2:5",
+              "1:6"
+            ]
+          },
+          {
+            "slots": [
+              "2:4",
+              "1:5",
+              "2:6"
+            ]
+          }
+        ],
+        "bracket": [
+          {
+            "stage": "semi-final",
+            "key": "sf1",
+            "home": "1:C",
+            "away": "1:A"
+          },
+          {
+            "stage": "semi-final",
+            "key": "sf2",
+            "home": "1:B",
+            "away": "1:D"
+          },
+          {
+            "stage": "third-place",
+            "key": "third",
+            "home": "L:sf1",
+            "away": "L:sf2"
+          },
+          {
+            "stage": "final",
+            "key": "final",
+            "home": "W:sf1",
+            "away": "W:sf2"
+          }
+        ]
       },
       {
         "from": "1986-01-01",
@@ -275,13 +402,16 @@
         "groups": 6,
         "pointsForWin": 2,
         "tieBreaks": [
-          "goal-average"
+          "goal-difference",
+          "goals-scored",
+          "lots"
         ],
         "stages": [
           "group",
           "round-of-16",
           "quarter-final",
           "semi-final",
+          "third-place",
           "final"
         ],
         "editionsFrom": 1986,
@@ -297,7 +427,106 @@
           "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
           "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_qualification"
         ],
-        "until": "1990-01-01"
+        "until": "1990-01-01",
+        "bestThirds": 4,
+        "bracket": [
+          {
+            "stage": "round-of-16",
+            "key": "r1",
+            "home": "1:1",
+            "away": "T:1"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r2",
+            "home": "1:2",
+            "away": "T:2"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r3",
+            "home": "1:3",
+            "away": "T:3"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r4",
+            "home": "1:4",
+            "away": "T:4"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r5",
+            "home": "1:5",
+            "away": "2:6"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r6",
+            "home": "1:6",
+            "away": "2:5"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r7",
+            "home": "2:1",
+            "away": "2:2"
+          },
+          {
+            "stage": "round-of-16",
+            "key": "r8",
+            "home": "2:3",
+            "away": "2:4"
+          },
+          {
+            "stage": "quarter-final",
+            "key": "qf1",
+            "home": "W:r1",
+            "away": "W:r2"
+          },
+          {
+            "stage": "quarter-final",
+            "key": "qf2",
+            "home": "W:r3",
+            "away": "W:r4"
+          },
+          {
+            "stage": "quarter-final",
+            "key": "qf3",
+            "home": "W:r5",
+            "away": "W:r6"
+          },
+          {
+            "stage": "quarter-final",
+            "key": "qf4",
+            "home": "W:r7",
+            "away": "W:r8"
+          },
+          {
+            "stage": "semi-final",
+            "key": "sf1",
+            "home": "W:qf1",
+            "away": "W:qf2"
+          },
+          {
+            "stage": "semi-final",
+            "key": "sf2",
+            "home": "W:qf3",
+            "away": "W:qf4"
+          },
+          {
+            "stage": "third-place",
+            "key": "third",
+            "home": "L:sf1",
+            "away": "L:sf2"
+          },
+          {
+            "stage": "final",
+            "key": "final",
+            "home": "W:sf1",
+            "away": "W:sf2"
+          }
+        ]
       }
     ],
     "entry": [
@@ -712,15 +941,77 @@
             "count": 14,
             "teams": [
               "italy"
+            ],
+            "groups": [
+              {
+                "teams": [
+                  "belgium"
+                ]
+              },
+              {
+                "teams": [
+                  "west-germany",
+                  "portugal",
+                  "sweden",
+                  "czechoslovakia"
+                ]
+              },
+              {
+                "teams": [
+                  "england",
+                  "ireland",
+                  "romania"
+                ]
+              },
+              {
+                "teams": [
+                  "france",
+                  "bulgaria"
+                ]
+              },
+              {
+                "teams": [
+                  "hungary"
+                ]
+              },
+              {
+                "teams": [
+                  "soviet-union",
+                  "switzerland",
+                  "republic-of-ireland"
+                ]
+              },
+              {
+                "teams": [
+                  "spain",
+                  "scotland",
+                  "wales"
+                ]
+              }
             ]
           },
           {
             "body": "conmebol",
             "count": 4,
-            "teams": [
-              "argentina",
-              "brazil",
-              "uruguay"
+            "teams": [],
+            "groups": [
+              {
+                "teams": [
+                  "argentina",
+                  "peru"
+                ]
+              },
+              {
+                "teams": [
+                  "uruguay",
+                  "chile"
+                ]
+              },
+              {
+                "teams": [
+                  "brazil"
+                ]
+              }
             ]
           },
           {
@@ -1089,7 +1380,7 @@
         ],
         "editionsFrom": 1975,
         "editionsUntil": 1975,
-        "open": "08-03",
+        "open": "07-17",
         "matchdayGapDays": 7,
         "sources": [
           "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica"
@@ -1118,7 +1409,7 @@
         ]
       }
     ],
-    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Dates verified (RB3-NAT-WC74V)."
   },
   {
     "id": "copa-america-1979",
@@ -1188,7 +1479,7 @@
         ]
       }
     ],
-    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Dates verified (RB3-NAT-WC74V)."
   },
   {
     "id": "copa-america-1983",
@@ -1258,7 +1549,7 @@
         ]
       }
     ],
-    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Dates verified (RB3-NAT-WC74V)."
   },
   {
     "id": "copa-america-1987",
@@ -1299,7 +1590,7 @@
         ],
         "editionsFrom": 1987,
         "editionsUntil": 1987,
-        "open": "06-25",
+        "open": "06-27",
         "matchdayGapDays": 7,
         "sources": [
           "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica"
@@ -1328,7 +1619,7 @@
         ]
       }
     ],
-    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Dates verified (RB3-NAT-WC74V)."
   },
   {
     "id": "copa-america-1989",
@@ -1398,6 +1689,6 @@
         ]
       }
     ],
-    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Opening day = the first Argentina match of the line-up data (a lower bound), closing day not re-read."
+    "notes": "NAT-D-ED74 (D88, D30): the Sudamericano took the name Copa América in 1975 (name history). The real event had 10 sides (1975 and 1979 home and away in groups then knock-outs; 1983 home and away; 1987 and 1989 in one host country); the engine plays one round-robin among the CONMEBOL sides the data models (placeholder shape; follow-up NAT-FMT-COPA: groups then knock-out and the other five sides). Dates verified (RB3-NAT-WC74V)."
   }
 ]

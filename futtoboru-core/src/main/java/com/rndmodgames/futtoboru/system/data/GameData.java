@@ -903,7 +903,12 @@ public class GameData {
                 // NAT-11: generated editions (editionsFrom..editionsUntil every cycleYears; open, qualifyingOpen = MM-DD)
                 "editionsFrom", "int", "editionsUntil", "int", "cycleYears", "int", "open", "str",
                 "matchdayGapDays", "int", "qualifyingOpen", "str", "qualifyingYearsBefore", "int",
-                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str");
+                "qualifyingGroupSize", "int", "qualifyingGapDays", "int", "drawDay", "str",
+                // NAT-FMT: a second group stage, the best third-placed sides and the knock-out bracket
+                "secondGroups", "list:tournament_second_group", "bestThirds", "int",
+                "bracket", "list:tournament_bracket");
+        spec("tournament_second_group", "slots", "strs!");
+        spec("tournament_bracket", "stage", "str!", "key", "str!", "home", "str!", "away", "str!");
         spec("tournament_entry", "from", "date!", "until", "date", "slots", "list:tournament_slot",
                 "hostQualifies", "bool", "holderQualifies", "bool", "seeded", "bool", "sources", "strs!");
         spec("tournament_slot", "body", "str!", "count", "int!", "teams", "refs:country",

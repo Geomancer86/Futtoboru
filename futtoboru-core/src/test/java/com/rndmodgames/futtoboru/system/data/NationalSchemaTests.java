@@ -157,7 +157,7 @@ class NationalSchemaTests {
         GameData data = GameData.load(BASE);
         assertEquals("", data.getReport().errorsText());
         NationalData n = NationalData.of(data);
-        assertEquals(20, n.competitions().size()); // NAT-11c + NAT-D-ARG (11) + NAT-D-ROI (5)
+        assertEquals(25, n.competitions().size()); // NAT-D-ED74 (5 Copa America editions, D88); NAT-11c + NAT-D-ARG (11) + NAT-D-ROI (5)
         assertTrue(n.competitions().stream().filter(c -> c.id().equals("world-cup-1966")).allMatch(c -> c.format().isEmpty()
                 && c.entry().isEmpty() && c.body() == null), "the sourced 1966 record has no generated-edition blocks");
         assertTrue(n.editions("world-cup-1966").isEmpty());
