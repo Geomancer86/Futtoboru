@@ -65,11 +65,9 @@ class Uxp29LayoutTest extends SaveScreenHarness {
         }
     }
 
-    /** the draw pages keep their left-hugging fixture list (about 68% at 1080p): no usage floor on them yet */
-    private void noUse(String where) {
-        assertFalse(text(stage().getRoot()).contains("uxp29_"), where + ": a raw key");
-        assertFits(where);
-        noErrors(where);
+    /** the draw pages: the usage floor holds with the fixture list in columns of ties (UXP-29b) */
+    private void noUse(String where, int[] size) {
+        common(where, size);
     }
 
     private void common(String where, int[] size) {
@@ -124,10 +122,7 @@ class Uxp29LayoutTest extends SaveScreenHarness {
             assertTrue(text(find(JobOfferScreenTable.NAME_EXPECT)).length() > 10, where + ": in words");
             assertTrue(find(JobOfferScreenTable.NAME_FLOW) instanceof CardFlow, where + ": cards in a flow");
             assertFalse(visible(stage().getRoot(), EntityLink.class).isEmpty(), where + ": the club is a link");
-            // the offers page reaches 75% of the width at 1080p, short of the 80% floor (listed as left over)
-            assertFalse(text(stage().getRoot()).contains("uxp29_"), where + ": a raw key");
-            assertFits(where);
-            noErrors(where);
+            common(where, size); // UXP-29b: the usage floor holds on the offers page
         }
     }
 
@@ -177,7 +172,9 @@ class Uxp29LayoutTest extends SaveScreenHarness {
             VisTextButton primary = find(DrawTie.PRIMARY_NAME);
             if (primary != null) {
                 assertNull(find(DrawTie.TIE_NAME), where + ": no tie before the bag is opened");
-                noUse(where);
+                // before the bag is opened there is no list to lay out: no floor yet, the floor holds once the ties are out
+                assertFits(where);
+                noErrors(where);
                 press(primary);
                 frame();
             }
@@ -186,7 +183,7 @@ class Uxp29LayoutTest extends SaveScreenHarness {
                 assertTrue(text(find(DrawTie.TIE_NAME)).contains(league.getName()) || text(find(DrawTie.TIE_NAME)).length() > 20,
                         where + ": the tie");
             }
-            noUse(where);
+            noUse(where, size);
         }
     }
 
@@ -207,7 +204,7 @@ class Uxp29LayoutTest extends SaveScreenHarness {
                 press(primary);
                 frame();
             }
-            noUse(where);
+            noUse(where, size);
         }
     }
 

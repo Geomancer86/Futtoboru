@@ -31,7 +31,7 @@ final class PlayerFormCard {
 
     /** from this logical width the player page adds the column */
     static boolean fits() {
-        return com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= 2000;
+        return com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= 1900;
     }
 
     static VisTable card(MainMenuManager menu, SaveGame save, Club squad, Player man, PerceivedMarks view, LocalDate day) {

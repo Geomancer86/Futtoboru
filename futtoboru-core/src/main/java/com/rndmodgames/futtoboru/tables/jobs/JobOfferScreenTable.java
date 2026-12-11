@@ -152,6 +152,7 @@ public class JobOfferScreenTable extends VisTable {
             VisLabel expect = Cards.prose(LanguageModLoader.getValue(EXPECT_KEYS[stars]), "text.primary");
             expect.setName(NAME_EXPECT);
             Cards.fact(about, LanguageModLoader.getValue("uxp29_offer_expects"), expect);
+            about.getCells().peek().growX().fill(); // UXP-29b: the sentence wraps at the card's width
 
             // MGR-11 (D73): a post abroad says why it weighs differently (name by distance, months to settle)
             JobBoardScreenTable.abroadRow(about, currentGame, currentGame.getOwner(), club, 2);
@@ -198,15 +199,19 @@ public class JobOfferScreenTable extends VisTable {
             }
             buttonsTable.add(button("uxp29_offer_accept", UiTheme.style("button.primary"),
                     () -> accept(offer, club, profession), NAME_ACCEPT));
-            card.add(buttonsTable).colspan(2).right().padTop(UiTheme.space("sm")).row();
+            // UXP-29b: the answers are a card of their own (the page runs three cards across at 1080p)
+            VisTable answer = Cards.card();
+            answer.add(Cards.heading(LanguageModLoader.getValue("uxp29b_offer_answer"), "heading")).left().row();
+            answer.add(buttonsTable).left().padTop(UiTheme.space("xs")).row();
             // UXP-29: what each answer does
             VisLabel note = Cards.prose(consequence(offer, club, profession, observer), "text.secondary");
             note.setName(NAME_NOTE);
-            card.add(note).colspan(2).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest())
+            answer.add(note).left().prefWidth(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).growX()
                     .padTop(UiTheme.space("xs")).row();
 
             flow.with(card);
             flow.with(about);
+            flow.with(answer);
         }
         offersListTable.row();
         offersListTable.add(flow).growX().pad(UiTheme.space("sm"));

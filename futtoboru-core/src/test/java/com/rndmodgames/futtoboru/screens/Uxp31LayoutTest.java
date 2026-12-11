@@ -113,8 +113,7 @@ class Uxp31LayoutTest extends SaveScreenHarness {
             assertTrue(visible(stage().getRoot(), EntityLink.class).stream()
                     .anyMatch(l -> l.getText().toString().contains(other.getPerson().getLastname())), where + ": the man is a link");
             assertFalse(text(stage().getRoot()).contains("uxp31_"), where + ": a raw key"); // the Target page layout is the Player page's (UXP-03)
-            assertFits(where + " other");
-            noErrors(where + " other");
+            common(where + " other", size); // UXP-29b: the usage floor holds on another club's man
 
             if (free == null) {
                 continue;

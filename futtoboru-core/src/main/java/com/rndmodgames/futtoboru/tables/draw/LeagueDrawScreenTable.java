@@ -286,21 +286,20 @@ public class LeagueDrawScreenTable extends VisTable {
         int shown = allRevealed ? allFixtures.size() : Math.min(currentRevealedIndex, allFixtures.size());
         com.rndmodgames.futtoboru.data.Match mine = DrawTie.ownTie(ownClub, allFixtures.subList(0, shown));
         VisTable tieCard = mine == null ? null : DrawTie.card(currentGame, menuManager, ownClub, mine);
-        if (tieCard != null) {
-            com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"))
-                    .columnCap(780f);
-            flow.with(tieCard);
-            contentTable.add(flow).growX().padLeft(pad).padRight(pad).padTop(UiTheme.space("sm")).row();
-        }
 
-        // The fixtures: two columns (home - away) under a heading per match day, the player's club in the accent
+        // The fixtures: a card per match day (home - away), the player's club in the accent, the cards in columns that
+        // share the width (UXP-29b); his own tie leads the flow
         contentTable.add(CompetitionUi.heading(LanguageModLoader.getValue("draw_fixture_draw"))).growX()
             .pad(UiTheme.space("md"), pad, UiTheme.space("xs"), pad).row();
-        fixturesTable = new VisTable();
-        fixturesTable.top().left();
+        com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
+        flow.setName(DrawTie.FLOW_NAME);
+        if (tieCard != null) {
+            flow.with(tieCard);
+        }
         Club own = currentGame.getCurrentClub();
         int revealedCount = allRevealed ? allFixtures.size() : currentRevealedIndex;
         String lastDate = null;
+        VisTable dayCard = null;
         for (int i = 0; i < revealedCount && i < allFixtures.size(); i++) {
             Match match = allFixtures.get(i);
             Club homeClub = currentGame.getClubById(match.getHomeClubId());
@@ -312,19 +311,21 @@ public class LeagueDrawScreenTable extends VisTable {
                 dateFormatter.format(match.getMatchDateTime()) : LanguageModLoader.getValue("draw_tba");
             if (!dateStr.equals(lastDate)) {
                 lastDate = dateStr;
-                VisLabel date = new WrapLabel(dateStr);
-                date.setColor(UiTheme.color("text.heading"));
-                fixturesTable.add(date).colspan(3).left().padTop(UiTheme.space("sm")).padBottom(UiTheme.space("xxs")).row();
+                dayCard = DrawTie.tiesCard(dateStr);
+                flow.with(dayCard);
             }
-            CompetitionUi.fixture(fixturesTable, homeClub, awayClub, "–", own);
+            DrawTie.tie(dayCard, null, own, homeClub, awayClub, "–");
         }
+        fixturesTable = new VisTable();
+        fixturesTable.top().left();
+        fixturesTable.add(flow).growX().row();
 
         // Show how many are still to come
         if (!allRevealed && currentRevealedIndex < allFixtures.size()) {
             fixturesTable.add(CompetitionUi.dim(LanguageModLoader.format("draw_more_fixtures", allFixtures.size() - currentRevealedIndex)))
-                .colspan(3).left().padTop(UiTheme.space("sm")).row();
+                .left().padTop(UiTheme.space("sm")).row();
         }
-        contentTable.add(fixturesTable).padLeft(pad).row();
+        contentTable.add(fixturesTable).growX().padLeft(pad).padRight(pad).row();
         contentTable.add().height(UiTheme.space("lg")).row();
     }
     
