@@ -77,6 +77,13 @@ public class JobBoardScreenTable extends VisTable {
     VisTable jobsListTable;
     VisScrollPane jobsScrollPane;
 
+    private com.rndmodgames.futtoboru.menu.MainMenuManager menuManager;
+
+    /** UXP-20: the club names are links once the menu is known */
+    public void setMenuManager(com.rndmodgames.futtoboru.menu.MainMenuManager menuManager) {
+        this.menuManager = menuManager;
+    }
+
     public JobBoardScreenTable(Game parent) {
         super(true);
 
@@ -192,7 +199,7 @@ public class JobBoardScreenTable extends VisTable {
             Profession profession = ((Futtoboru) game).getSession().database().getProfessionById(job.getProfessionId());
 
             jobsListTable.row();
-            VisLabel clubName = new WrapLabel(club.getName());
+            VisLabel clubName = com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menuManager, club, club.getName());
             clubName.setName("job-row");
             jobsListTable.add(clubName).width(UiTheme.size("col.wide"));
             VisLabel divisionName = new WrapLabel(r.division());

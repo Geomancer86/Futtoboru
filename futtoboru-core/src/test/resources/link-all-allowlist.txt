@@ -2,8 +2,6 @@
 # May only shrink: convert the label to EntityLink.toClub/toLeague/toPlayer/toPerson, then lower it.
 tables/club/CommitteeScreenTable.java=1
 tables/club/TrainingScreenTable.java=1
-tables/jobs/ClubBrowserScreenTable.java=1
-tables/jobs/JobBoardScreenTable.java=1
 tables/match/preview/MatchPreviewScreenTable.java=1
 tables/match/result/MatchResultScreenTable.java=2
 tables/person/LegacyCard.java=1
