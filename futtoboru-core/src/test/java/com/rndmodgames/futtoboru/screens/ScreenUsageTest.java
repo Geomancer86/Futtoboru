@@ -45,7 +45,8 @@ class ScreenUsageTest extends SaveScreenHarness {
             Map.entry("match result with ticker", "66%: RES-03d"));
 
     private static final Set<String> EXTRA = Set.of("match hub", "match result with ticker", "team sheet",
-            GameScreenId.PLAYER_DETAIL.name(), GameScreenId.LEAGUE_DETAIL.name(), GameScreenId.TACTICS.name());
+            GameScreenId.PLAYER_DETAIL.name(), GameScreenId.LEAGUE_DETAIL.name(), GameScreenId.TACTICS.name(),
+            GameScreenId.CUP_DETAIL.name());
 
     /** percent of the stage's width covered by labels and buttons under {@code top} (the top bar is above it) */
     static int usePercent(Actor root, float stageWidth, float top, StringBuilder gaps) {

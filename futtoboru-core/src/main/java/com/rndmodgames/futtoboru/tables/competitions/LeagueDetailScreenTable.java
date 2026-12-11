@@ -195,7 +195,7 @@ public class LeagueDetailScreenTable extends VisTable {
         contentTable.add(views).padLeft(pad).padTop(UiTheme.space("xs")).left().fill(false, false).row();
         if (statsView) {
             LocalDate today = currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null;
-            contentTable.add(new LeagueStatsView(selectedLeague, today)).growX().row();
+            contentTable.add(new LeagueStatsView(selectedLeague, today, currentGame.getCurrentClub(), menuManager, game)).growX().row();
             return;
         }
 
