@@ -11,6 +11,7 @@ import com.kotcrab.vis.ui.widget.VisLabel;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.data.ClubCommittee;
 import com.rndmodgames.futtoboru.data.CommitteeMember;
 import com.rndmodgames.futtoboru.data.CommitteeMotion;
@@ -98,6 +99,9 @@ public class CommitteeScreenTable extends VisTable {
                     .left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
             flow.with(crowd);
             add(flow).colspan(2).growX().left().pad(gap).row();
+            if (c != null && !c.getMembers().isEmpty()) {
+                membersBlock(club, c, kind, gap);
+            }
             return;
         }
 
@@ -203,6 +207,11 @@ public class CommitteeScreenTable extends VisTable {
         // GRD-03b: the limited company (the annual meeting's proposal, the shares, the directors)
         add(companyCard(currentGame, club)).colspan(2).top().left().growX().pad(gap).row();
 
+        membersBlock(club, c, kind, gap);
+    }
+
+    /** the members' heading and table (UXP-19: each name opens his page); also shown before the body has met */
+    private void membersBlock(Club club, ClubCommittee c, String kind, float gap) {
         // members: a table of their own (header, bands)
         add(Cards.heading(LanguageModLoader.getValue(CommitteeBodies.membersKey(kind)), "subheading")).colspan(2).left()
                 .padLeft(gap).padTop(gap).row();
@@ -214,13 +223,15 @@ public class CommitteeScreenTable extends VisTable {
         }
         members.row();
         for (CommitteeMember m : c.getMembers()) {
-            members.add(new WrapLabel(m.getFullName())).left();
+            members.add(EntityLink.toPerson(game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager(),
+                    com.rndmodgames.futtoboru.engine.committee.CommitteeFolk.personOf(club, m), m.getFullName())).left()
+                    .padRight(UiTheme.space("sm")); // UXP-19: a click opens his page
             members.add(new WrapLabel(LanguageModLoader.getValue(CommitteeBodies.roleKey(kind, m.getRole())))).left();
             members.add(new WrapLabel(LanguageModLoader.getValue(Committee.occupationKey(m.getOccupation())))).left();
             members.add(new WrapLabel(m.getBirthYear() != null ? String.valueOf(m.getBirthYear()) : "")).left();
             members.row();
         }
-        add(members).colspan(2).top().left().growX().pad(gap);
+        add(members).colspan(2).top().left().growX().pad(gap).row();
     }
 
     /**

@@ -16,6 +16,17 @@ public class Person implements Serializable {
 
     private static final long serialVersionUID = 2212901640133697781L;
 
+    /** UXP-19: set on the page-person of a committee man (built on demand, never saved); null for a real person */
+    private transient CommitteeMember seat;
+
+    public CommitteeMember getSeat() {
+        return seat;
+    }
+
+    public void setSeat(CommitteeMember seat) {
+        this.seat = seat;
+    }
+
     private Long id;
 
 
