@@ -115,7 +115,8 @@ public final class LeagueStatsView extends VisTable {
 
         // UXP-14: the primary action first: narrow everything to your club, with the why
         VisTable bar = new VisTable(true);
-        VisTextButton filter = new VisTextButton(LanguageModLoader.format(mineOnly ? "uxp14_stats_all" : "uxp14_stats_mine",
+        String filterKey = mineOnly ? "uxp14_stats_all" : "uxp14_stats_mine";
+        VisTextButton filter = new VisTextButton(LanguageModLoader.format(filterKey,
                 own != null && own.getName() != null ? own.getName() : ""), CompetitionUi.PRIMARY);
         filter.setName(FILTER_NAME);
         filter.setDisabled(!ownInLeague());

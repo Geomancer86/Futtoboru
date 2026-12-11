@@ -449,7 +449,8 @@ public class CupDetailScreenTable extends VisTable {
             Club other = currentGame.getClubById(home ? next.getAwayClubId() : next.getHomeClubId());
             String opponent = other != null && other.getName() != null ? other.getName()
                 : LanguageModLoader.getValue("competitions_tbd");
-            primary = new VisTextButton(LanguageModLoader.format(home ? "uxp14_cup_next_home" : "uxp14_cup_next_away",
+            String nextKey = home ? "uxp14_cup_next_home" : "uxp14_cup_next_away";
+            primary = new VisTextButton(LanguageModLoader.format(nextKey,
                 roundNameOf(next.getRound() != null ? next.getRound() : 1, byRound), opponent,
                 next.getMatchDateTime().format(dateFormatter)), CompetitionUi.PRIMARY);
             primary.addListener(click(() -> {
