@@ -178,19 +178,11 @@ class HomeUxpLayoutTest extends SaveScreenHarness {
         openScreen(1920, 1080);
         open(GameScreenId.HOME);
         press(find("uxp09.primary"));
-        for (int i = 0; i < 600 && !game.getGameDate().isAfter(before); i++) {
-            screen.render(1 / 30f);
-        }
+        assertTrue(screen.menuManager.getTopMenu().isBusy(), "the press starts the day");
+        // the advance runs in a timer task and on a worker: the test draws frames until it is over, before it reads the
+        // date or the next test starts
+        assertTrue(awaitIdle(), "the day's advance finished");
         assertTrue(game.getGameDate().isAfter(before), "a day passed");
-        // the advance runs on its own thread: let it finish before the next test touches the game
-        for (int i = 0; i < 150; i++) {
-            screen.render(1 / 30f);
-            try {
-                Thread.sleep(20);
-            } catch (InterruptedException e) {
-                Thread.currentThread().interrupt();
-            }
-        }
     }
 
     @Test

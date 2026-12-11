@@ -546,6 +546,9 @@ public class MainGameScreen implements Screen {
             scenes.dispose();
             scenes = null;
         }
+        if (mainGameMenu != null) {
+            mainGameMenu.release(); // FIX-HOME65-TABLE: no Continue worker or fail-safe outlives the screen
+        }
         stage.dispose();
         ShellSkin.release(skin);
         skin = null;
