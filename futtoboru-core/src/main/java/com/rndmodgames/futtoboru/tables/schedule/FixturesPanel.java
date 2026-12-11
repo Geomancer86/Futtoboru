@@ -36,7 +36,7 @@ import com.rndmodgames.localization.LanguageModLoader;
  * match with its why) and the empty state before the fixture list is out. The month and the upcoming card take the
  * same filter.
  */
-final class FixturesPanel {
+public final class FixturesPanel {
 
     static final String NEXT = "uxp07.next";
     static final String SHEET = "uxp07.sheet";
@@ -271,7 +271,7 @@ final class FixturesPanel {
     }
 
     /** the competition of a match as a link to its page (friendlies: plain) */
-    static VisLabel competitionLink(SaveGame save, Match match, MainMenuManager menu) {
+    public static VisLabel competitionLink(SaveGame save, Match match, MainMenuManager menu) {
         Long id = keyOf(match) == FRIENDLIES ? null : match.getCompetitionId();
         String name = id == null ? LanguageModLoader.getValue("uxp07_friendlies") : HomeDashboard.competitionName(save, id);
         if (name == null) {

@@ -115,6 +115,9 @@ public final class TacticBoardEdit implements TacticBoardPanel.Controller {
             } else if (in) {
                 label += " - " + LanguageModLoader.getValue("tac_board_in_xi");
             }
+            // UXP-10: his fitness and form in words, for the hover of his row
+            label += " (" + LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.team.ConditionWords.of(p).key())
+                    + ", " + com.rndmodgames.futtoboru.engine.morale.SpiritsWords.word(p) + ")";
             rows.add(new TacticBoardPanel.Man(p.getId(), label, in,
                     why != Availability.Reason.AVAILABLE ? LanguageModLoader.getValue(why.labelKey()) : null,
                     TeamSheets.nameOf(p)));

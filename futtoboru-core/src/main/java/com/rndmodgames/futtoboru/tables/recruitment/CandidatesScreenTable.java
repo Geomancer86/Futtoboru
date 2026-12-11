@@ -98,7 +98,7 @@ public class CandidatesScreenTable extends VisTable {
      *  columns after the position move two to the right) */
     private static final float[] COL_W_WIDE = { 36f, 150f, 30f, 46f, 180f, 270f, 166f, 92f, 76f, 72f, 66f };
     /** RES-04c: from 2000 design px (1440p) the list also has the stands-out column, after the asks */
-    private static final float[] COL_W_WIDER = { 36f, 150f, 30f, 46f, 180f, 270f, 166f, 92f, 76f, 140f, 72f, 66f };
+    private static final float[] COL_W_WIDER = { 36f, 150f, 30f, 46f, 180f, 270f, 166f, 92f, 76f, 180f, 72f, 66f };
     private boolean wideList;
     private boolean standCol;
 

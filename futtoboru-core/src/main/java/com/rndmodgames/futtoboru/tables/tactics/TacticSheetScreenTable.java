@@ -225,6 +225,7 @@ public class TacticSheetScreenTable extends VisTable {
         clearChildren();
         top().left();
         if (club == null) {
+            add(TacticActionCard.empty()).left().colspan(2).row(); // UXP-10: no club yet, says so
             return;
         }
         Tactic t = editing();
@@ -232,6 +233,9 @@ public class TacticSheetScreenTable extends VisTable {
                 + (dirty ? " " + LanguageModLoader.getValue("tac_sheet_unsaved") : ""));
         title.setColor(UiTheme.color("text.heading"));
         add(title).left().colspan(2).row();
+        // UXP-10: the one obvious action (save a changed board, else pick the side for the next match), with its why
+        add(TacticActionCard.of(save, club, menu, dirty, this::save, boardEdit().opposition())).left().colspan(2).growX()
+                .padBottom(UiTheme.space("xs")).row();
         add(libraryBar(t)).left().colspan(2).row();
         // TB-01 (D90): the eleven on a pitch in the shape being edited (read-only), above the controls
         add(CompetitionUi.dim(LanguageModLoader.getValue("tac_board_title"))).left().colspan(2).row();

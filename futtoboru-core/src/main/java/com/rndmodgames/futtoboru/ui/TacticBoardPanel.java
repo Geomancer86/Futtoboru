@@ -40,7 +40,7 @@ public class TacticBoardPanel extends VisTable {
             INSPECT_PLACE = "tactic-inspect-place", INSPECT_ROLE = "tactic-inspect-role",
             INSPECT_DUTIES = "tactic-inspect-duties", INSPECT_COMMITTEE = "tactic-inspect-committee",
             INSPECT_OFFSET = "tactic-inspect-offset", OFFSET_RESET = "tactic-offset-reset", SAVE = "tactic-save",
-            SECTION = "tactic-section-", SECTION_HEAD = "tactic-section-head-";
+            SQUAD_EMPTY = "tactic-squad-empty", SECTION = "tactic-section-", SECTION_HEAD = "tactic-section-head-";
 
     /** REV65-11: how far one Shift+arrow moves a disc off its spot (shares of half the length / width) */
     public static final double NUDGE_STEP = 0.02;
@@ -226,6 +226,10 @@ public class TacticBoardPanel extends VisTable {
         squad.pad(UiTheme.space("g2"));
         squad.add(BoardStyle.label(LanguageModLoader.getValue("tac_board_squad"), "board.small", "board.ink.3")).left()
                 .padBottom(UiTheme.space("g1")).row();
+        if (content.squad().isEmpty()) { // UXP-10: no men on the books: says what to do
+            VisLabel none = wrap(LanguageModLoader.getValue("uxp10_squad_empty"), "board.ink.3", SQUAD_EMPTY);
+            squad.add(none).left().growX().minWidth(WrapLabel.narrowest()).row();
+        }
         for (int i = 0; i < content.squad().size(); i++) {
             Man m = content.squad().get(i);
             TacticBoard.Man known = boardMan(m.id()); // TB-23: his stars where he stands, or where he does best
@@ -241,7 +245,7 @@ public class TacticBoardPanel extends VisTable {
             SquadRow row = new SquadRow(placeWord, m.name(), stars, known == null ? 0 : known.band(at), !m.inEleven(),
                     m.unavailable() != null);
             row.setName(SQUAD + m.id());
-            UiTooltips.tipText(row, m.label());
+            UiTooltips.tipText(row, suitTip(m, known)); // UXP-10: why he suits or does not suit his place
             rows.add(row);
             squad.add(row).growX().height(UiTheme.size("board.row.h")).row();
         }
@@ -897,6 +901,7 @@ public class TacticBoardPanel extends VisTable {
                             }
                         }
                     });
+                    UiTooltips.tipText(b, orderTip(o, in)); // UXP-10: what it does, its risk, and why it is grey
                     orders.addActor(b);
                 }
                 body.add(orders).left().growX().prefWidth(WrapLabel.narrowest()).row();
@@ -954,6 +959,41 @@ public class TacticBoardPanel extends VisTable {
             section("tb_sec_fine", fine);
         }
         footer(in);
+    }
+
+    private static final String[] FIT_KEYS = { "uxp10_band_1", "uxp10_band_2", "uxp10_band_3", "uxp10_band_4",
+            "uxp10_band_5" };
+
+    /**
+     * UXP-10: the hover of a squad row: his line (with condition and spirits in words) and, for a man the board knows,
+     * how he fits the place he plays (or the place he would suit best) in words.
+     */
+    private String suitTip(Man m, TacticBoard.Man known) {
+        if (known == null || content.model().slots().isEmpty()) {
+            return m.label();
+        }
+        int at = m.inEleven() && known.placedSlot() >= 0 ? known.placedSlot() : known.bestSlot();
+        int band = known.band(at);
+        if (at < 0 || at >= content.model().slots().size() || band < 1 || band > 5) {
+            return m.label();
+        }
+        String place = TokenLayout.placeWord(content.model().slots().get(at).place());
+        String fit = LanguageModLoader.getValue(FIT_KEYS[band - 1]);
+        return m.label() + "\n" + LanguageModLoader.format(m.inEleven() ? "uxp10_suit_in" : "uxp10_suit_res", place, fit);
+    }
+
+    /** UXP-10: an individual order in words: what it does and its risk; when it is grey, why */
+    private static String orderTip(Order o, Inspect in) {
+        String text = LanguageModLoader.getValue(switch (o.id()) {
+            case "corner" -> "uxp10_order_corner";
+            case "freekick" -> "uxp10_order_freekick";
+            case "longthrow" -> "uxp10_order_longthrow";
+            default -> "uxp10_order_penalty";
+        });
+        if (o.greyedWhy() != null && in.ordersNote() != null) {
+            text += "\n" + in.ordersNote();
+        }
+        return text;
     }
 
     /** a folding section of the card: a header to click, and its body in a VisUI collapsible */
