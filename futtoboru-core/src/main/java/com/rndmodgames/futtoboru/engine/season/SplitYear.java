@@ -413,7 +413,8 @@ public final class SplitYear {
             petit = miniQualifiers(game, pm, merged, mini);
         }
         if (nacional == null) {
-            if (regionalPlayed) { // ARG67-05a: the Nacional waits for the Torneo Regional's groups
+            // ARG67-05a: the Nacional waits for the Torneo Regional's groups; ARG67-23: and a league's mini-tournament
+            if (regionalPlayed && !miniPending(game, nacionalRule(split.second(), year), year)) {
                 openNacional(game, primera.getDataId(), metro, year, petit);
             }
             return;
@@ -616,6 +617,9 @@ public final class SplitYear {
                 return true; // nobody of the entry is in the world
             }
         }
+        if (!openDeferred(game, record, entry, year, stage, ed)) {
+            return false; // ARG67-23: a group waits for its league's mini-tournament and final
+        }
         final CompetitionEdition edition = ed;
         List<Match> played = matches(game, edition.getSections(),
                 m -> edition.getId().equals(m.getCompetitionEditionId()));
@@ -642,6 +646,16 @@ public final class SplitYear {
      */
     public static Map<String, List<Long>> regionalGroups(Qualification.Rule entry, int year, Function<String, Long> club,
             Qualification.Outcomes world, Map<Long, Qualification.Edge> picks) {
+        return regionalGroups(entry, year, club, world, picks, new java.util.TreeSet<>());
+    }
+
+    /**
+     * ARG67-23: as above; a group {@code PLAYOFF} edge whose mini-tournament is still to be decided in this world
+     * ({@link Qualification#miniPlayoff}, {@link Qualification.Outcomes#seasonPending}) puts its group in
+     * {@code pending} and names nobody yet; a decided one names its winner (history's holder where the world plays none).
+     */
+    public static Map<String, List<Long>> regionalGroups(Qualification.Rule entry, int year, Function<String, Long> club,
+            Qualification.Outcomes world, Map<Long, Qualification.Edge> picks, java.util.Set<String> pending) {
         Map<String, List<Long>> groups = new java.util.TreeMap<>();
         for (Qualification.Edge e : entry.edges(Qualification.INVITATION)) {
             if (!isGroup(e.stage()) || e.clubs() == null) {
@@ -656,8 +670,17 @@ public final class SplitYear {
             }
         }
         List<Qualification.Edge> earned = new ArrayList<>();
-        for (Qualification.Edge e : entry.edges(Qualification.LEAGUE_PLACE)) {
-            if (isGroup(e.stage())) {
+        for (Qualification.Edge e : entry.edges()) {
+            if (!isGroup(e.stage())) {
+                continue;
+            }
+            if (Qualification.miniPlayoff(e)) {
+                if (world.seasonPending(e.competition(), Qualification.miniSeason(e, year))) {
+                    pending.add(e.stage());
+                    continue;
+                }
+                earned.add(e);
+            } else if (Qualification.LEAGUE_PLACE.equals(e.source())) {
                 earned.add(e);
             }
         }
@@ -682,10 +705,14 @@ public final class SplitYear {
     private static CompetitionEdition openRegional(SaveGame game, Competition record, Qualification.Rule entry, int year,
             RegionalStage stage, LocalDate by) {
         Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
+        java.util.Set<String> pending = new java.util.TreeSet<>();
         Map<String, List<Long>> groups = regionalGroups(entry, year, d -> worldClub(game, d),
-                new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null, null, null), picks);
-        com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, picks); // ARG67-10b
-        if (groups.isEmpty()) {
+                new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null, null, null), picks, pending);
+        groups.keySet().removeAll(pending); // ARG67-23: such a group opens once its place is decided (openDeferred)
+        if (pending.isEmpty()) {
+            com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, picks); // ARG67-10b
+        }
+        if (groups.isEmpty() && pending.isEmpty()) {
             return null;
         }
         List<CupSection> sections = new ArrayList<>();
@@ -736,6 +763,72 @@ public final class SplitYear {
         Log.info(Log.ENGINE_AUTHORITY, "SplitYear", ed.getName() + ": " + sections.size() + " groups, " + clubs.size()
                 + " clubs, " + made.size() + " matches from " + first);
         return ed;
+    }
+
+    /**
+     * ARG67-23: opens the Regional's groups that waited for a league's mini-tournament once it is decided: their clubs
+     * play home and away twice a week (Sundays and Wednesdays) from the next Sunday, and the route objectives are
+     * settled once every group is known.
+     *
+     * @return true when no group waits any more
+     */
+    static boolean openDeferred(SaveGame game, Competition record, Qualification.Rule entry, int year,
+            RegionalStage stage, CompetitionEdition ed) {
+        java.util.Set<Integer> open = new java.util.HashSet<>();
+        for (CupSection s : ed.getSections()) {
+            open.add(s.getNumber());
+        }
+        Map<Long, Qualification.Edge> picks = new java.util.LinkedHashMap<>();
+        java.util.Set<String> pending = new java.util.TreeSet<>();
+        Map<String, List<Long>> groups = regionalGroups(entry, year, d -> worldClub(game, d),
+                new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null, null, null), picks, pending);
+        if (!pending.isEmpty()) {
+            return false;
+        }
+        List<CupSection> sections = new ArrayList<>(ed.getSections());
+        List<Match> made = new ArrayList<>();
+        LocalDate today = game.getGameDate() != null ? game.getGameDate().toLocalDate()
+                : ed.getStartDate().toLocalDate();
+        LocalDate end = ed.getEndDate() != null ? ed.getEndDate().toLocalDate() : today;
+        boolean added = false;
+        for (Map.Entry<String, List<Long>> g : groups.entrySet()) {
+            int number = g.getKey().charAt(1) - 'A' + 1;
+            if (open.contains(number)) {
+                continue;
+            }
+            added = true;
+            CupSection s = new CupSection(number, g.getValue(), stage.legs(), stage.qualify());
+            s.setRows(CupGroups.table(g.getValue(), List.of(), stage.points(), stage.order(), c -> name(game, c)));
+            sections.add(s);
+            for (Long c : g.getValue()) {
+                if (!ed.getParticipantClubsIds().contains(c)) {
+                    ed.getParticipantClubsIds().add(c);
+                }
+            }
+            LocalDate day = today.plusDays(3)
+                    .with(java.time.temporal.TemporalAdjusters.nextOrSame(java.time.DayOfWeek.SUNDAY));
+            int n = 1;
+            String letter = g.getKey().substring(1);
+            for (List<long[]> matchday : CupGroups.matchdays(s)) {
+                for (long[] f : matchday) {
+                    made.add(match(game, f[0], f[1], day, record.getId(), ed.getId(), REGIONAL + letter + "M" + n++));
+                }
+                end = day.isAfter(end) ? day : end;
+                day = day.plusDays(day.getDayOfWeek() == java.time.DayOfWeek.SUNDAY ? 3 : 4);
+            }
+            Log.info(Log.ENGINE_AUTHORITY, "SplitYear", ed.getName() + ": group " + g.getKey()
+                    + " opens after its league's mini-tournament, " + g.getValue().size() + " clubs");
+        }
+        if (!added) {
+            return true;
+        }
+        sections.sort(Comparator.comparingInt(CupSection::getNumber));
+        ed.setSections(sections);
+        ed.setParticipantClubs(ed.getParticipantClubsIds().size());
+        ed.setEndDate(end.atTime(23, 0));
+        schedule(game, made);
+        com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, picks); // once all are known
+        return true;
     }
 
     // ------------------------------------------------------------------------------------------------ the Nacional
@@ -894,6 +987,13 @@ public final class SplitYear {
     /** ARG67-14 + ARG67-05a: the Petit's qualifiers and the Regional's group winners */
     static List<Long> nacionalClubs(CompetitionEdition metro, String metroId, Qualification.Rule rule, int year,
             int fallbackSize, Function<String, Long> club, List<Long> petit, Map<String, List<Long>> groupWinners) {
+        return nacionalClubs(metro, metroId, rule, year, fallbackSize, club, petit, groupWinners, null);
+    }
+
+    /** ARG67-23: as above, with the save's world for a league mini-tournament's winner ({@code PLAYOFF} edges) */
+    static List<Long> nacionalClubs(CompetitionEdition metro, String metroId, Qualification.Rule rule, int year,
+            int fallbackSize, Function<String, Long> club, List<Long> petit, Map<String, List<Long>> groupWinners,
+            Qualification.Outcomes rest) {
         if (rule == null) {
             List<Long> out = new ArrayList<>();
             for (LeagueStandingRow r : merged(metro.getSections())) {
@@ -903,7 +1003,7 @@ public final class SplitYear {
             }
             return out;
         }
-        return Qualification.resolve(rule, new MetroOutcomes(metro, metroId, club, petit, groupWinners), year,
+        return Qualification.resolve(rule, new MetroOutcomes(metro, metroId, club, petit, groupWinners, rest), year,
                 id -> true, 0).clubs();
     }
 
@@ -916,9 +1016,17 @@ public final class SplitYear {
         private final Map<String, List<Long>> groupWinners;
 
         private final List<Long> petit;
+        /** ARG67-23: the save's world, for a league mini-tournament's winner (null: none) */
+        private final Qualification.Outcomes rest;
 
         MetroOutcomes(CompetitionEdition metro, String metroId, Function<String, Long> club, List<Long> petit,
                 Map<String, List<Long>> groupWinners) {
+            this(metro, metroId, club, petit, groupWinners, null);
+        }
+
+        MetroOutcomes(CompetitionEdition metro, String metroId, Function<String, Long> club, List<Long> petit,
+                Map<String, List<Long>> groupWinners, Qualification.Outcomes rest) {
+            this.rest = rest;
             this.petit = petit;
             this.metro = metro;
             this.metroId = metroId;
@@ -929,6 +1037,16 @@ public final class SplitYear {
         @Override
         public Long holder(String competition, LocalDate by) {
             return null;
+        }
+
+        @Override
+        public Long seasonWinner(String competition, int seasonYear) {
+            return rest != null ? rest.seasonWinner(competition, seasonYear) : null;
+        }
+
+        @Override
+        public boolean seasonPending(String competition, int seasonYear) {
+            return rest != null && rest.seasonPending(competition, seasonYear);
         }
 
         @Override
@@ -988,6 +1106,20 @@ public final class SplitYear {
         }
     }
 
+    /** ARG67-23: true while a {@code PLAYOFF} edge of the row waits for a league mini-tournament the save still plays */
+    static boolean miniPending(SaveGame game, Qualification.Rule rule, int year) {
+        if (rule == null) {
+            return false;
+        }
+        for (Qualification.Edge e : rule.edges(Qualification.PLAYOFF)) {
+            if (Qualification.miniPlayoff(e)
+                    && LeagueMiniTournaments.pending(game, e.competition(), Qualification.miniSeason(e, year))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /** a club data id to its game id when the club is in the save, else null */
     private static Long worldClub(SaveGame game, String dataId) {
         DatabaseLoader db = DatabaseLoader.getInstance();
@@ -1005,12 +1137,14 @@ public final class SplitYear {
         }
         Qualification.Rule entry = nacionalRule(split.second(), year);
         Map<String, List<Long>> winners = regionalWinners(game, split.second(), year);
+        Qualification.Outcomes world = new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null,
+                null, null);
         List<Long> clubs = nacionalClubs(metro, split.first(), entry, year, split.secondClubs(year),
-                d -> worldClub(game, d), petit, winners);
+                d -> worldClub(game, d), petit, winners, world);
         // ARG67-10b: each club's route objective to this competition is settled by the entry just made
         if (entry != null) {
             com.rndmodgames.futtoboru.engine.committee.RouteGoals.settle(game, entry, year, Qualification.resolve(entry,
-                    new MetroOutcomes(metro, split.first(), d -> worldClub(game, d), petit, winners), year,
+                    new MetroOutcomes(metro, split.first(), d -> worldClub(game, d), petit, winners, world), year,
                     id -> true, 0).picks());
         }
         CompetitionEdition ed = new CompetitionEdition();

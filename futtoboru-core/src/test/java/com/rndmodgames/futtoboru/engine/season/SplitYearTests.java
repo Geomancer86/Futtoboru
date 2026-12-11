@@ -352,9 +352,13 @@ class SplitYearTests {
             int winnersEnd = year == 1970 ? 6 : year == 1971 ? 11 : 7;
             Map<String, List<Long>> winners = Map.of(REGIONAL, interior.subList(4, winnersEnd));
             Qualification.Rule row = rows.get(year);
-            assertEquals(4, row.edges(Qualification.FIXED).get(0).clubs().size(), year + " plazas fijas");
+            // ARG67-23: 1970 and 1972 take one plaza by the Liga Mendocina's Torneo de los 4 (a PLAYOFF edge), not a FIXED one
+            assertEquals(year == 1971 ? 4 : 3, row.edges(Qualification.FIXED).get(0).clubs().size(), year + " plazas fijas");
             assertTrue(row.edges(Qualification.INVITATION).isEmpty(), year + " has no invitation edge");
-            assertEquals(year == 1972 ? 1 : 0, row.edges(Qualification.PLAYOFF).size(), year + " repechaje edge");
+            assertEquals(year == 1972 ? 1 : 0, row.edges(Qualification.PLAYOFF).stream()
+                    .filter(e -> !Qualification.miniPlayoff(e)).count(), year + " repechaje edge");
+            assertEquals(year == 1971 ? 0 : 1, row.edges(Qualification.PLAYOFF).stream().filter(Qualification::miniPlayoff)
+                    .count(), year + " Mendoza Torneo edge");
             List<Long> got = SplitYear.nacionalClubs(metro, METRO, row, year, 16, world::get, petit, winners);
             assertEquals(want, got.subList(0, want.size()), year + " order: table places, the Petit's two, the interior");
         }

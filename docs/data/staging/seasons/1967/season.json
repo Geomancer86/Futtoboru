@@ -702,22 +702,6 @@
       "notes": "ARG67-08 (RB3-ARG67CD): the clubs of the participants list; Villa San Carlos is left out (no identity yet: `villa-san-carlos-ar-unresolved`)."
     },
     {
-      "id": "liga-cordobesa-primera-1967",
-      "competition": "liga-cordobesa-primera",
-      "name": "1967 Liga Cordobesa (Córdoba), names only",
-      "participants": [
-        "racing-cordoba-1965",
-        "instituto-atletico-central-cordoba",
-        "club-atletico-general-paz-juniors",
-        "talleres-cordoba",
-        "club-atletico-belgrano"
-      ],
-      "sources": [
-        "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
-      ],
-      "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); champion 1967: Racing (3 reads)."
-    },
-    {
       "id": "federacion-tucumana-primera-1967",
       "competition": "federacion-tucumana-primera",
       "name": "1967 Federación Tucumana (Tucumán), names only",
@@ -772,6 +756,20 @@
         "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
       ],
       "notes": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967); the 1967 champion is not read for this league."
+    },
+    {
+      "id": "liga-cordobesa-primera-1967",
+      "competition": "liga-cordobesa-primera",
+      "name": "1967 Liga Cordobesa",
+      "participants": [
+        "racing-cordoba-1965",
+        "club-atletico-general-paz-juniors"
+      ],
+      "sources": [
+        "https://www.ligacordobesafutbol.org.ar/wp-content/uploads/2016/11/CAMPEONES-1RA-A.pdf | https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol",
+        "https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol"
+      ],
+      "notes": "ARG67-21 (D85): the 2 clubs of the printed 1967 first-division final table, in table order (https://www.ligacordobesafutbol.org.ar/wp-content/uploads/2016/11/CAMPEONES-1RA-A.pdf | https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol, https://es.wikipedia.org/wiki/Liga_Cordobesa_de_F%C3%BAtbol; RB3-ARG-REG67B, one read: unverified); champion Club Atlético Racing ( points from ). Every club is in the world, so the league is played in full."
     },
     {
       "id": "liga-mendocina-primera-1967",

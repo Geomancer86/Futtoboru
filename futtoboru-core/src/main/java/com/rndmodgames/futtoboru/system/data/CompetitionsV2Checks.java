@@ -385,6 +385,9 @@ final class CompetitionsV2Checks {
             }
             break;
         case "PLAYOFF": { // ARG67-12: two entrants and a rule for a level match
+            if (miniPlayoff(v)) {
+                break; // ARG67-23: a league mini-tournament's winner: its block decides the matches
+            }
             if (!has(v, "tieRule")) {
                 report.error(where, "a `PLAYOFF` edge needs `tieRule`");
             }
@@ -427,8 +430,8 @@ final class CompetitionsV2Checks {
         if (nonEmpty(v, "perSection") && (!"LEAGUE_PLACE".equals(src) || nonEmpty(v, "fill"))) {
             report.error(where + ".perSection", "`perSection` is a `LEAGUE_PLACE` edge's, without `fill`");
         }
-        if (nonEmpty(v, "season") && !"LEAGUE_PLACE".equals(src)) { // ARG67-03
-            report.error(where + ".season", "`season` is a `LEAGUE_PLACE` edge's");
+        if (nonEmpty(v, "season") && !"LEAGUE_PLACE".equals(src) && !("PLAYOFF".equals(src) && miniPlayoff(v))) {
+            report.error(where + ".season", "`season` is a `LEAGUE_PLACE` edge's (or a mini-tournament `PLAYOFF`'s)");
         }
         if ((has(v, "tieRule") || has(v, "venue")) && !"PLAYOFF".equals(src)) {
             report.error(where + ".tieRule", "`tieRule` and `venue` are a `PLAYOFF` edge's");
@@ -436,6 +439,11 @@ final class CompetitionsV2Checks {
     }
 
     /** ARG67-12: an edge that reads one table at its places (a pyramid also names its level). */
+    /** ARG67-23: a {@code PLAYOFF} edge read from a league mini-tournament: a competition, no places, no pyramid */
+    private static boolean miniPlayoff(JsonValue v) {
+        return has(v, "competition") && !nonEmpty(v, "places") && !has(v, "pyramid");
+    }
+
     private static boolean tableEntrants(JsonValue v) {
         if (!nonEmpty(v, "places") || has(v, "competition") == has(v, "pyramid")) {
             return false;

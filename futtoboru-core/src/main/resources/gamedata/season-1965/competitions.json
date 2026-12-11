@@ -149,6 +149,117 @@
     "notes": "ARG67-07 (D85, RP-ARG65REG2, es Wikipedia): the provincial first division of Mendoza, a regional league of its own pyramid argentina-liga-mendocina. Champions 1965: Independiente Rivadavia (3 reads); 1966: San Martín (3 reads). No edition (ARG67-07): every club sourced as a member (Independiente Rivadavia, San Martin, Gimnasia y Esgrima, Godoy Cruz) has a squad in the world (ARG67-19 gave Godoy Cruz one), so a list of them would play as a full four-club league; the league is a names-only shell until a club list is sourced."
   },
   {
+    "id": "liga-mendocina-torneo-de-los-4",
+    "name": "Torneo de los 4",
+    "longName": "Torneo de los 4 of the Liga Mendocina de Futbol (its place in the Torneo Regional or the Nacional)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "liga-mendocina-de-futbol",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza68.html",
+      "https://rsssf.org/tablesa/arg-mendoza69.html",
+      "https://rsssf.org/tablesa/arg-mendoza70.html",
+      "https://rsssf.org/tablesa/arg-mendoza71.html"
+    ],
+    "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, docs/data/staging/mendoza_torneo_de_los_4_1968-72_RB3-ARG-MZA-CBA.csv): the Liga Mendocina's mid-year qualifier 1968-71. The top 4 of the Liga table after the first half, leaving out the reigning champion (goal difference breaks ties), play it; its winner meets the champion of the season before over two legs, and that winner takes the Liga's Torneo Regional place (1968, 1969, 1971) or its Nacional place (1970). History: 1968 Independiente Rivadavia (1967 champion) beat Atletico Argentino 1-0, 0-0; 1969 San Martin beat Godoy Cruz (1968 champion) 1-1, 2-2, pens; 1970 Gimnasia (1969 champion) beat San Martin 0-0, 1-0; 1971 San Martin beat Independiente Rivadavia (1970 champion) 0-0, 2-1 aet. Played by LeagueMiniTournaments from the miniTournaments blocks; each block's holder is history's champion of the season before, used only where the world holds no table of that season (D17). The two-leg final's decider after a level aggregate (extra time in the second leg, then kicks) is a placeholder (D30): 1969 went to kicks, 1971 to extra time.",
+    "miniTournaments": [
+      {
+        "from": "1968",
+        "until": "1968",
+        "league": "liga-mendocina-primera",
+        "afterRound": 15,
+        "places": 4,
+        "champion": "previous",
+        "format": "knockout",
+        "finalLegs": 2,
+        "holder": "club-sportivo-independiente-rivadavia",
+        "sources": [
+          "https://rsssf.org/tablesa/arg-mendoza68.html"
+        ],
+        "confidence": "high",
+        "notes": "top 4 after round 15 (Godoy Cruz, Argentino, San Martin, Palmira); semi-finals 22 June, final 23 June, the final against the 1967 champion 6-7 July (RSSSF arg-mendoza68)."
+      },
+      {
+        "from": "1969",
+        "until": "1969",
+        "league": "liga-mendocina-primera",
+        "afterRound": 15,
+        "places": 4,
+        "champion": "previous",
+        "format": "knockout",
+        "finalLegs": 2,
+        "holder": "godoy-cruz-antonio-tomba",
+        "sources": [
+          "https://rsssf.org/tablesa/arg-mendoza69.html"
+        ],
+        "confidence": "high",
+        "notes": "top 4 after round 15 (Independiente Rivadavia, Gimnasia, Lujan, San Martin); semi-finals 5 July, final 6 July, the final against the 1968 champion 12-13 July (RSSSF arg-mendoza69)."
+      },
+      {
+        "from": "1970",
+        "until": "1970",
+        "league": "liga-mendocina-primera",
+        "afterRound": 15,
+        "places": 4,
+        "champion": "previous",
+        "format": "roundRobin",
+        "finalLegs": 2,
+        "holder": "gimnasia-y-esgrima-de-mendoza",
+        "sources": [
+          "https://rsssf.org/tablesa/arg-mendoza70.html"
+        ],
+        "confidence": "medium",
+        "notes": "printed: the top 2 of each zone of the 1970 Liga; the world plays the Liga as one table, so its top 4 play (placeholder, D30), and the round is not printed (15 as in 1968-69, placeholder). Single round robin 4-9 July; the final against the 1969 champion 18-19 July (RSSSF arg-mendoza70)."
+      },
+      {
+        "from": "1971",
+        "until": "1971",
+        "league": "liga-mendocina-primera",
+        "afterRound": 18,
+        "places": 4,
+        "champion": "previous",
+        "format": "roundRobin",
+        "finalLegs": 2,
+        "holder": "club-sportivo-independiente-rivadavia",
+        "sources": [
+          "https://rsssf.org/tablesa/arg-mendoza71.html"
+        ],
+        "confidence": "high",
+        "notes": "top 4 after round 18 (Andes Talleres, San Martin, Gutierrez, Huracan Las Heras); single round robin 3-11 July; the final against the 1970 champion 17-18 July (RSSSF arg-mendoza71)."
+      }
+    ]
+  },
+  {
+    "id": "liga-mendocina-segundo-torneo-de-los-4",
+    "name": "Second Torneo de los 4",
+    "longName": "Second Torneo de los 4 of the Liga Mendocina de Futbol (its place in the next Nacional, 1971)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "liga-mendocina-de-futbol",
+    "sources": [
+      "https://rsssf.org/tablesa/arg-mendoza71.html"
+    ],
+    "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, docs/data/staging/mendoza_torneo_de_los_4_1968-72_RB3-ARG-MZA-CBA.csv): the Liga Mendocina's second Torneo of 1971: places 2-5 of the final table play a round robin (16-29 September), its winner meets the year's champion over two legs (2-3 October) for the Nacional 1972 place: San Martin beat Andes Talleres 1-0, 0-0. The 1968 and 1969 second Torneos fed a Copa Argentina place and the 1970 Torneo de los 6 a Copa Argentina never played: not modelled (the Copa Argentina rows invite their clubs).",
+    "miniTournaments": [
+      {
+        "from": "1971",
+        "until": "1971",
+        "league": "liga-mendocina-primera",
+        "afterRound": 0,
+        "places": 4,
+        "champion": "current",
+        "format": "roundRobin",
+        "finalLegs": 2,
+        "holder": "andes-talleres-mendoza",
+        "sources": [
+          "https://rsssf.org/tablesa/arg-mendoza71.html"
+        ],
+        "confidence": "high",
+        "notes": "the final table: its champion (Andes Talleres) waits for the final, places 2-5 play (RSSSF arg-mendoza71). holder: history's 1971 champion, for a world with no 1971 table."
+      }
+    ]
+  },
+  {
     "id": "liga-saltena-primera",
     "name": "Liga Salteña",
     "longName": "First division of the Liga Salteña de Fútbol (Salta)",

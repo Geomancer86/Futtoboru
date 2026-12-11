@@ -3,7 +3,7 @@
     210000,
     219999
   ],
-  "next": 214462,
+  "next": 214464,
   "ids": {
     "continent": {},
     "country": {},
@@ -19,7 +19,9 @@
       "liga-mendocina-primera": 213411,
       "liga-saltena-primera": 213412,
       "liga-sanjuanina-primera": 213413,
-      "liga-santafesina-primera": 213414
+      "liga-santafesina-primera": 213414,
+      "liga-mendocina-torneo-de-los-4": 214462,
+      "liga-mendocina-segundo-torneo-de-los-4": 214463
     },
     "club": {
       "9-de-julio-merlo-1965": 210000,
