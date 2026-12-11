@@ -35,11 +35,15 @@ public final class StartClubWords {
 
         /** @return what the board will expect, in words */
         public String expectsWord() {
-            return LanguageModLoader.getValue("uxp21_expect_" + expects);
+            return plain("uxp21_expect_", expects);
         }
     }
 
     private StartClubWords() {
+    }
+
+    private static String plain(String prefix, int band) {
+        return LanguageModLoader.getValue(prefix + band);
     }
 
     private static String word(String prefix, int band) {
