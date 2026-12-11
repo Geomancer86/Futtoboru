@@ -149,6 +149,56 @@ public final class LawsPage {
         return new Laws(date, end, List.copyOf(now), List.copyOf(changes));
     }
 
+
+    /**
+     * UXP-23: when each rule in force came in and when it ends this season, from the dated era events. {@code since}: the
+     * latest event day on or before {@code date} on which the line was not in force the day before (a rule no event
+     * changed has no entry: the data does not date it); {@code endsOn}: the first event day up to the season's end after
+     * which the line is gone.
+     */
+    public record Marks(java.util.Map<Line, LocalDate> since, java.util.Map<Line, LocalDate> endsOn) {
+    }
+
+    /** UXP-23: the {@link Marks} of {@code laws} (as built for the same competition, country and table flag) */
+    public static Marks marks(Laws laws, String competition, String homeCountry, boolean table) {
+        java.util.Map<Line, LocalDate> since = new java.util.HashMap<>();
+        java.util.Map<Line, LocalDate> endsOn = new java.util.HashMap<>();
+        TreeSet<LocalDate> back = new TreeSet<>(java.util.Comparator.reverseOrder());
+        TreeSet<LocalDate> ahead = new TreeSet<>();
+        for (EraProfile.Event e : EraRules.profile().events()) {
+            LocalDate d = e.effective();
+            if (d == null) {
+                continue;
+            }
+            if (!d.isAfter(laws.date())) {
+                back.add(d);
+            } else if (!d.isAfter(laws.seasonEnd())) {
+                ahead.add(d);
+            }
+        }
+        List<Line> after = laws.inForce();
+        for (LocalDate day : back) {
+            List<Line> before = lines(EraRules.matchAt(day.minusDays(1), competition, homeCountry), day.minusDays(1), table);
+            for (Line l : after) {
+                if (!before.contains(l) && !since.containsKey(l) && laws.inForce().contains(l)) {
+                    since.put(l, day);
+                }
+            }
+            after = before;
+        }
+        List<Line> now = laws.inForce();
+        for (LocalDate day : ahead) {
+            List<Line> then = lines(EraRules.matchAt(day, competition, homeCountry), day, table);
+            for (Line l : now) {
+                if (!then.contains(l) && !endsOn.containsKey(l)) {
+                    endsOn.put(l, day);
+                }
+            }
+            now = then;
+        }
+        return new Marks(since, endsOn);
+    }
+
     // ------------------------------------------------------------------------------------------------ the words
 
     private static List<Line> lines(EraProfile.Resolved r, LocalDate day, boolean table) {
