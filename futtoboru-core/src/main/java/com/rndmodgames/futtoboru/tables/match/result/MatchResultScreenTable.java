@@ -753,7 +753,10 @@ public class MatchResultScreenTable extends VisTable {
     /** the width of the result and ticker cards */
     static float cardWidth() {
         // RES-03a: a wider card from 1600 design pixels (the report's paragraphs keep their own readable width)
-        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * (com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 10 : 4);
+        // RES-05: from 2000 design pixels the ticker's goals column opens and the card grows with it
+        int lgs = com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= GOALS_COLUMN_FROM ? 16
+                : com.rndmodgames.futtoboru.ui.UiScale.isWide() ? 10 : 4;
+        return CompetitionUi.PARAGRAPH_WIDTH + UiTheme.space("lg") * lgs;
     }
 
     /** the room inside a card (its padding off) */
@@ -801,6 +804,8 @@ public class MatchResultScreenTable extends VisTable {
         intervalPanel.setName(INTERVAL_PANEL_NAME);
         intervalShown = false;
         tickerMatch = match;
+        tickerHome = homeClub;
+        tickerAway = awayClub;
         card.add(intervalPanel).growX().padTop(UiTheme.space("sm")).row();
         card.add(tickerControls()).center().padTop(UiTheme.space("md")).row();
         VisTextButton skip = new VisTextButton(LanguageModLoader.getValue("ticker_skip"), UiTheme.style("button.primary"));
@@ -825,8 +830,16 @@ public class MatchResultScreenTable extends VisTable {
             }
             VisTable holder = new VisTable();
             holder.add(card).width(cardWidth());
-            this.add(new com.rndmodgames.futtoboru.ui.SideBySide(holder, beside, UiTheme.space("lg"), 0f, false))
-                    .top().left().row();
+            com.badlogic.gdx.scenes.scene2d.Actor row = new com.rndmodgames.futtoboru.ui.SideBySide(holder, beside,
+                    UiTheme.space("lg"), 0f, false);
+            if (com.rndmodgames.futtoboru.ui.UiScale.logicalWidth() >= GOALS_COLUMN_FROM) {
+                // RES-05 (2000+ design pixels): a third column, the goals and the half-time score as the clock reaches them
+                tickerGoalsCard = new VisTable();
+                tickerGoalsCard.setName("ticker-goals");
+                tickerGoalsMinute = -1;
+                row = new com.rndmodgames.futtoboru.ui.SideBySide(row, tickerGoalsCard, UiTheme.space("lg"), 0f, false);
+            }
+            this.add(row).top().left().row();
         } else {
             this.add(card).width(cardWidth()).row();
         }
@@ -917,11 +930,59 @@ public class MatchResultScreenTable extends VisTable {
         return n;
     }
 
+    /** RES-05: the ticker's goals column opens from this many design pixels (1440p at 1x and wider) */
+    static final int GOALS_COLUMN_FROM = (int) com.rndmodgames.futtoboru.ui.CardFlow.WIDE_FROM;
+    private VisTable tickerGoalsCard;
+    private int tickerGoalsMinute = -1;
+    private Club tickerHome;
+    private Club tickerAway;
+
+    /** RES-05: the goals so far (no spoiler: only what the clock has reached) and the half-time score once it has passed */
+    private void refreshTickerGoals(MinuteTicker ticker) {
+        if (tickerGoalsCard == null || tickerMatch == null || tickerGoalsMinute == ticker.minute()) {
+            return;
+        }
+        tickerGoalsMinute = ticker.minute();
+        MatchReport report = MatchReport.of(game.getSession().getGame(), tickerMatch);
+        tickerGoalsCard.clear();
+        tickerGoalsCard.setBackground(CompetitionUi.card());
+        tickerGoalsCard.pad(UiTheme.space("md"));
+        tickerGoalsCard.top().left();
+        tickerGoalsCard.add(CompetitionUi.heading(LanguageModLoader.getValue("match_goals_heading"))).left()
+                .padBottom(UiTheme.space("xs")).row();
+        int shown = 0;
+        for (MatchReport.GoalLine goal : report.getGoals()) {
+            if (goal.minute() > ticker.minute()) {
+                break;
+            }
+            String scorer = goal.scorer() != null ? goal.scorer() : LanguageModLoader.getValue("match_scorer_unknown");
+            String minute = LanguageModLoader.format("match_goal_minute", goal.minute());
+            String text = goal.home() ? scorer + "  " + minute : minute + "  " + scorer;
+            VisTable line = new VisTable(true);
+            line.add(goalCell(goal.home() ? text : "", goal.home() ? tickerHome : null, goal)).width(UiTheme.size("col.club")).right();
+            line.add(new WrapLabel(goal.homeScore() + " - " + goal.awayScore())).width(UiTheme.size("col.value")).center();
+            line.add(goalCell(goal.home() ? "" : text, goal.home() ? null : tickerAway, goal)).width(UiTheme.size("col.club")).left();
+            tickerGoalsCard.add(line).left().padTop(UiTheme.space("xxs")).row();
+            shown++;
+        }
+        if (shown == 0) {
+            VisLabel none = new WrapLabel(LanguageModLoader.getValue("match_no_goals"));
+            none.setColor(UiTheme.color("text.muted"));
+            tickerGoalsCard.add(none).left().row();
+        }
+        if (ticker.minute() >= MinuteTicker.HALF) {
+            VisTable half = new VisTable();
+            addHalfTime(half, report);
+            tickerGoalsCard.add(half).left().padTop(UiTheme.space("xs")).row();
+        }
+    }
+
     private void refreshTicker() {
         MinuteTicker ticker = tickerFlow.ticker();
         if (ticker == null || tickerBoard == null) {
             return;
         }
+        refreshTickerGoals(ticker);
         if (ticker.held() && !intervalShown && intervalPanel != null && tickerMatch != null) {
             intervalShown = true;
             if (game.getGameEngine() != null && game.getGameEngine().stopMinute() >= 60) {
