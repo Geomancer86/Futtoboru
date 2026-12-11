@@ -12,7 +12,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-1211a (per-country rules, flaky New Career test, empty Registrations) | BOOK3PRO | `b3/FIX-1211a` | 2026-12-11 |
-| UXP-26 Drill-down pages: club detail, season page, annual meeting, negotiation (B3 next 1) | BOOK3PRO | `b3/UXP-26` | 2026-12-11 |
 | UXP-27 Last menu screens: job board, applications, club browser, authorities, national desk | BOOK3PRO | `b3/UXP-27` | 2026-12-11 |
 | UXP-28 Annual meeting, negotiation, signing proposal | BOOK3PRO | `b3/UXP-28` | 2026-12-11 |
 | FIX-NATSQ National men in no squad (tools/data red) | BOOK3PRO | `b3/FIX-NATSQ` | 2026-12-11 |
