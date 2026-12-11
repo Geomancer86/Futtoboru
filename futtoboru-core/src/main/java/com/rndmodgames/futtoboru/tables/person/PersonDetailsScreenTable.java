@@ -304,7 +304,7 @@ public class PersonDetailsScreenTable extends VisTable {
                 LanguageModLoader.getValue(ManagerDetailsData.reputationKey(d.reputation)),
                 ManagerDetailsData.reputationStars(d.reputation,
                         p == owner ? ManagerDetailsData.SELF_SPREAD : ManagerDetailsData.OTHER_SPREAD),
-                GameFormat.integer(d.reputation), false));
+                GameFormat.integer(d.reputation), false), "tip_uxp17_reputation");
         if (p != owner) { // UXP-16: what you know of him comes through others: the doubt is in the stars
             Cards.paragraph(card, LanguageModLoader.getValue("uxp16_known_other"), paragraph()).colspan(2);
             card.row();
@@ -323,7 +323,7 @@ public class PersonDetailsScreenTable extends VisTable {
                             ManagerDetailsData.fanStandingWord(fanTier), ManagerDetailsData.fanStandingStars(fanTier),
                             GameFormat.integer((int) Math.round(
                                     com.rndmodgames.futtoboru.engine.career.ManagerStanding.pointsAt(p, p.getCurrentClubId()))),
-                            false));
+                            false), "tip_uxp17_fans");
             Cards.paragraph(card, fansWhy, paragraph()).colspan(2);
             card.row();
         }
@@ -361,7 +361,8 @@ public class PersonDetailsScreenTable extends VisTable {
             Cards.pair(card, LanguageModLoader.getValue("committee_confidence"),
                     com.rndmodgames.futtoboru.tables.recruitment.PerceptionCard.verdict(
                             LanguageModLoader.getValue(Committee.confidenceKey(d.confidence)),
-                            ManagerDetailsData.confidenceStars(d.confidence), GameFormat.integer(d.confidence), false));
+                            ManagerDetailsData.confidenceStars(d.confidence), GameFormat.integer(d.confidence), false),
+                    "tip_uxp17_confidence");
             pair(card, "pd_warnings", d.warnings + " / 2");
             if (d.targetPosition != null) {
                 pair(card, "pd_target", LanguageModLoader.getValue("pd_target_value").replace("{0}", String.valueOf(d.targetPosition)));
@@ -444,7 +445,7 @@ public class PersonDetailsScreenTable extends VisTable {
             Cards.pair(card, LanguageModLoader.getValue(CraftLearning.skillKey(skill)), PerceptionCard.verdict(
                     LanguageModLoader.getValue(CraftLearning.wordKey(level)),
                     PerceptionStars.around(level, CRAFT_CUTS, ManagerDetailsData.SELF_SPREAD),
-                    GameFormat.integer(level), false));
+                    GameFormat.integer(level), false), "tip_uxp17_craft");
         }
         if (owner != null && p == owner) { // SUCC-18 (D83 Q-11): his own XP and levels; other men keep words + stars
             xpBlock(card, p);
@@ -515,7 +516,7 @@ public class PersonDetailsScreenTable extends VisTable {
             int level = CareerLanguages.speak(p, id);
             Cards.pair(card, com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.languageName(id), PerceptionCard.verdict(
                     LanguageModLoader.getValue(com.rndmodgames.futtoboru.tables.player.PlayerDetailScreenTable.LANGUAGE_LEVEL_KEY + level), PerceptionStars.whole(level + 1),
-                    GameFormat.integer(level), false));
+                    GameFormat.integer(level), false), "tip_uxp17_language");
         }
         String learning = p.getCraft() == null ? null : p.getCraft().getClassesLanguage();
         java.util.List<String> choices = CareerLanguages.classChoices(p);

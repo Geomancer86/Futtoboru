@@ -70,7 +70,7 @@ public class CardFlow extends WidgetGroup {
     }
 
     /** RES-04: from this stage width a page may use a third (and, from 3000, a fourth) column */
-    static final float WIDE_FROM = 2000f;
+    public static final float WIDE_FROM = 2000f;
     static final float FOUR_FROM = 3000f;
     /** the narrowest column the extra columns may shrink the cards to (their own minimum applies too) */
     static final float NARROW_COLUMN = 560f;

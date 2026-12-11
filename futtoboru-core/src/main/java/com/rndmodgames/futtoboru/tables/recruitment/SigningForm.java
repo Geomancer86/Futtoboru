@@ -63,6 +63,13 @@ public final class SigningForm {
         toaster = toast;
     }
 
+    /** UXP-17: opens the page of a marked name (the game screen sets it); null leaves the line plain */
+    private static Consumer<com.rndmodgames.futtoboru.engine.messages.LetterTokens.Target> opener;
+
+    public static void setOpener(Consumer<com.rndmodgames.futtoboru.engine.messages.LetterTokens.Target> open) {
+        opener = open;
+    }
+
     private SigningForm() {
     }
 
@@ -248,10 +255,13 @@ public final class SigningForm {
             }
         }
         String name = p != null && p.getPerson() != null ? CandidateSourcesText.name(p.getPerson()) : "?";
-        VisLabel line = new WrapLabel(LanguageModLoader.format("poach_line", name, rival != null ? rival.getName() : "?",
-                termsMoney(TransferMoney.pence(rival, own, a.getOfferedPence())), GameFormat.mediumDate(a.getDue().toLocalDate())));
-        line.setWrap(true);
-        line.setName(APPROACH_LINE);
+        // UXP-17: the man and the rival club are links (marked names, opened through the game's menu)
+        String manMark = p != null ? com.rndmodgames.futtoboru.engine.messages.LetterTokens.player(p, name) : name;
+        String rivalMark = rival != null ? com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(rival) : "?";
+        com.badlogic.gdx.scenes.scene2d.Actor line = com.rndmodgames.futtoboru.tables.widgets.MarkedText.line(save,
+                LanguageModLoader.format("poach_line", manMark, rivalMark,
+                        termsMoney(TransferMoney.pence(rival, own, a.getOfferedPence())),
+                        GameFormat.mediumDate(a.getDue().toLocalDate())), "text.primary", APPROACH_LINE, opener);
         // SHEET1888-a: a wrapped line with a width, so a long letter line can never widen the screen
         t.add(line).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest());
         if (!a.isOpen()) {

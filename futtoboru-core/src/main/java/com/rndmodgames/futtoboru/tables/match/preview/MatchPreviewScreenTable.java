@@ -1517,7 +1517,7 @@ public class MatchPreviewScreenTable extends VisTable {
         String word = LanguageModLoader.getValue(MatchPreviewData.sideKey(view));
         String figure = own != null ? GameFormat.decimal(own.overall(), 1) : null;
         HomeDashboard.LeaguePosition place = HomeDashboard.leaguePosition(game.getSession().getGame(), club);
-        card.add(new WrapLabel(club.getName())).left().padRight(UiTheme.space("md"));
+        card.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menu(), club, club.getName())).left().padRight(UiTheme.space("md")); // UXP-17
         card.add(PerceptionCard.verdict(word, MatchPreviewData.sideStars(view), figure, false)).left()
                 .padRight(UiTheme.space("md"));
         VisLabel where = CompetitionUi.dim(place == null ? LanguageModLoader.getValue("preview_place_none")

@@ -61,20 +61,27 @@ Never run again what already ran on the same commit. Tests check the code you wr
 1. **While coding (D81 lean tests):** one focused unit test per fix or feature and run only those by name:
    `./mvnw -B -q -pl futtoboru-core -Dtest='MyNewTests' -Dsurefire.failIfNoSpecifiedTests=false test`
    (or `tools/test-changed.ps1`). A headless screen test only when a screen's layout changes.
-2. **Once, before you push:** your tests plus the ten guards in one run (D57; guard 10 is DC-01, D80):
+2. **Jenkins gate (producer 2026-12-10): the guards and the batch checks run on the WS Jenkins, not on your machine.**
+   Within ~5 minutes of a push, every `b3/*` and `ws/*` head (not `*/R-*`) gets a fast-tier build (the whole unit suite,
+   ten guards included) and the GitHub commit status `jenkins/fast`; every move of `develop` gets the full `tools/data`
+   pytest, status `jenkins/data`. Lanes run only their step-1 tests (plus `validate.py` and the touched `tools/data`
+   files for data), push, and start the next card. Read a verdict from anywhere:
+   `gh api repos/Geomancer86/Futtoboru/commits/<sha>/status --jq '.statuses[]|.context+" "+.state+" "+.description'`.
+   Red = fix now (D31). No status 90 minutes after a push (Jenkins down): fall back to the local run below.
+   **Fallback only:** your tests plus the ten guards in one run (D57; guard 10 is DC-01, D80):
    `-Dtest='MyNewTests,UiThemeTest,LanguageBundleKeysTest,LoggingStyleGuardTest,GameFormatGuardTest,DayOrderTest,MenuEntriesTests,BundleDuplicateKeysTest,EcsDeterminismGuardTest,JdkRandomnessGuardTest,HardcodeRatchetGuardTest'`.
    Guard 10 `HardcodeRatchetGuardTest`: country/competition id literals and era year constants in main Java may only go down (lower `hardcode-baseline.json` with `-Dhardcode.write=true`). `TestlandSeasonTest` (a fictional country, data only, plays a season) runs in the nightly only (D81); `testland-allowlist.txt` (what still needs Java) may only shrink.
-   The WORKSTATION PM also runs one background fast tier per merge batch before pushing it (D57). **Red rule (D57):** one owner,
+   The per-batch fast tier and the full data pytest are the gate's job now (no PM runs them locally). **Red rule (D57):** one owner,
    30 minutes, then `git revert -m 1` the merge (an owner already landing the fix may hold it).
    Data change: also `python tools/data/validate.py` and the `tools/data` pytest files for the data you touched (by name);
-   the PM runs the full `python -m pytest tools/data` once per merge batch before pushing (D74, producer 2026-12-06). Docs-only: nothing.
+   the full `python -m pytest tools/data` per merge batch is the `jenkins/data` status (was the PM's local run, D74). Docs-only: nothing.
 3. **Push and stop.** No `./mvnw verify` (that is ~600 tests), no `tools/test_level.py --run`, no `-Pslow/-Pfull/smoke`,
    no season/soak/bot runs, no UI playthrough, no launching the game, no re-test after merging develop, no waiting on Jenkins.
    To build a jar: `./mvnw -B -DskipTests package`.
 4. **PM merges at once, no tests.** If the merge had a code conflict, run step 2's guards on the merged tree, nothing more.
-   Jenkins builds `develop` **nightly only** (producer 2026-12-06): no per-batch Jenkins check. At session start the
-   WORKSTATION PM reads last night's result once and logs it (`NOTE · Jenkins #n green|red: <test>`); red → fix lane now
-   (D31). Jenkins is on the home LAN only: BOOK3PRO never needs it (off the LAN it reads that WS log line, never retries).
+   The PM merges without waiting and reads the branch's `jenkins/fast` and develop's `jenkins/data` statuses on GitHub
+   when they land (never a local re-run); red → fix lane now (D31). The nightly daily tier still runs as before. Jenkins
+   is on the WS home LAN, but its statuses are on GitHub, so BOOK3PRO reads them from anywhere.
 5. **Long tests** (full, smoke, `PlaythroughIT`, soak) run only on Jenkins, unattended, and once before a 0.x.0 release.
 Push features even if a small bug slips; it gets fixed when found.
 

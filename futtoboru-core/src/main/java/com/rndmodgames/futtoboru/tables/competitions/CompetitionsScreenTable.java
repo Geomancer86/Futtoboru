@@ -522,7 +522,7 @@ public class CompetitionsScreenTable extends VisTable {
             }
             lastKey = key;
             String league = foreignRows.get(row);
-            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league);
+            addRow(rows, row, league == null ? null : FOREIGN_ROW_PREFIX + league, menuManager);
         }
         com.rndmodgames.futtoboru.ui.UiFit.fit(rows); // W65-14: the fixed columns give way in a 960x540 window
     }
@@ -588,7 +588,8 @@ public class CompetitionsScreenTable extends VisTable {
     }
 
     /** a competition row: the name as a link to its detail screen, the count right, the country, the governing body */
-    private static void addRow(VisTable rows, CompetitionListing.Row row, String linkName) {
+    private static void addRow(VisTable rows, CompetitionListing.Row row, String linkName,
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
         com.kotcrab.vis.ui.widget.LinkLabel link = new com.kotcrab.vis.ui.widget.LinkLabel(row.name());
         link.setName(linkName);
         link.setListener(url -> row.open().run());
@@ -596,7 +597,9 @@ public class CompetitionsScreenTable extends VisTable {
         rows.add(link).left().padTop(gap);
         rows.add(new WrapLabel(String.valueOf(row.count()), com.badlogic.gdx.utils.Align.right)).right().padTop(gap);
         rows.add(new WrapLabel(countryText(row.country()))).left().padLeft(UiTheme.space("lg")).padTop(gap);
-        rows.add(new WrapLabel(row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
+        // UXP-17: the governing body is a link to its page
+        rows.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toAuthority(menu, row.authority(),
+                row.authority() != null && row.authority().getName() != null ? row.authority().getName() : ""))
             .left().padLeft(UiTheme.space("lg")).padTop(gap).row();
     }
 }
