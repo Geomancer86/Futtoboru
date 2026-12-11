@@ -14,6 +14,8 @@ import com.kotcrab.vis.ui.widget.VisScrollPane;
 import com.kotcrab.vis.ui.widget.VisTable;
 import com.kotcrab.vis.ui.widget.VisTextButton;
 import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Player;
+import com.rndmodgames.futtoboru.tables.widgets.EntityLink;
 import com.rndmodgames.futtoboru.engine.finances.Money;
 import com.rndmodgames.futtoboru.engine.recruitment.Shortlists;
 import com.rndmodgames.futtoboru.game.Futtoboru;
@@ -77,6 +79,8 @@ public class RegistrationsScreenTable extends VisTable {
         hint.setWrap(true);
         hint.setColor(UiTheme.color("text.muted"));
         this.add(hint).left().width(UiTheme.size("text.wrap")).minWidth(WrapLabel.narrowest()).row();
+        addPrimary(save, today);
+        addRules(today);
 
         VisTable content = new VisTable(true);
         blocks = new VisTable(true);
@@ -115,7 +119,11 @@ public class RegistrationsScreenTable extends VisTable {
         if (nothing) {
             // QOL2-U6: four empty sections under column headers say nothing: one empty state, no headers
             blocks.add(new com.rndmodgames.futtoboru.ui.EmptyState(text("regs_none_title"), text("regs_none_why"),
-                    null, null)).top().left().pad(UiTheme.space("sm")).row();
+                    text("uxp22_regs_none_action"), () -> {
+                        if (menuManager != null) {
+                            menuManager.setActiveMainScreen(GameScreenId.SHORTLIST);
+                        }
+                    })).top().left().pad(UiTheme.space("sm")).row();
             if (com.rndmodgames.futtoboru.ui.UiScale.isWide()) { // RES-03b: where the room is, the four blocks say what will appear
                 com.rndmodgames.futtoboru.ui.CardFlow idle = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
                 blocks.add(idle).growX().row();
@@ -163,9 +171,8 @@ public class RegistrationsScreenTable extends VisTable {
         }
         VisTable t = new VisTable(true);
         for (Row r : rows) {
-            t.add(new WrapLabel(r.man())).left().minWidth(UiTheme.size("col.label"));
-            VisLabel other = new WrapLabel(r.other());
-            other.setColor(UiTheme.color("text.secondary"));
+            t.add(manLink(r)).left().minWidth(UiTheme.size("col.label")); // UXP-22: the man is a link
+            VisLabel other = clubLink(r.other());
             t.add(other).left().minWidth(UiTheme.size("col.label"));
             VisLabel state = new WrapLabel(LanguageModLoader.format(r.stateKey(),
                     r.pence() > 0 ? Money.format(Shortlists.pounds(r.pence())) : "-",
@@ -183,6 +190,158 @@ public class RegistrationsScreenTable extends VisTable {
             t.add(link).left().row();
         }
         content.add(t).left().row();
+    }
+
+    /** UXP-22: actor names of the primary action, its why line and the era's rules (tests) */
+    public static final String PRIMARY_NAME = "regs-primary";
+    public static final String PRIMARY_WHY_NAME = "regs-primary-why";
+    public static final String RULES_NAME = "regs-rules";
+
+    /** UXP-22: the row the primary action is about: the registration due first, else the first open row of another block */
+    static Row urgent(SaveGame save, Club club, LocalDateTime today) {
+        Row best = null;
+        for (Row r : RegistrationsData.rows(save, club, Section.REGISTRATIONS, today)) {
+            if (best == null || (r.date() != null && (best.date() == null || r.date().isBefore(best.date())))) {
+                best = r;
+            }
+        }
+        if (best != null) {
+            return best;
+        }
+        for (Section s : new Section[] { Section.APPROACHES, Section.OFFERS, Section.TRIPS }) {
+            for (Row r : RegistrationsData.rows(save, club, s, today)) {
+                return r;
+            }
+        }
+        return null;
+    }
+
+    /** UXP-22: "X cannot play until Sat 31 Aug" on a button that opens him, with the reason under it */
+    private void addPrimary(SaveGame save, LocalDateTime today) {
+        Row r = urgent(save, currentClub, today);
+        if (r == null) {
+            return;
+        }
+        String date = r.date() != null ? GameFormat.mediumDate(r.date()) : "-";
+        String key;
+        switch (r.section()) {
+            case REGISTRATIONS:
+                key = "uxp22_regs_primary_registration";
+                break;
+            case APPROACHES:
+                key = "uxp22_regs_primary_approach";
+                break;
+            case OFFERS:
+                key = "uxp22_regs_primary_offer";
+                break;
+            default:
+                key = "uxp22_regs_primary_trip";
+                break;
+        }
+        VisTextButton primary = new VisTextButton(LanguageModLoader.format(key, r.man(), date, r.other()),
+                com.rndmodgames.futtoboru.tables.competitions.CompetitionUi.PRIMARY);
+        primary.setName(PRIMARY_NAME);
+        com.rndmodgames.futtoboru.ui.UiTooltips.tip(primary, "tip_uxp22_regs_primary");
+        primary.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                open(r);
+            }
+        });
+        this.add(primary).left().padTop(UiTheme.space("xs")).row();
+        String why = LanguageModLoader.getValue(whyKey(r));
+        VisLabel line = new WrapLabel(why);
+        line.setName(PRIMARY_WHY_NAME);
+        line.setColor(UiTheme.color("text.secondary"));
+        this.add(line).left().growX().minWidth(WrapLabel.narrowest())
+                .padBottom(UiTheme.space("xs")).row();
+    }
+
+    /** UXP-22: the why line of a row: what its state means for the club */
+    static String whyKey(Row r) {
+        switch (r.section()) {
+            case REGISTRATIONS:
+                switch (r.stateKey()) {
+                    case "regs_state_residence":
+                        return "uxp22_regs_why_residence";
+                    case "regs_state_council":
+                        return "uxp22_regs_why_council";
+                    case "regs_state_fa_hearing":
+                        return "uxp22_regs_why_fa_hearing";
+                    case "regs_state_fa_ban":
+                        return "uxp22_regs_why_fa_ban";
+                    default:
+                        return "uxp22_regs_why_fa";
+                }
+            case APPROACHES:
+                return "uxp22_regs_why_approaches";
+            case OFFERS:
+                return "uxp22_regs_why_offers";
+            default:
+                return "uxp22_regs_why_trips";
+        }
+    }
+
+    /** UXP-22: the registration rules of the day in words, from the dated authority data */
+    private void addRules(LocalDateTime today) {
+        VisTable box = new VisTable(true);
+        box.setName(RULES_NAME);
+        box.defaults().left();
+        VisLabel head = new WrapLabel(text("uxp22_regs_rules_heading"));
+        head.setColor(UiTheme.color("text.heading"));
+        box.add(head).left().row();
+        java.util.List<com.rndmodgames.futtoboru.data.recruitment.RegistrationRule> rules =
+                com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.rules(
+                        game.getSession().database().getRecruitmentData(), today.toLocalDate());
+        int shown = 0;
+        for (com.rndmodgames.futtoboru.data.recruitment.RegistrationRule rule : rules) {
+            if (rule.getKind() == null
+                    || rule.getKind() == com.rndmodgames.futtoboru.data.recruitment.RegistrationRule.Kind.MAX_WAGE) {
+                continue;
+            }
+            String figure = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.ruleFigure(rule);
+            String body = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord(rule.getBody());
+            String label = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.ruleWord(rule);
+            String since = GameFormat.mediumDate(rule.getFrom());
+            VisLabel line = new WrapLabel(figure.isEmpty()
+                    ? LanguageModLoader.format("uxp22_regs_rule", body, label, since)
+                    : LanguageModLoader.format("uxp22_regs_rule_figure", body, label, figure, since));
+            line.setColor(UiTheme.color("text.secondary"));
+            box.add(line).left().growX().minWidth(WrapLabel.narrowest()).row();
+            shown++;
+        }
+        if (shown == 0) {
+            VisLabel none = new WrapLabel(text("uxp22_regs_rules_none"));
+            none.setColor(UiTheme.color("text.secondary"));
+            box.add(none).left().growX().minWidth(WrapLabel.narrowest()).row();
+        }
+        this.add(box).left().growX().padBottom(UiTheme.space("xs")).row();
+    }
+
+    /** UXP-22: the man of a row as a link to his page (he may be a candidate, not yet in the squad) */
+    private VisLabel manLink(Row r) {
+        Player p = r.player() != null ? r.player() : Shortlists.man(game.getSession().getGame(), r.playerId());
+        return EntityLink.toPlayer(menuManager, p, r.man());
+    }
+
+    /** UXP-22: a club's name as a link to its page when the name is a club of the game, else dim text */
+    private VisLabel clubLink(String name) {
+        Club club = null;
+        SaveGame save = game.getSession().getGame();
+        if (name != null && !name.isEmpty() && save != null) {
+            for (Club c : save.getAllClubs()) {
+                if (c != null && name.equals(c.getName())) {
+                    club = c;
+                    break;
+                }
+            }
+        }
+        if (club != null) {
+            return EntityLink.toClub(menuManager, club, name);
+        }
+        VisLabel plain = new WrapLabel(name == null ? "" : name);
+        plain.setColor(UiTheme.color("text.secondary"));
+        return plain;
     }
 
     private static String linkKey(Row r) {
