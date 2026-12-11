@@ -58,17 +58,14 @@ public final class BallotLetterActions {
             if (c == null) {
                 continue;
             }
-            t.add(button(game, letter, id, LanguageModLoader.format("reelection_ballot_back", c.getName()), refresh))
-                    .left();
-            if (++n % PER_ROW == 0) {
-                t.row();
-            }
+            // UXP-15b: the choices stack, each with what the paper will say
+            t.add(LetterNotes.choice(button(game, letter, id,
+                    LanguageModLoader.format("reelection_ballot_back", c.getName()), refresh),
+                    LanguageModLoader.format("reelection_ballot_done_backed", c.getName()))).left().row();
+            n++;
         }
-        if (n % PER_ROW != 0) {
-            t.row();
-        }
-        t.add(button(game, letter, null, LanguageModLoader.getValue("reelection_ballot_committee"), refresh)).left()
-                .colspan(PER_ROW).row();
+        t.add(LetterNotes.choice(button(game, letter, null, LanguageModLoader.getValue("reelection_ballot_committee"),
+                refresh), LanguageModLoader.getValue("reelection_ballot_done_committee"))).left().row();
         VisLabel why = new WrapLabel(LanguageModLoader.getValue("reelection_ballot_why"));
         why.setColor(UiTheme.color("text.secondary"));
         t.add(why).left().growX().colspan(PER_ROW);

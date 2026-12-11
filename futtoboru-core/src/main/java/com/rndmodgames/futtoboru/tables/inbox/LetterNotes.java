@@ -10,21 +10,21 @@ import com.rndmodgames.futtoboru.ui.WrapLabel;
  * UXP-13: a choice inside a letter, a button with its one-line consequence under it, so the secretary sees what the
  * press does before he makes it.
  */
-final class LetterNotes {
+public final class LetterNotes {
 
     /** name prefix of the consequence line under a button: this + the button's name */
-    static final String NOTE_PREFIX = "letter-note-";
+    public static final String NOTE_PREFIX = "letter-note-";
 
     private LetterNotes() {
     }
 
     /** the same, at the letter's own reading width */
-    static VisTable choice(Button button, String consequence) {
+    public static VisTable choice(Button button, String consequence) {
         return choice(button, consequence, UiTheme.size("text.wrap"));
     }
 
     /** the button over its consequence line (small, soft ink, wrapped to {@code width}) */
-    static VisTable choice(Button button, String consequence, float width) {
+    public static VisTable choice(Button button, String consequence, float width) {
         VisTable t = new VisTable();
         t.left();
         t.add(button).left().row();

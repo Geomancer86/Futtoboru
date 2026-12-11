@@ -118,6 +118,17 @@ public class PersonDetailsScreenTable extends VisTable {
         Club club = person.getCurrentClubId() == null || save == null ? null : save.getClubById(person.getCurrentClubId());
         LocalDateTime today = save == null ? null : save.getGameDate();
         owner = save == null ? null : save.getOwner();
+        if (person.getSeat() != null) { // UXP-19: a man of a committee, board or comision directiva
+            familyOpen = false;
+            dynastyOpen = false;
+            if (save != null && menuManager != null) {
+                add(PersonActions.other(save, person, club, menuManager)).top().left().growX().padBottom(UiTheme.space("sm")).row();
+            }
+            add(CommitteeSeatPage.of(save, person, club, menuManager)).top().left().growX();
+            row();
+            add().grow();
+            return;
+        }
         boolean family = familyOpen && save != null && person == owner;
         familyOpen = false;
         boolean dynasty = dynastyOpen && save != null && person == owner;
@@ -370,7 +381,7 @@ public class PersonDetailsScreenTable extends VisTable {
             if (d.wageBandPence != null) {
                 pair(card, "pd_wage_limit", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(d.club,
                         com.rndmodgames.futtoboru.engine.committee.Committee.bandWeekly(d.club))); // ARGREV-13: the one figure the letters give, in club money
-                Cards.paragraph(card, LanguageModLoader.getValue("uxp16_wage_why"), paragraph()).colspan(2); // UXP-16
+                Cards.paragraph(card, LanguageModLoader.format("uxp16_wage_why", com.rndmodgames.futtoboru.tables.club.ClubActions.bodyWord(save, d.club)), paragraph()).colspan(2); // UXP-16
                 card.row();
             }
         }

@@ -1,6 +1,5 @@
 # LINK-ALL-02: screens that still show a club/league/person name as a plain label (file=count).
 # May only shrink: convert the label to EntityLink.toClub/toLeague/toPlayer/toPerson, then lower it.
-tables/club/CommitteeScreenTable.java=1
 tables/club/TrainingScreenTable.java=1
 tables/match/preview/MatchPreviewScreenTable.java=1
 tables/match/result/MatchResultScreenTable.java=2
