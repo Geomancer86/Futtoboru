@@ -4,7 +4,7 @@ import java.time.LocalDate;
 import java.util.List;
 
 /**
- * R-02: one registration rule of {@code recruitment/rules.json} (FA, League or SFA), in force from {@link #getFrom()}
+ * R-02: one registration rule of {@code recruitment/rules.json} (FA, League, SFA or AFA; one country's, FIX-1211a), in force from {@link #getFrom()}
  * until the day before {@link #getUntil()} (null = still in force). Read-only data; R-07 applies it to signings.
  * Money is in pence (240 to the pound).
  */
@@ -32,6 +32,7 @@ public final class RegistrationRule {
     private final String dataId;
     private final long runtimeId;
     private final Kind kind;
+    private final String country;
     private final LocalDate from;
     private final LocalDate until;
     private final String body;
@@ -43,12 +44,13 @@ public final class RegistrationRule {
     private final String confidence;
     private final List<String> sources;
 
-    public RegistrationRule(String dataId, long runtimeId, Kind kind, LocalDate from, LocalDate until, String body,
-            String appliesTo, Integer days, Integer miles, Integer years, Integer pence, String confidence,
+    public RegistrationRule(String dataId, long runtimeId, Kind kind, String country, LocalDate from, LocalDate until,
+            String body, String appliesTo, Integer days, Integer miles, Integer years, Integer pence, String confidence,
             List<String> sources) {
         this.dataId = dataId;
         this.runtimeId = runtimeId;
         this.kind = kind;
+        this.country = country;
         this.from = from;
         this.until = until;
         this.body = body;
@@ -78,6 +80,11 @@ public final class RegistrationRule {
         return kind;
     }
 
+    /** FIX-1211a (D80): the country (data id) whose clubs the rule binds */
+    public String getCountry() {
+        return country;
+    }
+
     public LocalDate getFrom() {
         return from;
     }
@@ -87,7 +94,7 @@ public final class RegistrationRule {
         return until;
     }
 
-    /** @return {@code fa}, {@code fa-council}, {@code football-league} or {@code sfa} */
+    /** @return the body id: {@code fa-council} or an {@code era/bodies.json} id ({@code fa}, {@code sfa}...) */
     public String getBody() {
         return body;
     }

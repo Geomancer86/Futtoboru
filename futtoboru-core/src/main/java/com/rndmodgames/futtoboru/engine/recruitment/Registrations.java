@@ -15,6 +15,7 @@ import com.rndmodgames.futtoboru.data.recruitment.Registration;
 import com.rndmodgames.futtoboru.data.recruitment.RegistrationRule;
 import com.rndmodgames.futtoboru.engine.contracts.ContractCalendar;
 import com.rndmodgames.futtoboru.engine.contracts.ContractManager;
+import com.rndmodgames.futtoboru.engine.country.CountryContext;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.DatabaseLoader;
 import com.rndmodgames.futtoboru.system.SaveGame;
@@ -24,7 +25,8 @@ import com.rndmodgames.localization.LanguageModLoader;
 
 /**
  * R-07 (docs/design/RECRUITMENT_AND_TRIALS.md §6.2): registering a man who signed, by the rules of
- * {@code recruitment/rules.json} in force on the day. The approval waits (all placeholders, D30 A3, except the sourced
+ * {@code recruitment/rules.json} in force on the day for the registering club's country (FIX-1211a, D80: each row names
+ * its country; a Boca Juniors 1965 career reads the AFA's, a Liverpool one the FA's and the League's). The approval waits (all placeholders, D30 A3, except the sourced
  * League wait):
  * <ul>
  * <li>a professional registers with the FA: {@link #FA_DAYS} by post;</li>
@@ -55,10 +57,35 @@ public final class Registrations {
         return DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getRecruitmentData() : null;
     }
 
-    /** @return the rule of that kind in force on the day that applies to a professional or an amateur, or null */
-    public static RegistrationRule rule(RegistrationRule.Kind kind, LocalDate day, boolean professional) {
+    /**
+     * FIX-1211a (D80): the country (data id) whose rules bind {@code club}: its own ({@link CountryContext#of(Club)}),
+     * else the data's default country (a club of no country: a test world). AI clubs and the player's alike.
+     */
+    public static String countryOf(Club club) {
+        String c = CountryContext.of(club);
+        return c != null ? c : CountryContext.economyDefault();
+    }
+
+    /**
+     * @return the rule of that kind binding {@code country}'s clubs on the day that applies to a professional or an
+     *         amateur, or null (FIX-1211a: a Boca Juniors 1965 career reads the AFA's rows, never the FA's)
+     */
+    public static RegistrationRule rule(RegistrationRule.Kind kind, LocalDate day, boolean professional, String country) {
         RecruitmentData d = data();
-        RegistrationRule r = d != null ? d.rule(kind, day) : null;
+        return applies(d != null ? d.rule(kind, day, country) : null, professional);
+    }
+
+    /** As {@link #rule(RegistrationRule.Kind, LocalDate, boolean, String)} for {@code club}'s country. */
+    public static RegistrationRule rule(RegistrationRule.Kind kind, LocalDate day, boolean professional, Club club) {
+        return rule(kind, day, professional, countryOf(club));
+    }
+
+    /** As {@link #rule(RegistrationRule.Kind, LocalDate, boolean, String)} for the data's default country. */
+    public static RegistrationRule rule(RegistrationRule.Kind kind, LocalDate day, boolean professional) {
+        return rule(kind, day, professional, CountryContext.economyDefault());
+    }
+
+    private static RegistrationRule applies(RegistrationRule r, boolean professional) {
         if (r == null) {
             return null;
         }
@@ -67,34 +94,90 @@ public final class Registrations {
         return applies ? r : null;
     }
 
-    /** @return true when a club may sign a professional on that day (FA registration of professionals in force) */
+    /**
+     * FIX-1211a: true when {@code country}'s clubs may sign a professional on that day: a registration of professionals
+     * in force, for a country whose rows name one (England's from 1885, Argentina's from 1931); a country with no such
+     * row at all leaves it to its governing body's amateur rule ({@code Amateurism}).
+     */
+    public static boolean professionalsAllowed(String country, LocalDate day) {
+        RecruitmentData d = data();
+        if (d == null) {
+            return false;
+        }
+        if (!d.hasKind(RegistrationRule.Kind.REGISTRATION, country)) {
+            return true;
+        }
+        return rule(RegistrationRule.Kind.REGISTRATION, day, true, country) != null;
+    }
+
+    /** @return true when a club of the data's default country may sign a professional on that day */
     public static boolean professionalsAllowed(LocalDate day) {
-        return rule(RegistrationRule.Kind.REGISTRATION, day, true) != null;
+        return professionalsAllowed(CountryContext.economyDefault(), day);
     }
 
     /**
-     * ARG-PLAY-3 (D71 Q4): the same for one club: never while its governing body is strictly amateur
-     * ({@code Amateurism}: the AAFL to 1931), whatever the FA's rule of the day.
+     * ARG-PLAY-3 (D71 Q4): the same for one club: by its own country's rules (FIX-1211a), and never while its
+     * governing body is strictly amateur ({@code Amateurism}: the AAFL to 1931).
      */
     public static boolean professionalsAllowed(SaveGame game, Club club, LocalDate day) {
-        return professionalsAllowed(day) && !com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day);
+        return professionalsAllowed(countryOf(club), day)
+                && !com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day);
+    }
+
+    /** @return the SFA's ban in force on the day (whatever the club's country: it bars the Scots it reaches), or null */
+    public static RegistrationRule scottishBanRule(LocalDate day) {
+        RecruitmentData d = data();
+        return d != null ? applies(d.rule(RegistrationRule.Kind.SCOTTISH_PROFESSIONAL_BAN, day), true) : null;
     }
 
     /** @return true while the SFA bars men paid to play in England (before 1893) */
     public static boolean scottishBan(LocalDate day) {
-        return rule(RegistrationRule.Kind.SCOTTISH_PROFESSIONAL_BAN, day, true) != null;
+        return scottishBanRule(day) != null;
     }
 
-    /** @return true while men move freely between seasons (no retain and transfer yet: poaching season, Q11) */
-    public static boolean freeBetweenSeasons(LocalDate day) {
+    /**
+     * @return true while {@code country}'s men move freely between seasons (no retain and transfer, no pase: the
+     *         poaching season, Q11)
+     */
+    public static boolean freeBetweenSeasons(String country, LocalDate day) {
         RecruitmentData d = data();
-        return d != null && d.rule(RegistrationRule.Kind.RETAIN_AND_TRANSFER, day) == null;
+        return d != null && d.rule(RegistrationRule.Kind.RETAIN_AND_TRANSFER, day, country) == null;
     }
 
-    /** @return the retaining fees the club he leaves may claim at a consented second registration (pence) */
-    public static int retainingFeePence(LocalDate day) {
-        RegistrationRule r = rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, true);
+    /** As {@link #freeBetweenSeasons(String, LocalDate)} for the data's default country. */
+    public static boolean freeBetweenSeasons(LocalDate day) {
+        return freeBetweenSeasons(CountryContext.economyDefault(), day);
+    }
+
+    /**
+     * @return the retaining fees the club he leaves may claim at a consented second registration (pence), by the
+     *         rules of {@code country} (the registering club's)
+     */
+    public static int retainingFeePence(String country, LocalDate day) {
+        RegistrationRule r = rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, true, country);
         return r != null && r.getPence() != null ? r.getPence() : 0;
+    }
+
+    /**
+     * FIX-1211a: the days a professional newcomer not of the district (no second registration) waits on {@code day}
+     * before he may play for {@code club}, by its country's rules: the same sum {@link #register} makes, read only.
+     */
+    public static int newcomerWaitDays(SaveGame game, Club club, LocalDate day) {
+        String country = countryOf(club);
+        int days = rule(RegistrationRule.Kind.REGISTRATION, day, true, country) != null ? FA_DAYS : 0;
+        if (rule(RegistrationRule.Kind.RESIDENCE, day, true, country) != null) {
+            days += RESIDENCE_DAYS;
+        }
+        RegistrationRule wait = rule(RegistrationRule.Kind.REGISTRATION_WAIT, day, true, country);
+        if (wait != null && wait.getDays() != null && ContractManager.isLeagueClub(game, club)) {
+            days = Math.max(days, wait.getDays());
+        }
+        return days;
+    }
+
+    /** As {@link #retainingFeePence(String, LocalDate)} for the data's default country. */
+    public static int retainingFeePence(LocalDate day) {
+        return retainingFeePence(CountryContext.economyDefault(), day);
     }
 
     /**
@@ -159,7 +242,7 @@ public final class Registrations {
      */
     public static boolean heldByRegistration(SaveGame game, Player p, Club club, LocalDate day) {
         if (game == null || p == null || p.getId() == null || club == null || club.getId() == null || day == null
-                || rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, true) == null) {
+                || rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, true, club) == null) {
             return false;
         }
         int season = CandidatePools.poolSeason(game, day);
@@ -205,20 +288,21 @@ public final class Registrations {
         r.setProfessional(professional);
         r.setSettled(settled); // TRF-06: no new signing, the transfer deadline does not bar him
         int days = 0;
-        if (professional && rule(RegistrationRule.Kind.REGISTRATION, day, true) != null) {
+        String country = countryOf(club); // FIX-1211a (D80): the registering club's country's rules
+        if (professional && rule(RegistrationRule.Kind.REGISTRATION, day, true, country) != null) {
             days = FA_DAYS;
         }
-        if (professional && rule(RegistrationRule.Kind.RESIDENCE, day, true) != null && !settled
+        if (professional && rule(RegistrationRule.Kind.RESIDENCE, day, true, country) != null && !settled
                 && !isLocal(game, club, p)) {
             days += RESIDENCE_DAYS;
             r.setResidence(true);
             Shortlists.book(club, RESIDENCE_COST_PENCE, now);
         }
-        RegistrationRule wait = rule(RegistrationRule.Kind.REGISTRATION_WAIT, day, professional);
+        RegistrationRule wait = rule(RegistrationRule.Kind.REGISTRATION_WAIT, day, professional, country);
         if (wait != null && wait.getDays() != null && ContractManager.isLeagueClub(game, club)) {
             days = Math.max(days, wait.getDays());
         }
-        if (fromClub != null && rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, professional) != null) {
+        if (fromClub != null && rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day, professional, country) != null) {
             r.setConsent(true);
             r.setFromClub(fromClub);
             days = Math.max(days, COUNCIL_DAYS);

@@ -27,7 +27,10 @@ def test_choose_gate_keeps_unsourced_or_unknown_spells_out():
 
 def test_built_pack_trainers_are_sourced_coach_records_and_the_rest_generated():
     squads = json.loads((PACK / "seasons/1967/squads.json").read_text(encoding="utf-8"))
-    people = {p["id"]: p for p in json.loads((PACK / "people.json").read_text(encoding="utf-8"))}
+    # the 1967 pack carries the 1965 pack's clubs, so a carried club's DT lives in the 1965 pack's people.json (a person id
+    # is unique across packs: validate.py); FIX-DATA-1211
+    people = {p["id"]: p for p in json.loads((PACK.parent / "season-1965/people.json").read_text(encoding="utf-8"))}
+    people.update({p["id"]: p for p in json.loads((PACK / "people.json").read_text(encoding="utf-8"))})
     sourced = [s for s in squads if "ARG67-COACH" in s.get("notes", "")]
     assert len(sourced) >= 30
     for s in sourced:

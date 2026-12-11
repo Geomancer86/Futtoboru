@@ -11,10 +11,9 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 |---|---|---|---|
 | WS paused (weekly usage 94%, producer 10 Dec): no WS lanes until the reset; parked WIP branches `ws/ASM-19` (plan only), `ws/ASM-22` (WIP, never compiled), `ws/ASM-25` (bases only), `ws/TAC66-26` (WIP, interchange not working: see WS log) | WS (gaffer session, PM) | parked | 2026-12-10 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
-| FIX-1211a (per-country rules, flaky New Career test, empty Registrations) | BOOK3PRO | `b3/FIX-1211a` | 2026-12-11 |
 | UXP-27 Last menu screens: job board, applications, club browser, authorities, national desk | BOOK3PRO | `b3/UXP-27` | 2026-12-11 |
-| UXP-28 Annual meeting, negotiation, signing proposal | BOOK3PRO | `b3/UXP-28` | 2026-12-11 |
 | FIX-NATSQ National men in no squad (tools/data red) | BOOK3PRO | `b3/FIX-NATSQ` | 2026-12-11 |
+| FIX-1890 (Irish League not founded at the 1890 rollover; 1888 text naming the Second Division) | BOOK3PRO | `b3/FIX-1890` | 2026-12-11 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
@@ -27,6 +26,7 @@ screen card adds a headless layout test (D46). B3 cuts more POL/VIEW/ENG cards f
 **OPEN WORK, producer 10 Dec: the signing/UI cards below are NOT done and NOT blocked: the producer decided every choice (docs/design/QOL_SIGNINGS_1210.md "Producer decisions"). B3 takes them in order: SIGN-E2E (+ SIGN-FIX-01..04, MKT-01), BRIEF-01/02, SIGN-UX-01/02, LINK-ALL-01/02, HELP-CTX-01, UXP per screen.**
 | # | Card | Goal | Model | Needs / source |
 |---|---|---|---|---|
+| 0b | CAL-DAILY (D31, S) | MatchEngineSeasonCalibrationContractTest takes 3 h 16 min in the daily tier (DEV #528), so every nightly overruns and is aborted (last green DEV #513, 6 Dec). Move it out of the daily tier (manual/advisory tag) or cut its seasons so the daily fits; no calibration change | Sonnet | Jenkins DEV #528 log |
 | 1 | UI polish (producer 10 Dec: keep going until every screen is done) (M) | Per-screen UXP passes still to do: Staff, Committee, Personal details, Inbox letters, Cup detail, Statistics; ticker result at 1440p (66%); a 4K check; cross-border signing test once a world has clubs abroad | Sonnet | RES-04c, FIX-FONT-LEAK merge lines |
 | 6i | UXP-01.. (S-M each) | One pass per screen in playtest order: Inbox (UXP-01 merged), Squad (UXP-02 merged), Player (UXP-03 merged), Transfers (UXP-04 merged), Club (UXP-05 merged), League (UXP-06 merged), Fixtures (UXP-07 merged), Transfers, Club, League, Fixtures, Finances: primary action, empty states, INTERFACE_GUIDE layout, headless layout test. B3 cuts one card per screen | Sonnet | §4 |
 

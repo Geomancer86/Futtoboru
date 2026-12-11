@@ -273,7 +273,7 @@ public final class SigningView {
         String blocked = null;
         VisTable gates = new VisTable(true);
         gates.setName(GATES);
-        String era = Signings.whyNoProfessional(day);
+        String era = Signings.whyNoProfessional(buyer, day);
         if (era != null) {
             gates.add(line(LanguageModLoader.getValue(era), "text.muted")).left().growX().row();
         }

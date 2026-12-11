@@ -527,10 +527,10 @@ class ScreenSweepTest {
                 String text = ((Label) actor).getText().toString().trim();
                 if (text.contains("???") || NULL_WORD.matcher(text).find()) {
                     add(findings, seen, where + ": (d) label shows \"" + text + "\": " + describe(actor));
-                } else if (!bundleValues.contains(text) && (KEY_LIKE.matcher(text).matches()
-                        // FIX-1890: linked prose (LINK-ALL-03) lays a letter out word by word in a flow group; a plain
-                        // word there ("age", "club", "selection") is prose, not a key, even when a key has its name
-                        || bundle.containsKey(text) && !inside(actor, "HorizontalFlowGroup"))) {
+                } else if (!bundleValues.contains(text)
+                        && (KEY_LIKE.matcher(text).matches()
+                                // FIX-CALLUP: a word of running prose (a letter wrapped word by word) may spell a key ("selection")
+                                || (bundle.containsKey(text) && !inside(actor, "HorizontalFlowGroup")))) {
                     add(findings, seen, where + ": (d) raw bundle key \"" + text + "\": " + describe(actor));
                 }
             }

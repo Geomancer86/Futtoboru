@@ -62,10 +62,10 @@ Never run again what already ran on the same commit. Tests check the code you wr
    `./mvnw -B -q -pl futtoboru-core -Dtest='MyNewTests' -Dsurefire.failIfNoSpecifiedTests=false test`
    (or `tools/test-changed.ps1`). A headless screen test only when a screen's layout changes.
 2. **Jenkins gate (producer 2026-12-10): the guards and the batch checks run on the WS Jenkins, not on your machine.**
-   Within ~5 minutes of a push, every `b3/*` and `ws/*` head (not `*/R-*`) gets a fast-tier build (the whole unit suite,
-   ten guards included) and the GitHub commit status `jenkins/fast`; every move of `develop` gets the full `tools/data`
-   pytest, status `jenkins/data`. Lanes run only their step-1 tests (plus `validate.py` and the touched `tools/data`
-   files for data), push, and start the next card. Read a verdict from anywhere:
+   Within ~5 minutes of every move of `develop` (a merge), its commit gets a fast-tier build (the whole unit suite, ten
+   guards included), GitHub status `jenkins/fast`, and the full `tools/data` pytest, status `jenkins/data`. Branches are
+   not built (they are deleted at merge). Lanes run only their step-1 tests (plus `validate.py` and the touched
+   `tools/data` files for data), push, and start the next card; the merger reads develop's statuses. Read a verdict:
    `gh api repos/Geomancer86/Futtoboru/commits/<sha>/status --jq '.statuses[]|.context+" "+.state+" "+.description'`.
    Red = fix now (D31). No status 90 minutes after a push (Jenkins down): fall back to the local run below.
    **Fallback only:** your tests plus the ten guards in one run (D57; guard 10 is DC-01, D80):

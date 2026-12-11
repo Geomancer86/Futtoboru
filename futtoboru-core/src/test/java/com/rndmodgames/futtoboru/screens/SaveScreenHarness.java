@@ -91,7 +91,7 @@ abstract class SaveScreenHarness {
         config.updatesPerSecond = 30;
         headless = new HarnessApplication(application, config);
         BaseTest.awaitHeadlessCreate();
-        headless.onTestThread = true;
+        headless.testThreadOwnsFrames();
         try (InputStream raw = SaveScreenHarness.class.getClassLoader().getResourceAsStream(SAVE)) {
             assertNotNull(raw, SAVE + " is missing");
             try (InputStream in = new GZIPInputStream(raw)) {
@@ -131,9 +131,21 @@ abstract class SaveScreenHarness {
     static final class HarnessApplication extends BaseTest.Headless {
         /** set once create() is over (its own posted runnable ran on the loop thread) */
         volatile boolean onTestThread;
+        private final LoopGate gate;
 
         HarnessApplication(Futtoboru listener, HeadlessApplicationConfiguration config) {
-            super(listener, config);
+            this(new LoopGate(listener), config);
+        }
+
+        private HarnessApplication(LoopGate gate, HeadlessApplicationConfiguration config) {
+            super(gate, config);
+            this.gate = gate;
+        }
+
+        /** from now on the test thread draws every frame and runs every posted runnable; the loop only idles */
+        void testThreadOwnsFrames() {
+            onTestThread = true;
+            gate.loopRenders = false;
         }
 
         @Override
@@ -147,6 +159,56 @@ abstract class SaveScreenHarness {
         /** runs the runnables posted so far, on the calling (test) thread */
         void drain() {
             super.executeRunnables();
+        }
+    }
+
+    /**
+     * FIX-1211a (LoadingScreenTests flake): the application listener as the loop thread sees it. Once the test thread
+     * owns the frames the loop no longer renders the game: it drew a held loading view on its own (the frames are
+     * serialised by the held lock, so the loop's frame could be the one that finished the New Career build), and it
+     * released the held view ({@code isScreenHeld} false) a moment before its {@code then} set the New Career screen,
+     * so the test thread, seeing the view gone, read the screen while it was still null ("New Career opens: null").
+     * Every frame of a harness test is now drawn on the test thread, in order, as the game draws them on its one render
+     * thread.
+     */
+    static final class LoopGate implements com.badlogic.gdx.ApplicationListener {
+        private final Futtoboru game;
+        volatile boolean loopRenders = true;
+
+        LoopGate(Futtoboru game) {
+            this.game = game;
+        }
+
+        @Override
+        public void create() {
+            game.create();
+        }
+
+        @Override
+        public void resize(int width, int height) {
+            game.resize(width, height);
+        }
+
+        @Override
+        public void render() {
+            if (loopRenders) {
+                game.render();
+            }
+        }
+
+        @Override
+        public void pause() {
+            game.pause();
+        }
+
+        @Override
+        public void resume() {
+            game.resume();
+        }
+
+        @Override
+        public void dispose() {
+            game.dispose();
         }
     }
 
