@@ -248,7 +248,7 @@ public class GameData {
         ENUMS.put("data_confidence", new TreeSet<>(Arrays.asList("high", "medium", "low", "estimate", "placeholder")));
         ENUMS.put("rule_kind", new TreeSet<>(Arrays.asList("registration", "residence", "second-registration-consent",
                 "registration-wait", "scottish-professional-ban", "retain-and-transfer", "max-wage")));
-        ENUMS.put("rule_body", new TreeSet<>(Arrays.asList("fa", "fa-council", "football-league", "sfa")));
+        ENUMS.put("rule_body", new TreeSet<>(Arrays.asList("fa", "fa-council", "football-league", "sfa", "aafl")));
         ENUMS.put("applies_to", new TreeSet<>(Arrays.asList("professional", "amateur", "all")));
         ENUMS.put("wage_type", new TreeSet<>(Arrays.asList("example", "band", "cap")));
         ENUMS.put("standing", new TreeSet<>(Arrays.asList("leading", "middling", "small", "any")));
@@ -360,6 +360,8 @@ public class GameData {
                 "poachPointerFrom", "date",
                 // ENG65-POOLS (D80): a country with no name pool of its own whose men take another's (CandidatePools)
                 "namesFrom", "ref:country",
+                // FIX-1211a (D80): whose registration rules its clubs read for a kind it has none of (RecruitmentData)
+                "registrationRulesFrom", "ref:country",
                 // ARG-PLAY-4 (D71 Q3): the country's own money (CareerCurrency)
                 "currencySymbol", "str", "currencyCode", "str", "currencyPerPound", "num", "goldPerPound", "num",
                 // W65-01 (WORLD_1965 5.4): a dated state, its successors, names by date, its AI leagues' calendar
@@ -701,7 +703,8 @@ public class GameData {
         spec("pack", "id", "str!", "name", "str!", "version", "int!", "dataVersion", "int!", "seasons", "strs!",
                 "startSeasons", "strs", "hiddenStart", "bool", "files", "strs!", "squadTarget", "int", "level", "str", "sources", "strs", "notes", "str");
         // R-02 (docs/design/RECRUITMENT_AND_TRIALS.md §6): money in pence (240 to the pound)
-        spec("rule", "id", "str!", "rule", "enum:rule_kind!", "from", "date!", "until", "date", "body",
+        // FIX-1211a (D80): the country whose clubs the rule binds
+        spec("rule", "id", "str!", "rule", "enum:rule_kind!", "country", "ref:country!", "from", "date!", "until", "date", "body",
                 "enum:rule_body!", "appliesTo", "enum:applies_to!", "days", "int", "miles", "int", "years", "int",
                 "pence", "int", "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
         spec("wage", "id", "str!", "type", "enum:wage_type!", "from", "date!", "until", "date", "standing",

@@ -345,7 +345,7 @@ public final class OpenBid {
         a.setStatus(Approach.LEFT);
         a.setReleased(true);
         int season = CandidatePools.poolSeason(game, today);
-        boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today, true) != null;
+        boolean consent = Registrations.rule(RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, today, true, buyer) != null;
         Registration r = new Registration(p.getId(), buyer.getId(), season, now);
         r.setProfessional(true);
         r.setFromClub(seller.getId());

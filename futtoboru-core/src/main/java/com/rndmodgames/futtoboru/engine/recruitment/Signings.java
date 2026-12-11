@@ -376,11 +376,11 @@ public final class Signings {
         if (openOffer(game, club.getId(), p.getId()) != null) {
             return WAITING;
         }
-        if (offer.isPaid() && !Registrations.professionalsAllowed(day)) {
-            return NO_PROFESSIONALS;
-        }
-        if (offer.isPaid() && !Registrations.professionalsAllowed(game, club, day)) {
+        if (offer.isPaid() && com.rndmodgames.futtoboru.engine.era.Amateurism.strict(game, club, day)) {
             return AMATEUR_BODY; // ARG-PLAY-3: the body is strictly amateur (no wages)
+        }
+        if (offer.isPaid() && !Registrations.professionalsAllowed(Registrations.countryOf(club), day)) {
+            return NO_PROFESSIONALS; // FIX-1211a (D80): by the club's own country's rules
         }
         if (offer.isPaid() && WageCap.over(Shortlists.pounds(offer.getWeeklyPence()), wageCap(game, club, day))) {
             return OVER_CAP; // RULE-WAGE: the League's rule, before any vote; nothing is stored
@@ -517,6 +517,11 @@ public final class Signings {
      */
     public static String whyNoProfessional(LocalDate day) {
         return Registrations.professionalsAllowed(day) ? null : WHY_NO_PROFESSIONALS;
+    }
+
+    /** FIX-1211a (D80): {@link #whyNoProfessional(LocalDate)} by {@code club}'s own country's rules */
+    public static String whyNoProfessional(Club club, LocalDate day) {
+        return Registrations.professionalsAllowed(Registrations.countryOf(club), day) ? null : WHY_NO_PROFESSIONALS;
     }
 
     /** His answer to an offer (status, reason, the wage he asks). */

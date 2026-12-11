@@ -637,7 +637,7 @@ public final class GameInvariants {
             com.rndmodgames.futtoboru.data.recruitment.Registration before = first.get(key);
             // SCOT-PLAY-2: registrations with clubs of two associations (a Scot's with his SFA club, then the FA
             // professional forms of a Scotch professor) are two registers: no FA consent joins them
-            if (before != null && !before.getClub().equals(r.getClub()) && consentNeeded(r)
+            if (before != null && !before.getClub().equals(r.getClub()) && consentNeeded(game, r)
                     && sameCountry(game.getClubById(before.getClub()), game.getClubById(r.getClub()))) {
                 check(r.isConsent() && before.getClub().equals(r.getFromClub()), where, "player " + r.getPlayer()
                         + " is registered with clubs " + before.getClub() + " and " + r.getClub() + " in "
@@ -661,12 +661,13 @@ public final class GameInvariants {
         return a.getCountry().getDataId().equals(b.getCountry().getDataId());
     }
 
-    private static boolean consentNeeded(com.rndmodgames.futtoboru.data.recruitment.Registration r) {
+    private static boolean consentNeeded(com.rndmodgames.futtoboru.system.SaveGame game,
+            com.rndmodgames.futtoboru.data.recruitment.Registration r) {
         java.time.LocalDate day = r.getSigned() != null ? r.getSigned().toLocalDate()
                 : r.getApproval() != null ? r.getApproval().toLocalDate() : null;
         return day == null || com.rndmodgames.futtoboru.engine.recruitment.Registrations.rule(
                 com.rndmodgames.futtoboru.data.recruitment.RegistrationRule.Kind.SECOND_REGISTRATION_CONSENT, day,
-                r.isProfessional()) != null;
+                r.isProfessional(), game.getClubById(r.getClub())) != null; // FIX-1211a: the club's country's rule
     }
 
     /**

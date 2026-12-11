@@ -552,15 +552,15 @@ public class AuthorityScreenTable extends VisTable {
     private VisTable rules(LocalDate today) {
         VisTable t = new VisTable(true);
         t.defaults().left();
-        List<RegistrationRule> rules = AuthorityOverview.rules(
-                ((Futtoboru) game).getSession().database().getRecruitmentData(), today);
+        List<RegistrationRule> rules = AuthorityOverview.rules( // FIX-1211a: the club's own country's rules
+                ((Futtoboru) game).getSession().database().getRecruitmentData(), today, clubCountry(currentGame));
         int shown = 0;
         for (RegistrationRule r : rules) {
             if (r.getKind() == null) {
                 continue;
             }
             // TEST-01: wrapped columns (five fixed ones ran 150 px past a 1280x720 window)
-            t.add(wrapped(CompetitionUi.dim(text(BODY_KEY + r.getBody())))).width(UiTheme.size("col.wide")).left().top();
+            t.add(wrapped(CompetitionUi.dim(bodyText(BODY_KEY, r.getBody(), today)))).width(UiTheme.size("col.wide")).left().top();
             t.add(wrapped(new WrapLabel(text(RULE_KEY + r.getKind().dataId())))).width(UiTheme.size("col.club")).left().top();
             t.add(wrapped(CompetitionUi.dim(text(APPLIES_KEY + (r.getAppliesTo() == null ? "all" : r.getAppliesTo())))))
                 .width(UiTheme.size("col.long")).left().top();
