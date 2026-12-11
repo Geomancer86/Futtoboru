@@ -164,7 +164,6 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT-FMT-COPA (D88: Copa America 1975-89 with 10 sides: 5 CONMEBOL sides, home-away groups, holder bye, two-leg KO, 1989 final round robin) | BOOK3PRO | `b3/NAT-FMT-COPA` | 2026-12-11 |
 | ARG67-25 (D85: Tucuman 1965-72 from RB3-ARG-TUC: Sportivo Guzman in the world and the Federacion Tucumana editions, route stories 1967-72, champions as history) | BOOK3PRO | `b3/ARG67-25` | 2026-12-11 |
 | NAT-D-BRURU2 (D88: Brazil/Uruguay windows 1965-72 from printed dates + selection spells (Brazil 1964-89, Uruguay 1950-89) from RB3-NAT-BRURU) | BOOK3PRO | `b3/NAT-D-BRURU2` | 2026-12-11 |
-| RB3-NAT-CSUR (D88 research: Copa America 1983/87/89 groups, holders, semi pairings; Chile/Peru/Paraguay managers 1965-89 and full internationals 1965-72) | BOOK3PRO | `b3/RB3-NAT-CSUR` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
