@@ -119,7 +119,9 @@ public final class Qualification {
      * table in turn ({@link Outcomes#sections}), the first section first (the Metropolitano's six of each zone).
      * ARG67-04: {@code season} on a {@code LEAGUE_PLACE} edge ({@link #CURRENT} | {@link #PREVIOUS}) reads the final
      * table of that season of the league ({@link Outcomes#seasonTable}: the target edition's year, or the year before)
-     * instead of its last table finished by the qualification day; null keeps the last finished one.
+     * instead of its last table finished by the qualification day; null keeps the last finished one. ARG67-22: a
+     * {@code season} edge's {@code clubs} are history's holders of its places, used only when the world holds no table
+     * of that season (a season before the career's start, D17).
      */
     public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
             List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
@@ -414,8 +416,20 @@ public final class Qualification {
                 if (e.season() != null && e.places() != null && !e.places().isEmpty() && !e.topFlights()) {
                     // ARG67-04: the places of the league's season the edge names (this year's or last year's)
                     int year = PREVIOUS.equals(e.season()) ? startYear - 1 : startYear;
-                    named.addAll(places(e, e.places(), world.seasonTable(e.competition(), e.pyramid(),
-                            e.level() != null ? e.level() : 1, year), free, withdrawn, walk, cap - picks.size()));
+                    List<Long> table = world.seasonTable(e.competition(), e.pyramid(), e.level() != null ? e.level() : 1,
+                            year);
+                    if (table.isEmpty() && e.clubs() != null) {
+                        // ARG67-22: a season the world did not play (before the career's start, or a names-only league
+                        // with no club list): the edge's named clubs are history's holders of its places (D17)
+                        for (String d : e.clubs()) {
+                            Long c = world.club(d);
+                            if (free.test(c) && !named.contains(c)) {
+                                named.add(c);
+                            }
+                        }
+                        break;
+                    }
+                    named.addAll(places(e, e.places(), table, free, withdrawn, walk, cap - picks.size()));
                     break;
                 }
                 named.addAll(places(e, e.places(), world, by, free, withdrawn, walk, cap - picks.size()));

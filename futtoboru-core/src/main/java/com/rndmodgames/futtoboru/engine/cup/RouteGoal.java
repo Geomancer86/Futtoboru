@@ -20,9 +20,20 @@ public final class RouteGoal {
     /**
      * The objective: the target the club reaches, the edge's {@code source}, the competition it is read from
      * ({@code via}: the league or the earlier stage), the worst place that still counts ({@code place}, 0: none),
-     * whether the place is read in each zone of the table, and the stage ({@code GW}: the group's winner).
+     * whether the place is read in each zone of the table, and the stage ({@code GW}: the group's winner). ARG67-22:
+     * {@code season} is a place edge's league season ({@link Qualification#PREVIOUS}: the season before the target's).
      */
-    public record Goal(String target, String source, String via, int place, boolean perSection, String stage) {
+    public record Goal(String target, String source, String via, int place, boolean perSection, String stage,
+            String season) {
+
+        public Goal(String target, String source, String via, int place, boolean perSection, String stage) {
+            this(target, source, via, place, perSection, stage, null);
+        }
+
+        /** ARG67-22: true when the place is read in the league's season before the target's (already played) */
+        public boolean previousSeason() {
+            return Qualification.PREVIOUS.equals(season);
+        }
     }
 
     /** How a club's route ended: in the target or not, and the edge that named it. */
@@ -42,6 +53,15 @@ public final class RouteGoal {
      */
     public static Goal pick(List<Rule> rules, String clubDataId, String league, Set<String> entered,
             Integer targetPlace) {
+        return pick(rules, clubDataId, league, entered, targetPlace, false);
+    }
+
+    /**
+     * The same; ARG67-22: {@code previous} also reads a place edge of the league's season before the target's (a road
+     * to explain), which a season's objective never is (that table is already played).
+     */
+    public static Goal pick(List<Rule> rules, String clubDataId, String league, Set<String> entered,
+            Integer targetPlace, boolean previous) {
         Set<String> in = new HashSet<>(entered != null ? entered : Set.<String>of());
         if (league != null) {
             in.add(league);
@@ -49,6 +69,9 @@ public final class RouteGoal {
         Rule[] sorted = rules.stream().filter(Rule::closed).sorted(Comparator.comparing(Rule::to)).toArray(Rule[]::new);
         for (Rule r : sorted) {
             for (Edge e : r.edges()) {
+                if (!previous && Qualification.PREVIOUS.equals(e.season())) {
+                    continue;
+                }
                 Goal g = goal(r.to(), e, clubDataId, in, targetPlace);
                 if (g != null) {
                     return g;
@@ -92,7 +115,7 @@ public final class RouteGoal {
             if (worst <= 0 || targetPlace != null && targetPlace > worst) {
                 return null; // a table place the club's own target could not reach: not its aim
             }
-            return new Goal(target, src, comp, worst, e.perSection(), null);
+            return new Goal(target, src, comp, worst, e.perSection(), null, e.season());
         case Qualification.STAGE:
             return comp != null && in.contains(comp) && e.stage() != null
                     ? new Goal(target, src, comp, 0, false, e.stage()) : null;

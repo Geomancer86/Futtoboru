@@ -487,7 +487,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/AiSquads.java` | 29, 46, 49, 52 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/DetailMaterialiser.java` | 439, 442, 445, 447 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/ForeignLeagueManifest.java` | 128, 162 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/ForeignLeagues.java` | 770, 860, 908, 962, 1042, 1071, 1146 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/ForeignLeagues.java` | 770, 868, 916, 970, 1050, 1079, 1154 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/FullRounds.java` | 33, 38, 42 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/foreign/WealthBand.java` | 20 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/FuttoboruGameEngine.java` | 530 |

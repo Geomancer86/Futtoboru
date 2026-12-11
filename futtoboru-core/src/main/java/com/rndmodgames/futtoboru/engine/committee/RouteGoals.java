@@ -55,9 +55,40 @@ public final class RouteGoals {
         if (split != null) {
             entered.add(split.first()); // a split year's league is played as its first competition (the Metropolitano)
         }
+        entered.addAll(earnedBefore(game, rules, club, year));
         RouteGoal.Goal g = rules.isEmpty() || club.getDataId() == null ? null
                 : RouteGoal.pick(rules, club.getDataId(), leagueId, entered, c.getTargetPosition());
         c.setRoute(g == null ? null : state(g, year));
+    }
+
+    /**
+     * ARG67-22: the targets the club has already earned at the season's start by a place in its league's season before
+     * ({@code LEAGUE_PLACE} edges with season {@link Qualification#PREVIOUS}: that table is played), so its objective
+     * is what the target leads to (the Liga Mendocina's 1966 champion plays the Regional 1967: win its group).
+     */
+    static java.util.Set<String> earnedBefore(SaveGame game, List<Qualification.Rule> rules, Club club, int year) {
+        java.util.Set<String> out = new java.util.HashSet<>();
+        if (game == null || club == null || club.getId() == null) {
+            return out;
+        }
+        for (Qualification.Rule r : rules) {
+            List<Qualification.Edge> previous = new ArrayList<>();
+            for (Qualification.Edge e : r.edges(Qualification.LEAGUE_PLACE)) {
+                if (Qualification.PREVIOUS.equals(e.season())) {
+                    previous.add(e);
+                }
+            }
+            if (previous.isEmpty()) {
+                continue;
+            }
+            Qualification.Rule only = new Qualification.Rule(r.to(), r.from(), r.until(), r.qualificationDay(), previous,
+                    r.constraints(), r.excludeIfIn(), r.fallback(), null, r.closed());
+            if (Qualification.resolve(only, new com.rndmodgames.futtoboru.engine.cup.QualificationWorld(game, null, null,
+                    null, null), year, id -> true, 0).picks().containsKey(club.getId())) {
+                out.add(r.to());
+            }
+        }
+        return out;
     }
 
     static RouteGoalState state(RouteGoal.Goal g, int year) {
@@ -111,7 +142,13 @@ public final class RouteGoals {
                 members.add(m.getDataId());
             }
         }
+        String leagueId = Leagues.declaredIdOf(game, league);
         for (Qualification.Rule r : rules) {
+            String place = placeLine(game, league, leagueId, r, rules);
+            if (place != null) {
+                out.add(place);
+                return out;
+            }
             List<String> sent = new ArrayList<>();
             boolean us = false;
             for (Qualification.Edge e : r.edges()) {
@@ -149,6 +186,46 @@ public final class RouteGoals {
             return out;
         }
         return out;
+    }
+
+    /**
+     * ARG67-22: the line of a row whose place edge reads the league's table (its champion enters the row's target), or
+     * null; with the competition the target feeds, if a row reads it.
+     */
+    private static String placeLine(SaveGame game, League league, String leagueId, Qualification.Rule r,
+            List<Qualification.Rule> rules) {
+        if (leagueId == null) {
+            return null;
+        }
+        for (Qualification.Edge e : r.edges(Qualification.LEAGUE_PLACE)) {
+            if (!leagueId.equals(e.competition()) || e.places() == null || e.places().isEmpty()) {
+                continue;
+            }
+            int worst = 0;
+            for (int p : e.places()) {
+                worst = Math.max(worst, p);
+            }
+            String key = (Qualification.PREVIOUS.equals(e.season()) ? "route_feeder_place_previous"
+                    : "route_feeder_place") + (worst <= 1 ? "" : "_top");
+            String line = LanguageModLoader.format(key, league.getName(), name(game, r.to()), worst);
+            String onward = onward(r, rules);
+            return onward == null ? line
+                    : line + " " + LanguageModLoader.format("route_feeder_onward", name(game, r.to()), name(game, onward));
+        }
+        return null;
+    }
+
+    /** the competition a row's target feeds (another row reads it), or null */
+    private static String onward(Qualification.Rule r, List<Qualification.Rule> rules) {
+        String onward = null;
+        for (Qualification.Rule next : rules) {
+            for (Qualification.Edge e : next.edges()) {
+                if (r.to().equals(e.competition()) && !next.to().equals(r.to())) {
+                    onward = next.to();
+                }
+            }
+        }
+        return onward;
     }
 
     private static Club clubOf(League league, String dataId) {

@@ -640,7 +640,7 @@ public final class SplitYear {
      * earns (its league's places in the season it reads, {@link Qualification#resolve}), each into the edge's group.
      * Every club placed is put in {@code picks} with the edge that placed it (the route goals read them).
      */
-    static Map<String, List<Long>> regionalGroups(Qualification.Rule entry, int year, Function<String, Long> club,
+    public static Map<String, List<Long>> regionalGroups(Qualification.Rule entry, int year, Function<String, Long> club,
             Qualification.Outcomes world, Map<Long, Qualification.Edge> picks) {
         Map<String, List<Long>> groups = new java.util.TreeMap<>();
         for (Qualification.Edge e : entry.edges(Qualification.INVITATION)) {

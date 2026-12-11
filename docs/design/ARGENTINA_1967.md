@@ -45,14 +45,22 @@ unverified), **a qualification link** from Metropolitano zone places and from Re
    rows, the rows are extended: zone places, Torneo Regional winners, invitations / *plazas fijas*, play-offs and ties.
    The sourced rule per year:
 
-| Year | Metropolitano places | Interior route | Play-offs / ties | Citation |
-|---|---|---|---|---|
-| 1967 | to be sourced (code: 6 per zone) | to be sourced (staging, 2 reads: 4 Torneo Regional group winners) | to be sourced | to be sourced |
-| 1968 | to be sourced | to be sourced | to be sourced | to be sourced |
-| 1969 | to be sourced (code: 13) | to be sourced | to be sourced | to be sourced |
-| 1970 | to be sourced | to be sourced (staging, 1 read: Regional + plazas fijas) | to be sourced | to be sourced |
-| 1971 | to be sourced | to be sourced | to be sourced | to be sourced |
-| 1972 | to be sourced | to be sourced | to be sourced | to be sourced |
+   Status (11 Dec, rows in `season-1965/qualification.json`; merged = in the game, placeholder = in the game at D30 or
+   one-read confidence, unknown = no source read). The liga column is how a regional league chose its Regional entrant
+   (RB3-ARG-PLAZAS/PLAZAS2, `docs/data/staging/regional_plazas_1967-72_RB3-ARG-PLAZAS.csv`).
+
+| Year | Nacional entry | Regional entrants by liga (ARG67-20/22) | Status |
+|---|---|---|---|
+| 1967 | 6 per Metropolitano zone + 4 Regional group winners (RSSSF, en Wikipedia) | Mendoza: previous year's champion, `LEAGUE_PLACE` season previous (RSSSF, medium); every other liga invited | merged; Mendoza edge placeholder (medium); Cordoba's two places unknown |
+| 1968 | 12 Metropolitano + 4 Regional | Mendoza: previous champion v Torneo de los 4 winner (RSSSF + Los Andes, champion year disputed); Cordoba: its own Torneo Clasificacion | merged (Metropolitano places placeholder); liga entrants invited (Torneo de los 4 and Clasificacion not in the world) |
+| 1969 | 13 Metropolitano + 5 Regional (fifth-place phase) | Mendoza: same match (San Martin beat Godoy Cruz) | merged (placeholder places); Mendoza invited |
+| 1970 | Metropolitano + 4 plazas fijas + 2 Regional | Mendoza match to the Nacional (fixed place); Cordoba champion place (medium) | merged; Regional groups placeholder |
+| 1971 | plazas fijas + 7 Regional group winners | Mendoza match; Gimnasia (M) by Nacional 1970 record; Cordoba champion place | merged; liga entrants invited |
+| 1972 | plazas fijas + Regional + repechaje | Mendoza match to the Nacional; direct place to the Cordoba champion; Independiente (Trelew) by Liga del Valle title | merged; Trelew placeholder; others invited |
+
+   Other ligas (Jujuy, Del Sur, Tucuman, Salta, San Juan...): previous-year champion is a pattern in the tables, not a
+   printed rule (unknown), so they stay invited. A `LEAGUE_PLACE` season edge may name `clubs`: history's holders, used
+   only where the world holds no table of that season (before the career's start, D17).
 
    The row shape (1967 shown; the values are placeholders until research lands):
 
