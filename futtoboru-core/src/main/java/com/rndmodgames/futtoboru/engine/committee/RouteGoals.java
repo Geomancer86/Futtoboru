@@ -119,6 +119,21 @@ public final class RouteGoals {
     }
 
     /**
+     * ARG67-24: the history lines of the rows that name the club by a story (the year's real route: "In 1969 the Cordoba
+     * place went to Talleres after a play-off with Sportivo Belgrano"), empty when no row does. Read from the rows only.
+     */
+    public static List<String> storyLines(Club club, int year) {
+        List<String> out = new ArrayList<>();
+        if (club == null || club.getDataId() == null) {
+            return out;
+        }
+        for (String key : Qualification.stories(Qualification.rulesAt(year), club.getDataId())) {
+            out.add(LanguageModLoader.format(key));
+        }
+        return out;
+    }
+
+    /**
      * FIX-ARGREV-07 (D31, D80): the route line of a club with no objective of its own whose league sends clubs on by
      * name (an interior club: the Liga Cordobesa's entrants to the Torneo Regional, whose group winners play the
      * Nacional): where the league's road goes and who takes it this season. Read from the season's rows only: the

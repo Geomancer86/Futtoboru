@@ -122,11 +122,23 @@ public final class Qualification {
      * instead of its last table finished by the qualification day; null keeps the last finished one. ARG67-22: a
      * {@code season} edge's {@code clubs} are history's holders of its places, used only when the world holds no table
      * of that season (a season before the career's start, D17).
+     * ARG67-24: {@code story} is the language key of the edge's history line (the real route of the clubs it names:
+     * "In 1969 the Cordoba place went to Talleres after a play-off ..."), shown on their card and start step; {@code storyClubs} are the clubs it tells of (named
+     * in {@code clubs} too, where the source reads them).
      */
     public record Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
             List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
             String fallback, MonthDay qualificationDay, String country, List<City> cities, String league,
-            boolean perSection, String tieRule, String venue, String season) {
+            boolean perSection, String tieRule, String venue, String season, String story, List<String> storyClubs) {
+
+        /** An edge with no {@code story} (every source before ARG67-24). */
+        public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
+                List<Integer> places, boolean fill, String stage, Integer count, List<String> clubs, String round,
+                String fallback, MonthDay qualificationDay, String country, List<City> cities, String league,
+                boolean perSection, String tieRule, String venue, String season) {
+            this(source, competition, pyramid, level, topFlights, places, fill, stage, count, clubs, round, fallback,
+                    qualificationDay, country, cities, league, perSection, tieRule, venue, season, null, null);
+        }
 
         /** An edge with no {@code season} (every source before ARG67-04). */
         public Edge(String source, String competition, String pyramid, Integer level, boolean topFlights,
@@ -554,11 +566,28 @@ public final class Qualification {
         return new Result(Collections.unmodifiableMap(picks));
     }
 
+    /**
+     * ARG67-24: the history lines (language keys) of the closed rows whose edges name the club and carry a story, in row
+     * order, each once.
+     */
+    public static List<String> stories(List<Rule> rules, String clubDataId) {
+        List<String> out = new ArrayList<>();
+        for (Rule r : rules) {
+            for (Edge e : r.edges()) {
+                if (r.closed() && e.story() != null && clubDataId != null
+                        && e.storyClubs() != null && e.storyClubs().contains(clubDataId) && !out.contains(e.story())) {
+                    out.add(e.story());
+                }
+            }
+        }
+        return out;
+    }
+
     /** ER66-03: the edge as a pass-on pick shows it: the same edge with {@link #PASSED_ON} as its fallback. */
     private static Edge passedOnCopy(Edge e) {
         return new Edge(e.source(), e.competition(), e.pyramid(), e.level(), e.topFlights(), e.places(), e.fill(),
                 e.stage(), e.count(), e.clubs(), e.round(), PASSED_ON, e.qualificationDay(), e.country(), e.cities(),
-                e.league(), e.perSection(), e.tieRule(), e.venue(), e.season());
+                e.league(), e.perSection(), e.tieRule(), e.venue(), e.season(), e.story(), e.storyClubs());
     }
 
     /**
@@ -831,7 +860,7 @@ public final class Qualification {
                 e.getString("round", null), e.getString("fallback", null),
                 monthDay(e.getString("qualificationDay", null)), e.getString("country", null), cities(e.get("cities")),
                 e.getString("league", null), e.getBoolean("perSection", false), e.getString("tieRule", null),
-                e.getString("venue", null), e.getString("season", null));
+                e.getString("venue", null), e.getString("season", null), e.getString("story", null), strings(e.get("storyClubs")));
     }
 
     /** CONT-06: an edge's city list ({@code [{id, clubs}]}), empty when absent. */

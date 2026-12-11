@@ -241,7 +241,12 @@
           "racing-cordoba-1965",
           "sportivo-patria-formosa"
         ],
-        "notes": "group C: Chaco For Ever (Resistencia, Liga Chaquena) and Guarani Antonio Franco (Posadas, Liga Posadena) of the 6 printed (also Huracan of Corrientes, Instituto and Racing of Cordoba, Sportivo Patria of Formosa, not in the world) ARG67-17: 4 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "group C: Chaco For Ever (Resistencia, Liga Chaquena) and Guarani Antonio Franco (Posadas, Liga Posadena) of the 6 printed (also Huracan of Corrientes, Instituto and Racing of Cordoba, Sportivo Patria of Formosa, not in the world) ARG67-17: 4 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): Cordoba's two places of 1967: Racing (Liga Cordobesa champion, sourced) and Instituto, both in Regional group 3 (Racing beat Instituto 1-0 on aggregate in the group quarter-final, then lost the final to Chaco For Ever and went to the Promocional). No Liga table is sourced, so the clubs are named, not drawn from one (D17).",
+        "story": "route_story_cordoba_1967",
+        "storyClubs": [
+          "instituto-atletico-central-cordoba",
+          "racing-cordoba-1965"
+        ]
       },
       {
         "source": "INVITATION",
@@ -293,7 +298,11 @@
           "huracan-corrientes",
           "sarmiento-resistencia"
         ],
-        "notes": "Belgrano (Cordoba) and Guarani Antonio Franco (Posadas) of the 6 printed (also Primero de Mayo of Formosa, Huracan of Corrientes, Sarmiento of Resistencia, Sportivo Urquiza of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "Belgrano (Cordoba) and Guarani Antonio Franco (Posadas) of the 6 printed (also Primero de Mayo of Formosa, Huracan of Corrientes, Sarmiento of Resistencia, Sportivo Urquiza of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1968: Belgrano won the Liga Cordobesa's Torneo Clasificacion unbeaten and played Regional group B, then the Nacional (the Oficial/Seleccion title went to Sportivo Belgrano, a club not in the world). No Liga table is sourced, so the club is named (D17).",
+        "story": "route_story_cordoba_1968",
+        "storyClubs": [
+          "club-atletico-belgrano"
+        ]
       },
       {
         "source": "INVITATION",
@@ -365,7 +374,11 @@
           "huracan-corrientes",
           "club-atletico-patronato"
         ],
-        "notes": "Guarani Antonio Franco (Posadas), Chaco For Ever (Resistencia) and Talleres (Cordoba) of the 6 printed (also Fontana of Formosa, Huracan of Corrientes, Patronato of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "Guarani Antonio Franco (Posadas), Chaco For Ever (Resistencia) and Talleres (Cordoba) of the 6 printed (also Fontana of Formosa, Huracan of Corrientes, Patronato of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1969: Talleres (Liga champion, sourced) beat Sportivo Belgrano 1-1, 1-0 in the Cordoba tie and played Regional group B, then the Nacional. Sportivo Belgrano (low: its league is not stated on the page; the 1965 world holds no such club) is not added. No Liga table is sourced (D17).",
+        "story": "route_story_cordoba_1969",
+        "storyClubs": [
+          "talleres-cordoba"
+        ]
       },
       {
         "source": "INVITATION",
@@ -824,7 +837,11 @@
           "club-atletico-san-martin-tucuman",
           "talleres-cordoba"
         ],
-        "notes": "the 4 plazas fijas of 1970 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club."
+        "notes": "the 4 plazas fijas of 1970 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club. ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1970: Talleres, after beating Belgrano 2-0, 1-0 in the Cordoba zone tie (previous lane's read). The sources disagree on the 1970 Liga champion (es Wikipedia list: Belgrano; the Talleres page: Talleres won the Oficial): the row picks neither side for the champion, it names the club that took the plaza fija (Anexo plazas fijas).",
+        "story": "route_story_cordoba_1970",
+        "storyClubs": [
+          "talleres-cordoba"
+        ]
       },
       {
         "source": "STAGE",
@@ -898,7 +915,11 @@
           "kimberley-mar-del-plata",
           "club-atletico-san-martin-tucuman"
         ],
-        "notes": "the 4 plazas fijas of 1971 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion"
+        "notes": "the 4 plazas fijas of 1971 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1971: Belgrano held Cordoba's fixed place (Liga champion Belgrano, runner-up Racing in the es Wikipedia list; Anexo plazas fijas).",
+        "story": "route_story_cordoba_1971",
+        "storyClubs": [
+          "club-atletico-belgrano"
+        ]
       },
       {
         "source": "STAGE",
@@ -972,7 +993,11 @@
           "san-lorenzo-mar-del-plata-1965",
           "club-atletico-san-martin-tucuman"
         ],
-        "notes": "the 4 plazas fijas of 1972 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club."
+        "notes": "the 4 plazas fijas of 1972 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club. ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1972: the Liga Cordobesa's direct place, Belgrano (Anexo plazas fijas). The sources disagree on the 1972 Liga champion (es Wikipedia list: Instituto; the Belgrano page: Belgrano): the row picks neither side for the champion, it names the club that took the plaza fija.",
+        "story": "route_story_cordoba_1972",
+        "storyClubs": [
+          "club-atletico-belgrano"
+        ]
       },
       {
         "source": "PLAYOFF",

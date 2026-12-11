@@ -1151,6 +1151,7 @@ public final class CommitteeManager {
             lines.add(LanguageModLoader.getValue("committee_exp_apply_league"));
         }
         lines.addAll(RouteGoals.lines(game, c)); // ARG67-10
+        lines.addAll(RouteGoals.storyLines(club, c.getSeasonYear())); // ARG67-24: the year's real route, why the place is this club's
         lines.addAll(RouteGoals.feederLines(game, club, c, c.getSeasonYear())); // FIX-ARGREV-07: the league's road on
         lines.add(LanguageModLoader.format("committee_exp_wage_band",
                 com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, Committee.bandWeekly(club)))); // FIX-WAGEBAND65: club money, not pounds
