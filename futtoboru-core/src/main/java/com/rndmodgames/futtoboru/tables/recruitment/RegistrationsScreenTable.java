@@ -140,6 +140,11 @@ public class RegistrationsScreenTable extends VisTable {
                     card.add(none).left().padTop(UiTheme.space("xs")).row();
                     idle.with(card);
                 }
+                eligibility(idle, save, today);
+            } else {
+                com.rndmodgames.futtoboru.ui.CardFlow flow = new com.rndmodgames.futtoboru.ui.CardFlow(UiTheme.space("md"));
+                blocks.add(flow).growX().row();
+                eligibility(flow, save, today);
             }
             return;
         }
@@ -152,6 +157,91 @@ public class RegistrationsScreenTable extends VisTable {
         block(flow, save, today, Section.APPROACHES, "regs_heading_approaches", "regs_none_approaches");
         block(flow, save, today, Section.OFFERS, "regs_heading_offers", "regs_none_offers");
         block(flow, save, today, Section.TRIPS, "regs_heading_trips", "regs_none_trips");
+        eligibility(flow, save, today);
+    }
+
+    /** FIX-1211a: actor names of the two cards on signing today and who may play (tests) */
+    public static final String SIGNING_NAME = "regs-signing-today";
+    public static final String ELIGIBLE_NAME = "regs-eligible";
+
+    /**
+     * FIX-1211a: what signing a man today means by the club's own country's rules, and who of the squad may play
+     * ({@link RegistrationEligibility}): two cards beside the blocks, so the screen with nothing waiting still says
+     * what the rules allow and who is cleared to play.
+     */
+    private void eligibility(com.rndmodgames.futtoboru.ui.CardFlow flow, SaveGame save, LocalDateTime today) {
+        RegistrationEligibility.Day d = RegistrationEligibility.of(save, currentClub, today.toLocalDate());
+        if (d == null) {
+            return;
+        }
+        VisTable signing = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        signing.setName(SIGNING_NAME);
+        VisLabel sh = new WrapLabel(text("fix1211a_regs_signing_heading"));
+        sh.setColor(UiTheme.color("text.heading"));
+        signing.add(sh).left().row();
+        line(signing, text(d.professionals() ? "fix1211a_regs_pro_yes" : "fix1211a_regs_pro_no"));
+        if (d.professionals()) {
+            line(signing, d.waitDays() > 0
+                    ? LanguageModLoader.format("fix1211a_regs_wait", d.waitDays(), GameFormat.mediumDate(d.playsFrom()))
+                    : text("fix1211a_regs_wait_none"));
+        }
+        if (d.windowClosed()) {
+            line(signing, d.reopens() != null
+                    ? LanguageModLoader.format("fix1211a_regs_window_closed_until", GameFormat.mediumDate(d.reopens()))
+                    : text("fix1211a_regs_window_closed"));
+        } else {
+            line(signing, text("fix1211a_regs_window_open"));
+        }
+        if (d.deadline() == null) {
+            line(signing, text("fix1211a_regs_deadline_none"));
+        } else {
+            line(signing, LanguageModLoader.format(d.deadlinePassed() ? "fix1211a_regs_deadline_passed"
+                    : "fix1211a_regs_deadline", GameFormat.mediumDate(d.deadline())));
+        }
+        String imp = d.foreignImport();
+        if ("QUOTA".equals(imp) && d.foreignQuota() != null) {
+            line(signing, LanguageModLoader.format("fix1211a_regs_foreign_quota", d.foreignCount(), d.foreignQuota()));
+        } else if ("CLOSED".equals(imp)) {
+            line(signing, LanguageModLoader.format("fix1211a_regs_foreign_closed", d.foreignCount()));
+        } else if ("RESIDENCY".equals(imp)) {
+            line(signing, LanguageModLoader.format("fix1211a_regs_foreign_residency", d.foreignCount()));
+        } else {
+            line(signing, LanguageModLoader.format("fix1211a_regs_foreign_open", d.foreignCount()));
+        }
+        if (d.foreignOnField() > 0) {
+            line(signing, LanguageModLoader.format("fix1211a_regs_foreign_field", d.foreignOnField()));
+        }
+        flow.with(signing);
+
+        VisTable who = com.rndmodgames.futtoboru.tables.club.Cards.card();
+        who.setName(ELIGIBLE_NAME);
+        VisLabel wh = new WrapLabel(LanguageModLoader.format("fix1211a_regs_eligible_heading", d.eligibleCount(),
+                d.men().size()));
+        wh.setColor(UiTheme.color("text.heading"));
+        who.add(wh).left().row();
+        VisTable grid = new VisTable(true);
+        for (RegistrationEligibility.Man m : d.men()) {
+            String state;
+            if (m.due() != null) {
+                state = LanguageModLoader.format("fix1211a_regs_man_pending", GameFormat.mediumDate(m.due()));
+            } else if (m.residencyBarred()) {
+                state = text("fix1211a_regs_man_residency");
+            } else {
+                state = text(m.foreigner() ? "fix1211a_regs_man_foreign" : "fix1211a_regs_man_ok");
+            }
+            grid.add(EntityLink.toPlayer(menuManager, m.player(), m.name())).left().minWidth(UiTheme.size("col.label"));
+            VisLabel s = new WrapLabel(state);
+            s.setColor(UiTheme.color(m.eligible() ? "text.secondary" : "state.negative"));
+            grid.add(s).left().growX().minWidth(WrapLabel.narrowest()).row();
+        }
+        who.add(grid).left().growX().row();
+        flow.with(who);
+    }
+
+    private static void line(VisTable card, String text) {
+        VisLabel l = new WrapLabel(text);
+        l.setColor(UiTheme.color("text.secondary"));
+        card.add(l).left().growX().minWidth(WrapLabel.narrowest()).row();
     }
 
     private void block(com.rndmodgames.futtoboru.ui.CardFlow flow, SaveGame save, LocalDateTime today, Section section, String headingKey,
@@ -292,7 +382,8 @@ public class RegistrationsScreenTable extends VisTable {
         box.add(head).left().row();
         java.util.List<com.rndmodgames.futtoboru.data.recruitment.RegistrationRule> rules =
                 com.rndmodgames.futtoboru.tables.authority.AuthorityOverview.rules(
-                        game.getSession().database().getRecruitmentData(), today.toLocalDate());
+                        game.getSession().database().getRecruitmentData(), today.toLocalDate(),
+                        com.rndmodgames.futtoboru.engine.recruitment.Registrations.countryOf(currentClub)); // FIX-1211a
         int shown = 0;
         for (com.rndmodgames.futtoboru.data.recruitment.RegistrationRule rule : rules) {
             if (rule.getKind() == null
@@ -300,7 +391,8 @@ public class RegistrationsScreenTable extends VisTable {
                 continue;
             }
             String figure = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.ruleFigure(rule);
-            String body = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord(rule.getBody());
+            String body = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.bodyWord(rule.getBody(),
+                    today.toLocalDate());
             String label = com.rndmodgames.futtoboru.tables.authority.AuthorityScreenTable.ruleWord(rule);
             String since = GameFormat.mediumDate(rule.getFrom());
             VisLabel line = new WrapLabel(figure.isEmpty()

@@ -553,7 +553,8 @@ public class AuthorityScreenTable extends VisTable {
         VisTable t = new VisTable(true);
         t.defaults().left();
         List<RegistrationRule> rules = AuthorityOverview.rules( // FIX-1211a: the club's own country's rules
-                ((Futtoboru) game).getSession().database().getRecruitmentData(), today, clubCountry(currentGame));
+                ((Futtoboru) game).getSession().database().getRecruitmentData(), today,
+                com.rndmodgames.futtoboru.engine.recruitment.Registrations.countryOf(currentGame.getCurrentClub()));
         int shown = 0;
         for (RegistrationRule r : rules) {
             if (r.getKind() == null) {
@@ -595,6 +596,11 @@ public class AuthorityScreenTable extends VisTable {
     /** UXP-22: the words of a rule's body and of its kind, as the Authorities screen shows them */
     public static String bodyWord(String body) {
         return text(BODY_KEY + body);
+    }
+
+    /** FIX-1211a: a rule's body by its name of the day (the aafl reads the AFA from 1934; era/bodies.json) */
+    public static String bodyWord(String body, LocalDate day) {
+        return bodyText(BODY_KEY, body, day);
     }
 
     public static String ruleWord(RegistrationRule r) {

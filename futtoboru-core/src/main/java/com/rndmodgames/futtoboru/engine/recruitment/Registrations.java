@@ -158,6 +158,23 @@ public final class Registrations {
         return r != null && r.getPence() != null ? r.getPence() : 0;
     }
 
+    /**
+     * FIX-1211a: the days a professional newcomer not of the district (no second registration) waits on {@code day}
+     * before he may play for {@code club}, by its country's rules: the same sum {@link #register} makes, read only.
+     */
+    public static int newcomerWaitDays(SaveGame game, Club club, LocalDate day) {
+        String country = countryOf(club);
+        int days = rule(RegistrationRule.Kind.REGISTRATION, day, true, country) != null ? FA_DAYS : 0;
+        if (rule(RegistrationRule.Kind.RESIDENCE, day, true, country) != null) {
+            days += RESIDENCE_DAYS;
+        }
+        RegistrationRule wait = rule(RegistrationRule.Kind.REGISTRATION_WAIT, day, true, country);
+        if (wait != null && wait.getDays() != null && ContractManager.isLeagueClub(game, club)) {
+            days = Math.max(days, wait.getDays());
+        }
+        return days;
+    }
+
     /** As {@link #retainingFeePence(String, LocalDate)} for the data's default country. */
     public static int retainingFeePence(LocalDate day) {
         return retainingFeePence(CountryContext.economyDefault(), day);
