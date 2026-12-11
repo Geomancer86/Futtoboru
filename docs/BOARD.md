@@ -13,7 +13,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | FIX-1211a (per-country rules, flaky New Career test, empty Registrations) | BOOK3PRO | `b3/FIX-1211a` | 2026-12-11 |
 | UXP-23 Competitions, History, Laws (B3 next 1) | BOOK3PRO | `b3/UXP-23` | 2026-12-10 |
-| UXP-25 Main menu, Settings cards, sandbox pitch, role on saves (B3 next 1) | BOOK3PRO | `b3/UXP-25` | 2026-12-11 |
 | UXP-26 Drill-down pages: club detail, season page, annual meeting, negotiation (B3 next 1) | BOOK3PRO | `b3/UXP-26` | 2026-12-11 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
