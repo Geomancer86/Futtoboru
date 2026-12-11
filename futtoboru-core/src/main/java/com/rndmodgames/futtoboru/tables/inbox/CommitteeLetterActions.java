@@ -99,7 +99,8 @@ public final class CommitteeLetterActions {
         java.time.LocalDate day = game.getGameDate() == null ? o.day() : game.getGameDate().toLocalDate();
         String country = Exposure.countryOf(Meetings.data(), o.bodyId(), o.day());
         for (boolean yes : new boolean[] { true, false }) {
-            button(t, TEMPT_NAME + (yes ? "accept" : "decline"), yes ? "asm22_accept" : "asm22_decline", null, () -> {
+            button(t, TEMPT_NAME + (yes ? "accept" : "decline"), yes ? "asm22_accept" : "asm22_decline",
+                    LanguageModLoader.getValue(yes ? "uxp15b_tempt_accept" : "uxp15b_tempt_decline"), () -> {
                 boolean ok = yes ? Exposure.accept(game, o.key(), country, day) : Exposure.decline(game, o.key(), day);
                 if (ok) {
                     letter.setIsRead(true);
@@ -135,7 +136,8 @@ public final class CommitteeLetterActions {
                 return t;
             }
             for (boolean yes : new boolean[] { true, false }) {
-                button(t, INVITE_NAME + (yes ? "stand" : "decline"), yes ? "pres_stand" : "pres_decline", null, () -> {
+                button(t, INVITE_NAME + (yes ? "stand" : "decline"), yes ? "pres_stand" : "pres_decline",
+                        LanguageModLoader.getValue(yes ? "uxp15b_invite_stand" : "uxp15b_invite_decline"), () -> {
                     boolean ok = yes ? Presidency.stand(game, data, body, office, inv[2],
                             ExecSeat.defaultFocus(game, data, body, office, inv[2])).ok()
                             : Presidency.decline(game, inv[0], inv[1], inv[2]);
@@ -161,7 +163,8 @@ public final class CommitteeLetterActions {
             counsel(t, CounselPanel.agenda(game, ag[0], season, pending,
                     q -> LanguageModLoader.getValue(ExecSeat.PREFIX + "_q_" + q + "_title"))); // ASM-16
             for (String qid : pending) {
-                button(t, AGENDA_NAME + qid, ExecSeat.PREFIX + "_q_" + qid + "_title", null, () -> {
+                button(t, AGENDA_NAME + qid, ExecSeat.PREFIX + "_q_" + qid + "_title",
+                        LanguageModLoader.getValue("uxp15b_agenda"), () -> {
                     if (Presidency.pickAgenda(game, ag[0], ag[1], season, slot, qid)) {
                         letter.setIsRead(true);
                     }
@@ -198,7 +201,7 @@ public final class CommitteeLetterActions {
             if ("abstain".equals(o.id())) {
                 continue; // a casting vote decides: yes or no
             }
-            button(t, CAST_NAME + o.id(), seat.labelKey(c[3], o), Committee.movesText(o), () -> {
+            button(t, CAST_NAME + o.id(), seat.labelKey(c[3], o), moves(o), () -> {
                 if (Presidency.cast(game, data, c[0], c[1], Integer.parseInt(c[2]), c[3], o.id())) {
                     letter.setIsRead(true);
                 }
@@ -249,7 +252,6 @@ public final class CommitteeLetterActions {
 
     /** one button (with an optional why line under it) that runs {@code action} then {@code refresh} */
     private static void button(VisTable t, String name, String labelKey, String why, Runnable action, Runnable refresh) {
-        VisTable row = new VisTable(true);
         VisTextButton b = new VisTextButton(LanguageModLoader.getValue(labelKey));
         b.setName(name);
         b.addListener(new ChangeListener() {
@@ -261,13 +263,11 @@ public final class CommitteeLetterActions {
                 }
             }
         });
-        row.add(b).left().row();
-        if (why != null) {
-            VisLabel l = Cards.dim(why);
-            l.setWrap(true);
-            row.add(l).left().width(UiTheme.size("col.wide") * 2).row();
+        if (why == null) {
+            t.add(b).left().row();
+        } else { // UXP-15b: the consequence under the button, one button to a row
+            t.add(LetterNotes.choice(b, why, UiTheme.size("col.wide") * 2)).left().row();
         }
-        t.add(row).left().row();
     }
 
     /** ASM-11: the choice letter of an office that bars a national post: leave the office for the post, or keep it. */
@@ -285,8 +285,10 @@ public final class CommitteeLetterActions {
         }
         for (boolean take : new boolean[] { true, false }) {
             String id = CONFLICT_NAME + (take ? "take" : "keep");
+            String note;
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(id));
             b.setName(id);
+            note = LanguageModLoader.getValue(take ? "uxp15b_conflict_take" : "uxp15b_conflict_keep");
             b.addListener(new ChangeListener() {
                 @Override
                 public void changed(ChangeEvent event, Actor actor) {
@@ -302,7 +304,7 @@ public final class CommitteeLetterActions {
                     }
                 }
             });
-            t.add(b).left();
+            t.add(LetterNotes.choice(b, note, UiTheme.size("text.wrap") / 2f)).left().top();
         }
         return t;
     }
@@ -340,6 +342,7 @@ public final class CommitteeLetterActions {
         String labelDecline = ExecSeat.PREFIX + "_decline";
         for (boolean yes : new boolean[] { true, false }) {
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(yes ? labelStand : labelDecline));
+            String note = LanguageModLoader.getValue(yes ? "uxp15b_invite_stand" : "uxp15b_invite_decline");
             b.setName(INVITE_NAME + (yes ? "stand" : "decline"));
             b.addListener(new ChangeListener() {
                 @Override
@@ -355,7 +358,7 @@ public final class CommitteeLetterActions {
                     }
                 }
             });
-            t.add(b).left();
+            t.add(LetterNotes.choice(b, note, UiTheme.size("text.wrap") / 2f)).left().top();
         }
         return t;
     }
@@ -372,6 +375,7 @@ public final class CommitteeLetterActions {
             String label = yes ? LanguageModLoader.getValue(seat.prefix() + "_stand")
                     : LanguageModLoader.getValue(seat.prefix() + "_decline");
             VisTextButton b = new VisTextButton(label);
+            String note = LanguageModLoader.getValue(yes ? "uxp15b_invite_stand" : "uxp15b_invite_decline");
             b.setName(INVITE_NAME + (yes ? "stand" : "decline"));
             b.addListener(new ChangeListener() {
                 @Override
@@ -384,7 +388,7 @@ public final class CommitteeLetterActions {
                     }
                 }
             });
-            t.add(b).left();
+            t.add(LetterNotes.choice(b, note, UiTheme.size("text.wrap") / 2f)).left().top();
         }
         return t;
     }
@@ -410,7 +414,6 @@ public final class CommitteeLetterActions {
                     id -> LanguageModLoader.getValue(seat.prefix() + "_q_" + qid + "_" + id)));
         }
         for (Committee.Option o : asked.question().options()) {
-            VisTable row = new VisTable(true);
             VisTextButton b = new VisTextButton(LanguageModLoader.getValue(seat.labelKey(qid, o)));
             b.setName(ANSWER_NAME + o.id());
             b.addListener(new ChangeListener() {
@@ -424,13 +427,15 @@ public final class CommitteeLetterActions {
                     }
                 }
             });
-            row.add(b).left().row();
-            VisLabel why = Cards.dim(Committee.movesText(o));
-            why.setWrap(true);
-            row.add(why).left().width(w).row();
-            t.add(row).left().row();
+            t.add(LetterNotes.choice(b, moves(o), w)).left().row(); // UXP-15b: what it moves, under the button
         }
         return t;
+    }
+
+    /** what an answer moves, in words; an answer that moves nothing says so */
+    private static String moves(Committee.Option o) {
+        String t = Committee.movesText(o);
+        return t.isEmpty() ? LanguageModLoader.getValue("uxp15b_moves_none") : t;
     }
 
     /** ASM-16: the advisors' panel above the buttons (nothing when the player has hired no one) */

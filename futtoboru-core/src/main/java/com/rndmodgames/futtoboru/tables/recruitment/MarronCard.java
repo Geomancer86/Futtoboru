@@ -255,13 +255,13 @@ public final class MarronCard {
                     AmateurismoMarron.keep(save, lure, kind, today, root);
                 }
             }, refresh));
-            t.add(b).left();
+            t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(b, text("marron_keep_tip"), UiTheme.size("text.wrap") / 3f)).left().top();
         }
         VisTextButton ride = new VisTextButton(text("marron_let_ride"));
         ride.setName("marron-ride");
         UiTooltips.tip(ride, "marron_ride_tip"); // HELP-CTX-03
         ride.addListener(changed(() -> AmateurismoMarron.letRide(lure), refresh));
-        t.add(ride).left();
+        t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(ride, text("marron_ride_tip"), UiTheme.size("text.wrap") / 3f)).left().top();
         return t;
     }
 

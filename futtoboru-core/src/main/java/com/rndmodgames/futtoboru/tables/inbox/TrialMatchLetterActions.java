@@ -61,8 +61,10 @@ public final class TrialMatchLetterActions {
                     letter.setIsRead(true);
                 }
             }, refresh));
-            table.add(hold).left();
-            table.add(decline).left();
+            float half = UiTheme.size("text.wrap") / 2f;
+            table.add(LetterNotes.choice(hold, LanguageModLoader.getValue("uxp15b_trial_hold"), half)).left().top();
+            table.add(LetterNotes.choice(decline, LanguageModLoader.getValue("uxp15b_trial_decline"), half)).left()
+                    .top();
             return table;
         }
         if (TrialMatches.canPick(game, t)) {

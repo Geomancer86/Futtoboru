@@ -28,6 +28,11 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class RecruitmentLetterActions {
 
+    /** the agent's fee button and his "ignore all"; per man: this + his player id */
+    public static final String PAY_NAME = "recruit-pay";
+    public static final String IGNORE_NAME = "recruit-ignore";
+    public static final String ADD_NAME = "recruit-add-";
+
     private RecruitmentLetterActions() {
     }
 
@@ -89,8 +94,13 @@ public final class RecruitmentLetterActions {
             VisTextButton ignore = new VisTextButton(LanguageModLoader.getValue("recruit_ignore"));
             com.rndmodgames.futtoboru.ui.UiTooltips.tip(ignore, "tip_ux_recruit_ignore");
             ignore.addListener(changed(() -> entries.forEach(Shortlists::ignore), refresh));
-            t.add(pay).left();
-            t.add(ignore).left().row();
+            pay.setName(PAY_NAME);
+            ignore.setName(IGNORE_NAME);
+            float half = UiTheme.size("text.wrap") / 2f; // UXP-15b: what each does, under it
+            t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(pay, LanguageModLoader.format("uxp15b_recruit_pay",
+                    Money.format(Shortlists.pounds(unpaid))), half)).left().top();
+            t.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(ignore, LanguageModLoader.getValue("uxp15b_recruit_ignore_all"), half)).left()
+                    .top().row();
             if (why != null) {
                 VisLabel whyLabel = new WrapLabel(why);
                 whyLabel.setColor(UiTheme.color("state.negative"));
@@ -110,8 +120,14 @@ public final class RecruitmentLetterActions {
                 add.addListener(changed(() -> Shortlists.accept(e, today), refresh));
                 VisTextButton ignore = new VisTextButton(LanguageModLoader.getValue("recruit_ignore"));
                 ignore.addListener(changed(() -> Shortlists.ignore(e), refresh));
-                t.add(add).left();
-                t.add(ignore).left();
+                add.setName(ADD_NAME + p.getId());
+                ignore.setName(IGNORE_NAME + p.getId());
+                VisTable pair = new VisTable(true);
+                float half = UiTheme.size("text.wrap") / 3f;
+                pair.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(add, LanguageModLoader.getValue("uxp15b_recruit_add"), half)).left().top();
+                pair.add(com.rndmodgames.futtoboru.tables.inbox.LetterNotes.choice(ignore, LanguageModLoader.getValue("uxp15b_recruit_ignore"), half)).left()
+                        .top();
+                t.add(pair).left();
             } else {
                 String done = LanguageModLoader.getValue("recruit_ignored");
                 if (e.isListed()) {

@@ -68,7 +68,7 @@ public final class DelegateLetterActions {
                         .row();
             } else {
                 VisTable buttons = new VisTable(true);
-                for (Delegate.Choice c : Delegate.Choice.values()) {
+                for (Delegate.Choice c : Delegate.Choice.values()) { // UXP-15b: three votes stack, each with its note
                     VisTextButton button = new VisTextButton(
                             LanguageModLoader.getValue(switch (c) {
                                 case FOR -> "delegate_for";
@@ -87,7 +87,11 @@ public final class DelegateLetterActions {
                             }
                         }
                     });
-                    buttons.add(button);
+                    buttons.add(LetterNotes.choice(button, LanguageModLoader.getValue(switch (c) {
+                        case FOR -> "uxp15b_delegate_for";
+                        case AGAINST -> "uxp15b_delegate_against";
+                        default -> "uxp15b_delegate_abstain";
+                    }), w)).left().row();
                 }
                 row.add(buttons).left().row();
             }
@@ -133,10 +137,11 @@ public final class DelegateLetterActions {
                     }
                 }
             });
-            row.add(button).left();
             row.add(new WrapLabel(it.title())).left();
             row.add(PerceptionCard.verdict(LanguageModLoader.getValue(it.reading().levelKey()), it.reading().rating(),
-                    null, false)).left();
+                    null, false)).left().row();
+            row.add(LetterNotes.choice(button, LanguageModLoader.getValue("uxp15b_delegate_table"), w)).left()
+                    .colspan(2).row();
             t.add(row).left().row();
         }
     }

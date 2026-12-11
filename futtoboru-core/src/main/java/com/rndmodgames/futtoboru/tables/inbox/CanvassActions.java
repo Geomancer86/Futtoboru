@@ -23,6 +23,9 @@ import com.rndmodgames.localization.LanguageModLoader;
  */
 public final class CanvassActions {
 
+    /** a choice button is named this + the choice */
+    public static final String BUTTON_NAME = "canvass-";
+
     private CanvassActions() {
     }
 
@@ -57,6 +60,7 @@ public final class CanvassActions {
                     : LanguageModLoader.getValue(ReElectionCanvass.PROMISE.equals(choice) ? "canvass_promise"
                             : "canvass_none");
             VisTextButton button = new VisTextButton(label);
+            button.setName(BUTTON_NAME + choice);
             button.setDisabled(!ReElectionCanvass.canChoose(game, club, choice));
             button.addListener(new ChangeListener() {
                 @Override
@@ -75,9 +79,12 @@ public final class CanvassActions {
                     }
                 }
             });
-            t.add(button).left();
+            // UXP-15b: four choices stack, each with its cost (the era's money) and what it does
+            t.add(LetterNotes.choice(button, pence > 0 ? LanguageModLoader.format("uxp15b_canvass_paid",
+                    Money.format(Shortlists.pounds(pence)), doneText(choice))
+                    : LanguageModLoader.getValue(ReElectionCanvass.PROMISE.equals(choice) ? "uxp15b_canvass_promise"
+                            : "uxp15b_canvass_none"))).left().row();
         }
-        t.row();
         for (String choice : ReElectionCanvass.choices()) {
             int pence = ReElectionCanvass.costPence(choice);
             String why = pence > 0 ? SpendConfirm.whyNot(club, pence) : null;
