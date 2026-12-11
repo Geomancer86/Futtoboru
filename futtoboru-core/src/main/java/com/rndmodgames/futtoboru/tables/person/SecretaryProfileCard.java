@@ -110,6 +110,12 @@ public final class SecretaryProfileCard {
 
     /** the card: his background, the five audiences, the spells table */
     public static VisTable of(SaveGame save, Person p, Person owner, Club club) {
+        return of(save, p, owner, club, null);
+    }
+
+    /** UXP-16: as above, each club of his spells a link to its page when a menu is given */
+    public static VisTable of(SaveGame save, Person p, Person owner, Club club,
+            com.rndmodgames.futtoboru.menu.MainMenuManager menu) {
         VisTable card = Cards.card(rungKey(save, club, "sp_title"));
         float wrap = UiTheme.size("col.xwide");
         boolean self = p == owner;
@@ -228,7 +234,15 @@ public final class SecretaryProfileCard {
             card.row();
         }
         for (Spells.Spell s : spells) {
-            Cards.pair(card, s.club().isEmpty() ? PersonDisplay.unknown() : s.club(), new WrapLabel(spellLine(s)));
+            Club spellClub = s.clubId() == null || save == null ? null : save.getClubById(s.clubId());
+            if (menu != null && spellClub != null) { // UXP-16: each club of his career is a link
+                card.add(com.rndmodgames.futtoboru.tables.widgets.EntityLink.toClub(menu, spellClub, spellClub.getName()))
+                        .left().minWidth(UiTheme.size("col.label"));
+                card.add(new WrapLabel(spellLine(s))).left();
+                card.row();
+            } else {
+                Cards.pair(card, s.club().isEmpty() ? PersonDisplay.unknown() : s.club(), new WrapLabel(spellLine(s)));
+            }
         }
         // CAREER-10: his honours, and who served longest at his club and in the game
         card.addSeparator().colspan(2).padTop(UiTheme.space("xs"));

@@ -142,6 +142,13 @@ public class PersonDetailsScreenTable extends VisTable {
     /** LINK-02: the player's own full manager page (the committee, the record, the career, the links he uses). */
     private void buildManagerPage(ManagerDetailsData data, SaveGame save, Person person) {
         float gap = UiTheme.space("sm");
+        // UXP-16: one primary action with its why line
+        if (save != null && menuManager != null) {
+            add(PersonActions.own(save, person, data.club,
+                    game instanceof Futtoboru ? ((Futtoboru) game).getJobManager() : null, menuManager))
+                    .colspan(2).top().left().growX().padBottom(gap);
+            row();
+        }
         add(identityCard(data, save)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(postCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
@@ -196,7 +203,7 @@ public class PersonDetailsScreenTable extends VisTable {
         add(lineCard).colspan(2).left().top().growX().padBottom(gap);
         row();
         // CAREER-08: his background, the five audiences and his spells in posts
-        add(SecretaryProfileCard.of(save, person, owner, data.club)).colspan(2).left().top().growX().padBottom(gap);
+        add(SecretaryProfileCard.of(save, person, owner, data.club, menuManager)).colspan(2).left().top().growX().padBottom(gap);
         row();
         // CAREER-11: his languages as words and stars, and the evening classes lever with its fee and why line
         add(languagesCard(person, save)).colspan(2).left().top().growX().padBottom(gap);
@@ -222,13 +229,19 @@ public class PersonDetailsScreenTable extends VisTable {
      */
     private void buildGenericPage(ManagerDetailsData data, SaveGame save) {
         float gap = UiTheme.space("sm");
+        // UXP-16: one primary action fitting his role, with its why line
+        if (save != null && menuManager != null) {
+            add(PersonActions.other(save, data.person, data.club, menuManager)).colspan(2).top().left().growX()
+                    .padBottom(gap);
+            row();
+        }
         add(identityCard(data, save)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
         add(roleCard(data, save)).top().left().growX().uniformX().padBottom(gap);
         row();
         // CAREER-08: any secretary's profile: his skills, background, five audiences and spells
         if (SecretaryProfileCard.applies(data.person, owner)) {
             add(craftCard(data.person)).top().left().growX().uniformX().padRight(gap).padBottom(gap);
-            add(SecretaryProfileCard.of(save, data.person, owner, data.club)).top().left().growX().uniformX()
+            add(SecretaryProfileCard.of(save, data.person, owner, data.club, menuManager)).top().left().growX().uniformX()
                     .padBottom(gap);
             row();
         }
@@ -292,6 +305,10 @@ public class PersonDetailsScreenTable extends VisTable {
                 ManagerDetailsData.reputationStars(d.reputation,
                         p == owner ? ManagerDetailsData.SELF_SPREAD : ManagerDetailsData.OTHER_SPREAD),
                 GameFormat.integer(d.reputation), false));
+        if (p != owner) { // UXP-16: what you know of him comes through others: the doubt is in the stars
+            Cards.paragraph(card, LanguageModLoader.getValue("uxp16_known_other"), paragraph()).colspan(2);
+            card.row();
+        }
         // SUCC-08 (D46): what the crowd at his club thinks of him, in words and stars, with why
         Club postClub = save != null && p.getCurrentClubId() != null ? save.getClubById(p.getCurrentClubId()) : null;
         if (postClub != null && save.getGameDate() != null) {
@@ -352,6 +369,8 @@ public class PersonDetailsScreenTable extends VisTable {
             if (d.wageBandPence != null) {
                 pair(card, "pd_wage_limit", com.rndmodgames.futtoboru.engine.finances.BookMoney.text(d.club,
                         com.rndmodgames.futtoboru.engine.committee.Committee.bandWeekly(d.club))); // ARGREV-13: the one figure the letters give, in club money
+                Cards.paragraph(card, LanguageModLoader.getValue("uxp16_wage_why"), paragraph()).colspan(2); // UXP-16
+                card.row();
             }
         }
         return card;
@@ -385,6 +404,8 @@ public class PersonDetailsScreenTable extends VisTable {
         Club previous = p.getPreviousClubId() == null || save == null ? null : save.getClubById(p.getPreviousClubId());
         previousClubPair(card, previous);
         if (!d.hasClub()) {
+            Cards.paragraph(card, LanguageModLoader.getValue("uxp16_career_empty"), paragraph()).colspan(2); // UXP-16
+            card.row();
             return card;
         }
         pair(card, "pd_titles", String.valueOf(d.titles));
