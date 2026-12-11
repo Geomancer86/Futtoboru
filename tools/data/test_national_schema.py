@@ -36,7 +36,7 @@ POSTS = [{"id": "posts-fa-1960", "body": BODY, "from": "1960-01-01",
                     {"id": "physio", "count": 1, "appointedBy": "committee"}],
           "budget": {"currency": "gbp", "perYear": 5000, "covers": ["physio"]}, "dualRole": "part-time",
           "friendlyRule": "manager-proposes", **SRC}]
-SELECTION = {"id": "sel-sample", "country": "brazil", "from": "1990-01-01", "mode": "manager",
+SELECTION = {"id": "sel-sample", "country": "chile", "from": "1990-01-01", "mode": "manager",
              "clubMustRelease": True, "leagueStops": False, "picksAbroad": True, "leagueStopKinds": ["finals"],
              "perClub": 3, "squads": [{"kind": "finals", "size": 22}], "quota": [3, 7, 6, 6],
              "eligibility": ["birth", "parentage"], "playerMayRefuse": True, "matchFee": 50,

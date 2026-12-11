@@ -1381,6 +1381,7 @@
       "from": "1914-06-08",
       "kind": "national",
       "country": "brazil",
+      "authority": "cbd",
       "parents": [
         {
           "id": "conmebol",
@@ -1402,6 +1403,7 @@
       "from": "1900-03-30",
       "kind": "national",
       "country": "uruguay",
+      "authority": "auf",
       "parents": [
         {
           "id": "conmebol",

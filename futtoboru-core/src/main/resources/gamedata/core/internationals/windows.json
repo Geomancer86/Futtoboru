@@ -1132,5 +1132,277 @@
     "confidence": "placeholder",
     "sources": [],
     "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a AFC side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-cbd-1965-friendly",
+    "body": "cbd",
+    "from": "1965-06-01",
+    "until": "1965-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1966-friendly",
+    "body": "cbd",
+    "from": "1966-06-01",
+    "until": "1966-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1967-friendly",
+    "body": "cbd",
+    "from": "1967-06-01",
+    "until": "1967-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1968-friendly",
+    "body": "cbd",
+    "from": "1968-06-01",
+    "until": "1968-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1969-friendly",
+    "body": "cbd",
+    "from": "1969-06-01",
+    "until": "1969-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1970-friendly",
+    "body": "cbd",
+    "from": "1970-06-01",
+    "until": "1970-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1971-friendly",
+    "body": "cbd",
+    "from": "1971-06-01",
+    "until": "1971-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-cbd-1972-friendly",
+    "body": "cbd",
+    "from": "1972-06-01",
+    "until": "1972-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Brazil window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1965-friendly",
+    "body": "auf",
+    "from": "1965-06-01",
+    "until": "1965-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1966-friendly",
+    "body": "auf",
+    "from": "1966-06-01",
+    "until": "1966-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1967-friendly",
+    "body": "auf",
+    "from": "1967-06-01",
+    "until": "1967-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1968-friendly",
+    "body": "auf",
+    "from": "1968-06-01",
+    "until": "1968-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1969-friendly",
+    "body": "auf",
+    "from": "1969-06-01",
+    "until": "1969-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1970-friendly",
+    "body": "auf",
+    "from": "1970-06-01",
+    "until": "1970-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1971-friendly",
+    "body": "auf",
+    "from": "1971-06-01",
+    "until": "1971-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
+  },
+  {
+    "id": "win-auf-1972-friendly",
+    "body": "auf",
+    "from": "1972-06-01",
+    "until": "1972-08-01",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-BR-URU (D88): placeholder (D30) friendly window, June-July, copied from the AFA rows: no Uruguay window dates researched. Competition and tour dates are fixtures in home_championship.json, not windows."
   }
 ]
