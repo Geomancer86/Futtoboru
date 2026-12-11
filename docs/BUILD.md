@@ -149,6 +149,7 @@ Screen sweep (TEST-01, slow tier): `ScreenSweepTest` opens every in-game screen 
 | full | `-Pfull` | fast + slow |
 | smoke | `-Pfull,smoke` | + `DesktopSmokeIT`: the real desktop jar opens, loads the data, shows the main menu, exits 0; and `PlaythroughIT` (Q-01): `PlaythroughTour` plays the jar by clicking (new game both ways, every menu entry, job applied/accepted, draws, first match watched on the new engine), fails on an exception, a `Log.error` or a stuck screen; log `futtoboru-desktop/target/playthrough.log`; locally `tools/ui/playthrough.sh` (failsafe, after `package`; skipped without a display) |
 
+- **Tag `calibration` (CAL-DAILY, 2026-12-11):** the four CAL-E season-band tests of `MatchEngineSeasonCalibrationContractTest` (~2,000 ECS matches, 3 h 16 min) are out of every tier, daily included. By hand: `./mvnw -B -pl futtoboru-core -Dtest=MatchEngineSeasonCalibrationContractTest test` (or one season by method name). The daily keeps `ecsQuickSeasonContractStaysSane` (slow, 40 matches).
 - `-Dtest=SomeTests` runs that class whatever its tier. `-Pcoverage` adds JaCoCo (T-02; Jenkins only).
 - **Rule:** a test class over 2 s gets `@Tag("slow")` (on the class, or on its slow methods); `python tools/test_tiers.py`
   (after any Maven run, from the surefire reports) fails when an untagged class took more than 5 s.
