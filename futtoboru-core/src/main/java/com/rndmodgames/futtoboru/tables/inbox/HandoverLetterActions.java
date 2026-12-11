@@ -57,8 +57,10 @@ public final class HandoverLetterActions {
             return t;
         }
         VisTable buttons = new VisTable(true);
-        buttons.add(button(game, true, "handover_accept", letter, refresh));
-        buttons.add(button(game, false, "handover_refuse", letter, refresh));
+        buttons.add(LetterNotes.choice(button(game, true, "handover_accept", letter, refresh),
+                LanguageModLoader.getValue("uxp15_handover_accept"), UiTheme.size("text.wrap") / 2f)).top();
+        buttons.add(LetterNotes.choice(button(game, false, "handover_refuse", letter, refresh),
+                LanguageModLoader.getValue("uxp15_handover_refuse"), UiTheme.size("text.wrap") / 2f)).top();
         t.add(buttons).left().row();
         VisLabel why = new WrapLabel(LanguageModLoader.getValue("handover_why"));
         why.setWrap(true);

@@ -57,8 +57,10 @@ public final class CharityLetterActions {
             t.add(done).left();
             return t;
         }
-        t.add(button(game, true, "charity_accept", letter, refresh));
-        t.add(button(game, false, "charity_decline", letter, refresh));
+        t.add(LetterNotes.choice(button(game, true, "charity_accept", letter, refresh),
+                LanguageModLoader.getValue("uxp15_charity_accept"), UiTheme.size("text.wrap") / 2f)).top();
+        t.add(LetterNotes.choice(button(game, false, "charity_decline", letter, refresh),
+                LanguageModLoader.getValue("uxp15_charity_decline"), UiTheme.size("text.wrap") / 2f)).top();
         return t;
     }
 
