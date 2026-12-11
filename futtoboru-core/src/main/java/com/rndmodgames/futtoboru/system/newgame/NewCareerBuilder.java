@@ -549,7 +549,7 @@ public final class NewCareerBuilder {
         return road == null ? null
                 : LanguageModLoader.format("newcareer_route_line",
                         own != null ? own.getName() : LanguageModLoader.format("newcareer_route_regional"),
-                        nameOf(road.target()), road.way());
+                        nameOf(road.target()), road.way()) + road.tail();
     }
 
     /** ARG67-09: true when the league belongs to a regional body's pyramid (kind regional in the data) */
@@ -559,7 +559,16 @@ public final class NewCareerBuilder {
     }
 
     /** ARG67-09: a road to a national competition in words: the target's data id and the way ("winning the ...") */
-    private record Road(String target, String way) {
+    private record Road(String target, String way, String onward) {
+
+        Road(String target, String way) {
+            this(target, way, null);
+        }
+
+        /** ARG67-22: the sentence after the line naming where the target leads, or "" */
+        String tail() {
+            return onward == null ? "" : " " + onward;
+        }
     }
 
     /**
@@ -575,15 +584,20 @@ public final class NewCareerBuilder {
         java.util.Set<String> entered = new java.util.HashSet<>(RouteGoal.enteredBy(rules, clubDataId));
         if (own != null && isRegional(own)) {
             // a regional league's winners play the qualifier the rows name by invitation (the Torneo Regional)
+            // ARG67-22: unless a place edge of the row names this league: then its clubs earn the qualifier there
             for (Qualification.Rule r : rules) {
+                if (!r.closed() || placeOf(r, own.getDataId())) {
+                    continue;
+                }
                 for (Qualification.Edge e : r.edges()) {
-                    if (Qualification.INVITATION.equals(e.source()) && e.stage() != null && r.closed()) {
+                    if (Qualification.INVITATION.equals(e.source()) && e.stage() != null) {
                         entered.add(r.to());
                     }
                 }
             }
         }
-        RouteGoal.Goal g = RouteGoal.pick(rules, clubDataId, own != null ? own.getDataId() : null, entered, null);
+        RouteGoal.Goal g = RouteGoal.pick(rules, clubDataId, own != null ? own.getDataId() : null, entered, null,
+                true);
         if (g != null) {
             String via = nameOf(g.via());
             String way;
@@ -596,10 +610,25 @@ public final class NewCareerBuilder {
                 way = LanguageModLoader.format("newcareer_route_playoff");
                 break;
             default:
+                if (g.previousSeason()) { // ARG67-22: the place is read in the league's season before the target's
+                    way = LanguageModLoader.format(g.place() <= 1 ? "newcareer_route_win_previous"
+                            : "newcareer_route_top_previous", via, g.place());
+                    break;
+                }
                 way = LanguageModLoader.format(g.place() <= 1 ? "newcareer_route_win"
                         : g.perSection() ? "newcareer_route_zone" : "newcareer_route_top", via, g.place());
             }
-            return new Road(g.target(), way);
+            // ARG67-22: a place earned in the club's league leads to a qualifier: say where that qualifier leads
+            String onward = null;
+            for (Qualification.Rule next : Qualification.LEAGUE_PLACE.equals(g.source()) ? rules
+                    : List.<Qualification.Rule>of()) {
+                for (Qualification.Edge e : next.edges()) {
+                    if (g.target().equals(e.competition()) && !next.to().equals(g.target())) {
+                        onward = LanguageModLoader.format("route_feeder_onward", nameOf(g.target()), nameOf(next.to()));
+                    }
+                }
+            }
+            return new Road(g.target(), way, onward);
         }
         for (Qualification.Rule r : rules) {
             for (Qualification.Edge e : r.edges()) {
@@ -612,6 +641,16 @@ public final class NewCareerBuilder {
         return null;
     }
 
+    /** ARG67-22: true when a {@code LEAGUE_PLACE} edge of the row reads this league's table */
+    private static boolean placeOf(Qualification.Rule r, String league) {
+        for (Qualification.Edge e : r.edges(Qualification.LEAGUE_PLACE)) {
+            if (league != null && league.equals(e.competition())) {
+                return true;
+            }
+        }
+        return false;
+    }
+
     /**
      * ARG67-09: how the clubs of a league reach the national competitions, for the league detail row: "{league}: its
      * clubs reach the {target} by {way}." Null when no row of the year names a road for the whole league.
@@ -622,7 +661,8 @@ public final class NewCareerBuilder {
         }
         Road road = roadOf("", league, year);
         return road == null ? null
-                : LanguageModLoader.format("arg67_league_road", league.getName(), nameOf(road.target()), road.way());
+                : LanguageModLoader.format("arg67_league_road", league.getName(), nameOf(road.target()), road.way())
+                        + road.tail();
     }
 
     /**
@@ -692,7 +732,7 @@ public final class NewCareerBuilder {
             if (c != null && ForeignLeagues.split(c.getDataId(), year) == null) {
                 Road road = roadOf("", c, year);
                 route = road == null ? null : LanguageModLoader.format("newcareer_route_line", c.getName(),
-                        nameOf(road.target()), road.way());
+                        nameOf(road.target()), road.way()) + road.tail();
             }
             out.add(new StartGroup(e.getKey(), c != null ? c.getName() : e.getKey(), c != null ? levelOf(data, c) : 1,
                     e.getValue(), route));
