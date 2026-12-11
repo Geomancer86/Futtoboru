@@ -1098,6 +1098,9 @@ SPECS = {
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # NAT-02 (NATIONAL_SIDES 2.5): the national job of a body from a day
+    "confederation_membership": {"id": ("str", True), "from": ("date", False), "until": ("date", False),
+                                 "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                                 "notes": ("str", False)},
     "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
                        "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
                        "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
@@ -1133,7 +1136,7 @@ SPECS = {
                            "venue": ("str", True), "confidence": ("enum:data_confidence", True),
                            "sources": ("strs", True), "notes": ("str", False)},
     "national_side": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", False),
-                      "confederation": ("str", True),
+                      "confederations": ("list:confederation_membership", True),
                       "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
                       "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
@@ -3237,8 +3240,13 @@ def check_national_sides(data, where: str, rep: Report):
         if r.get("country") in countries:
             rep.error(w, f"`{r.get('country')}` has two sides")
         countries.add(r.get("country"))
-        if not isinstance(r.get("confederation"), str) or not r["confederation"]:
-            rep.error(w, f"side `{r.get('id')}` has no `confederation` (its default friendly windows come from it)")
+        spells = [m for m in r.get("confederations") or [] if isinstance(m, dict)]
+        if not spells:
+            rep.error(w, f"side `{r.get('id')}` has no `confederations` (its default friendly windows come from them)")
+        dated = sorted(spells, key=lambda m: date_key(m["from"]) if _dated(m.get("from")) else ())
+        for a, b in zip(dated, dated[1:]):
+            if not _dated(a.get("until")) or not _dated(b.get("from")) or date_key(a["until"]) > date_key(b["from"]):
+                rep.error(w, f"side `{r.get('id')}`: confederation spells `{a.get('id')}` and `{b.get('id')}` overlap")
         if isinstance(r.get("tier"), int) and not 1 <= r["tier"] <= 4:
             rep.error(f"{w}.tier", "must be 1 to 4")
         if is_num(r.get("strength")) and not 0 <= r["strength"] <= 1:

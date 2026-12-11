@@ -2,7 +2,14 @@
   {
     "id": "side-england",
     "country": "england",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1872-11-30",
     "tier": 1,
     "strength": 0.8,
@@ -24,7 +31,14 @@
   {
     "id": "side-scotland",
     "country": "scotland",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1872-11-30",
     "tier": 1,
     "strength": 0.7,
@@ -46,7 +60,14 @@
   {
     "id": "side-wales",
     "country": "wales",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1876-03-25",
     "tier": 1,
     "strength": 0.55,
@@ -69,7 +90,14 @@
   {
     "id": "side-ireland",
     "country": "ireland",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1882-02-18",
     "tier": 1,
     "strength": 0.5,
@@ -91,7 +119,14 @@
   {
     "id": "side-argentina",
     "country": "argentina",
-    "confederation": "conmebol",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1902-07-20",
     "tier": 1,
     "strength": 0.75,
@@ -113,7 +148,14 @@
   {
     "id": "side-uruguay",
     "country": "uruguay",
-    "confederation": "conmebol",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1902-07-20",
     "tier": 3,
     "strength": 0.7,
@@ -135,7 +177,14 @@
   {
     "id": "side-west-germany",
     "country": "west-germany",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1908-04-05",
     "tier": 3,
     "strength": 0.78,
@@ -155,7 +204,14 @@
   {
     "id": "side-portugal",
     "country": "portugal",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1921-12-18",
     "tier": 3,
     "strength": 0.7,
@@ -175,7 +231,14 @@
   {
     "id": "side-soviet-union",
     "country": "soviet-union",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1924-11-16",
     "tier": 3,
     "strength": 0.72,
@@ -195,7 +258,14 @@
   {
     "id": "side-hungary",
     "country": "hungary",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1902-10-12",
     "tier": 3,
     "strength": 0.7,
@@ -215,7 +285,14 @@
   {
     "id": "side-italy",
     "country": "italy",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1910-05-15",
     "tier": 3,
     "strength": 0.72,
@@ -235,7 +312,14 @@
   {
     "id": "side-spain",
     "country": "spain",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1920-08-28",
     "tier": 3,
     "strength": 0.66,
@@ -255,7 +339,14 @@
   {
     "id": "side-brazil",
     "country": "brazil",
-    "confederation": "conmebol",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1914-09-20",
     "tier": 3,
     "strength": 0.78,
@@ -275,7 +366,14 @@
   {
     "id": "side-mexico",
     "country": "mexico",
-    "confederation": "concacaf",
+    "confederations": [
+      {
+        "id": "concacaf",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1923-12-09",
     "tier": 3,
     "strength": 0.45,
@@ -295,7 +393,14 @@
   {
     "id": "side-france",
     "country": "france",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1904-05-01",
     "tier": 3,
     "strength": 0.6,
@@ -315,7 +420,14 @@
   {
     "id": "side-chile",
     "country": "chile",
-    "confederation": "conmebol",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1910-05-27",
     "tier": 3,
     "strength": 0.55,
@@ -335,7 +447,14 @@
   {
     "id": "side-switzerland",
     "country": "switzerland",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1905-02-12",
     "tier": 3,
     "strength": 0.5,
@@ -355,7 +474,14 @@
   {
     "id": "side-north-korea",
     "country": "north-korea",
-    "confederation": "afc",
+    "confederations": [
+      {
+        "id": "afc",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1956-10-07",
     "tier": 3,
     "strength": 0.4,
@@ -375,7 +501,14 @@
   {
     "id": "side-bulgaria",
     "country": "bulgaria",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1924-05-21",
     "tier": 3,
     "strength": 0.5,
@@ -395,7 +528,14 @@
   {
     "id": "side-republic-of-ireland",
     "country": "republic-of-ireland",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1924-05-28",
     "tier": 1,
     "strength": 0.5,
@@ -443,7 +583,14 @@
   {
     "id": "side-belgium",
     "country": "belgium",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1904-05-01",
     "tier": 3,
     "strength": 0.55,
@@ -463,7 +610,14 @@
   {
     "id": "side-czechoslovakia",
     "country": "czechoslovakia",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1920-08-28",
     "tier": 3,
     "strength": 0.55,
@@ -483,7 +637,14 @@
   {
     "id": "side-romania",
     "country": "romania",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1922-06-08",
     "tier": 3,
     "strength": 0.5,
@@ -503,7 +664,14 @@
   {
     "id": "side-sweden",
     "country": "sweden",
-    "confederation": "uefa",
+    "confederations": [
+      {
+        "id": "uefa",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1908-07-12",
     "tier": 3,
     "strength": 0.5,
@@ -523,7 +691,14 @@
   {
     "id": "side-peru",
     "country": "peru",
-    "confederation": "conmebol",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1927-11-01",
     "tier": 3,
     "strength": 0.5,
@@ -543,7 +718,14 @@
   {
     "id": "side-el-salvador",
     "country": "el-salvador",
-    "confederation": "concacaf",
+    "confederations": [
+      {
+        "id": "concacaf",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1921-09-14",
     "tier": 3,
     "strength": 0.35,
@@ -563,7 +745,14 @@
   {
     "id": "side-morocco",
     "country": "morocco",
-    "confederation": "caf",
+    "confederations": [
+      {
+        "id": "caf",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-D-CONF (D30): no `from`: the confederation (a regional grouping before it was founded) holds from the side's start; no change of confederation is known in the eras the game covers."
+      }
+    ],
     "from": "1957-10-19",
     "tier": 3,
     "strength": 0.35,
@@ -583,7 +772,26 @@
   {
     "id": "side-israel",
     "country": "israel",
-    "confederation": "afc",
+    "confederations": [
+      {
+        "id": "afc",
+        "until": "1974-09-01",
+        "confidence": "low",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Israel_national_football_team"
+        ],
+        "notes": "NAT-D-CONF: expelled from the AFC in 1974 (the month is a placeholder, D30); one read."
+      },
+      {
+        "id": "uefa",
+        "from": "1994-01-01",
+        "confidence": "low",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Israel_national_football_team"
+        ],
+        "notes": "NAT-D-CONF: UEFA full membership 1994; from 1974 to 1994 no confederation, so no default windows then."
+      }
+    ],
     "from": "1948-09-26",
     "tier": 3,
     "strength": 0.35,

@@ -16,6 +16,7 @@ import org.junit.jupiter.api.Test;
 import com.rndmodgames.futtoboru.BaseTest;
 import com.rndmodgames.futtoboru.engine.random.RandomSource;
 import com.rndmodgames.futtoboru.system.data.GameData;
+import com.rndmodgames.futtoboru.system.data.NationalData;
 
 /**
  * NAT-D-CONF (D88, Q-NAT-9 A): a side with no window rows of its own plays friendlies in its confederation's default
@@ -29,7 +30,8 @@ class ConfederationWindowTests extends BaseTest {
 
     private static String side(String id, String country, String confederation) {
         return "{\"id\": \"" + id + "\", \"country\": \"" + country + "\", "
-                + (confederation == null ? "" : "\"confederation\": \"" + confederation + "\", ")
+                + (confederation == null ? "" : "\"confederations\": [{\"id\": \"" + confederation
+                        + "\", \"confidence\": \"placeholder\", \"sources\": []}], ")
                 + "\"from\": \"1900-01-01\", \"tier\": 2, \"strength\": 0.5, " + SRC + "}";
     }
 
@@ -117,5 +119,35 @@ class ConfederationWindowTests extends BaseTest {
             }
             assertTrue(any65 && any75, country + " has default friendly windows in 1965 and 1975");
         }
+    }
+
+    @Test
+    void ownRowsWinOnlyForTheDatesTheyCover() {
+        AwayWindows w = shipped();
+        assertNotNull(w.friendlyWindow("england", LocalDate.of(1967, 5, 25)), "its own 1967 row");
+        assertTrue(w.friendlyWindow("england", LocalDate.of(1967, 5, 25)).confederation() == null, "own row, not a default");
+        boolean any1975 = false;
+        for (int m = 1; m <= 12; m++) {
+            NationalData.Window d = w.friendlyWindow("england", LocalDate.of(1975, m, 10));
+            any1975 |= d != null && "uefa".equals(d.confederation());
+        }
+        assertTrue(any1975, "England in 1975 falls back to the UEFA default");
+    }
+
+    @Test
+    void israelHasNoConfederationBetween1974And1994() {
+        AwayWindows w = shipped();
+        assertEquals("afc", w.national().side("israel").confederationOn(LocalDate.of(1965, 1, 1)));
+        assertNull(w.national().side("israel").confederationOn(LocalDate.of(1980, 1, 1)));
+        assertEquals("uefa", w.national().side("israel").confederationOn(LocalDate.of(1995, 1, 1)));
+        for (int m = 1; m <= 12; m++) {
+            assertNull(w.friendlyWindow("israel", LocalDate.of(1980, m, 10)), "no default windows in 1980");
+        }
+    }
+
+    private static AwayWindows shipped() {
+        GameData data = GameData.load(BASE);
+        assertTrue(data.getReport().getErrors().isEmpty(), data.getReport().getErrors().toString());
+        return AwayWindows.of(data);
     }
 }

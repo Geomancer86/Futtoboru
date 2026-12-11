@@ -947,7 +947,10 @@ public class GameData {
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        spec("national_side", "id", "str!", "country", "ref:country!", "confederation", "str!", "from", "date", "tier", "int!", "strength", "num!",
+        // NAT-D-CONF: a side's confederation by date (`until` exclusive); none on a day = no default windows then
+        spec("confederation_membership", "id", "str!", "from", "date", "until", "date", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_side", "id", "str!", "country", "ref:country!", "confederations", "list:confederation_membership!", "from", "date", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "nameHistory", "list:competition_name",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");

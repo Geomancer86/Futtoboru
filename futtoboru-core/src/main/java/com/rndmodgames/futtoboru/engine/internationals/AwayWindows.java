@@ -208,15 +208,16 @@ public final class AwayWindows {
      * with no window row of its own, so a body's researched rows always win. Null when there is none.
      */
     NationalData.Window confederationWindow(String country, LocalDate day, String kind) {
-        if (national == null || country == null || hasOwnFriendlyRows(country)) {
+        if (national == null || country == null || hasOwnFriendlyRows(country, day)) {
             return null;
         }
         NationalData.Side side = national.side(country);
-        if (side == null || side.confederation() == null || !side.existsOn(day)) {
-            return null;
+        String confederation = side == null || !side.existsOn(day) ? null : side.confederationOn(day);
+        if (confederation == null) {
+            return null; // no confederation that day (e.g. Israel 1974-94): no default windows
         }
         NationalData.Window any = null;
-        for (NationalData.Window w : national.confederationWindows(side.confederation(), day)) {
+        for (NationalData.Window w : national.confederationWindows(confederation, day)) {
             if (!inSlot(w, day)) {
                 continue;
             }
@@ -230,11 +231,11 @@ public final class AwayWindows {
         return any;
     }
 
-    /** Whether any body of {@code country} has a friendly or tour window row of its own, on any day. */
-    boolean hasOwnFriendlyRows(String country) {
+    /** Whether a body of {@code country} has a friendly or tour window row of its own that covers {@code day}. */
+    boolean hasOwnFriendlyRows(String country, LocalDate day) {
         for (Map.Entry<String, String> body : bodyCountry.entrySet()) {
-            if (country.equals(body.getValue()) && (national.hasWindows(body.getKey(), AiWindows.KIND_FRIENDLY)
-                    || national.hasWindows(body.getKey(), AiWindows.KIND_TOUR))) {
+            if (country.equals(body.getValue()) && (national.hasWindows(body.getKey(), AiWindows.KIND_FRIENDLY, day)
+                    || national.hasWindows(body.getKey(), AiWindows.KIND_TOUR, day))) {
                 return true;
             }
         }
@@ -261,7 +262,7 @@ public final class AwayWindows {
                 }
             }
         }
-        if (held != null || hasOwnFriendlyRows(country)) {
+        if (held != null || hasOwnFriendlyRows(country, day)) {
             return held;
         }
         NationalData.Window w = confederationWindow(country, day, AiWindows.KIND_FRIENDLY);
