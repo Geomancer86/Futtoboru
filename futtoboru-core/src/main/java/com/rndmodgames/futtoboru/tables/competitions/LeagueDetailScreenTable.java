@@ -1,5 +1,7 @@
 package com.rndmodgames.futtoboru.tables.competitions;
 
+import com.rndmodgames.futtoboru.tables.widgets.MarkedText;
+import com.rndmodgames.futtoboru.engine.messages.LetterTokens;
 import com.rndmodgames.futtoboru.ui.SideBySide;
 import com.rndmodgames.futtoboru.ui.UiScale;
 import com.rndmodgames.futtoboru.ui.UiScroll;
@@ -288,11 +290,13 @@ public class LeagueDetailScreenTable extends VisTable {
                     String championName = champion != null ? champion.getName() : LanguageModLoader.getValue("unknown");
                     VisTable historyRow = new VisTable();
                     historyRow.add(CompetitionUi.dim(seasonInfo)).width(UiTheme.size("col.label")).left();
-                    VisLabel champ = new WrapLabel(LanguageModLoader.format("competitions_champion", championName));
-                    champ.setColor(UiTheme.color("state.winner"));
-                    historyRow.add(champ).width(UiTheme.size("col.club")).left();
+                    // UXP-17: the champion and the runner-up are club links
+                    String championMark = champion != null ? LetterTokens.club(champion) : championName;
+                    historyRow.add(MarkedText.line(currentGame, LanguageModLoader.format("competitions_champion", championMark),
+                            "state.winner", "leagueChampion", MarkedText.via(menuManager))).width(UiTheme.size("col.club")).left();
                     if (runnerUp != null) {
-                        historyRow.add(new WrapLabel(LanguageModLoader.format("competitions_runner_up", runnerUp.getName()))).left();
+                        historyRow.add(MarkedText.line(currentGame, LanguageModLoader.format("competitions_runner_up",
+                                LetterTokens.club(runnerUp)), "text.primary", "leagueRunnerUp", MarkedText.via(menuManager))).left();
                     }
                     contentTable.add(historyRow).padLeft(pad).padTop(UiTheme.space("xxs")).fill(false, false).row();
                 }

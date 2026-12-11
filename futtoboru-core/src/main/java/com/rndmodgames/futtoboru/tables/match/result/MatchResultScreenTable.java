@@ -1549,8 +1549,12 @@ public class MatchResultScreenTable extends VisTable {
         if (line == null) {
             return false;
         }
-        VisLabel label = new WrapLabel(LanguageModLoader.format("match_why_line", club.getName(), line));
-        label.setWrap(true);
+        // UXP-17: the club is a link
+        com.badlogic.gdx.scenes.scene2d.Actor label = com.rndmodgames.futtoboru.tables.widgets.MarkedText.line(
+                game.getSession().getGame(), LanguageModLoader.format("match_why_line",
+                        com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club), line), "text.primary",
+                "match-why-line", com.rndmodgames.futtoboru.tables.widgets.MarkedText.via(
+                        game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager()));
         table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
         return true;
     }
@@ -1565,10 +1569,12 @@ public class MatchResultScreenTable extends VisTable {
             int days = injury.getDaysOut() != null ? injury.getDaysOut() : 0;
             String out = days > 0 ? LanguageModLoader.format("match_hurt_days", GameFormat.integer(days))
                     : LanguageModLoader.getValue("match_hurt_fit");
-            VisLabel label = new WrapLabel(LanguageModLoader.format("match_hurt_line", club.getName(),
-                    name != null ? name : "?", kind, out));
-            label.setColor(UiTheme.color("state.warning"));
-            label.setWrap(true);
+            com.badlogic.gdx.scenes.scene2d.Actor label = com.rndmodgames.futtoboru.tables.widgets.MarkedText.line(
+                    game.getSession().getGame(), LanguageModLoader.format("match_hurt_line",
+                            com.rndmodgames.futtoboru.engine.messages.LetterTokens.club(club),
+                            name != null ? name : "?", kind, out), "state.warning", "match-hurt-line",
+                    com.rndmodgames.futtoboru.tables.widgets.MarkedText.via(
+                            game.getGameEngine() == null ? null : game.getGameEngine().getMainMenuManager()));
             table.add(label).width(CompetitionUi.PARAGRAPH_WIDTH).left().padTop(UiTheme.space("xxs")).row();
         }
         return true;
