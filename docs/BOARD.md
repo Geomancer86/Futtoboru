@@ -13,8 +13,8 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 | UXP-15b Letter consequence lines, rest (B3 next 1) | BOOK3PRO | `b3/UXP-15b` | 2026-12-10 |
 | FIX-RED-1210c (4 screen reds on develop) | BOOK3PRO | `b3/FIX-RED-1210c` | 2026-12-10 |
+| UXP-21 New career, Load, Settings (B3 next 1) | BOOK3PRO | `b3/UXP-21` | 2026-12-10 |
 | UXP-20 Last letter notes + browser links (B3 next 1) | BOOK3PRO | `b3/UXP-20` | 2026-12-10 |
-| UXP-19 Committee members as people (B3 next 1) | BOOK3PRO | `b3/UXP-19` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
