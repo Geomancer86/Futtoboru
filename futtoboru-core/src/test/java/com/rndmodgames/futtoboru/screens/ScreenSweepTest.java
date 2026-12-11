@@ -528,7 +528,9 @@ class ScreenSweepTest {
                 if (text.contains("???") || NULL_WORD.matcher(text).find()) {
                     add(findings, seen, where + ": (d) label shows \"" + text + "\": " + describe(actor));
                 } else if (!bundleValues.contains(text)
-                        && (KEY_LIKE.matcher(text).matches() || bundle.containsKey(text))) {
+                        && (KEY_LIKE.matcher(text).matches()
+                                // FIX-CALLUP: a word of running prose (a letter wrapped word by word) may spell a key ("selection")
+                                || (bundle.containsKey(text) && !inside(actor, "HorizontalFlowGroup")))) {
                     add(findings, seen, where + ": (d) raw bundle key \"" + text + "\": " + describe(actor));
                 }
             }
