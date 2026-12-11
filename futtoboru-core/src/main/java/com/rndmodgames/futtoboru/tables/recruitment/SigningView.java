@@ -147,6 +147,11 @@ public final class SigningView {
         t.add(steps).left().growX().row();
         t.add(MarkedText.line(save, where(save, buyer, seller, man, step, name), "text.secondary", WHERE, open)).left()
                 .growX().row();
+        if (step != Step.HIM || seller != null) { // UXP-31: the era's form of the deal (the free man's is in his form)
+            VisLabel era = line(SigningNote.eraForm(save, buyer, seller, day), "text.muted");
+            era.setName(SigningForm.ERA_FORM);
+            t.add(era).left().growX().row();
+        }
         switch (step) {
             case TARGET:
                 target(t, save, buyer, seller, man, today, st, refresh);
@@ -218,7 +223,8 @@ public final class SigningView {
     }
 
     /** where things stand, in words, and why */
-    private static String where(SaveGame save, Club buyer, Club seller, Player man, Step step, String name) {
+    private static String where(SaveGame save, Club buyer, Club seller, Player man, Step step, String plain) {
+        String name = LetterTokens.player(man, plain); // UXP-31: the man is a link too
         String stars = FairOffer.starsText(man);
         if (seller == null) {
             switch (step) {
