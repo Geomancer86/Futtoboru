@@ -14,7 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UXP-27 Last menu screens: job board, applications, club browser, authorities, national desk | BOOK3PRO | `b3/UXP-27` | 2026-12-11 |
 | FIX-NATSQ National men in no squad (tools/data red) | BOOK3PRO | `b3/FIX-NATSQ` | 2026-12-11 |
 | UXP-29 (UI pass: Job offer, Country, League/Cup draw) | BOOK3PRO | `b3/UXP-29` | 2026-12-11 |
-| UXP-31 (UI pass: signing negotiation, SigningForm/SigningView) | BOOK3PRO | `b3/UXP-31` | 2026-12-11 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
 **Producer 6 Dec: B3 runs a polish round like the Season 2.5 patch (fixes, QoL, features, UI/UX) and fleshes out the ECS
