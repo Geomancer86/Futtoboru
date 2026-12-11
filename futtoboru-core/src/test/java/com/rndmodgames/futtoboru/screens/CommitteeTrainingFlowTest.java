@@ -76,7 +76,7 @@ class CommitteeTrainingFlowTest extends SaveScreenHarness {
         open(GameScreenId.COMMITTEE);
         List<TextButton> puts = buttons(t("motion_put"));
         assertFalse(puts.get(0).isDisabled(), "the wage band's button is on");
-        assertFalse(text(stage().getRoot()).contains(t("motion_minutes")), "no minute book before a motion");
+        assertTrue(text(stage().getRoot()).contains(t("uxp_com_no_minutes")), "UXP-12: the empty minute book says what will come");
 
         // Cancel: the question was asked and nothing changed
         pressAndFrame(puts.get(0));
