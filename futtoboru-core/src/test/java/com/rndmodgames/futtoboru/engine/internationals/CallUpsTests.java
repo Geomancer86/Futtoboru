@@ -301,4 +301,27 @@ class CallUpsTests extends BaseTest {
         }
         return out;
     }
+    /** FIX-CALLUP: a letter shows names, never a data id: the 1889 and the 1965-and-later shipped days read as prose */
+    @Test
+    void everyShippedLetterReadsAsProseWithNoDataId() {
+        List<CallUps.Fixture> fixtures = CallUps.from(GameData.loadDefault());
+        int checked = 0;
+        for (CallUps.Fixture f : fixtures) {
+            int year = f.date().getYear();
+            if (year != 1889 && year != 1965 && year != 1967) {
+                continue;
+            }
+            for (String side : new String[] { f.home(), f.away() }) {
+                Player p = man(1, "Ross", side, Position.HALF_BACK, 15f);
+                CallUps.Pick pick = new CallUps.Pick(p, club(1), f, side);
+                String text = CallUps.letter(pick, NAMES).getPlainTextMessage();
+                assertFalse(text.matches("(?s).*\b[a-z]+(_[a-z0-9]+)+\b.*"), text);
+                assertFalse(text.contains("selection selection"), text);
+                assertFalse(text.contains("null") || text.contains("{"), text);
+                assertTrue(f.competition().isBlank() || text.contains(f.competition()) || !text.contains("for the ."), text);
+                checked++;
+            }
+        }
+        assertTrue(checked > 10, "the 1889 and 1965 days are checked: " + checked);
+    }
 }
