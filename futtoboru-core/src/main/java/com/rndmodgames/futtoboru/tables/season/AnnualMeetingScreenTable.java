@@ -506,11 +506,20 @@ public class AnnualMeetingScreenTable extends VisTable {
         if (AnnualMeetingRecord.VOTE_OUT.equals(page.vote)) {
             return "out";
         }
-        if (AnnualMeetingRecord.VOTE_OUT.equals(page.secondBallot) || AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot)) {
+        // FIX-1890: a second ballot only at a meeting that formed a second division by the data's rule (LG-1892b)
+        if (page.secondDivisionClubs != null && (AnnualMeetingRecord.VOTE_OUT.equals(page.secondBallot)
+                || AnnualMeetingRecord.VOTE_ELECTED.equals(page.secondBallot))) {
             return "second";
         }
         if (page.companyLine() != null) {
             return "company";
+        }
+        // FIX-1890: the vote in the era's words: a retiring member stands for re-election, an applicant for election
+        if (AnnualMeetingRecord.VOTE_REELECTED.equals(page.vote)) {
+            return "reelection";
+        }
+        if (AnnualMeetingRecord.VOTE_ELECTED.equals(page.vote)) {
+            return "election";
         }
         if (page.vote != null && !AnnualMeetingRecord.VOTE_NONE.equals(page.vote)) {
             return "seat";
@@ -521,8 +530,10 @@ public class AnnualMeetingScreenTable extends VisTable {
     private static String motionKey(String kind) {
         switch (kind) {
         case "out": return "uxp28_agm_motion_out";
-        case "second": return "uxp28_agm_motion_second";
+        case "second": return "fix1890_agm_motion_second_ballot"; // FIX-1890: names no division
         case "company": return "uxp28_agm_motion_company";
+        case "reelection": return "fix1890_agm_motion_reelection";
+        case "election": return "fix1890_agm_motion_election";
         case "seat": return "uxp28_agm_motion_seat";
         default: return "uxp28_agm_motion_terms";
         }
@@ -533,6 +544,8 @@ public class AnnualMeetingScreenTable extends VisTable {
         case "out": return "uxp28_agm_stake_out";
         case "second": return "uxp28_agm_stake_second";
         case "company": return "uxp28_agm_stake_company";
+        case "reelection":
+        case "election":
         case "seat": return "uxp28_agm_stake_seat";
         default: return "uxp28_agm_stake_terms";
         }
