@@ -9,7 +9,11 @@ Adds to the staged `seasons/1967/season.json` (the continent's shell, one file p
     (a club the research could not resolve to an id, `*-unresolved`, is left out: no identity, no record);
   * the calendar copies 1966's (the Copa Argentina block rides along) with the Metropolitano's printed opening, 3 March
     1967 (RSSSF arg67), and the Nacional's last day, 17 December 1967;
-  * the regional leagues keep their 1966 clubs (names only, ARG67-07) with 1967's champion where the research reads it.
+  * the regional leagues keep their 1966 clubs (names only, ARG67-07) with 1967's champion where the research reads it;
+  * ARG67-21: a regional league whose 1967 first division is printed in full (`regional_members_*.csv`, a final table)
+    gets that list as its edition, every club in the world (Liga Mendocina, RSSSF arg-mendoza1967). A printed club with
+    only an `-ar-unresolved` research id gets the club record of `RESOLVED` (from `proposed/new_clubs.json`, printed
+    name and source); a list with a club left unresolved is not used (a partial list would play as a full league).
 Idempotent: a second run rewrites the same bytes.
 """
 from __future__ import annotations
@@ -31,6 +35,73 @@ CHAMPIONS = {  # the 1967 champions of RP-ARG65REG2 (reads in `leagues_1965_72_R
     "liga-del-sur-primera": "Huracan of Ingeniero White (the club notes of the 1966 edition)",
     "liga-saltena-primera": "Juventud Antoniana (the club notes of the 1966 edition)",
 }
+YEAR = "1967"
+MEMBERS = "regional_members_*.csv"  # ARG67-21: printed first-division tables of the regional leagues (RB3-ARG-REG67B ...)
+# ARG67-21: research ids left `-ar-unresolved` that name one printed club of a member list -> the club record's id
+RESOLVED = {"boca-juniors-mendoza-ar-unresolved": "boca-juniors-mendoza"}
+GAMEDATA = HERE.parents[1] / "futtoboru-core" / "src" / "main" / "resources" / "gamedata"
+
+
+def _first_divisions(staging: Path) -> dict:
+    """A regional body's id (and a competition's own id) -> its level-1 LEAGUE competition record."""
+    rows = []
+    for f in [staging / "competitions.json", *sorted(GAMEDATA.glob("*/competitions.json"))]:
+        rows += [r for r in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else []) if isinstance(r, dict)]
+    out = {}
+    for r in rows:
+        if r.get("type") == "LEAGUE" and r.get("level") == 1 and r.get("authority"):
+            out.setdefault(r["authority"], r)
+            out.setdefault(r["id"], r)
+    return out
+
+
+def member_editions(staging: Path = STAGING, year: str = YEAR, write_clubs: bool = True) -> list:
+    """ARG67-21: one full edition per regional league whose `year` first division a staged member CSV prints, the clubs
+    in table order. Adds the record of a `RESOLVED` club to staging's clubs.json when it is missing."""
+    comps = _first_divisions(staging)
+    by_league = {}
+    for f in sorted(staging.glob(MEMBERS)):
+        for r in csv.DictReader(f.open(encoding="utf-8")):
+            if r.get("season") == year and r.get("confidence") != "differs":
+                by_league.setdefault(r["league_id"], []).append(r)
+    clubs = json.loads((staging / "clubs.json").read_text(encoding="utf-8"))
+    have = {c["id"] for c in clubs}
+    for f in GAMEDATA.glob("*/clubs.json"):
+        have |= {c["id"] for c in json.loads(f.read_text(encoding="utf-8"))}
+    new_clubs = {r["id"]: r for r in json.loads((staging / "proposed" / "new_clubs.json").read_text(encoding="utf-8"))}
+    out, added = [], []
+    for league, rows in sorted(by_league.items()):
+        comp = comps.get(league)
+        if comp is None:
+            continue
+        rows.sort(key=lambda r: int(r.get("position") or 0))
+        ids = [RESOLVED.get(r["club_id"], r["club_id"]) for r in rows]
+        if any(i.endswith("-unresolved") for i in ids):
+            continue
+        for raw, cid in zip((r["club_id"] for r in rows), ids):
+            if cid in have:
+                continue
+            src = new_clubs.get(raw)
+            if src is None:
+                raise SystemExit(f"no club record for {cid} ({raw})")
+            rec = {"id": cid, "name": src["name"], "country": "argentina", "origin": "other", "sources": src["sources"],
+                   "notes": (f"ARG67-21 (D85): printed '{rows[ids.index(cid)]['club']}' in the {comp['name']} {year} final table "
+                             f"({src['sources'][0]}; research id {raw}, RB3-ARG-REG67B, one read: unverified). Province "
+                             f"{src.get('province') or 'not printed'}; town, founding, colours and ground not printed. "
+                             f"Research note: {src.get('notes', '')}")}
+            clubs.append(rec)
+            have.add(cid)
+            added.append(cid)
+        srcs = list(dict.fromkeys(r["source"] for r in rows))
+        champ = rows[0]
+        out.append(edition(f"{comp['id']}-{year}", comp["id"], f"{year} {comp['name']}", ids, srcs,
+                           f"ARG67-21 (D85): the {len(ids)} clubs of the printed {year} first-division final table, in table "
+                           f"order ({', '.join(srcs)}; RB3-ARG-REG67B, one read: unverified); champion {champ['club']} "
+                           f"({champ['points']} points from {champ['played']}). Every club is in the world, so the league "
+                           "is played in full."))
+    if added and write_clubs:
+        st.write(staging / "clubs.json", clubs)
+    return out
 
 
 def _csv_ids(staging: Path, pattern: str) -> list:
@@ -84,7 +155,9 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         r["notes"] = ("ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967)"
                       + (f"; champion 1967: {champ}." if champ else "; the 1967 champion is not read for this league."))
         doc["editions"].append(r)
-    cal = next(copy.deepcopy(x) for x in s66["countryCalendars"] if x["country"] == "argentina")
+    for r in member_editions(staging, write_clubs=write):  # ARG67-21: a printed full list replaces a names-only edition
+        doc["editions"] = [e for e in doc["editions"] if e.get("competition") != r["competition"]] + [r]
+    cal =next(copy.deepcopy(x) for x in s66["countryCalendars"] if x["country"] == "argentina")
     cal["league"]["opens"] = {"onOrAfter": "03-03", "weekday": "friday", "confidence": "unverified", "source": RSSSF,
                               "notes": "First Metropolitano match printed 1967-03-03 (RSSSF arg67; RP-ARG67). Weekday is the calendar day of that date, not a printed rule."}
     cal["league"]["closes"] = {"onOrBefore": "12-17", "weekday": "sunday", "confidence": "unverified", "source": RSSSF,

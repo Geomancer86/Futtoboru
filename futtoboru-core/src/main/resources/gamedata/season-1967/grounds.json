@@ -1,5 +1,14 @@
 [
   {
+    "id": "andes-talleres-mendoza-ground",
+    "name": "Andes Talleres (Mendoza) ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for andes-talleres-mendoza 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "argentinos-del-norte-salta-1965-ground",
     "name": "Argentinos del Norte ground",
     "capacity": 6000,
@@ -9,6 +18,24 @@
     "notes": "Generated ground for argentinos-del-norte-salta-1965 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
+    "id": "atletico-argentino-mendoza-ground",
+    "name": "Atlético Argentino (Mendoza) ground",
+    "capacity": 5500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for atletico-argentino-mendoza 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "boca-juniors-mendoza-ground",
+    "name": "Boca Juniors (Mendoza) ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for boca-juniors-mendoza 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
     "id": "club-atletico-general-paz-juniors-ground",
     "name": "General Paz Juniors ground",
     "capacity": 5500,
@@ -16,6 +43,42 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated ground for club-atletico-general-paz-juniors 1967 (ARG67-08, D30): capacity 5500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "club-deportivo-maipu-ground",
+    "name": "Deportivo Maipú ground",
+    "capacity": 5000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for club-deportivo-maipu 1967 (ARG67-08, D30): capacity 5000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "gutierrez-sport-club-mendoza-ground",
+    "name": "Gutiérrez Sport Club (Mendoza) ground",
+    "capacity": 6000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for gutierrez-sport-club-mendoza 1967 (ARG67-08, D30): capacity 6000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "huracan-las-heras-mendoza-ground",
+    "name": "Huracán Las Heras (Mendoza) ground",
+    "capacity": 7000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for huracan-las-heras-mendoza 1967 (ARG67-08, D30): capacity 7000 by strength band 4; no source names the 1967 ground. Replace when research finds it."
+  },
+  {
+    "id": "lujan-sport-club-mendoza-ground",
+    "name": "Luján Sport Club ground",
+    "capacity": 6500,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html"
+    ],
+    "notes": "Generated ground for lujan-sport-club-mendoza 1967 (ARG67-08, D30): capacity 6500 by strength band 4; no source names the 1967 ground. Replace when research finds it."
   },
   {
     "id": "penarol-san-juan-1965-ground",
