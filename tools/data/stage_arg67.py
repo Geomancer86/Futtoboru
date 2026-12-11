@@ -75,6 +75,8 @@ def member_editions(staging: Path = STAGING, year: str = YEAR, write_clubs: bool
         if comp is None:
             continue
         rows.sort(key=lambda r: int(r.get("position") or 0))
+        if not _full_table(rows):
+            continue  # ARG67-23 (D31): champion/runner-up facts (no played or points), not a club list: names only stays
         ids = [RESOLVED.get(r["club_id"], r["club_id"]) for r in rows]
         if any(i.endswith("-unresolved") for i in ids):
             continue
@@ -102,6 +104,13 @@ def member_editions(staging: Path = STAGING, year: str = YEAR, write_clubs: bool
     if added and write_clubs:
         st.write(staging / "clubs.json", clubs)
     return out
+
+
+def _full_table(rows: list) -> bool:
+    """ARG67-23: rows print a whole final table (every club with its matches and points, positions 1..n), not only the
+    champion and runner-up of a champions list."""
+    return (len(rows) > 2 and all((r.get("played") or "").strip() and (r.get("points") or "").strip() for r in rows)
+            and [int(r.get("position") or 0) for r in rows] == list(range(1, len(rows) + 1)))
 
 
 def _csv_ids(staging: Path, pattern: str) -> list:
