@@ -3,8 +3,6 @@ package com.rndmodgames.futtoboru.engine.internationals;
 import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Map;
-import java.util.TreeMap;
 import java.util.function.BiPredicate;
 import java.util.function.Function;
 
@@ -64,7 +62,7 @@ public final class NationalFriendlies {
         if (mine == null || w.national() == null || date == null) {
             return out;
         }
-        for (String country : new TreeMap<>(invert(w.bodyCountry())).keySet()) {
+        for (String country : w.windowCountries()) {
             if (!country.equals(mine) && window(w, country, date) != null && exists(country, date)) {
                 out.add(country);
             }
@@ -182,28 +180,7 @@ public final class NationalFriendlies {
 
     /** The first friendly/tour window of any body of {@code country} open on {@code day}, or null. */
     static NationalData.Window window(AwayWindows windows, String country, LocalDate day) {
-        if (windows.national() == null) {
-            return null;
-        }
-        NationalData.Window held = null;
-        for (Map.Entry<String, String> e : windows.bodyCountry().entrySet()) {
-            if (!e.getValue().equals(country)) {
-                continue;
-            }
-            for (NationalData.Window w : windows.national().windows(e.getKey(), day)) {
-                if ((AiWindows.KIND_FRIENDLY.equals(w.kind()) || AiWindows.KIND_TOUR.equals(w.kind()))
-                        && AwayWindows.inSlot(w, day) && (held == null || w.id().compareTo(held.id()) < 0)) {
-                    held = w;
-                }
-            }
-        }
-        return held;
-    }
-
-    private static Map<String, String> invert(Map<String, String> bodyCountry) {
-        Map<String, String> out = new TreeMap<>();
-        bodyCountry.forEach((b, c) -> out.put(c, b));
-        return out;
+        return windows.friendlyWindow(country, day);
     }
 
     private static boolean exists(String country, LocalDate day) {

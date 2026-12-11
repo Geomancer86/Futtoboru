@@ -917,7 +917,7 @@ public class GameData {
                 "notes", "str");
         spec("edition_group", "group", "str!", "teams", "refs:country!");
         // NAT-02 (2.3): the dated slots in which a body may play friendlies or tour
-        spec("national_window", "id", "str!", "body", "str!", "from", "date!", "until", "date",
+        spec("national_window", "id", "str!", "body", "str", "confederation", "str", "from", "date!", "until", "date",
                 "kind", "enum:window_kind!", "months", "nums", "dates", "strs", "assembleDays", "int!",
                 "releaseDays", "int!", "maxMatches", "int", "confidence", "enum:data_confidence!",
                 "sources", "strs!", "notes", "str");
@@ -947,7 +947,10 @@ public class GameData {
         spec("tournament_fixture", "id", "str!", "competition", "str!", "stage", "str!", "group", "str", "date", "date!",
                 "home", "ref:country", "away", "ref:country", "homeSlot", "str", "awaySlot", "str", "venue", "str!",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
-        spec("national_side", "id", "str!", "country", "ref:country!", "from", "date", "tier", "int!", "strength", "num!",
+        // NAT-D-CONF: a side's confederation by date (`until` exclusive); none on a day = no default windows then
+        spec("confederation_membership", "id", "str!", "from", "date", "until", "date", "confidence",
+                "enum:data_confidence!", "sources", "strs!", "notes", "str");
+        spec("national_side", "id", "str!", "country", "ref:country!", "confederations", "list:confederation_membership!", "from", "date", "tier", "int!", "strength", "num!",
                 "colours", "strs", "homeGrounds", "strs", "standingSquad", "strs",
                 "nameHistory", "list:competition_name",
                 "confidence", "enum:data_confidence!", "sources", "strs!", "notes", "str");
@@ -3664,6 +3667,9 @@ public class GameData {
             return;
         case "national_window":
             checkSourced(v, where);
+            if (v.has("body") == v.has("confederation")) {
+                report.error(where, "give `body` or `confederation` (a default window), one of them");
+            }
             if (v.has("until") && v.getString("until", "").compareTo(v.getString("from", "")) <= 0) {
                 report.error(where, "`until` is not after `from`");
             }

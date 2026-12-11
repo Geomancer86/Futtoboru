@@ -861,5 +861,276 @@
     "confidence": "placeholder",
     "sources": [],
     "notes": "NAT-D-WIN (D88): placeholder (D30) end-of-season friendly window; no sourced dates for this body and year."
+  },
+  {
+    "id": "win-conf-uefa-prewar-friendly",
+    "confederation": "uefa",
+    "from": "1900-01-01",
+    "until": "1946-01-01",
+    "kind": "friendly",
+    "months": [
+      4,
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a UEFA side with no window rows of its own (prewar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-uefa-postwar-friendly",
+    "confederation": "uefa",
+    "from": "1946-01-01",
+    "until": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      4,
+      5,
+      10,
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a UEFA side with no window rows of its own (postwar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-uefa-modern-friendly",
+    "confederation": "uefa",
+    "from": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      5,
+      9,
+      10,
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a UEFA side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-conmebol-prewar-friendly",
+    "confederation": "conmebol",
+    "from": "1900-01-01",
+    "until": "1946-01-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CONMEBOL side with no window rows of its own (prewar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-conmebol-postwar-friendly",
+    "confederation": "conmebol",
+    "from": "1946-01-01",
+    "until": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CONMEBOL side with no window rows of its own (postwar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-conmebol-modern-friendly",
+    "confederation": "conmebol",
+    "from": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      6,
+      9,
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CONMEBOL side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-concacaf-prewar-friendly",
+    "confederation": "concacaf",
+    "from": "1900-01-01",
+    "until": "1946-01-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CONCACAF side with no window rows of its own (prewar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-concacaf-postwar-friendly",
+    "confederation": "concacaf",
+    "from": "1946-01-01",
+    "until": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CONCACAF side with no window rows of its own (postwar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-concacaf-modern-friendly",
+    "confederation": "concacaf",
+    "from": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      2,
+      3,
+      6,
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CONCACAF side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-caf-prewar-friendly",
+    "confederation": "caf",
+    "from": "1900-01-01",
+    "until": "1946-01-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CAF side with no window rows of its own (prewar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-caf-postwar-friendly",
+    "confederation": "caf",
+    "from": "1946-01-01",
+    "until": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CAF side with no window rows of its own (postwar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-caf-modern-friendly",
+    "confederation": "caf",
+    "from": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      6,
+      9,
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a CAF side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-afc-prewar-friendly",
+    "confederation": "afc",
+    "from": "1900-01-01",
+    "until": "1946-01-01",
+    "kind": "friendly",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a AFC side with no window rows of its own (prewar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-afc-postwar-friendly",
+    "confederation": "afc",
+    "from": "1946-01-01",
+    "until": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a AFC side with no window rows of its own (postwar); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
+  },
+  {
+    "id": "win-conf-afc-modern-friendly",
+    "confederation": "afc",
+    "from": "1975-01-01",
+    "kind": "friendly",
+    "months": [
+      3,
+      6,
+      9,
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a AFC side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
   }
 ]

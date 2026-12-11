@@ -1090,12 +1090,17 @@ SPECS = {
                            "notes": ("str", False)},
     "edition_group": {"group": ("str", True), "teams": ("refs:country", True)},
     # NAT-02 (NATIONAL_SIDES 2.3): the dated slots in which a body may play friendlies or tour
-    "national_window": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
+    "national_window": {"id": ("str", True), "body": ("str", False),
+                        # NAT-D-CONF (Q-NAT-9 A): a confederation's default window instead of a body's
+                        "confederation": ("str", False), "from": ("date", True), "until": ("date", False),
                         "kind": ("enum:window_kind", True), "months": ("nums", False), "dates": ("strs", False),
                         "assembleDays": ("int", True), "releaseDays": ("int", True), "maxMatches": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # NAT-02 (NATIONAL_SIDES 2.5): the national job of a body from a day
+    "confederation_membership": {"id": ("str", True), "from": ("date", False), "until": ("date", False),
+                                 "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
+                                 "notes": ("str", False)},
     "national_posts": {"id": ("str", True), "body": ("str", True), "from": ("date", True), "until": ("date", False),
                        "posts": ("list:national_post", True), "budget": ("obj:national_budget", False),
                        "dualRole": ("enum:dual_role", True), "friendlyRule": ("enum:friendly_rule", True),
@@ -1131,6 +1136,7 @@ SPECS = {
                            "venue": ("str", True), "confidence": ("enum:data_confidence", True),
                            "sources": ("strs", True), "notes": ("str", False)},
     "national_side": {"id": ("str", True), "country": ("ref:country", True), "from": ("date", False),
+                      "confederations": ("list:confederation_membership", True),
                       "tier": ("int", True),
                       "strength": ("num", True), "colours": ("strs", False), "homeGrounds": ("strs", False),
                       "standingSquad": ("strs", False), "confidence": ("enum:data_confidence", True),
@@ -3143,6 +3149,8 @@ def check_national_windows(data, where: str, rep: Report):
         seen.add(r.get("id"))
         if _dated(r.get("until")) and _dated(r.get("from")) and date_key(r["until"]) <= date_key(r["from"]):
             rep.error(w, f"`until` {r['until']} is not after `from` {r['from']}")
+        if ("body" in r) == ("confederation" in r):
+            rep.error(w, "give `body` or `confederation` (a default window), one of them")
         months, days = r.get("months"), r.get("dates")
         if bool(months) == bool(days):
             rep.error(w, "give `months` or `dates`, one of them")
@@ -3157,7 +3165,7 @@ def check_national_windows(data, where: str, rep: Report):
                 rep.error(f"{w}.{k}", "not negative")
         if isinstance(r.get("maxMatches"), int) and r["maxMatches"] < 1:
             rep.error(f"{w}.maxMatches", "one or more")
-    _body_rows(data, where, rep, lambda r: (r.get("body"), r.get("kind")))
+    _body_rows(data, where, rep, lambda r: (r.get("body") or "confederation:" + str(r.get("confederation")), r.get("kind")))
 
 
 def check_national_posts(data, where: str, rep: Report):
@@ -3232,6 +3240,13 @@ def check_national_sides(data, where: str, rep: Report):
         if r.get("country") in countries:
             rep.error(w, f"`{r.get('country')}` has two sides")
         countries.add(r.get("country"))
+        spells = [m for m in r.get("confederations") or [] if isinstance(m, dict)]
+        if not spells:
+            rep.error(w, f"side `{r.get('id')}` has no `confederations` (its default friendly windows come from them)")
+        dated = sorted(spells, key=lambda m: date_key(m["from"]) if _dated(m.get("from")) else ())
+        for a, b in zip(dated, dated[1:]):
+            if not _dated(a.get("until")) or not _dated(b.get("from")) or date_key(a["until"]) > date_key(b["from"]):
+                rep.error(w, f"side `{r.get('id')}`: confederation spells `{a.get('id')}` and `{b.get('id')}` overlap")
         if isinstance(r.get("tier"), int) and not 1 <= r["tier"] <= 4:
             rep.error(f"{w}.tier", "must be 1 to 4")
         if is_num(r.get("strength")) and not 0 <= r["strength"] <= 1:
