@@ -14,7 +14,6 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 | UXP-15 Letter consequence lines (B3 next 1) | BOOK3PRO | `b3/UXP-15` | 2026-12-10 |
 | UXP-16 Personal details (B3 next 1) | BOOK3PRO | `b3/UXP-16` | 2026-12-10 |
 | RES-05 (ticker result 1440p, 4K sweep) | BOOK3PRO | `b3/RES-05` | 2026-12-10 |
-| UXP-14 Cup detail + Statistics (B3 next 1) | BOOK3PRO | `b3/UXP-14` | 2026-12-10 |
 | FIX-HOME65-TABLE (D31: Home1965WeekTests table line; combined-run fork death) | BOOK3PRO | `b3/FIX-HOME65-TABLE` | 2026-12-10 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
