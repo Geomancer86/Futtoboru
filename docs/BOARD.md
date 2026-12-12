@@ -163,11 +163,21 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | ARG67-27 (D85: the 25 Torneo Regional clubs missing 1967-72 per RB3-ARG-REGALL (1970 excepted): clubs + entries + 1972 4th-place stage) | BOOK3PRO | `b3/ARG67-27` | 2026-12-11 |
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
+| NAT-D-CSUR (D88: Chile/Peru/Paraguay windows 1965-72 from printed dates, managers 1965-89, posts/windows for the five new CONMEBOL sides) | BOOK3PRO | `b3/NAT-D-CSUR` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
 |---|---|---|
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
+
+## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
+Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
+| Card | What | Model | Done when |
+|---|---|---|---|
+| SPD-01 | Nightly split: tag `long` on MatchEngineSeasonCalibrationContractTest (~150 min), CompetitionParityTests (~91 min), NewGame1967ArgentinaHeadlessTest (~15 min), ViewerTourTest (~12 min); `-Plong` run on TOSHIBA (`-Xmx3g`) beside the VM nightly; calibration ~500 matches Mon-Fri, 2,000 on Sat; the Windows full-tier nightly becomes weekly | sonnet | VM nightly verify under 3 h, green; Jenkinsfile + BUILD.md updated |
+| SPD-02 | Data pytest: session-scoped fixture caches `validate.validate(ROOT)` (11 calls; 17 s each on B3); mutation tests copy only the files they edit (24 files `copytree` the 44 MB pack) | sonnet | `python -m pytest tools/data` same pass count, under 20 min on B3 (was 1h56m) |
+| SPD-03 | Affected pins: `tools/test_level.py --affected` also picks tests that read a golden/seed file of a changed package; PM runs guards + the batch's affected tests once on the merged tree before pushing (CLAUDE.md step 4) | sonnet | a re-pin miss like ENG-FOGSTOP is caught before develop |
+| SPD-04 | Maven + lock: `.mvn/jvm.config` (`-XX:TieredStopAtLevel=1 -XX:+UseParallelGC`, Maven JVM only), compiler `useIncrementalCompilation=false` (recompile only stale files), `suite_lock` 3 slots on WS / 1 on B3; prune merged remote branches (758) and dead worktrees | sonnet | lane compile + guards measurably faster; branch count under 100 |
 
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
