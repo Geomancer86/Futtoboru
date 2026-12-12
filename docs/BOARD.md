@@ -170,6 +170,15 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 |---|---|---|
 | ASM-23/24, TAC66-27/29, CAL-66 | next politics/tactics cards once the parked WIP lands | - |
 
+## Dev speed-ups (producer 2026-12-11 picked all four; B3 may take them while WS is paused; exception to D70)
+Source: the 11 Dec speed-up analysis (B3 session). They save quota and waiting (fewer red-fix lanes, a nightly that finishes), not game speed (D55).
+| Card | What | Model | Done when |
+|---|---|---|---|
+| SPD-01 | Nightly split: tag `long` on MatchEngineSeasonCalibrationContractTest (~150 min), CompetitionParityTests (~91 min), NewGame1967ArgentinaHeadlessTest (~15 min), ViewerTourTest (~12 min); `-Plong` run on TOSHIBA (`-Xmx3g`) beside the VM nightly; calibration ~500 matches Mon-Fri, 2,000 on Sat; the Windows full-tier nightly becomes weekly | sonnet | VM nightly verify under 3 h, green; Jenkinsfile + BUILD.md updated |
+| SPD-02 | Data pytest: session-scoped fixture caches `validate.validate(ROOT)` (11 calls; 17 s each on B3); mutation tests copy only the files they edit (24 files `copytree` the 44 MB pack) | sonnet | `python -m pytest tools/data` same pass count, under 20 min on B3 (was 1h56m) |
+| SPD-03 | Affected pins: `tools/test_level.py --affected` also picks tests that read a golden/seed file of a changed package; PM runs guards + the batch's affected tests once on the merged tree before pushing (CLAUDE.md step 4) | sonnet | a re-pin miss like ENG-FOGSTOP is caught before develop |
+| SPD-04 | Maven + lock: `.mvn/jvm.config` (`-XX:TieredStopAtLevel=1 -XX:+UseParallelGC`, Maven JVM only), compiler `useIncrementalCompilation=false` (recompile only stale files), `suite_lock` 3 slots on WS / 1 on B3; prune merged remote branches (758) and dead worktrees | sonnet | lane compile + guards measurably faster; branch count under 100 |
+
 ## Ready to take (2026-12-05 evening, WS PM; either machine, claim above first; D69: no freeze)
 **1965 era (D72/D73), in dependency order; WS pulls 4 at a time, B3 may claim any card whose deps are merged:**
 | Card | What | Model | Needs / source |
