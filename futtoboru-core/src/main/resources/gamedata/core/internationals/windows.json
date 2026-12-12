@@ -12430,10 +12430,158 @@
     "notes": "NAT-D-CONF (D88, Q-NAT-9 A, D30): placeholder default friendly window of a AFC side with no window rows of its own (modern); months are a guess at the usual friendly months, not sourced. A side's own windows.json rows (body rows) always win; research replaces this per country."
   },
   {
-    "id": "win-cbd-1965-friendly",
+    "id": "win-cbd-1965-jun",
     "body": "cbd",
-    "from": "1965-06-01",
-    "until": "1965-06-21",
+    "from": "1965-06-02",
+    "until": "1965-06-10",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Belgium 2 Jun, West Germany 6 Jun, Argentina 9 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1965-jun-d17",
+    "body": "cbd",
+    "from": "1965-06-17",
+    "until": "1965-07-05",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Algeria 17 Jun, Portugal 24 Jun, Sweden 30 Jun, Soviet Union 4 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1965-sep",
+    "body": "cbd",
+    "from": "1965-09-07",
+    "until": "1965-09-08",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Uruguay 7 Sep. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1965-nov",
+    "body": "cbd",
+    "from": "1965-11-21",
+    "until": "1965-11-22",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Soviet Union 21 Nov, Hungary 21 Nov. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only for Hungary 1965-11-21 (low)."
+  },
+  {
+    "id": "win-cbd-1966-apr",
+    "body": "cbd",
+    "from": "1966-04-17",
+    "until": "1966-04-21",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-bernardo-ohiggins-1966): Chile 17 Apr, Chile 20 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1966-may",
+    "body": "cbd",
+    "from": "1966-05-14",
+    "until": "1966-05-20",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Wales 14 May, Chile 15 May, Wales 18 May, Chile 19 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1966-jun",
+    "body": "cbd",
+    "from": "1966-06-04",
+    "until": "1966-06-16",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 6,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Peru 4 Jun, Poland 5 Jun, Peru 8 Jun, Poland 8 Jun, Czechoslovakia 12 Jun, Czechoslovakia 15 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1966-jun-d25",
+    "body": "cbd",
+    "from": "1966-06-25",
+    "until": "1966-07-01",
     "kind": "friendly",
     "months": [
       6
@@ -12441,15 +12589,84 @@
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Scotland 25 Jun, Sweden 30 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-cbd-1966-friendly",
+    "id": "win-cbd-1966-jul",
     "body": "cbd",
-    "from": "1966-06-01",
-    "until": "1966-06-21",
+    "from": "1966-07-12",
+    "until": "1966-07-20",
+    "kind": "finals",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1966): Bulgaria 12 Jul, Hungary 15 Jul, Portugal 19 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1967-jun",
+    "body": "cbd",
+    "from": "1967-06-25",
+    "until": "1967-07-02",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-rio-branco): Uruguay 25 Jun, Uruguay 28 Jun, Uruguay 1 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1967-sep",
+    "body": "cbd",
+    "from": "1967-09-19",
+    "until": "1967-09-20",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Chile 19 Sep. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1968-jun",
+    "body": "cbd",
+    "from": "1968-06-09",
+    "until": "1968-06-13",
     "kind": "friendly",
     "months": [
       6
@@ -12457,30 +12674,762 @@
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Uruguay 9 Jun, Uruguay 12 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-cbd-1967-friendly",
+    "id": "win-cbd-1968-jun-d16",
     "body": "cbd",
-    "from": "1967-06-01",
-    "until": "1967-06-21",
+    "from": "1968-06-16",
+    "until": "1968-07-29",
+    "kind": "tour",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 11,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly, taca-oswaldo-cruz-1968): West Germany 16 Jun, Poland 20 Jun, Czechoslovakia 23 Jun, Yugoslavia 25 Jun, Portugal 30 Jun, Mexico 7 Jul, Mexico 10 Jul, Peru 14 Jul, Peru 17 Jul, Paraguay 25 Jul, Paraguay 28 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1968-aug",
+    "body": "cbd",
+    "from": "1968-08-07",
+    "until": "1968-08-12",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Argentina 7 Aug, Argentina 11 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1968-oct",
+    "body": "cbd",
+    "from": "1968-10-31",
+    "until": "1968-11-07",
+    "kind": "friendly",
+    "months": [
+      10,
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Mexico 31 Oct, Mexico 3 Nov, Fifa Xi 6 Nov. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only for Fifa Xi 1968-11-06 (low)."
+  },
+  {
+    "id": "win-cbd-1968-dec",
+    "body": "cbd",
+    "from": "1968-12-14",
+    "until": "1968-12-20",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): West Germany 14 Dec, Yugoslavia 17 Dec, Yugoslavia 19 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1969-apr",
+    "body": "cbd",
+    "from": "1969-04-07",
+    "until": "1969-04-10",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Peru 7 Apr, Peru 9 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1969-jun",
+    "body": "cbd",
+    "from": "1969-06-12",
+    "until": "1969-06-13",
     "kind": "friendly",
     "months": [
       6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): England 12 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-cbd-1968-friendly",
+    "id": "win-cbd-1969-aug",
     "body": "cbd",
-    "from": "1968-06-01",
+    "from": "1969-08-06",
+    "until": "1969-08-18",
+    "kind": "qualifier",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1970-qualifying): Colombia 6 Aug, Venezuela 10 Aug, Paraguay 17 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1969-aug-d21",
+    "body": "cbd",
+    "from": "1969-08-21",
+    "until": "1969-09-01",
+    "kind": "qualifier",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1970-qualifying): Colombia 21 Aug, Venezuela 24 Aug, Paraguay 31 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1970-mar",
+    "body": "cbd",
+    "from": "1970-03-04",
+    "until": "1970-03-09",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Argentina 4 Mar, Argentina 8 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1970-mar-d22",
+    "body": "cbd",
+    "from": "1970-03-22",
+    "until": "1970-03-27",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Chile 22 Mar, Chile 26 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1970-apr",
+    "body": "cbd",
+    "from": "1970-04-12",
+    "until": "1970-04-13",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Paraguay 12 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1970-apr-d26",
+    "body": "cbd",
+    "from": "1970-04-26",
+    "until": "1970-04-30",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Bulgaria 26 Apr, Austria 29 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only for Bulgaria 1970-04-26 (low)."
+  },
+  {
+    "id": "win-cbd-1970-jun",
+    "body": "cbd",
+    "from": "1970-06-03",
+    "until": "1970-06-22",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 6,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1970): Czechoslovakia 3 Jun, England 7 Jun, Romania 10 Jun, Peru 14 Jun, Uruguay 17 Jun, Italy 21 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1970-sep",
+    "body": "cbd",
+    "from": "1970-09-30",
+    "until": "1970-10-05",
+    "kind": "friendly",
+    "months": [
+      9,
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Mexico 30 Sep, Chile 4 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1971-jul",
+    "body": "cbd",
+    "from": "1971-07-11",
+    "until": "1971-08-01",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 7,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-roca-1971, friendly): Austria 11 Jul, Czechoslovakia 14 Jul, Yugoslavia 18 Jul, Hungary 21 Jul, Paraguay 24 Jul, Argentina 28 Jul, Argentina 31 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1972-apr",
+    "body": "cbd",
+    "from": "1972-04-26",
+    "until": "1972-04-27",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Paraguay 26 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-cbd-1972-jun",
+    "body": "cbd",
+    "from": "1972-06-28",
+    "until": "1972-07-10",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "https://en.wikipedia.org/wiki/Brazil_national_football_team_results_(1950%E2%80%931969)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (taca-independencia-1972): Czechoslovakia 28 Jun, Yugoslavia 2 Jul, Scotland 5 Jul, Portugal 9 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-jan",
+    "body": "auf",
+    "from": "1965-01-03",
+    "until": "1965-01-04",
+    "kind": "friendly",
+    "months": [
+      1
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): East Germany 3 Jan. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-apr",
+    "body": "auf",
+    "from": "1965-04-24",
+    "until": "1965-04-25",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-artigas): Paraguay 24 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only for Paraguay 1965-04-24 (low)."
+  },
+  {
+    "id": "win-auf-1965-may",
+    "body": "auf",
+    "from": "1965-05-02",
+    "until": "1965-05-03",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-artigas): Paraguay 2 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-may-d9",
+    "body": "auf",
+    "from": "1965-05-09",
+    "until": "1965-05-10",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-juan-pinto-duran): Chile 9 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-may-d16",
+    "body": "auf",
+    "from": "1965-05-16",
+    "until": "1965-05-17",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-juan-pinto-duran): Chile 16 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-may-d23",
+    "body": "auf",
+    "from": "1965-05-23",
+    "until": "1965-05-24",
+    "kind": "qualifier",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1966-qualifying): Venezuela 23 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-may-d30",
+    "body": "auf",
+    "from": "1965-05-30",
+    "until": "1965-06-07",
+    "kind": "qualifier",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1966-qualifying): Venezuela 30 May, Peru 6 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-jun",
+    "body": "auf",
+    "from": "1965-06-13",
+    "until": "1965-06-14",
+    "kind": "qualifier",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1966-qualifying): Peru 13 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-sep",
+    "body": "auf",
+    "from": "1965-09-07",
+    "until": "1965-09-08",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Brazil 7 Sep. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1965-dec",
+    "body": "auf",
+    "from": "1965-12-04",
+    "until": "1965-12-05",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Soviet Union 4 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1966-may",
+    "body": "auf",
+    "from": "1966-05-15",
+    "until": "1966-05-19",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-artigas): Paraguay 15 May, Paraguay 18 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1966-jun",
+    "body": "auf",
+    "from": "1966-06-15",
+    "until": "1966-06-27",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Israel 15 Jun, Romania 19 Jun, Spain 23 Jun, Portugal 26 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1966-jul",
+    "body": "auf",
+    "from": "1966-07-11",
+    "until": "1966-07-24",
+    "kind": "finals",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1966): England 11 Jul, France 15 Jul, Mexico 19 Jul, West Germany 23 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1967-jan",
+    "body": "auf",
+    "from": "1967-01-04",
+    "until": "1967-01-05",
+    "kind": "friendly",
+    "months": [
+      1
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Romania 4 Jan. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1967-jan-d17",
+    "body": "auf",
+    "from": "1967-01-17",
+    "until": "1967-02-03",
+    "kind": "finals",
+    "months": [
+      1,
+      2
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-america-1967): Bolivia 17 Jan, Venezuela 21 Jan, Chile 26 Jan, Paraguay 29 Jan, Argentina 2 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1967-jun",
+    "body": "auf",
+    "from": "1967-06-25",
+    "until": "1967-07-02",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-rio-branco): Brazil 25 Jun, Brazil 28 Jun, Brazil 1 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1967-jul",
+    "body": "auf",
+    "from": "1967-07-28",
+    "until": "1967-07-31",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Peru 28 Jul, Peru 30 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1968-may",
+    "body": "auf",
+    "from": "1968-05-21",
+    "until": "1968-06-13",
+    "kind": "tour",
+    "months": [
+      5,
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 6,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-artigas, copa-lipton, friendly): Mexico 21 May, Mexico 28 May, Paraguay 2 Jun, Argentina 5 Jun, Brazil 9 Jun, Brazil 12 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1968-jun",
+    "body": "auf",
+    "from": "1968-06-20",
     "until": "1968-06-21",
     "kind": "friendly",
     "months": [
@@ -12488,201 +13437,291 @@
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-newton): Argentina 20 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-cbd-1969-friendly",
-    "body": "cbd",
-    "from": "1969-06-01",
-    "until": "1969-06-21",
+    "id": "win-auf-1968-oct",
+    "body": "auf",
+    "from": "1968-10-26",
+    "until": "1968-10-27",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Mexico 26 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1969-jun",
+    "body": "auf",
+    "from": "1969-06-08",
+    "until": "1969-06-09",
     "kind": "friendly",
     "months": [
       6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): England 8 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-cbd-1970-friendly",
-    "body": "cbd",
-    "from": "1970-06-01",
+    "id": "win-auf-1969-jun-d27",
+    "body": "auf",
+    "from": "1969-06-27",
+    "until": "1969-07-03",
+    "kind": "friendly",
+    "months": [
+      6,
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Peru 27 Jun, Colombia 2 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1969-jul",
+    "body": "auf",
+    "from": "1969-07-06",
+    "until": "1969-07-21",
+    "kind": "qualifier",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1970-qualifying): Ecuador 6 Jul, Chile 13 Jul, Ecuador 20 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1969-aug",
+    "body": "auf",
+    "from": "1969-08-10",
+    "until": "1969-08-11",
+    "kind": "qualifier",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1970-qualifying): Chile 10 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1970-mar",
+    "body": "auf",
+    "from": "1970-03-31",
+    "until": "1970-04-16",
+    "kind": "friendly",
+    "months": [
+      3,
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Peru 31 Mar, Argentina 8 Apr, Argentina 15 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-auf-1970-jun",
+    "body": "auf",
+    "from": "1970-06-02",
     "until": "1970-06-21",
-    "kind": "friendly",
+    "kind": "finals",
     "months": [
       6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
-  },
-  {
-    "id": "win-cbd-1971-friendly",
-    "body": "cbd",
-    "from": "1971-06-01",
-    "until": "1971-06-21",
-    "kind": "friendly",
-    "months": [
-      6
+    "maxMatches": 6,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
     ],
-    "assembleDays": 2,
-    "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (world-cup-1970): Israel 2 Jun, Italy 6 Jun, Sweden 10 Jun, Soviet Union 14 Jun, Brazil 17 Jun, West Germany 20 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-cbd-1972-friendly",
-    "body": "cbd",
-    "from": "1972-06-01",
-    "until": "1972-06-21",
-    "kind": "friendly",
-    "months": [
-      6
-    ],
-    "assembleDays": 2,
-    "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of brazil matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
-  },
-  {
-    "id": "win-auf-1965-friendly",
+    "id": "win-auf-1971-feb",
     "body": "auf",
-    "from": "1965-06-01",
-    "until": "1965-06-21",
+    "from": "1971-02-08",
+    "until": "1971-02-11",
     "kind": "friendly",
     "months": [
-      6
+      2
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): East Germany 8 Feb, East Germany 10 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-auf-1966-friendly",
+    "id": "win-auf-1971-jul",
     "body": "auf",
-    "from": "1966-06-01",
-    "until": "1966-06-21",
+    "from": "1971-07-14",
+    "until": "1971-07-19",
     "kind": "friendly",
     "months": [
-      6
+      7
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Argentina 14 Jul, Argentina 18 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-auf-1967-friendly",
+    "id": "win-auf-1971-oct",
     "body": "auf",
-    "from": "1967-06-01",
-    "until": "1967-06-21",
+    "from": "1971-10-27",
+    "until": "1971-11-04",
     "kind": "friendly",
     "months": [
-      6
+      10,
+      11
     ],
     "assembleDays": 2,
     "releaseDays": 1,
     "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (copa-juan-pinto-duran): Chile 27 Oct, Chile 3 Nov. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-auf-1968-friendly",
+    "id": "win-auf-1972-may",
     "body": "auf",
-    "from": "1968-06-01",
-    "until": "1968-06-21",
+    "from": "1972-05-23",
+    "until": "1972-06-01",
     "kind": "friendly",
     "months": [
-      6
+      5
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Spain 23 May, East Germany 27 May, East Germany 31 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-auf-1969-friendly",
+    "id": "win-auf-1972-jun",
     "body": "auf",
-    "from": "1969-06-01",
-    "until": "1969-06-21",
+    "from": "1972-06-14",
+    "until": "1972-06-15",
     "kind": "friendly",
     "months": [
       6
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (friendly): Norway 14 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   },
   {
-    "id": "win-auf-1970-friendly",
+    "id": "win-auf-1972-jun-d29",
     "body": "auf",
-    "from": "1970-06-01",
-    "until": "1970-06-21",
+    "from": "1972-06-29",
+    "until": "1972-07-07",
     "kind": "friendly",
     "months": [
-      6
+      6,
+      7
     ],
     "assembleDays": 2,
     "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
-  },
-  {
-    "id": "win-auf-1971-friendly",
-    "body": "auf",
-    "from": "1971-06-01",
-    "until": "1971-06-21",
-    "kind": "friendly",
-    "months": [
-      6
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_matches_bra_uru_1965-72_RB3-NAT-BRURU.csv",
+      "https://www.rsssf.org/tablesu/uru-intres.html",
+      "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
     ],
-    "assembleDays": 2,
-    "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
-  },
-  {
-    "id": "win-auf-1972-friendly",
-    "body": "auf",
-    "from": "1972-06-01",
-    "until": "1972-06-21",
-    "kind": "friendly",
-    "months": [
-      6
-    ],
-    "assembleDays": 2,
-    "releaseDays": 1,
-    "maxMatches": 2,
-    "confidence": "placeholder",
-    "sources": [],
-    "notes": "NAT-D-WIN6572 (D88, D30): placeholder friendly window, 1-21 June (was 1 Jun-1 Aug, 61 days: a month slot, not drawn round match dates); the printed list of uruguay matches is partial (opponents lineups only), so the slot is not drawn round it and stays a guess, at most 21 days."
+    "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (taca-independencia-1972): Soviet Union 29 Jun, Portugal 2 Jul, Argentina 6 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only for Soviet Union 1972-06-29 (low)."
   }
 ]

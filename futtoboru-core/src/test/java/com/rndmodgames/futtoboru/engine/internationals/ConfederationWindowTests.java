@@ -113,9 +113,12 @@ class ConfederationWindowTests extends BaseTest {
         for (String country : List.of("brazil", "uruguay", "west-germany", "italy", "spain")) {
             boolean any65 = false;
             boolean any75 = false;
-            for (int m = 1; m <= 12; m++) {
-                any65 |= w.friendlyWindow(country, LocalDate.of(1965, m, 10)) != null;
-                any75 |= w.friendlyWindow(country, LocalDate.of(1975, m, 10)) != null;
+            // every day: own rows drawn round printed match dates (NAT-D-BRURU2) are short, no longer a fixed 10th of a month
+            for (LocalDate d = LocalDate.of(1965, 1, 1); d.getYear() == 1965; d = d.plusDays(1)) {
+                any65 |= w.friendlyWindow(country, d) != null;
+            }
+            for (LocalDate d = LocalDate.of(1975, 1, 1); d.getYear() == 1975; d = d.plusDays(1)) {
+                any75 |= w.friendlyWindow(country, d) != null;
             }
             assertTrue(any65 && any75, country + " has default friendly windows in 1965 and 1975");
         }
