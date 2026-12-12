@@ -1479,6 +1479,7 @@
     "id": "selection-uruguay-1900",
     "country": "uruguay",
     "from": "1900-01-01",
+    "until": "1950-01-01",
     "mode": "technical-commission",
     "clubMustRelease": false,
     "leagueStops": false,
@@ -1488,7 +1489,627 @@
       "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
       "docs/design/NATIONAL_SIDES.md"
     ],
-    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Association commission or coach (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30).",
+    "notes": "NAT-01 (D30): placeholder from NATIONAL_SIDES 2 (B-NAT-1 will source it). Association commission or coach (verify). NAT-03: perClub 3, home-championship side 11, England amateurBonus 0.05, Scotland sfaBan: the old Java constants of CallUps, values unchanged (placeholder, D30). NAT-D-BRURU2 (D88): now ends 1 Jan 1950; the 1950-89 spells are sourced rows below.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-uruguay-1950-lopez",
+    "country": "uruguay",
+    "from": "1950-01-01",
+    "until": "1955-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Lopez 1950-1955 (es 1949-1955, en 1946-1955), 1950 World Cup winner. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Lopez"
+  },
+  {
+    "id": "selection-uruguay-1955-corazzo",
+    "country": "uruguay",
+    "from": "1955-01-01",
+    "until": "1955-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Carlos Corazzo, interim 1955 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Carlos Corazzo"
+  },
+  {
+    "id": "selection-uruguay-1955-bagnulo",
+    "country": "uruguay",
+    "from": "1955-07-01",
+    "until": "1957-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Hugo Bagnulo 1955-1957 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Hugo Bagnulo"
+  },
+  {
+    "id": "selection-uruguay-1957-lopez",
+    "country": "uruguay",
+    "from": "1957-01-01",
+    "until": "1959-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Lopez, second spell 1957-1959 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Lopez"
+  },
+  {
+    "id": "selection-uruguay-1959-castro",
+    "country": "uruguay",
+    "from": "1959-01-01",
+    "until": "1959-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Hector Castro 1959 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Hector Castro"
+  },
+  {
+    "id": "selection-uruguay-1959-corazzo",
+    "country": "uruguay",
+    "from": "1959-07-01",
+    "until": "1961-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Carlos Corazzo 1959-1961 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Carlos Corazzo"
+  },
+  {
+    "id": "selection-uruguay-1961-fernandez",
+    "country": "uruguay",
+    "from": "1961-01-01",
+    "until": "1962-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Enrique Fernandez 1961-1962 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Enrique Fernandez"
+  },
+  {
+    "id": "selection-uruguay-1962-corazzo",
+    "country": "uruguay",
+    "from": "1962-01-01",
+    "until": "1964-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Carlos Corazzo 1962-1964 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Carlos Corazzo"
+  },
+  {
+    "id": "selection-uruguay-1964-milans",
+    "country": "uruguay",
+    "from": "1964-01-01",
+    "until": "1965-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Rafael Milans 1964-1965 (both reads). The 1965 World Cup qualifiers (Venezuela, Peru; May-Jun 1965) fall in the changeover with Viera: no dated switch found, so they sit under Viera here. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Rafael Milans"
+  },
+  {
+    "id": "selection-uruguay-1965-viera",
+    "country": "uruguay",
+    "from": "1965-01-01",
+    "until": "1967-02-03",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Ondino Viera 1965-1967 (both reads): the 1966 World Cup and the 1967 Campeonato Sudamericano in Montevideo (17 Jan-2 Feb, sourced match dates), so the row runs to 3 Feb 1967 instead of 1 Jan. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Ondino Viera"
+  },
+  {
+    "id": "selection-uruguay-1967-corazzo",
+    "country": "uruguay",
+    "from": "1967-02-03",
+    "until": "1967-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Carlos Corazzo 1967 (es only; en leaves 1967 to Fernandez). CONFLICT unresolved: the year is kept low. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Carlos Corazzo"
+  },
+  {
+    "id": "selection-uruguay-1967-fernandez",
+    "country": "uruguay",
+    "from": "1967-07-01",
+    "until": "1969-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Enrique Fernandez, second spell 1967-1969 (both reads); the 1968 Brazil and Mexico matches. The 1967 start is es 1967 v en 1967. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Enrique Fernandez"
+  },
+  {
+    "id": "selection-uruguay-1969-hohberg",
+    "country": "uruguay",
+    "from": "1969-01-01",
+    "until": "1970-06-22",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Eduardo Hohberg 1969-1970 (both reads): the 1970 World Cup (4th, last match 20 Jun 1970), so the row runs to 22 Jun. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Eduardo Hohberg"
+  },
+  {
+    "id": "selection-uruguay-1970-bagnulo",
+    "country": "uruguay",
+    "from": "1970-06-22",
+    "until": "1974-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Hugo Bagnulo, second spell 1970-1973 (both reads): the 1972 Independence Cup. Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Hugo Bagnulo"
+  },
+  {
+    "id": "selection-uruguay-1974-porta",
+    "country": "uruguay",
+    "from": "1974-01-01",
+    "until": "1974-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Roberto Porta 1974 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Roberto Porta"
+  },
+  {
+    "id": "selection-uruguay-1974-schiaffino",
+    "country": "uruguay",
+    "from": "1974-07-01",
+    "until": "1975-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Alberto Schiaffino 1974-1975 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Alberto Schiaffino"
+  },
+  {
+    "id": "selection-uruguay-1975-rodriguez",
+    "country": "uruguay",
+    "from": "1975-01-01",
+    "until": "1977-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Jose Maria Rodriguez: es 1975-1977, en 1976 only. CONFLICT: the years differ, the es span is used (low). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Rodriguez"
+  },
+  {
+    "id": "selection-uruguay-1977-hohberg",
+    "country": "uruguay",
+    "from": "1977-01-01",
+    "until": "1977-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Juan Eduardo Hohberg, second spell 1977 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Eduardo Hohberg"
+  },
+  {
+    "id": "selection-uruguay-1977-bentancor",
+    "country": "uruguay",
+    "from": "1977-07-01",
+    "until": "1979-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Raul Bentancor 1977-1979 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Raul Bentancor"
+  },
+  {
+    "id": "selection-uruguay-1979-maspoli",
+    "country": "uruguay",
+    "from": "1979-01-01",
+    "until": "1982-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Roque Gaston Maspoli 1979-1982 (both reads). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Roque Gaston Maspoli"
+  },
+  {
+    "id": "selection-uruguay-1982-borras",
+    "country": "uruguay",
+    "from": "1982-01-01",
+    "until": "1987-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Omar Borras: es 1982-1986, en 1982-1987. CONFLICT: the end year differs, the row runs to Fleitas (1987) (low). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Omar Borras"
+  },
+  {
+    "id": "selection-uruguay-1987-fleitas",
+    "country": "uruguay",
+    "from": "1987-01-01",
+    "until": "1988-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Roberto Fleitas: es 1987, en 1987-1988. CONFLICT: the end year differs, the row runs to Tabarez (1988) (low). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Roberto Fleitas"
+  },
+  {
+    "id": "selection-uruguay-1988-tabarez",
+    "country": "uruguay",
+    "from": "1988-01-01",
+    "until": "1991-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Oscar Tabarez 1988-1990, first spell (both reads): the 1990 World Cup; the row ends 1 Jan 1991 (successor not researched). Years only in the es table and en list: dates inside the year are placeholders (1 Jan of the successor's first year; 1 Jul where two changes fall in one year) (D30). No federation page read. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Oscar Tabarez"
+  },
+  {
+    "id": "selection-uruguay-1991",
+    "country": "uruguay",
+    "from": "1991-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay",
+      "https://en.wikipedia.org/wiki/Uruguay_national_football_team"
+    ],
+    "notes": "NAT-D-BRURU2 (D30): placeholder after Tabarez, not researched (the old 1900 row's values).",
     "perClub": 3,
     "squads": [
       {
@@ -1648,16 +2269,182 @@
     "id": "selection-brazil-1964-feola",
     "country": "brazil",
     "from": "1964-05-30",
-    "until": "1966-07-19",
+    "until": "1965-09-07",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Vicente Feola, 30 May 1964 to 19 Jul 1966 (en, pt and RSSSF agree). Stand-ins cut out below (one match each). Osvaldo Brandao 16 Nov 1965 (the unofficial v Arsenal, 0-2) is not a full international: not modelled. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Vicente Feola"
+  },
+  {
+    "id": "selection-brazil-1965-filpo-nunez",
+    "country": "brazil",
+    "from": "1965-09-07",
+    "until": "1965-09-08",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Filpo Nunez (Palmeiras) took one match: the friendly v Uruguay, 7 Sep 1965 (3-0). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Filpo Nunez"
+  },
+  {
+    "id": "selection-brazil-1965-feola-b",
+    "country": "brazil",
+    "from": "1965-09-08",
+    "until": "1965-11-21",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Vicente Feola, 30 May 1964 to 19 Jul 1966 (en, pt and RSSSF agree). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Vicente Feola"
+  },
+  {
+    "id": "selection-brazil-1965-moreira-hungary",
+    "country": "brazil",
+    "from": "1965-11-21",
+    "until": "1965-11-22",
     "mode": "committee-manager",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
     "confidence": "low",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
     ],
-    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). Vicente Feola 30 May 1964 to 19 Jul 1966. The list also prints Filpo Nunez, Osvaldo Brandao, Aymore Moreira and Carlos Froner as one-match stand-ins (1965-66): not modelled.",
+    "notes": "NAT-D-BRURU2 (D88): Aymore Moreira took the 21 Nov 1965 friendly v Hungary (5-3), the day Feola took the USSR in Rio; only RSSSF counts the Hungary game as official (one read, low). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aymore Moreira"
+  },
+  {
+    "id": "selection-brazil-1965-feola-c",
+    "country": "brazil",
+    "from": "1965-11-22",
+    "until": "1966-04-17",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Vicente Feola, 30 May 1964 to 19 Jul 1966 (en, pt and RSSSF agree). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Vicente Feola"
+  },
+  {
+    "id": "selection-brazil-1966-froner",
+    "country": "brazil",
+    "from": "1966-04-17",
+    "until": "1966-04-21",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Carlos Froner took the two Copa Bernardo O'Higgins matches v Chile, 17 and 20 Apr 1966. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Carlos Froner"
+  },
+  {
+    "id": "selection-brazil-1966-feola-d",
+    "country": "brazil",
+    "from": "1966-04-21",
+    "until": "1966-07-20",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Vicente Feola, 30 May 1964 to 19 Jul 1966 (en, pt and RSSSF agree). The row runs to the day after his last match (19 Jul 1966, v Portugal, the 1966 World Cup). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
     "perClub": 3,
     "squads": [
       {
@@ -1670,7 +2457,246 @@
   {
     "id": "selection-brazil-1966-interim",
     "country": "brazil",
-    "from": "1966-07-19",
+    "from": "1966-07-20",
+    "until": "1967-06-25",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. No Brazil match is listed between the 1966 World Cup (19 Jul) and 25 Jun 1967 and no source names a manager for the gap (the id keeps the old interim row).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1967-moreira",
+    "country": "brazil",
+    "from": "1967-06-25",
+    "until": "1967-09-19",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Aymore Moreira, first match 25 Jun 1967 (Copa Rio Branco) to 17 Dec 1968; en prints three spells (1967; Jun-Jul 1968; Oct-Dec 1968), pt and RSSSF agree on the matches. One continuous row is a placeholder reading of the dates between the spells (D30). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aymore Moreira"
+  },
+  {
+    "id": "selection-brazil-1967-zagallo-chile",
+    "country": "brazil",
+    "from": "1967-09-19",
+    "until": "1967-09-20",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Mario Zagallo took a Rio de Janeiro side (Botafogo base) for the friendly v Chile, 19 Sep 1967 (1-0). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mario Zagallo"
+  },
+  {
+    "id": "selection-brazil-1967-moreira-b",
+    "country": "brazil",
+    "from": "1967-09-20",
+    "until": "1968-07-25",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Aymore Moreira, first match 25 Jun 1967 (Copa Rio Branco) to 17 Dec 1968; en prints three spells (1967; Jun-Jul 1968; Oct-Dec 1968), pt and RSSSF agree on the matches. One continuous row is a placeholder reading of the dates between the spells (D30). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aymore Moreira"
+  },
+  {
+    "id": "selection-brazil-1968-antoninho",
+    "country": "brazil",
+    "from": "1968-07-25",
+    "until": "1968-07-29",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Antoninho took the Taca Oswaldo Cruz v Paraguay, 25 and 28 Jul 1968 (4-0, 0-1). RSSSF also gives him the Olympic sides (1968, 1972): not full internationals. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Antoninho"
+  },
+  {
+    "id": "selection-brazil-1968-moreira-c",
+    "country": "brazil",
+    "from": "1968-07-29",
+    "until": "1968-08-07",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Aymore Moreira, first match 25 Jun 1967 (Copa Rio Branco) to 17 Dec 1968; en prints three spells (1967; Jun-Jul 1968; Oct-Dec 1968), pt and RSSSF agree on the matches. One continuous row is a placeholder reading of the dates between the spells (D30). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aymore Moreira"
+  },
+  {
+    "id": "selection-brazil-1968-zagallo-argentina",
+    "country": "brazil",
+    "from": "1968-08-07",
+    "until": "1968-08-12",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Mario Zagallo, Rio de Janeiro side (Minas press committee for the second game): the friendlies v Argentina, 7 and 11 Aug 1968. RSSSF Brazil counts them official, the Argentine lane and the en results page leave them out (a Rio/Minas combined side): low. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Mario Zagallo"
+  },
+  {
+    "id": "selection-brazil-1968-moreira-d",
+    "country": "brazil",
+    "from": "1968-08-12",
+    "until": "1968-12-19",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Aymore Moreira, first match 25 Jun 1967 (Copa Rio Branco) to 17 Dec 1968; en prints three spells (1967; Jun-Jul 1968; Oct-Dec 1968), pt and RSSSF agree on the matches. One continuous row is a placeholder reading of the dates between the spells (D30). CONFLICT: Moreira's last match is 17 Dec 1968 (v Yugoslavia, Rio, RSSSF); en prints Yustrich on 17 Dec 1968, pt and RSSSF on 19 Dec (Belo Horizonte). The row ends on the 19th: low. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aymore Moreira"
+  },
+  {
+    "id": "selection-brazil-1968-yustrich",
+    "country": "brazil",
+    "from": "1968-12-19",
+    "until": "1968-12-20",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Yustrich took one match, v Yugoslavia at Belo Horizonte. CONFLICT: en prints 17 Dec 1968 (the Rio match RSSSF gives to Moreira), pt and RSSSF 19 Dec; the 19th is used (low). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Yustrich"
+  },
+  {
+    "id": "selection-brazil-1968-gap",
+    "country": "brazil",
+    "from": "1968-12-20",
     "until": "1969-04-07",
     "mode": "committee-manager",
     "clubMustRelease": false,
@@ -1678,9 +2704,10 @@
     "picksAbroad": true,
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
     ],
-    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). No single manager: the list prints short spells (Aymore Moreira 1967-68 several times, Zagallo for the state team, Yustrich Dec 1968, press committees of Minas Gerais). Person left empty: a placeholder gap, to research.",
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. No Brazil match between 19 Dec 1968 and 7 Apr 1969 and no manager named for the gap.",
     "perClub": 3,
     "squads": [
       {
@@ -1698,11 +2725,15 @@
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
-    "confidence": "low",
+    "confidence": "high",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
     ],
-    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). Joao Saldanha 7 Apr 1969 to 8 Mar 1970 (his end printed 8 Mar; the row runs to Zagallo's first day, 22 Mar).",
+    "notes": "NAT-D-BRURU2 (D88): Joao Saldanha, first match 7 Apr 1969 (v Peru), last 8 Mar 1970 (v Argentina, RSSSF); the 1970 qualifiers. The row runs to Zagallo's first day, 22 Mar. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
     "perClub": 3,
     "squads": [
       {
@@ -1721,11 +2752,15 @@
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
-    "confidence": "low",
+    "confidence": "high",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
     ],
-    "notes": "NAT-D-BR-URU (D88): from the en Wikipedia manager list (one read, dates as printed; the page names no appointer). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30). Mario Zagallo 22 Mar 1970 to 6 Jul 1974 (World Cups 1970 and 1974); the row ends the day after.",
+    "notes": "NAT-D-BRURU2 (D88): Mario Zagallo 22 Mar 1970 to 6 Jul 1974: the 1970 World Cup (won), the 1971 Copa Roca, the 1972 Taca Independencia and the 1974 World Cup; the row ends the day after. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
     "perClub": 3,
     "squads": [
       {
@@ -1739,15 +2774,420 @@
     "id": "selection-brazil-1974",
     "country": "brazil",
     "from": "1974-07-07",
+    "until": "1975-07-31",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. After Zagallo (World Cup 1974) and before Brandao's first match (31 Jul 1975, the Copa America): no manager printed in the lists read.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1975-brandao",
+    "country": "brazil",
+    "from": "1975-07-31",
+    "until": "1977-03-03",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Osvaldo Brandao 31 Jul 1975 to 20 Feb 1977 (the 1975 Copa America). Mario Travaglini 6 Oct 1976 took only an unofficial friendly v Flamengo (Brandao recovering from surgery, pt): not modelled. The row runs to Coutinho's first day. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Osvaldo Brandao"
+  },
+  {
+    "id": "selection-brazil-1977-coutinho",
+    "country": "brazil",
+    "from": "1977-03-03",
+    "until": "1979-11-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Claudio Coutinho 3 Mar 1977 to 31 Oct 1979: the 1978 World Cup and the 1979 Copa America; the row ends the day after. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Claudio Coutinho"
+  },
+  {
+    "id": "selection-brazil-1979-gap",
+    "country": "brazil",
+    "from": "1979-11-01",
+    "until": "1980-04-02",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. Between Coutinho (to 31 Oct 1979) and Tele Santana (from 2 Apr 1980).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1980-tele-santana",
+    "country": "brazil",
+    "from": "1980-04-02",
+    "until": "1982-07-06",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Tele Santana 2 Apr 1980 to 5 Jul 1982: the 1982 World Cup; the row ends the day after. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Tele Santana"
+  },
+  {
+    "id": "selection-brazil-1982-gap",
+    "country": "brazil",
+    "from": "1982-07-06",
+    "until": "1983-04-28",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. Between Tele Santana (to 5 Jul 1982) and Parreira (from 28 Apr 1983).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1983-parreira",
+    "country": "brazil",
+    "from": "1983-04-28",
+    "until": "1983-11-05",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Carlos Alberto Parreira 28 Apr to 4 Nov 1983: the 1983 Copa America. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Carlos Alberto Parreira"
+  },
+  {
+    "id": "selection-brazil-1983-gap",
+    "country": "brazil",
+    "from": "1983-11-05",
+    "until": "1984-06-10",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. Between Parreira (to 4 Nov 1983) and Edu Coimbra (from 10 Jun 1984).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1984-edu-coimbra",
+    "country": "brazil",
+    "from": "1984-06-10",
+    "until": "1984-06-22",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Edu Coimbra (Eduardo Antunes Coimbra) 10 to 21 Jun 1984: three matches. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Edu Coimbra"
+  },
+  {
+    "id": "selection-brazil-1984-gap",
+    "country": "brazil",
+    "from": "1984-06-22",
+    "until": "1985-04-25",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. Between Edu Coimbra (to 21 Jun 1984) and Evaristo (from 25 Apr 1985).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1985-evaristo",
+    "country": "brazil",
+    "from": "1985-04-25",
+    "until": "1985-06-02",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Evaristo de Macedo 25 Apr to 21 May 1985: three matches; the row runs to Tele Santana's first day (2 Jun). Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Evaristo de Macedo"
+  },
+  {
+    "id": "selection-brazil-1985-tele-santana",
+    "country": "brazil",
+    "from": "1985-06-02",
+    "until": "1986-06-22",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Tele Santana, second spell, 2 Jun 1985 to 21 Jun 1986: the 1986 World Cup; the row ends the day after. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Tele Santana"
+  },
+  {
+    "id": "selection-brazil-1986-gap",
+    "country": "brazil",
+    "from": "1986-06-22",
+    "until": "1987-05-19",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. Between Tele Santana (to 21 Jun 1986) and Carlos Alberto Silva (from 19 May 1987).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1987-carlos-alberto-silva",
+    "country": "brazil",
+    "from": "1987-05-19",
+    "until": "1988-10-13",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Carlos Alberto Silva 19 May 1987 to 12 Oct 1988: the 1987 Copa America; the row ends the day after. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Carlos Alberto Silva"
+  },
+  {
+    "id": "selection-brazil-1988-gap",
+    "country": "brazil",
+    "from": "1988-10-13",
+    "until": "1989-03-15",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
+    ],
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. Between Carlos Alberto Silva (to 12 Oct 1988) and Lazaroni (from 15 Mar 1989).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-brazil-1989-lazaroni",
+    "country": "brazil",
+    "from": "1989-03-15",
+    "until": "1990-06-25",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "high",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "https://pt.wikipedia.org/wiki/Lista_de_treinadores_da_Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
+      "https://www.rsssf.org/tablesb/braz-intres.html",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)",
+      "docs/data/staging/intl_managers_bra_uru_RB3-NAT-BRURU.csv"
+    ],
+    "notes": "NAT-D-BRURU2 (D88): Sebastiao Lazaroni 15 Mar 1989 to 24 Jun 1990: the 1989 Copa America (won) and the 1990 World Cup; the row ends the day after. Mode committee-manager, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Sebastiao Lazaroni"
+  },
+  {
+    "id": "selection-brazil-1990",
+    "country": "brazil",
+    "from": "1990-06-25",
     "mode": "technical-commission",
     "clubMustRelease": false,
     "leagueStops": false,
     "picksAbroad": true,
     "confidence": "placeholder",
     "sources": [
-      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers"
+      "https://en.wikipedia.org/wiki/List_of_Brazil_national_football_team_managers",
+      "docs/data/staging/RESEARCH_RB3_NAT_BRURU.md (RB3-NAT-BRURU, D88)"
     ],
-    "notes": "NAT-D-BR-URU (D30): placeholder after Zagallo, not researched.",
+    "notes": "NAT-D-BRURU2 (D88, D30): placeholder gap, no manager printed. After Lazaroni (World Cup 1990), not researched; technical-commission as the old 1974 placeholder.",
     "perClub": 3,
     "squads": [
       {
