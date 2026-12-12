@@ -164,6 +164,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | NAT-FMT-COPA (D88: Copa America 1975-89 with 10 sides: 5 CONMEBOL sides, home-away groups, holder bye, two-leg KO, 1989 final round robin) | BOOK3PRO | `b3/NAT-FMT-COPA` | 2026-12-11 |
 | NAT-D-BRURU2 (D88: Brazil/Uruguay windows 1965-72 from printed dates + selection spells (Brazil 1964-89, Uruguay 1950-89) from RB3-NAT-BRURU) | BOOK3PRO | `b3/NAT-D-BRURU2` | 2026-12-11 |
 | ARG67-26 (D85: Mendoza leftovers: 1970 Torneo de los 4 from the two zones, champions own objective, 1968/69 second Torneos, 1972 replays) | BOOK3PRO | `b3/ARG67-26` | 2026-12-11 |
+| RB3-ARG-REGALL (D85 research: every other league feeding the Torneo Regional/Nacional 1967-72 (Salta, Jujuy, SdE, Chaco, Corrientes, Misiones, Santa Fe, Parana, San Juan, Bahia Blanca, Mar del Plata...): entrant + route per year, checked against qualification.json) | BOOK3PRO | `b3/RB3-ARG-REGALL` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
