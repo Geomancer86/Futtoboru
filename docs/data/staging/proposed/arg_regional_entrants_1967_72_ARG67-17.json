@@ -14,6 +14,16 @@
     },
     {
       "year": 1967,
+      "group": "GA",
+      "club": "sportivo-guzman-1965",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "ARG67-27 (D31): Sportivo Guzman (Tucuman) played group A (RSSSF argint67 + es Wikipedia); the 1965 start world now holds him too, so the sourced Tucuman route works for a 1965 career (the edition stays names only, no table is played)."
+    },
+    {
+      "year": 1967,
       "group": "GB",
       "club": "atletico-de-la-juventud-alianza-san-juan",
       "sources": [
@@ -703,12 +713,5 @@
       "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
     }
   ],
-  "held": [
-    {
-      "year": 1967,
-      "group": "GA",
-      "name": "Sportivo Guzman (Tucuman)",
-      "why": "the club is in the 1967 world only: in the 1965 world it would complete the 3-club Federacion Tucumana edition and play a partial league as a full one (ARG67-07 keeps editions without a club list names only); the Tucuman league's club list comes first"
-    }
-  ]
+  "held": []
 }

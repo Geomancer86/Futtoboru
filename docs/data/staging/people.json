@@ -978327,5 +978327,31 @@
     ],
     "notes": "Generated director tecnico of petroleros-de-huincul-neuquen (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
     "generated": true
+  },
+  {
+    "id": "jose-grillo-1924",
+    "firstName": "José",
+    "lastName": "Grillo",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vicente-ruiz-1919",
+    "firstName": "Vicente",
+    "lastName": "Ruiz",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   }
 ]

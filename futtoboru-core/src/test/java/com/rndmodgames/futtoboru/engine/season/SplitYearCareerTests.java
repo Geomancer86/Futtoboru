@@ -564,9 +564,7 @@ class SplitYearCareerTests extends BaseTest {
             for (com.rndmodgames.futtoboru.engine.cup.Qualification.Edge e : regionalRow
                     .edges(com.rndmodgames.futtoboru.engine.cup.Qualification.INVITATION)) {
                 groups++;
-                // ARG67-25: Sportivo Guzman is a 1967-pack club only, so a 1965 start holds the rest of group A
-                assertTrue(e.clubs().stream().filter(d -> !"sportivo-guzman-1965".equals(d)).allMatch(d -> db.getClubByDataId(d) != null),
-                        year + " " + e.stage() + ": clubs exist");
+                assertTrue(e.clubs().stream().allMatch(d -> db.getClubByDataId(d) != null), year + " " + e.stage() + ": clubs exist");
             }
             assertEquals(groups, rg.getSections().size(), year + ": one section per printed group with a club in the world");
             List<Long> nacional = SplitYear.nacionalOf(game, arg, year).getParticipantClubsIds();
@@ -627,9 +625,9 @@ class SplitYearCareerTests extends BaseTest {
             }
         }
         // ARG67-17: the printed entrants that have a sourced club record are in the world: groups of 3, 4, 6 and 6
-        // (Sportivo Guzman is a 1967-pack club only; ARG67-27 put Tesorieri in group B: 5)
-        assertEquals(List.of(3, 5, 6, 6), sizes, "groups A to D: the sourced clubs that are in the world");
-        assertEquals(3 * 2 + 5 * 4 + 6 * 5 + 6 * 5, regional1967.size(), "every group home and away");
+        // (ARG67-27: Sportivo Guzman is in the 1965 world too, group A: 4; Tesorieri joins group B: 5)
+        assertEquals(List.of(4, 5, 6, 6), sizes, "groups A to D: the sourced clubs that are in the world");
+        assertEquals(4 * 3 + 5 * 4 + 6 * 5 + 6 * 5, regional1967.size(), "every group home and away");
         for (Match m : regional1967) {
             assertEquals(java.time.DayOfWeek.SUNDAY, m.getMatchDateTime().getDayOfWeek());
             assertTrue(m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1967, 8, 20)), "before the 20 August");

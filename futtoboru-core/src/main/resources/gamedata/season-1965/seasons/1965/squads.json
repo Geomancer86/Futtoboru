@@ -25263,6 +25263,223 @@
     "ground": "club-atletico-mitre-santiago-del-estero-ground"
   },
   {
+    "club": "sportivo-guzman-1965",
+    "players": [
+      "armando-vargas-1945",
+      "hugo-fernandez-1938",
+      "jorge-martinez-1946",
+      "jose-acevedo-1942",
+      "carlos-vizzo-1942",
+      "miguel-avelino-1944",
+      "roberto-cominelli-1937",
+      "miguel-aranda-1941",
+      "hilario-soto-1943",
+      "luis-conde-mendez-1940",
+      "alberto-lopez-1941",
+      "reynaldo-ditro-1943",
+      "manuel-silveira-1940",
+      "jose-martin-1937",
+      "miguel-gallo-1944",
+      "rene-ballesteros-1943",
+      "oscar-buttice-1942",
+      "luis-tedeschi-1944",
+      "miguel-pentrelli-1944",
+      "roberto-pastoriza-1944"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 839000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "armando-vargas-1945": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "hugo-fernandez-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jorge-martinez-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-acevedo-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "carlos-vizzo-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "miguel-avelino-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-cominelli-1937": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "miguel-aranda-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "hilario-soto-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "luis-conde-mendez-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alberto-lopez-1941": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "reynaldo-ditro-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "manuel-silveira-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jose-martin-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "miguel-gallo-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "rene-ballesteros-1943": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "oscar-buttice-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "luis-tedeschi-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "miguel-pentrelli-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-pastoriza-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "armando-vargas-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hugo-fernandez-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-martinez-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jose-acevedo-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-vizzo-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-avelino-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-cominelli-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-aranda-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hilario-soto-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-conde-mendez-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alberto-lopez-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "reynaldo-ditro-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "manuel-silveira-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jose-martin-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-gallo-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "rene-ballesteros-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oscar-buttice-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-tedeschi-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-pentrelli-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-pastoriza-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 839000,
+    "wageBill": 3147000,
+    "socios": 2100,
+    "manager": "vicente-ruiz-1919",
+    "president": "jose-grillo-1924",
+    "ground": "sportivo-guzman-1965-ground"
+  },
+  {
     "club": "atletico-de-la-juventud-alianza-san-juan",
     "players": [
       "hugo-etchegaray-1945",

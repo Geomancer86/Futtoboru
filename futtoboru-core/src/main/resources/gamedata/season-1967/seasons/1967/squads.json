@@ -21361,7 +21361,7 @@
       "segundo-a-carrizo-sportivo-guzman-1965-1967",
       "miguel-garcia-sportivo-guzman-1965-1967"
     ],
-    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 765000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "notes": "RB3-ARG67SQR: calendar-year season 1967. 14 line-ups of this club in https://www.historical-lineups.com/wp-content/uploads/2019/11/1967.pdf (AFA Cronicas y Estadisticas 1a Division 1967: Metropolitano, Nacional, Reclasificatorio and Promocional). Squad = every man printed in one of them (starters, bench goalkeeper A.S., suplentes SUP., substitutes shown as \"(minute name)\"), one new record per distinct printed name; a spelling printed two ways stays two records (no name matching). ARG67-08c: these printed men replace the 20 carried-forward ones (RB3-ARG67SQR-HOLD, identity rule: every man a new record, no join to any other); ratings are placeholders banded by the club's strength (D30). ARG65-04: balance 839000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
     "positions": {
       "r-h-guzman-sportivo-guzman-1965-1967": {
         "position": "goalkeeper",
@@ -21566,11 +21566,11 @@
     },
     "ground": "sportivo-guzman-1965-ground",
     "currency": "ars-mn",
-    "balance": 765000,
-    "wageBill": 2868000,
-    "socios": 1900,
-    "manager": "vicente-cesarini-1911",
-    "president": "juan-ferreira-1905"
+    "balance": 839000,
+    "wageBill": 3147000,
+    "socios": 2100,
+    "manager": "vicente-ruiz-1919",
+    "president": "jose-grillo-1924"
   },
   {
     "club": "club-atletico-san-martin-tucuman",

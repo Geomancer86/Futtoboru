@@ -1,5 +1,41 @@
 [
   {
+    "club": "sportivo-guzman-1965",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 839000,
+    "wageBill": 3147000,
+    "socios": 2100,
+    "regional": [
+      1967
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint67.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "vicente-ruiz-1919",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ]
+    },
+    "president": "jose-grillo-1924",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ]
+    }
+  },
+  {
     "club": "atletico-de-la-juventud-alianza-san-juan",
     "band": 4,
     "currency": "ars-mn",

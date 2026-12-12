@@ -54,12 +54,9 @@ def pack_club_ids() -> set:
 
 
 def league_world_ids() -> set:
-    """ARG67-27: clubs in an edition of the 1965 pack. One this tool did not set up (the AFA's Union) already has its squad."""
-    out = set()
-    for f in (fill_squad.CORE.parent / "season-1965" / "seasons" / "1965").glob("season.json"):
-        for ed in _read(f).get("editions", []):
-            out |= set(ed.get("participants", []))
-    return out
+    """ARG67-27: clubs with a squad in the 1965 pack. One this tool did not set up (the AFA's Union) is in the world already."""
+    f = fill_squad.CORE.parent / "season-1965" / "seasons" / "1965" / "squads.json"
+    return {r["club"] for r in _read(f, [])}
 
 
 def build(write: bool = True) -> dict:

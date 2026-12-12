@@ -16447,19 +16447,6 @@
     "notes": "Generated filler for jj-urquiza-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
   },
   {
-    "id": "juan-ferreira-1905",
-    "firstName": "Juan",
-    "lastName": "Ferreira",
-    "born": "1905",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of sportivo-guzman-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "juan-ferrer-1941",
     "firstName": "Juan",
     "lastName": "Ferrer",
@@ -32743,19 +32730,6 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for club-atletico-general-paz-juniors 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
-  },
-  {
-    "id": "vicente-cesarini-1911",
-    "firstName": "Vicente",
-    "lastName": "Cesarini",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of sportivo-guzman-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
   },
   {
     "id": "vicente-conigliaro-1941",
