@@ -1369,7 +1369,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
       "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)",
-      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+      "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
     ],
     "format": [
       {
@@ -1454,13 +1455,17 @@
               "playoff",
               "goal-difference",
               "lots"
-            ]
+            ],
+            "playoffVenue": "Estadio Olimpico, Caracas"
           }
         ],
         "sources": [
           "https://en.wikipedia.org/wiki/1975_Copa_Am%C3%A9rica",
-          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
-        ]
+          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+          "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
+        ],
+        "playoffGapDays": 6,
+        "closesOnPlayoff": true
       }
     ],
     "entry": [
@@ -1490,7 +1495,7 @@
         ]
       }
     ],
-    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. 9 sides in 3 groups of 3, home and away (`legs: 2`, a matchday a week); the holder (uruguay) byes to the semi-finals (`B:` slot); two-leg semi-finals and final decided on points, then goal difference and lots (semi-finals) or a play-off on neutral ground (final, played the day of the second leg, then goal difference and lots). The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups as printed (RB3-NAT-WC74V, en/es Wikipedia). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V)."
+    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. 9 sides in 3 groups of 3, home and away (`legs: 2`, a matchday a week); the holder (uruguay) byes to the semi-finals (`B:` slot); two-leg semi-finals and final decided on points, then goal difference and lots (semi-finals) or a play-off on neutral ground (final: its own fixture `playoffGapDays` after the second leg, played only when the legs leave the tie level, then goal difference and lots). The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups as printed (RB3-NAT-WC74V, en/es Wikipedia). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V). The final went to a play-off (Peru v Colombia, Estadio Olimpico, Caracas, 28 Oct, 6 days after the second leg; the edition closes on it, `closesOnPlayoff`; venue as printed on the edition's page, one read)."
   },
   {
     "id": "copa-america-1979",
@@ -1520,7 +1525,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica",
       "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)",
-      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+      "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
     ],
     "format": [
       {
@@ -1605,13 +1611,17 @@
               "playoff",
               "goal-difference",
               "lots"
-            ]
+            ],
+            "playoffVenue": "Estadio Jose Amalfitani"
           }
         ],
         "sources": [
           "https://en.wikipedia.org/wiki/1979_Copa_Am%C3%A9rica",
-          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
-        ]
+          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+          "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
+        ],
+        "playoffGapDays": 6,
+        "closesOnPlayoff": true
       }
     ],
     "entry": [
@@ -1641,7 +1651,7 @@
         ]
       }
     ],
-    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. 9 sides in 3 groups of 3, home and away (`legs: 2`, a matchday a week); the holder (peru) byes to the semi-finals (`B:` slot); two-leg semi-finals and final decided on points, then goal difference and lots (semi-finals) or a play-off on neutral ground (final, played the day of the second leg, then goal difference and lots). The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups as printed (RB3-NAT-WC74V, en/es Wikipedia). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V)."
+    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. 9 sides in 3 groups of 3, home and away (`legs: 2`, a matchday a week); the holder (peru) byes to the semi-finals (`B:` slot); two-leg semi-finals and final decided on points, then goal difference and lots (semi-finals) or a play-off on neutral ground (final: its own fixture `playoffGapDays` after the second leg, played only when the legs leave the tie level, then goal difference and lots). The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups as printed (RB3-NAT-WC74V, en/es Wikipedia). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V). The final went to a play-off (Paraguay v Chile, Estadio Jose Amalfitani, Buenos Aires, 11 Dec as en Wikipedia prints it; RSSSF says 12 Dec, RB3-NAT-CSUR; 6 days after the second leg; the edition closes on it, `closesOnPlayoff`; venue as printed on the edition's page, one read)."
   },
   {
     "id": "copa-america-1983",
@@ -1671,7 +1681,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica",
       "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)",
-      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+      "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
     ],
     "format": [
       {
@@ -1756,13 +1767,16 @@
               "playoff",
               "goal-difference",
               "lots"
-            ]
+            ],
+            "playoffVenue": "Estadio Nacional de Lima"
           }
         ],
         "sources": [
           "https://en.wikipedia.org/wiki/1983_Copa_Am%C3%A9rica",
-          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
-        ]
+          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+          "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
+        ],
+        "playoffGapDays": 3
       }
     ],
     "entry": [
@@ -1792,7 +1806,7 @@
         ]
       }
     ],
-    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. 9 sides in 3 groups of 3, home and away (`legs: 2`, a matchday a week); the holder (paraguay) byes to the semi-finals (`B:` slot); two-leg semi-finals and final decided on points, then goal difference and lots (semi-finals) or a play-off on neutral ground (final, played the day of the second leg, then goal difference and lots). The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups from the edition's Wikipedia page, not in RB3-NAT-WC74V: placeholder until a research read. Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V)."
+    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. 9 sides in 3 groups of 3, home and away (`legs: 2`, a matchday a week); the holder (paraguay) byes to the semi-finals (`B:` slot); two-leg semi-finals and final decided on points, then goal difference and lots (semi-finals) or a play-off on neutral ground (final: its own fixture `playoffGapDays` after the second leg, played only when the legs leave the tie level, then goal difference and lots). The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups as printed (RB3-NAT-CSUR: en/es Wikipedia and RSSSF agree). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V). No play-off was needed in 1983: its venue (Estadio Nacional de Lima) and 3-day gap are placeholders. The Brazil-Paraguay semi-final, level on points and goal difference, went to lots (en/es Wikipedia; RSSSF says away goals, RB3-NAT-CSUR): `decide` follows en/es."
   },
   {
     "id": "copa-america-1987",
@@ -1822,7 +1836,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica",
       "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)",
-      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+      "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
     ],
     "format": [
       {
@@ -1876,30 +1891,36 @@
             "stage": "semi-final",
             "key": "sf1",
             "home": "1:1",
-            "away": "B:uruguay"
+            "away": "B:uruguay",
+            "venue": "Estadio Monumental"
           },
           {
             "stage": "semi-final",
             "key": "sf2",
             "home": "1:2",
-            "away": "1:3"
+            "away": "1:3",
+            "dayOffset": -1,
+            "venue": "Estadio Olimpico Chateau Carreras"
           },
           {
             "stage": "third-place",
             "key": "third",
             "home": "L:sf1",
-            "away": "L:sf2"
+            "away": "L:sf2",
+            "venue": "Estadio Monumental"
           },
           {
             "stage": "final",
             "key": "final",
             "home": "W:sf1",
-            "away": "W:sf2"
+            "away": "W:sf2",
+            "venue": "Estadio Monumental"
           }
         ],
         "sources": [
           "https://en.wikipedia.org/wiki/1987_Copa_Am%C3%A9rica",
-          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+          "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
         ]
       }
     ],
@@ -1930,7 +1951,7 @@
         ]
       }
     ],
-    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. Host Argentina; 9 sides in 3 groups of 3, single round robin; the holder (uruguay) byes to the semi-finals; single-match semi-finals, third place and final. The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups from the edition's Wikipedia page, not in RB3-NAT-WC74V: placeholder until a research read. Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V)."
+    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. Host Argentina; 9 sides in 3 groups of 3, single round robin; the holder (uruguay) byes to the semi-finals; single-match semi-finals, third place and final. The semi-final pairing is a placeholder (the research does not state the rule; the pairs are the real ones). Groups as printed (RB3-NAT-CSUR: en/es Wikipedia and RSSSF agree). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V). Semi-finals at Cordoba (8 Jul, `dayOffset`) and Buenos Aires (9 Jul), third place 11 Jul and the final 12 Jul at the Monumental (RB3-NAT-CSUR)."
   },
   {
     "id": "copa-america-1989",
@@ -1960,7 +1981,8 @@
     "sources": [
       "https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica",
       "docs/data/staging/RESEARCH_RB3_NAT_ARG3.md and RESEARCH_RB3_NAT_ARG4.md (RB3-NAT-ARG3/4, D88: Argentina matches, venues, dates)",
-      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+      "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+      "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
     ],
     "format": [
       {
@@ -2012,12 +2034,14 @@
               "1:2",
               "2:1",
               "2:2"
-            ]
+            ],
+            "venue": "Maracana"
           }
         ],
         "sources": [
           "https://en.wikipedia.org/wiki/1989_Copa_Am%C3%A9rica",
-          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)"
+          "docs/data/staging/RESEARCH_RB3_NAT_WC74V.md (RB3-NAT-WC74V: format, groups 1975 and 1979, holders, dates)",
+          "docs/data/staging/copa_america_1975-89_details_RB3-NAT-CSUR.csv (RB3-NAT-CSUR: groups, play-offs, venues and dates as printed)"
         ]
       }
     ],
@@ -2048,6 +2072,6 @@
         ]
       }
     ],
-    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. Host Brazil; 2 groups of 5, single round robin; the top two of each to a final round robin of four (`group2`, one group), whose table winner is champion. Groups from the edition's Wikipedia page, not in RB3-NAT-WC74V: placeholder until a research read. Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V)."
+    "notes": "NAT-FMT-COPA (D88, D30): the real 10-side format as data. Host Brazil; 2 groups of 5, single round robin; the top two of each to a final round robin of four (`group2`, one group), whose table winner is champion. Groups as printed (RB3-NAT-CSUR: en/es Wikipedia and RSSSF agree). Points for a win 2 and the tie-breaks are placeholders. Dates verified (RB3-NAT-WC74V). The final round was played at the Maracana on 12, 14 and 16 Jul (RB3-NAT-CSUR)."
   }
 ]

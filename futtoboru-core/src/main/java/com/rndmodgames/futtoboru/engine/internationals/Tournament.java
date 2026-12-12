@@ -68,17 +68,32 @@ public final class Tournament {
         public boolean decides() {
             return !groupLike(stage) && !firstLeg();
         }
+
+        /** NAT-FMT-COPA: true for the play-off of a two-leg tie (played only when the legs leave the tie level). */
+        public boolean playoff() {
+            return leg != null && leg.n() == PLAYOFF_LEG;
+        }
     }
 
-    /** NAT-FMT-COPA: how a two-leg tie ended: the winner, and whether a play-off or lots decided it. */
+    /** NAT-FMT-COPA: the {@link Leg#n()} of a two-leg tie's play-off fixture. */
+    public static final int PLAYOFF_LEG = 3;
+
+    /**
+     * NAT-FMT-COPA: how a two-leg tie ended: the winner (null while a play-off is still to be played), and whether a
+     * play-off or lots decided it.
+     */
     record TieOutcome(String winner, boolean playoff, boolean lots) {
+        boolean pending() {
+            return winner == null;
+        }
     }
 
     /**
-     * NAT-FMT-COPA: decides a two-leg tie after its second leg. {@code a} is the first leg's home side, {@code b} the
-     * second leg's; {@code first} is the first leg's score (a, b), {@code second} the second leg's (b, a). The steps of
+     * NAT-FMT-COPA: decides a two-leg tie. {@code a} is the first leg's home side, {@code b} the second leg's;
+     * {@code first} is the first leg's score (a, b), {@code second} the second leg's (b, a). The steps of
      * {@code decide} run in order: {@code points} (two for a win), {@code goal-difference} (aggregate),
-     * {@code playoff} (a deciding match, null when level); lots close it. No step given: the aggregate, then lots.
+     * {@code playoff} (the play-off's winner, null when level; a null {@code playoff} supplier means the play-off is
+     * still to be played: the outcome is pending); lots close it. No step given: the aggregate, then lots.
      */
     static TieOutcome decideTie(List<String> decide, String a, String b, int[] first, int[] second,
             java.util.function.Supplier<String> playoff, java.util.function.BooleanSupplier lot) {
@@ -93,7 +108,10 @@ public final class Tournament {
             if (("goal-difference".equals(step) || "aggregate".equals(step)) && gd != 0) {
                 return new TieOutcome(gd > 0 ? a : b, false, false);
             }
-            if ("playoff".equals(step) && playoff != null) {
+            if ("playoff".equals(step)) {
+                if (playoff == null) {
+                    return new TieOutcome(null, false, false); // level: the play-off, on its own day, decides
+                }
                 String w = playoff.get();
                 if (w != null) {
                     return new TieOutcome(w, true, false);
@@ -101,6 +119,47 @@ public final class Tournament {
             }
         }
         return new TieOutcome(lot.getAsBoolean() ? a : b, false, true);
+    }
+
+    /** NAT-FMT-COPA: the fixture id of a tie's second leg (the tie's key). */
+    static String tieId(Fixture f) {
+        return f.competition() + "-" + f.leg().tie();
+    }
+
+    /** NAT-FMT-COPA: the fixture id of a tie's play-off. */
+    static String playoffId(Fixture f) {
+        return tieId(f) + "p";
+    }
+
+    /**
+     * NAT-FMT-COPA: the schedule as a result shows it: a tie's play-off is dropped once the second leg settled the
+     * tie, and a fixture with no venue (a no-host edition's knock-out) gets its home side's ground once that is known.
+     */
+    private static List<Fixture> shown(GameData data, Result r) {
+        List<Fixture> out = new ArrayList<>();
+        NationalData national = data == null ? null : NationalData.of(data);
+        for (Fixture f : r.schedule()) {
+            if (f.playoff()) {
+                Played second = r.played(tieId(f));
+                if (second != null && second.winner() != null) {
+                    continue;
+                }
+            }
+            String home = r.host() == null && (f.venue() == null || f.venue().isEmpty()) ? r.side(f, true) : null;
+            if (home != null && national != null) {
+                out.add(new Fixture(f.id(), f.competition(), f.stage(), f.group(), f.date(), f.home(), f.away(),
+                        f.homeSlot(), f.awaySlot(), TournamentGen.ground(national.sides(), home), f.leg()));
+            } else {
+                out.add(f);
+            }
+        }
+        return out;
+    }
+
+    /** The result with its schedule as shown ({@link #shown}). */
+    private static Result withShown(GameData data, Result r) {
+        return new Result(r.tables(), r.matches(), r.winner(), r.runnerUp(), r.host(), r.competition(), r.meta(),
+                List.copyOf(shown(data, r)));
     }
 
     private static int points(int f, int a) {
@@ -246,7 +305,10 @@ public final class Tournament {
                 return t == null || !groupDone(p[1]) ? null : t.get("1".equals(p[0]) ? 0 : 1).country();
             }
             Played m = byKey(p[1]);
-            if (m == null) {
+            if (m != null && m.winner() == null && m.fixture().leg() != null) {
+                m = byKey(p[1] + "p"); // NAT-FMT-COPA: a level tie is decided by its play-off
+            }
+            if (m == null || m.winner() == null) {
                 return null;
             }
             return "W".equals(p[0]) ? m.winner() : m.winner().equals(m.home()) ? m.away() : m.home();
@@ -313,6 +375,10 @@ public final class Tournament {
                 return false;
             }
             Played done = played(before.id());
+            if (done != null && done.winner() == null && before.leg() != null) {
+                Fixture po = fixtureByKey(p[1] + "p"); // NAT-FMT-COPA: the tie goes to its play-off
+                return po != null && played(po.id()) == null && (canBe(po, true, country) || canBe(po, false, country));
+            }
             if (done != null) {
                 return false; // resolved above when played
             }
@@ -579,21 +645,47 @@ public final class Tournament {
                         score[0] > score[1] ? home : score[1] > score[0] ? away : null));
                 continue;
             }
-            if (f.leg() != null) { // NAT-FMT-COPA: the second leg decides the tie
+            if (f.playoff()) { // NAT-FMT-COPA: played only when the legs left the tie level, on its own day
+                Played second = played.stream().filter(x -> x.fixture().id().equals(tieId(f))).findFirst()
+                        .orElse(null);
+                if (second == null || second.winner() != null) {
+                    continue;
+                }
+                Played first = firstLegOf(played, f);
+                int[] score = goals(null, strength, home, away, MEAN_GOALS, seed, f.id());
+                int hEt = score[0];
+                int aEt = score[1];
+                if (hEt == aEt) {
+                    int[] x = goals(null, strength, home, away, MEAN_GOALS / 3, seed, f.id() + ":et");
+                    hEt += x[0];
+                    aEt += x[1];
+                }
+                String w = hEt > aEt ? home : aEt > hEt ? away : null;
+                int[] one = first == null ? new int[] { 0, 0 } : new int[] { first.homeGoals(), first.awayGoals() };
+                TieOutcome t = decideTie(f.leg().decide(), home, away, one,
+                        new int[] { second.homeGoals(), second.awayGoals() }, () -> w,
+                        () -> mix(seed, "lots:" + f.id()) % 2 == 0);
+                p = new Played(f, home, away, score[0], score[1], hEt, aEt, score[0] == score[1], false, t.lots(),
+                        t.winner());
+                played.add(p);
+                winners.put(f.leg().tie(), p.winner());
+                losers.put(f.leg().tie(), p.winner().equals(home) ? away : home);
+                continue;
+            }
+            if (f.leg() != null) { // NAT-FMT-COPA: the second leg decides the tie, or sends it to its play-off
                 Played first = firstLegOf(played, f);
                 int[] score = goals(host == null ? home : host, strength, home, away, MEAN_GOALS, seed, f.id());
                 int[] one = first == null ? new int[] { 0, 0 } : new int[] { first.homeGoals(), first.awayGoals() };
-                String a = away;
-                TieOutcome t = decideTie(f.leg().decide(), a, home, one, score, () -> {
-                    int[] r = goals(null, strength, a, home, MEAN_GOALS, seed, f.id() + ":playoff");
-                    if (r[0] == r[1]) {
-                        int[] x = goals(null, strength, a, home, MEAN_GOALS / 3, seed, f.id() + ":playoff-et");
-                        r = new int[] { r[0] + x[0], r[1] + x[1] };
-                    }
-                    return r[0] > r[1] ? a : r[1] > r[0] ? home : null;
-                }, () -> mix(seed, "lots:" + f.id()) % 2 == 0);
-                p = new Played(f, home, away, score[0], score[1], score[0], score[1], false, t.playoff(), t.lots(),
+                TieOutcome t = decideTie(f.leg().decide(), away, home, one, score, null,
+                        () -> mix(seed, "lots:" + f.id()) % 2 == 0);
+                p = new Played(f, home, away, score[0], score[1], score[0], score[1], false, false, t.lots(),
                         t.winner());
+                played.add(p);
+                if (!t.pending()) {
+                    winners.put(key(f), p.winner());
+                    losers.put(key(f), p.winner().equals(home) ? away : home);
+                }
+                continue;
             } else {
                 p = knockout(host == null ? home : host, f, home, away, strength, seed, finalReplay);
             }
@@ -604,8 +696,8 @@ public final class Tournament {
         String[] champions = winners.containsKey("final") ? new String[] { winners.get("final"), losers.get("final") }
                 : groupChampions(fixtures, tables);
         // the host is the side of the opening match's first named country (the data's first fixture)
-        return new Result(tables, played, champions[0], champions[1], host, competition,
-                meta, List.copyOf(fixtures));
+        return withShown(data, new Result(tables, played, champions[0], champions[1], host, competition,
+                meta, List.copyOf(fixtures)));
     }
 
     /**
@@ -619,7 +711,7 @@ public final class Tournament {
 
     /** NAT-FMT-COPA: the fixture id of the first leg of the tie whose second leg is {@code second}. */
     static String firstLegId(Fixture second) {
-        return second.id() + "l1";
+        return tieId(second) + "l1";
     }
 
     /** NAT-FMT-COPA: the played first leg of the tie {@code second} closes, null when it is not played. */
@@ -707,8 +799,8 @@ public final class Tournament {
                 runnerUp = c[1];
             }
         }
-        return new Result(tables, played, winner, runnerUp, hostOf(data, competition, fixtures), competition, meta,
-                List.copyOf(fixtures));
+        return withShown(data, new Result(tables, played, winner, runnerUp, hostOf(data, competition, fixtures),
+                competition, meta, List.copyOf(fixtures)));
     }
 
     /** The competitions the data holds fixtures for, in the data's order. */

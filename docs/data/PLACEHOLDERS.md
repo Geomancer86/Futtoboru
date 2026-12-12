@@ -321,7 +321,7 @@ In the game's words: a guess 7792 (`placeholder`, no source yet), an estimate 10
 
 Source scan for the word `placeholder` in comments (not counted in the total above). Each is a constant to move into `gamedata/core/<area>/` with a confidence, one area per lane.
 
-2318 marked lines in 753 files.
+2319 marked lines in 753 files.
 
 | File | Lines |
 |---|---|
@@ -539,9 +539,9 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/NationalSelection.java` | 35 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/NationalStaff.java` | 49, 51 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/NationalStart.java` | 80 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/Tournament.java` | 22, 35, 37, 39, 133 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/Tournament.java` | 22, 35, 37, 39, 192 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentCallUps.java` | 24, 38, 42, 47 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentGen.java` | 24, 32, 165, 592, 724 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentGen.java` | 24, 32, 165, 592, 596, 744 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/TournamentPlay.java` | 30, 41, 94 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/internationals/WorldCupView.java` | 75 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/jobs/Approaches.java` | 31, 33 |

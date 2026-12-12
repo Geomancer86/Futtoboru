@@ -487,7 +487,7 @@ public final class TournamentGen {
         return l;
     }
 
-    private static String ground(List<NationalData.Side> sides, String country) {
+    static String ground(List<NationalData.Side> sides, String country) {
         for (NationalData.Side s : sides) {
             if (s.country().equals(country) && !s.homeGrounds().isEmpty()) {
                 return s.homeGrounds().get(0);
@@ -593,6 +593,10 @@ public final class TournamentGen {
         int stageGap = Math.max(1, format.fields().getInt("stageGapDays", 3));
         int group2Gap = Math.max(1, format.fields().getInt("group2GapDays", 4));
         int legGap = Math.max(1, format.fields().getInt("legGapDays", 7));
+        // NAT-FMT-COPA: a tie's play-off is its own fixture `playoffGapDays` after the second leg (3, placeholder), at
+        // the row's `playoffVenue` (a neutral ground; when none, the first leg's home ground once it is known)
+        int playoffGap = Math.max(1, format.fields().getInt("playoffGapDays", 3));
+        LocalDate lastPlayoff = null;
         LocalDate day = last.plusDays(stageGap);
         LocalDate end = day;
         for (int s = 1; s < stages.size(); s++) {
@@ -616,7 +620,7 @@ public final class TournamentGen {
                         int n = 0;
                         for (String[] m : legs.get(md)) {
                             later.add(new Tournament.Fixture(id + "-g2" + name.toLowerCase() + md + (n++), id, stage, name, d,
-                                    null, null, m[0], m[1], venue));
+                                    null, null, m[0], m[1], grp.getString("venue", venue)));
                         }
                     }
                 }
@@ -630,7 +634,9 @@ public final class TournamentGen {
                 }
                 int perDay = Math.max(1, (rows.size() + 1) / 2); // a round of many matches runs over two days
                 for (int i = 0; i < rows.size(); i++) {
-                    LocalDate d = rows.size() <= 2 ? day : day.plusDays(i / perDay);
+                    JsonValue row = rows.get(i); // NAT-FMT-COPA: a row may name its day (dayOffset) and ground (venue)
+                    LocalDate d = (rows.size() <= 2 ? day : day.plusDays(i / perDay))
+                            .plusDays(row.getInt("dayOffset", 0));
                     stageEnd = d.isAfter(stageEnd) ? d : stageEnd;
                     JsonValue r = rows.get(i);
                     if (r.getInt("legs", 1) > 1) { // NAT-FMT-COPA: a two-leg tie, the second leg (the tie's key) decides
@@ -649,14 +655,28 @@ public final class TournamentGen {
                                 r.getString("home"), r.getString("away"), venue,
                                 new Tournament.Leg(key, 1, List.copyOf(decide))));
                         later.add(second);
+                        if (decide.contains("playoff")) {
+                            LocalDate d3 = d2.plusDays(playoffGap);
+                            if (next != null) {
+                                stageEnd = d3.isAfter(stageEnd) ? d3 : stageEnd; // the next stage waits for it
+                            } else {
+                                lastPlayoff = lastPlayoff == null || d3.isAfter(lastPlayoff) ? d3 : lastPlayoff;
+                            }
+                            later.add(new Tournament.Fixture(Tournament.playoffId(second), id, stage, null, d3, null,
+                                    null, r.getString("home"), r.getString("away"), r.getString("playoffVenue", ""),
+                                    new Tournament.Leg(key, Tournament.PLAYOFF_LEG, List.copyOf(decide))));
+                        }
                         continue;
                     }
                     later.add(new Tournament.Fixture(id + "-" + r.getString("key"), id, stage, null, d, null, null,
-                            r.getString("home"), r.getString("away"), venue));
+                            r.getString("home"), r.getString("away"), r.getString("venue", venue)));
                 }
             }
             end = stageEnd;
             day = stageEnd.plusDays(gap);
+        }
+        if (lastPlayoff != null && format.fields().getBoolean("closesOnPlayoff", false) && lastPlayoff.isAfter(end)) {
+            end = lastPlayoff; // the edition's closing day is the final's play-off (it was played)
         }
         long shift = record != null && record.closes() != null && record.closes().isAfter(end)
                 ? java.time.temporal.ChronoUnit.DAYS.between(end, record.closes()) : 0;

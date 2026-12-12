@@ -58,7 +58,10 @@ class CopaAmericaFormatTests extends BaseTest {
             assertNotNull(r.winner(), id + " has a champion");
             assertNotNull(r.runnerUp(), id);
             assertEquals(stagesOf(id), seen(r), id + " plays the stages the data lists, in order");
-            assertEquals(NationalData.of(DATA).edition(id).closes(), r.closes(), id + " ends on its closing day");
+            LocalDate closes = NationalData.of(DATA).edition(id).closes();
+            List<Tournament.Fixture> all = Tournament.fixtures(DATA, id);
+            assertTrue(all.stream().anyMatch(x -> x.date().equals(closes)), id + " ends on its closing day");
+            assertTrue(all.stream().filter(x -> !x.playoff()).noneMatch(x -> x.date().isAfter(closes)), id);
         }
     }
 
@@ -71,9 +74,10 @@ class CopaAmericaFormatTests extends BaseTest {
         assertFalse(f.stream().anyMatch(x -> "uruguay".equals(x.home()) || "uruguay".equals(x.away())),
                 "the holder plays no group match");
         assertEquals(4, f.stream().filter(x -> "semi-final".equals(x.stage())).count(), "two ties of two legs");
-        assertEquals(2, f.stream().filter(x -> "final".equals(x.stage())).count(), "a two-leg final");
+        assertEquals(2, f.stream().filter(x -> "final".equals(x.stage()) && !x.playoff()).count(), "a two-leg final");
+        assertEquals(1, f.stream().filter(x -> "final".equals(x.stage()) && x.playoff()).count(), "and its play-off");
         assertTrue(f.stream().anyMatch(x -> "B:uruguay".equals(x.awaySlot()) || "B:uruguay".equals(x.homeSlot())));
-        assertTrue(f.get(f.size() - 1).decides(), "the last match is the second leg of the final");
+        assertTrue(f.get(f.size() - 1).playoff(), "the last fixture is the final's play-off (1975 closed on it)");
         assertTrue(f.get(f.size() - 1).date().isAfter(f.get(0).date().plusMonths(2)), "spread over months");
         Tournament.Result r = Tournament.play(DATA, "copa-america-1975", 3L);
         assertTrue(r.stage("semi-final").stream().anyMatch(p -> "uruguay".equals(p.home()) || "uruguay".equals(p.away())),
@@ -107,12 +111,19 @@ class CopaAmericaFormatTests extends BaseTest {
         assertEquals(9, f87.stream().filter(x -> "group".equals(x.stage())).count(), "3 groups of 3, once");
         assertEquals(1, f87.stream().filter(x -> "third-place".equals(x.stage())).count());
         assertEquals(LocalDate.of(1987, 7, 12), f87.get(f87.size() - 1).date());
+        Tournament.Fixture sf2 = f87.stream().filter(x -> "copa-america-1987-sf2".equals(x.id())).findFirst().orElseThrow();
+        assertEquals(LocalDate.of(1987, 7, 8), sf2.date(), "RB3-NAT-CSUR: the Cordoba semi-final a day earlier");
+        assertEquals("Estadio Olimpico Chateau Carreras", sf2.venue());
+        assertEquals(LocalDate.of(1987, 7, 9), f87.stream().filter(x -> "copa-america-1987-sf1".equals(x.id()))
+                .findFirst().orElseThrow().date());
         assertTrue(f87.stream().filter(x -> "group".equals(x.stage())).allMatch(x -> x.venue().equals(f87.get(0).venue())),
                 "every match at the host's ground");
         List<Tournament.Fixture> f89 = Tournament.fixtures(DATA, "copa-america-1989");
         assertEquals(20, f89.stream().filter(x -> "group".equals(x.stage())).count(), "2 groups of 5, once");
         assertEquals(6, f89.stream().filter(x -> "group2".equals(x.stage())).count(), "a final round robin of four");
         assertFalse(f89.stream().anyMatch(x -> "final".equals(x.stage())));
+        assertTrue(f89.stream().filter(x -> "group2".equals(x.stage())).allMatch(x -> "Maracana".equals(x.venue())),
+                "the final round at the Maracana");
         assertEquals(LocalDate.of(1989, 7, 16), f89.get(f89.size() - 1).date());
         Tournament.Result r = Tournament.play(DATA, "copa-america-1989", 11L);
         assertEquals(r.tables().get("A").get(0).country(), r.winner(), "the final round's table winner is champion");
@@ -126,7 +137,7 @@ class CopaAmericaFormatTests extends BaseTest {
             game.setSeed(21L);
             RandomSource root = RandomSource.seeded(21L);
             NationalData.Edition e = NationalData.of(DATA).edition(id);
-            for (LocalDate d = e.opens().minusDays(1); !d.isAfter(e.closes().plusDays(1)); d = d.plusDays(1)) {
+            for (LocalDate d = e.opens().minusDays(1); !d.isAfter(lastDay(id).plusDays(1)); d = d.plusDays(1)) {
                 TournamentPlay.daily(game, d.atStartOfDay(), root, DATA, c -> false);
             }
             TournamentState st = TournamentState.find(game, id);
@@ -149,7 +160,7 @@ class CopaAmericaFormatTests extends BaseTest {
             NationalJob.appoint(game, "argentina", e.opens().minusDays(30), true, null);
             RandomSource root = RandomSource.seeded(5L + y);
             int mine = 0;
-            for (LocalDate d = e.opens().minusDays(1); !d.isAfter(e.closes().plusDays(1)); d = d.plusDays(1)) {
+            for (LocalDate d = e.opens().minusDays(1); !d.isAfter(lastDay(id).plusDays(1)); d = d.plusDays(1)) {
                 TournamentPlay.daily(game, d.atStartOfDay(), root, data, "argentina"::equals);
                 CallUps.Fixture f;
                 while ((f = TournamentPlay.nextFor(game, d, "argentina")) != null) {
@@ -164,6 +175,77 @@ class CopaAmericaFormatTests extends BaseTest {
             assertTrue(cup.complete(), id + " ran to the end: " + cup.matches().size() + " of " + cup.schedule().size());
             assertNotNull(cup.winner(), id);
         }
+    }
+
+    @Test
+    void thePlayOffIsItsOwnFixtureDaysAfterTheSecondLegAtANeutralGround() {
+        int[][] gaps = { { 1975, 6 }, { 1979, 6 }, { 1983, 3 } };
+        for (int[] g : gaps) {
+            String id = "copa-america-" + g[0];
+            List<Tournament.Fixture> f = Tournament.fixtures(DATA, id);
+            Tournament.Fixture second = f.stream().filter(x -> (id + "-final").equals(x.id())).findFirst().orElseThrow();
+            Tournament.Fixture playoff = f.stream().filter(Tournament.Fixture::playoff).findFirst().orElseThrow();
+            assertEquals(second.date().plusDays(g[1]), playoff.date(), id + ": the play-off waits playoffGapDays");
+            assertFalse(playoff.venue().isEmpty(), id + ": the play-off has a neutral ground");
+            for (Tournament.Fixture a : f) { // never two matches of the same pairing on one day
+                for (Tournament.Fixture b : f) {
+                    if (a != b && a.date().equals(b.date()) && a.leg() != null && b.leg() != null) {
+                        assertFalse(a.leg().tie().equals(b.leg().tie()), id + ": " + a.id() + " and " + b.id());
+                    }
+                }
+            }
+        }
+        assertEquals(LocalDate.of(1979, 12, 11), Tournament.fixtures(DATA, "copa-america-1979").stream()
+                .filter(Tournament.Fixture::playoff).findFirst().orElseThrow().date(), "the 1979 play-off day");
+        // the seeded model and a career: a level final goes to its play-off on its own day, else the play-off is dropped
+        boolean seenPlayoff = false;
+        for (long seed = 1; seed <= 40; seed++) {
+            Tournament.Result r = Tournament.play(DATA, "copa-america-1979", seed);
+            Tournament.Played second = r.played("copa-america-1979-final");
+            Tournament.Played po = r.played("copa-america-1979-finalp");
+            assertNotNull(r.winner());
+            if (second.winner() == null) {
+                assertNotNull(po, "a level tie is decided by its play-off");
+                assertTrue(po.fixture().date().isAfter(second.fixture().date()), "on a later day");
+                assertEquals(po.winner(), r.winner());
+                seenPlayoff = true;
+            } else {
+                assertTrue(po == null && r.schedule().stream().noneMatch(Tournament.Fixture::playoff),
+                        "a settled tie drops its play-off");
+                assertTrue(r.complete());
+            }
+        }
+        assertTrue(seenPlayoff, "some seed sends the final to its play-off");
+    }
+
+    @Test
+    void aNoHostEditionsKnockOutsHaveAVenueOnceTheirSidesAreKnown() {
+        SaveGame game = new SaveGame();
+        game.setSeed(9L);
+        RandomSource root = RandomSource.seeded(9L);
+        String id = "copa-america-1975";
+        NationalData.Edition e = NationalData.of(DATA).edition(id);
+        for (LocalDate d = e.opens().minusDays(1); !d.isAfter(lastDay(id).plusDays(1)); d = d.plusDays(1)) {
+            TournamentPlay.daily(game, d.atStartOfDay(), root, DATA, c -> false);
+        }
+        Tournament.Result cup = Tournament.fromState(DATA, id, TournamentState.find(game, id), 9L);
+        assertTrue(cup.complete());
+        for (Tournament.Fixture f : cup.schedule()) {
+            assertFalse(f.venue() == null || f.venue().isEmpty(), f.id() + " has a venue");
+            if (f.leg() != null && !f.playoff()) {
+                assertEquals(TournamentGen.ground(NationalData.of(DATA).sides(), cup.side(f, true)), f.venue(),
+                        f.id() + ": a leg is played at the home side's ground");
+            }
+        }
+        for (Tournament.Played p : cup.matches()) {
+            assertNotNull(p.home());
+        }
+    }
+
+    /** The last fixture day of an edition (a play-off may follow the closing day when it was not needed in history). */
+    private static LocalDate lastDay(String id) {
+        List<Tournament.Fixture> f = Tournament.fixtures(DATA, id);
+        return f.get(f.size() - 1).date();
     }
 
     private static List<String> seen(Tournament.Result r) {
