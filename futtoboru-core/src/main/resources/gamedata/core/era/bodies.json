@@ -1425,6 +1425,7 @@
       "from": "1895-06-19",
       "kind": "national",
       "country": "chile",
+      "authority": "ffch",
       "parents": [
         {
           "id": "conmebol",
@@ -1468,6 +1469,7 @@
       "from": "1922-08-23",
       "kind": "national",
       "country": "peru",
+      "authority": "fpf-peru",
       "parents": [
         {
           "id": "conmebol",

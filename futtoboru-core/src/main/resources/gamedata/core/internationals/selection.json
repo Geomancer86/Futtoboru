@@ -3195,5 +3195,2045 @@
         "size": 11
       }
     ]
+  },
+  {
+    "id": "selection-chile-1910",
+    "country": "chile",
+    "from": "1910-05-27",
+    "until": "1963-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder before the sourced span; who picked the side is not researched (technical-commission as the old placeholder rows).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-chile-1963-francisco-hormazabal",
+    "country": "chile",
+    "from": "1963-01-01",
+    "until": "1965-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Francisco Hormazabal, years 1963-1965 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: also a 1970 spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Francisco Hormazabal"
+  },
+  {
+    "id": "selection-chile-1965-luis-alamos",
+    "country": "chile",
+    "from": "1965-07-01",
+    "until": "1966-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Alamos, years 1965-1966 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: World Cup 1966; second spell 1973-1974 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Alamos"
+  },
+  {
+    "id": "selection-chile-1966-alejandro-scopelli",
+    "country": "chile",
+    "from": "1966-07-01",
+    "until": "1968-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Alejandro Scopelli, years 1966-1967 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: 1967 Sudamericano Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Alejandro Scopelli"
+  },
+  {
+    "id": "selection-chile-1968-salvador-nocetti",
+    "country": "chile",
+    "from": "1968-01-01",
+    "until": "1970-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Salvador Nocetti, years 1968-1969 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Salvador Nocetti"
+  },
+  {
+    "id": "selection-chile-1970-francisco-hormazabal",
+    "country": "chile",
+    "from": "1970-01-01",
+    "until": "1970-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Francisco Hormazabal, years 1970 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: second spell, 2 matches Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Francisco Hormazabal"
+  },
+  {
+    "id": "selection-chile-1970-fernando-riera",
+    "country": "chile",
+    "from": "1970-07-01",
+    "until": "1971-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Fernando Riera, years 1970 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: 1 match Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Fernando Riera"
+  },
+  {
+    "id": "selection-chile-1971-luis-vera-and-raul-pino",
+    "country": "chile",
+    "from": "1971-01-01",
+    "until": "1971-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Vera and Raul Pino, years 1971 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: joint Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Vera and Raul Pino"
+  },
+  {
+    "id": "selection-chile-1971-raul-pino",
+    "country": "chile",
+    "from": "1971-07-01",
+    "until": "1972-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Raul Pino, years 1971-1972 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: en 1971-1972, es 1972 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Raul Pino"
+  },
+  {
+    "id": "selection-chile-1972-rudi-gutendorf",
+    "country": "chile",
+    "from": "1972-07-01",
+    "until": "1973-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Rudi Gutendorf, years 1972-1973 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: es prints 1972 only Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Rudi Gutendorf"
+  },
+  {
+    "id": "selection-chile-1973-luis-alamos",
+    "country": "chile",
+    "from": "1973-07-01",
+    "until": "1974-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Alamos, years 1973-1974 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Alamos"
+  },
+  {
+    "id": "selection-chile-1974-pedro-morales",
+    "country": "chile",
+    "from": "1974-07-01",
+    "until": "1976-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Pedro Morales, years 1974-1975 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Pedro Morales"
+  },
+  {
+    "id": "selection-chile-1976-caupolican-pena",
+    "country": "chile",
+    "from": "1976-01-01",
+    "until": "1977-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Caupolican Pena, years 1976-1977 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Caupolican Pena"
+  },
+  {
+    "id": "selection-chile-1977-luis-santibanez",
+    "country": "chile",
+    "from": "1977-07-01",
+    "until": "1983-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Santibanez, years 1977-1982 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: World Cup 1982 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Santibanez"
+  },
+  {
+    "id": "selection-chile-1983-luis-ibarra",
+    "country": "chile",
+    "from": "1983-01-01",
+    "until": "1984-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Ibarra, years 1983 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: returns 1986 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Ibarra"
+  },
+  {
+    "id": "selection-chile-1984-isaac-carrasco",
+    "country": "chile",
+    "from": "1984-01-01",
+    "until": "1984-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Isaac Carrasco, years 1984 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: 1 match Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Isaac Carrasco"
+  },
+  {
+    "id": "selection-chile-1984-vicente-cantatore",
+    "country": "chile",
+    "from": "1984-07-01",
+    "until": "1985-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Vicente Cantatore, years 1984 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: 1 match Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Vicente Cantatore"
+  },
+  {
+    "id": "selection-chile-1985-pedro-morales",
+    "country": "chile",
+    "from": "1985-01-01",
+    "until": "1986-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Pedro Morales, years 1985 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Pedro Morales"
+  },
+  {
+    "id": "selection-chile-1986-luis-ibarra",
+    "country": "chile",
+    "from": "1986-01-01",
+    "until": "1987-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Ibarra, years 1986 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: second spell, 1 match Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Ibarra"
+  },
+  {
+    "id": "selection-chile-1987-orlando-aravena",
+    "country": "chile",
+    "from": "1987-01-01",
+    "until": "1987-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Orlando Aravena, years 1987 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: first spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Orlando Aravena"
+  },
+  {
+    "id": "selection-chile-1987-manuel-rodriguez",
+    "country": "chile",
+    "from": "1987-07-01",
+    "until": "1988-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Manuel Rodriguez, years 1987 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: 1 match Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Manuel Rodriguez"
+  },
+  {
+    "id": "selection-chile-1988-orlando-aravena",
+    "country": "chile",
+    "from": "1988-01-01",
+    "until": "1990-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Orlando Aravena, years 1988-1989 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Orlando Aravena"
+  },
+  {
+    "id": "selection-chile-1990",
+    "country": "chile",
+    "from": "1990-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Chile_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Chile",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder after the researched span (to 1989); technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-peru-1927",
+    "country": "peru",
+    "from": "1927-11-01",
+    "until": "1965-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder before the sourced span; who picked the side is not researched (technical-commission as the old placeholder rows).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-peru-1965-marcos-calderon",
+    "country": "peru",
+    "from": "1965-01-01",
+    "until": "1966-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Marcos Calderon, years 1965 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: es 1966-1967 for the next spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Marcos Calderon"
+  },
+  {
+    "id": "selection-peru-1966-jose-gomes-nogueira",
+    "country": "peru",
+    "from": "1966-01-01",
+    "until": "1967-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Jose Gomes Nogueira, years 1966 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Gomes Nogueira"
+  },
+  {
+    "id": "selection-peru-1967-marcos-calderon",
+    "country": "peru",
+    "from": "1967-01-01",
+    "until": "1968-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Marcos Calderon, years 1967 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: en 1967, es 1966-1967 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Marcos Calderon"
+  },
+  {
+    "id": "selection-peru-1968-didi",
+    "country": "peru",
+    "from": "1968-01-01",
+    "until": "1971-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Didi, years 1968-1970 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: World Cup 1970 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Didi"
+  },
+  {
+    "id": "selection-peru-1971-alejandro-heredia",
+    "country": "peru",
+    "from": "1971-01-01",
+    "until": "1972-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Alejandro Heredia, years 1971 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Alejandro Heredia"
+  },
+  {
+    "id": "selection-peru-1972-lajos-baroti",
+    "country": "peru",
+    "from": "1972-01-01",
+    "until": "1972-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Lajos Baroti, years 1972 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Lajos Baroti"
+  },
+  {
+    "id": "selection-peru-1972-roberto-scarone",
+    "country": "peru",
+    "from": "1972-07-01",
+    "until": "1974-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Roberto Scarone, years 1972-1973 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: no manager listed 1974 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Roberto Scarone"
+  },
+  {
+    "id": "selection-peru-1974-gap",
+    "country": "peru",
+    "from": "1974-01-01",
+    "until": "1975-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder gap, no manager printed for these years in the lists; technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-peru-1975-marcos-calderon",
+    "country": "peru",
+    "from": "1975-01-01",
+    "until": "1976-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Marcos Calderon, years 1975 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: Copa America 1975 winner Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Marcos Calderon"
+  },
+  {
+    "id": "selection-peru-1976-alejandro-heredia",
+    "country": "peru",
+    "from": "1976-01-01",
+    "until": "1977-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Alejandro Heredia, years 1976 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Alejandro Heredia"
+  },
+  {
+    "id": "selection-peru-1977-marcos-calderon",
+    "country": "peru",
+    "from": "1977-01-01",
+    "until": "1979-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Marcos Calderon, years 1977-1978 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: World Cup 1978 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Marcos Calderon"
+  },
+  {
+    "id": "selection-peru-1979-jose-chiarella",
+    "country": "peru",
+    "from": "1979-01-01",
+    "until": "1980-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Jose Chiarella, years 1979 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: Copa America 1979 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Chiarella"
+  },
+  {
+    "id": "selection-peru-1980-juan-jose-tan",
+    "country": "peru",
+    "from": "1980-01-01",
+    "until": "1980-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Juan Jose Tan, years 1980 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Jose Tan"
+  },
+  {
+    "id": "selection-peru-1980-marcos-calderon",
+    "country": "peru",
+    "from": "1980-07-01",
+    "until": "1981-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Marcos Calderon, years 1980 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Marcos Calderon"
+  },
+  {
+    "id": "selection-peru-1981-alejandro-heredia",
+    "country": "peru",
+    "from": "1981-01-01",
+    "until": "1981-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Alejandro Heredia, years 1981 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Alejandro Heredia"
+  },
+  {
+    "id": "selection-peru-1981-tim",
+    "country": "peru",
+    "from": "1981-07-01",
+    "until": "1983-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Tim, years 1981-1982 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: Elba de Padua Lima, World Cup 1982 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Tim"
+  },
+  {
+    "id": "selection-peru-1983-juan-jose-tan",
+    "country": "peru",
+    "from": "1983-01-01",
+    "until": "1984-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Juan Jose Tan, years 1983 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Jose Tan"
+  },
+  {
+    "id": "selection-peru-1984-moises-barack",
+    "country": "peru",
+    "from": "1984-01-01",
+    "until": "1985-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Moises Barack, years 1984-1985 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Moises Barack"
+  },
+  {
+    "id": "selection-peru-1985-roberto-chale",
+    "country": "peru",
+    "from": "1985-07-01",
+    "until": "1986-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Roberto Chale, years 1985 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Roberto Chale"
+  },
+  {
+    "id": "selection-peru-1986-luis-cruzado",
+    "country": "peru",
+    "from": "1986-01-01",
+    "until": "1986-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Cruzado, years 1986 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker; en only (es lists Manuel Mayorga 1986) Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Cruzado"
+  },
+  {
+    "id": "selection-peru-1986-manuel-mayorga",
+    "country": "peru",
+    "from": "1986-07-01",
+    "until": "1987-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Manuel Mayorga, years 1986 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Manuel Mayorga"
+  },
+  {
+    "id": "selection-peru-1987-fernando-cuellar",
+    "country": "peru",
+    "from": "1987-01-01",
+    "until": "1988-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Fernando Cuellar, years 1987 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Fernando Cuellar"
+  },
+  {
+    "id": "selection-peru-1988-jose-fernandez",
+    "country": "peru",
+    "from": "1988-01-01",
+    "until": "1989-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Jose Fernandez, years 1988-1989 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker in en Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Fernandez"
+  },
+  {
+    "id": "selection-peru-1989-pepe",
+    "country": "peru",
+    "from": "1989-07-01",
+    "until": "1989-10-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Pepe, years 1989 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: Jose Macia in es Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Pepe"
+  },
+  {
+    "id": "selection-peru-1989-percy-rojas",
+    "country": "peru",
+    "from": "1989-10-01",
+    "until": "1990-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Percy Rojas, years 1989 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: caretaker Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Percy Rojas"
+  },
+  {
+    "id": "selection-peru-1990",
+    "country": "peru",
+    "from": "1990-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_Peru_national_football_team_managers",
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Per%C3%BA",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder after the researched span (to 1989); technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-paraguay-1919",
+    "country": "paraguay",
+    "from": "1919-05-11",
+    "until": "1964-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder before the sourced span; who picked the side is not researched (technical-commission as the old placeholder rows).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-paraguay-1964-manuel-fleitas-solich",
+    "country": "paraguay",
+    "from": "1964-01-01",
+    "until": "1966-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Manuel Fleitas Solich, years 1964-1965 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Manuel Fleitas Solich"
+  },
+  {
+    "id": "selection-paraguay-1966-aurelio-gonzalez",
+    "country": "paraguay",
+    "from": "1966-01-01",
+    "until": "1967-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Aurelio Gonzalez, years 1966 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aurelio Gonzalez"
+  },
+  {
+    "id": "selection-paraguay-1967-benjamin-fernandez",
+    "country": "paraguay",
+    "from": "1967-01-01",
+    "until": "1967-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Benjamin Fernandez, years 1967 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Benjamin Fernandez"
+  },
+  {
+    "id": "selection-paraguay-1967-aurelio-gonzalez",
+    "country": "paraguay",
+    "from": "1967-07-01",
+    "until": "1969-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Aurelio Gonzalez, years 1967-1968 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aurelio Gonzalez"
+  },
+  {
+    "id": "selection-paraguay-1969-jose-maria-rodriguez",
+    "country": "paraguay",
+    "from": "1969-01-01",
+    "until": "1970-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Jose Maria Rodriguez, years 1969 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Rodriguez"
+  },
+  {
+    "id": "selection-paraguay-1970-benjamin-laterza",
+    "country": "paraguay",
+    "from": "1970-01-01",
+    "until": "1970-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Benjamin Laterza, years 1970 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Benjamin Laterza"
+  },
+  {
+    "id": "selection-paraguay-1970-aurelio-gonzalez",
+    "country": "paraguay",
+    "from": "1970-07-01",
+    "until": "1973-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Aurelio Gonzalez, years 1970-1972 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. third spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aurelio Gonzalez"
+  },
+  {
+    "id": "selection-paraguay-1973-paulo-amaral",
+    "country": "paraguay",
+    "from": "1973-01-01",
+    "until": "1973-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Paulo Amaral, years 1973 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Paulo Amaral"
+  },
+  {
+    "id": "selection-paraguay-1973-washington-etchamendi",
+    "country": "paraguay",
+    "from": "1973-07-01",
+    "until": "1974-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Washington Etchamendi, years 1973 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Washington Etchamendi"
+  },
+  {
+    "id": "selection-paraguay-1974-aurelio-gonzalez",
+    "country": "paraguay",
+    "from": "1974-01-01",
+    "until": "1975-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Aurelio Gonzalez, years 1974 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. fourth spell; Ruben Marcial Barrios co-listed for friendlies Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Aurelio Gonzalez"
+  },
+  {
+    "id": "selection-paraguay-1975-jose-maria-rodriguez",
+    "country": "paraguay",
+    "from": "1975-01-01",
+    "until": "1976-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Jose Maria Rodriguez, years 1975 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Rodriguez"
+  },
+  {
+    "id": "selection-paraguay-1976-ramon-rodriguez",
+    "country": "paraguay",
+    "from": "1976-01-01",
+    "until": "1977-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Ramon Rodriguez, years 1976-1977 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Ramon Rodriguez"
+  },
+  {
+    "id": "selection-paraguay-1977-salvador-breglia",
+    "country": "paraguay",
+    "from": "1977-07-01",
+    "until": "1978-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Salvador Breglia, years 1977 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Salvador Breglia"
+  },
+  {
+    "id": "selection-paraguay-1978-gap",
+    "country": "paraguay",
+    "from": "1978-01-01",
+    "until": "1979-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder gap, no manager printed for these years in the lists; technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-paraguay-1979-luis-magin-gomez",
+    "country": "paraguay",
+    "from": "1979-01-01",
+    "until": "1979-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Luis Magin Gomez, years 1979 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Luis Magin Gomez"
+  },
+  {
+    "id": "selection-paraguay-1979-ranulfo-miranda",
+    "country": "paraguay",
+    "from": "1979-07-01",
+    "until": "1981-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Ranulfo Miranda, years 1979-1980 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Copa America 1979 winner; en wiki names him for that title Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Ranulfo Miranda"
+  },
+  {
+    "id": "selection-paraguay-1981-jose-maria-rodriguez",
+    "country": "paraguay",
+    "from": "1981-01-01",
+    "until": "1982-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Jose Maria Rodriguez, years 1981 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. third spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Jose Maria Rodriguez"
+  },
+  {
+    "id": "selection-paraguay-1982-gap",
+    "country": "paraguay",
+    "from": "1982-01-01",
+    "until": "1983-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder gap, no manager printed for these years in the lists; technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-paraguay-1983-ramon-rodriguez",
+    "country": "paraguay",
+    "from": "1983-01-01",
+    "until": "1984-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Ramon Rodriguez, years 1983 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Ramon Rodriguez"
+  },
+  {
+    "id": "selection-paraguay-1984-gap",
+    "country": "paraguay",
+    "from": "1984-01-01",
+    "until": "1985-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder gap, no manager printed for these years in the lists; technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-paraguay-1985-cayetano-re",
+    "country": "paraguay",
+    "from": "1985-01-01",
+    "until": "1987-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Cayetano Re, years 1985-1986 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. World Cup 1986 Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Cayetano Re"
+  },
+  {
+    "id": "selection-paraguay-1987-silvio-parodi",
+    "country": "paraguay",
+    "from": "1987-01-01",
+    "until": "1987-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Silvio Parodi, years 1987 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Silvio Parodi"
+  },
+  {
+    "id": "selection-paraguay-1987-juan-francisco-rivera",
+    "country": "paraguay",
+    "from": "1987-07-01",
+    "until": "1988-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Juan Francisco Rivera, years 1987 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. es Cronologia section only Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Juan Francisco Rivera"
+  },
+  {
+    "id": "selection-paraguay-1988-eduardo-luis-manera",
+    "country": "paraguay",
+    "from": "1988-01-01",
+    "until": "1989-07-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Eduardo Luis Manera, years 1988-1989 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Eduardo Luis Manera"
+  },
+  {
+    "id": "selection-paraguay-1989-cayetano-re",
+    "country": "paraguay",
+    "from": "1989-07-01",
+    "until": "1990-01-01",
+    "mode": "committee-manager",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "low",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_managers_chi_per_par_RB3-NAT-CSUR.csv"
+    ],
+    "notes": "NAT-D-CSUR (D88): Cayetano Re, years 1989 as printed (year granularity, RB3-NAT-CSUR); day dates are 1 Jan or mid-year placeholders where two spells share a year. Source note: one read only (es); the en list page does not exist. second spell Mode, clubMustRelease, leagueStops, picksAbroad, perClub, squads: not found, placeholder (D30).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ],
+    "person": "Cayetano Re"
+  },
+  {
+    "id": "selection-paraguay-1990",
+    "country": "paraguay",
+    "from": "1990-01-01",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Anexo:Entrenadores_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Paraguay",
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder after the researched span (to 1989); technical-commission as the old placeholder.",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-bolivia-1926",
+    "country": "bolivia",
+    "from": "1926-10-12",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder; who picked the side is not researched (technical-commission, no manager spells yet).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-colombia-1938",
+    "country": "colombia",
+    "from": "1938-02-10",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder; who picked the side is not researched (technical-commission, no manager spells yet).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-ecuador-1938",
+    "country": "ecuador",
+    "from": "1938-08-08",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder; who picked the side is not researched (technical-commission, no manager spells yet).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
+  },
+  {
+    "id": "selection-venezuela-1938",
+    "country": "venezuela",
+    "from": "1938-02-12",
+    "mode": "technical-commission",
+    "clubMustRelease": false,
+    "leagueStops": false,
+    "picksAbroad": true,
+    "confidence": "placeholder",
+    "sources": [
+      "docs/design/NATIONAL_SIDES.md"
+    ],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder; who picked the side is not researched (technical-commission, no manager spells yet).",
+    "perClub": 3,
+    "squads": [
+      {
+        "kind": "home-championship",
+        "size": 11
+      }
+    ]
   }
 ]

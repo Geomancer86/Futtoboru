@@ -537,5 +537,530 @@
       "travelNear": 80,
       "travelFar": 300
     }
+  },
+  {
+    "id": "posts-ffch-1900",
+    "body": "ffch",
+    "from": "1900-01-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-ffch-1950",
+    "body": "ffch",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-fpf-peru-1900",
+    "body": "fpf-peru",
+    "from": "1922-08-23",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-fpf-peru-1950",
+    "body": "fpf-peru",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-apf-1900",
+    "body": "apf",
+    "from": "1906-06-18",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-apf-1950",
+    "body": "apf",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-fbf-1900",
+    "body": "fbf",
+    "from": "1925-09-12",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-fbf-1950",
+    "body": "fbf",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-fef-1900",
+    "body": "fef",
+    "from": "1925-05-30",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-fef-1950",
+    "body": "fef",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-fcf-1900",
+    "body": "fcf",
+    "from": "1924-10-12",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-fcf-1950",
+    "body": "fcf",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
+  },
+  {
+    "id": "posts-fvf-1900",
+    "body": "fvf",
+    "from": "1926-12-01",
+    "until": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (a trainer, no other staff before 1950). Dual role 'forbidden' keeps current behaviour. Budget 400 gbp a year, away travel 15 near / 60 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 400,
+      "travelNear": 15,
+      "travelFar": 60
+    }
+  },
+  {
+    "id": "posts-fvf-1950",
+    "body": "fvf",
+    "from": "1950-01-01",
+    "posts": [
+      {
+        "id": "trainer",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "assistant",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "physio",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "doctor",
+        "count": 1,
+        "appointedBy": "committee"
+      },
+      {
+        "id": "scout",
+        "count": 2,
+        "appointedBy": "committee"
+      }
+    ],
+    "dualRole": "forbidden",
+    "conflicts": [
+      "president",
+      "executive"
+    ],
+    "friendlyRule": "body-arranges",
+    "confidence": "placeholder",
+    "sources": [],
+    "notes": "NAT-D-CSUR (D88, D30): placeholder national job copied from the AUF row, not researched (trainer, assistant, physio, doctor, two scouts from 1950). Dual role 'forbidden' keeps current behaviour. Budget 2000 gbp a year, away travel 80 near / 300 far a match (placeholder; gbp as the FAI row: no local currency record).",
+    "budget": {
+      "currency": "gbp",
+      "perYear": 2000,
+      "travelNear": 80,
+      "travelFar": 300
+    }
   }
 ]

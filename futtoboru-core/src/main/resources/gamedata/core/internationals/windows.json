@@ -13723,5 +13723,1879 @@
       "https://es.wikipedia.org/wiki/Anexo:Partidos_de_la_selecci%C3%B3n_de_f%C3%BAtbol_de_Uruguay"
     ],
     "notes": "NAT-D-BRURU2 (D88): window drawn around the printed match dates of the RB3-NAT-BRURU match list (taca-independencia-1972): Soviet Union 29 Jun, Portugal 2 Jul, Argentina 6 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only for Soviet Union 1972-06-29 (low)."
+  },
+  {
+    "id": "win-ffch-1965-apr",
+    "body": "ffch",
+    "from": "1965-04-15",
+    "until": "1965-04-16",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico): Peru 15 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1965-apr-d28",
+    "body": "ffch",
+    "from": "1965-04-28",
+    "until": "1965-04-29",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico): Peru 28 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1965-may",
+    "body": "ffch",
+    "from": "1965-05-09",
+    "until": "1965-05-17",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-juan-pinto-duran): Uruguay 9 May, Uruguay 16 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1965-jul",
+    "body": "ffch",
+    "from": "1965-07-14",
+    "until": "1965-07-22",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-carlos-dittborn): Argentina 14 Jul, Argentina 21 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1965-aug",
+    "body": "ffch",
+    "from": "1965-08-01",
+    "until": "1965-08-23",
+    "kind": "tour",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966-qualifying): Colombia 1 Aug, Colombia 7 Aug, Ecuador 15 Aug, Ecuador 22 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1965-oct",
+    "body": "ffch",
+    "from": "1965-10-12",
+    "until": "1965-10-13",
+    "kind": "qualifier",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966-qualifying): Ecuador 12 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-feb",
+    "body": "ffch",
+    "from": "1966-02-23",
+    "until": "1966-02-24",
+    "kind": "friendly",
+    "months": [
+      2
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Soviet Union 23 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-apr",
+    "body": "ffch",
+    "from": "1966-04-17",
+    "until": "1966-04-21",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-bernardo-ohiggins-1966): Brazil 17 Apr, Brazil 20 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-may",
+    "body": "ffch",
+    "from": "1966-05-11",
+    "until": "1966-05-30",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 11 May, Brazil 15 May, Brazil 19 May, Wales 22 May, Mexico 29 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-jul",
+    "body": "ffch",
+    "from": "1966-07-02",
+    "until": "1966-07-03",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): East Germany 2 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-jul-d13",
+    "body": "ffch",
+    "from": "1966-07-13",
+    "until": "1966-07-21",
+    "kind": "finals",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966): Italy 13 Jul, North Korea 15 Jul, Soviet Union 20 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-nov",
+    "body": "ffch",
+    "from": "1966-11-30",
+    "until": "1966-12-01",
+    "kind": "qualifier",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-america-1967-qualifying): Colombia 30 Nov. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1966-dec",
+    "body": "ffch",
+    "from": "1966-12-11",
+    "until": "1966-12-12",
+    "kind": "qualifier",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-america-1967-qualifying): Colombia 11 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1967-jan",
+    "body": "ffch",
+    "from": "1967-01-18",
+    "until": "1967-02-02",
+    "kind": "finals",
+    "months": [
+      1,
+      2
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-america-1967): Venezuela 18 Jan, Paraguay 22 Jan, Uruguay 26 Jan, Argentina 28 Jan, Bolivia 1 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1967-aug",
+    "body": "ffch",
+    "from": "1967-08-15",
+    "until": "1967-08-16",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 15 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1967-sep",
+    "body": "ffch",
+    "from": "1967-09-19",
+    "until": "1967-09-20",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 19 Sep. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1967-nov",
+    "body": "ffch",
+    "from": "1967-11-08",
+    "until": "1967-11-09",
+    "kind": "friendly",
+    "months": [
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 8 Nov. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1967-dec",
+    "body": "ffch",
+    "from": "1967-12-13",
+    "until": "1967-12-18",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Hungary 13 Dec, Soviet Union 17 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 2 matches."
+  },
+  {
+    "id": "win-ffch-1968-aug",
+    "body": "ffch",
+    "from": "1968-08-18",
+    "until": "1968-08-29",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico, friendly): Peru 18 Aug, Peru 21 Aug, Mexico 28 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 3 matches."
+  },
+  {
+    "id": "win-ffch-1968-oct",
+    "body": "ffch",
+    "from": "1968-10-23",
+    "until": "1968-10-24",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 23 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1968-nov",
+    "body": "ffch",
+    "from": "1968-11-27",
+    "until": "1968-12-05",
+    "kind": "friendly",
+    "months": [
+      11,
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-carlos-dittborn): Argentina 27 Nov, Argentina 4 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1968-dec",
+    "body": "ffch",
+    "from": "1968-12-18",
+    "until": "1968-12-19",
+    "kind": "friendly",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): West Germany 18 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1969-may",
+    "body": "ffch",
+    "from": "1969-05-28",
+    "until": "1969-05-29",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 28 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1969-jun",
+    "body": "ffch",
+    "from": "1969-06-08",
+    "until": "1969-06-23",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Paraguay 8 Jun, Argentina 11 Jun, Colombia 15 Jun, East Germany 22 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1969-jul",
+    "body": "ffch",
+    "from": "1969-07-06",
+    "until": "1969-07-14",
+    "kind": "qualifier",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly, world-cup-1970-qualifying): Paraguay 6 Jul, Uruguay 13 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1969-jul-d27",
+    "body": "ffch",
+    "from": "1969-07-27",
+    "until": "1969-08-11",
+    "kind": "qualifier",
+    "months": [
+      7,
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1970-qualifying): Ecuador 27 Jul, Ecuador 3 Aug, Uruguay 10 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1970-mar",
+    "body": "ffch",
+    "from": "1970-03-22",
+    "until": "1970-03-27",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 22 Mar, Brazil 26 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1970-oct",
+    "body": "ffch",
+    "from": "1970-10-04",
+    "until": "1970-10-05",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 4 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1971-feb",
+    "body": "ffch",
+    "from": "1971-02-02",
+    "until": "1971-02-03",
+    "kind": "friendly",
+    "months": [
+      2
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): East Germany 2 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1971-jul",
+    "body": "ffch",
+    "from": "1971-07-14",
+    "until": "1971-07-22",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-carlos-dittborn, friendly): Paraguay 14 Jul, Argentina 21 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1971-aug",
+    "body": "ffch",
+    "from": "1971-08-04",
+    "until": "1971-08-19",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-carlos-dittborn, copa-del-pacifico, friendly): Argentina 4 Aug, Paraguay 8 Aug, Peru 11 Aug, Bolivia 15 Aug, Peru 18 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1971-oct",
+    "body": "ffch",
+    "from": "1971-10-27",
+    "until": "1971-11-04",
+    "kind": "friendly",
+    "months": [
+      10,
+      11
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-juan-pinto-duran): Uruguay 27 Oct, Uruguay 3 Nov. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1972-jan",
+    "body": "ffch",
+    "from": "1972-01-26",
+    "until": "1972-01-27",
+    "kind": "friendly",
+    "months": [
+      1
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 26 Jan. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1972-feb",
+    "body": "ffch",
+    "from": "1972-02-09",
+    "until": "1972-02-10",
+    "kind": "friendly",
+    "months": [
+      2
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Haiti 9 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1972-may",
+    "body": "ffch",
+    "from": "1972-05-31",
+    "until": "1972-06-01",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-carlos-dittborn): Argentina 31 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1972-jun",
+    "body": "ffch",
+    "from": "1972-06-14",
+    "until": "1972-06-26",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (brazil-independence-cup-1972): Ecuador 14 Jun, Portugal 18 Jun, Republic Of Ireland 21 Jun, Iran 25 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1972-aug",
+    "body": "ffch",
+    "from": "1972-08-16",
+    "until": "1972-08-17",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 16 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-ffch-1972-sep",
+    "body": "ffch",
+    "from": "1972-09-27",
+    "until": "1972-09-28",
+    "kind": "friendly",
+    "months": [
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesc/chil-intres.html",
+      "https://en.wikipedia.org/wiki/Chile_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-carlos-dittborn): Argentina 27 Sep. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1965-apr",
+    "body": "fpf-peru",
+    "from": "1965-04-03",
+    "until": "1965-04-04",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Paraguay 3 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1965-apr-d15",
+    "body": "fpf-peru",
+    "from": "1965-04-15",
+    "until": "1965-04-16",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico): Chile 15 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1965-apr-d28",
+    "body": "fpf-peru",
+    "from": "1965-04-28",
+    "until": "1965-04-29",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico): Chile 28 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1965-may",
+    "body": "fpf-peru",
+    "from": "1965-05-16",
+    "until": "1965-05-17",
+    "kind": "qualifier",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966-qualifying): Venezuela 16 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 1 matches."
+  },
+  {
+    "id": "win-fpf-peru-1965-jun",
+    "body": "fpf-peru",
+    "from": "1965-06-02",
+    "until": "1965-06-14",
+    "kind": "qualifier",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966-qualifying): Venezuela 2 Jun, Uruguay 6 Jun, Uruguay 13 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 3 matches."
+  },
+  {
+    "id": "win-fpf-peru-1966-jun",
+    "body": "fpf-peru",
+    "from": "1966-06-04",
+    "until": "1966-06-09",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 4 Jun, Brazil 8 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1967-jul",
+    "body": "fpf-peru",
+    "from": "1967-07-28",
+    "until": "1967-07-31",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Uruguay 28 Jul, Japan 28 Jul, Japan 30 Jul, Uruguay 30 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 2 of 4 matches."
+  },
+  {
+    "id": "win-fpf-peru-1968-jul",
+    "body": "fpf-peru",
+    "from": "1968-07-14",
+    "until": "1968-07-18",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 14 Jul, Brazil 17 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1968-aug",
+    "body": "fpf-peru",
+    "from": "1968-08-18",
+    "until": "1968-09-02",
+    "kind": "friendly",
+    "months": [
+      8,
+      9
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico, friendly): Chile 18 Aug, Chile 21 Aug, Argentina 29 Aug, Argentina 1 Sep. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 2 of 4 matches."
+  },
+  {
+    "id": "win-fpf-peru-1968-oct",
+    "body": "fpf-peru",
+    "from": "1968-10-20",
+    "until": "1968-10-21",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 20 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 1 matches."
+  },
+  {
+    "id": "win-fpf-peru-1969-apr",
+    "body": "fpf-peru",
+    "from": "1969-04-07",
+    "until": "1969-04-10",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 7 Apr, Brazil 9 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1969-may",
+    "body": "fpf-peru",
+    "from": "1969-05-08",
+    "until": "1969-05-23",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Colombia 8 May, El Salvador 14 May, Mexico 20 May, Mexico 22 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 4 of 4 matches."
+  },
+  {
+    "id": "win-fpf-peru-1969-jun",
+    "body": "fpf-peru",
+    "from": "1969-06-18",
+    "until": "1969-06-28",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Colombia 18 Jun, Uruguay 27 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 2 matches."
+  },
+  {
+    "id": "win-fpf-peru-1969-jul",
+    "body": "fpf-peru",
+    "from": "1969-07-09",
+    "until": "1969-07-19",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Paraguay 9 Jul, Paraguay 18 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1969-aug",
+    "body": "fpf-peru",
+    "from": "1969-08-03",
+    "until": "1969-08-18",
+    "kind": "qualifier",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1970-qualifying): Argentina 3 Aug, Bolivia 10 Aug, Bolivia 17 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1969-aug-d31",
+    "body": "fpf-peru",
+    "from": "1969-08-31",
+    "until": "1969-09-01",
+    "kind": "qualifier",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1970-qualifying): Argentina 31 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1970-feb",
+    "body": "fpf-peru",
+    "from": "1970-02-04",
+    "until": "1970-03-19",
+    "kind": "tour",
+    "months": [
+      2,
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 11,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Czechoslovakia 4 Feb, Czechoslovakia 7 Feb, Romania 9 Feb, Soviet Union 14 Feb, Soviet Union 20 Feb, Bulgaria 21 Feb, Bulgaria 24 Feb, Mexico 5 Mar, Mexico 8 Mar, Mexico 15 Mar, Mexico 18 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 11 of 11 matches."
+  },
+  {
+    "id": "win-fpf-peru-1970-mar",
+    "body": "fpf-peru",
+    "from": "1970-03-31",
+    "until": "1970-04-01",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Uruguay 31 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1970-apr",
+    "body": "fpf-peru",
+    "from": "1970-04-21",
+    "until": "1970-04-22",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): El Salvador 21 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 1 matches."
+  },
+  {
+    "id": "win-fpf-peru-1970-jun",
+    "body": "fpf-peru",
+    "from": "1970-06-02",
+    "until": "1970-06-15",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1970): Bulgaria 2 Jun, Morocco 6 Jun, West Germany 10 Jun, Brazil 14 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 2 of 4 matches."
+  },
+  {
+    "id": "win-fpf-peru-1971-jul",
+    "body": "fpf-peru",
+    "from": "1971-07-27",
+    "until": "1971-07-28",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Paraguay 27 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1971-aug",
+    "body": "fpf-peru",
+    "from": "1971-08-11",
+    "until": "1971-08-19",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-del-pacifico, friendly): Chile 11 Aug, Paraguay 15 Aug, Chile 18 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-fpf-peru-1972-mar",
+    "body": "fpf-peru",
+    "from": "1972-03-29",
+    "until": "1972-04-06",
+    "kind": "friendly",
+    "months": [
+      3,
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Colombia 29 Mar, Mexico 5 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 2 of 2 matches."
+  },
+  {
+    "id": "win-fpf-peru-1972-apr",
+    "body": "fpf-peru",
+    "from": "1972-04-19",
+    "until": "1972-05-04",
+    "kind": "friendly",
+    "months": [
+      4,
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Soviet Union 19 Apr, Romania 23 Apr, Scotland 26 Apr, Netherlands 3 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 4 of 4 matches."
+  },
+  {
+    "id": "win-fpf-peru-1972-jun",
+    "body": "fpf-peru",
+    "from": "1972-06-06",
+    "until": "1972-06-26",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (brazil-independence-cup-1972, friendly): Colombia 6 Jun, Bolivia 11 Jun, Paraguay 14 Jun, Venezuela 18 Jun, Yugoslavia 25 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 4 of 5 matches."
+  },
+  {
+    "id": "win-fpf-peru-1972-aug",
+    "body": "fpf-peru",
+    "from": "1972-08-09",
+    "until": "1972-08-10",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 9 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 1 matches."
+  },
+  {
+    "id": "win-fpf-peru-1972-oct",
+    "body": "fpf-peru",
+    "from": "1972-10-25",
+    "until": "1972-10-26",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/peru-intres.html"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 25 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 1 matches."
+  },
+  {
+    "id": "win-apf-1965-mar",
+    "body": "apf",
+    "from": "1965-03-10",
+    "until": "1965-03-20",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Guatemala 10 Mar, Guatemala 14 Mar, Costa Rica 17 Mar, Costa Rica 19 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 4 matches."
+  },
+  {
+    "id": "win-apf-1965-apr",
+    "body": "apf",
+    "from": "1965-04-03",
+    "until": "1965-04-04",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Peru 3 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1965-apr-d24",
+    "body": "apf",
+    "from": "1965-04-24",
+    "until": "1965-05-02",
+    "kind": "friendly",
+    "months": [
+      4,
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-artigas): Uruguay 24 Apr, Uruguay 1 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 2 matches."
+  },
+  {
+    "id": "win-apf-1965-jul",
+    "body": "apf",
+    "from": "1965-07-25",
+    "until": "1965-08-09",
+    "kind": "qualifier",
+    "months": [
+      7,
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966-qualifying): Bolivia 25 Jul, Argentina 1 Aug, Argentina 8 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1965-aug",
+    "body": "apf",
+    "from": "1965-08-22",
+    "until": "1965-08-23",
+    "kind": "qualifier",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1966-qualifying): Bolivia 22 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1966-apr",
+    "body": "apf",
+    "from": "1966-04-24",
+    "until": "1966-04-25",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Mexico 24 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 1 matches."
+  },
+  {
+    "id": "win-apf-1966-may",
+    "body": "apf",
+    "from": "1966-05-15",
+    "until": "1966-05-19",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-artigas): Uruguay 15 May, Uruguay 18 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1966-dec",
+    "body": "apf",
+    "from": "1966-12-21",
+    "until": "1966-12-29",
+    "kind": "qualifier",
+    "months": [
+      12
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-america-1967-qualifying): Ecuador 21 Dec, Ecuador 28 Dec. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 2 matches."
+  },
+  {
+    "id": "win-apf-1967-jan",
+    "body": "apf",
+    "from": "1967-01-18",
+    "until": "1967-02-02",
+    "kind": "finals",
+    "months": [
+      1,
+      2
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-america-1967): Argentina 18 Jan, Chile 22 Jan, Bolivia 25 Jan, Uruguay 29 Jan, Venezuela 1 Feb. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1967-oct",
+    "body": "apf",
+    "from": "1967-10-13",
+    "until": "1967-10-14",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 13 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1968-may",
+    "body": "apf",
+    "from": "1968-05-15",
+    "until": "1968-05-16",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 15 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1968-jun",
+    "body": "apf",
+    "from": "1968-06-02",
+    "until": "1968-06-03",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-artigas): Uruguay 2 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1968-jul",
+    "body": "apf",
+    "from": "1968-07-25",
+    "until": "1968-07-29",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (taca-oswaldo-cruz-1968): Brazil 25 Jul, Brazil 28 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1969-mar",
+    "body": "apf",
+    "from": "1969-03-19",
+    "until": "1969-03-20",
+    "kind": "friendly",
+    "months": [
+      3
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 19 Mar. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1969-apr",
+    "body": "apf",
+    "from": "1969-04-09",
+    "until": "1969-04-10",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 9 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1969-jun",
+    "body": "apf",
+    "from": "1969-06-08",
+    "until": "1969-06-09",
+    "kind": "friendly",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Chile 8 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1969-jul",
+    "body": "apf",
+    "from": "1969-07-06",
+    "until": "1969-07-19",
+    "kind": "friendly",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 3,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Chile 6 Jul, Peru 9 Jul, Peru 18 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1969-aug",
+    "body": "apf",
+    "from": "1969-08-06",
+    "until": "1969-09-01",
+    "kind": "tour",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 6,
+    "confidence": "low",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (world-cup-1970-qualifying): Venezuela 6 Aug, Colombia 10 Aug, Brazil 17 Aug, Venezuela 21 Aug, Colombia 24 Aug, Brazil 31 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30); one read only (low) for 1 of 6 matches."
+  },
+  {
+    "id": "win-apf-1970-apr",
+    "body": "apf",
+    "from": "1970-04-12",
+    "until": "1970-04-13",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 12 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1970-oct",
+    "body": "apf",
+    "from": "1970-10-22",
+    "until": "1970-10-23",
+    "kind": "friendly",
+    "months": [
+      10
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 22 Oct. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1971-jul",
+    "body": "apf",
+    "from": "1971-07-04",
+    "until": "1971-07-28",
+    "kind": "tour",
+    "months": [
+      7
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 5,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (copa-chevallier-boutell-1971, friendly): Argentina 4 Jul, Argentina 9 Jul, Chile 14 Jul, Brazil 24 Jul, Peru 27 Jul. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1971-aug",
+    "body": "apf",
+    "from": "1971-08-08",
+    "until": "1971-08-16",
+    "kind": "friendly",
+    "months": [
+      8
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 2,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Chile 8 Aug, Peru 15 Aug. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1972-apr",
+    "body": "apf",
+    "from": "1972-04-26",
+    "until": "1972-04-27",
+    "kind": "friendly",
+    "months": [
+      4
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Brazil 26 Apr. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1972-may",
+    "body": "apf",
+    "from": "1972-05-25",
+    "until": "1972-05-26",
+    "kind": "friendly",
+    "months": [
+      5
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 1,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (friendly): Argentina 25 May. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
+  },
+  {
+    "id": "win-apf-1972-jun",
+    "body": "apf",
+    "from": "1972-06-11",
+    "until": "1972-06-26",
+    "kind": "finals",
+    "months": [
+      6
+    ],
+    "assembleDays": 2,
+    "releaseDays": 1,
+    "maxMatches": 4,
+    "confidence": "high",
+    "sources": [
+      "docs/data/staging/RESEARCH_RB3_NAT_CSUR.md (RB3-NAT-CSUR, D88)",
+      "docs/data/staging/intl_matches_chi_per_par_1965-72_RB3-NAT-CSUR.csv",
+      "https://www.rsssf.org/tablesp/para-intres.html",
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team_results_(1960%E2%80%931979)"
+    ],
+    "notes": "NAT-D-CSUR (D88): window drawn around the printed match dates of the RB3-NAT-CSUR match list (brazil-independence-cup-1972): Venezuela 11 Jun, Peru 14 Jun, Yugoslavia 22 Jun, Bolivia 25 Jun. Chain gap 10 days, at most 21 days except finals and tours; until = last match + 1. assembleDays, releaseDays are placeholders (D30)."
   }
 ]
