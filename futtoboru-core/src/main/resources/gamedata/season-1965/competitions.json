@@ -199,7 +199,7 @@
         "from": "1970",
         "until": "1970",
         "league": "liga-mendocina-primera",
-        "afterRound": 15,
+        "afterRound": 14,
         "places": 4,
         "champion": "previous",
         "format": "roundRobin",
@@ -209,7 +209,7 @@
           "https://rsssf.org/tablesa/arg-mendoza70.html"
         ],
         "confidence": "medium",
-        "notes": "printed: the top 2 of each zone of the 1970 Liga; the world plays the Liga as one table, so its top 4 play (placeholder, D30), and the round is not printed (15 as in 1968-69, placeholder). Single round robin 4-9 July; the final against the 1969 champion 18-19 July (RSSSF arg-mendoza70)."
+        "notes": "printed: the top 2 of each zone (Zona A: San Martin, Godoy Cruz; Zona B: Independiente Rivadavia, Palmira) after the 14 rounds of the zones. The world's Liga Mendocina is one table (it has no zones), so its top 4 after round 14 play (placeholder, D30): in one table the same four clubs are not guaranteed. Single round robin 4-9 July; the final against the 1969 champion 18-19 July (RSSSF arg-mendoza70)."
       },
       {
         "from": "1971",
@@ -239,8 +239,25 @@
     "sources": [
       "https://rsssf.org/tablesa/arg-mendoza71.html"
     ],
-    "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, docs/data/staging/mendoza_torneo_de_los_4_1968-72_RB3-ARG-MZA-CBA.csv): the Liga Mendocina's second Torneo of 1971: places 2-5 of the final table play a round robin (16-29 September), its winner meets the year's champion over two legs (2-3 October) for the Nacional 1972 place: San Martin beat Andes Talleres 1-0, 0-0. The 1968 and 1969 second Torneos fed a Copa Argentina place and the 1970 Torneo de los 6 a Copa Argentina never played: not modelled (the Copa Argentina rows invite their clubs).",
+    "notes": "ARG67-23 (D85, RB3-ARG-MZA-CBA, docs/data/staging/mendoza_torneo_de_los_4_1968-72_RB3-ARG-MZA-CBA.csv): the Liga Mendocina's second Torneo of 1971: places 2-5 of the final table play a round robin (16-29 September), its winner meets the year's champion over two legs (2-3 October) for the Nacional 1972 place: San Martin beat Andes Talleres 1-0, 0-0. The 1968 and 1969 second Torneos fed a Copa Argentina place and the 1970 Torneo de los 6 a Copa Argentina never played: not modelled (ARG67-26: the 1968 version was a single-match final v a champion tied on points, the 1969 one went to extra time, and the Copa Argentina 1969 and 1970 rows already name their winners, Godoy Cruz and Palmira, among the invited clubs). 1972 (ARG67-26): the Torneo de los 6 with its two replays, see the block.",
     "miniTournaments": [
+      {
+        "from": "1972",
+        "until": "1972",
+        "league": "liga-mendocina-primera",
+        "afterRound": 0,
+        "places": 6,
+        "champion": "current",
+        "format": "roundRobin",
+        "finalLegs": 2,
+        "finalReplays": 2,
+        "holder": "club-sportivo-independiente-rivadavia",
+        "sources": [
+          "https://rsssf.org/tablesa/arg-mendoza72.html"
+        ],
+        "confidence": "high",
+        "notes": "the Torneo de los 6 of 1972: places 2-7 of the final table play a round robin (26 August-23 September); its winner (Atletico Argentino) met the champion Independiente Rivadavia over two legs 1-1, 0-0, then two replays of two legs each (0-2, 1-0; 1-1, 0-2): IR to the Nacional 1973 (RSSSF arg-mendoza72). A level aggregate is replayed up to finalReplays times before extra time and kicks. No Nacional 1973 row is held (the data ends in 1972), so no objective reads it."
+      },
       {
         "from": "1971",
         "until": "1971",

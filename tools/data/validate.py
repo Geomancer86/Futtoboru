@@ -1285,7 +1285,7 @@ SPECS.update({
     # final table), how many, which champion waits for the final, the format, the final's legs, history's champion
     "mini_tournament": {**_DATED, "league": ("ref:competition", True), "afterRound": ("int", True),
                         "places": ("int", True), "champion": ("enum:mini_champion", True),
-                        "format": ("enum:mini_format", True), "finalLegs": ("int", True), "holder": ("ref:club", False),
+                        "format": ("enum:mini_format", True), "finalLegs": ("int", True), "finalReplays": ("int", False), "holder": ("ref:club", False),
                         **_GRADE},
     "tie_block": {**_DATED, "rounds": ("str", False), "legs": ("int", False), "tie": ("enums:tie_rule", True),
                   "awayGoalsFrom": ("seasonkey", False), **_GRADE},

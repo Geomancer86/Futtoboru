@@ -13,7 +13,8 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * list (the Liga Mendocina's Torneo de los 4). When the {@code league} has played {@code afterRound} rounds of the
  * year (0: its final table), the top {@code places} clubs of the table, leaving out the reigning champion, play a
  * {@code knockout} (1 v 4, 2 v 3, then the final) or a single {@code roundRobin}; its winner meets the champion over
- * {@code finalLegs} legs and the edition's champion is the winner of that final. {@code champion} says which champion
+ * {@code finalLegs} legs (a level aggregate is played again, up to {@code finalReplays} replays of the same legs, before
+ * extra time and kicks decide) and the edition's champion is the winner of that final. {@code champion} says which champion
  * waits for the final: {@code previous} (the league's champion of the season before; {@code holder} is history's, for a
  * world with no such table, D17) or {@code current} (the top of the table the entrants are read from). A
  * {@code PLAYOFF} edge naming the competition reads its winner ({@link Qualification}). No league, club or year is
@@ -25,7 +26,7 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  * </pre>
  */
 public record MiniTournament(String competition, int from, int until, String league, int afterRound, int places,
-        String champion, String format, int finalLegs, String holder) {
+        String champion, String format, int finalLegs, String holder, int finalReplays) {
 
     public static final String KNOCKOUT = "knockout";
     public static final String ROUND_ROBIN = "roundRobin";
@@ -92,7 +93,7 @@ public record MiniTournament(String competition, int from, int until, String lea
         return new MiniTournament(competition, from, until != null ? TieRules.seasonYear(until) : Integer.MAX_VALUE,
                 b.getString("league", null), b.getInt("afterRound", 0), Math.max(2, b.getInt("places", 4)),
                 b.getString("champion", PREVIOUS), b.getString("format", KNOCKOUT), Math.max(1, b.getInt("finalLegs", 2)),
-                b.getString("holder", null));
+                b.getString("holder", null), Math.max(0, Math.min(2, b.getInt("finalReplays", 0))));
     }
 
     private static GameData data() {

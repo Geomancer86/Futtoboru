@@ -136,28 +136,36 @@ public final class LeagueMiniTournaments {
                 finish(game, record, ed, first, champion, all, messages);
                 return;
             }
-            fixFinal(game, record, ed, m, first, champion, lastDay(all, today));
+            fixFinal(game, record, ed, m, first, champion, lastDay(all, today), 0);
             return;
         }
         if (!allPlayed(legs)) {
             return;
         }
         legs.sort(Comparator.comparing(Match::getBracketPath));
-        Match last = legs.get(legs.size() - 1);
+        int sets = legs.size() / Math.max(1, m.finalLegs());
         Long b = champion; // a: the tournament's winner, b: the champion who waited
-        Long a = b != null && b.equals(legs.get(0).getHomeClubId()) ? legs.get(0).getAwayClubId()
-                : legs.get(0).getHomeClubId();
-        int[] agg = aggregate(legs, a);
+        // ARG67-26: the legs of the last replay (or of the final) are the tie being settled
+        List<Match> tie = legs.subList(legs.size() - Math.min(legs.size(), m.finalLegs()), legs.size());
+        Long a = b != null && b.equals(tie.get(0).getHomeClubId()) ? tie.get(0).getAwayClubId()
+                : tie.get(0).getHomeClubId();
+        if (sets <= m.finalReplays() && aggregateLevel(tie, a)) {
+            fixFinal(game, record, ed, m, a, b, lastDay(legs, today), legs.size());
+            Log.info(Log.ENGINE_AUTHORITY, "LeagueMiniTournaments", ed.getName() + ": level, replay " + sets);
+            return;
+        }
+        Match last = legs.get(legs.size() - 1);
+        int[] agg = aggregate(tie, a);
         if (agg[0] == agg[1] && last.getShootoutHome() == null) {
             if (!Boolean.TRUE.equals(last.getExtraTime())) {
                 CupBracketManager.playExtraTime(last, random);
-                agg = aggregate(legs, a);
+                agg = aggregate(tie, a);
             }
             if (agg[0] == agg[1]) {
                 PenaltyShootout.record(last, PenaltyShootout.playAfter(game, last, random));
             }
         }
-        agg = aggregate(legs, a);
+        agg = aggregate(tie, a);
         Long w;
         if (agg[0] != agg[1]) {
             w = agg[0] > agg[1] ? a : b;
@@ -220,6 +228,15 @@ public final class LeagueMiniTournaments {
             out.add(c.getId());
         }
         return out;
+    }
+
+    /**
+     * ARG67-26: the club that waits for the final of the block's edition of {@code year} when the block names the
+     * season before's champion (the world's, else history's holder), or null (no such champion, or the table's top).
+     */
+    public static Long waiting(SaveGame game, MiniTournament m, int year) {
+        League league = game != null && m != null ? Leagues.byDataId(game, m.league()) : null;
+        return league != null && m.previousChampion() ? champion(game, league, m, year, List.of()) : null;
     }
 
     /** the champion who waits for the final: the season before's (history's holder when the world has none) or the table's top */
@@ -356,16 +373,22 @@ public final class LeagueMiniTournaments {
 
     /** the final against the champion: the first leg at the tournament winner's ground; one leg: at the champion's */
     private static void fixFinal(SaveGame game, Competition record, CompetitionEdition ed, MiniTournament m, Long first,
-            Long champion, LocalDate after) {
+            Long champion, LocalDate after, int legsPlayed) {
         List<Match> made = new ArrayList<>();
         LocalDate day = freeDay(game, List.of(first, champion), after.plusDays(3));
         for (int leg = 1; leg <= m.finalLegs(); leg++) {
             boolean firstHosts = m.finalLegs() > 1 && leg % 2 == 1;
             made.add(match(game, firstHosts ? first : champion, firstHosts ? champion : first, day, record.getId(),
-                    LEG + leg));
+                    LEG + (legsPlayed + leg)));
             day = freeDay(game, List.of(first, champion), day.plusDays(4));
         }
         schedule(game, made);
+    }
+
+    /** true when the tie's legs leave {@code a} and the other club level on aggregate (ARG67-26: a replay is due) */
+    static boolean aggregateLevel(List<Match> tie, Long a) {
+        int[] agg = aggregate(tie, a);
+        return agg[0] == agg[1];
     }
 
     private static void finish(SaveGame game, Competition record, CompetitionEdition ed, Long winner, Long loser,

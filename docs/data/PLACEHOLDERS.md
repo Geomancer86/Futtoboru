@@ -636,7 +636,7 @@ Source scan for the word `placeholder` in comments (not counted in the total abo
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/FoundingRule.java` | 29, 30, 32 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/GroundPlaces.java` | 7 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueFoundingDay.java` | 158, 232 |
-| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueMiniTournaments.java` | 168, 354 |
+| `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueMiniTournaments.java` | 176, 371 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/LeagueSections.java` | 43, 45, 352, 383 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/PyramidSeason.java` | 26 |
 | `futtoboru-core/src/main/java/com/rndmodgames/futtoboru/engine/season/ReElectionCanvass.java` | 21, 30 |
