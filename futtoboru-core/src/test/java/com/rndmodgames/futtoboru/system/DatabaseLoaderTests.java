@@ -137,7 +137,7 @@ class DatabaseLoaderTests {
         org.junit.jupiter.api.Assertions.assertNull(ifab.getParent());
         org.junit.jupiter.api.Assertions.assertEquals(java.time.LocalDateTime.of(1886, 6, 2, 19, 30),
                 ifab.getFoundingDate());
-        org.junit.jupiter.api.Assertions.assertEquals(54, db.getAuthorities().size()); // ARG-PLAY-3: + AAFL 1893 and the 1891 Argentine league; W65-03: + 6 confederations; FIX-ARG-BODIES-PTS + NAT-D-ROI: + 15
+        org.junit.jupiter.api.Assertions.assertEquals(61, db.getAuthorities().size()); // NAT-FMT-COPA: + 5 CONMEBOL bodies (apf, fbf, fef, fcf, fvf; develop held 56); ARG-PLAY-3: + AAFL 1893 and the 1891 Argentine league; W65-03: + 6 confederations; FIX-ARG-BODIES-PTS + NAT-D-ROI: + 15
         java.util.Set<Long> ids = new java.util.HashSet<>();
         for (com.rndmodgames.futtoboru.data.Authority a : db.getAuthorities()) {
             assertNotNull(a.getId());

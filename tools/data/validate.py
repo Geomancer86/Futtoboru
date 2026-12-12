@@ -1083,10 +1083,23 @@ SPECS = {
                           # (slots "T:1".."T:n") and the knock-out `bracket` rows (stage, key, home/away slots such as
                           # "1:A", "W:qf1", "L:sf1")
                           "secondGroups": ("list:tournament_second_group", False), "bestThirds": ("int", False),
-                          "bracket": ("list:tournament_bracket", False)},
-    "tournament_second_group": {"slots": ("strs", True)},
+                          "bracket": ("list:tournament_bracket", False),
+                          # NAT-FMT-COPA (D88): the first-stage groups as the data draws them (`firstGroups`: each
+                          # group's teams), home-and-away groups (`legs: 2`), and the days between a one-host
+                          # tournament's matchdays (`groupGapDays`), stages (`stageGapDays`), a second group's
+                          # matchdays (`group2GapDays`) and the legs of a tie (`legGapDays`)
+                          "firstGroups": ("list:tournament_slot_group", False), "legs": ("int", False),
+                          "groupGapDays": ("int", False), "stageGapDays": ("int", False),
+                          "group2GapDays": ("int", False), "legGapDays": ("int", False),
+                          # a two-leg tie's play-off is played `playoffGapDays` after the second leg; the edition
+                          # closes on the final's play-off day when `closesOnPlayoff`
+                          "playoffGapDays": ("int", False), "closesOnPlayoff": ("bool", False)},
+    "tournament_second_group": {"slots": ("strs", True), "venue": ("str", False)},
+    # NAT-FMT-COPA: a slot "B:<country>" byes into the stage (the holder); `legs: 2` plays the tie home and away,
+    # `decide` = how a tie level after both legs is settled, in order (points, goal-difference, playoff, lots)
     "tournament_bracket": {"stage": ("str", True), "key": ("str", True), "home": ("str", True),
-                           "away": ("str", True)},
+                           "away": ("str", True), "legs": ("int", False), "decide": ("strs", False),
+                           "playoffVenue": ("str", False), "dayOffset": ("int", False), "venue": ("str", False)},
     "tournament_entry": {"from": ("date", True), "until": ("date", False), "slots": ("list:tournament_slot", False),
                          "hostQualifies": ("bool", False), "holderQualifies": ("bool", False),
                          "seeded": ("bool", False), "sources": ("strs", True)},

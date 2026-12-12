@@ -165,8 +165,10 @@ public final class TournamentGen {
         // the host: the edition record's, else a seeded pick (placeholder)
         String host = null;
         if (!roundRobin) {
+            // NAT-FMT-COPA: a record that names no host (home and away) has none
             host = record != null && !record.hosts().isEmpty() ? record.hosts().get(0)
-                    : sides.isEmpty() ? null : sides.get(rnd.fork("host").nextInt(sides.size())).country();
+                    : record != null || sides.isEmpty() ? null
+                            : sides.get(rnd.fork("host").nextInt(sides.size())).country();
         }
         boolean hostQualifies = host != null && entry.fields().getBoolean("hostQualifies", false);
 
@@ -334,6 +336,20 @@ public final class TournamentGen {
         NationalData.Competition c = plan.competition();
         int year = plan.open().getYear();
         int groupCount = plan.groupCount();
+        List<List<String>> fixedGroups = fixedGroups(plan.format(), field);
+        if (fixedGroups != null) { // NAT-FMT-COPA: the groups as the data draws them (byes and unknown sides left out)
+            List<String> finalists = new ArrayList<>();
+            fixedGroups.forEach(finalists::addAll);
+            List<Tournament.Fixture> out = new ArrayList<>();
+            finals(id, c, plan.format(), finalists, fixedGroups.size(), plan.host(), plan.open(), plan.record(),
+                    strength, plan.sides(), drawStream(id, worldSeed).fork("finals"), out, fixedGroups);
+            Integer pts = plan.format().fields().has("pointsForWin") ? plan.format().fields().getInt("pointsForWin")
+                    : null;
+            return new Generated(id, new NationalData.Competition(id, year == c.from() ? c.name()
+                    : c.name().replace(String.valueOf(c.from()), String.valueOf(year)), c.kind(), year, year,
+                    field.size(), fixedGroups.size(), pts == null ? c.pointsForWin() : pts, tieBreaks(c, plan.format()),
+                    List.of(), c.rules(), c.body(), c.format(), c.entry()), out, plan);
+        }
         int size = field.size() / groupCount;
         if (size < 2) {
             return null;
@@ -350,7 +366,7 @@ public final class TournamentGen {
         }
         List<Tournament.Fixture> out = new ArrayList<>();
         finals(id, c, plan.format(), finalists, groupCount, plan.host(), plan.open(), plan.record(), strength,
-                plan.sides(), drawStream(id, worldSeed).fork("finals"), out);
+                plan.sides(), drawStream(id, worldSeed).fork("finals"), out, null);
         Integer pts = plan.format().fields().has("pointsForWin") ? plan.format().fields().getInt("pointsForWin") : null;
         return new Generated(id, new NationalData.Competition(id, year == c.from() ? c.name()
                 : c.name().replace(String.valueOf(c.from()), String.valueOf(year)), c.kind(), year, year,
@@ -471,7 +487,7 @@ public final class TournamentGen {
         return l;
     }
 
-    private static String ground(List<NationalData.Side> sides, String country) {
+    static String ground(List<NationalData.Side> sides, String country) {
         for (NationalData.Side s : sides) {
             if (s.country().equals(country) && !s.homeGrounds().isEmpty()) {
                 return s.homeGrounds().get(0);
@@ -572,12 +588,21 @@ public final class TournamentGen {
     private static void later(String id, NationalData.Block format, List<String> stages, int groupCount, LocalDate last,
             NationalData.Edition record, String venue, List<Tournament.Fixture> out) {
         List<Tournament.Fixture> later = new ArrayList<>();
-        LocalDate day = last.plusDays(3);
+        // NAT-FMT-COPA: the rest between stages (3), a second group's matchdays (4) and the legs of a tie (7) are the
+        // format's `stageGapDays`, `group2GapDays` and `legGapDays` when it names them (placeholders, D30)
+        int stageGap = Math.max(1, format.fields().getInt("stageGapDays", 3));
+        int group2Gap = Math.max(1, format.fields().getInt("group2GapDays", 4));
+        int legGap = Math.max(1, format.fields().getInt("legGapDays", 7));
+        // NAT-FMT-COPA: a tie's play-off is its own fixture `playoffGapDays` after the second leg (3, placeholder), at
+        // the row's `playoffVenue` (a neutral ground; when none, the first leg's home ground once it is known)
+        int playoffGap = Math.max(1, format.fields().getInt("playoffGapDays", 3));
+        LocalDate lastPlayoff = null;
+        LocalDate day = last.plusDays(stageGap);
         LocalDate end = day;
         for (int s = 1; s < stages.size(); s++) {
             String stage = stages.get(s);
             String next = s + 1 < stages.size() ? stages.get(s + 1) : null;
-            int gap = "third-place".equals(stage) && "final".equals(next) ? 1 : 3;
+            int gap = "third-place".equals(stage) && "final".equals(next) ? 1 : stageGap;
             LocalDate stageEnd = day;
             if (Tournament.groupLike(stage)) {
                 JsonValue groups = format.fields().get("secondGroups");
@@ -590,12 +615,12 @@ public final class TournamentGen {
                     String name = String.valueOf((char) ('A' + g));
                     List<List<String[]>> legs = rounds(slots);
                     for (int md = 0; md < legs.size(); md++) {
-                        LocalDate d = day.plusDays(md * 4L);
+                        LocalDate d = day.plusDays((long) md * group2Gap);
                         stageEnd = d.isAfter(stageEnd) ? d : stageEnd;
                         int n = 0;
                         for (String[] m : legs.get(md)) {
                             later.add(new Tournament.Fixture(id + "-g2" + name.toLowerCase() + md + (n++), id, stage, name, d,
-                                    null, null, m[0], m[1], venue));
+                                    null, null, m[0], m[1], grp.getString("venue", venue)));
                         }
                     }
                 }
@@ -609,29 +634,84 @@ public final class TournamentGen {
                 }
                 int perDay = Math.max(1, (rows.size() + 1) / 2); // a round of many matches runs over two days
                 for (int i = 0; i < rows.size(); i++) {
-                    LocalDate d = rows.size() <= 2 ? day : day.plusDays(i / perDay);
+                    JsonValue row = rows.get(i); // NAT-FMT-COPA: a row may name its day (dayOffset) and ground (venue)
+                    LocalDate d = (rows.size() <= 2 ? day : day.plusDays(i / perDay))
+                            .plusDays(row.getInt("dayOffset", 0));
                     stageEnd = d.isAfter(stageEnd) ? d : stageEnd;
                     JsonValue r = rows.get(i);
+                    if (r.getInt("legs", 1) > 1) { // NAT-FMT-COPA: a two-leg tie, the second leg (the tie's key) decides
+                        LocalDate d2 = d.plusDays(legGap);
+                        stageEnd = d2.isAfter(stageEnd) ? d2 : stageEnd;
+                        List<String> decide = new ArrayList<>();
+                        for (JsonValue x = r.get("decide") == null ? null : r.get("decide").child; x != null;
+                                x = x.next) {
+                            decide.add(x.asString());
+                        }
+                        String key = r.getString("key");
+                        Tournament.Fixture second = new Tournament.Fixture(id + "-" + key, id, stage, null, d2, null,
+                                null, r.getString("away"), r.getString("home"), venue,
+                                new Tournament.Leg(key, 2, List.copyOf(decide)));
+                        later.add(new Tournament.Fixture(Tournament.firstLegId(second), id, stage, null, d, null, null,
+                                r.getString("home"), r.getString("away"), venue,
+                                new Tournament.Leg(key, 1, List.copyOf(decide))));
+                        later.add(second);
+                        if (decide.contains("playoff")) {
+                            LocalDate d3 = d2.plusDays(playoffGap);
+                            if (next != null) {
+                                stageEnd = d3.isAfter(stageEnd) ? d3 : stageEnd; // the next stage waits for it
+                            } else {
+                                lastPlayoff = lastPlayoff == null || d3.isAfter(lastPlayoff) ? d3 : lastPlayoff;
+                            }
+                            later.add(new Tournament.Fixture(Tournament.playoffId(second), id, stage, null, d3, null,
+                                    null, r.getString("home"), r.getString("away"), r.getString("playoffVenue", ""),
+                                    new Tournament.Leg(key, Tournament.PLAYOFF_LEG, List.copyOf(decide))));
+                        }
+                        continue;
+                    }
                     later.add(new Tournament.Fixture(id + "-" + r.getString("key"), id, stage, null, d, null, null,
-                            r.getString("home"), r.getString("away"), venue));
+                            r.getString("home"), r.getString("away"), r.getString("venue", venue)));
                 }
             }
             end = stageEnd;
             day = stageEnd.plusDays(gap);
         }
+        if (lastPlayoff != null && format.fields().getBoolean("closesOnPlayoff", false) && lastPlayoff.isAfter(end)) {
+            end = lastPlayoff; // the edition's closing day is the final's play-off (it was played)
+        }
         long shift = record != null && record.closes() != null && record.closes().isAfter(end)
                 ? java.time.temporal.ChronoUnit.DAYS.between(end, record.closes()) : 0;
         for (Tournament.Fixture f : later) {
             out.add(new Tournament.Fixture(f.id(), f.competition(), f.stage(), f.group(), f.date().plusDays(shift),
-                    f.home(), f.away(), f.homeSlot(), f.awaySlot(), f.venue()));
+                    f.home(), f.away(), f.homeSlot(), f.awaySlot(), f.venue(), f.leg()));
         }
         out.sort(Comparator.comparing(Tournament.Fixture::date).thenComparing(Tournament.Fixture::id));
     }
 
+    /**
+     * NAT-FMT-COPA: the first-stage groups a format names ({@code firstGroups}: each group's {@code teams}, in the
+     * data's order), keeping the sides of the field; null when the format draws its groups.
+     */
+    private static List<List<String>> fixedGroups(NationalData.Block format, List<String> field) {
+        JsonValue fg = format.fields().get("firstGroups");
+        if (fg == null) {
+            return null;
+        }
+        List<List<String>> out = new ArrayList<>();
+        for (JsonValue g = fg.child; g != null; g = g.next) {
+            List<String> teams = new ArrayList<>();
+            for (JsonValue t = g.get("teams") == null ? null : g.get("teams").child; t != null; t = t.next) {
+                if (field.contains(t.asString())) {
+                    teams.add(t.asString());
+                }
+            }
+            out.add(teams);
+        }
+        return out;
+    }
+
     private static void finals(String id, NationalData.Competition c, NationalData.Block format, List<String> finalists,
             int groupCount, String host, LocalDate open, NationalData.Edition record, Map<String, Double> strength,
-            List<NationalData.Side> sides, RandomSource rnd, List<Tournament.Fixture> out) {
-        int size = finalists.size() / groupCount;
+            List<NationalData.Side> sides, RandomSource rnd, List<Tournament.Fixture> out, List<List<String>> fixed) {
         List<String> order = new ArrayList<>(finalists);
         order.remove(host);
         order.sort(Comparator.comparingDouble((String x) -> strength.get(x)).reversed().thenComparing(x -> x));
@@ -641,9 +721,9 @@ public final class TournamentGen {
         }
         List<List<String>> groups = new ArrayList<>();
         for (int g = 0; g < groupCount; g++) {
-            groups.add(new ArrayList<>());
+            groups.add(fixed == null ? new ArrayList<>() : new ArrayList<>(fixed.get(g)));
         }
-        for (int i = 0; i < order.size(); i += groupCount) {
+        for (int i = 0; fixed == null && i < order.size(); i += groupCount) {
             List<String> pot = new ArrayList<>(order.subList(i, i + groupCount));
             List<String> dealt = shuffled(pot, rnd);
             if (i == 0 && hostIn) {
@@ -660,23 +740,30 @@ public final class TournamentGen {
         int gap = Math.max(1, format.fields().getInt("matchdayGapDays", 7));
         String venueHost = host == null ? null : ground(sides, host);
         LocalDate last = open;
+        // NAT-FMT-COPA: `legs: 2` plays each group home and away, a matchday every `matchdayGapDays`; a tournament at
+        // one host spaces its matchdays `groupGapDays` apart (4, placeholder, when the data names none)
+        int groupLegs = Math.max(1, format.fields().getInt("legs", 1));
+        int groupGap = Math.max(1, format.fields().getInt("groupGapDays", 4));
         for (int g = 0; g < groupCount; g++) {
             List<List<String[]>> legs = rounds(groups.get(g));
-            for (int md = 0; md < legs.size(); md++) {
-                int p = 0;
-                for (String[] m : legs.get(md)) {
-                    LocalDate day;
-                    if (roundRobin) {
-                        day = open.plusDays((long) md * gap);
-                    } else {
-                        boolean opening = md == 0 && g == 0 && p == 0;
-                        day = open.plusDays(opening ? 0 : 1 + md * 4 + g % 4);
+            for (int leg = 0; leg < groupLegs; leg++) {
+                for (int md = 0; md < legs.size(); md++) {
+                    int p = 0;
+                    for (String[] pair : legs.get(md)) {
+                        String[] m = leg == 0 ? pair : new String[] { pair[1], pair[0] };
+                        LocalDate day;
+                        if (roundRobin || groupLegs > 1) {
+                            day = open.plusDays((long) (leg * legs.size() + md) * gap);
+                        } else {
+                            boolean opening = md == 0 && g == 0 && p == 0;
+                            day = open.plusDays(opening ? 0 : 1 + (long) md * groupGap + g % 4);
+                        }
+                        p++;
+                        last = day.isAfter(last) ? day : last;
+                        String name = String.valueOf(g + 1);
+                        out.add(new Tournament.Fixture(id + "-g" + name + "-" + m[0] + "-v-" + m[1], id, "group", name,
+                                day, m[0], m[1], null, null, venueHost != null ? venueHost : ground(sides, m[0])));
                     }
-                    p++;
-                    last = day.isAfter(last) ? day : last;
-                    String name = String.valueOf(g + 1);
-                    out.add(new Tournament.Fixture(id + "-g" + name + "-" + m[0] + "-v-" + m[1], id, "group", name, day,
-                            m[0], m[1], null, null, venueHost != null ? venueHost : ground(sides, m[0])));
                 }
             }
         }
@@ -686,7 +773,7 @@ public final class TournamentGen {
             stages.add(x.asString());
         }
         if (!roundRobin && (format.fields().has("bracket") || format.fields().has("secondGroups"))
-                && stages.contains("final")) {
+                && stages.size() > 1) {
             later(id, format, stages, groupCount, last, record, venueHost == null ? "" : venueHost, out);
         } else if (!roundRobin && (groupCount == 4 || groupCount == 2) && stages.contains("final")) {
             LocalDate end = record != null && record.closes() != null ? record.closes() : open.plusDays(21);

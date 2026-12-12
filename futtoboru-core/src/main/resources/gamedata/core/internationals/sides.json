@@ -807,5 +807,145 @@
       "https://en.wikipedia.org/wiki/Israel_national_football_team"
     ],
     "notes": "NAT-11c (D31): a 1970 World Cup finalist (qualified from its printed zone group); placeholder strength; no squad yet (generated, marked generated). RB3-NAT-FROM (D88/D30): `from` = first match played by the association's representative side (FIFA recognition not required), v US Olympic team. played; RSSSF notes FIFA does not recognise it as official; first FIFA-recognised match not read."
+  },
+  {
+    "id": "side-paraguay",
+    "country": "paraguay",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-FMT-COPA (D30): no `from`: the confederation holds from the side's start (countries.json membership dates CONMEBOL); no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1919-05-11",
+    "tier": 3,
+    "strength": 0.55,
+    "colours": [
+      "red and white stripes",
+      "blue"
+    ],
+    "homeGrounds": [
+      "Estadio Defensores del Chaco"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguay_national_football_team"
+    ],
+    "notes": "NAT-FMT-COPA (D88, D30): a Copa America side (1975-89, all ten CONMEBOL members play). Strength, colours and home ground are placeholders; `from` (first match v Argentina, Asuncion) is from the side's Wikipedia page, one read, unverified. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-colombia",
+    "country": "colombia",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-FMT-COPA (D30): no `from`: the confederation holds from the side's start (countries.json membership dates CONMEBOL); no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1938-02-10",
+    "tier": 3,
+    "strength": 0.45,
+    "colours": [
+      "yellow",
+      "blue"
+    ],
+    "homeGrounds": [
+      "Estadio El Campin"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colombia_national_football_team"
+    ],
+    "notes": "NAT-FMT-COPA (D88, D30): a Copa America side (1975-89, all ten CONMEBOL members play). Strength, colours and home ground are placeholders; `from` (first match v Mexico, Central American and Caribbean Games, Panama City) is from the side's Wikipedia page, one read, unverified. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-ecuador",
+    "country": "ecuador",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-FMT-COPA (D30): no `from`: the confederation holds from the side's start (countries.json membership dates CONMEBOL); no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1938-08-08",
+    "tier": 3,
+    "strength": 0.4,
+    "colours": [
+      "yellow",
+      "blue"
+    ],
+    "homeGrounds": [
+      "Estadio Modelo"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ecuador_national_football_team"
+    ],
+    "notes": "NAT-FMT-COPA (D88, D30): a Copa America side (1975-89, all ten CONMEBOL members play). Strength, colours and home ground are placeholders; `from` (first match v Bolivia, Bolivarian Games, Bogota) is from the side's Wikipedia page, one read, unverified. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-bolivia",
+    "country": "bolivia",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-FMT-COPA (D30): no `from`: the confederation holds from the side's start (countries.json membership dates CONMEBOL); no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1926-10-12",
+    "tier": 3,
+    "strength": 0.4,
+    "colours": [
+      "green",
+      "white"
+    ],
+    "homeGrounds": [
+      "Estadio Hernando Siles"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivia_national_football_team"
+    ],
+    "notes": "NAT-FMT-COPA (D88, D30): a Copa America side (1975-89, all ten CONMEBOL members play). Strength, colours and home ground are placeholders; `from` (first match v Chile, South American Championship, Santiago) is from the side's Wikipedia page, one read, unverified. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
+  },
+  {
+    "id": "side-venezuela",
+    "country": "venezuela",
+    "confederations": [
+      {
+        "id": "conmebol",
+        "confidence": "placeholder",
+        "sources": [],
+        "notes": "NAT-FMT-COPA (D30): no `from`: the confederation holds from the side's start (countries.json membership dates CONMEBOL); no change of confederation is known in the eras the game covers."
+      }
+    ],
+    "from": "1938-02-12",
+    "tier": 3,
+    "strength": 0.3,
+    "colours": [
+      "burgundy",
+      "white"
+    ],
+    "homeGrounds": [
+      "Estadio Olimpico de la UCV"
+    ],
+    "standingSquad": [],
+    "confidence": "placeholder",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Venezuela_national_football_team"
+    ],
+    "notes": "NAT-FMT-COPA (D88, D30): a Copa America side (1975-89, all ten CONMEBOL members play). Strength, colours and home ground are placeholders; `from` (first match v Panama, Central American and Caribbean Games, Panama City) is from the side's Wikipedia page, one read, unverified. No squad: call-ups take the men of this nationality in the game's clubs, a side short of men is made up with generated men (NationalGenerated)."
   }
 ]

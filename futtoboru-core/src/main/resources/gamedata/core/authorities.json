@@ -696,5 +696,85 @@
       "https://en.wikipedia.org/wiki/CONMEBOL"
     ],
     "notes": "NAT-D-BR-URU (D88): the authority row of era body `auf` so Uruguay's national posts and windows have a body. Founding day 30 Mar 1900 is the era body's date (unverified)."
+  },
+  {
+    "id": "apf",
+    "name": "Asociacion Paraguaya de Futbol",
+    "shortName": "APF",
+    "country": "paraguay",
+    "parent": "conmebol",
+    "parentFrom": "1921-01-01T00:00:00",
+    "level": 2,
+    "founded": "1906-06-18T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Paraguayan_Football_Association",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-FMT-COPA (D88): the authority row of era body `apf` so the side has a body for its national posts and windows (a Copa America side from 1975). Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership year of countries.json (1 Jan, placeholder)."
+  },
+  {
+    "id": "fbf",
+    "name": "Federacion Boliviana de Futbol",
+    "shortName": "FBF",
+    "country": "bolivia",
+    "parent": "conmebol",
+    "parentFrom": "1926-01-01T00:00:00",
+    "level": 2,
+    "founded": "1925-09-12T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Bolivian_Football_Federation",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-FMT-COPA (D88): the authority row of era body `fbf` so the side has a body for its national posts and windows (a Copa America side from 1975). Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership year of countries.json (1 Jan, placeholder)."
+  },
+  {
+    "id": "fef",
+    "name": "Federacion Ecuatoriana de Futbol",
+    "shortName": "FEF",
+    "country": "ecuador",
+    "parent": "conmebol",
+    "parentFrom": "1927-01-01T00:00:00",
+    "level": 2,
+    "founded": "1925-05-30T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Ecuadorian_Football_Federation",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-FMT-COPA (D88): the authority row of era body `fef` so the side has a body for its national posts and windows (a Copa America side from 1975). Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership year of countries.json (1 Jan, placeholder)."
+  },
+  {
+    "id": "fcf",
+    "name": "Federacion Colombiana de Futbol",
+    "shortName": "FCF",
+    "country": "colombia",
+    "parent": "conmebol",
+    "parentFrom": "1936-01-01T00:00:00",
+    "level": 2,
+    "founded": "1924-10-12T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Colombian_Football_Federation",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-FMT-COPA (D88): the authority row of era body `fcf` so the side has a body for its national posts and windows (a Copa America side from 1975). Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership year of countries.json (1 Jan, placeholder)."
+  },
+  {
+    "id": "fvf",
+    "name": "Federacion Venezolana de Futbol",
+    "shortName": "FVF",
+    "country": "venezuela",
+    "parent": "conmebol",
+    "parentFrom": "1953-01-01T00:00:00",
+    "level": 2,
+    "founded": "1926-12-01T00:00:00",
+    "confidence": "unverified",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Venezuelan_Football_Federation",
+      "https://en.wikipedia.org/wiki/CONMEBOL"
+    ],
+    "notes": "NAT-FMT-COPA (D88): the authority row of era body `fvf` so the side has a body for its national posts and windows (a Copa America side from 1975). Founding day is the era body's (unverified); `parentFrom` is the CONMEBOL membership year of countries.json (1 Jan, placeholder)."
   }
 ]
