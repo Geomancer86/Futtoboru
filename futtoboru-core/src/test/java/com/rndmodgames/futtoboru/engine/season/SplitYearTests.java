@@ -466,7 +466,7 @@ class SplitYearTests {
                 "club-atletico-central-norte-salta", "sportivo-guzman-1965"), groups.get("GA")); // ARG67-25: Guzman
         // ARG67-22: San Martin (Mendoza) enters by the Liga Mendocina's place (LEAGUE_PLACE, season previous), not invited
         assertEquals(List.of("atletico-de-la-juventud-alianza-san-juan", "atletico-policial-catamarca",
-                "estudiantes-san-luis"), groups.get("GB"));
+                "estudiantes-san-luis", "americo-tesorieri-la-rioja"), groups.get("GB")); // ARG67-27: Tesorieri (low, coin-toss contradiction)
         assertEquals(List.of("club-atletico-san-martin-mendoza"), row.edges(Qualification.LEAGUE_PLACE).get(0).clubs());
         assertEquals(List.of("chaco-for-ever", "guarani-antonio-franco-posadas", "huracan-corrientes",
                 "instituto-atletico-central-cordoba", "racing-cordoba-1965", "sportivo-patria-formosa"), groups.get("GC"));

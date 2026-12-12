@@ -60,6 +60,15 @@
     "notes": "START-89: generated ground for americo-tesorieri-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "americo-tesorieri-la-rioja-ground",
+    "name": "Américo Tesorieri (La Rioja) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "START-89: generated ground for americo-tesorieri-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "argentino-de-quilmes-ground",
     "name": "Argentino de Quilmes ground",
     "capacity": 6000,
@@ -1884,6 +1893,15 @@
     "notes": "Generated ground for la-paternal-1965 1965 (ARG65-03, D30): capacity 5000 by strength band 4, floodlights no; no source names the 1965 ground. Replace when RP-30 research finds it."
   },
   {
+    "id": "lafinur-san-luis-ground",
+    "name": "Lafinur ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "START-89: generated ground for lafinur-san-luis 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "leandro-n-alem-1965-ground",
     "name": "Leandro N. Alem ground",
     "capacity": 31500,
@@ -2088,6 +2106,24 @@
         ]
       }
     ]
+  },
+  {
+    "id": "pacifico-neuquen-ground",
+    "name": "Pacífico (Neuquén) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "START-89: generated ground for pacifico-neuquen 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "petroleros-de-huincul-neuquen-ground",
+    "name": "Petroleros de Huincul ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "START-89: generated ground for petroleros-de-huincul-neuquen 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "pilar-1965-ground",
@@ -2444,6 +2480,15 @@
     "notes": "START-89: generated ground for sportivo-patria-formosa 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "sportivo-urquiza-parana-ground",
+    "name": "Sportivo Urquiza ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "START-89: generated ground for sportivo-urquiza-parana 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "talleres-canadon-seco-santa-cruz-ground",
     "name": "Talleres de Cañadón Seco ground",
     "capacity": 3000,
@@ -2515,6 +2560,15 @@
     },
     "notes": "Generated ground for talleres-remedios-de-escalada 1965 (ARG65-03, D30): capacity 14000 by strength band 3, floodlights yes; no source names the 1965 ground. Replace when RP-30 research finds it. GROUNDS-ARG-DATA2: Estadio Pablo Comelli (name date not printed: generated name stays); opened 1926 (infobox, year only). 18,000 undated: unused. Lights exist, no date printed. Source: grounds_arg_afa_1965_72_RES-ARG-GROUNDS-A2.json (RES-ARG-GROUNDS-A2).",
     "opened": 1926
+  },
+  {
+    "id": "tiro-y-gimnasia-centenario-ground",
+    "name": "Tiro y Gimnasia (Centenario) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "START-89: generated ground for tiro-y-gimnasia-centenario 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "union-la-rioja-ground",

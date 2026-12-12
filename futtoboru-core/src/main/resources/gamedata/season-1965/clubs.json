@@ -79,6 +79,21 @@
     "notes": "ARG67-19: invited interior club of the Copa Argentina 1969 (es Wikipedia, printed 'Americo Tesorieri (Catamarca)'; city Catamarca, province Catamarca). Nothing else read: founding, colours and ground unknown; its ground and squad in the season-1965 pack are generated (D30, D65)."
   },
   {
+    "id": "americo-tesorieri-la-rioja",
+    "name": "Américo Tesorieri (La Rioja)",
+    "fullName": "Club Atlético Américo Tesorieri",
+    "founded": 1926,
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri",
+      "https://www.rsssf.org/tablesa/argint67.html",
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://www.rsssf.org/tablesa/argcup69.html"
+    ],
+    "notes": "ARG67-21 (D85): the La Rioja club, founded 31 Oct 1926 (es Wikipedia club article; RB3-ARG67F staged it as tesorieri-la-rioja). RSSSF prints 'Tesorieri (La Rioja)' among the Torneo Regional 1967 entrants (group B) and again in 1970; Liga Riojana champion 1967 and 1969 (es Liga Riojana, one read). RB3-ARG-CLUBIDS2 rules two clubs: this one and Club Deportivo Americo Tesorieri of Catamarca (1933, americo-tesorieri-catamarca, the Copa Argentina 1969 region A club); the Copa 1969 region C club that met San Lorenzo is this one. Not yet in a pack: the Liga Riojana is not a league of the game and its 1967 club list is not printed; the group B edge of the Torneo Regional 1967 (qualification.json) is ARG67-20's. Ground not printed."
+  },
+  {
     "id": "argentino-de-quilmes",
     "name": "Argentino de Quilmes",
     "fullName": "Club Atletico Argentino de Quilmes",
@@ -1893,6 +1908,17 @@
     "notes": "RP-11: Primera D (Primera Aficionados) 1965; Primera D (Primera Aficionados) 1966 participant, city Buenos Aires (as printed on the page). Not matched to any other staged record (Argentine names repeat); nothing else read."
   },
   {
+    "id": "lafinur-san-luis",
+    "name": "Lafinur",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "ARG67-27 (RB3-ARG-REGALL): Torneo Regional 1968 entrant, group C (Liga Sanluisena de Futbol): 1st stage lost to Union (La Rioja) 1-3, 1-0 (2-3 aggregate). Town San Luis. Nothing else read: founding year, ground and colours unknown."
+  },
+  {
     "id": "leandro-n-alem-1965",
     "name": "Leandro N. Alem",
     "fullName": "Leandro N. Alem",
@@ -2033,6 +2059,16 @@
     ]
   },
   {
+    "id": "pacifico-neuquen",
+    "name": "Pacífico (Neuquén)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1969). Town: Neuquén, Neuquén. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
+  },
+  {
     "id": "penarol-san-juan-1965",
     "name": "Peñarol",
     "country": "argentina",
@@ -2041,6 +2077,17 @@
       "https://es.wikipedia.org/wiki/Liga_Sanjuanina_de_F%C3%BAtbol"
     ],
     "notes": "RP-ARG65REG: champion of the Liga Sanjuanina in 1965 (printed 'Peñarol', year list without headers, RP-ARG65REG2 second read agrees); the league is of San Juan province. Nothing else read; not matched to any other staged record (Argentine names repeat across cities). ARG67-07: member of the Liga Sanjuanina, names only (no squad)."
+  },
+  {
+    "id": "petroleros-de-huincul-neuquen",
+    "name": "Petroleros de Huincul",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1971). Town: Plaza Huincul (N), Neuquén. Founding year not found: RSSSF prints only the name and the place in brackets; no es Wikipedia article found for it by title guess and search (not read), so founding year, ground and colours are unknown."
   },
   {
     "id": "pilar-1965",
@@ -2488,6 +2535,17 @@
     "founded": 1911
   },
   {
+    "id": "sportivo-urquiza-parana",
+    "name": "Sportivo Urquiza",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "ARG67-27 (RB3-ARG-REGALL): Torneo Regional 1968 entrant, group B (RSSSF 'Urquiza (Entre Rios)', es Wikipedia 'Sportivo Urquiza', Liga Paranaense de Futbol): lost the 1st stage to Guarani Antonio Franco 1-3, 1-1. Town Parana, Entre Rios (es Wikipedia league column). Nothing else read: founding year, ground and colours unknown; not matched to the Buenos Aires club sportivo-villa-urquiza (no source ties them)."
+  },
+  {
     "id": "talleres-canadon-seco-santa-cruz",
     "name": "Talleres de Cañadón Seco",
     "country": "argentina",
@@ -2543,6 +2601,17 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Talleres_(Remedios_de_Escalada)"
     ],
     "notes": "R-113: founded 1 June 1906 (act of 17 May at Enrique Félix Tait's house) as Talleres United Football Club by merging General Paz and Los Talleres; first board Jorge Rezzoagli (president), Agustín Yraizoz, Diego Mac Lennan, captain Juan Perinetti; red and white stripes taken from Alumni. 1910 joined the AAF; 1919 left for the Amateurs; 1925 promoted to the Amateurs' first division and bought the present ground; 1926 the ward was named Remedios de Escalada. Fifth in the 1930 league (51 points); goalkeeper Ángel Bossio in the Argentina XI of 1927 and 1929."
+  },
+  {
+    "id": "tiro-y-gimnasia-centenario",
+    "name": "Tiro y Gimnasia (Centenario)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "ARG67-27 (RB3-ARG-REGALL): Torneo Regional 1968 entrant, group C (Liga de Futbol del Neuquen): entered the 2nd stage and lost to Independiente Rivadavia (Mendoza) 0-5, 0-3 (single read of the entry stage). Town Centenario, Neuquen. Nothing else read: founding year, ground and colours unknown."
   },
   {
     "id": "union-la-rioja",

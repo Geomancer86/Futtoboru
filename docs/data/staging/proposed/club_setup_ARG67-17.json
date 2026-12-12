@@ -108,6 +108,42 @@
     }
   },
   {
+    "club": "americo-tesorieri-la-rioja",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 818000,
+    "wageBill": 3066000,
+    "socios": 2000,
+    "regional": [
+      1967
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint67.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "juan-grillo-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ]
+    },
+    "president": "alfredo-albarracin-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ]
+    }
+  },
+  {
     "club": "huracan-corrientes",
     "band": 4,
     "currency": "ars-mn",
@@ -495,6 +531,42 @@
     }
   },
   {
+    "club": "sportivo-urquiza-parana",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 723000,
+    "wageBill": 2711000,
+    "socios": 1800,
+    "regional": [
+      1968
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "jose-antonio-1922",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ]
+    },
+    "president": "santiago-garcia-1921",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ]
+    }
+  },
+  {
     "club": "union-la-rioja",
     "band": 4,
     "currency": "ars-mn",
@@ -524,6 +596,78 @@
       ]
     },
     "president": "herminio-marotta-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ]
+    }
+  },
+  {
+    "club": "lafinur-san-luis",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 767000,
+    "wageBill": 2876000,
+    "socios": 1900,
+    "regional": [
+      1968
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "vicente-bagnulo-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ]
+    },
+    "president": "octavio-peucelle-1901",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ]
+    }
+  },
+  {
+    "club": "tiro-y-gimnasia-centenario",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 824000,
+    "wageBill": 3090000,
+    "socios": 2100,
+    "regional": [
+      1968
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "roberto-rotili-1923",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ]
+    },
+    "president": "osvaldo-palma-1916",
     "presidentSource": {
       "kind": "generated",
       "confidence": "placeholder",
@@ -786,6 +930,78 @@
     }
   },
   {
+    "club": "pacifico-neuquen",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 737000,
+    "wageBill": 2762000,
+    "socios": 1800,
+    "regional": [
+      1969
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "jose-orsi-1924",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ]
+    },
+    "president": "miguel-gimenez-1915",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ]
+    }
+  },
+  {
+    "club": "juventud-unida-universitario-san-luis",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 860000,
+    "wageBill": 3227000,
+    "socios": 2200,
+    "regional": [
+      1972
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+      "https://www.rsssf.org/tablesa/argint72.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "adolfo-alberti-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ]
+    },
+    "president": "gabriel-sola-1922",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ]
+    }
+  },
+  {
     "club": "talleres-juniors-comodoro-rivadavia",
     "band": 4,
     "currency": "ars-mn",
@@ -925,6 +1141,42 @@
       "confidence": "placeholder",
       "sources": [
         "https://es.wikipedia.org/wiki/Torneo_Regional_1971",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ]
+    }
+  },
+  {
+    "club": "petroleros-de-huincul-neuquen",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 753000,
+    "wageBill": 2822000,
+    "socios": 1900,
+    "regional": [
+      1971
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint71.html"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "vicente-belloni-1912",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ]
+    },
+    "president": "hector-garabal-1913",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)",
         "https://www.rsssf.org/tablesa/argint71.html"
       ]
     }
@@ -1211,42 +1463,6 @@
       ]
     },
     "president": "oscar-pedevilla-1908",
-    "presidentSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
-        "https://www.rsssf.org/tablesa/argint72.html"
-      ]
-    }
-  },
-  {
-    "club": "juventud-unida-universitario-san-luis",
-    "band": 4,
-    "currency": "ars-mn",
-    "balance": 860000,
-    "wageBill": 3227000,
-    "socios": 2200,
-    "regional": [
-      1972
-    ],
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
-      "https://www.rsssf.org/tablesa/argint72.html"
-    ],
-    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
-    "manager": "adolfo-alberti-1918",
-    "managerSource": {
-      "kind": "generated",
-      "confidence": "placeholder",
-      "sources": [
-        "https://es.wikipedia.org/wiki/Torneo_Regional_1972",
-        "https://www.rsssf.org/tablesa/argint72.html"
-      ]
-    },
-    "president": "gabriel-sola-1922",
     "presidentSource": {
       "kind": "generated",
       "confidence": "placeholder",

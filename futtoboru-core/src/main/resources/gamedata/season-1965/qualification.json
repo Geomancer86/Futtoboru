@@ -231,9 +231,10 @@
         "clubs": [
           "atletico-de-la-juventud-alianza-san-juan",
           "atletico-policial-catamarca",
-          "estudiantes-san-luis"
+          "estudiantes-san-luis",
+          "americo-tesorieri-la-rioja"
         ],
-        "notes": "group B: San Martin (Mendoza, Liga Mendocina) of the 5 printed (also Americo Tesorieri of La Rioja, Juventud Alianza of San Juan, Policial of Catamarca, Estudiantes of San Luis, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-22: San Martin (Mendoza) is no longer invited: the Liga Mendocina's place is the LEAGUE_PLACE edge above."
+        "notes": "group B: San Martin (Mendoza, Liga Mendocina) of the 5 printed (also Americo Tesorieri of La Rioja, Juventud Alianza of San Juan, Policial of Catamarca, Estudiantes of San Luis, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-22: San Martin (Mendoza) is no longer invited: the Liga Mendocina's place is the LEAGUE_PLACE edge above. ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-27 (RB3-ARG-REGALL, low): Americo Tesorieri (La Rioja) joins the group; RSSSF prints both Policial and Tesorieri in this group, says Policial won the 1st-stage toss (3-3, 0-0) yet shows Tesorieri in the 2nd stage (lost to Juventud Alianza 0-2, 0-3): one read contradicts itself, so both play."
       },
       {
         "source": "INVITATION",
@@ -305,9 +306,10 @@
           "guarani-antonio-franco-posadas",
           "1-de-mayo-formosa",
           "huracan-corrientes",
-          "sarmiento-resistencia"
+          "sarmiento-resistencia",
+          "sportivo-urquiza-parana"
         ],
-        "notes": "Belgrano (Cordoba) and Guarani Antonio Franco (Posadas) of the 6 printed (also Primero de Mayo of Formosa, Huracan of Corrientes, Sarmiento of Resistencia, Sportivo Urquiza of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1968: Belgrano won the Liga Cordobesa's Torneo Clasificacion unbeaten and played Regional group B, then the Nacional (the Oficial/Seleccion title went to Sportivo Belgrano, a club not in the world). No Liga table is sourced, so the club is named (D17).",
+        "notes": "Belgrano (Cordoba) and Guarani Antonio Franco (Posadas) of the 6 printed (also Primero de Mayo of Formosa, Huracan of Corrientes, Sarmiento of Resistencia, Sportivo Urquiza of Parana, not in the world) ARG67-17: 3 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1968: Belgrano won the Liga Cordobesa's Torneo Clasificacion unbeaten and played Regional group B, then the Nacional (the Oficial/Seleccion title went to Sportivo Belgrano, a club not in the world). No Liga table is sourced, so the club is named (D17). ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out).",
         "story": "route_story_cordoba_1968",
         "storyClubs": [
           "club-atletico-belgrano"
@@ -318,9 +320,11 @@
         "stage": "GC",
         "clubs": [
           "club-atletico-san-martin-san-juan",
-          "union-la-rioja"
+          "union-la-rioja",
+          "lafinur-san-luis",
+          "tiro-y-gimnasia-centenario"
         ],
-        "notes": "Independiente Rivadavia (Mendoza) and San Martin (San Juan) of the 5 printed (also Lafinur of San Luis, Tiro y Gimnasia of Centenario, Union of La Rioja, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant."
+        "notes": "Independiente Rivadavia (Mendoza) and San Martin (San Juan) of the 5 printed (also Lafinur of San Luis, Tiro y Gimnasia of Centenario, Union of La Rioja, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant. ARG67-17: 2 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "PLAYOFF",
@@ -398,9 +402,11 @@
         "stage": "GC",
         "clubs": [
           "club-sportivo-desamparados",
-          "rioja-juniors-la-rioja"
+          "rioja-juniors-la-rioja",
+          "pacifico-neuquen",
+          "juventud-unida-universitario-san-luis"
         ],
-        "notes": "Sportivo Desamparados (San Juan) and San Martin (Mendoza) of the 5 printed (also Rioja Juniors, Pacifico of Mendoza, Juventud Unida of San Luis, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant."
+        "notes": "Sportivo Desamparados (San Juan) and San Martin (Mendoza) of the 5 printed (also Rioja Juniors, Pacifico of Mendoza, Juventud Unida of San Luis, not in the world) ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant. ARG67-17: 2 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "PLAYOFF",
@@ -488,7 +494,8 @@
         "stage": "GB",
         "clubs": [
           "don-orione-barranqueras",
-          "1-de-mayo-formosa"
+          "1-de-mayo-formosa",
+          "club-atletico-union-santa-fe"
         ],
         "notes": "group 2: Don Orione (Barranqueras) of 1 de Mayo, Don Orione, Union of Santa Fe ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
@@ -496,7 +503,8 @@
         "source": "INVITATION",
         "stage": "GC",
         "clubs": [
-          "all-boys-santa-rosa"
+          "all-boys-santa-rosa",
+          "petroleros-de-huincul-neuquen"
         ],
         "notes": "group 3: San Martin (Mendoza) of All Boys, Petrolero Argentino, San Martin ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-23: the Mendoza club is no longer invited: the PLAYOFF edge below names the Liga's entrant."
       },
@@ -593,9 +601,10 @@
           "atletico-parana",
           "juventud-unida-concordia",
           "comunicaciones-paso-de-los-libres",
-          "deportivo-mandiyu"
+          "deportivo-mandiyu",
+          "club-atletico-union-santa-fe"
         ],
-        "notes": "group 2: Bartolome Mitre (Posadas) and Chaco For Ever (Resistencia) of the 8 printed (also Jose Manuel Estrada of Formosa, Atletico Parana, Juventud Unida of Concordia, Comunicaciones, Mandiyu, Union of Santa Fe, not in the world) ARG67-17: 5 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
+        "notes": "group 2: Bartolome Mitre (Posadas) and Chaco For Ever (Resistencia) of the 8 printed (also Jose Manuel Estrada of Formosa, Atletico Parana, Juventud Unida of Concordia, Comunicaciones, Mandiyu, Union of Santa Fe, not in the world) ARG67-17: 5 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out). ARG67-17: 1 of the printed entrants named above as outside the world are now in it and join the group (the row note lists any still held out)."
       },
       {
         "source": "INVITATION",

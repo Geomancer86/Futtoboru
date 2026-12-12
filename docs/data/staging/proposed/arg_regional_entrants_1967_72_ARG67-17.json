@@ -44,6 +44,16 @@
     },
     {
       "year": 1967,
+      "group": "GB",
+      "club": "americo-tesorieri-la-rioja",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint67.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint67 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1967,
       "group": "GC",
       "club": "huracan-corrientes",
       "sources": [
@@ -174,6 +184,16 @@
     },
     {
       "year": 1968,
+      "group": "GB",
+      "club": "sportivo-urquiza-parana",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint68 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1968,
       "group": "GC",
       "club": "union-la-rioja",
       "sources": [
@@ -181,6 +201,26 @@
         "https://www.rsssf.org/tablesa/argint68.html"
       ],
       "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1968,
+      "group": "GC",
+      "club": "lafinur-san-luis",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint68 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1968,
+      "group": "GC",
+      "club": "tiro-y-gimnasia-centenario",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint68.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint68 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
     },
     {
       "year": 1968,
@@ -284,6 +324,26 @@
     },
     {
       "year": 1969,
+      "group": "GC",
+      "club": "pacifico-neuquen",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint69 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1969,
+      "group": "GC",
+      "club": "juventud-unida-universitario-san-luis",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint69.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint69 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1969,
       "group": "GD",
       "club": "talleres-juniors-comodoro-rivadavia",
       "sources": [
@@ -364,6 +424,16 @@
     },
     {
       "year": 1971,
+      "group": "GB",
+      "club": "club-atletico-union-santa-fe",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint71 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1971,
       "group": "GC",
       "club": "all-boys-santa-rosa",
       "sources": [
@@ -371,6 +441,16 @@
         "https://www.rsssf.org/tablesa/argint71.html"
       ],
       "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1971,
+      "group": "GC",
+      "club": "petroleros-de-huincul-neuquen",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint71.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint71 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
     },
     {
       "year": 1971,
@@ -554,6 +634,16 @@
     },
     {
       "year": 1972,
+      "group": "GB",
+      "club": "club-atletico-union-santa-fe",
+      "sources": [
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1972_(Argentina)",
+        "https://www.rsssf.org/tablesa/argint72.html"
+      ],
+      "notes": "ARG67-27 (D85): a printed entrant of this group (RSSSF argint72 + es Wikipedia, two agreeing reads: RB3-ARG-REGALL) that the first ARG67-17 pass held out; club record resolved by the RB3-ARG-REGALL research (identity by the printed name and town)."
+    },
+    {
+      "year": 1972,
       "group": "GC",
       "club": "all-boys-santa-rosa",
       "sources": [
@@ -619,60 +709,6 @@
       "group": "GA",
       "name": "Sportivo Guzman (Tucuman)",
       "why": "the club is in the 1967 world only: in the 1965 world it would complete the 3-club Federacion Tucumana edition and play a partial league as a full one (ARG67-07 keeps editions without a club list names only); the Tucuman league's club list comes first"
-    },
-    {
-      "year": 1967,
-      "group": "GB",
-      "name": "Americo Tesorieri (La Rioja)",
-      "why": "two records disagree on the town: staged tesorieri-la-rioja (La Rioja, RB3-ARG67F) and pack americo-tesorieri-catamarca (Catamarca, ARG67-19, a Copa Argentina invitee); one club or two is not settled by a source read"
-    },
-    {
-      "year": 1968,
-      "group": "GB",
-      "name": "Sportivo Urquiza (Parana)",
-      "why": "no club record for Parana; staged sportivo-villa-urquiza is not tied to the city by any source read"
-    },
-    {
-      "year": 1968,
-      "group": "GC",
-      "name": "Lafinur (San Luis)",
-      "why": "no club record in staging or the pack"
-    },
-    {
-      "year": 1968,
-      "group": "GC",
-      "name": "Tiro y Gimnasia (Centenario)",
-      "why": "no club record in staging or the pack"
-    },
-    {
-      "year": 1969,
-      "group": "GC",
-      "name": "Pacifico",
-      "why": "the Wikipedia page prints Pacifico of Mendoza, the RSSSF table resolved to pacifico-neuquen: the town conflicts"
-    },
-    {
-      "year": 1969,
-      "group": "GC",
-      "name": "Juventud Unida (San Luis)",
-      "why": "RB3-ARG67F resolves it as probable only (juventud-unida-universitario-san-luis)"
-    },
-    {
-      "year": 1971,
-      "group": "GB",
-      "name": "Union (Santa Fe)",
-      "why": "a club of the AFA pyramid in the world (club-atletico-union-santa-fe): a second competition on its calendar is not modelled"
-    },
-    {
-      "year": 1971,
-      "group": "GC",
-      "name": "Petrolero Argentino",
-      "why": "no club record in staging or the pack"
-    },
-    {
-      "year": 1972,
-      "group": "GB",
-      "name": "Union (Santa Fe)",
-      "why": "same as 1971: a club of the AFA pyramid"
     }
   ]
 }

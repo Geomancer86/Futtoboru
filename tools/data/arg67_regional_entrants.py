@@ -53,6 +53,15 @@ def pack_club_ids() -> set:
     return out
 
 
+def league_world_ids() -> set:
+    """ARG67-27: clubs in an edition of the 1965 pack. One this tool did not set up (the AFA's Union) already has its squad."""
+    out = set()
+    for f in (fill_squad.CORE.parent / "season-1965" / "seasons" / "1965").glob("season.json"):
+        for ed in _read(f).get("editions", []):
+            out |= set(ed.get("participants", []))
+    return out
+
+
 def build(write: bool = True) -> dict:
     doc = _read(PROPOSED / ENTRANTS)
     entrants = doc["entrants"]
@@ -83,6 +92,7 @@ def build(write: bool = True) -> dict:
     core_people = fill_squad.CORE / "people.json"
     if core_people.exists():
         taken |= {p["id"] for p in _read(core_people)}
+    in_world |= league_world_ids() - set(old)  # a club this tool already set up keeps its row
     by_id = {p["id"] for p in people}
     pool = names.load("argentina")
     band, _lo, balance, wages, socios, _cap, _lights = p65.BANDS[3]

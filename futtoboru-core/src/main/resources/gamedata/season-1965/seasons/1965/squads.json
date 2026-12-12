@@ -25914,6 +25914,223 @@
     "ground": "estudiantes-san-luis-ground"
   },
   {
+    "club": "americo-tesorieri-la-rioja",
+    "players": [
+      "nestor-mellit-1936",
+      "edgardo-ferreyra-1933",
+      "horacio-sartirana-1945",
+      "enrique-perez-1933",
+      "teodoro-martin-1937",
+      "francisco-cominelli-1942",
+      "roberto-obberti-1940",
+      "orlando-onega-1942",
+      "roque-antonio-funes-1937",
+      "juan-teisaire-1937",
+      "victor-carballo-1939",
+      "raul-righi-1938",
+      "alfio-jauregui-1940",
+      "atilio-sesana-1942",
+      "rodolfo-anselmo-bravo-1943",
+      "hugo-maestro-1942",
+      "oscar-valencia-1940",
+      "leonardo-gomez-1945",
+      "nestor-irusta-1940",
+      "anibal-figueroa-1941"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 818000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "nestor-mellit-1936": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "edgardo-ferreyra-1933": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "horacio-sartirana-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "enrique-perez-1933": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "teodoro-martin-1937": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "francisco-cominelli-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-obberti-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "orlando-onega-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roque-antonio-funes-1937": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-teisaire-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "victor-carballo-1939": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "raul-righi-1938": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alfio-jauregui-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "atilio-sesana-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "rodolfo-anselmo-bravo-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "hugo-maestro-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "oscar-valencia-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "leonardo-gomez-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "nestor-irusta-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "anibal-figueroa-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "nestor-mellit-1936": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "edgardo-ferreyra-1933": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "horacio-sartirana-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enrique-perez-1933": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "teodoro-martin-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francisco-cominelli-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-obberti-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "orlando-onega-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roque-antonio-funes-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-teisaire-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "victor-carballo-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "raul-righi-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfio-jauregui-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "atilio-sesana-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "rodolfo-anselmo-bravo-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hugo-maestro-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oscar-valencia-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "leonardo-gomez-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-irusta-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "anibal-figueroa-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 818000,
+    "wageBill": 3066000,
+    "socios": 2000,
+    "manager": "juan-grillo-1920",
+    "president": "alfredo-albarracin-1906",
+    "ground": "americo-tesorieri-la-rioja-ground"
+  },
+  {
     "club": "huracan-corrientes",
     "players": [
       "jorge-poletti-1943",
@@ -28084,6 +28301,223 @@
     "ground": "sarmiento-resistencia-ground"
   },
   {
+    "club": "sportivo-urquiza-parana",
+    "players": [
+      "ruben-rosl-1947",
+      "carlos-barrionuevo-1943",
+      "nestor-grassini-1946",
+      "anibal-decaria-1935",
+      "domingo-leonardi-1944",
+      "francisco-tarabini-1942",
+      "roberto-lucangioli-1942",
+      "ruben-luna-1946",
+      "luis-alberto-bilardo-digiano-1935",
+      "roberto-benitez-oviedo-1940",
+      "norberto-onega-1943",
+      "raul-ayunta-1941",
+      "jorge-aranda-1940",
+      "roberto-dominguez-1940",
+      "abel-pizarro-1937",
+      "sergio-miguelucci-1944",
+      "omar-de-la-mata-ii-1940",
+      "marcelo-togneri-1945",
+      "walter-pando-1939",
+      "osvaldo-ariel-rojas-1937"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 723000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "ruben-rosl-1947": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "carlos-barrionuevo-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nestor-grassini-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "anibal-decaria-1935": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "domingo-leonardi-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "francisco-tarabini-1942": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-lucangioli-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "ruben-luna-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "luis-alberto-bilardo-digiano-1935": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "roberto-benitez-oviedo-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "norberto-onega-1943": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "raul-ayunta-1941": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jorge-aranda-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-dominguez-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "abel-pizarro-1937": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "sergio-miguelucci-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "omar-de-la-mata-ii-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "marcelo-togneri-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "walter-pando-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "osvaldo-ariel-rojas-1937": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "ruben-rosl-1947": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-barrionuevo-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-grassini-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "anibal-decaria-1935": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "domingo-leonardi-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francisco-tarabini-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-lucangioli-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ruben-luna-1946": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-alberto-bilardo-digiano-1935": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-benitez-oviedo-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "norberto-onega-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "raul-ayunta-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-aranda-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-dominguez-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "abel-pizarro-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "sergio-miguelucci-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "omar-de-la-mata-ii-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "marcelo-togneri-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "walter-pando-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "osvaldo-ariel-rojas-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 723000,
+    "wageBill": 2711000,
+    "socios": 1800,
+    "manager": "jose-antonio-1922",
+    "president": "santiago-garcia-1921",
+    "ground": "sportivo-urquiza-parana-ground"
+  },
+  {
     "club": "union-la-rioja",
     "players": [
       "anibal-ernesto-cominelli-1938",
@@ -28299,6 +28733,440 @@
     "manager": "ricardo-martino-1929",
     "president": "herminio-marotta-1913",
     "ground": "union-la-rioja-ground"
+  },
+  {
+    "club": "lafinur-san-luis",
+    "players": [
+      "miguel-giribet-1942",
+      "silvio-magliolo-1943",
+      "mario-roldan-1936",
+      "gabriel-belen-1937",
+      "oscar-allende-1943",
+      "ramon-subiat-1946",
+      "juan-dominguez-1937",
+      "ruben-san-lorenzo-1937",
+      "joao-pavoni-1943",
+      "francisco-pavoni-cuneo-1945",
+      "roberto-sabella-1940",
+      "juan-simeone-1943",
+      "alberto-ruben-cardozo-1938",
+      "juan-pellegrini-1938",
+      "miguel-heredia-1938",
+      "pedro-blazquez-1940",
+      "fernando-avila-1944",
+      "juan-griguol-1945",
+      "luis-trobbiani-1946",
+      "dionisio-diaz-1940"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 767000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "miguel-giribet-1942": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "silvio-magliolo-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "mario-roldan-1936": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "gabriel-belen-1937": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "oscar-allende-1943": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "ramon-subiat-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-dominguez-1937": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "ruben-san-lorenzo-1937": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "joao-pavoni-1943": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "francisco-pavoni-cuneo-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "roberto-sabella-1940": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "juan-simeone-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "alberto-ruben-cardozo-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "juan-pellegrini-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "miguel-heredia-1938": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "pedro-blazquez-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "fernando-avila-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-griguol-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "luis-trobbiani-1946": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "dionisio-diaz-1940": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "miguel-giribet-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "silvio-magliolo-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "mario-roldan-1936": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gabriel-belen-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oscar-allende-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ramon-subiat-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-dominguez-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ruben-san-lorenzo-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "joao-pavoni-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francisco-pavoni-cuneo-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-sabella-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-simeone-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alberto-ruben-cardozo-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-pellegrini-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-heredia-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "pedro-blazquez-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "fernando-avila-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-griguol-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-trobbiani-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "dionisio-diaz-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 767000,
+    "wageBill": 2876000,
+    "socios": 1900,
+    "manager": "vicente-bagnulo-1918",
+    "president": "octavio-peucelle-1901",
+    "ground": "lafinur-san-luis-ground"
+  },
+  {
+    "club": "tiro-y-gimnasia-centenario",
+    "players": [
+      "oscar-schmidt-1939",
+      "enrique-canseco-1939",
+      "oscar-mansueto-1938",
+      "hector-campos-1939",
+      "iselin-mas-1942",
+      "carlos-gatti-1937",
+      "juan-roma-1937",
+      "alfredo-barbosa-1944",
+      "roberto-sconfianza-1945",
+      "roberto-tardivo-1944",
+      "ramon-leeb-1944",
+      "luis-yazalde-1940",
+      "oscar-olivera-1943",
+      "tomas-navarro-1937",
+      "enrique-anido-1938",
+      "antonio-gatti-1944",
+      "raul-ochoa-1940",
+      "francisco-telch-1945",
+      "julio-cesar-vidal-1939",
+      "gualberto-kaufmann-1941"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 824000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "oscar-schmidt-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "enrique-canseco-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "oscar-mansueto-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "hector-campos-1939": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "iselin-mas-1942": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "carlos-gatti-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-roma-1937": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "alfredo-barbosa-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-sconfianza-1945": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "roberto-tardivo-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "ramon-leeb-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "luis-yazalde-1940": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "oscar-olivera-1943": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "tomas-navarro-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "enrique-anido-1938": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "antonio-gatti-1944": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "raul-ochoa-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francisco-telch-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "julio-cesar-vidal-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "gualberto-kaufmann-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "oscar-schmidt-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enrique-canseco-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oscar-mansueto-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hector-campos-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "iselin-mas-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-gatti-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-roma-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alfredo-barbosa-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-sconfianza-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-tardivo-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ramon-leeb-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-yazalde-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oscar-olivera-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tomas-navarro-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "enrique-anido-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "antonio-gatti-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "raul-ochoa-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francisco-telch-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "julio-cesar-vidal-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "gualberto-kaufmann-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 824000,
+    "wageBill": 3090000,
+    "socios": 2100,
+    "manager": "roberto-rotili-1923",
+    "president": "osvaldo-palma-1916",
+    "ground": "tiro-y-gimnasia-centenario-ground"
   },
   {
     "club": "conferpet-chubut",
@@ -29820,6 +30688,440 @@
     "ground": "rioja-juniors-la-rioja-ground"
   },
   {
+    "club": "pacifico-neuquen",
+    "players": [
+      "julio-reggi-1939",
+      "oscar-crespo-1939",
+      "ernesto-nemina-1945",
+      "carlos-costa-1943",
+      "melchor-madero-1941",
+      "daniel-wolff-1936",
+      "salvador-ghiso-1940",
+      "hector-mentasty-1944",
+      "nestor-medina-1938",
+      "juan-gonzalez-1941",
+      "alberto-collazo-1936",
+      "mario-esclavo-1937",
+      "jorge-rattin-1940",
+      "nestor-dominguez-1943",
+      "jose-artime-1944",
+      "nestor-fabian-aguirre-1943",
+      "rodolfo-schneider-1938",
+      "francisco-perez-1940",
+      "santos-menotti-1939",
+      "raul-alberto-madero-1937"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 737000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "julio-reggi-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "oscar-crespo-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "ernesto-nemina-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "carlos-costa-1943": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "melchor-madero-1941": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "daniel-wolff-1936": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "salvador-ghiso-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hector-mentasty-1944": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nestor-medina-1938": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "juan-gonzalez-1941": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "alberto-collazo-1936": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "mario-esclavo-1937": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "jorge-rattin-1940": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "nestor-dominguez-1943": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jose-artime-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "nestor-fabian-aguirre-1943": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "rodolfo-schneider-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "francisco-perez-1940": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "santos-menotti-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "raul-alberto-madero-1937": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "julio-reggi-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "oscar-crespo-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "ernesto-nemina-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "carlos-costa-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "melchor-madero-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "daniel-wolff-1936": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "salvador-ghiso-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hector-mentasty-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-medina-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-gonzalez-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "alberto-collazo-1936": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "mario-esclavo-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-rattin-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-dominguez-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jose-artime-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-fabian-aguirre-1943": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "rodolfo-schneider-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "francisco-perez-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "santos-menotti-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "raul-alberto-madero-1937": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 737000,
+    "wageBill": 2762000,
+    "socios": 1800,
+    "manager": "jose-orsi-1924",
+    "president": "miguel-gimenez-1915",
+    "ground": "pacifico-neuquen-ground"
+  },
+  {
+    "club": "juventud-unida-universitario-san-luis",
+    "players": [
+      "julio-pastoriza-1944",
+      "pedro-gironacci-1941",
+      "osvaldo-casas-1938",
+      "luis-carro-1939",
+      "nestor-fabian-vassallo-1947",
+      "galdino-gatti-1936",
+      "pascual-leonardi-1938",
+      "tomas-fabbri-1945",
+      "miguel-valdez-1944",
+      "roque-traverso-1940",
+      "raul-masalis-1944",
+      "hilario-pastoriza-1943",
+      "teodoro-toriani-1939",
+      "daniel-montenegro-1937",
+      "juan-loayza-rios-1940",
+      "lazaro-raffo-1934",
+      "hugo-medina-1946",
+      "pedro-zarate-1945",
+      "juan-borgogno-1939",
+      "roberto-guerrero-1941"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 860000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "julio-pastoriza-1944": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "pedro-gironacci-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "osvaldo-casas-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "luis-carro-1939": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "nestor-fabian-vassallo-1947": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "galdino-gatti-1936": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "pascual-leonardi-1938": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "tomas-fabbri-1945": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "miguel-valdez-1944": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "roque-traverso-1940": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "raul-masalis-1944": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "hilario-pastoriza-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "teodoro-toriani-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "daniel-montenegro-1937": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "juan-loayza-rios-1940": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "lazaro-raffo-1934": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "hugo-medina-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "pedro-zarate-1945": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "juan-borgogno-1939": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-guerrero-1941": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "julio-pastoriza-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "pedro-gironacci-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "osvaldo-casas-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-carro-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nestor-fabian-vassallo-1947": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "galdino-gatti-1936": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "pascual-leonardi-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "tomas-fabbri-1945": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "miguel-valdez-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roque-traverso-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "raul-masalis-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hilario-pastoriza-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "teodoro-toriani-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "daniel-montenegro-1937": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-loayza-rios-1940": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "lazaro-raffo-1934": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hugo-medina-1946": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "pedro-zarate-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "juan-borgogno-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-guerrero-1941": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 860000,
+    "wageBill": 3227000,
+    "socios": 2200,
+    "manager": "adolfo-alberti-1918",
+    "president": "gabriel-sola-1922",
+    "ground": "juventud-unida-universitario-san-luis-ground"
+  },
+  {
     "club": "talleres-juniors-comodoro-rivadavia",
     "players": [
       "alfredo-zarate-1939",
@@ -30686,6 +31988,223 @@
     "manager": "antonio-pelegrina-1918",
     "president": "rinaldo-cervino-1923",
     "ground": "coronel-aguirre-rosario-ground"
+  },
+  {
+    "club": "petroleros-de-huincul-neuquen",
+    "players": [
+      "salvador-ortiz-1943",
+      "julio-paladino-1941",
+      "jose-aranda-1945",
+      "nelson-tedesco-1944",
+      "antonio-vega-1939",
+      "leopoldo-gerardi-1938",
+      "jorge-loayza-1942",
+      "luis-rattin-1942",
+      "roberto-nardiello-1942",
+      "jorge-omar-greco-1936",
+      "beny-storti-1938",
+      "luis-de-gioia-1939",
+      "hugo-avalos-1933",
+      "norberto-ballesteros-1944",
+      "jorge-bustos-1942",
+      "roberto-cassarino-1940",
+      "roberto-pando-1946",
+      "mario-ramos-1944",
+      "hector-marchesi-1938",
+      "osvaldo-ricci-1933"
+    ],
+    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 753000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
+    "positions": {
+      "salvador-ortiz-1943": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "julio-paladino-1941": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "jose-aranda-1945": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "nelson-tedesco-1944": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "antonio-vega-1939": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "leopoldo-gerardi-1938": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-loayza-1942": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "luis-rattin-1942": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "roberto-nardiello-1942": {
+        "position": "inside-left",
+        "source": "placeholder"
+      },
+      "jorge-omar-greco-1936": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "beny-storti-1938": {
+        "position": "left-wing",
+        "source": "placeholder"
+      },
+      "luis-de-gioia-1939": {
+        "position": "goalkeeper",
+        "source": "placeholder"
+      },
+      "hugo-avalos-1933": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "norberto-ballesteros-1944": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "jorge-bustos-1942": {
+        "position": "right-wing",
+        "source": "placeholder"
+      },
+      "roberto-cassarino-1940": {
+        "position": "inside-right",
+        "source": "placeholder"
+      },
+      "roberto-pando-1946": {
+        "position": "half-back",
+        "source": "placeholder"
+      },
+      "mario-ramos-1944": {
+        "position": "centre-forward",
+        "source": "placeholder"
+      },
+      "hector-marchesi-1938": {
+        "position": "full-back",
+        "source": "placeholder"
+      },
+      "osvaldo-ricci-1933": {
+        "position": "inside-left",
+        "source": "placeholder"
+      }
+    },
+    "ratings": {
+      "salvador-ortiz-1943": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "julio-paladino-1941": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jose-aranda-1945": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "nelson-tedesco-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "antonio-vega-1939": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "leopoldo-gerardi-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-loayza-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-rattin-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-nardiello-1942": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-omar-greco-1936": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "beny-storti-1938": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "luis-de-gioia-1939": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hugo-avalos-1933": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "norberto-ballesteros-1944": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "jorge-bustos-1942": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-cassarino-1940": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "roberto-pando-1946": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "mario-ramos-1944": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "hector-marchesi-1938": {
+        "tier": 2,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      },
+      "osvaldo-ricci-1933": {
+        "tier": 3,
+        "roles": [],
+        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
+      }
+    },
+    "currency": "ars-mn",
+    "balance": 753000,
+    "wageBill": 2822000,
+    "socios": 1900,
+    "manager": "vicente-belloni-1912",
+    "president": "hector-garabal-1913",
+    "ground": "petroleros-de-huincul-neuquen-ground"
   },
   {
     "club": "defensores-del-oeste-san-luis",
@@ -32422,223 +33941,6 @@
     "manager": "ricardo-prado-1925",
     "president": "oscar-pedevilla-1908",
     "ground": "estudiantes-de-rio-cuarto-ground"
-  },
-  {
-    "club": "juventud-unida-universitario-san-luis",
-    "players": [
-      "julio-pastoriza-1944",
-      "pedro-gironacci-1941",
-      "osvaldo-casas-1938",
-      "luis-carro-1939",
-      "nestor-fabian-vassallo-1947",
-      "galdino-gatti-1936",
-      "pascual-leonardi-1938",
-      "tomas-fabbri-1945",
-      "miguel-valdez-1944",
-      "roque-traverso-1940",
-      "raul-masalis-1944",
-      "hilario-pastoriza-1943",
-      "teodoro-toriani-1939",
-      "daniel-montenegro-1937",
-      "juan-loayza-rios-1940",
-      "lazaro-raffo-1934",
-      "hugo-medina-1946",
-      "pedro-zarate-1945",
-      "juan-borgogno-1939",
-      "roberto-guerrero-1941"
-    ],
-    "notes": "ER66-06c: no sourced squad; generated men (D65). ARG65-04: balance 860000 ars-mn and the two posts are generated placeholders (D30) unless the post is sourced (RP-17a).",
-    "positions": {
-      "julio-pastoriza-1944": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "pedro-gironacci-1941": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "osvaldo-casas-1938": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "luis-carro-1939": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "nestor-fabian-vassallo-1947": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "galdino-gatti-1936": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pascual-leonardi-1938": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "tomas-fabbri-1945": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "miguel-valdez-1944": {
-        "position": "inside-left",
-        "source": "placeholder"
-      },
-      "roque-traverso-1940": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "raul-masalis-1944": {
-        "position": "left-wing",
-        "source": "placeholder"
-      },
-      "hilario-pastoriza-1943": {
-        "position": "goalkeeper",
-        "source": "placeholder"
-      },
-      "teodoro-toriani-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "daniel-montenegro-1937": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "juan-loayza-rios-1940": {
-        "position": "right-wing",
-        "source": "placeholder"
-      },
-      "lazaro-raffo-1934": {
-        "position": "inside-right",
-        "source": "placeholder"
-      },
-      "hugo-medina-1946": {
-        "position": "half-back",
-        "source": "placeholder"
-      },
-      "pedro-zarate-1945": {
-        "position": "centre-forward",
-        "source": "placeholder"
-      },
-      "juan-borgogno-1939": {
-        "position": "full-back",
-        "source": "placeholder"
-      },
-      "roberto-guerrero-1941": {
-        "position": "inside-left",
-        "source": "placeholder"
-      }
-    },
-    "ratings": {
-      "julio-pastoriza-1944": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "pedro-gironacci-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "osvaldo-casas-1938": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "luis-carro-1939": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "nestor-fabian-vassallo-1947": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "galdino-gatti-1936": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "pascual-leonardi-1938": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "tomas-fabbri-1945": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "miguel-valdez-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roque-traverso-1940": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "raul-masalis-1944": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "hilario-pastoriza-1943": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "teodoro-toriani-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "daniel-montenegro-1937": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-loayza-rios-1940": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "lazaro-raffo-1934": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "hugo-medina-1946": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "pedro-zarate-1945": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "juan-borgogno-1939": {
-        "tier": 2,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      },
-      "roberto-guerrero-1941": {
-        "tier": 3,
-        "roles": [],
-        "source": "generated D30/Q-1 A: placeholder band (RAT-02)"
-      }
-    },
-    "currency": "ars-mn",
-    "balance": 860000,
-    "wageBill": 3227000,
-    "socios": 2200,
-    "manager": "adolfo-alberti-1918",
-    "president": "gabriel-sola-1922",
-    "ground": "juventud-unida-universitario-san-luis-ground"
   },
   {
     "club": "velez-sarsfield-catamarca",
