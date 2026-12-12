@@ -60,6 +60,15 @@
     "notes": "START-89: generated ground for americo-tesorieri-catamarca 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
+    "id": "americo-tesorieri-la-rioja-ground",
+    "name": "Américo Tesorieri (La Rioja) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "START-89: generated ground for americo-tesorieri-la-rioja 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
     "id": "argentino-de-quilmes-ground",
     "name": "Argentino de Quilmes ground",
     "capacity": 6000,
@@ -2395,6 +2404,15 @@
       "https://es.wikipedia.org/wiki/Copa_Argentina_1969"
     ],
     "notes": "START-89: generated ground for sarmiento-santiago-del-estero 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
+  },
+  {
+    "id": "sol-de-mayo-viedma-ground",
+    "name": "Sol de Mayo (Viedma) ground",
+    "capacity": 3000,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "START-89: generated ground for sol-de-mayo-viedma 1965 (placeholder, D67): no source named where the club played; a start-season club needs a ground to host its matches."
   },
   {
     "id": "sporting-punta-alta-ground",

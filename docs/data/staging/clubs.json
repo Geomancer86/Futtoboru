@@ -95278,5 +95278,18 @@
       "https://www.rsssf.org/tablesa/argcup69.html"
     ],
     "notes": "ARG67-21 (D85): the La Rioja club, founded 31 Oct 1926 (es Wikipedia club article; RB3-ARG67F staged it as tesorieri-la-rioja). RSSSF prints 'Tesorieri (La Rioja)' among the Torneo Regional 1967 entrants (group B) and again in 1970; Liga Riojana champion 1967 and 1969 (es Liga Riojana, one read). RB3-ARG-CLUBIDS2 rules two clubs: this one and Club Deportivo Americo Tesorieri of Catamarca (1933, americo-tesorieri-catamarca, the Copa Argentina 1969 region A club); the Copa 1969 region C club that met San Lorenzo is this one. Not yet in a pack: the Liga Riojana is not a league of the game and its 1967 club list is not printed; the group B edge of the Torneo Regional 1967 (qualification.json) is ARG67-20's. Ground not printed."
+  },
+  {
+    "id": "sol-de-mayo-viedma",
+    "name": "Sol de Mayo (Viedma)",
+    "country": "argentina",
+    "origin": "other",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo",
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "RB3-ARG67F: Argentine Regional/Nacional club (RSSSF argint pages 1970). Town: Viedma, Río Negro. Founded 2 Aug 1920 (es Wikipedia club article).",
+    "fullName": "Club Social y Deportivo Sol de Mayo",
+    "founded": 1920
   }
 ]

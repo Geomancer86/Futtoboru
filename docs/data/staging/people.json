@@ -978171,5 +978171,57 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for boca-juniors-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "alfredo-albarracin-1906",
+    "firstName": "Alfredo",
+    "lastName": "Albarracín",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of americo-tesorieri-la-rioja (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "juan-grillo-1920",
+    "firstName": "Juan",
+    "lastName": "Grillo",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of americo-tesorieri-la-rioja (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "julio-gamarra-1918",
+    "firstName": "Julio",
+    "lastName": "Gamarra",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "miguel-cardoso-1911",
+    "firstName": "Miguel",
+    "lastName": "Cardoso",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   }
 ]

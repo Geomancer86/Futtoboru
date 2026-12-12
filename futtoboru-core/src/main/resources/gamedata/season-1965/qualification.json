@@ -443,29 +443,52 @@
     "edges": [
       {
         "source": "INVITATION",
-        "stage": "GA",
+        "stage": "K1",
         "clubs": [
-          "gimnasia-y-esgrima-de-jujuy"
+          "racing-trelew",
+          "conferpet-chubut",
+          "sol-de-mayo-viedma",
+          "all-boys-santa-rosa",
+          "estudiantes-san-luis",
+          "americo-tesorieri-la-rioja",
+          "lipton-corrientes",
+          "bartolome-mitre-posadas"
         ],
-        "notes": "Gimnasia y Esgrima (Jujuy), one of the two winners of the edition 1970 the Nacional page prints"
+        "notes": "ARG67-28 (D85, RB3-ARG-REGALL, sourced): the 8 clubs of the first stage, in the printed ties' order (Racing (Trelew) v Comferpet, Sol de Mayo v All Boys, Estudiantes (San Luis) v Tesorieri, Lipton v Mitre (Posadas)); the bracket block of argentine-torneo-regional pairs them. Every league's entry route is 'league representative, selection not printed'."
       },
       {
         "source": "INVITATION",
-        "stage": "GB",
+        "stage": "K2",
         "clubs": [
+          "independiente-neuquen",
+          "club-atletico-patronato",
+          "central-norte-argentino-chaco",
+          "sportivo-patria-formosa",
+          "club-atletico-central-cordoba-santiago-del-estero",
+          "gimnasia-y-esgrima-de-jujuy",
+          "sarmiento-catamarca",
+          "juventud-antoniana-salta"
+        ],
+        "notes": "ARG67-28 (sourced): the 8 clubs who join at the second stage (Independiente (Neuquen), Patronato, Central Norte Argentino (Resistencia), Sportivo Patria (Formosa), Central Cordoba (Santiago del Estero), Gimnasia y Esgrima (Jujuy), Sarmiento (Catamarca), Juventud Antoniana (Salta)), in the order the bracket's draw reads. History: Gimnasia (Jujuy) went on to win its final v Patronato 1-1, 3-1."
+      },
+      {
+        "source": "INVITATION",
+        "stage": "K3",
+        "clubs": [
+          "rosario-puerto-belgrano-punta-alta",
           "club-atletico-san-martin-san-juan"
         ],
-        "notes": "San Martin (San Juan), the other winner of the edition 1970"
+        "notes": "ARG67-28 (sourced): the 2 clubs who join at the third stage, Rosario Puerto Belgrano (Punta Alta, Liga del Sur) and San Martin (San Juan). History: San Martin beat Tesorieri 5-1 on aggregate, then All Boys on kicks in the final (1-1, 1-1)."
       }
     ],
     "fallback": "NONE",
     "sources": [
-      "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
-      "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1970",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)"
     ],
-    "confidence": "placeholder",
-    "notes": "ARG67-05b (D85): the Torneo Regional 1970 has no live page (Torneo_Regional_1970_(Argentina) is a 404, never refetched); the Nacional 1970 page prints its two winners ('Los 2 equipos ganadores de la edicion 1970', Anexo Clasificacion 1970 agrees): Gimnasia y Esgrima (Jujuy) and San Martin (San Juan). Their groups are a placeholder device (one club each, the winner is the club) because the participant list and the format are not sourced. Placeholder (D30): the legs, dates and venues are not printed. ARG67-20 (REG-FEED, D85): every group edge stays an INVITATION. No source read prints how a league chose its Regional entrant this year (docs/data/staging/torneo_regional_entrants_1967-72_RB3-ARG-TREG2.csv, RESEARCH_RB3_ARG_TREG2.md, qualification_rules_RB3-ARG-REG67.md: \"No page prints 'campeon de la Liga X' for any 1967-69 or Regional-group club\"; the league-title link in the staging CSV is derived by comparing champion tables, not printed, and many entrants were not their league's champion), so no LEAGUE_PLACE edge is written; the regional leagues of the world are names-only besides (no club list, ARG67-21), so such an edge could not fire yet. 1970: Ascenso del Interior prints the entry route as \"not detailed\" for every club. ARG67-22 (D85, RB3-ARG-PLAZAS/PLAZAS2, medium): the Liga Mendocina's place this year was a match between the previous Liga champion and the winner of that year's Torneo de los 4 (RSSSF arg-mendoza-nat; Los Andes agrees on the structure but names the same year's champion where RSSSF names the year before's: held at medium). The Torneo de los 4 is not a competition of the world and a PLAYOFF edge names its entrants or one table's places only, so the Mendoza entrant stays an INVITATION (left: a qualifier of the Liga). ARG67-22: the Liga Cordobesa's entrants stay INVITATIONs: its league is names-only (a 5-club partial member list), so a place edge would read a seeded table of a partial league; 1968 Belgrano came through the Liga's own Torneo Clasificacion (not in the world); the 1970-72 direct places for the Cordoba champion (es Wikipedia, medium) wait for a club list."
+    "confidence": "high",
+    "notes": "ARG67-28 (D85, RB3-ARG-REGALL: RSSSF argint70 and es Wikipedia Torneo_Regional_1970 agree on every entrant, tie and score, docs/data/staging/regional_entrants_1967-72_RB3-ARG-REGALL.csv): the Torneo Regional 1970 had no groups: 18 league representatives over four two-legged knockout stages, 8 clubs in the first, 8 more joining the second, 2 more the third, then a final stage of two ties whose winners (Gimnasia y Esgrima (Jujuy), San Martin (San Juan)) played the Nacional. The K1-K3 edges name each stage's new entrants; the competition's dated `bracket` stages block gives the draw. Level ties as printed went to kicks (one, Central Norte v Sportivo Patria, to a coin toss: the game takes kicks, placeholder D30). No source read prints how a league chose its entrant, so every edge stays an INVITATION. Not printed (placeholder, D30): the dates and which club hosted the first leg. Earlier card lines: ARG67-05b had stood in two one-club groups because the 1970 page was a 404."
   },
   {
     "to": "argentine-torneo-regional",
@@ -846,10 +869,19 @@
       {
         "source": "FIXED",
         "clubs": [
-          "kimberley-mar-del-plata",
-          "talleres-cordoba"
+          "kimberley-mar-del-plata"
         ],
-        "notes": "the 4 plazas fijas of 1970 (Anexo plazas fijas: places that began in 1970), who 'directamente a traves de sus ligas respectivas' play the Nacional without the Regional; the plaza-fija club is the league's representative, not always its champion ARG67-23: the Liga Mendocina's plaza is earned by the PLAYOFF edge below, not held by a named club. ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): 1970: Talleres, after beating Belgrano 2-0, 1-0 in the Cordoba zone tie (previous lane's read). The sources disagree on the 1970 Liga champion (es Wikipedia list: Belgrano; the Talleres page: Talleres won the Oficial): the row picks neither side for the champion, it names the club that took the plaza fija (Anexo plazas fijas).",
+        "notes": "Kimberley (Mar del Plata), the Liga Marplatense's plaza fija: 'classified due to regional leagues performance' (RSSSF argint70), no match played (es Wikipedia; medium). ARG67-28: split from the Talleres edge, whose place is now a play-off."
+      },
+      {
+        "source": "PLAYOFF",
+        "clubs": [
+          "talleres-cordoba",
+          "club-atletico-belgrano"
+        ],
+        "tieRule": "PENALTIES",
+        "fallback": "NONE",
+        "notes": "ARG67-28 (D85, RB3-ARG-REGALL + ARG67-24): the Liga Cordobesa's plaza was a zone tie, not a fixed place: Talleres beat Belgrano 2-0, 1-0 (RSSSF argint70). The tie is played in the world (one match, the first-named hosting; the two printed legs are a placeholder of the play-off device, D30); `clubs` lists history's holder first, who keeps a tie the world does not play (D17). ARG67-24 (D85, RB3-ARG-CBA-CLUBS, medium): the sources disagree on the 1970 Liga champion (es Wikipedia list: Belgrano; the Talleres page: Talleres won the Oficial): the row picks neither side for the champion, it names the club that took the plaza fija (Anexo plazas fijas).",
         "story": "route_story_cordoba_1970",
         "storyClubs": [
           "talleres-cordoba"
@@ -872,7 +904,7 @@
         "stage": "GW",
         "count": 2,
         "fallback": "NONE",
-        "notes": "the Torneo Regional 1970 group winners (group A first), whoever wins the groups; a group no club of which is in the world gives its place to the Metropolitano's next best (the last edge, placeholder D30)"
+        "notes": "the Torneo Regional 1970's two winners (ARG67-28: the winners of the final stage's two ties, the competition's bracket block), whoever wins them; a tie no club of which is in the world gives its place to the Metropolitano's next best (the last edge, placeholder D30)"
       },
       {
         "source": "LEAGUE_PLACE",
@@ -896,7 +928,7 @@
       "https://rsssf.org/tablesa/arg-mendoza70.html"
     ],
     "confidence": "high",
-    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1970 Nacional: 'Los 4 equipos del interior clasificados' (plazas fijas, 'directamente a traves de sus ligas respectivas, sin participar del Regional') + 2 from the Torneo Regional; Anexo Clasificacion 1970: '4 plazas fijas y 2 del Torneo Regional'. RSSSF arg70 lists the same six (third read). Plazas fijas began in 1970 (Anexo plazas fijas). Plaza-fija club is the league's representative, not always its champion. Routes (mechanical, one per club): gimnasia-y-esgrima-de-mendoza: route: plaza fija; kimberley-mar-del-plata: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; talleres-cordoba: route: plaza fija; gimnasia-y-esgrima-de-jujuy: route: Regional qualifier; club-atletico-san-martin-san-juan: route: Regional qualifier. Metropolitano places remain single-source (RSSSF arg70, derived from table labels): placeholder until a second source. The format is the split block's stages (ARG67-14). ARG67-14: Metropolitano places are the table's (one table 1970-72); Nacional size from the RSSSF group lists. ARG67-05b (D85): the interim INVITATION edge is gone: the interior clubs enter by the rows of the Torneo Regional 1970 and the plazas fijas by FIXED edges (each names the clubs that are in the world). ARG67-23 (D85, RB3-ARG-MZA-CBA): the Liga Mendocina's plaza is a PLAYOFF edge read from liga-mendocina-torneo-de-los-4 (the 1970 Torneo de los 4 winner v the 1969 champion; Gimnasia (champion) beat San Martin 0-0, 1-0)."
+    "notes": "ARG67-NAC-DATA (RP-ARG65REG2, two pages agree per club). Interior entrants 1970 Nacional: 'Los 4 equipos del interior clasificados' (plazas fijas, 'directamente a traves de sus ligas respectivas, sin participar del Regional') + 2 from the Torneo Regional; Anexo Clasificacion 1970: '4 plazas fijas y 2 del Torneo Regional'. RSSSF arg70 lists the same six (third read). Plazas fijas began in 1970 (Anexo plazas fijas). Plaza-fija club is the league's representative, not always its champion. Routes (mechanical, one per club): gimnasia-y-esgrima-de-mendoza: route: plaza fija; kimberley-mar-del-plata: route: plaza fija; club-atletico-san-martin-tucuman: route: plaza fija; talleres-cordoba: route: plaza fija; gimnasia-y-esgrima-de-jujuy: route: Regional qualifier; club-atletico-san-martin-san-juan: route: Regional qualifier. Metropolitano places remain single-source (RSSSF arg70, derived from table labels): placeholder until a second source. The format is the split block's stages (ARG67-14). ARG67-14: Metropolitano places are the table's (one table 1970-72); Nacional size from the RSSSF group lists. ARG67-05b (D85): the interim INVITATION edge is gone: the interior clubs enter by the rows of the Torneo Regional 1970 and the plazas fijas by FIXED edges (each names the clubs that are in the world). ARG67-23 (D85, RB3-ARG-MZA-CBA): the Liga Mendocina's plaza is a PLAYOFF edge read from liga-mendocina-torneo-de-los-4 (the 1970 Torneo de los 4 winner v the 1969 champion; Gimnasia (champion) beat San Martin 0-0, 1-0). ARG67-28 (D85): Talleres (Cordoba) enters by a PLAYOFF edge v Belgrano (the zone tie, history's holder first), Kimberley keeps its FIXED edge; the two Regional winners come out of the Regional's four-stage bracket."
   },
   {
     "to": "argentine-nacional",

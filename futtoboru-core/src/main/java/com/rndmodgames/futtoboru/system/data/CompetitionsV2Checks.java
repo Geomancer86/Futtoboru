@@ -26,7 +26,7 @@ final class CompetitionsV2Checks {
     /** One round or a range: {@code 1-SF}, {@code Q1-Q4}, {@code F}. */
     static final Pattern ROUNDS_RE = Pattern.compile("^" + ROUND_TOKEN + "(?:-" + ROUND_TOKEN + ")?$");
     /** C2-13: a {@code STAGE} edge's stage: the last n clubs ({@code L16}), {@code QF}, {@code SF}, {@code F}. */
-    static final Pattern STAGE_RE = Pattern.compile("^(?:L[1-9]\\d*|QF|SF|F|PT|GW|G[A-Z])$"); // ARG67-14 PT; ARG67-05a GW group winners, GA.. a group
+    static final Pattern STAGE_RE = Pattern.compile("^(?:L[1-9]\\d*|QF|SF|F|PT|GW|G[A-Z]|K[1-9])$"); // ARG67-14 PT; ARG67-05a GW group winners, GA.. a group; ARG67-28 K1.. a bracket's entry stage
 
     /** The specs checked here (same set as validate.py COMPETITIONS_V2_SPECS). */
     static final Set<String> SPECS = new HashSet<>(Arrays.asList("pyramid", "pyramid_level", "pyramid_link",
@@ -66,7 +66,7 @@ final class CompetitionsV2Checks {
         enums.put("table_order", set("POINTS", "GOAL_AVERAGE", "GOAL_DIFFERENCE", "GOALS_SCORED", "GOALS_CONCEDED",
                 "HEAD_TO_HEAD", "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"));
         enums.put("table_tie", set("ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"));
-        enums.put("stage_kind", set("knockout", "groups", "table"));
+        enums.put("stage_kind", set("knockout", "groups", "table", "bracket")); // ARG67-28: bracket
         enums.put("draw_kind", set("open", "seeded", "regional", "pots", "fixed", "level")); // C2-12: level
         enums.put("venue_kind", set("home", "neutral", "data"));
         enums.put("pairing", set("cross", "data"));
@@ -230,6 +230,10 @@ final class CompetitionsV2Checks {
             JsonValue rounds = v.get("rounds");
             if ("knockout".equals(kind) && (rounds == null || rounds.isNull())) {
                 report.error(where, "a `knockout` stage needs `rounds`");
+            }
+            JsonValue draws = v.get("draws"); // ARG67-28
+            if ("bracket".equals(kind) && (draws == null || !draws.isArray() || draws.size == 0)) {
+                report.error(where, "a `bracket` stage needs `draws` (one per stage)");
             }
             if (rounds != null && rounds.isString() && !ROUNDS_RE.matcher(rounds.asString()).matches()) {
                 report.error(where + ".rounds", "`" + rounds.asString()
@@ -417,7 +421,7 @@ final class CompetitionsV2Checks {
         // C2-13: the stage a STAGE edge reads, the round an edge's clubs enter, fill on a table edge only
         JsonValue stage = v.get("stage");
         if (stage != null && stage.isString() && !STAGE_RE.matcher(stage.asString()).matches()) {
-            report.error(where + ".stage", "`" + stage.asString() + "` is not a stage (L16 = the last sixteen, QF, SF, F, GW = group winners, GA.. = a group)");
+            report.error(where + ".stage", "`" + stage.asString() + "` is not a stage (L16 = the last sixteen, QF, SF, F, GW = group winners, GA.. = a group, K1.. = a bracket's entry stage)");
         }
         JsonValue round = v.get("round");
         if (round != null && round.isString() && (!ROUNDS_RE.matcher(round.asString()).matches()

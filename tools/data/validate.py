@@ -1191,7 +1191,7 @@ TIE_RULES = {"EXTRA_TIME", "AWAY_GOALS", "AGGREGATE", "REPLAY:SWAP", "REPLAY:SAM
 TABLE_ORDERS = {"POINTS", "GOAL_AVERAGE", "GOAL_DIFFERENCE", "GOALS_SCORED", "GOALS_CONCEDED", "HEAD_TO_HEAD",
                 "HEAD_TO_HEAD_GOALS", "WINS", "LOTS"}
 TABLE_TIES = {"ORDER", "PLAYOFF_NEUTRAL", "PLAYOFF_TWO_LEGS"}
-STAGE_KINDS = {"knockout", "groups", "table"}
+STAGE_KINDS = {"knockout", "groups", "table", "bracket"}  # ARG67-28: bracket = a staged knockout with entry stages (RegionalBracket)
 DRAW_KINDS = {"open", "seeded", "regional", "pots", "fixed", "level"}  # C2-12 level: sections by the clubs' level
 VENUE_KINDS = {"home", "neutral", "data"}
 PAIRINGS = {"cross", "data"}  # cross: n-k+1 v k (the FL test matches)
@@ -1213,8 +1213,9 @@ QUALIFICATION_FALLBACKS = {"NEXT_PLACE", "RUNNER_UP", "NONE"}
 LEAGUE_DEPTHS = {"full", "quick", "digest"}  # C2-16 (LeagueDepth)
 ROUND_TOKEN = r"(?:Q[1-9]\d*|[1-9]\d*|QF|SF|F|G)"  # C2-12: G = a groups stage
 ROUNDS_RE = re.compile(rf"^{ROUND_TOKEN}(?:-{ROUND_TOKEN})?$")  # one round or a range: 1-SF, Q1-Q4, F
-STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F|PT|GW|G[A-Z])$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F, PT;
+STAGE_RE = re.compile(r"^(?:L[1-9]\d*|QF|SF|F|PT|GW|G[A-Z]|K[1-9])$")  # C2-13: a STAGE edge: the last n clubs (L16), QF, SF, F, PT;
 # ARG67-05a: GW = the group winners of a groups stage, G<letter> = the group an INVITATION edge's clubs enter
+# ARG67-28: K<n> = the stage of a staged knockout (a `bracket` stages block) an INVITATION edge's clubs enter
 ENUMS.update({"authority_kind": {"international", "national", "league", "county", "regional", "federation"},
               "qualification_season": {"current", "previous"}})
 ENUMS.update({"pyramid_move": PYRAMID_MOVES, "tie_rule": TIE_RULES, "table_order": TABLE_ORDERS,
@@ -1277,6 +1278,7 @@ SPECS.update({
                     "venue": ("enum:venue_kind", False), "groups": ("int", False), "groupSize": ("int", False),
                     "qualify": ("int", False), "order": ("enums:table_order", False), "points": ("nums", False),
                     "holders": ("bool", False),  # CONT-16a: the holders join at this stage (the Libertadores)
+                    "draws": ("strs", False), "winners": ("strs", False),  # ARG67-28: a bracket's draw per stage, history's winners
                     **_GRADE},
     # C2-10/C2-11: a dated tie rule block of a cup (TieRules)
     # C2-16 (COMPETITIONS_V2 3): a league's simulation depth per season (LeagueDepth); also a foreign manifest key
@@ -1925,6 +1927,8 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
         kind, rounds = rec.get("kind"), rec.get("rounds")
         if kind == "knockout" and rounds is None:
             rep.error(where, "a `knockout` stage needs `rounds`")
+        if kind == "bracket" and not rec.get("draws"):  # ARG67-28
+            rep.error(where, "a `bracket` stage needs `draws` (one per stage)")
         if isinstance(rounds, str) and not ROUNDS_RE.match(rounds):
             rep.error(f"{where}.rounds", f"`{rounds}` is not a round or range (Q1.., 1.., QF, SF, F; e.g. `1-SF`)")
         if kind == "groups":
@@ -2008,7 +2012,7 @@ def check_competitions_v2(rec: dict, spec_name: str, where: str, rep: Report):
             rep.error(where, "a `STAGE` edge needs `stage`")
         stage, rnd = rec.get("stage"), rec.get("round")  # C2-13
         if isinstance(stage, str) and not STAGE_RE.match(stage):
-            rep.error(f"{where}.stage", f"`{stage}` is not a stage (L16 = the last sixteen, QF, SF, F, GW = group winners, GA.. = a group)")
+            rep.error(f"{where}.stage", f"`{stage}` is not a stage (L16 = the last sixteen, QF, SF, F, GW = group winners, GA.. = a group, K1.. = a bracket's entry stage)")
         if isinstance(rnd, str) and (not ROUNDS_RE.match(rnd) or "-" in rnd or rnd == "G"):
             rep.error(f"{where}.round", f"`{rnd}` is not a round (Q1.., 1.., QF, SF, F)")
         if rec.get("fill") and src != "LEAGUE_PLACE":

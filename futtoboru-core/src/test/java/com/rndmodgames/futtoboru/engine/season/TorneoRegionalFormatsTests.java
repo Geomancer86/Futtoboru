@@ -101,11 +101,14 @@ class TorneoRegionalFormatsTests {
         assertEquals(4, fifth.count(), "four losing finalists");
     }
 
-    /** 1970: no page for the Regional, two winners as the Nacional prints them: two one-club groups (placeholder) */
+    /**
+     * 1970 (ARG67-28, RB3-ARG-REGALL): no groups: a four-stage two-legged bracket, clubs joining at stages 1, 2 and 3,
+     * the final stage's two winners to the Nacional
+     */
     @Test
-    void shape1970TwoWinnersFromTheNacionalsPage() {
-        assertEquals(List.of("groups 2x1 q1 legs2"), shapes(1970));
-        assertEquals(List.of("GA", "GB"), groupLetters(1970));
+    void shape1970IsAFourStageBracketWithEntryStages() {
+        assertEquals(List.of("bracket:1-F legs2"), shapes(1970));
+        assertEquals(List.of("K1", "K2", "K3"), groupLetters(1970));
         assertEquals(2, groupWinners(1970).count());
     }
 

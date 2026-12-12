@@ -148,7 +148,7 @@
       "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)",
       "https://es.wikipedia.org/wiki/Campeonato_Nacional_1967_(Argentina)"
     ],
-    "notes": "ARG67-05a (D85, RP-ARG65REG and RP-ARG65REG2): the AFA qualifier for the interior clubs, the route to the Nacional from 1967. 1967: the winners of 21 provincial leagues in 4 groups (A 4 clubs, B 5, C 6, D 6); the four group winners play the 1967 Nacional (Central Cordoba SdE, San Martin Mendoza, Chaco For Ever, San Lorenzo MdP; two reads agree), the losing finalists the Promocional (not built). Its entrants are the qualification.json rows of this id: the sourced clubs that are in the world, by name, each with its group, until the regional leagues are (ARG67-07). A group with one club in the world is won by it; a group with two or more is played, so its winner is whoever wins it. Not sourced for 1967 and placeholder: the legs (home and away as in 1968), the points and tie-break, the dates (Sundays, the last the week before the Nacional qualification day), the venues. ARG67-05b (D85): the 1968-72 formats are the dated stages blocks below, each in its sourced shape; the game plays the LAST `groups` block of the year (its legs, points, order and qualify), the groups formed from the year's qualification.json rows; the earlier stages and the repechaje are data of record (the repechaje and the 1969 fifth place also as PLAYOFF edges of the Nacional rows).",
+    "notes": "ARG67-05a (D85, RP-ARG65REG and RP-ARG65REG2): the AFA qualifier for the interior clubs, the route to the Nacional from 1967. 1967: the winners of 21 provincial leagues in 4 groups (A 4 clubs, B 5, C 6, D 6); the four group winners play the 1967 Nacional (Central Cordoba SdE, San Martin Mendoza, Chaco For Ever, San Lorenzo MdP; two reads agree), the losing finalists the Promocional (not built). Its entrants are the qualification.json rows of this id: the sourced clubs that are in the world, by name, each with its group, until the regional leagues are (ARG67-07). A group with one club in the world is won by it; a group with two or more is played, so its winner is whoever wins it. Not sourced for 1967 and placeholder: the legs (home and away as in 1968), the points and tie-break, the dates (Sundays, the last the week before the Nacional qualification day), the venues. ARG67-05b (D85): the 1968-72 formats are the dated stages blocks below, each in its sourced shape; the game plays the LAST `groups` block of the year (its legs, points, order and qualify), the groups formed from the year's qualification.json rows; the earlier stages and the repechaje are data of record (the repechaje and the 1969 fifth place also as PLAYOFF edges of the Nacional rows). ARG67-28 (D85): a `bracket` stages block (1970) is played as it stands: a staged knockout whose clubs join at the stage their K<n> edge names, two legs a tie, the final stage's winners to the Nacional (RegionalBracket).",
     "table": [
       {
         "from": "1967",
@@ -295,26 +295,29 @@
       {
         "from": "1970",
         "until": "1970",
-        "kind": "groups",
-        "groups": 2,
-        "groupSize": 1,
-        "qualify": 1,
+        "kind": "bracket",
+        "rounds": "1-F",
         "legs": 2,
-        "points": [
-          2,
-          1,
-          0
+        "tie": [
+          "AGGREGATE",
+          "PENALTIES"
         ],
-        "order": [
-          "POINTS",
-          "GOAL_AVERAGE"
+        "draws": [
+          "",
+          "W2 W1 W3 E1 W4 E2 E3 E4 E5 E6 E7 E8",
+          "E1 W1 E2 W2 W4 W3 W6 W5",
+          "W2 W1 W3 W4"
+        ],
+        "winners": [
+          "club-atletico-san-martin-san-juan",
+          "gimnasia-y-esgrima-de-jujuy"
         ],
         "sources": [
-          "https://es.wikipedia.org/wiki/Campeonato_Nacional_1970_(Argentina)",
-          "https://es.wikipedia.org/wiki/Torneo_Regional_(Argentina)"
+          "https://www.rsssf.org/tablesa/argint70.html",
+          "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
         ],
-        "confidence": "placeholder",
-        "notes": "Torneo Regional 1970: no live page for it (404); the Nacional 1970 page prints two winners ('Los 2 equipos ganadores de la edicion 1970'). The game's stand-in: two groups of one club each (the winners as printed), nothing is played. Format, participants, dates not sourced."
+        "confidence": "high",
+        "notes": "ARG67-28 (D85, RB3-ARG-REGALL: RSSSF argint70 and es Wikipedia agree on every tie and score): the Torneo Regional 1970 had no groups: four two-legged knockout stages. Stage 1: 8 clubs (the K1 edge); stage 2: its 4 winners and 8 more (K2); stage 3: those 6 winners and 2 more (K3); the final stage: 4 clubs in two ties, whose winners play the Nacional. `draws` is one line per stage, read in pairs (the first named hosts the first leg): W<n> = the winner of the stage before's tie n, E<n> = the stage's n-th entrant (its edge's order); an empty line pairs the winners, then the entrants, in order. As printed: Racing (Trelew) v Comferpet, Sol de Mayo v All Boys, Estudiantes (San Luis) v Tesorieri, Lipton v Mitre; then All Boys v Racing, Tesorieri v Independiente (Neuquen), Mitre v Patronato, Central Norte v Sportivo Patria, Central Cordoba (SdE) v Gimnasia (Jujuy), Sarmiento v Juventud Antoniana; then Rosario Puerto Belgrano v All Boys, San Martin (SJ) v Tesorieri, Central Norte v Patronato, Juventud Antoniana v Gimnasia; final stage San Martin v All Boys (1-1, 1-1, kicks 1-0) and Patronato v Gimnasia (1-1, 1-3). A level aggregate goes to kicks (printed for three ties; Central Norte v Sportivo Patria went to a coin toss: kicks in the game, placeholder D30); no extra time is printed. `winners` are history's two (D17), read only by a world that does not play the Regional. Placeholder (D30): the dates (Sundays, the last the week before the Nacional's qualification day) and which club hosted the first leg."
       },
       {
         "from": "1971",

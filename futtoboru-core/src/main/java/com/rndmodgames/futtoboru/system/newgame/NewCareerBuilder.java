@@ -612,7 +612,9 @@ public final class NewCareerBuilder {
             String way;
             switch (g.source()) {
             case Qualification.STAGE:
-                way = LanguageModLoader.format(Qualification.GROUP_WINNERS.equals(g.stage()) ? "newcareer_route_group"
+                way = LanguageModLoader.format(Qualification.GROUP_WINNERS.equals(g.stage())
+                        ? com.rndmodgames.futtoboru.engine.season.RegionalBracket.at(g.via(), year) != null
+                                ? "newcareer_route_bracket" : "newcareer_route_group" // ARG67-28
                         : "newcareer_route_stage", via, g.stage());
                 break;
             case Qualification.PLAYOFF: {

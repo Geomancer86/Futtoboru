@@ -277,7 +277,10 @@ public final class RouteGoals {
         String via = s.via != null ? name(game, s.via) : "";
         String key;
         if (Qualification.STAGE.equals(s.source)) {
-            key = Qualification.GROUP_WINNERS.equals(s.stage) ? "route_goal_group" : "route_goal_stage";
+            key = Qualification.GROUP_WINNERS.equals(s.stage)
+                    ? com.rndmodgames.futtoboru.engine.season.RegionalBracket.at(s.via, s.year) != null
+                            ? "route_goal_bracket" : "route_goal_group" // ARG67-28: a staged knockout has no groups
+                    : "route_goal_stage";
         } else if (Qualification.PLAYOFF.equals(s.source)) {
             com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null
                     ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(s.via, s.year) : null;

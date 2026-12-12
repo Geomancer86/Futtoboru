@@ -340,6 +340,16 @@ class SplitYearCareerTests extends BaseTest {
         if (!petit.isEmpty()) {
             day(lastOf(petit));
         }
+        // ARG67-28: a bracket year's Regional (1970) fixes its stages one after another, the next once one is played
+        for (int stage = 0; stage < 8; stage++) {
+            List<Match> legs = playUntil(LocalDate.of(year, 12, 31), RegionalBracket.PATH);
+            if (legs.isEmpty()) {
+                break;
+            }
+            regional.get(year).addAll(legs);
+            LocalDate end = lastOf(legs);
+            day(end.isAfter(game.getGameDate().toLocalDate()) ? end : game.getGameDate().toLocalDate());
+        }
         CompetitionEdition nac = SplitYear.nacionalOf(game, arg, year);
         assertNotNull(nac, "the Nacional opens once the table (and the Petit) is done");
         List<Integer> zones = new ArrayList<>();
@@ -564,9 +574,13 @@ class SplitYearCareerTests extends BaseTest {
             for (com.rndmodgames.futtoboru.engine.cup.Qualification.Edge e : regionalRow
                     .edges(com.rndmodgames.futtoboru.engine.cup.Qualification.INVITATION)) {
                 groups++;
-                assertTrue(e.clubs().stream().allMatch(d -> db.getClubByDataId(d) != null), year + " " + e.stage() + ": clubs exist");
+                // ARG67-28 (D31): ARG67-25 names Sportivo Guzman in 1967 group A, a club of the 1967 world only (ARG67-17
+                // holds it out of the 1965 one): the group is played by the clubs this world holds
+                assertTrue(e.clubs().stream().anyMatch(d -> db.getClubByDataId(d) != null), year + " " + e.stage() + ": clubs exist");
             }
-            assertEquals(groups, rg.getSections().size(), year + ": one section per printed group with a club in the world");
+            if (RegionalBracket.at("argentine-torneo-regional", year) == null) {
+                assertEquals(groups, rg.getSections().size(), year + ": one section per printed group with a club in the world");
+            }
             List<Long> nacional = SplitYear.nacionalOf(game, arg, year).getParticipantClubsIds();
             com.rndmodgames.futtoboru.engine.cup.Qualification.Rule nacionalRow = SplitYear.nacionalRule(SplitYear.nacionalId(arg, year), year);
             Set<Long> allowedLosers = new HashSet<>();
@@ -595,8 +609,11 @@ class SplitYearCareerTests extends BaseTest {
                         year + ": every entrant has a squad");
             }
         }
+        // ARG67-28: 1970 is a four-stage bracket of 18 clubs (4 + 6 + 4 + 2 two-legged ties); its sections are the final
+        // stage's two ties, winner first
         assertEquals(2, SplitYear.regionalOf(game, "argentine-torneo-regional", 1970).getSections().size(), "1970: two winners");
-        assertTrue(regional.get(1970).isEmpty(), "1970: nothing to play, one club to a group");
+        assertEquals(2 * (4 + 6 + 4 + 2), regional.get(1970).size(), "1970: every tie's two legs are played");
+        assertTrue(regional.get(1970).stream().allMatch(m -> m.getBracketPath().startsWith(RegionalBracket.PATH)));
         assertEquals(7, SplitYear.regionalOf(game, "argentine-torneo-regional", 1971).getSections().size(), "1971: seven groups");
         assertEquals(3, SplitYear.regionalOf(game, "argentine-torneo-regional", 1972).getSections().size(), "1972: three groups");
         assertTrue(regional.get(1968).stream().allMatch(m -> m.getMatchDateTime().toLocalDate().isBefore(LocalDate.of(1968, 8, 18))),

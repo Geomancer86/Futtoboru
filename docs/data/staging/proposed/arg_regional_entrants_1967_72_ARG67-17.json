@@ -611,6 +611,26 @@
         "https://www.rsssf.org/tablesa/argint72.html"
       ],
       "notes": "a printed entrant of this group named in the season's qualification row and resolved to a club record by RB3-ARG67F / RB3-ARG73CL / R-records (identity by the printed name and town)"
+    },
+    {
+      "year": 1970,
+      "group": "K1",
+      "club": "sol-de-mayo-viedma",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint70.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+      ],
+      "notes": "ARG67-28: Sol de Mayo (Viedma), Liga Rionegrina, a printed first-stage entrant of the Torneo Regional 1970 (docs/data/staging/regional_entrants_1967-72_RB3-ARG-REGALL.csv; RSSSF argint70 and es Wikipedia agree); group K1 = the bracket's first stage"
+    },
+    {
+      "year": 1970,
+      "group": "K1",
+      "club": "americo-tesorieri-la-rioja",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint70.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+      ],
+      "notes": "ARG67-28: Americo Tesorieri (La Rioja), Liga Riojana, a printed first-stage entrant of the Torneo Regional 1970 (docs/data/staging/regional_entrants_1967-72_RB3-ARG-REGALL.csv; RSSSF argint70 and es Wikipedia agree); group K1 = the bracket's first stage"
     }
   ],
   "held": [

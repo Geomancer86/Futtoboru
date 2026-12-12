@@ -315,7 +315,7 @@ public final class SplitYear {
     private static void step(SaveGame game, League primera, CompetitionEdition metro, MessageManager messages,
             RandomSource random) {
         int year = metro.getStartDate().getYear();
-        boolean regionalPlayed = regionalPlayed(game, primera, year);
+        boolean regionalPlayed = regionalPlayed(game, primera, year, random);
         List<Match> zone = matches(game, metro.getSections(), m -> metro.getId().equals(m.getCompetitionEditionId())
                 && m.getBracketPath() != null && m.getBracketPath().startsWith(ZONE));
         zoneTables(game, metro.getSections(), zone);
@@ -597,13 +597,19 @@ public final class SplitYear {
      *
      * @return true when the Nacional of the year may open: no Regional feeds it, or its groups are all played
      */
-    static boolean regionalPlayed(SaveGame game, League primera, int year) {
+    static boolean regionalPlayed(SaveGame game, League primera, int year, RandomSource random) {
         ForeignLeagues.Split split = ForeignLeagues.split(primera.getDataId(), year);
         String id = split != null ? regionalId(split.second(), year) : null;
         Qualification.Rule entry = id != null ? Qualification.at(id, year) : null;
         Competition record = entry != null ? competition(game, id) : null;
         if (record == null) {
             return true;
+        }
+        RegionalBracket bracket = RegionalBracket.at(id, year);
+        if (bracket != null) { // ARG67-28: a staged knockout with entry stages (1970), not groups
+            LocalDate by = nacionalRule(split.second(), year).qualificationDate(year);
+            return bracket.step(game, record, entry, year, by != null ? by : split.secondOpening(year),
+                    d -> worldClub(game, d), random);
         }
         CompetitionEdition ed = regionalOf(game, id, year);
         if (ed != null && !ed.getFinalStandings().isEmpty()) {
@@ -1616,7 +1622,7 @@ public final class SplitYear {
         return c != null ? c.getId() : null;
     }
 
-    private static Match match(SaveGame game, long home, long away, LocalDate day, Long competitionId, Long editionId,
+    static Match match(SaveGame game, long home, long away, LocalDate day, Long competitionId, Long editionId,
             String path) {
         Match m = new Match();
         m.setId(game.getIdAllocator().nextId());
@@ -1634,7 +1640,7 @@ public final class SplitYear {
         return m;
     }
 
-    private static void schedule(SaveGame game, List<Match> made) {
+    static void schedule(SaveGame game, List<Match> made) {
         for (Match m : made) {
             for (Long id : new Long[] { m.getHomeClubId(), m.getAwayClubId() }) {
                 Club c = game.getClubById(id);

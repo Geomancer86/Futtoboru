@@ -1579,5 +1579,77 @@
         "https://www.rsssf.org/tablesa/argint72.html"
       ]
     }
+  },
+  {
+    "club": "sol-de-mayo-viedma",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 729000,
+    "wageBill": 2736000,
+    "socios": 1800,
+    "regional": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "julio-gamarra-1918",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint70.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+      ]
+    },
+    "president": "miguel-cardoso-1911",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint70.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+      ]
+    }
+  },
+  {
+    "club": "americo-tesorieri-la-rioja",
+    "band": 4,
+    "currency": "ars-mn",
+    "balance": 818000,
+    "wageBill": 3066000,
+    "socios": 2000,
+    "regional": [
+      1970
+    ],
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html",
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+    ],
+    "notes": "ARG67-17: a printed entrant of the Torneo Regional 1967-72 (years and groups in `arg_regional_entrants_1967_72_ARG67-17.json`, sourced); in the 1965 and 1967 worlds in no league so the Regional can take it. Money: band-4 values of fill_arg65_people (m$n, placeholder D30); squad and ground generated.",
+    "manager": "juan-grillo-1920",
+    "managerSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint70.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+      ]
+    },
+    "president": "alfredo-albarracin-1906",
+    "presidentSource": {
+      "kind": "generated",
+      "confidence": "placeholder",
+      "sources": [
+        "https://www.rsssf.org/tablesa/argint70.html",
+        "https://es.wikipedia.org/wiki/Torneo_Regional_1970"
+      ]
+    }
   }
 ]

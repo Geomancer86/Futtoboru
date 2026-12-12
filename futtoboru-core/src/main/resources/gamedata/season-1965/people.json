@@ -835,6 +835,19 @@
     "notes": "R-184: birth from Wikidata (exact label, footballer, club list checked: Racing Club). Country = the club's country (nationality not printed on the match pages). Printed in Intercontinental Cup 1967, first leg. DEDUPE-XSEASON: merged the same man alfio-ruben-basile-1943 (placed at racing-club-avellaneda in 1965): same name (names differ in print: 'Alfio Rubén' / 'Alfio', same surname), same full birth date 1943-11-01. Birth source: https://es.wikipedia.org/wiki/Alfio_Basile (the squad man's own sourced birth); the Wikidata birth and the other sources of this record are legacy provenance only. Printed 'Alfio Basile' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Alfio_Basile: full name as on the article 'Alfio Rubén Basile', born 1943-11-01 at Bahía Blanca, Buenos Aires, position as printed 'defensa central', club span quoted 'Racing Club | Argentina | 1964-1970'. ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Alfio Basile', 13 starts and 0 substitute appearances as printed; PDF pages 19, 20, 22, 24, 25, 27; RP-ARG65S)."
   },
   {
+    "id": "alfredo-albarracin-1906",
+    "firstName": "Alfredo",
+    "lastName": "Albarracín",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of americo-tesorieri-la-rioja (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "alfredo-arias-1939",
     "firstName": "Alfredo",
     "lastName": "Arias",
@@ -13548,6 +13561,19 @@
     "generated": true
   },
   {
+    "id": "juan-grillo-1920",
+    "firstName": "Juan",
+    "lastName": "Grillo",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of americo-tesorieri-la-rioja (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
     "id": "juan-hector-guidi-1930-2",
     "firstName": "Juan Héctor",
     "lastName": "Guidi",
@@ -14092,6 +14118,19 @@
       "https://www.rsssf.org/tablesa/arg65.html"
     ],
     "notes": "Generated filler for porteno-ac-1965 1965 (ARG65-02, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the Rioplatense 1960s pool, birth date estimated, rating banded by the club's strength percentile 21.5 (START65-02)."
+  },
+  {
+    "id": "julio-gamarra-1918",
+    "firstName": "Julio",
+    "lastName": "Gamarra",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated director tecnico of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "julio-garcia-perez-1921",
@@ -16827,6 +16866,19 @@
       "https://www.historical-lineups.com/wp-content/uploads/2019/11/1965.pdf"
     ],
     "notes": "Printed 'Miguel Vidal' in the AFA 1965 first-division line-ups of racing-club-avellaneda (RP-ARG65S, ARG65-SQ-DATA); identified on his own article https://es.wikipedia.org/wiki/Miguel_%C3%81ngel_Vidal_(futbolista,_1934): full name as on the article 'Miguel Ángel Vidal', born 1934-08-17 at Buenos Aires, Argentina, position as printed 'defensor', club span quoted 'infobox Racing Club (1965); body text says he moved to Racing in 1965'. Research note: surfaced in es category Futbolistas del Club Atlético Huracán (Huracán 1958-1964); printed Miguel, article Miguel Ángel (short form); article title carries '(futbolista, 1934)' ARG65-LINEUP-DATA: named in the AFA 1965 1a División line-ups (racing-club-avellaneda, printed 'Miguel Vidal', 21 starts and 0 substitute appearances as printed; PDF pages 3, 4, 6, 7, 14, 17; RP-ARG65S)."
+  },
+  {
+    "id": "miguel-cardoso-1911",
+    "firstName": "Miguel",
+    "lastName": "Cardoso",
+    "born": "1911",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint70.html"
+    ],
+    "notes": "Generated president of sol-de-mayo-viedma (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   },
   {
     "id": "miguel-franco-1942",
@@ -47590,5 +47642,525 @@
       "https://es.wikipedia.org/wiki/Club_Rosario_Puerto_Belgrano"
     ],
     "notes": "Generated man for rosario-puerto-belgrano-punta-alta 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pedro-luna-1941",
+    "firstName": "Pedro",
+    "lastName": "Luna",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-nemina-1940",
+    "firstName": "José",
+    "lastName": "Nemiña",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ismael-tapia-1935",
+    "firstName": "Ismael",
+    "lastName": "Tapia",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-camargo-1935",
+    "firstName": "Alberto",
+    "lastName": "Camargo",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-castro-1940",
+    "firstName": "Jorge",
+    "lastName": "Castro",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-monges-1941",
+    "firstName": "Rodolfo",
+    "lastName": "Monges",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "olindo-cabrera-1942",
+    "firstName": "Olindo",
+    "lastName": "Cabrera",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "aldo-bulla-1942",
+    "firstName": "Aldo",
+    "lastName": "Bulla",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-caceres-1943",
+    "firstName": "Miguel",
+    "lastName": "Caceres",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-marcelo-ferrero-1939",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Ferrero",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-cardoso-1937",
+    "firstName": "Osvaldo",
+    "lastName": "Cardoso",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "marcelo-spadaro-1937",
+    "firstName": "Marcelo",
+    "lastName": "Spadaro",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "domingo-ramon-santana-1938",
+    "firstName": "Domingo Ramón",
+    "lastName": "Santana",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-diaz-1944",
+    "firstName": "Edgardo",
+    "lastName": "Díaz",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-ariel-aimonetti-1944",
+    "firstName": "Osvaldo Ariel",
+    "lastName": "Aimonetti",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-alvarez-1937",
+    "firstName": "Aníbal",
+    "lastName": "Álvarez",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "armando-barbieri-1940",
+    "firstName": "Armando",
+    "lastName": "Barbieri",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-vega-1940",
+    "firstName": "Raúl",
+    "lastName": "Vega",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-carlos-ayala-1935",
+    "firstName": "Juan Carlos",
+    "lastName": "Ayala",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "cayetano-wolff-1937",
+    "firstName": "Cayetano",
+    "lastName": "Wolff",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Social_y_Deportivo_Sol_de_Mayo"
+    ],
+    "notes": "Generated man for sol-de-mayo-viedma 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-mellit-1936",
+    "firstName": "Néstor",
+    "lastName": "Mellit",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-ferreyra-1933",
+    "firstName": "Edgardo",
+    "lastName": "Ferreyra",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "horacio-sartirana-1945",
+    "firstName": "Horacio",
+    "lastName": "Sartirana",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-perez-1933",
+    "firstName": "Enrique",
+    "lastName": "Perez",
+    "born": "1933",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "teodoro-martin-1937",
+    "firstName": "Teodoro",
+    "lastName": "Martin",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francisco-cominelli-1942",
+    "firstName": "Francisco",
+    "lastName": "Cominelli",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-obberti-1940",
+    "firstName": "Roberto",
+    "lastName": "Obberti",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "orlando-onega-1942",
+    "firstName": "Orlando",
+    "lastName": "Onega",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roque-antonio-funes-1937",
+    "firstName": "Roque Antonio",
+    "lastName": "Funes",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-teisaire-1937",
+    "firstName": "Juan",
+    "lastName": "Teisaire",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "victor-carballo-1939",
+    "firstName": "Victor",
+    "lastName": "Carballo",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-righi-1938",
+    "firstName": "Raúl",
+    "lastName": "Righi",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfio-jauregui-1940",
+    "firstName": "Alfio",
+    "lastName": "Jáuregui",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "atilio-sesana-1942",
+    "firstName": "Atilio",
+    "lastName": "Sesana",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-anselmo-bravo-1943",
+    "firstName": "Rodolfo Anselmo",
+    "lastName": "Bravo",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hugo-maestro-1942",
+    "firstName": "Hugo",
+    "lastName": "Maestro",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-valencia-1940",
+    "firstName": "Oscar",
+    "lastName": "Valencia",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "leonardo-gomez-1945",
+    "firstName": "Leonardo",
+    "lastName": "Gómez",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-irusta-1940",
+    "firstName": "Néstor",
+    "lastName": "Irusta",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-figueroa-1941",
+    "firstName": "Aníbal",
+    "lastName": "Figueroa",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1965 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   }
 ]
