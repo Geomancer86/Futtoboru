@@ -978171,5 +978171,187 @@
       "https://www.rsssf.org/tablesa/arg67.html"
     ],
     "notes": "Generated filler for boca-juniors-mendoza 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
+  },
+  {
+    "id": "alfredo-albarracin-1906",
+    "firstName": "Alfredo",
+    "lastName": "Albarracín",
+    "born": "1906",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of americo-tesorieri-la-rioja (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "hector-garabal-1913",
+    "firstName": "Héctor",
+    "lastName": "Garabal",
+    "born": "1913",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)"
+    ],
+    "notes": "Generated president of petroleros-de-huincul-neuquen (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-antonio-1922",
+    "firstName": "José",
+    "lastName": "Antonio",
+    "born": "1922",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sportivo-urquiza-parana (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-orsi-1924",
+    "firstName": "José",
+    "lastName": "Orsi",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of pacifico-neuquen (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "juan-grillo-1920",
+    "firstName": "Juan",
+    "lastName": "Grillo",
+    "born": "1920",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of americo-tesorieri-la-rioja (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "miguel-gimenez-1915",
+    "firstName": "Miguel",
+    "lastName": "Giménez",
+    "born": "1915",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1969_(Argentina)"
+    ],
+    "notes": "Generated president of pacifico-neuquen (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "octavio-peucelle-1901",
+    "firstName": "Octavio",
+    "lastName": "Peucelle",
+    "born": "1901",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of lafinur-san-luis (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "osvaldo-palma-1916",
+    "firstName": "Osvaldo",
+    "lastName": "Palma",
+    "born": "1916",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of tiro-y-gimnasia-centenario (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "roberto-rotili-1923",
+    "firstName": "Roberto",
+    "lastName": "Rotili",
+    "born": "1923",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of tiro-y-gimnasia-centenario (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "santiago-garcia-1921",
+    "firstName": "Santiago",
+    "lastName": "García",
+    "born": "1921",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated president of sportivo-urquiza-parana (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vicente-bagnulo-1918",
+    "firstName": "Vicente",
+    "lastName": "Bagnulo",
+    "born": "1918",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1968_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of lafinur-san-luis (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vicente-belloni-1912",
+    "firstName": "Vicente",
+    "lastName": "Belloni",
+    "born": "1912",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1971_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of petroleros-de-huincul-neuquen (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "jose-grillo-1924",
+    "firstName": "José",
+    "lastName": "Grillo",
+    "born": "1924",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated president of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
+  },
+  {
+    "id": "vicente-ruiz-1919",
+    "firstName": "Vicente",
+    "lastName": "Ruiz",
+    "born": "1919",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "sources": [
+      "https://es.wikipedia.org/wiki/Torneo_Regional_1967_(Argentina)"
+    ],
+    "notes": "Generated director tecnico of sportivo-guzman-1965 (ARG67-17, D30): not a real man; no source names the coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
+    "generated": true
   }
 ]

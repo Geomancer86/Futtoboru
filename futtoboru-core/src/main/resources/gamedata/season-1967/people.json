@@ -16447,19 +16447,6 @@
     "notes": "Generated filler for jj-urquiza-1965 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 27.8 (START65-02)."
   },
   {
-    "id": "juan-ferreira-1905",
-    "firstName": "Juan",
-    "lastName": "Ferreira",
-    "born": "1905",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated president of the comision directiva of sportivo-guzman-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 president. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "juan-ferrer-1941",
     "firstName": "Juan",
     "lastName": "Ferrer",
@@ -32745,19 +32732,6 @@
     "notes": "Generated filler for club-atletico-general-paz-juniors 1967 (ARG67-08, tools/data/fill_arg65.py, D73 Q6): not a real man; name from the game's Argentine pool (core/names, RG-1b), birth date estimated, rating banded by the club's strength percentile 0.0 (START65-02)."
   },
   {
-    "id": "vicente-cesarini-1911",
-    "firstName": "Vicente",
-    "lastName": "Cesarini",
-    "born": "1911",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "sources": [
-      "https://www.rsssf.org/tablesa/arg67.html"
-    ],
-    "notes": "Generated director tecnico of sportivo-guzman-1965 1967 (ARG67-08, D30): not a real man; no source names the 1967 coach. Name from the game's Argentine pool (core/names, RG-1b); birth year estimated.",
-    "generated": true
-  },
-  {
     "id": "vicente-conigliaro-1941",
     "firstName": "Vicente",
     "lastName": "Conigliaro",
@@ -41326,6 +41300,266 @@
     "notes": "Generated man for estudiantes-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "cayetano-roma-1942",
+    "firstName": "Cayetano",
+    "lastName": "Roma",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-vallaud-1945",
+    "firstName": "Miguel",
+    "lastName": "Vallaud",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-wehbe-1940",
+    "firstName": "Juan",
+    "lastName": "Wehbe",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-romero-1941",
+    "firstName": "Luis",
+    "lastName": "Romero",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-giribet-1940",
+    "firstName": "Rubén",
+    "lastName": "Giribet",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fabian-calics-1939",
+    "firstName": "Fabián",
+    "lastName": "Calics",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-novak-1946",
+    "firstName": "Jorge",
+    "lastName": "Novak",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "clemente-zywica-1946",
+    "firstName": "Clemente",
+    "lastName": "Zywica",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "joao-nielsen-1942",
+    "firstName": "JOAO",
+    "lastName": "Nielsen",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "agustin-franco-1944",
+    "firstName": "Agustín",
+    "lastName": "Franco",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-ayunta-1943",
+    "firstName": "Juan",
+    "lastName": "Ayunta",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hugo-paz-1943",
+    "firstName": "Hugo",
+    "lastName": "Paz",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-soria-1942",
+    "firstName": "Luis",
+    "lastName": "Soria",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-fernandez-1941",
+    "firstName": "Miguel",
+    "lastName": "Fernandez",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "marcos-martinez-1945",
+    "firstName": "Marcos",
+    "lastName": "Martinez",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "antonio-raffo-1944",
+    "firstName": "Antonio",
+    "lastName": "Raffo",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-villagra-1942",
+    "firstName": "José",
+    "lastName": "Villagra",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-fernandez-1946",
+    "firstName": "Juan",
+    "lastName": "Fernández",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-ramirez-1943",
+    "firstName": "Rubén",
+    "lastName": "Ramirez",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-sauco-1943",
+    "firstName": "José",
+    "lastName": "Sauco",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Am%C3%A9rico_Tesorieri"
+    ],
+    "notes": "Generated man for americo-tesorieri-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "mauricio-luna-1943",
     "firstName": "Mauricio",
     "lastName": "Luna",
@@ -43406,6 +43640,266 @@
     "notes": "Generated man for sarmiento-resistencia 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "juan-herrera-1941",
+    "firstName": "Juan",
+    "lastName": "Herrera",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-marcelo-cevallos-1946",
+    "firstName": "Alfredo Marcelo",
+    "lastName": "Cevallos",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "galdino-vera-1943",
+    "firstName": "Galdino",
+    "lastName": "Vera",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-perez-1940",
+    "firstName": "Rodolfo",
+    "lastName": "Pérez",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-alfredo-conigliaro-1941",
+    "firstName": "Oscar Alfredo",
+    "lastName": "Conigliaro",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sebastian-sanchez-1947",
+    "firstName": "Sebastián",
+    "lastName": "Sánchez",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-neumann-1943",
+    "firstName": "Héctor",
+    "lastName": "Neumann",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-confesor-1942",
+    "firstName": "José",
+    "lastName": "Confesor",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-pappa-1946",
+    "firstName": "Héctor",
+    "lastName": "Pappa",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-viberti-1941",
+    "firstName": "Héctor",
+    "lastName": "Viberti",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-cielinski-1945",
+    "firstName": "Néstor",
+    "lastName": "Cielinski",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-bargas-1944",
+    "firstName": "Luis",
+    "lastName": "Bargas",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-gramajo-1941",
+    "firstName": "Carlos",
+    "lastName": "Gramajo",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-correa-1945",
+    "firstName": "Osvaldo",
+    "lastName": "Correa",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "horacio-luis-meites-1937",
+    "firstName": "Horacio Luis",
+    "lastName": "Meites",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-carranza-1946",
+    "firstName": "Mario",
+    "lastName": "Carranza",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ludovico-mareque-1940",
+    "firstName": "Ludovico",
+    "lastName": "Mareque",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-stanich-1942",
+    "firstName": "Mario",
+    "lastName": "Stanich",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ernesto-mori-1943",
+    "firstName": "Ernesto",
+    "lastName": "Mori",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sergio-posenatto-dekimpe-1943",
+    "firstName": "Sergio",
+    "lastName": "Posenatto Dekimpe",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for sportivo-urquiza-parana 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "julio-caruso-1941",
     "firstName": "Julio",
     "lastName": "Caruso",
@@ -43664,6 +44158,526 @@
       "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Uni%C3%B3n_(La_Rioja)"
     ],
     "notes": "Generated man for union-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-recio-1943",
+    "firstName": "Luis",
+    "lastName": "Recio",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "rodolfo-avalos-1945",
+    "firstName": "Rodolfo",
+    "lastName": "Avalos",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-bilardo-digiano-1939",
+    "firstName": "Osvaldo",
+    "lastName": "Bilardo Digiano",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-tapia-1943",
+    "firstName": "Oscar",
+    "lastName": "Tapia",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-ebel-1940",
+    "firstName": "Alberto",
+    "lastName": "Ebel",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-menotti-1942",
+    "firstName": "Miguel",
+    "lastName": "Menotti",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-suarez-1939",
+    "firstName": "Juan",
+    "lastName": "Suárez",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "walter-gimenez-1947",
+    "firstName": "Walter",
+    "lastName": "Gimenez",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "julio-rojas-1935",
+    "firstName": "Julio",
+    "lastName": "Rojas",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-biagetti-1939",
+    "firstName": "Luis",
+    "lastName": "Biagetti",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-kovacevich-1940",
+    "firstName": "Ricardo",
+    "lastName": "Kovacevich",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-busti-1941",
+    "firstName": "Carlos",
+    "lastName": "Busti",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-marinelli-1942",
+    "firstName": "Roberto",
+    "lastName": "Marinelli",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramiro-lendoiro-1942",
+    "firstName": "Ramiro",
+    "lastName": "Lendoiro",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-sanchez-1943",
+    "firstName": "Mario",
+    "lastName": "Sanchez",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-recupero-1945",
+    "firstName": "Miguel",
+    "lastName": "Recupero",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "santos-chazarreta-1935",
+    "firstName": "Santos",
+    "lastName": "Chazarreta",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "eduardo-laraignee-1940",
+    "firstName": "Eduardo",
+    "lastName": "Laraignee",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-jara-1944",
+    "firstName": "Miguel",
+    "lastName": "Jara",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-lucangioli-1941",
+    "firstName": "Miguel",
+    "lastName": "Lucangioli",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for lafinur-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "julio-sartirana-1942",
+    "firstName": "Julio",
+    "lastName": "Sartirana",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-tourino-1949",
+    "firstName": "Luis",
+    "lastName": "Touriño",
+    "born": "1949",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emilio-santana-1937",
+    "firstName": "Emilio",
+    "lastName": "Santana",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "segundo-manfredi-1945",
+    "firstName": "Segundo",
+    "lastName": "Manfredi",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sigifredo-lorca-1939",
+    "firstName": "Sigifredo",
+    "lastName": "Lorca",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-roca-1945",
+    "firstName": "Roberto",
+    "lastName": "Roca",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-wehbe-1945",
+    "firstName": "José",
+    "lastName": "Wehbe",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-villamor-1946",
+    "firstName": "Carlos",
+    "lastName": "Villamor",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "norberto-lombardi-1938",
+    "firstName": "Norberto",
+    "lastName": "Lombardi",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-daniel-leiva-1937",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Leiva",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-topini-1938",
+    "firstName": "Roberto",
+    "lastName": "Topini",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-bielli-1943",
+    "firstName": "Carlos",
+    "lastName": "Bielli",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "narciso-pardo-1941",
+    "firstName": "Narciso",
+    "lastName": "Pardo",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-ostua-1943",
+    "firstName": "Carlos",
+    "lastName": "Ostua",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "teodoro-righi-1945",
+    "firstName": "Teodoro",
+    "lastName": "Righi",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-cavallero-1940",
+    "firstName": "Juan",
+    "lastName": "Cavallero",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "oscar-alfredo-sequeira-1935",
+    "firstName": "Oscar Alfredo",
+    "lastName": "Sequeira",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-russo-1935",
+    "firstName": "Néstor",
+    "lastName": "Russo",
+    "born": "1935",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "silvio-cardenas-1941",
+    "firstName": "Silvio",
+    "lastName": "Cardenas",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-villanueva-1943",
+    "firstName": "Miguel",
+    "lastName": "Villanueva",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint68.html"
+    ],
+    "notes": "Generated man for tiro-y-gimnasia-centenario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "carlos-alberto-rambert-1942",
@@ -45486,6 +46500,526 @@
     "notes": "Generated man for rioja-juniors-la-rioja 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
+    "id": "reynaldo-aguirre-1943",
+    "firstName": "Reynaldo",
+    "lastName": "Aguirre",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-santillan-1947",
+    "firstName": "Héctor",
+    "lastName": "Santillán",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-colman-1942",
+    "firstName": "Roberto",
+    "lastName": "Colman",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-maggiolo-1940",
+    "firstName": "Roberto",
+    "lastName": "Maggiolo",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francisco-martin-1946",
+    "firstName": "Francisco",
+    "lastName": "Martín",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "aurelio-sa-1942",
+    "firstName": "Aurelio",
+    "lastName": "Sá",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fernando-zeballos-1944",
+    "firstName": "Fernando",
+    "lastName": "Zeballos",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-minniti-1947",
+    "firstName": "Rubén",
+    "lastName": "Minniti",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-lallana-1938",
+    "firstName": "Alberto",
+    "lastName": "Lallana",
+    "born": "1938",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "edgardo-coronel-1944",
+    "firstName": "Edgardo",
+    "lastName": "Coronel",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-oliveri-1939",
+    "firstName": "Osvaldo",
+    "lastName": "Oliveri",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-carranza-1946",
+    "firstName": "Rubén",
+    "lastName": "Carranza",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-benitez-1941",
+    "firstName": "Osvaldo",
+    "lastName": "Benitez",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-rosl-1944",
+    "firstName": "Rubén",
+    "lastName": "Rosl",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "osvaldo-luraschi-1939",
+    "firstName": "Osvaldo",
+    "lastName": "Luraschi",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-diaz-1942",
+    "firstName": "Ricardo",
+    "lastName": "Diaz",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "antonio-pazos-1941",
+    "firstName": "Antonio",
+    "lastName": "Pazos",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "pedro-roca-1943",
+    "firstName": "Pedro",
+    "lastName": "Roca",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sergio-traverso-1946",
+    "firstName": "Sergio",
+    "lastName": "Traverso",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "franco-gallardo-1945",
+    "firstName": "Franco",
+    "lastName": "Gallardo",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/argint69.html"
+    ],
+    "notes": "Generated man for pacifico-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "enrique-santoro-1942",
+    "firstName": "Enrique",
+    "lastName": "Santoro",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jose-crocci-1944",
+    "firstName": "José",
+    "lastName": "Crocci",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "tomas-villegas-1947",
+    "firstName": "Tomás",
+    "lastName": "Villegas",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-luna-1940",
+    "firstName": "Jorge",
+    "lastName": "Luna",
+    "born": "1940",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-moreno-1941",
+    "firstName": "Néstor",
+    "lastName": "Moreno",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "fermin-kovacevich-1939",
+    "firstName": "Fermín",
+    "lastName": "Kovacevich",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-manfredi-1946",
+    "firstName": "Ángel",
+    "lastName": "Manfredi",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "emilio-ciacia-1939",
+    "firstName": "Emilio",
+    "lastName": "Ciacia",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramon-eduardo-luna-1946",
+    "firstName": "Ramón Eduardo",
+    "lastName": "Luna",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-guidi-1939",
+    "firstName": "Miguel",
+    "lastName": "Guidi",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "julio-monardez-1946",
+    "firstName": "Julio",
+    "lastName": "Monárdez",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "valentin-ferrari-1941",
+    "firstName": "Valentín",
+    "lastName": "Ferrari",
+    "born": "1941",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "francisco-cominelli-1939",
+    "firstName": "Francisco",
+    "lastName": "Cominelli",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "anibal-ernesto-garabal-bogni-1939",
+    "firstName": "Aníbal Ernesto",
+    "lastName": "Garabal Bogni",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "luis-rizzo-1944",
+    "firstName": "Luis",
+    "lastName": "Rizzo",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "hector-hugo-bayo-1944",
+    "firstName": "Héctor Hugo",
+    "lastName": "Bayo",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "nestor-valdez-1946",
+    "firstName": "Néstor",
+    "lastName": "Valdez",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "atilio-juarez-1949",
+    "firstName": "Atilio",
+    "lastName": "Juárez",
+    "born": "1949",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-godoy-1942",
+    "firstName": "Carlos",
+    "lastName": "Godoy",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "orlando-zarate-1947",
+    "firstName": "Orlando",
+    "lastName": "Zárate",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
+    ],
+    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
     "id": "cayetano-iglesias-1941",
     "firstName": "Cayetano",
     "lastName": "Iglesias",
@@ -46524,6 +48058,266 @@
       "https://www.rsssf.org/tablesa/arg71.html"
     ],
     "notes": "Generated man for coronel-aguirre-rosario 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-antonio-gatti-1939",
+    "firstName": "Ángel Antonio",
+    "lastName": "Gatti",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "mario-larrea-1939",
+    "firstName": "Mario",
+    "lastName": "Larrea",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ramon-rogel-1943",
+    "firstName": "Ramón",
+    "lastName": "Rogel",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alberto-londero-1947",
+    "firstName": "Alberto",
+    "lastName": "Londero",
+    "born": "1947",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "roberto-bertolotti-1946",
+    "firstName": "Roberto",
+    "lastName": "Bertolotti",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "alfredo-vizoso-1944",
+    "firstName": "Alfredo",
+    "lastName": "Vizoso",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-belvedere-1942",
+    "firstName": "Jorge",
+    "lastName": "Belvedere",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "angel-videla-1946",
+    "firstName": "Ángel",
+    "lastName": "Videla",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "antonio-zayas-1945",
+    "firstName": "Antonio",
+    "lastName": "Zayas",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "david-perfumo-1937",
+    "firstName": "David",
+    "lastName": "Perfumo",
+    "born": "1937",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "jorge-salomon-1942",
+    "firstName": "Jorge",
+    "lastName": "Salomon",
+    "born": "1942",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ricardo-daniel-romero-1939",
+    "firstName": "Ricardo Daniel",
+    "lastName": "Romero",
+    "born": "1939",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "ruben-roma-1943",
+    "firstName": "Rubén",
+    "lastName": "Roma",
+    "born": "1943",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "raul-jara-1944",
+    "firstName": "Raúl",
+    "lastName": "Jara",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "otto-coronel-1945",
+    "firstName": "Otto",
+    "lastName": "Coronel",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "miguel-frassoldatti-1945",
+    "firstName": "Miguel",
+    "lastName": "Frassoldatti",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "carlos-bertoni-1945",
+    "firstName": "Carlos",
+    "lastName": "Bertoni",
+    "born": "1945",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "horacio-lemme-1944",
+    "firstName": "Horacio",
+    "lastName": "Lemme",
+    "born": "1944",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "sergio-casas-1936",
+    "firstName": "Sergio",
+    "lastName": "Casas",
+    "born": "1936",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
+  },
+  {
+    "id": "juan-tarchini-1946",
+    "firstName": "Juan",
+    "lastName": "Tarchini",
+    "born": "1946",
+    "country": "argentina",
+    "confidence": "placeholder",
+    "generated": true,
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg71.html"
+    ],
+    "notes": "Generated man for petroleros-de-huincul-neuquen 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "luis-aguirre-1945",
@@ -48604,266 +50398,6 @@
       "https://es.wikipedia.org/wiki/Estudiantes_de_R%C3%ADo_Cuarto"
     ],
     "notes": "Generated man for estudiantes-de-rio-cuarto 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "enrique-santoro-1942",
-    "firstName": "Enrique",
-    "lastName": "Santoro",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jose-crocci-1944",
-    "firstName": "José",
-    "lastName": "Crocci",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "tomas-villegas-1947",
-    "firstName": "Tomás",
-    "lastName": "Villegas",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "jorge-luna-1940",
-    "firstName": "Jorge",
-    "lastName": "Luna",
-    "born": "1940",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "nestor-moreno-1941",
-    "firstName": "Néstor",
-    "lastName": "Moreno",
-    "born": "1941",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "fermin-kovacevich-1939",
-    "firstName": "Fermín",
-    "lastName": "Kovacevich",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "angel-manfredi-1946",
-    "firstName": "Ángel",
-    "lastName": "Manfredi",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "emilio-ciacia-1939",
-    "firstName": "Emilio",
-    "lastName": "Ciacia",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "ramon-eduardo-luna-1946",
-    "firstName": "Ramón Eduardo",
-    "lastName": "Luna",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "miguel-guidi-1939",
-    "firstName": "Miguel",
-    "lastName": "Guidi",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "julio-monardez-1946",
-    "firstName": "Julio",
-    "lastName": "Monárdez",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "valentin-ferrari-1941",
-    "firstName": "Valentín",
-    "lastName": "Ferrari",
-    "born": "1941",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "francisco-cominelli-1939",
-    "firstName": "Francisco",
-    "lastName": "Cominelli",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "anibal-ernesto-garabal-bogni-1939",
-    "firstName": "Aníbal Ernesto",
-    "lastName": "Garabal Bogni",
-    "born": "1939",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "luis-rizzo-1944",
-    "firstName": "Luis",
-    "lastName": "Rizzo",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "hector-hugo-bayo-1944",
-    "firstName": "Héctor Hugo",
-    "lastName": "Bayo",
-    "born": "1944",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "nestor-valdez-1946",
-    "firstName": "Néstor",
-    "lastName": "Valdez",
-    "born": "1946",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "atilio-juarez-1949",
-    "firstName": "Atilio",
-    "lastName": "Juárez",
-    "born": "1949",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "carlos-godoy-1942",
-    "firstName": "Carlos",
-    "lastName": "Godoy",
-    "born": "1942",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
-  },
-  {
-    "id": "orlando-zarate-1947",
-    "firstName": "Orlando",
-    "lastName": "Zárate",
-    "born": "1947",
-    "country": "argentina",
-    "confidence": "placeholder",
-    "generated": true,
-    "sources": [
-      "https://es.wikipedia.org/wiki/Club_Atl%C3%A9tico_Juventud_Unida_Universitario"
-    ],
-    "notes": "Generated man for juventud-unida-universitario-san-luis 1967 (START-89, D65: a start-season squad of at least the band's minimum): not a real man; name from the game's pool, birth year estimated. Replace when research finds the real one."
   },
   {
     "id": "vicente-casas-1942",
