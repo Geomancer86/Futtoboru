@@ -58,7 +58,27 @@ public final class RouteGoals {
         entered.addAll(earnedBefore(game, rules, club, year));
         RouteGoal.Goal g = rules.isEmpty() || club.getDataId() == null ? null
                 : RouteGoal.pick(rules, club.getDataId(), leagueId, entered, c.getTargetPosition());
-        c.setRoute(g == null ? null : state(g, year));
+        RouteGoalState s = g == null ? null : state(g, year);
+        if (s != null) {
+            s.waits = waitsForFinal(game, club, g, year);
+        }
+        c.setRoute(s);
+    }
+
+    /**
+     * ARG67-26: true when the club is the champion who waits for the final of the mini-tournament the goal reads: its
+     * objective is to win that final, not to qualify for the tournament.
+     */
+    public static boolean waitsForFinal(SaveGame game, Club club, RouteGoal.Goal g, int year) {
+        if (!Qualification.PLAYOFF.equals(g.source()) || g.via() == null || club == null || club.getId() == null) {
+            return false;
+        }
+        com.rndmodgames.futtoboru.engine.cup.MiniTournament m = com.rndmodgames.futtoboru.engine.cup.MiniTournament
+                .at(g.via(), year);
+        if (m == null || !m.previousChampion()) {
+            return false;
+        }
+        return club.getId().equals(com.rndmodgames.futtoboru.engine.season.LeagueMiniTournaments.waiting(game, m, year));
     }
 
     /**
@@ -262,6 +282,9 @@ public final class RouteGoals {
             com.rndmodgames.futtoboru.engine.cup.MiniTournament m = s.via != null
                     ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(s.via, s.year) : null;
             if (m != null) { // ARG67-23: the league's mini-tournament, then its final against the champion
+                if (s.waits) { // ARG67-26: the champion who waits plays the final only
+                    return LanguageModLoader.format("route_goal_mini_champion", target, via);
+                }
                 return miniText(game, target, via, m);
             }
             key = "route_goal_playoff";

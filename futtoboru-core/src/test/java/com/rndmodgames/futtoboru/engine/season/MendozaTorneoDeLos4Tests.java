@@ -262,6 +262,78 @@ class MendozaTorneoDeLos4Tests extends BaseTest {
                 + " its winner meets last season's champion for the Torneo Regional place"), line);
     }
 
+    /** ARG67-26: the reigning champion's objective is to win the final, and the 1970 entrants are the zones' top four */
+    @Test
+    void theChampionsObjectiveIsTheFinalAndTheBlocksCarryTheFixes() {
+        load();
+        SaveGame game = mendoza1968();
+        SplitYear.competition(game, T4);
+        SplitYear.competition(game, REGIONAL);
+        RouteGoal.Goal g = RouteGoal.pick(Qualification.rulesAt(1968), IR, LIGA, Set.of(), null);
+        assertNotNull(g);
+        assertTrue(RouteGoals.waitsForFinal(game, game.getClubById(id(IR)), g, 1968), "IR is the 1967 champion");
+        assertFalse(RouteGoals.waitsForFinal(game, game.getClubById(id(GODOY)), g, 1968), "Godoy Cruz is not");
+        RouteGoalState s = new RouteGoalState();
+        s.year = 1968;
+        s.target = g.target();
+        s.source = g.source();
+        s.via = g.via();
+        s.place = g.place();
+        s.waits = true;
+        ClubCommittee c = new ClubCommittee();
+        c.setRoute(s);
+        String line = RouteGoals.lines(game, c).get(0);
+        assertEquals("Win the final against the " + SplitYear.competition(game, T4).getName() + " winner for the "
+                + SplitYear.competition(game, REGIONAL).getName() + " place.", line);
+        assertFalse(line.contains("top four"), line);
+
+        MiniTournament m70 = MiniTournament.at(T4, 1970);
+        assertEquals(4, m70.places(), "the zones' top 2 each: four clubs, read from the world's one table");
+        assertEquals(14, m70.afterRound(), "the 14 rounds of the zones");
+        assertEquals(0, MiniTournament.at(T4, 1968).finalReplays());
+        MiniTournament m72 = MiniTournament.at(T4B, 1972);
+        assertEquals(6, m72.places());
+        assertEquals(2, m72.finalReplays(), "the 1972 final went to two replays");
+    }
+
+    /** ARG67-26: a level two-leg final is played again (up to finalReplays times) before extra time and kicks */
+    @Test
+    void aLevelFinalGoesToReplaysThenDecides() {
+        load();
+        SaveGame game = mendoza1968();
+        MiniTournament m = new MiniTournament(T4, 1968, 1968, LIGA, 15, 4, MiniTournament.PREVIOUS,
+                MiniTournament.KNOCKOUT, 2, IR, 2);
+        RandomSource random = RandomSource.seeded(1972L);
+        LeagueMiniTournaments.step(game, m, 1968, null, random);
+        List<Match> semis = scheduled(game, LeagueMiniTournaments.SEMI);
+        play(semis.get(0), 2, 3);
+        play(semis.get(1), 3, 2);
+        LeagueMiniTournaments.step(game, m, 1968, null, random);
+        play(scheduled(game, LeagueMiniTournaments.FINAL).get(0), 3, 1);
+        LeagueMiniTournaments.step(game, m, 1968, null, random);
+        List<Match> legs = scheduled(game, LeagueMiniTournaments.LEG);
+        assertEquals(2, legs.size());
+        play(legs.get(0), 1, 1);
+        play(legs.get(1), 0, 0);
+        LeagueMiniTournaments.step(game, m, 1968, null, random);
+        legs = scheduled(game, LeagueMiniTournaments.LEG);
+        assertEquals(4, legs.size(), "level: the replay's two legs are fixed, no extra time");
+        assertNull(LeagueMiniTournaments.winner(game, T4, 1968));
+        assertNull(legs.get(1).getShootoutHome());
+        assertFalse(Boolean.TRUE.equals(legs.get(1).getExtraTime()));
+        assertEquals(legs.get(0).getHomeClubId(), legs.get(2).getHomeClubId(), "the replay is hosted as the final was");
+        play(legs.get(2), 0, 2);
+        play(legs.get(3), 0, 2); // only the replay's own aggregate counts: level again (2-2)
+        LeagueMiniTournaments.step(game, m, 1968, null, random);
+        legs = scheduled(game, LeagueMiniTournaments.LEG);
+        assertEquals(6, legs.size(), "level again: a second replay");
+        play(legs.get(4), 1, 1);
+        play(legs.get(5), 2, 0);
+        LeagueMiniTournaments.step(game, m, 1968, null, random);
+        assertEquals(6, scheduled(game, LeagueMiniTournaments.LEG).size(), "no third replay");
+        assertEquals(id(IR), LeagueMiniTournaments.winner(game, T4, 1968), "the champion wins the second replay 3-1");
+    }
+
     // ------------------------------------------------------------------------------------------------ helpers
 
     /** a world of the Liga Mendocina in June 1968: its 1967 table (champion IR) and 15 rounds of 1968 */

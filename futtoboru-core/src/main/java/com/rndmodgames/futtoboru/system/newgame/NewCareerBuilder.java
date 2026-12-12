@@ -619,6 +619,8 @@ public final class NewCareerBuilder {
                 com.rndmodgames.futtoboru.engine.cup.MiniTournament m = g.via() != null
                         ? com.rndmodgames.futtoboru.engine.cup.MiniTournament.at(g.via(), year) : null;
                 way = m == null ? LanguageModLoader.format("newcareer_route_playoff")
+                        : m.previousChampion() && clubDataId.equals(m.holder()) // ARG67-26: the champion waits for the final
+                                ? LanguageModLoader.format("newcareer_route_mini_champion", via, nameOf(g.target()))
                         : LanguageModLoader.format(m.midSeason() ? "newcareer_route_mini" : "newcareer_route_mini_final",
                                 via, com.rndmodgames.futtoboru.engine.committee.RouteGoals.countWord(m.places()),
                                 nameOf(m.league()), LanguageModLoader.format(m.previousChampion()

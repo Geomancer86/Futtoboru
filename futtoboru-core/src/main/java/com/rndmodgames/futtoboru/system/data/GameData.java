@@ -440,7 +440,7 @@ public class GameData {
                 "miniTournaments", "list:mini_tournament");
         spec("mini_tournament", "from", "seasonkey!", "until", "seasonkey", "league", "ref:competition!",
                 "afterRound", "int!", "places", "int!", "champion", "enum:mini_champion!", "format", "enum:mini_format!",
-                "finalLegs", "int!", "holder", "ref:club", "sources", "strs", "confidence", "enum:data_confidence",
+                "finalLegs", "int!", "finalReplays", "int", "holder", "ref:club", "sources", "strs", "confidence", "enum:data_confidence",
                 "notes", "str");
         spec("cup_abandoned", "season", "int!", "after", "str!", "note", "str!", "sources", "strs!",
                 "confidence", "enum:confidence");
