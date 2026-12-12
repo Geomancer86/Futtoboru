@@ -163,6 +163,7 @@ WS research PM: add these ids to the PLAN.md queue as `running (B3)`, and hand B
 | RB3-FOLD-1210 | B3 research fold (WS handover 10 Dec): fold every unfolded, foldable B3 batch on research since 2470dc62b into staging with the WS method (PLAN.md handover steps), then a staging-only merge of research into develop | merged (develop) | every foldable B3 batch folded (research a9b5e6a58) and merged into develop, name pools rebuilt |
 | ARG67-27 (D85: the 25 Torneo Regional clubs missing 1967-72 per RB3-ARG-REGALL (1970 excepted): clubs + entries + 1972 4th-place stage) | BOOK3PRO | `b3/ARG67-27` | 2026-12-11 |
 | ARG67-28 (D85: 1970 Torneo Regional as printed: 4 knockout stages, 18 entrants, Talleres zone tie v Belgrano) | BOOK3PRO | `b3/ARG67-28` | 2026-12-11 |
+| NAT-D-CSUR (D88: Chile/Peru/Paraguay windows 1965-72 from printed dates, managers 1965-89, posts/windows for the five new CONMEBOL sides) | BOOK3PRO | `b3/NAT-D-CSUR` | 2026-12-11 |
 
 ## WS bug queue: England 1965 career review (ENG-REV, 2026-12-10; D31 bugs first; after the reset)
 | Card | What | Size |
