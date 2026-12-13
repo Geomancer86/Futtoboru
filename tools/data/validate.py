@@ -502,7 +502,9 @@ SPECS = {
              # sourced star players its generated squad is built around (people.json ids; only on an aiOnly club)
              "aiOnly": ("bool", False), "stars": ("refs:person", False),
              # W65-15 (WORLD_1965 Q2): the states the club played for by date, when its successors are ambiguous
-             "stateHistory": ("list:club_state", False)},
+             "stateHistory": ("list:club_state", False),
+             # FILLER-FLAG: a generated club the sources do not name (a builder made it; placeholder, D30)
+             "generated": ("bool", False)},
     "club_state": {"from": ("date", False), "until": ("date", False), "country": ("ref:country", True)},
     # PLACE-01 (D61 F7): a town or city; the population is a list by year (DATA_MODEL.md "Places")
     "place": {"id": ("str", True), "name": ("str", True), "kind": ("enum:place_kind", True), "area": ("ref:area", False),
