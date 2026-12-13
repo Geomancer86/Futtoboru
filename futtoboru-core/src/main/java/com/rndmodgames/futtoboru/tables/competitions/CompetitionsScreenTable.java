@@ -159,7 +159,8 @@ public class CompetitionsScreenTable extends VisTable {
                 continue;
             }
             final League leagueForClick = league;
-            int clubCount = (league.getLeagueClubs() != null) ? league.getLeagueClubs().size() : 0;
+            int clubCount = com.rndmodgames.futtoboru.engine.season.SplitYear.playingSize(currentGame, league,
+                    currentGame.getGameDate() != null ? currentGame.getGameDate().toLocalDate() : null); // NAC67-14
             Competition record = dataCompetition(Leagues.dataIdOf(currentGame, league));
             Country country = league.getCountry() != null ? league.getCountry() : countryOf(record);
             CompetitionListing.Row leagueRow = new CompetitionListing.Row(

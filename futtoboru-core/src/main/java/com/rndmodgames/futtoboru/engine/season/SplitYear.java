@@ -1578,6 +1578,33 @@ public final class SplitYear {
         return metropolitanoOf(game, league.getDataId(), year) != null ? competitionName(game, split.first()) : null;
     }
 
+    /**
+     * NAC67-14: the size of the stage the league is playing on {@code today} when it is the Nacional (its own 16 clubs,
+     * not the division's 22), else the division's clubs; the Competitions row counts it
+     */
+    public static int playingSize(SaveGame game, League league, LocalDate today) {
+        int all = league != null && league.getLeagueClubs() != null ? league.getLeagueClubs().size() : 0;
+        if (game == null || league == null || today == null || league.getDataId() == null) {
+            return all;
+        }
+        ForeignLeagues.Split split = ForeignLeagues.split(league.getDataId(), today.getYear());
+        if (split == null) {
+            return all;
+        }
+        for (Competition c : game.getAllLeagues() != null ? game.getAllLeagues() : List.<Competition>of()) {
+            if (c == null || !split.second().equals(c.getDataId()) || c.getEditions() == null) {
+                continue;
+            }
+            for (CompetitionEdition e : c.getEditions()) {
+                if (e != null && e.getStartDate() != null && e.getStartDate().getYear() == today.getYear()
+                        && !today.isBefore(e.getStartDate().toLocalDate()) && !e.getParticipantClubsIds().isEmpty()) {
+                    return e.getParticipantClubsIds().size();
+                }
+            }
+        }
+        return all;
+    }
+
     /** the game's name of a competition, else the database's; never adds a record (read by the screens) */
     private static String competitionName(SaveGame game, String dataId) {
         for (Competition c : game.getAllLeagues() != null ? game.getAllLeagues() : List.<Competition>of()) {

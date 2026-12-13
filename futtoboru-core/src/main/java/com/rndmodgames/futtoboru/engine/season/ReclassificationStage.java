@@ -240,13 +240,31 @@ public final class ReclassificationStage {
         }
         Log.info(Log.ENGINE_AUTHORITY, "ReclassificationStage", ed.getName() + ": " + entrants.size() + " clubs ("
                 + names(game, entrants) + "), " + made.size() + " matches from " + first);
-        Club own = game.getCurrentClub();
-        if (messages != null && own != null && entrants.contains(own.getId())) {
-            letter(messages, LanguageModLoader.format("reclass_drawn_title", record.getName(), own.getName()),
-                    LanguageModLoader.format("reclass_drawn_text", own.getName(), record.getName(), entrants.size(),
-                            String.valueOf(first), m.count() != null ? m.count() : 0, lv.upper().getName(),
-                            lv.lower().getName()));
+        if (messages != null) {
+            letter(messages, LanguageModLoader.format("reclass_founded_title", record.getName(), entrants.size()),
+                    foundingText(game, ed, lv, m, entrants, first, day.minusDays(3)));
         }
+    }
+
+    /** NAC67-13: the founding letter's text: who plays the stage and why (their places), and its dates */
+    static String foundingText(SaveGame game, CompetitionEdition ed, Levels lv, PyramidSeason.Mechanism m,
+            List<Long> entrants, LocalDate first, LocalDate last) {
+        Club own = game.getCurrentClub();
+        String you = own == null ? "" : entrants.contains(own.getId())
+                ? LanguageModLoader.format("reclass_founded_in", own.getName())
+                : LanguageModLoader.format("reclass_founded_out", own.getName());
+        return LanguageModLoader.format("reclass_founded_text", ed.getName(), entrants.size(),
+                lv.upper().getName(), placesText(m.upperPlaces()), lv.lower().getName(), placesText(m.lowerPlaces()),
+                names(game, entrants), String.valueOf(first), String.valueOf(last),
+                m.count() != null ? m.count() : 0, you);
+    }
+
+    private static String placesText(List<Integer> places) {
+        List<String> out = new ArrayList<>();
+        for (Integer p : places != null ? places : List.<Integer>of()) {
+            out.add(String.valueOf(p));
+        }
+        return String.join(", ", out);
     }
 
     /** the first Sunday or Wednesday on or after {@code from} when none of the clubs plays the day before, on or after */
