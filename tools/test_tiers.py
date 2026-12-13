@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIMIT = float(os.environ.get("FUTTOBORU_TIERS_LIMIT", "5.0"))  # WORKSTATION runs suites concurrently: 8
-SLOW_TAGS = ("slow", "season", "smoke", "soak")
+SLOW_TAGS = ("slow", "season", "smoke", "soak", "long")
 _TAG = re.compile(r'@Tag\("(%s)"\)' % "|".join(SLOW_TAGS))
 
 

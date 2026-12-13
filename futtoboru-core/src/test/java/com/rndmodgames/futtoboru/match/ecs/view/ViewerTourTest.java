@@ -57,7 +57,7 @@ import com.rndmodgames.futtoboru.ui.gfx.GraphicsQuality;
  * with {@code strip} are kept for GIFs (a frame every 6th). No GL: the test is skipped. Output is private art, never
  * committed.
  */
-@Tag("slow")
+@Tag("long")
 class ViewerTourTest {
 
     static final int W = 1280;
