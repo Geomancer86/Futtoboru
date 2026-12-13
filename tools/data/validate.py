@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 from datetime import date
 import sys
@@ -2833,12 +2834,10 @@ def check_charity_tuning(data, where: str, rep: Report):
 
 def letter_kinds(root: Path) -> set[str]:
     """GP-16: every quoted UPPER_CASE literal in the main Java (a letter kind is a message-type constant there)."""
-    found: set[str] = set()
     java = root.parent.parent / "java"
-    if java.is_dir():
-        for f in java.rglob("*.java"):
-            found.update(re.findall(r'"([A-Z][A-Z0-9_]+)"', f.read_text(encoding="utf-8", errors="replace")))
-    return found
+    if not java.is_dir():
+        return set()
+    return set(_java_scan(java)[0])  # SPD-02: the main Java is read once per run
 
 
 def java_text(root: Path) -> str:
@@ -2846,7 +2845,20 @@ def java_text(root: Path) -> str:
     java = root.parent.parent / "java"
     if not java.is_dir():
         return ""
-    return "\n".join(f.read_text(encoding="utf-8", errors="replace") for f in java.rglob("*.java"))
+    return _java_scan(java)[1]
+
+
+_JAVA_CACHE: dict = {}
+
+
+def _java_scan(java: Path) -> tuple[frozenset, str]:
+    if java not in _JAVA_CACHE:
+        texts = [f.read_text(encoding="utf-8", errors="replace") for f in java.rglob("*.java")]
+        kinds = set()
+        for t in texts:
+            kinds.update(re.findall(r'"([A-Z][A-Z0-9_]+)"', t))
+        _JAVA_CACHE[java] = (frozenset(kinds), "\n".join(texts))
+    return _JAVA_CACHE[java]
 
 
 def check_letter_prefix(rec: dict, w: str, rep: Report, text: str):
@@ -4041,6 +4053,33 @@ def read_bundle_values(root: Path) -> dict[str, dict[str, str]] | None:
     folder = root.parent / "mods" / "language"
     if not folder.is_dir():
         return None
+    # SPD-02: ~1900 small files, read five times per validate() before; one read per (file, mtime, size) now
+    sig = _bundle_signature(folder)
+    out = _BUNDLE_CACHE.get(sig)  # keyed by content stamp, not path: a copytree keeps mtime and size, so test copies hit
+    if out is None:
+        out = _BUNDLE_CACHE[sig] = _read_bundle_values(folder)
+    return out
+
+
+_BUNDLE_CACHE: dict = {}
+
+
+def _bundle_signature(folder: Path) -> tuple:
+    """(relative path, mtime_ns, size) of every .properties file under the language folder (scandir stats are cheap)."""
+    sig = []
+    stack = [str(folder)]
+    while stack:
+        with os.scandir(stack.pop()) as it:
+            for e in it:
+                if e.is_dir():
+                    stack.append(e.path)
+                elif e.name.endswith(".properties"):
+                    st = e.stat()
+                    sig.append((os.path.relpath(e.path, folder), st.st_mtime_ns, st.st_size))
+    return tuple(sorted(sig))
+
+
+def _read_bundle_values(folder: Path) -> dict[str, dict[str, str]]:
     def read(f: Path, values: dict[str, str]) -> None:
         for line in f.read_text(encoding="utf-8").splitlines():
             if "=" in line and not line.lstrip().startswith("#"):
@@ -4056,6 +4095,7 @@ def read_bundle_values(root: Path) -> dict[str, dict[str, str]] | None:
         return values
 
     english = fragments("en_uk")
+    by_lang = {"en_uk": english}
     out: dict[str, dict[str, str]] = {}
     for b in BUNDLES:
         values: dict[str, str] = {}
@@ -4063,7 +4103,9 @@ def read_bundle_values(root: Path) -> dict[str, dict[str, str]] | None:
         if f.exists():
             read(f, values)
         lang = b[len("BaseBundle_"):]
-        for k, v in {**english, **fragments(lang)}.items():
+        if lang not in by_lang:
+            by_lang[lang] = fragments(lang)
+        for k, v in {**english, **by_lang[lang]}.items():
             values.setdefault(k, v)  # a language's fragment first, then the en_uk fragment
         out[b] = values
     return out
