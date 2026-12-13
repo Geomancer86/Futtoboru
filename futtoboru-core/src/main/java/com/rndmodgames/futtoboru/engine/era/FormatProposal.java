@@ -54,6 +54,11 @@ public final class FormatProposal {
     static final double AI_NEED = 0.5;
     /** placeholder: an AI president grows the league by this share (at least 2 clubs) */
     static final double AI_GROWTH = 0.2;
+    /** ASMR-06 placeholder (D30): each 0.1 of need above the line adds 2 clubs to the year's growth, from a floor of 2 */
+    static final double AI_NEED_STEP = 0.1;
+    /** ASMR-06 placeholder (D30): above this size the bodies' purse cannot carry growth unless the need is this high */
+    static final int AI_SOFT_CAP = 24;
+    static final double AI_NEED_BIG = 0.8;
 
     /** A proposed format: the shape of a competition from {@code fromYear} on. */
     public record Proposal(String body, String competition, int fromYear, int size, int sections, int qualify, int up,
@@ -171,7 +176,16 @@ public final class FormatProposal {
     }
 
     static String describe(Proposal p) {
-        return LanguageModLoader.format("fmt_label", p.size(), p.sections(), p.up(), p.down());
+        String moves = p.up() > 0 && p.down() > 0 ? LanguageModLoader.format("fmt_moves", p.up(), p.down())
+                : p.up() > 0 ? LanguageModLoader.format("fmt_moves_up", p.up())
+                : p.down() > 0 ? LanguageModLoader.format("fmt_moves_down", p.down()) : "";
+        return LanguageModLoader.format("fmt_label2", p.size(), sections(p), moves);
+    }
+
+    /** ASMR-04: "one section" / "3 sections" */
+    static String sections(Proposal p) {
+        return p.sections() == 1 ? LanguageModLoader.format("fmt_sections_one")
+                : LanguageModLoader.format("fmt_sections_n", p.sections());
     }
 
     /** the forecast per group (words + stars, D46): the stance itself, no draw */
@@ -226,13 +240,13 @@ public final class FormatProposal {
         s.proposals().put(minuteKey(p), (passed ? PASSED : FAILED) + "|" + day + "|" + fmt(yes) + "|" + fmt(no) + "|"
                 + p.encode());
         StringBuilder text = new StringBuilder(LanguageModLoader.format(passed ? "fmt_passed" : "fmt_failed",
-                body.name(), describe(p), p.fromYear()));
+                Bodies.nameOf(body, day), describe(p), p.fromYear()));
         text.append(' ').append(LanguageModLoader.getValue(how));
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(day, r, options));
         for (BlocVote.SavedGroup g : saved.groups()) {
             text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
         }
-        Message letter = letter(body.id(), LanguageModLoader.format("fmt_result_title", body.name()), text.toString(),
+        Message letter = letter(body.id(), LanguageModLoader.format("fmt_result_title", Bodies.nameOf(body, day)), text.toString(),
                 minuteKey(p), day);
         return new Outcome(passed, how, yes + no <= 0 ? 0 : yes / (yes + no), letter);
     }
@@ -352,11 +366,14 @@ public final class FormatProposal {
         }
         // ASM-20: in Living History the chair's stated vision moves the line he needs to clear and how far he grows
         List<String> vision = living(game) ? chairVision(game, body, day) : List.of();
-        if (w <= 0 || sum / w < AI_NEED + PresidentTraits.needShift(vision) || base >= MAX_SIZE) {
+        double line = AI_NEED + PresidentTraits.needShift(vision);
+        if (w <= 0 || sum / w < line || base >= MAX_SIZE || (base >= AI_SOFT_CAP && sum / w < AI_NEED_BIG)) {
             return null;
         }
         double growth = AI_GROWTH * PresidentTraits.growth(vision);
-        int size = Math.min(MAX_SIZE, base + Math.max(2, (int) Math.round(base * growth / 2) * 2));
+        // ASMR-06: the year's growth follows how much the voting groups need places, not the league's size alone
+        int byNeed = 2 + 2 * (int) Math.floor((sum / w - line) / AI_NEED_STEP);
+        int size = Math.min(MAX_SIZE, base + Math.min(byNeed, Math.max(2, (int) Math.round(base * growth / 2) * 2)));
         size -= size % 2;
         size = Math.max(size, MIN_SIZE); // ASM-25 (D31): a league under the smallest legal size grows to it, not never
         Proposal p = new Proposal(body.id(), id, fromYear, size, 1, 0, 2, 2, null);
@@ -377,7 +394,7 @@ public final class FormatProposal {
     /** ASM-20: the paper reports the president's proposal ("the president proposes 24 clubs") with his vision */
     static Message press(SaveGame game, Body body, Proposal p, LocalDate day) {
         List<String> vision = chairVision(game, body, day);
-        String text = LanguageModLoader.format("fmt_ai_proposes", body.name(), p.size(), p.sections());
+        String text = LanguageModLoader.format("fmt_ai_proposes2", Bodies.nameOf(body, day), p.size(), sections(p));
         if (!vision.isEmpty()) {
             text += " " + LanguageModLoader.format("fmt_ai_vision", VisionQuiz.words(vision));
         }

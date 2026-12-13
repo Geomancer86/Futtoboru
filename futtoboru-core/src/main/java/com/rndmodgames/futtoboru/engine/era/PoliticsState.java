@@ -73,6 +73,8 @@ public final class PoliticsState implements Serializable {
     private TreeMap<String, String> consequences = new TreeMap<>();
     /** ASM-24: the clean tools offered and adopted; null in an older save (the accessor makes it) */
     private TreeMap<String, String> cleanTools = new TreeMap<>();
+    /** ASMR-05: what each authority has spent from its own books (clean tools), in engine pence; null in an older save */
+    private TreeMap<String, String> authorityBooks = new TreeMap<>();
 
     /** For the save codec. */
     public PoliticsState() {
@@ -193,5 +195,10 @@ public final class PoliticsState implements Serializable {
     /** ASM-24: {@code body/who/toolId} = {@code status|offerDay|statusDay|paidDay} (status open, adopted, declined, lapsed) */
     public TreeMap<String, String> cleanTools() {
         return cleanTools = safe(cleanTools);
+    }
+
+    /** ASMR-05: body id = engine pence the authority has spent from its own books so far (a number as text) */
+    public TreeMap<String, String> authorityBooks() {
+        return authorityBooks = safe(authorityBooks);
     }
 }

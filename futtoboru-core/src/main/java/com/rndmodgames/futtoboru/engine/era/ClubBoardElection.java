@@ -93,6 +93,20 @@ public final class ClubBoardElection {
         return true;
     }
 
+    /**
+     * ASMR-02: the player leaves the club office he holds (board seat or presidency), e.g. to stand for an authority's
+     * chair its statute forbids holding with it. His stand for the club, if any, lapses too. False when he held none.
+     */
+    public static boolean resign(SaveGame game) {
+        Club club = game == null ? null : game.getCurrentClub();
+        if (club == null || NONE.equals(held(game, club))) {
+            return false;
+        }
+        game.getBlocs().remove("clubboard/office/" + bodyId(club));
+        game.getBlocs().remove("clubboard/stand/" + bodyId(club));
+        return true;
+    }
+
     public static void withdraw(SaveGame game) {
         if (game != null && game.getCurrentClub() != null) {
             game.getBlocs().remove("clubboard/stand/" + bodyId(game.getCurrentClub()));

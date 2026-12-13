@@ -23,6 +23,22 @@ import com.rndmodgames.futtoboru.system.data.GameData;
  */
 public final class Bodies {
 
+    /** ASMR-01: as {@link #nameOf(LivingHistoryData, Body, LocalDate)} with the shipped data (for callers with no data at hand). */
+    public static String nameOf(com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, LocalDate date) {
+        return nameOf(Meetings.data(), body, date);
+    }
+
+    /** ASMR-01: the name {@code body} bore on {@code date} (its dated nameHistory), else its record name. */
+    public static String nameOf(com.rndmodgames.futtoboru.system.data.LivingHistoryData data,
+            com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body body, LocalDate date) {
+        if (body == null) {
+            return null;
+        }
+        String dated = data == null ? null : data.nameOn(body.id(), date);
+        return dated == null ? body.name() : dated;
+    }
+
+
     /** One spell of a country's association in {@code body}, both ends included ({@code until} null = still in). */
     public record Spell(String body, String from, String until) {
 

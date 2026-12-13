@@ -170,7 +170,7 @@ public class AuthorityScreenTable extends VisTable {
         // ASM-15: the advisors of each body whose chair the player holds
         for (com.rndmodgames.futtoboru.system.data.LivingHistoryData.Body b : bodies.bodies()) {
             if (com.rndmodgames.futtoboru.engine.era.Presidency.holds(currentGame, b)) {
-                section(com.rndmodgames.localization.LanguageModLoader.format("asm15_section", b.name()));
+                section(com.rndmodgames.localization.LanguageModLoader.format("asm15_section", com.rndmodgames.futtoboru.engine.era.Bodies.nameOf(bodies, b, today)));
                 put(new AdvisorsPanel(currentGame, bodies, b, today,
                         Futtoboru.randomOf((Futtoboru) game), this::updateDynamicComponents));
             }

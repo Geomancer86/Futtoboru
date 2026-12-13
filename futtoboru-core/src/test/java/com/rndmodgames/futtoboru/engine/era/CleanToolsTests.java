@@ -75,7 +75,7 @@ class CleanToolsTests {
     }
 
     @Test
-    void aToolCostsTheClubMoneyAndIsRefusedWithAWhyWhenItCannotPay() {
+    void aToolIsPaidFromTheAuthoritysOwnBooksNeverTheClubs() { // ASMR-05
         Object[] o = offered();
         SaveGame g = (SaveGame) o[0];
         Message letter = (Message) o[1];
@@ -83,19 +83,15 @@ class CleanToolsTests {
         CleanTools.Entry e = CleanTools.offer(g, letter);
         CleanTools.Tool t = CleanTools.byId(e.toolId());
         assertTrue(t.costPence() > 0, "a tool costs money");
-        assertTrue(letter.getPlainTextMessage().contains(com.rndmodgames.futtoboru.engine.finances.Money.format(
-                com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence()))), "the cost line names it");
+        assertTrue(letter.getPlainTextMessage().contains(CleanTools.costText(t, COUNTRY, day)), "the cost line names it");
+        assertFalse(letter.getPlainTextMessage().contains("your club"), "it is not the club's money");
         java.math.BigDecimal before = g.getCurrentClub().getClubBalance();
-        assertNull(CleanTools.refusal(g, e.key()));
         g.getCurrentClub().setClubBalance(java.math.BigDecimal.ONE);
-        assertNotNull(CleanTools.refusal(g, e.key()), "a poor club is told why");
-        int mandate = Mandate.points(g, BODY, P);
-        assertFalse(CleanTools.adopt(g, e.key(), COUNTRY, day), "refused");
-        assertEquals(mandate, Mandate.points(g, BODY, P));
-        assertEquals(CleanTools.OPEN, CleanTools.offer(g, letter).status());
-        g.getCurrentClub().setClubBalance(before);
+        assertNull(CleanTools.refusal(g, e.key()), "the authority's books are not the club's");
         assertTrue(CleanTools.adopt(g, e.key(), COUNTRY, day));
-        assertTrue(g.getCurrentClub().getClubBalance().compareTo(before) < 0, "the money left the books");
+        assertEquals(java.math.BigDecimal.ONE, g.getCurrentClub().getClubBalance(), "the club paid nothing");
+        assertEquals(t.costPence(), CleanTools.spent(g, BODY), "the authority's books took it");
+        g.getCurrentClub().setClubBalance(before);
     }
 
     @Test

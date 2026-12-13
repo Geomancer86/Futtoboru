@@ -217,11 +217,10 @@ public final class CleanTools {
         return points <= 3 ? 1 : points <= 5 ? 2 : 3;
     }
 
-    private static String offerText(String bodyName, Tool t) {
+    private static String offerText(String bodyName, Tool t, String country, LocalDate day) {
         return LanguageModLoader.format("asm24_offer_text", bodyName, OfficeHolders.word("asm24_kind_", t.kind())) + "\n\n"
                 + LanguageModLoader.getValue(COST_KEY + level(t.costMandate())) + "\n"
-                + (t.costPence() > 0 ? LanguageModLoader.format("asm24_cost_money", com.rndmodgames.futtoboru.engine.finances.Money
-                        .format(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence()))) + "\n" : "")
+                + (t.costPence() > 0 ? LanguageModLoader.format("asm24_cost_books", costText(t, country, day)) + "\n" : "")
                 + LanguageModLoader.format("asm24_payback", t.paybackMonths(),
                         OfficeHolders.word("asm22_channel_", t.channel()));
     }
@@ -290,7 +289,7 @@ public final class CleanTools {
             return sent;
         }
         Message m = Presidency.letter(MSG_OFFER, bodyId, LanguageModLoader.format("asm24_offer_title", bodyName),
-                offerText(bodyName, next), k, today);
+                offerText(bodyName, next, country, today), k, today);
         ReplyMarks.mark(m, today.plusDays(data().replyDays()));
         sent.add(m);
         if (messages != null) {
@@ -322,19 +321,31 @@ public final class CleanTools {
     }
 
     /**
-     * Why the player's club cannot pay for an open tool now (words), or null when it can (or the president is an AI man,
-     * whose body pays in standing only, or the tool is free).
+     * ASMR-05: the cost of a tool in the money of the authority's country on {@code day} (the dated currency, at the
+     * day's rate); pounds where the country has no money of its own then.
      */
-    public static String refusal(SaveGame game, String key) {
-        Entry e = entry(game, key);
-        Tool t = e == null ? null : byId(e.toolId());
-        if (t == null || t.costPence() <= 0 || !Presidency.CAST_PLAYER.equals(whoOf(e.who()))) {
-            return null;
+    public static String costText(Tool t, String country, LocalDate day) {
+        java.math.BigDecimal pounds = com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence());
+        com.rndmodgames.futtoboru.engine.finances.Currencies.Table table = com.rndmodgames.futtoboru.engine.finances.Currencies.table();
+        String money = table == null || country == null ? null : table.countryCurrency(country, day);
+        java.math.BigDecimal rate = money == null || com.rndmodgames.futtoboru.engine.finances.Amount.GBP.equals(money) ? null
+                : com.rndmodgames.futtoboru.engine.finances.FxRates.rate(com.rndmodgames.futtoboru.engine.finances.Amount.GBP, money, day);
+        if (rate == null) {
+            return com.rndmodgames.futtoboru.engine.finances.Money.format(com.rndmodgames.futtoboru.engine.finances.Amount.gbp(pounds), day);
         }
-        return com.rndmodgames.futtoboru.engine.recruitment.CandidateSources.canAfford(game.getCurrentClub(), t.costPence())
-                ? null
-                : LanguageModLoader.format("asm24_cannot_pay", com.rndmodgames.futtoboru.engine.finances.Money
-                        .format(com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(t.costPence())));
+        return com.rndmodgames.futtoboru.engine.finances.Money.format(com.rndmodgames.futtoboru.engine.finances.Amount
+                .of(pounds.multiply(rate).setScale(2, java.math.RoundingMode.HALF_UP), money), day);
+    }
+
+    /** ASMR-05: engine pence the authority {@code bodyId} has spent from its own books on clean tools */
+    public static long spent(SaveGame game, String bodyId) {
+        String v = PoliticsState.read(game).authorityBooks().get(bodyId);
+        return v == null ? 0 : Long.parseLong(v);
+    }
+
+    /** The authority pays from its own books, which have no floor here: nothing refuses an open tool for money. */
+    public static String refusal(SaveGame game, String key) {
+        return null;
     }
 
     /** Adopts an open tool: the cost now (mandate, and the club's money for the player), the risk on its channel cut at once. False when not open or he cannot pay. */
@@ -345,9 +356,8 @@ public final class CleanTools {
             return false;
         }
         String who = whoOf(e.who());
-        if (t.costPence() > 0 && Presidency.CAST_PLAYER.equals(who)) {
-            com.rndmodgames.futtoboru.engine.recruitment.Shortlists.book(game.getCurrentClub(), t.costPence(),
-                    day.atStartOfDay());
+        if (t.costPence() > 0) { // ASMR-05: the authority's own books, never the player's club
+            PoliticsState.of(game).authorityBooks().put(e.bodyId(), Long.toString(spent(game, e.bodyId()) + t.costPence()));
         }
         PoliticsState.of(game).cleanTools().put(key, e.with(ADOPTED, day, null).encode());
         Mandate.nudge(game, e.bodyId(), who, -t.costMandate());

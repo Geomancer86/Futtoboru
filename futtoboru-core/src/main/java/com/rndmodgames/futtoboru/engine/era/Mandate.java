@@ -240,7 +240,7 @@ public final class Mandate {
         }
         text.append("\n").append(LanguageModLoader.format("mandate_now", words(j.stars())));
         Message m = Presidency.letter(Presidency.MSG_MANDATE, body.id(),
-                LanguageModLoader.format(j.serves() ? "mandate_title_serves" : "mandate_title_strays", body.name()),
+                LanguageModLoader.format(j.serves() ? "mandate_title_serves" : "mandate_title_strays", Bodies.nameOf(body, today)),
                 text.toString(), j.decision(), today);
         if (messages != null) {
             messages.deliverMessage(m);

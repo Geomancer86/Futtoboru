@@ -198,9 +198,9 @@ public final class ExecSeat {
         Club club = game.getCurrentClub();
         if (club != null && ComisionElections.votes(game, club)) {
             String h = ClubBoardElection.held(game, club);
-            if (ClubBoardElection.BOARD.equals(h)) {
+            if (ClubBoardElection.BOARD.equals(h) && !CLUB_BOARD.equals(ignore)) {
                 out.add(CLUB_BOARD);
-            } else if (ClubBoardElection.PRESIDENT.equals(h)) {
+            } else if (ClubBoardElection.PRESIDENT.equals(h) && !CLUB_PRESIDENT.equals(ignore)) {
                 out.add(CLUB_PRESIDENT);
             }
         }
@@ -263,6 +263,25 @@ public final class ExecSeat {
             }
         }
         return null;
+    }
+
+    /**
+     * ASMR-02: the club office (token) the player holds that alone bars him from {@code office}, so that resigning it
+     * lets him stand; null when he holds none, or something else bars him too.
+     */
+    public static String resignableClubPost(SaveGame game, LivingHistoryData data, Body body, Office office) {
+        for (String token : new String[] { CLUB_BOARD, CLUB_PRESIDENT }) {
+            if (held(game, body.id(), office.id(), null).contains(token)
+                    && mayHoldWith(game, data, body, office, token) == null) {
+                return token;
+            }
+        }
+        return null;
+    }
+
+    /** ASMR-02: why he must resign first, for the button's line: the statute forbids holding both */
+    public static String resignWhy(String token, Body body, java.time.LocalDate day) {
+        return LanguageModLoader.format("pres_resign_why", postWord(token), Bodies.nameOf(body, day));
     }
 
     /** the result of {@link #stand}: standing or the why of the refusal */
@@ -469,11 +488,11 @@ public final class ExecSeat {
             LocalDate day) {
         BlocVote.Saved saved = BlocVote.decode(BlocVote.encode(day, r, options));
         StringBuilder text = new StringBuilder(
-                LanguageModLoader.format(PREFIX + "_result_" + result.replace('-', '_'), body.name()));
+                LanguageModLoader.format(PREFIX + "_result_" + result.replace('-', '_'), Bodies.nameOf(body, day)));
         for (BlocVote.SavedGroup g : saved.groups()) {
             text.append("\n\n").append(BlocVote.whyText(g, saved.winner()));
         }
-        return letter(MSG_RESULT, body.id(), LanguageModLoader.format("exec_result_title", body.name()),
+        return letter(MSG_RESULT, body.id(), LanguageModLoader.format("exec_result_title", Bodies.nameOf(body, day)),
                 text.toString(), day.toString(), day);
     }
 
@@ -521,7 +540,7 @@ public final class ExecSeat {
 
     private static Message inviteLetter(SaveGame game, LivingHistoryData data, Body body, Office office, LocalDate election,
             LocalDate today, RandomSource rng, MessageManager messages) {
-        StringBuilder text = new StringBuilder(LanguageModLoader.format("exec_invite_text", body.name(),
+        StringBuilder text = new StringBuilder(LanguageModLoader.format("exec_invite_text", Bodies.nameOf(data, body, today),
                 GameFormat.mediumDate(election), BAR));
         String why = mayHoldWith(game, data, body, office);
         if (why != null) {
@@ -530,7 +549,7 @@ public final class ExecSeat {
         for (String line : forecast(game, data, body, office, today, rng)) {
             text.append("\n").append(line);
         }
-        Message m = letter(MSG_INVITE, body.id(), LanguageModLoader.format("exec_invite_title", body.name()),
+        Message m = letter(MSG_INVITE, body.id(), LanguageModLoader.format("exec_invite_title", Bodies.nameOf(data, body, today)),
                 text.toString(), body.id() + "|" + office.id() + "|" + election, today);
         ReplyMarks.mark(m, election.minusDays(1));
         deliver(messages, m);

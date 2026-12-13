@@ -313,15 +313,15 @@ public final class Consequences {
         String key = "asm23_" + r.kind() + "_";
         List<Message> out = new ArrayList<>();
         if (player) {
-            String text = LanguageModLoader.format(key + "text", body.name(), clubName,
+            String text = LanguageModLoader.format(key + "text", Bodies.nameOf(data, body, today), clubName,
                     until == null ? "" : GameFormat.mediumDate(until)) + "\n\n" + why;
-            out.add(Presidency.letter(MSG, body.id(), LanguageModLoader.format(key + "title", body.name()), text,
+            out.add(Presidency.letter(MSG, body.id(), LanguageModLoader.format(key + "title", Bodies.nameOf(data, body, today)), text,
                     r.kind(), today));
-            out.add(Presidency.letter(MSG_PRESS, body.id(), LanguageModLoader.format("asm23_press_title", body.name()),
-                    LanguageModLoader.format(key + "press", body.name(), clubName, ""), r.kind(), today));
+            out.add(Presidency.letter(MSG_PRESS, body.id(), LanguageModLoader.format("asm23_press_title", Bodies.nameOf(data, body, today)),
+                    LanguageModLoader.format(key + "press", Bodies.nameOf(data, body, today), clubName, ""), r.kind(), today));
         } else {
-            out.add(Presidency.letter(MSG_PRESS, body.id(), LanguageModLoader.format("asm23_press_title", body.name()),
-                    LanguageModLoader.format(key + "press_ai", body.name(), clubName, who), r.kind(), today));
+            out.add(Presidency.letter(MSG_PRESS, body.id(), LanguageModLoader.format("asm23_press_title", Bodies.nameOf(data, body, today)),
+                    LanguageModLoader.format(key + "press_ai", Bodies.nameOf(data, body, today), clubName, who), r.kind(), today));
         }
         sent.addAll(out);
         if (messages != null) {
