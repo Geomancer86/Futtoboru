@@ -201,7 +201,7 @@ public final class ContinentalCups {
         ContinentalCompetitions.Edition row = c.edition(key);
         for (ContinentalCompetitions.Entrant en : row != null ? row.entries()
                 : List.<ContinentalCompetitions.Entrant>of()) {
-            Club entrant = history.club(history.byName(en.club()), date, random);
+            Club entrant = history.club(history.byName(en.club(), en.country()), date, random);
             if (entrant != null && !clubs.contains(entrant.getId())) {
                 clubs.add(entrant.getId());
             }
@@ -1032,8 +1032,8 @@ public final class ContinentalCups {
             ContinentalCompetitions.Competition c = data.get(competition);
             ContinentalCompetitions.Edition row = c != null ? c.edition(seasonKey) : null;
             if (row != null && row.fin() != null) {
-                out.add(byName(row.fin().winner()));
-                out.add(byName(row.fin().runnerUp()));
+                out.add(byName(row.fin().winner(), countryOf(c, row.fin().winner())));
+                out.add(byName(row.fin().runnerUp(), countryOf(c, row.fin().runnerUp())));
             }
             return out.isEmpty() && c == null ? beforeStart(competition, seasonKey, true) : out;
         }
@@ -1124,19 +1124,49 @@ public final class ContinentalCups {
             return c != null && c.getDataId() != null ? c.getDataId() : "#" + id;
         }
 
+        /**
+         * FIX-NAC67-C: the country a printed finalist belongs to, read from the competition's own entrant rows (the
+         * same printed name, any edition); null when no row names it (then the name alone decides, as before).
+         */
+        private static String countryOf(ContinentalCompetitions.Competition c, String printedName) {
+            if (c == null || printedName == null || c.editions() == null) {
+                return null;
+            }
+            for (ContinentalCompetitions.Edition e : c.editions()) {
+                for (ContinentalCompetitions.Entrant en : e.entries() != null ? e.entries()
+                        : List.<ContinentalCompetitions.Entrant>of()) {
+                    if (en.country() != null && en.club() != null && en.club().trim().equalsIgnoreCase(printedName.trim())) {
+                        return en.country();
+                    }
+                }
+            }
+            return null;
+        }
+
         /** A printed club name to a data id: a club in the save, a club record, else a slug. */
         String byName(String printedName) {
+            return byName(printedName, null);
+        }
+
+        /**
+         * As {@link #byName(String)}; with a country, only a club of that country matches (never a same-named club
+         * of another country: Uruguay's Penarol is not San Juan's), else the slug of a foreign entrant.
+         */
+        String byName(String printedName, String country) {
             String n = printedName.trim();
             for (Club c : game.getAllClubs() != null ? game.getAllClubs() : List.<Club>of()) {
                 if (c != null && c.getDataId() != null && (n.equalsIgnoreCase(c.getName())
-                        || n.equalsIgnoreCase(c.getFullName()))) {
+                        || n.equalsIgnoreCase(c.getFullName()))
+                        && (country == null || c.getCountry() == null || c.getCountry().getDataId() == null
+                                || country.equals(c.getCountry().getDataId()))) {
                     return c.getDataId();
                 }
             }
             String id = null;
             if (gameData != null) {
                 for (DataRecord r : gameData.all(GameData.CLUB)) {
-                    if (n.equalsIgnoreCase(r.str("name", "")) || n.equalsIgnoreCase(r.str("fullName", ""))) {
+                    if ((n.equalsIgnoreCase(r.str("name", "")) || n.equalsIgnoreCase(r.str("fullName", "")))
+                            && (country == null || r.str("country") == null || country.equals(r.str("country")))) {
                         id = r.id();
                         break;
                     }

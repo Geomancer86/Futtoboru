@@ -266,7 +266,8 @@
         "sources": [
           "https://www.rsssf.org/tablesa/arg67.html"
         ],
-        "notes": "Metropolitano 3 Mar to 6 Aug 1967, Nacional 8 Sep to 17 Dec 1967 (RP-ARG67); matches mostly on Sundays. The split year's own days are in the competitions' format blocks."
+        "notes": "Metropolitano 3 Mar to 6 Aug 1967, Nacional 8 Sep to 17 Dec 1967 (RP-ARG67); matches mostly on Sundays. The split year's own days are in the competitions' format blocks.",
+        "matchDay": "sunday"
       },
       "notes": "Calendar-year season: label 1967, every month in the start year (inverted). ARG67-08: the 1967 start pack's calendar; the cups block rides along from 1966.",
       "rollover": "01-01",
