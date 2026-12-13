@@ -85,10 +85,23 @@ public final class NationalUx {
         return b;
     }
 
-    /** REV-NAT66: a competition's name from the data (never its raw id, "british-home-championship"); the id when unknown */
+    /** REV-NAT66: a competition's name from the data (never its raw id); the id when unknown. No day: the edition's own. */
     public static String competitionName(String id) {
+        return competitionName(id, null);
+    }
+
+    /**
+     * NATARG-05: the one resolver of a competition's display name, by the day of the edition (the period name, "Jules
+     * Rimet Cup 1966", not the modern "FIFA World Cup 1966"). A null day takes the middle of a one-year edition.
+     */
+    public static String competitionName(String id, java.time.LocalDate day) {
         com.rndmodgames.futtoboru.system.data.NationalData.Competition c = id == null ? null
                 : com.rndmodgames.futtoboru.engine.internationals.CallUps.national().competition(id);
-        return c == null || c.name() == null || c.name().isBlank() ? id : c.name();
+        if (c == null || c.name() == null || c.name().isBlank()) {
+            return id;
+        }
+        java.time.LocalDate on = day != null ? day : c.from() > 0 && c.from() == c.until()
+                ? java.time.LocalDate.of(c.from(), 6, 30) : null;
+        return c.nameOn(on);
     }
 }
