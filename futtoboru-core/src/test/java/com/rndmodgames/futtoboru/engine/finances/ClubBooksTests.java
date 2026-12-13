@@ -1,6 +1,7 @@
 package com.rndmodgames.futtoboru.engine.finances;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -68,6 +69,14 @@ public class ClubBooksTests {
         assertNull(ClubBooks.means(c, MAY_DAY));
         booked(c, 50, 0, 4, 1);
         assertNull(ClubBooks.means(c, MAY_DAY.minusWeeks(20)), "half a year of books does not count");
+    }
+
+    /** FIX-REV88-09c: 40+ weeks of books that start inside the year (a new game's first year) are not a year */
+    @Test
+    void aPartYearOfBooksDoesNotCount() {
+        Club c = booked(club(), 50, -40, 4, 1);
+        assertNull(ClubBooks.means(c, MAY_DAY.minusWeeks(10)), "42 weeks from the game's start are not a year");
+        assertNotNull(ClubBooks.means(c, MAY_DAY), "the whole year counts");
     }
 
     @Test
