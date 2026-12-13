@@ -33,9 +33,7 @@ public final class FriendlyGuarantee {
             return null;
         }
         // FC-01a: the terms of the offer letter when there are any, else the visitors' economy figures
-        BigDecimal amount = match.getFriendlyTerms() != null ? match.getFriendlyTerms().take(match.getMatchRevenue())
-                : ClubEconomies.of(game, away, match.getMatchDateTime().toLocalDate())
-                        .visitorsTake(match.getMatchRevenue(), home, away);
+        BigDecimal amount = expected(game, match, home, away);
         match.setGuarantee(amount);
         com.rndmodgames.futtoboru.engine.grounds.Floodlights.bookNight(match, home); // ECO-14: a floodlit night, once
         if (amount.signum() <= 0) {
@@ -55,6 +53,16 @@ public final class FriendlyGuarantee {
         Log.info(Log.ENGINE_SCHEDULING, "FriendlyGuarantee", home.getName() + " pay " + away.getName() + " "
                 + Money.format(amount) + " for the friendly " + match.getId());
         return amount;
+    }
+
+    /**
+     * What the visitors of this friendly take from the gate as it stands (pounds): the offer letter's terms, else the
+     * visitors' economy figures. The same figure {@link #book} pays, so the live panel shows it before it is booked.
+     */
+    public static BigDecimal expected(SaveGame game, Match match, Club home, Club away) {
+        BigDecimal gate = match.getMatchRevenue();
+        return match.getFriendlyTerms() != null ? match.getFriendlyTerms().take(gate)
+                : ClubEconomies.of(game, away, match.getMatchDateTime().toLocalDate()).visitorsTake(gate, home, away);
     }
 
     /** The club's gate entry of the match (made when it sold no tickets for it). */
