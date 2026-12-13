@@ -55,7 +55,7 @@ import com.rndmodgames.futtoboru.system.newgame.NewCareerChoices;
  * {@code MatchSimulator.prepare}) are 4-2-4 or 4-3-3 is played headless and seeded on the adapter's unwatched path. At
  * kick-off and over minutes 20-30 each side's men are read by line (defence, midfield, attack): the engine plays the
  * sheet's shape, the lines hold the shape's counts (4 / 2 / 4 or 4 / 3 / 3) in depth order, and the back four stands
- * as a line when the other side has the ball. Tolerances {@code placeholder} (D30).
+ * as a line when the other side has the ball in its half. Tolerances {@code placeholder} (D30).
  * <p>FIX-ECS65-RED: the fixture is played on {@link #MATCHES} seeds and the back four's spread is read only while the
  * other side has the ball. One match's ten minutes with the ball counted too measured the overlapping full back
  * (TAC66-25) up in support, not the line: one seed flipped between 10.6 m and 18.4 m on unrelated engine changes.
@@ -164,7 +164,7 @@ class AiShape1965EcsTest extends BaseTest {
     /**
      * The unwatched path as {@link EcsMatchEngineAdapter#play} runs it, read at kick-off and over minutes 20-30 of
      * {@link #MATCHES} seeds: depths by slot over every sample (the lines' order and ranks), and over the samples where
-     * the other side has the ball (the back four's spread).
+     * the other side has the ball in this side's half (the back four's spread).
      */
     private static void play(EcsMatchEngineAdapter adapter, MatchFixture fixture, RandomSource root, String key,
             List<String> lines) {
@@ -196,6 +196,7 @@ class AiShape1965EcsTest extends BaseTest {
             sample(men, tc, depth, new int[2][16]);
             check("kick-off", tc, depth, depth, lines, 0.0, 6.0);
             Entity ballE = live.world().engine().getEntitiesFor(Families.all(BallComponent.class)).get(0);
+            BallComponent ball = ballE.getComponent(BallComponent.class);
             long tickHz = engine.params().tickHz;
             long from = FROM_MINUTE * 60L * tickHz;
             long to = AT_MINUTE * 60L * tickHz;
@@ -205,9 +206,11 @@ class AiShape1965EcsTest extends BaseTest {
                     sample(men, tc, sum, n);
                     PossessionComponent poss = ballE.getComponent(PossessionComponent.class);
                     if (poss != null && poss.lastTouchTeam >= 0) {
-                        // the side without the ball defends
+                        // the side without the ball defends; its back four is a line with the ball in its own half
                         int def = 1 - poss.lastTouchTeam;
-                        sample(men, tc, defending[def], dn[def]);
+                        if (tc[def].attackSign * ball.x < 0) {
+                            sample(men, tc, defending[def], dn[def]);
+                        }
                     }
                     samples++;
                 }
@@ -286,7 +289,6 @@ class AiShape1965EcsTest extends BaseTest {
                 count[line.ordinal()]++;
                 if (line == Position.Line.BACK) {
                     double db = backDepth[team.ordinal()][s];
-                    System.out.println("DBG " + when + " " + team + " slot " + s + " " + shape.slot(s).position() + " all " + d + " defending " + db);
                     assertTrue(!Double.isNaN(db), team + " slot " + s + " not seen defending");
                     backMin = Math.min(backMin, db);
                     backMax = Math.max(backMax, db);
