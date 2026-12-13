@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-NATREV-A (NATREV-03/06/07/08/09/10: venues, no club letters for a club-less manager, balanced XIs for all sides, start on the era identity, dated Northern Ireland name, job-seeker wording), FIX-NATREV-B (NATREV-01/04/05: tour geography + pre-tournament rule, AI international scorers, unplayable fixtures), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-REV3-CAREER (REV3-10/11/13 tenure count, last honour + champions aim, repeated generated names / Boca trainer), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NATREV-A`, `ws/FIX-NATREV-B`, `ws/FIX-REV3-MONEY`, `ws/FIX-REV3-CAREER`, `ws/FIX-FOULS65` | 2026-12-13 |
+| FIX-NATREV-A (NATREV-03/06/07/08/09/10: venues, no club letters for a club-less manager, balanced XIs for all sides, start on the era identity, dated Northern Ireland name, job-seeker wording), FIX-NATREV-B (NATREV-01/04/05: tour geography + pre-tournament rule, AI international scorers, unplayable fixtures), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-NATREV-A`, `ws/FIX-NATREV-B`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
