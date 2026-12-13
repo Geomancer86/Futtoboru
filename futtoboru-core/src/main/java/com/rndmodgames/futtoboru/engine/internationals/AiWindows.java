@@ -108,7 +108,7 @@ public final class AiWindows {
             String away = hosts ? other : country;
             busy.add(country);
             busy.add(other);
-            out.add(new CallUps.Fixture("ai-" + day + "-" + home + "-v-" + away, day, home, away, "",
+            out.add(new CallUps.Fixture("ai-" + day + "-" + home + "-v-" + away, day, home, away, CallUps.groundOf(home),
                     tour ? KIND_TOUR : KIND_FRIENDLY));
         }
         return out;

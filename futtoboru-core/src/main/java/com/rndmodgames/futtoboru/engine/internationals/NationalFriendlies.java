@@ -153,7 +153,7 @@ public final class NationalFriendlies {
         }
         String h = home ? mine : opponent;
         String a = home ? opponent : mine;
-        CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, "",
+        CallUps.Fixture f = new CallUps.Fixture("arr-" + date + "-" + h + "-v-" + a, date, h, a, CallUps.groundOf(h),
                 tour ? AiWindows.KIND_TOUR : AiWindows.KIND_FRIENDLY);
         game.getArrangedFriendlies().add(f);
         NationalBudget.charge(game, budget, mine, today, NationalBudget.TRAVEL, opponent, trip);
