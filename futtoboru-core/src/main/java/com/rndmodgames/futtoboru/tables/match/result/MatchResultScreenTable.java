@@ -1693,7 +1693,8 @@ public class MatchResultScreenTable extends VisTable {
             return;
         }
         com.rndmodgames.futtoboru.engine.finances.GateFacts.Facts gate =
-                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(me, homeClub, match, ground);
+                com.rndmodgames.futtoboru.engine.finances.GateFacts.of(save, me, homeClub, match, ground,
+                        home ? null : me);
         if (gate == null) {
             return;
         }

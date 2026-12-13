@@ -142,7 +142,7 @@ public class FinancesScreenTable extends VisTable {
             java.math.BigDecimal transfers = // GP-09a: the transfer budget beside it, shaped by the chairman's trait
                     com.rndmodgames.futtoboru.engine.finances.TransferBudget.of(currentGame, club);
             if (transfers != null) {
-                VisLabel line = WrapLabel.wrapped(LanguageModLoader.format("finances_transfer_budget_line",
+                VisLabel line = WrapLabel.wrapped(LanguageModLoader.format(committeeKey(club, "finances_transfer_budget_line"),
                         com.rndmodgames.futtoboru.engine.finances.BookMoney.text(club, transfers),
                         LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(com.rndmodgames.futtoboru.engine.club.BoardAsks.TRAIT_PREFIX,
                                 com.rndmodgames.futtoboru.engine.club.BoardTraits.chairmanOf(club)))));
@@ -625,6 +625,20 @@ public class FinancesScreenTable extends VisTable {
     public static final String ASK_MONEY_NAME = "finance-ask-money";
     public static final String ASK_GROUND_NAME = "finance-ask-ground";
 
+    /**
+     * FIX-REV88-B (REV88-01): a club run by a members' committee (1888) reads the committee's words ({@code <key>_committee},
+     * a President, no chairman or directors); a board or comisión club keeps the key and its country overrides.
+     */
+    String committeeKey(Club club, String key) {
+        return key + committeeSuffix(club, key);
+    }
+
+    private String committeeSuffix(Club club, String key) {
+        boolean committee = com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.MEMBERS_COMMITTEE
+                .equals(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.kindOf(currentGame, club));
+        return committee && LanguageModLoader.hasValue(key + "_committee") ? "_committee" : "";
+    }
+
     /** GP-09b: what is left of the purse, and the two asks of the chairman (more money for a signing, the ground) */
     private VisTable purseCard(Club club) {
         com.rndmodgames.futtoboru.system.data.GameData data = DatabaseLoader.getInstance().getGameData();
@@ -646,7 +660,8 @@ public class FinancesScreenTable extends VisTable {
             int asked = money ? book.getMoneyAskedSeason() : book.getGroundAskedSeason();
             boolean done = asked == com.rndmodgames.futtoboru.engine.committee.CommitteeManager
                     .footballYear(currentGame.getGameDate());
-            String askText = LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, kind));
+            String askText = LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, kind)
+                    + committeeSuffix(club, ASK_PREFIX + kind));
             VisTextButton ask = new VisTextButton(askText);
             ask.setName(money ? ASK_MONEY_NAME : ASK_GROUND_NAME);
             ask.setDisabled(done);
@@ -664,7 +679,7 @@ public class FinancesScreenTable extends VisTable {
             t.add(ask).left();
             String last = book.getLastRequest();
             if (done && last != null && last.startsWith(kind + ":")) {
-                t.add(new WrapLabel(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, last.replace(':', '_'))))).left().growX();
+                t.add(new WrapLabel(LanguageModLoader.getValue(com.rndmodgames.futtoboru.engine.club.BoardAsks.key(ASK_PREFIX, last.replace(':', '_')) + committeeSuffix(club, ASK_PREFIX + last.replace(':', '_'))))).left().growX();
             }
             t.row();
         }
