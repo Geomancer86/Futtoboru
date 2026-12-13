@@ -344,6 +344,16 @@ public class LanguageModLoader {
 	    // GP-15 (D80): a country's own words: "<key>@<country id>" wins over "<key>" while a career of that country is on
 	    java.util.function.Supplier<String> source = countrySource;
 	    String scope = source != null ? source.get() : countryScope;
+	    // REV-ARG67: a country's words for one rung ("<key>@<country>@<rung>") win over the country's plain words, so an
+	    // Argentine technical director is not called a secretary by the country's secretary-era text
+	    java.util.function.Supplier<String> rungFirst = rungSource;
+	    String rungNow = rungFirst != null ? rungFirst.get() : null;
+	    if (scope != null && rungNow != null && key.indexOf('@') < 0) {
+	        String both = key + "@" + scope + "@" + rungNow;
+	        if (hasValue(both)) {
+	            return getValue(both);
+	        }
+	    }
 	    if (scope != null && key.indexOf('@') < 0) {
 	        String scoped = key + "@" + scope;
 	        if (hasValue(scoped)) {
