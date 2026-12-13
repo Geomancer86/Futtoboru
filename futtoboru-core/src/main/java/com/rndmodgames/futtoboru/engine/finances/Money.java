@@ -194,6 +194,10 @@ public final class Money {
         BigDecimal rounded = value.setScale(places, RoundingMode.HALF_UP);
         String pattern = places == 0 ? "#,##0" : "#,##0." + "0".repeat(places);
         String digits = new DecimalFormat(pattern, DecimalFormatSymbols.getInstance(marks)).format(rounded.abs());
+        // ARG67R-11: "m$n 1,250.50": the code carries the "$", so a bare "$" is not written before it as well
+        if ("$".equals(symbol) && code != null && code.indexOf('$') >= 0) {
+            return (rounded.signum() < 0 ? "-" : "") + code + " " + digits;
+        }
         String sym = symbol == null || symbol.isEmpty() ? ""
                 : symbol + (spanish || spaced(symbol) ? " " : "");
         String suffix = code == null || code.isEmpty() ? "" : " " + code;

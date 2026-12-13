@@ -106,7 +106,7 @@ public final class CareerCurrency {
     }
 
     /**
-     * "$1,250.50 m$n" (English) or "$ 1.250,50 m$n" (Spanish, Argentina's own marks); "-" first when negative.
+     * "m$n 1,250.50" (English) or "m$n 1.250,50" (Spanish); "-" first when negative.
      */
     public static String format(BigDecimal pounds, Currency currency, Locale in) {
         BigDecimal local = toLocal(pounds, currency);
@@ -117,6 +117,10 @@ public final class CareerCurrency {
         Currencies.Money book = bookMoney(currency);
         String sym = book != null ? book.symbol() : currency.symbol();
         String codeText = book != null && book.code() != null ? book.code() : currency.code();
+        // ARG67R-11: a bare "$" with a code that carries its own "$" is written once, as the code leads: "m$n 1,250.50"
+        if ("$".equals(sym) && codeText != null && codeText.indexOf('$') >= 0) {
+            return (local.signum() < 0 ? "-" : "") + codeText + " " + digits;
+        }
         String symbol = sym == null || sym.isEmpty() ? "" : sym + (spanish ? " " : "");
         String code = codeText == null || codeText.isEmpty() ? "" : " " + codeText;
         return (local.signum() < 0 ? "-" : "") + symbol + digits + code;

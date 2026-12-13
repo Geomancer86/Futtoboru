@@ -145,10 +145,21 @@ public final class TransferMoney {
 
     // ------------------------------------------------------------------------------------------------ words
 
+    /**
+     * ARG67R-07: a fee between two clubs of one money, in that money (a pase between two Argentine clubs reads in m$n,
+     * never "£2,034" in the paper); the old pence text for pounds
+     */
+    private static String oneMoneyText(Club club, int pence) {
+        if (club != null && !Amount.GBP.equals(BookMoney.ledgerMoney(club))) {
+            return BookMoney.text(club, com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(pence));
+        }
+        return Signings.money(pence);
+    }
+
     /** @return the fee as the seller reads it: in its own money across moneys, else exactly as before */
     public static String sellerText(Club buyer, Club seller, int pence, LocalDate day) {
         if (!crossed(buyer, seller)) {
-            return Signings.money(pence);
+            return oneMoneyText(seller, pence);
         }
         Fee f = of(buyer, seller, pence, day);
         return Money.format(Amount.of(f.received(), f.seller()), day);
@@ -175,7 +186,7 @@ public final class TransferMoney {
     /** TRF-18: {@code pence} offered by {@code buyer} as the buyer reads it: in its own money (the old pence text in one money) */
     public static String buyerText(Club buyer, Club seller, int pence, LocalDate day) {
         if (!crossed(buyer, seller)) {
-            return Signings.money(pence);
+            return oneMoneyText(buyer, pence);
         }
         Fee f = of(buyer, seller, pence, day);
         return Money.format(Amount.of(f.original(), f.buyer()), day);
