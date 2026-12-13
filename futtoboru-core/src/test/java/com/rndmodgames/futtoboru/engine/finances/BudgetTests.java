@@ -106,8 +106,11 @@ class BudgetTests extends BaseTest {
         assertEquals(34, b.getPlayingWeeksPlanned());
         assertEquals(0, new BigDecimal("68.00").compareTo(b.getExpectedGround()));
         assertEquals(0, new BigDecimal("34.00").compareTo(b.getExpectedOther()));
-        assertEquals(0, com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false).multiply(BigDecimal.valueOf(34))
-                .compareTo(b.getExpectedWages()));
+        // FIX-REV88-09b: the wage row is the committee's weekly wage budget (WageBudget.of) over the weeks
+        WageBudget committee = WageBudget.of(game, club);
+        BigDecimal weekly = committee != null ? committee.budget()
+                : com.rndmodgames.futtoboru.engine.contracts.ContractTerms.wageBill(club, false);
+        assertEquals(0, weekly.multiply(BigDecimal.valueOf(34)).compareTo(b.getExpectedWages()));
         assertEquals(0, b.expectedSpend().compareTo(b.getExpectedGates()), "a first budget aims to break even");
         assertEquals(1, b.getWeeksDone());
         assertEquals(0, new BigDecimal("20.00").compareTo(b.getActualWages()));
