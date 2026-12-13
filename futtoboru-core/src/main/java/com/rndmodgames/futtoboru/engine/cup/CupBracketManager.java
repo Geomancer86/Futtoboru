@@ -321,6 +321,11 @@ public class CupBracketManager {
             NeutralVenues.assign(currentGame, getCupForEdition(nextRoundMatch.getCompetitionEditionId()),
                     nextRoundMatch, editionMatches, lastRound,
                     com.rndmodgames.futtoboru.game.Futtoboru.randomOf(gameInstance));
+            // FIX-L4-CUPS (L4-03): a tie drawn against the winner of a replay still to come gets its club after its
+            // own day: it moves to the next free day (CupClashes), never left behind; a tie still ahead is untouched
+            if (currentGame.getGameDate() != null) {
+                CupClashes.redateLate(currentGame, List.of(nextRoundMatch), currentGame.getGameDate().toLocalDate());
+            }
             
             // Use match ID to check if already in list (more reliable than contains())
             boolean homeHasMatch = false;

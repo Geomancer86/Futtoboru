@@ -96,6 +96,21 @@ public class CupBracketGenerator {
             Long editionId,
             java.util.function.IntFunction<List<LocalDateTime>> roundDates,
             List<Long> byesFirst) {
+        return generateCompleteBracket(teamIds, competitionId, editionId, roundDates, byesFirst, List.of());
+    }
+
+    /**
+     * FIX-L4-CUPS (L4-02): as above, the byes left once {@code byesFirst} have theirs drawn among {@code byesNext}
+     * before the rest (the 1965-66 League Cup: the First and Second Division clubs, then Third Division clubs, so the
+     * Fourth Division plays round 1 as sourced).
+     */
+    public List<Match> generateCompleteBracket(
+            List<Long> teamIds,
+            Long competitionId,
+            Long editionId,
+            java.util.function.IntFunction<List<LocalDateTime>> roundDates,
+            List<Long> byesFirst,
+            List<Long> byesNext) {
         
         List<Match> allMatches = new ArrayList<>();
         List<Long> teams = new ArrayList<>(teamIds);
@@ -124,9 +139,19 @@ public class CupBracketGenerator {
                 preferred.add(id);
             }
         }
+        List<Long> next = new ArrayList<>();
+        for (Long id : byesNext) {
+            if (teams.contains(id) && !preferred.contains(id)) {
+                next.add(id);
+            }
+        }
         for (int i = bracketSize - teams.size(); i > 0; i--) {
             if (!preferred.isEmpty()) {
                 Long id = preferred.remove(rng.nextInt(preferred.size()));
+                teams.remove(id);
+                byeTeams.add(id);
+            } else if (!next.isEmpty()) {
+                Long id = next.remove(rng.nextInt(next.size()));
                 teams.remove(id);
                 byeTeams.add(id);
             } else {

@@ -2433,6 +2433,9 @@ public class FuttoboruGameEngine {
         }
     }
 
+    /** FIX-L4-CUPS (L4-04): the cup ties already logged as waiting for their clubs on or after their day */
+    private final Set<Long> undecidedLogged = new java.util.HashSet<>();
+
     private void collectMatches(DayAdvance day) {
         LocalDateTime date = day.current;
         if (date == null || gameInstance == null || gameInstance.getCurrentGame() == null) {
@@ -2481,13 +2484,15 @@ public class FuttoboruGameEngine {
                 }
                 
                 // CRITICAL: Skip matches where teams are not yet determined (future round matches)
+                // FIX-L4-CUPS (L4-04): a later round's tie sits in every entrant's list until its clubs are known; it
+                // was logged here for each list each day (~3.8 million lines a season). A tie whose day has come with
+                // a club still undecided is logged once
                 if (match.getHomeClubId() == null || match.getAwayClubId() == null) {
-                    // Log for debugging cup matches
-                    if (match.getMatchType() != null && match.getMatchType() == Match.CUP_MATCH) {
-                        Log.debug(Log.ENGINE_CUP, "FuttoboruGameEngine: SKIPPING cup match " + 
-                            (match.getBracketPath() != null ? match.getBracketPath() : "null") + 
-                            " (Round " + match.getRound() + ", ID: " + match.getId() + 
-                            ") - teams not determined. Home=" + match.getHomeClubId() + ", Away=" + match.getAwayClubId());
+                    if (match.getMatchDateTime() != null && !match.getMatchDateTime().toLocalDate().isAfter(targetDate)
+                            && undecidedLogged.add(match.getId())) {
+                        Log.warn(Log.ENGINE_CUP, "FuttoboruGameEngine", "Cup tie " + match.getBracketPath() + " of "
+                                + match.getMatchDateTime().toLocalDate() + " waits for its clubs (home "
+                                + match.getHomeClubId() + ", away " + match.getAwayClubId() + ")");
                     }
                     continue; // Match not ready to play yet
                 }
