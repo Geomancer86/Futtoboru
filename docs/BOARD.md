@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| REV-NAC67-C (NAC67-15: the 1967 Nacional from the inside with a qualifying club, then the Reclasificatorio), FIX-RED-1213B (jenkins/fast #582: 7 reds; data #61 test_export_archive sample), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAC67-C`, `ws/FIX-RED-1213B`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
+| REV-NAC67-C (NAC67-15: the 1967 Nacional from the inside with a qualifying club, then the Reclasificatorio), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-NAC67-C`, `ws/REV-ARG65-MD`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
