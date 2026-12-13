@@ -1135,6 +1135,8 @@ SPECS = {
                         "confederation": ("str", False), "from": ("date", True), "until": ("date", False),
                         "kind": ("enum:window_kind", True), "months": ("nums", False), "dates": ("strs", False),
                         "assembleDays": ("int", True), "releaseDays": ("int", True), "maxMatches": ("int", False),
+                        # FIX-NATREV-B: travel rule days (0/absent = the placeholder default in AiWindows)
+                        "gapNearDays": ("int", False), "gapFarDays": ("int", False), "freezeDays": ("int", False),
                         "confidence": ("enum:data_confidence", True), "sources": ("strs", True),
                         "notes": ("str", False)},
     # NAT-02 (NATIONAL_SIDES 2.5): the national job of a body from a day
