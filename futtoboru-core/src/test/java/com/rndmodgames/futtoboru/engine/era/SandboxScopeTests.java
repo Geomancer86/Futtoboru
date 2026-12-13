@@ -139,7 +139,7 @@ class SandboxScopeTests extends BaseTest {
     private static PyramidSeason.Link link() {
         PyramidSeason.Mechanism up = new PyramidSeason.Mechanism("auto", 2, null, "table", null, null, null, List.of(),
                 List.of(), List.of(), null, null, "league.automaticPlaces", null, null, null, List.of(), null,
-                List.of(), null, null, null, null);
+                List.of(), null, null, null, null, null);
         return new PyramidSeason.Link(1898, Integer.MAX_VALUE, 1, 2, List.of(up), List.of(up));
     }
 

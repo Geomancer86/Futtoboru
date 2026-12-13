@@ -213,6 +213,9 @@ public class AuthorityManager {
         com.rndmodgames.futtoboru.engine.season.SplitYear.daily(currentGame,
                 game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null,
                 Futtoboru.randomOf(game));
+        // FIX-NAC67-E: a pyramid's reclassification stage (the AFA's Reclasificatorio), once both final tables are in
+        com.rndmodgames.futtoboru.engine.season.ReclassificationStage.daily(currentGame,
+                game != null && game.getGameEngine() != null ? game.getGameEngine().getMessageManager() : null);
 
         // LG-1892f: the test matches between the divisions, after both tables and before the meetings
         testMatches.daily(currentGame.getGameDate());

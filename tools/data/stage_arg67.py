@@ -35,6 +35,13 @@ CHAMPIONS = {  # the 1967 champions of RP-ARG65REG2 (reads in `leagues_1965_72_R
     "liga-del-sur-primera": "Huracan of Ingeniero White (the club notes of the 1966 edition)",
     "liga-saltena-primera": "Juventud Antoniana (the club notes of the 1966 edition)",
 }
+# FIX-NAC67-E (ARG67-25, RB3-ARG-TUC): a regional league whose 1967 note carries its sourced route (kept on a rebuild)
+NOTES = {
+    "federacion-tucumana-primera": "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a "
+    "first-division list of 1967); ARG67-25 (D85, RB3-ARG-TUC, es + en Wikipedia agree): champion 1967 San Martín de "
+    "Tucumán; history after this pack (D17, no table printed): 1968 Sportivo Guzmán, 1969 San Martín, 1970 San Martín, "
+    "1971 San Martín, 1972 Atlético Tucumán; 1966 had none.",
+}
 YEAR = "1967"
 MEMBERS = "regional_members_*.csv"  # ARG67-21: printed first-division tables of the regional leagues (RB3-ARG-REG67B ...)
 # ARG67-21: research ids left `-ar-unresolved` that name one printed club of a member list -> the club record's id
@@ -161,8 +168,9 @@ def build(staging: Path = STAGING, write: bool = True) -> dict:
         r["id"] = e["id"][:-4] + "1967"
         r["name"] = e["name"].replace("1966", "1967")
         champ = CHAMPIONS.get(comp)
-        r["notes"] = ("ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967)"
-                      + (f"; champion 1967: {champ}." if champ else "; the 1967 champion is not read for this league."))
+        r["notes"] = NOTES.get(comp) or (
+            "ARG67-08 (D85): names only, the clubs of the 1966 edition (no source prints a first-division list of 1967)"
+            + (f"; champion 1967: {champ}." if champ else "; the 1967 champion is not read for this league."))
         doc["editions"].append(r)
     for r in member_editions(staging, write_clubs=write):  # ARG67-21: a printed full list replaces a names-only edition
         doc["editions"] = [e for e in doc["editions"] if e.get("competition") != r["competition"]] + [r]

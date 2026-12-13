@@ -1,0 +1,528 @@
+package com.rndmodgames.futtoboru.engine.season;
+
+import java.time.DayOfWeek;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.Comparator;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+import com.rndmodgames.futtoboru.data.Club;
+import com.rndmodgames.futtoboru.data.Competition;
+import com.rndmodgames.futtoboru.data.CompetitionEdition;
+import com.rndmodgames.futtoboru.data.CupSection;
+import com.rndmodgames.futtoboru.data.League;
+import com.rndmodgames.futtoboru.data.LeagueStandingRow;
+import com.rndmodgames.futtoboru.data.Match;
+import com.rndmodgames.futtoboru.data.Message;
+import com.rndmodgames.futtoboru.data.MessageCategory;
+import com.rndmodgames.futtoboru.data.MessagePriority;
+import com.rndmodgames.futtoboru.engine.cup.CupGroups;
+import com.rndmodgames.futtoboru.engine.messages.MessageManager;
+import com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar;
+import com.rndmodgames.futtoboru.system.Log;
+import com.rndmodgames.futtoboru.system.SaveGame;
+import com.rndmodgames.localization.LanguageModLoader;
+
+/**
+ * FIX-NAC67-E (D85 "exactly as sourced", D80, D31): a pyramid link's {@code reclassification} mechanism, the AFA's
+ * Reclasificatorio of 1967 and 1968 (RSSSF arg67/arg68): the upper level's {@code upperPlaces} (read in each zone of
+ * its edition when it has zones: the Metropolitano's 9th to 11th) and the lower level's {@code lowerPlaces} (Primera
+ * B's first four) play one table, home and away ({@code legs}; points and order from the stage's competition record,
+ * {@code competition}); its first {@code count} places play in the upper level next season, the rest in the lower.
+ * Nothing here names a country, a competition or a year: the data does.
+ * <p>
+ * The stage opens once both levels' final tables of the season are in, on Sundays and Wednesdays from three days on
+ * (the real 1967 one ran from August beside the Nacional, while Primera B still played; the game's Primera B ends in
+ * December: placeholder, D30). Its matches are cup matches of the stage's competition with no cup edition, so they
+ * count in no league table. Until it is decided the pyramid's next editions wait ({@link PyramidRollCall#ready}); then
+ * {@link PyramidRollCall#members} moves the clubs it sent up and down ({@link #resolve}). The player's club plays it as
+ * the AI's do; it gets a letter when it is drawn in and the final table when its league is one of the two.
+ */
+public final class ReclassificationStage {
+
+    /** the mechanism kind in {@code pyramids.json} */
+    public static final String KIND = "reclassification";
+    /** bracket path prefix of a stage match: then the season's start year, {@code M} and the match number */
+    static final String PATH = "RCL";
+
+    public static final String MSG_STAGE = "RECLASSIFICATION_STAGE";
+
+    private ReclassificationStage() {
+    }
+
+    /** the link's reclassification mechanism (in {@code down}, else {@code up}), or null */
+    static PyramidSeason.Mechanism of(PyramidSeason.Link link) {
+        return link == null ? null : link.mechanism(KIND);
+    }
+
+    /** what a decided stage did: the lower level's clubs that go up and the upper level's that go down */
+    record Outcome(List<Long> up, List<Long> down) {
+    }
+
+    // ------------------------------------------------------------------------------------------------ the days
+
+    /** Opens, keeps and closes every reclassification stage of the world's pyramids (the season just ended and this one). */
+    public static void daily(SaveGame game, MessageManager messages) {
+        if (game == null || game.getGameDate() == null) {
+            return;
+        }
+        int now = game.getGameDate().getYear();
+        for (String pyramid : pyramids(game)) {
+            for (PyramidSeason.Link link : Pyramids.links(pyramid)) {
+                PyramidSeason.Mechanism m = of(link);
+                if (m == null || link.upper() == null || link.lower() == null || m.competition() == null) {
+                    continue;
+                }
+                for (int year = now - 1; year <= now; year++) {
+                    if (!link.holdsIn(year)) {
+                        continue;
+                    }
+                    try {
+                        step(game, pyramid, link, m, year, messages);
+                    } catch (RuntimeException e) {
+                        Log.error(Log.ENGINE_AUTHORITY, "ReclassificationStage", m.competition() + " " + year
+                                + " failed", e);
+                    }
+                }
+            }
+        }
+    }
+
+    static void step(SaveGame game, String pyramid, PyramidSeason.Link link, PyramidSeason.Mechanism m, int year,
+            MessageManager messages) {
+        Levels lv = levels(game, pyramid, link, year);
+        if (lv == null) {
+            return; // a level not in the world, or its season not over
+        }
+        Competition record = SplitYear.competition(game, m.competition());
+        if (record == null) {
+            return;
+        }
+        CompetitionEdition ed = editionOf(record, lv.upper(), year);
+        if (ed == null) {
+            open(game, record, lv, m, year, messages);
+            return;
+        }
+        if (!ed.getFinalStandings().isEmpty()) {
+            return;
+        }
+        SplitYear.RegionalStage rules = SplitYear.regionalStage(m.competition(), year);
+        List<Match> all = matches(game, record, ed, year);
+        CupSection table = ed.getSections().get(0);
+        table.setRows(CupGroups.table(table.getClubIds(), results(all), rules.points(), rules.order(),
+                c -> name(game, c)));
+        if (all.isEmpty() || !all.stream().allMatch(x -> Boolean.TRUE.equals(x.getIsPlayed()))) {
+            return;
+        }
+        List<LeagueStandingRow> rows = table.getRows();
+        ed.setFinalStandings(new ArrayList<>(rows));
+        ed.setChampionsId(rows.get(0).getClubId());
+        ed.setRunnersUpId(rows.size() > 1 ? rows.get(1).getClubId() : null);
+        Outcome o = outcome(ed, lv, m);
+        Log.info(Log.ENGINE_AUTHORITY, "ReclassificationStage", ed.getName() + " decided: up " + names(game, o.up())
+                + ", down " + names(game, o.down()));
+        closingLetter(game, ed, lv, m, o, messages);
+    }
+
+    /** the two levels' leagues and editions of the season, both with their final tables; null otherwise */
+    record Levels(League upper, League lower, CompetitionEdition upperEdition, CompetitionEdition lowerEdition) {
+    }
+
+    static Levels levels(SaveGame game, String pyramid, PyramidSeason.Link link, int year) {
+        League upper = null;
+        League lower = null;
+        for (League l : Leagues.all(game)) {
+            if (!pyramid.equals(Leagues.pyramidOf(game, l)) || l.isLapsed()) {
+                continue;
+            }
+            int level = Leagues.levelOf(game, l);
+            if (level == link.upper()) {
+                upper = l;
+            } else if (level == link.lower()) {
+                lower = l;
+            }
+        }
+        CompetitionEdition ue = upper != null ? PyramidRollCall.edition(upper, year) : null;
+        CompetitionEdition le = lower != null ? PyramidRollCall.edition(lower, year) : null;
+        if (ue == null || le == null || ue.getFinalStandings().isEmpty() || le.getFinalStandings().isEmpty()) {
+            return null;
+        }
+        return new Levels(upper, lower, ue, le);
+    }
+
+    /**
+     * The entrants, upper level first: the places of each zone of an edition with zones, else of its final table;
+     * a place beyond a zone or table is left out
+     */
+    static List<Long> entrants(CompetitionEdition upper, CompetitionEdition lower, PyramidSeason.Mechanism m) {
+        Set<Long> out = new LinkedHashSet<>();
+        out.addAll(places(upper, m.upperPlaces()));
+        out.addAll(places(lower, m.lowerPlaces()));
+        return new ArrayList<>(out);
+    }
+
+    private static List<Long> places(CompetitionEdition e, List<Integer> places) {
+        List<Long> out = new ArrayList<>();
+        List<List<LeagueStandingRow>> tables = new ArrayList<>();
+        if (e.getSections() != null && !e.getSections().isEmpty()) {
+            List<CupSection> sections = new ArrayList<>(e.getSections());
+            sections.sort(Comparator.comparingInt(CupSection::getNumber));
+            for (CupSection s : sections) {
+                tables.add(s.getRows());
+            }
+        } else {
+            tables.add(e.getFinalStandings());
+        }
+        for (List<LeagueStandingRow> t : tables) {
+            List<LeagueStandingRow> rows = new ArrayList<>(t != null ? t : List.<LeagueStandingRow>of());
+            rows.sort(Comparator.comparing(r -> r.getPosition() != null ? r.getPosition() : Integer.MAX_VALUE));
+            for (Integer p : places != null ? places : List.<Integer>of()) {
+                if (p != null && p >= 1 && p <= rows.size() && rows.get(p - 1).getClubId() != null) {
+                    out.add(rows.get(p - 1).getClubId());
+                }
+            }
+        }
+        return out;
+    }
+
+    private static void open(SaveGame game, Competition record, Levels lv, PyramidSeason.Mechanism m, int year,
+            MessageManager messages) {
+        List<Long> entrants = new ArrayList<>();
+        for (Long id : entrants(lv.upperEdition(), lv.lowerEdition(), m)) {
+            if (game.getClubById(id) != null) {
+                entrants.add(id);
+            }
+        }
+        if (entrants.size() < 2) {
+            return; // nobody to play: nobody moves (resolve)
+        }
+        SplitYear.RegionalStage rules = SplitYear.regionalStage(m.competition(), year);
+        int legs = m.legs() != null ? m.legs() : rules.legs();
+        CupSection table = new CupSection(1, entrants, legs == 1 ? 1 : 2, m.count() != null ? m.count() : 0);
+        table.setRows(CupGroups.table(entrants, List.of(), rules.points(), rules.order(), c -> name(game, c)));
+        CompetitionEdition ed = new CompetitionEdition();
+        ed.setId(game.getIdAllocator().nextId());
+        ed.setName(record.getName() + " " + label(lv.upper(), year));
+        ed.getParticipantClubsIds().addAll(entrants);
+        ed.setParticipantClubs(entrants.size());
+        ed.setSections(new ArrayList<>(List.of(table)));
+        List<Match> made = new ArrayList<>();
+        LocalDate today = game.getGameDate().toLocalDate();
+        LocalDate day = today.plusDays(3);
+        LocalDate first = null;
+        int n = 1;
+        for (List<long[]> matchday : CupGroups.matchdays(table)) {
+            day = nextDay(game, entrants, day);
+            first = first == null ? day : first;
+            for (long[] f : matchday) {
+                made.add(match(game, f[0], f[1], day, record.getId(), PATH + year + "M" + n++));
+            }
+            day = day.plusDays(3);
+        }
+        ed.setStartDate((first != null ? first : today).atStartOfDay());
+        ed.setEndDate(day.minusDays(3).atTime(23, 0));
+        if (record.getEditions() == null) {
+            record.setEditions(new ArrayList<>());
+        }
+        record.getEditions().add(ed);
+        for (Match x : made) {
+            for (Long id : new Long[] { x.getHomeClubId(), x.getAwayClubId() }) {
+                Club c = game.getClubById(id);
+                if (c.getScheduledMatches() == null) {
+                    c.setScheduledMatches(new ArrayList<>());
+                }
+                c.getScheduledMatches().add(x);
+            }
+        }
+        Log.info(Log.ENGINE_AUTHORITY, "ReclassificationStage", ed.getName() + ": " + entrants.size() + " clubs ("
+                + names(game, entrants) + "), " + made.size() + " matches from " + first);
+        Club own = game.getCurrentClub();
+        if (messages != null && own != null && entrants.contains(own.getId())) {
+            letter(messages, LanguageModLoader.format("reclass_drawn_title", record.getName(), own.getName()),
+                    LanguageModLoader.format("reclass_drawn_text", own.getName(), record.getName(), entrants.size(),
+                            String.valueOf(first), m.count() != null ? m.count() : 0, lv.upper().getName(),
+                            lv.lower().getName()));
+        }
+    }
+
+    /** the first Sunday or Wednesday on or after {@code from} when none of the clubs plays the day before, on or after */
+    static LocalDate nextDay(SaveGame game, List<Long> clubs, LocalDate from) {
+        for (LocalDate d = from; d.isBefore(from.plusDays(60)); d = d.plusDays(1)) {
+            if ((d.getDayOfWeek() == DayOfWeek.SUNDAY || d.getDayOfWeek() == DayOfWeek.WEDNESDAY)
+                    && free(game, clubs, d)) {
+                return d;
+            }
+        }
+        return from;
+    }
+
+    private static boolean free(SaveGame game, List<Long> clubs, LocalDate day) {
+        for (Long id : clubs) {
+            Club c = game.getClubById(id);
+            for (Match x : c != null && c.getScheduledMatches() != null ? c.getScheduledMatches() : List.<Match>of()) {
+                if (x != null && x.getMatchDateTime() != null && Math.abs(java.time.temporal.ChronoUnit.DAYS
+                        .between(x.getMatchDateTime().toLocalDate(), day)) <= 1) {
+                    return false;
+                }
+            }
+        }
+        return true;
+    }
+
+    private static Match match(SaveGame game, long home, long away, LocalDate day, Long competitionId, String path) {
+        Match m = new Match();
+        m.setId(game.getIdAllocator().nextId());
+        m.setHomeClubId(home);
+        m.setAwayClubId(away);
+        m.setCompetitionId(competitionId);
+        m.setMatchType(Match.CUP_MATCH); // no cup edition: it counts in no league table and no bracket
+        m.setBracketPath(path);
+        m.setMatchDateTime(day.atTime(SeasonCalendar.KICK_OFF));
+        m.setProposeDateTime(m.getMatchDateTime());
+        m.setIsProposed(false);
+        m.setIsAccepted(true);
+        m.setIsPlayed(false);
+        return m;
+    }
+
+    // ------------------------------------------------------------------------------------------------ the roll
+
+    /**
+     * @return true while a reclassification stage of the pyramid's season {@code year} is to be played or decided (its
+     *         levels' final tables are in and it has clubs to play): the next editions wait for it
+     */
+    public static boolean pending(SaveGame game, String pyramid, int year) {
+        if (game == null || pyramid == null) {
+            return false;
+        }
+        for (PyramidSeason.Link link : Pyramids.links(pyramid)) {
+            PyramidSeason.Mechanism m = of(link);
+            if (m == null || m.competition() == null || !link.holdsIn(year) || link.upper() == null) {
+                continue;
+            }
+            Levels lv = levels(game, pyramid, link, year);
+            if (lv == null) {
+                continue; // a level still playing waits by itself (PyramidRollCall.ready); a missing one plays nothing
+            }
+            Competition record = SplitYear.competition(game, m.competition());
+            CompetitionEdition ed = record != null ? editionOf(record, lv.upper(), year) : null;
+            if (ed == null) {
+                long inWorld = entrants(lv.upperEdition(), lv.lowerEdition(), m).stream()
+                        .filter(id -> game.getClubById(id) != null).count();
+                if (record != null && inWorld >= 2) {
+                    return true; // opens on the next day's step
+                }
+            } else if (ed.getFinalStandings().isEmpty()) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * The links with each decided reclassification of season {@code year} turned into the plain moves it made: the
+     * clubs it sent down go to the foot of the upper level's table and those it sent up to the top of the lower one's,
+     * and the link moves that many each way. A stage not played (a level missing from the world) moves nobody.
+     */
+    static List<PyramidSeason.Link> resolve(SaveGame game, String pyramid, List<PyramidSeason.Link> links, int year,
+            Map<Integer, List<Long>> tables) {
+        List<PyramidSeason.Link> out = new ArrayList<>();
+        for (PyramidSeason.Link l : links) {
+            PyramidSeason.Mechanism m = of(l);
+            if (m == null || !l.holdsIn(year) || l.upper() == null || l.lower() == null) {
+                out.add(l);
+                continue;
+            }
+            Outcome o = outcome(game, pyramid, l, m, year);
+            if (o == null || !tables.containsKey(l.upper()) || !tables.containsKey(l.lower())) {
+                out.add(new PyramidSeason.Link(l.from(), l.until(), l.upper(), l.lower(), List.of(), List.of(),
+                        l.exit()));
+                continue;
+            }
+            out.add(moves(l, o, tables));
+        }
+        return out;
+    }
+
+    /**
+     * A decided stage as the link's plain moves: the clubs it sent down go to the foot of the upper level's table and
+     * those it sent up to the top of the lower one's ({@code tables} is changed), and the link moves that many each way.
+     */
+    static PyramidSeason.Link moves(PyramidSeason.Link l, Outcome o, Map<Integer, List<Long>> tables) {
+        List<Long> upper = new ArrayList<>(tables.get(l.upper()));
+        upper.removeAll(o.down());
+        upper.addAll(o.down());
+        tables.put(l.upper(), upper);
+        List<Long> lower = new ArrayList<>(o.up());
+        for (Long id : tables.get(l.lower())) {
+            if (!lower.contains(id)) {
+                lower.add(id);
+            }
+        }
+        tables.put(l.lower(), lower);
+        return new PyramidSeason.Link(l.from(), l.until(), l.upper(), l.lower(),
+                List.of(new PyramidSeason.Mechanism("auto", o.up().size(), null, null)),
+                List.of(new PyramidSeason.Mechanism("auto", o.down().size(), null, null)), l.exit());
+    }
+
+    /** the decided stage's moves for the link's season, or null when it was not played or is not decided */
+    static Outcome outcome(SaveGame game, String pyramid, PyramidSeason.Link link, PyramidSeason.Mechanism m,
+            int year) {
+        Levels lv = levels(game, pyramid, link, year);
+        Competition record = lv != null && m.competition() != null ? SplitYear.competition(game, m.competition())
+                : null;
+        CompetitionEdition ed = record != null ? editionOf(record, lv.upper(), year) : null;
+        return ed == null || ed.getFinalStandings().isEmpty() ? null : outcome(ed, lv, m);
+    }
+
+    static Outcome outcome(CompetitionEdition ed, Levels lv, PyramidSeason.Mechanism m) {
+        int seats = m.count() != null ? m.count() : 0;
+        Set<Long> upperClubs = new LinkedHashSet<>(lv.upperEdition().getParticipantClubsIds());
+        for (LeagueStandingRow r : lv.upperEdition().getFinalStandings()) {
+            upperClubs.add(r.getClubId());
+        }
+        List<LeagueStandingRow> rows = new ArrayList<>(ed.getFinalStandings());
+        rows.sort(Comparator.comparing(r -> r.getPosition() != null ? r.getPosition() : Integer.MAX_VALUE));
+        List<Long> up = new ArrayList<>();
+        List<Long> down = new ArrayList<>();
+        for (int i = 0; i < rows.size(); i++) {
+            Long id = rows.get(i).getClubId();
+            boolean fromUpper = upperClubs.contains(id);
+            if (i < seats && !fromUpper) {
+                up.add(id);
+            } else if (i >= seats && fromUpper) {
+                down.add(id);
+            }
+        }
+        return new Outcome(up, down);
+    }
+
+    /**
+     * The player's club's place in a decided stage that moved it from {@code fromLevel} to {@code toLevel}, as the
+     * why line of its move letter; empty when the club did not move through a stage.
+     */
+    static String why(SaveGame game, String pyramid, List<PyramidSeason.Link> links, int year, Club own) {
+        for (PyramidSeason.Link l : links) {
+            PyramidSeason.Mechanism m = of(l);
+            if (m == null || !l.holdsIn(year) || m.competition() == null) {
+                continue;
+            }
+            Levels lv = levels(game, pyramid, l, year);
+            Competition record = lv != null ? SplitYear.competition(game, m.competition()) : null;
+            CompetitionEdition ed = record != null ? editionOf(record, lv.upper(), year) : null;
+            if (ed == null || ed.getFinalStandings().isEmpty()) {
+                continue;
+            }
+            for (LeagueStandingRow r : ed.getFinalStandings()) {
+                if (own.getId().equals(r.getClubId())) {
+                    return MoveWhy.line("move_why_reclass", m.count() != null ? m.count() : 0,
+                            r.getPosition() != null ? r.getPosition() : 0, ed.getFinalStandings().size(),
+                            record.getName(), lv.upper().getName());
+                }
+            }
+        }
+        return "";
+    }
+
+    // ------------------------------------------------------------------------------------------------ helpers
+
+    private static Set<String> pyramids(SaveGame game) {
+        Set<String> out = new LinkedHashSet<>();
+        for (League l : Leagues.all(game)) {
+            String p = Leagues.pyramidOf(game, l);
+            if (p != null) {
+                out.add(p);
+            }
+        }
+        return out;
+    }
+
+    private static String label(League league, int year) {
+        return SeasonCalendar.forSeason(year, league.getCountryDataId()).label();
+    }
+
+    /** the stage's edition of season {@code year} (named by the season's label), or null */
+    static CompetitionEdition editionOf(Competition record, League upper, int year) {
+        String name = record.getName() + " " + label(upper, year);
+        for (CompetitionEdition e : record.getEditions() != null ? record.getEditions()
+                : List.<CompetitionEdition>of()) {
+            if (e != null && name.equals(e.getName())) {
+                return e;
+            }
+        }
+        return null;
+    }
+
+    /** the edition's matches: its clubs' matches of the stage's competition and season, each once */
+    static List<Match> matches(SaveGame game, Competition record, CompetitionEdition ed, int year) {
+        Map<Long, Match> out = new LinkedHashMap<>();
+        String prefix = PATH + year + "M";
+        for (Long id : ed.getParticipantClubsIds()) {
+            Club c = game.getClubById(id);
+            if (c == null) {
+                continue;
+            }
+            for (List<Match> list : java.util.Arrays.asList(c.getScheduledMatches(), c.getPlayedMatches())) {
+                for (Match m : list != null ? list : List.<Match>of()) {
+                    if (m != null && m.getId() != null && record.getId().equals(m.getCompetitionId())
+                            && m.getBracketPath() != null && m.getBracketPath().startsWith(prefix)) {
+                        out.putIfAbsent(m.getId(), m);
+                    }
+                }
+            }
+        }
+        return new ArrayList<>(out.values());
+    }
+
+    private static List<CupGroups.Result> results(List<Match> all) {
+        List<CupGroups.Result> out = new ArrayList<>();
+        for (Match m : all) {
+            if (Boolean.TRUE.equals(m.getIsPlayed()) && m.getHomeGoals() != null && m.getAwayGoals() != null) {
+                out.add(new CupGroups.Result(m.getHomeClubId(), m.getAwayClubId(), m.getHomeGoals(), m.getAwayGoals()));
+            }
+        }
+        return out;
+    }
+
+    private static String name(SaveGame game, Long id) {
+        Club c = id != null ? game.getClubById(id) : null;
+        return c != null ? c.getName() : String.valueOf(id);
+    }
+
+    private static String names(SaveGame game, List<Long> ids) {
+        List<String> out = new ArrayList<>();
+        for (Long id : ids) {
+            out.add(name(game, id));
+        }
+        return out.isEmpty() ? "-" : String.join(", ", out);
+    }
+
+    private static void closingLetter(SaveGame game, CompetitionEdition ed, Levels lv, PyramidSeason.Mechanism m,
+            Outcome o, MessageManager messages) {
+        Club own = game.getCurrentClub();
+        if (messages == null || own == null || !(Leagues.lists(lv.upper(), own) || Leagues.lists(lv.lower(), own)
+                || ed.getParticipantClubsIds().contains(own.getId()))) {
+            return;
+        }
+        letter(messages, LanguageModLoader.format("reclass_decided_title", ed.getName(), name(game, ed.getChampionsId())),
+                LanguageModLoader.format("reclass_decided_text", ed.getName(), name(game, ed.getChampionsId()),
+                        m.count() != null ? m.count() : 0, lv.upper().getName(), names(game, o.up()),
+                        names(game, o.down()), lv.lower().getName()));
+    }
+
+    private static void letter(MessageManager messages, String title, String text) {
+        Message msg = new Message();
+        msg.setCategory(MessageCategory.LEAGUE);
+        msg.setMessageType(MSG_STAGE);
+        msg.setPriority(MessagePriority.NORMAL);
+        msg.setTitle(title);
+        msg.setPlainTextMessage(text);
+        msg.setIsRead(false);
+        msg.setIsDeleted(false);
+        messages.deliverMessage(msg);
+    }
+}

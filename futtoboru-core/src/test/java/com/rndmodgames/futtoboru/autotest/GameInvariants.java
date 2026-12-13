@@ -259,8 +259,16 @@ public final class GameInvariants {
                 // league fixtures carry no edition id: the edition's dates and the league's clubs place them
                 if (m.getMatchType() != null && m.getMatchType() == Match.LEAGUE_MATCH && inEdition(m, edition)
                         && members.contains(m.getHomeClubId()) && members.contains(m.getAwayClubId())) {
-                    add(fromMatches, m.getHomeClubId(), m.getHomeGoals(), m.getAwayGoals());
-                    add(fromMatches, m.getAwayClubId(), m.getAwayGoals(), m.getHomeGoals());
+                    // FIX-NAC67-E: a match of another competition the clubs play as a league (a Torneo Regional
+                    // group of two Liga Cordobesa clubs) is not their league's
+                    if (com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder.countsInRow(game, m,
+                            game.getClubById(m.getHomeClubId()))) {
+                        add(fromMatches, m.getHomeClubId(), m.getHomeGoals(), m.getAwayGoals());
+                    }
+                    if (com.rndmodgames.futtoboru.engine.simulation.MatchResultRecorder.countsInRow(game, m,
+                            game.getClubById(m.getAwayClubId()))) {
+                        add(fromMatches, m.getAwayClubId(), m.getAwayGoals(), m.getHomeGoals());
+                    }
                 }
             }
             int gf = 0;

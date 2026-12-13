@@ -57,7 +57,8 @@ public final class PyramidSeason {
     public static final String CLOSED = "closed";
 
     /** The mechanisms that play matches between the levels (C2-08: they block the close season by default). */
-    public static final Set<String> MATCH_KINDS = Set.of("testMatches", "playoff", "promocion", "round");
+    public static final Set<String> MATCH_KINDS = Set.of("testMatches", "playoff", "promocion", "round",
+            ReclassificationStage.KIND);
 
     /**
      * One mechanism of a link's {@code up} or {@code down} list. C2-08 adds the match fields: {@code pairs} and
@@ -69,11 +70,12 @@ public final class PyramidSeason {
     public record Mechanism(String kind, Integer count, Integer perGroup, String by, Integer pairs, String pairing,
             Integer legs, List<String> tie, List<Integer> places, List<Integer> upperPlaces, String format,
             Boolean blocking, String eraKey, String body, Integer chairs, Integer targetSize, List<String> fillFrom, Boolean held,
-            List<Integer> lowerPlaces, Integer groupSize, Integer qualify, Integer seasons, Integer minSeasons) {
+            List<Integer> lowerPlaces, Integer groupSize, Integer qualify, Integer seasons, Integer minSeasons,
+            String competition) {
 
         public Mechanism(String kind, Integer count, Integer perGroup, String by) {
             this(kind, count, perGroup, by, null, null, null, List.of(), List.of(), List.of(), null, null, null, null,
-                    null, null, List.of(), null, List.of(), null, null, null, null);
+                    null, null, List.of(), null, List.of(), null, null, null, null, null);
         }
 
         /**
@@ -99,7 +101,7 @@ public final class PyramidSeason {
                     integer(v, "targetSize"), strings(v.get("fillFrom")),
                     v.get("held") != null && v.get("held").isBoolean() ? v.get("held").asBoolean() : null,
                     ints(v.get("lowerPlaces")), integer(v, "groupSize"), integer(v, "qualify"),
-                    integer(v, "seasons"), integer(v, "minSeasons"));
+                    integer(v, "seasons"), integer(v, "minSeasons"), v.getString("competition", null));
         }
 
         private static Integer integer(JsonValue v, String field) {

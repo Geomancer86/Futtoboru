@@ -198,46 +198,72 @@
         "until": "1967",
         "upper": 1,
         "lower": 2,
-        "up": [
-          {
-            "kind": "auto",
-            "count": 2
-          }
-        ],
+        "up": [],
         "down": [
           {
-            "kind": "auto",
-            "count": 2
+            "kind": "reclassification",
+            "competition": "argentine-reclasificatorio",
+            "upperPlaces": [
+              9,
+              10,
+              11
+            ],
+            "lowerPlaces": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "count": 6,
+            "sources": [
+              "https://www.rsssf.org/tablesa/arg67.html"
+            ],
+            "confidence": "medium",
+            "notes": "FIX-NAC67-E (RB3-ARG67R, RB3-ARG66B): the Reclasificatorio of 1967: the 9th to 11th of each Metropolitano zone (`upperPlaces`, read in each zone) and the first four of Primera B (`lowerPlaces`) play one table home and away; its first six (`count`) play the Primera next year, the other four Primera B. Primera B 1967 was two zones whose first two went (Tigre, Los Andes; Defensores de Belgrano, Almagro); the game's Primera B is one table, so its first four (placeholder, D30). Which clubs: the game's own tables and the stage's own results (D17)."
           }
         ],
         "sources": [
+          "https://www.rsssf.org/tablesa/arg67.html",
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
         ],
         "confidence": "medium",
-        "notes": "ER66-06c: after the 1967 Metropolitano 2 down and 2 up (es Wikipedia: after the Reclasificatorio (six Metropolitano clubs and four of Primera B) Deportivo Espanol and Union went down, Tigre and Los Andes came up for 1968). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 2 (the Metropolitano's final table) and Primera B's top 2 move (which clubs: the game's own tables, placeholder D30)."
+        "notes": "FIX-NAC67-E (D85, D80): after the 1967 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg67, staged league_table_1967_argentina-reclasificacion: Union and Deportivo Espanol down, Tigre and Los Andes up; Newell's, Atlanta, Chacarita and Argentinos stayed). The stage is played in the game (ReclassificationStage) once both final tables are in; its dates are the game's (placeholder, D30: the real one ran from August, beside the Nacional)."
       },
       {
         "from": "1968",
         "until": "1968",
         "upper": 1,
         "lower": 2,
-        "up": [
-          {
-            "kind": "auto",
-            "count": 2
-          }
-        ],
+        "up": [],
         "down": [
           {
-            "kind": "auto",
-            "count": 2
+            "kind": "reclassification",
+            "competition": "argentine-reclasificatorio",
+            "upperPlaces": [
+              9,
+              10,
+              11
+            ],
+            "lowerPlaces": [
+              1,
+              2,
+              3,
+              4
+            ],
+            "count": 6,
+            "sources": [
+              "https://www.rsssf.org/tablesa/arg68.html"
+            ],
+            "confidence": "medium",
+            "notes": "FIX-NAC67-E (RB3-ARG67R, RB3-ARG66B): the Reclasificatorio of 1968: the 9th to 11th of each Metropolitano zone (`upperPlaces`, read in each zone) and the first four of Primera B (`lowerPlaces`) play one table home and away; its first six (`count`) play the Primera next year, the other four Primera B. Primera B 1968 was one table whose first four went (Almagro, Nueva Chicago, Union, Moron). Which clubs: the game's own tables and the stage's own results (D17)."
           }
         ],
         "sources": [
+          "https://www.rsssf.org/tablesa/arg68.html",
           "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1968_(Argentina)"
         ],
         "confidence": "medium",
-        "notes": "ER66-06c: after the 1968 Metropolitano 2 down and 2 up (es Wikipedia: after the Torneo Reclasificatorio Tigre and Ferro Carril Oeste went down, Union and Deportivo Moron came up for 1969). The game plays no Reclasificatorio, Eliminatorio or Promocion: the Primera's bottom 2 (the Metropolitano's final table) and Primera B's top 2 move (which clubs: the game's own tables, placeholder D30)."
+        "notes": "FIX-NAC67-E (D85, D80): after the 1968 Metropolitano the Primera and Primera B exchange clubs through the Reclasificatorio (RSSSF arg68, staged league_table_1968_argentina-reclasificatorio: Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). The stage is played in the game (ReclassificationStage) once both final tables are in; its dates are the game's (placeholder, D30: the real one ran from August, beside the Nacional)."
       },
       {
         "from": "1969",

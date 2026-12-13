@@ -137,6 +137,72 @@
     ]
   },
   {
+    "id": "argentine-reclasificatorio",
+    "name": "Reclasificatorio",
+    "longName": "Torneo Reclasificatorio of the Primera Division and Primera B (Asociación del Fútbol Argentino)",
+    "type": "LEAGUE",
+    "country": "argentina",
+    "authority": "argentine-association-football-league",
+    "level": 1,
+    "founded": "1967-08-13T00:00:00",
+    "sources": [
+      "https://www.rsssf.org/tablesa/arg67.html",
+      "https://www.rsssf.org/tablesa/arg68.html",
+      "https://es.wikipedia.org/wiki/Campeonato_Metropolitano_1967_(Argentina)"
+    ],
+    "notes": "FIX-NAC67-E (D85, RB3-ARG67R): the stage that decided promotion and relegation between the Primera and Primera B in 1967 and 1968 (es Wikipedia: no promedios). Ten clubs, one table home and away: the Metropolitano's 9th to 11th of each zone and Primera B's first four; the first six play the Primera next year. 1967: 13 August to 23 December (Newell's first; Union and Deportivo Espanol down, Tigre and Los Andes up); 1968: Quilmes first (Ferro Carril Oeste and Tigre down, Union and Deportivo Moron up). Who plays it and the places are the pyramid link's (argentina-afa, kind reclassification); the game plays it once both final tables are in (ReclassificationStage), never from the real results (D17).",
+    "table": [
+      {
+        "from": "1967",
+        "until": "1968",
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_DIFFERENCE",
+          "GOALS_SCORED",
+          "LOTS"
+        ],
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg67.html"
+        ],
+        "confidence": "placeholder",
+        "notes": "2 points a win (Newell's 23 from 8 wins and 7 draws in 18, RSSSF arg67); the tie-break is not printed (placeholder D30)."
+      }
+    ],
+    "stages": [
+      {
+        "from": "1967",
+        "until": "1968",
+        "kind": "groups",
+        "groups": 1,
+        "groupSize": 10,
+        "legs": 2,
+        "qualify": 6,
+        "points": [
+          2,
+          1,
+          0
+        ],
+        "order": [
+          "POINTS",
+          "GOAL_DIFFERENCE",
+          "GOALS_SCORED",
+          "LOTS"
+        ],
+        "sources": [
+          "https://www.rsssf.org/tablesa/arg67.html",
+          "https://www.rsssf.org/tablesa/arg68.html"
+        ],
+        "confidence": "medium",
+        "notes": "One group of ten, home and away (18 matches a club, 90 in all, RSSSF arg67/arg68); the first six (qualify) play the Primera."
+      }
+    ]
+  },
+  {
     "id": "argentine-torneo-regional",
     "name": "Torneo Regional",
     "longName": "Torneo Regional of the Asociación del Fútbol Argentino (the interior leagues qualifier for the Nacional)",

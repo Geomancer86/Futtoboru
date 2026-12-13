@@ -30,7 +30,8 @@ import com.rndmodgames.futtoboru.engine.season.SplitYear;
  * <li>NAC67-02: no league champion, completion letter or prize before the Metropolitano's final (6 August 1967, later
  * when a zone match is postponed); the final's winner is the champion and takes the prize.</li>
  * <li>NAC67-01: no re-election vote in a pyramid that moves its clubs by the tables (the AFA's data): the Primera of
- * 1968 is 22 clubs, 20 of 1967's and Primera B's two promoted, and no club of C or D.</li>
+ * 1968 is 22 clubs of 1967's Primera and Primera B, and no club of C or D; FIX-NAC67-E: the Reclasificatorio's first
+ * six of its ten play it, the other four Primera B.</li>
  * </ul>
  * Days are pressed as the Continue button does; the run takes about ten minutes (long tier).
  */
@@ -90,7 +91,7 @@ class Nac67FixCareerTest {
                 }
             }
 
-            playTo(run, LocalDate.of(1968, 1, 10));
+            playTo(run, LocalDate.of(1968, 3, 10)); // FIX-NAC67-E: the Reclasificatorio is played before 1968
             for (Message m : run.game.getAllMessages()) {
                 assertTrue(m.getMessageType() == null || !m.getMessageType().startsWith("REELECTION"),
                         "no re-election in the AFA: " + m.getTitle());
@@ -104,17 +105,25 @@ class Nac67FixCareerTest {
             assertNotNull(next, "the Primera's 1968 season");
             List<Long> members = next.getParticipantClubsIds();
             assertEquals(22, members.size(), "Primera 1968 stays 22 (the AFA pyramid's data): " + members);
-            int stayed = 0;
-            int up = 0;
             for (Long id : members) {
-                if (primera67.contains(id)) {
-                    stayed++;
-                } else if (b67.contains(id)) {
-                    up++;
+                assertTrue(primera67.contains(id) || b67.contains(id), "nobody from C or D");
+            }
+            CompetitionEdition stage = null;
+            for (com.rndmodgames.futtoboru.data.Competition c : run.game.getAllLeagues()) {
+                if ("argentine-reclasificatorio".equals(c.getDataId()) && !c.getEditions().isEmpty()) {
+                    stage = c.getEditions().get(0);
                 }
             }
-            assertEquals(20, stayed, "two of 1967's Primera go down");
-            assertEquals(2, up, "Primera B's two come up, nobody from C or D");
+            assertNotNull(stage, "the 1967 Reclasificatorio is played");
+            assertEquals(10, stage.getFinalStandings().size(), "ten clubs, decided before 1968");
+            for (com.rndmodgames.futtoboru.data.LeagueStandingRow r : stage.getFinalStandings()) {
+                assertEquals(r.getPosition() <= 6, members.contains(r.getClubId()),
+                        "the Reclasificatorio's first six play the 1968 Primera: place " + r.getPosition());
+            }
+            for (Long id : primera67) {
+                assertTrue(members.contains(id) || stage.getParticipantClubsIds().contains(id),
+                        "a Primera club out of the stage stays");
+            }
         } finally {
             Career1965.finish();
             com.rndmodgames.futtoboru.engine.finances.CareerCurrency.useGame(null);
