@@ -341,6 +341,52 @@ public class LanguageModLoader {
 	 * @return
 	 */
 	public static String getValue(String key) {
+	    return countryWords(getValueRaw(key));
+	}
+
+	private static final java.util.regex.Pattern TRAINER_WORD =
+	        java.util.regex.Pattern.compile("\\b(?:([Aa])\\s+)?([Tt])rainer(s?)\\b");
+
+	/**
+	 * ARGMD-03: a country's word for the trainer ({@code word_trainer@<country>}, {@code word_trainers@<country>}): the
+	 * English "trainer" of any text reads as the country's own word while a career of that country is on (Argentine
+	 * text says "entrenador"; the head coach of 1965 is the "director t\u00e9cnico", keyed by hand). No key: the text as is.
+	 */
+	static String countryWords(String value) {
+	    if (value == null || value.indexOf("rainer") < 0) {
+	        return value;
+	    }
+	    java.util.function.Supplier<String> source = countrySource;
+	    String scope = source != null ? source.get() : countryScope;
+	    if (scope == null) {
+	        return value;
+	    }
+	    String one = lookup("word_trainer@" + scope);
+	    String many = lookup("word_trainers@" + scope);
+	    if (one == null) {
+	        return value;
+	    }
+	    java.util.regex.Matcher m = TRAINER_WORD.matcher(value);
+	    StringBuilder out = new StringBuilder();
+	    while (m.find()) {
+	        boolean plural = !m.group(3).isEmpty();
+	        String w = plural && many != null ? many : one;
+	        if (m.group(2).equals("T")) {
+	            w = Character.toUpperCase(w.charAt(0)) + w.substring(1);
+	        }
+	        // "a trainer" -> "an entrenador": the article of the new word (a vowel opens it)
+	        String art = m.group(1) == null ? "" : (m.group(1) + (isVowel(w.charAt(0)) ? "n " : " "));
+	        m.appendReplacement(out, java.util.regex.Matcher.quoteReplacement(art + w));
+	    }
+	    m.appendTail(out);
+	    return out.toString();
+	}
+
+	private static boolean isVowel(char c) {
+	    return "aeiouAEIOU".indexOf(c) >= 0;
+	}
+
+	private static String getValueRaw(String key) {
 	    // GP-15 (D80): a country's own words: "<key>@<country id>" wins over "<key>" while a career of that country is on
 	    java.util.function.Supplier<String> source = countrySource;
 	    String scope = source != null ? source.get() : countryScope;
@@ -351,13 +397,13 @@ public class LanguageModLoader {
 	    if (scope != null && rungNow != null && key.indexOf('@') < 0) {
 	        String both = key + "@" + scope + "@" + rungNow;
 	        if (hasValue(both)) {
-	            return getValue(both);
+	            return getValueRaw(both);
 	        }
 	    }
 	    if (scope != null && key.indexOf('@') < 0) {
 	        String scoped = key + "@" + scope;
 	        if (hasValue(scoped)) {
-	            return getValue(scoped);
+	            return getValueRaw(scoped);
 	        }
 	    }
 
@@ -367,7 +413,7 @@ public class LanguageModLoader {
 	    if (rung != null && key.indexOf('@') < 0) {
 	        String scoped = key + "@" + rung;
 	        if (hasValue(scoped)) {
-	            return getValue(scoped);
+	            return getValueRaw(scoped);
 	        }
 	    }
 
