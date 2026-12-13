@@ -15,7 +15,7 @@ import com.rndmodgames.futtoboru.data.Match;
  * FIX-ARG67R-D (ARG67R-01): an interior club (Talleres, Liga Cordobesa, 1967) fills its empty weeks with friendlies
  * (visits, tours, gate and guarantee), never on a league day.
  */
-@Tag("slow")
+@Tag("long")
 class FixArg67rDTests {
 
     /** placeholder band (D30): friendlies played by 31 May */
