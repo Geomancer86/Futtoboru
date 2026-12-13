@@ -209,9 +209,8 @@ class AiModernTests {
     }
 
     /**
-     * TAC66-27 (AI parity): AI clubs plan their corners on the modern sheet: most pick a routine (the set-up stays as
-     * usual until tuned), a side with a great header goes to the near post, the same club and season always pick the
-     * same, and an 1890 sheet
+     * TAC66-27 (AI parity): AI clubs plan their corners on the modern sheet: most pick a routine and a set-up, a side
+     * with a great header goes to the near post, the same club and season always pick the same, and an 1890 sheet
      * never gets either.
      */
     @Test
@@ -223,7 +222,7 @@ class AiModernTests {
             setUps += t.getStep("cornerDefence") != null ? 1 : 0;
         }
         assertTrue(routines > 20 && routines < 40, "most plan a corner routine, some leave it to the taker: " + routines);
-        assertEquals(0, setUps, "no corner set-up until zonal and man for man are tuned");
+        assertTrue(setUps > 20 && setUps < 40, "most pick a corner set-up: " + setUps);
 
         String step = null;
         for (int i = 0; i < 10 && step == null; i++) { // a club the plain draw leaves alone has no routine at all
@@ -236,9 +235,32 @@ class AiModernTests {
         assertEquals(played(club(950, "same-corners", "england", null), null, D1966).getStep("corners"),
                 played(club(951, "same-corners", "england", null), null, D1966).getStep("corners"));
 
+        // TAC66-27b: the set-up follows the squad: a side of headers defends zonal, a side of markers man for man
+        assertEquals("zonal", setUpOf("corners-headers", 970, 20f, 12f));
+        assertEquals("man", setUpOf("corners-markers", 980, 12f, 20f));
+
         Tactic old = played(club(960, "corners-1890", "england", null), null, D1890);
         assertNull(old.getStep("corners"));
         assertNull(old.getStep("cornerDefence"));
+    }
+
+    /**
+     * TAC66-27b: the corner set-up of the first of ten 1966 clubs whose every man has this heading and marking that
+     * the plain draw does not leave as usual (null if all ten are left so).
+     */
+    private static String setUpOf(String dataId, long id, float heading, float marking) {
+        for (int i = 0; i < 10; i++) {
+            Club c = club(id + i, dataId + "-" + i, "england", null);
+            for (Player p : c.getPlayers()) {
+                p.setHeading(heading);
+                p.setMarking(marking);
+            }
+            String s = played(c, null, D1966).getStep("cornerDefence");
+            if (s != null) {
+                return s;
+            }
+        }
+        return null;
     }
 
     private static Player man(Club club, Position position) {

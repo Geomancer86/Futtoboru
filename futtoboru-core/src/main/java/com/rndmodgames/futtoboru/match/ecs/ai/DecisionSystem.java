@@ -107,6 +107,8 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
     private final OffBallRole offBall;
     private final KeeperRole keeper;
     private final SetPieceRole setPiece;
+    /** TAC66-27b: the defending side's corner set-up in the first seconds of play. */
+    private final CornerSetUp setUp;
     /** B-08: the marking duties. */
     private final UnitDefence unit;
     /** B-09 / B-10: support spots, the goalmouth, carriers. */
@@ -131,6 +133,7 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
         this.offBall = new OffBallRole(c);
         this.keeper = new KeeperRole(c, reading);
         this.setPiece = new SetPieceRole(c, reading, offBall, keeper);
+        this.setUp = new CornerSetUp(c, onBall);
         this.unit = new UnitDefence(c);
         this.spots = new SupportSpots(c, reading);
         this.think = world.params().thinkEveryTicks;
@@ -394,6 +397,9 @@ public final class DecisionSystem extends EntitySystem implements SimSystem {
             return;
         }
         boolean passenger = c.injury[i] != null && c.injury[i].state == InjuryComponent.PASSENGER;
+        if (!passenger && setUp.think(i, tick, ourBall)) {
+            return; // TAC66-27b: his zone or his man while the corner is in the air
+        }
         int wanted = wantedRole(i, slot, tc, ourBall, passenger, tick);
         Role current = Role.of(brain.role);
         boolean interrupt = passenger || current != null && current.attacking() != ourBall
