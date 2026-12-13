@@ -13,7 +13,7 @@ import com.rndmodgames.futtoboru.engine.finances.BookMoney;
 import com.rndmodgames.futtoboru.engine.finances.WageBudget;
 
 /** FIX-ARG67R-14: the pack's stated socios are the club's draw, so dues do not drift to the row's base. */
-@Tag("slow")
+@Tag("long")
 class FixArg67r14Test {
     /** placeholder (D30): the share a budget may move with the season's own gates and socios */
     static final double BAND = 0.25;
