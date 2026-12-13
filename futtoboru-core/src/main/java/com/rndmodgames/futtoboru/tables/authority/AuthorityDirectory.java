@@ -34,6 +34,28 @@ public final class AuthorityDirectory {
      * @return every authority once, parents before the bodies under them; the bodies of one parent in country, level and
      *         name order. A body whose parent is not in the list (or a cycle) stands at the top.
      */
+    public static List<Entry> hierarchy(List<Authority> authorities, List<Competition> competitions,
+            java.time.LocalDate day) {
+        return hierarchy(alive(authorities, day), competitions);
+    }
+
+    /** FIX-REV3-ARG (REV3-12): the bodies not dissolved before {@code day} (all of them for a null day) */
+    public static List<Authority> alive(List<Authority> authorities, java.time.LocalDate day) {
+        if (authorities == null || day == null
+                || com.rndmodgames.futtoboru.system.DatabaseLoader.getInstance() == null) {
+            return authorities;
+        }
+        List<Authority> out = new ArrayList<>();
+        for (Authority a : authorities) {
+            java.time.LocalDate end = a == null ? null : com.rndmodgames.futtoboru.system.DatabaseLoader
+                    .getInstance().getAuthorityDissolved(a.getDataId());
+            if (end == null || day.isBefore(end)) {
+                out.add(a);
+            }
+        }
+        return out;
+    }
+
     public static List<Entry> hierarchy(List<Authority> authorities, List<Competition> competitions) {
         List<Entry> out = new ArrayList<>();
         if (authorities == null) {

@@ -866,6 +866,11 @@ public class DatabaseLoader {
         return competitionDataId == null ? null : competitionAuthorities.get(competitionDataId);
     }
 
+    /** FIX-REV3-ARG (REV3-12): the day authority {@code dataId} was dissolved (authorities.json), or null while it lives */
+    public java.time.LocalDate getAuthorityDissolved(String dataId) {
+        return dataId == null ? null : authorityDissolved.get(dataId);
+    }
+
     /**
      * ARG-PLAY-7: the day the authority of a competition (competitions.json {@code authority}) was dissolved
      * (authorities.json {@code dissolved}: the 1891 Argentine league's body, 1892), or null: from then on its league

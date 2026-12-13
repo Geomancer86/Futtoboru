@@ -105,17 +105,12 @@ public class HistoryScreenTable extends VisTable {
     }
 
     /**
-     * ENGREV-08: the same, but when the career country's newest table is older than the season before the current one
-     * (a 1965 career whose country has no table since 1925-26), the screen opens on the newest table of any country,
-     * the most recent season there is. {@code currentStartYear} 0 skips this.
+     * FIX-REV3-ARG (REV3-05, replaces ENGREV-08): the screen never opens on another country's table (an England 1925-26
+     * table in an Argentine 1965 career): the career country's newest real table, else its newest cup, else none.
+     * {@code currentStartYear} is kept for the callers and no longer decides.
      */
     public static HistoryEntry defaultSelection(List<HistoryEntry> list, String home, int currentStartYear) {
-        HistoryEntry own = defaultSelection(list, home);
-        if (currentStartYear <= 0 || home == null || (own != null && own.startYear >= currentStartYear - 1)) {
-            return own;
-        }
-        HistoryEntry any = firstWithDetail(list);
-        return any != null && (own == null || any.startYear > own.startYear) ? any : own;
+        return defaultSelection(list, home);
     }
 
     private static HistoryEntry firstWithDetail(List<HistoryEntry> list) {

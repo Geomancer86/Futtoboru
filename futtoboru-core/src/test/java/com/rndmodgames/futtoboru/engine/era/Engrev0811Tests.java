@@ -30,7 +30,8 @@ class Engrev0811Tests extends BaseTest {
     void historyOpensOnTheMostRecentSeasonWhenTheHomeCountryIsFarBehind() {
         HistoryEntry old = entry("1925-26", 1925, "a");
         HistoryEntry recent = entry("1964-65", 1964, "b");
-        assertSame(recent, HistoryScreenTable.defaultSelection(List.of(recent, old), "a", 1965));
+        // FIX-REV3-ARG: never another country's table, however recent
+        assertSame(old, HistoryScreenTable.defaultSelection(List.of(recent, old), "a", 1965));
         assertSame(old, HistoryScreenTable.defaultSelection(List.of(old), "a", 1965));
         assertSame(old, HistoryScreenTable.defaultSelection(List.of(recent, old), "a", 1926), "home is current enough");
     }
