@@ -2040,3 +2040,4 @@
 - 2026-12-13 WS PM · INFRA · fast-tier Maven limit 70 -> 100 min (VM shares WS CPU with 5 lanes; #581 hit 70 min at 1,591 tests).
 - 2026-12-13 WS PM · CLAIM · TAC-UI-AUDIT-2, REV-ARG65-MD.
 - 2026-12-13 WS PM · MERGE · ws/FIX-REV88-E (10 visitor entries no longer counted as friendlies; 11 Lately de-duped, report sky from the preview cut-offs (MatchReport.skyKey); 12 digest dated at its last item (InboxBudget.redate); 09 partial: Finances notes explain the wage row v committee budget and what Expenditure holds, gate book says 'taken' is gross) -> card REV88-09b (one reckoning + the 4d letter).
+- 2026-12-13 WS PM · CLAIM · FIX-REV88-09b.
