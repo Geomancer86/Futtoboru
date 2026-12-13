@@ -7,11 +7,17 @@
         "They finished second in 1897-98 with 33 points, behind Southampton, and again in 1898-99 and 1900-01. In 1900 they amalgamated with Bedminster, whose ground was Ashton Gate.",
         "In 1901 Bristol City won a ballot to enter the Football League Second Division; their first League match, on 7 September 1901, was a 2-0 win over Blackpool."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1901-06-30",
+        "1901-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Bristol_City_F.C.",
         "https://en.wikipedia.org/wiki/1897%E2%80%9398_Southern_Football_League",
         "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
-      ]
+      ],
+      "hookFrom": "1901-12-31"
     }
   }
 }

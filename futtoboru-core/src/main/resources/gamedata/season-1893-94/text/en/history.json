@@ -6,6 +6,10 @@
         "Dundee was formed in 1893 by merging East End and Our Boys to seek election to the Scottish League. Its first League game was a 3-3 draw with Rangers at West Craigie Park on 12 August 1893; it played at Carolina Port until moving to Dens Park in 1899.",
         "Runners-up in 1902-03 (only 12 goals conceded, fewest by a British club in a full season), 1906-07 and 1908-09, Dundee won its first trophy in 1910, the Scottish Cup, beating Clyde in a final that needed two replays."
       ],
+      "historyFrom": [
+        "1899-12-31",
+        "1910-12-31"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Dundee_F.C.",
         "https://en.wikipedia.org/wiki/1910_Scottish_Cup_final"
@@ -16,6 +20,10 @@
       "history": [
         "Trinity Recreationists were formed in 1873 by the vicar of Holy Trinity, the Reverend George Hodgkinson, and moved to the Northolme in 1884. They joined the Midland League in 1889 and in 1890-91 won it with 24 points from 18 games.",
         "They were runners-up to Rotherham Town a year later."
+      ],
+      "historyFrom": [
+        "1888-01-01",
+        "1888-01-01"
       ],
       "sources": [
         "https://en.wikipedia.org/wiki/Gainsborough_Trinity_F.C.",
@@ -29,11 +37,17 @@
         "They were in the first Southern League Division One of 1894 and finished fifth of nine. Professional from 1895, they built Elm Park, which opened on 5 September 1896 and was their home for 102 years.",
         "In the Southern League they stayed in the top flight through the period, with a best of fourth in 1895-96, 1899-1900 and a drop to ninth in 1900-01."
       ],
+      "historyFrom": [
+        "1888-01-01",
+        "1896-12-31",
+        "1901-06-30"
+      ],
       "sources": [
         "https://en.wikipedia.org/wiki/Reading_F.C.",
         "https://en.wikipedia.org/wiki/1895%E2%80%9396_Southern_Football_League",
         "https://en.wikipedia.org/wiki/1900%E2%80%9301_Southern_Football_League"
-      ]
+      ],
+      "hookFrom": "1895-12-31"
     }
   }
 }
