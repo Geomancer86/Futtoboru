@@ -87,7 +87,12 @@ public final class CompetitionStand {
 
     /** the club's next unplayed league match of {@code league} on or after {@code today} (null: none) */
     public static Match nextLeagueMatch(SaveGame game, League league, Club own, LocalDateTime today) {
-        Long id = Leagues.competitionIdOf(game, league);
+        Match byId = nextLeagueMatch(game, league, own, today, Leagues.competitionIdOf(game, league));
+        // REV-NAC67: a division whose year has two competition ids (Metropolitano, Nacional) carries the sibling's id
+        return byId != null ? byId : nextLeagueMatch(game, league, own, today, null);
+    }
+
+    private static Match nextLeagueMatch(SaveGame game, League league, Club own, LocalDateTime today, Long id) {
         Match next = null;
         for (Match m : own.getScheduledMatches() == null ? List.<Match>of() : own.getScheduledMatches()) {
             if (m == null || m.getMatchDateTime() == null || Boolean.TRUE.equals(m.getIsPlayed()) || m.getMatchType() == null || m.getMatchType() != Match.LEAGUE_MATCH
