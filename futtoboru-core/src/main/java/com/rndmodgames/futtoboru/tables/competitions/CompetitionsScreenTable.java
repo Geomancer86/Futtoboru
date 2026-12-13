@@ -264,6 +264,11 @@ public class CompetitionsScreenTable extends VisTable {
             addRows(cupTable, shownCups, grouping);
         }
 
+        VisTable upcoming = upcomingCard(leagues, today); // NAC67-04: a competition of the season not begun yet
+        if (upcoming != null) {
+            cards.with(upcoming);
+        }
+
         VisTable leaders = leadersCard(leagues); // RES-04b: who leads each league now
         if (leaders != null) {
             cards.with(leaders);
@@ -367,6 +372,30 @@ public class CompetitionsScreenTable extends VisTable {
     private static final int LEADERS_MAX = 8;
 
     /** RES-04b: each league's leader on the game's day (club link, points, games played); null while no game is played */
+    /** NAC67-04: the card of the competitions to come (name, start date, how clubs qualify), or null when none */
+    public static final String UPCOMING_CARD = "competitions-upcoming";
+
+    private VisTable upcomingCard(List<League> leagues, java.time.LocalDate today) {
+        List<CompetitionUpcoming.Row> rows = CompetitionUpcoming.rows(currentGame, leagues, today);
+        if (rows.isEmpty()) {
+            return null;
+        }
+        VisTable card = new VisTable();
+        card.setName(UPCOMING_CARD);
+        card.top().left();
+        card.add(CompetitionUi.heading(LanguageModLoader.getValue("nac67_upcoming_heading"))).growX()
+            .padBottom(UiTheme.space("xs")).row();
+        for (CompetitionUpcoming.Row r : rows) {
+            card.add(new WrapLabel(r.name() + ": " + LanguageModLoader.format("nac67_upcoming_opens",
+                dateFormat().format(r.opens())))).left().growX().minWidth(UiTheme.space("none")).row();
+            WrapLabel why = new WrapLabel(r.why(), UiTheme.style("label.small"));
+            why.setColor(UiTheme.color("text.secondary"));
+            why.setName(DETAIL_PREFIX + r.name());
+            card.add(why).left().growX().minWidth(UiTheme.space("none")).row();
+        }
+        return card;
+    }
+
     private VisTable leadersCard(List<League> leagues) {
         VisTable card = null;
         int shown = 0;

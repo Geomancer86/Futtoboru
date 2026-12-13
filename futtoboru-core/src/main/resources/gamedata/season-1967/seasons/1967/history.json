@@ -1,0 +1,19 @@
+[
+  {
+    "id": "history-league-table-1966-argentine-primera-division",
+    "kind": "other",
+    "date": "1966",
+    "clubs": [
+      "racing-club-avellaneda",
+      "river-plate-buenos-aires"
+    ],
+    "summary": "1966 Argentine Primera Division, the first two places (position, club): 1 racing-club-avellaneda; 2 river-plate-buenos-aires.",
+    "competition": "argentine-primera-division",
+    "confidence": "medium",
+    "sources": [
+      "https://en.wikipedia.org/wiki/1967_Copa_Libertadores",
+      "https://www.rsssf.org/tablesa/arg66.html"
+    ],
+    "notes": "NAC67-03 (D85): the 1966 champion and runner-up, read by the Libertadores 1967's entry (a 1967 start never plays 1966). Reference only (D17); the full table is not in the 1967 world."
+  }
+]

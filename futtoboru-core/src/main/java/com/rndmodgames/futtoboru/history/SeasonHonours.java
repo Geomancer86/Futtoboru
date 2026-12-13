@@ -79,7 +79,7 @@ public final class SeasonHonours {
         return false;
     }
 
-    private static final Pattern SEASON = Pattern.compile("(\\d{4})-\\d{2}");
+    private static final Pattern SEASON = Pattern.compile("(\\d{4})(?:-\\d{2})?");
 
     /**
      * FIX-SCO65-A (SCO65-03): the final table of {@code competition} (a game competition id) in the season starting
