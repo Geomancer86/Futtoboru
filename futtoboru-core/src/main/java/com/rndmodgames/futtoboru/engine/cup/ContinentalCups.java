@@ -1001,7 +1001,11 @@ public final class ContinentalCups {
                 return new ArrayList<>();
             }
             int year = ContinentalSeasonKeys.startYear(seasonKey);
-            if (year >= SeasonCalendar.defaultStartYearOf(game.getGameStartDate().toLocalDate())) {
+            // NAC67-03: the start's season on the competition's own country calendar (a calendar-year league's 1 Jan 1967
+            // start is season 1967, not the split reckoning's 1966)
+            League own = Leagues.byDataId(game, competition);
+            String country = own != null ? own.getCountryDataId() : null;
+            if (year >= SeasonCalendar.startYearOf(game.getGameStartDate().toLocalDate(), country)) {
                 return new ArrayList<>();
             }
             return new ArrayList<>(cup ? com.rndmodgames.futtoboru.history.SeasonHonours.finalists(gameData, competition, year)
