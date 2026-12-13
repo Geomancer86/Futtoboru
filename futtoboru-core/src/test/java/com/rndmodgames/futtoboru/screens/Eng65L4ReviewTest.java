@@ -41,7 +41,7 @@ import com.rndmodgames.futtoboru.ui.UiScale;
  * REV-ENG65-L4: dumps the text of every main screen and the inbox of a Fourth Division 1965-66 career (Lincoln City, Darlington)
  * months in, to target/eng65-l4/*.txt, for a human review of words, era and money. Not an assertion test.
  */
-@Tag("slow")
+@Tag("long")
 class Eng65L4ReviewTest {
 
     private static final long SEED = 1965L;
