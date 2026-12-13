@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| ASM-24 (clean tools: open accounts, independent referees, fair tender, licensing; a clean president can win), FIX-DATA-1213 (4 tools/data reds: 1965 pack rebuild, pool regions, pesos, export sample), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/ASM-24`, `ws/FIX-DATA-1213`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
+| ASM-24 (clean tools: open accounts, independent referees, fair tender, licensing; a clean president can win), TAC66-27 (ECS planned set pieces: routines by tree, near/far-post runs), TAC66-26 (fluid interchange, from b3/TAC66-26) | WS (PM, resumed 13 Dec after the credit reset) | `ws/ASM-24`, `ws/TAC66-27`, `ws/TAC66-26` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
