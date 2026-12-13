@@ -25,7 +25,7 @@ class NationalIdentityTest {
     void england1966IsOfferedOnTheNationalDeskAndAppliesItsShape() {
         AiLeanings data = AiLeanings.loadDefault();
         assertTrue(data.isSide("side-england"));
-        LocalDate day = LocalDate.of(1966, 7, 15);
+        LocalDate day = LocalDate.of(1966, 3, 1);
         List<PlayLike.Entry> national = PlayLike.entries(data, day, "england", NationalIdentityTest::info, true);
         PlayLike.Entry e = national.stream().filter(x -> x.clubId().equals("side-england")).findFirst().orElseThrow();
         assertEquals(PlayLike.State.AVAILABLE, e.state());
@@ -38,7 +38,7 @@ class NationalIdentityTest {
         Tactic t = new Tactic(null, "x", null, day.atStartOfDay());
         int season = TacticContext.seasonOf(day.atStartOfDay());
         PlayLike.apply(t, e.identity(), null, null, season, "england", TacticCatalogue.loadDefault());
-        assertEquals(TeamShape.FOUR_FOUR_TWO, t.getShape());
+        assertEquals(TeamShape.FOUR_THREE_THREE, t.getShape());
         assertEquals("centre", t.getStep("wings"));
     }
 

@@ -199,13 +199,13 @@
     },
     {
       "side": "side-england",
-      "from": "1966-07-01",
+      "from": "1966-01-01",
       "until": "1966-12-31",
-      "shape": "FOUR_FOUR_TWO",
+      "shape": "FOUR_THREE_THREE",
       "settings": {"wings": "centre"},
-      "tags": ["wingless", "narrow", "midfield workers"],
+      "tags": ["narrow, wingless", "wingless", "narrow", "midfield workers"],
       "roles": ["holding"],
-      "source": {"tag": "M", "ref": "en.wikipedia Alf Ramsey: 'In a distinct break with common practice of the day, he used a narrow formation that led to his England side being dubbed \"The Wingless Wonders\"'; knockout rounds 4-3-1-2 with Nobby Stiles and Bobby Charlton in the centre (NAT-IDENT; nearest catalogue shape 4-4-2, the reading into steps is a placeholder, D30)"}
+      "source": {"tag": "M", "ref": "en.wikipedia Alf Ramsey: 'In a distinct break with common practice of the day, he used a narrow formation that led to his England side being dubbed \"The Wingless Wonders\"'; knockout rounds 4-3-1-2 with Nobby Stiles and Bobby Charlton in the centre (NAT-IDENT; the groups' 4-3-3 is the catalogue's nearest shape (4-3-1-2 is not offered), narrow and wingless; the reading into steps is a placeholder, D30)"}
     },
     {
       "side": "side-west-germany",
