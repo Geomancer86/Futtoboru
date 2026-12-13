@@ -1020,6 +1020,12 @@ SPECS = {
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                     "seizeShare": ("num", False), "creditEndsAtStep": ("int", False), "strikeCap": ("int", False),
                     "sources": ("strs", True), "notes": ("str", False)},
+    # ASM-24 (D89): a clean tool of a president; no person either
+    "clean_tool": {"id": ("str", True), "kind": ("str", True), "channel": ("str", True), "costMandate": ("int", True),
+                   "exposureCut": ("num", False), "cover": ("num", True), "paybackMonths": ("int", True),
+                   "paybackMandate": ("int", True), "paybackTrust": ("num", False), "costPence": ("int", False), "country": ("ref:country", False),
+                   "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
+                   "sources": ("strs", True), "notes": ("str", False)},
     "language_use": {"id": ("str", True), "name": ("str", True), "value": ("num", True), "unit": ("str", True),
                      "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False)},
     # CAREER-07: a secretary's background (starting differences, placeholder values)
@@ -1590,6 +1596,7 @@ PACK_FILES = {
     "politics/advisors.json": ("advisor_rule", None),
     "politics/temptations.json": ("temptation", None),
     "politics/consequences.json": ("consequence", None),
+    "politics/clean_tools.json": ("clean_tool", None),
     "club/stature.json": ("stature_tuning", None),
     "club/board_traits.json": ("stature_tuning", None),
     "detail/presets.json": ("detail_preset", None),
@@ -1664,7 +1671,7 @@ def check_record(rec, spec_name: str, where: str, rep: Report, refs: list):
     if not isinstance(rec, dict):
         rep.error(where, f"expected an object, got {type(rec).__name__}")
         return
-    if spec_name in ("temptation", "consequence"):  # ASM-21/23: no person field, named in the message
+    if spec_name in ("temptation", "consequence", "clean_tool"):  # ASM-21/23: no person field, named in the message
         for k in rec:
             if k.lower() in TEMPTATION_PERSON_FIELDS:
                 rep.error(where, f"a {spec_name} names no person (`{k}`)")
