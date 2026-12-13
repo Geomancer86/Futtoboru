@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-REV88-09b (one 1888 wage reckoning; the 4d gate letter sum), TAC-UI-AUDIT-2 (every tactics feature reachable on the tactics screens after tactics round 2: corner set-ups, roles, Play like, lab tactics import), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REV88-09b`, `ws/TAC-UI-AUDIT-2`, `ws/REV-ARG65-MD`, `ws/FIX-SCO65-A`, `ws/TAC66-27b` | 2026-12-13 |
+| FIX-REV88-09b (one 1888 wage reckoning; the 4d gate letter sum), TACUI-01 (headless audit of the national tactic sheet via NationalStandIn, 1965 + 1888, tactic file import), REV-ARG65-MD (Argentina 1965 match days after today's engine/officials changes: Boca, ECS + instant, ticker, reports; bugs as cards), FIX-SCO65-A (SCO65-03/05: Scottish European entries, Kilmarnock champions last: Scottish strength),  | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REV88-09b`, `ws/TACUI-01`, `ws/REV-ARG65-MD`, `ws/FIX-SCO65-A`, `ws/TAC66-27b` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)
