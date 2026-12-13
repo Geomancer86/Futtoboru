@@ -578,7 +578,9 @@ public class GameData {
                 // W65-10 (WORLD_1965 §5.2): an L1 AI-only club and the sourced stars its generated squad is built around
                 "aiOnly", "bool", "stars", "refs:person",
                 // W65-15 (WORLD_1965 Q2): the states the club played for by date, when its successors are ambiguous
-                "stateHistory", "list:club_state");
+                "stateHistory", "list:club_state",
+                // FILLER-FLAG: a generated club the sources do not name (set by the builder that made it)
+                "generated", "bool");
         spec("club_state", "from", "date", "until", "date", "country", "ref:country!");
         // PLACE-01 (D61 F7): a town or city with its population by year (docs/DATA_MODEL.md "Places"); same as validate.py
         spec("place", "id", "str!", "name", "str!", "kind", "enum:place_kind!", "area", "ref:area", "country",

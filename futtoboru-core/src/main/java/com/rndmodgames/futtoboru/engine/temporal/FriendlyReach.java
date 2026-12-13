@@ -78,12 +78,10 @@ public final class FriendlyReach {
         return d == null ? null : d.body();
     }
 
-    /** the note a start pack's generated cup-qualifying entrant carries (build_start_pack.py, FA-QUAL65) */
-    static final String FILLER_NOTE = "a generated";
-
     /**
      * FIX-L4-MISC (L4-08): true for a generated filler club (a cup-qualifying entrant the sources do not name): friendlies
-     * come from real clubs in the data, never from these. False when the club or its record is unknown.
+     * come from real clubs in the data, never from these. False when the club or its record is unknown. FILLER-FLAG: the
+     * record's {@code generated} flag (set by the builder that made the club), never its note text.
      */
     public static boolean isFiller(Club c) {
         com.rndmodgames.futtoboru.system.DatabaseLoader db = com.rndmodgames.futtoboru.system.DatabaseLoader
@@ -91,10 +89,12 @@ public final class FriendlyReach {
         if (c == null || c.getDataId() == null || db == null || db.getGameData() == null) {
             return false;
         }
-        com.rndmodgames.futtoboru.system.data.DataRecord r = db.getGameData()
-                .get(com.rndmodgames.futtoboru.system.data.GameData.CLUB, c.getDataId());
-        String notes = r == null ? null : r.str("notes");
-        return notes != null && notes.startsWith("FA-QUAL65: " + FILLER_NOTE);
+        return isFiller(db.getGameData().get(com.rndmodgames.futtoboru.system.data.GameData.CLUB, c.getDataId()));
+    }
+
+    /** FILLER-FLAG: true when the club record carries {@code generated: true} */
+    static boolean isFiller(com.rndmodgames.futtoboru.system.data.DataRecord r) {
+        return r != null && Boolean.TRUE.equals(r.bool("generated", false));
     }
 
     /** SCO65-04 (placeholder, D30): the share of foreign-but-in-reach pairings an AI club's friendly search accepts, per day */

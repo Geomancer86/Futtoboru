@@ -1425,9 +1425,10 @@ def build(season: str, pack: str, root: Path, staging: Path, follow_on: bool = F
             if p_.is_dir():
                 names_ |= {r.get("name") for r in _read(p_ / "clubs.json") or []
                            if isinstance(r, dict) and not str(r.get("id", "")).startswith("nl65-")}
-        have_club = {r["id"] for r in added["club"]}
         _EXTRA_CLUBS[:] = fa_qualifying.apply(season_rec, league_clubs(season_rec, comps_), names_)
-        added["club"] += [c for c in _EXTRA_CLUBS if c["id"] not in have_club]
+        # FILLER-FLAG: the builder's own generated record wins over a held copy (a new field reaches the pack)
+        fresh = {c["id"] for c in _EXTRA_CLUBS}
+        added["club"] = [r for r in added["club"] if r["id"] not in fresh] + list(_EXTRA_CLUBS)
 
     # top up every squad (and every participant without one) to an eleven on the start day
     participants = []

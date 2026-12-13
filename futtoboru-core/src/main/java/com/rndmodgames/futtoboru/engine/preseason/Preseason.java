@@ -223,7 +223,7 @@ public final class Preseason {
      */
     static boolean trainingSettled(Context c) {
         ClubTraining t = c.club().getTraining();
-        return (t != null && (t.isChosen() || t.isSettled()))
+        return (t != null && ((t.isChosen() && !t.isTrainerWeek()) || t.isSettled())) // SHEET-ECS: not the trainer's
                 || com.rndmodgames.futtoboru.engine.inbox.TrainingDelegate.isDelegated(c.game(), c.club());
     }
 
