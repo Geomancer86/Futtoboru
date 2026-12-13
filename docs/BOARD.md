@@ -9,7 +9,7 @@ Claims, file locks and what is ready to take. **Only the PM of each machine edit
 ## Open claims
 | Item | Machine | Branch | Since |
 |---|---|---|---|
-| FIX-REV88-A (REV88-02/03/06: club history and trip precedents gated by the game date, pre-season hub strength line), TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/FIX-REV88-A`, `ws/TAC66-27b`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
+| REV-ARG67 (D85 review: a 1967 interior career (Talleres/Belgrano) through the regional league and the Nacional route, from screen dumps; bugs and QoL as cards), FIX-REV88-A (REV88-02/03/06: club history and trip precedents gated by the game date, pre-season hub strength line), TAC66-27b (defending corner set-ups: zone defenders win the ball, then reopen zonal / man for man and AI picks), FIX-REV3-MONEY (REV3-01/02/07/08 wage budget, vote limit, finance words agree), FIX-FOULS65 (MATCHREV-02: ECS foul flood in 1965 watched matches + ticker throttles routine fouls) | WS (PM, resumed 13 Dec after the credit reset) | `ws/REV-ARG67`, `ws/FIX-REV88-A`, `ws/TAC66-27b`, `ws/FIX-REV3-MONEY`, `ws/FIX-FOULS65` | 2026-12-13 |
 | Research track (D42/D61): research PM folds R-lanes into `research` | WORKSTATION | `research` | 2026-12-01 |
 
 ## B3 next (BOOK3PRO's own queue; producer: B3 pulls without waiting; claim in the table above first)

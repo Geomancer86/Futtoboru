@@ -2004,3 +2004,4 @@
 - 2026-12-13 WS PM · CLAIM · FIX-LEFTOVERS-1213 (leftovers of FIX-MATCHREV and FIX-NATREV-A).
 - 2026-12-13 WS PM · MERGE · ws/REV-1888 (Eng88ReviewDumpTest slow, Preston+Everton Apr-Jul 1888, no crash/raw key/1965 words; fixed trainer-note case, 'Cost to the club: nothing.', Home attendance 4,250). Cards REV88-01..06 -> CLAIM FIX-REV88-A (02/03/06); 01/04/05 queued behind FIX-REV3-MONEY (same files).
 - 2026-12-13 WS PM · MERGE · ws/FIX-LEFTOVERS-1213 (neutral 1965 crews: flag voice lines _ln in ticker + report (en_uk/en_us/sp), same variant count; 'match proposed' = FamilyLife marriage letter, personal, kept). New card MATCHREV-06 (engine flag lean on neutral linesmen) after FIX-FOULS65.
+- 2026-12-13 WS PM · CLAIM · REV-ARG67 (D85 first: review of the 1967 interior start).
