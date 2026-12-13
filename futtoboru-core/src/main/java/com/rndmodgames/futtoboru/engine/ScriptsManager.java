@@ -538,6 +538,7 @@ public class ScriptsManager {
                     if (seasonStart.toLocalDate().isBefore(calendar.leagueOpening())) {
                         seasonStart = calendar.leagueOpening().atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
                     }
+                    seasonStart = welcomeStart(seasonStart, firstLeagueDay, currentGame.getGameDate()); // REV-SCO65
                     java.time.LocalDateTime seasonEnd = calendar.leagueClosing()
                             .atTime(com.rndmodgames.futtoboru.engine.temporal.SeasonCalendar.KICK_OFF);
                     
@@ -829,7 +830,9 @@ public class ScriptsManager {
             com.rndmodgames.futtoboru.engine.messages.MessageManager messageManager = 
                 gameInstance.getGameEngine().getMessageManager();
             
-            if (messageManager != null) {
+            Club mineForCup = currentGame.getCurrentClub();
+            if (messageManager != null && (mineForCup == null
+                    || com.rndmodgames.futtoboru.engine.cup.NationalCups.member(currentGame, cup, mineForCup))) { // REV-SCO65: no FA Cup news for a Scottish club
                 // Creation Announcement
                 com.rndmodgames.futtoboru.data.Message creationMsg = new com.rndmodgames.futtoboru.data.Message();
                 creationMsg.setCategory(com.rndmodgames.futtoboru.data.MessageCategory.CUP);
@@ -852,6 +855,15 @@ public class ScriptsManager {
         script.setIsExecuted(true);
         Log.info(Log.ENGINE_SCRIPTS, "CUP CREATION SUCCESSFUL!");
         Log.info(Log.ENGINE_SCRIPTS, "========================================");
+    }
+
+    /**
+     * REV-SCO65: the opening the league welcome names is the day of the first fixture just generated (Scotland's
+     * opens on a Wednesday, the 25th, before the Saturday rhythm), not the calendar's Saturday; none yet: as given.
+     */
+    static java.time.LocalDateTime welcomeStart(java.time.LocalDateTime calendarOpening,
+            java.time.LocalDateTime firstLeagueDay, java.time.LocalDateTime today) {
+        return firstLeagueDay != null && today != null && firstLeagueDay.isAfter(today) ? firstLeagueDay : calendarOpening;
     }
 
     /**

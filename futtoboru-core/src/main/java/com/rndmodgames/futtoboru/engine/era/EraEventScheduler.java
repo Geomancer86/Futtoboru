@@ -57,6 +57,9 @@ public final class EraEventScheduler {
             if (e.silent()) {
                 continue; // DC-06w2: an engine-only row (a placeholder era boundary) is never news
             }
+            if (!reachesClub(game, e)) {
+                continue; // REV-SCO65: another country's league rule is no news for this club
+            }
             Message m = build(e, today);
             messages.deliverMessage(m);
             out.add(m);
@@ -87,6 +90,33 @@ public final class EraEventScheduler {
         for (String c : e.competitions()) {
             String of = EraRules.competitionScope(c)[0];
             if (of == null || of.equals(country)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    /**
+     * REV-SCO65: an event scoped to competitions only (the Football League's one substitute) is for the clubs of those
+     * competitions' country; the club's own country or its league's counts. A club-less desk, an event scoped to
+     * countries (news of abroad) or a competition of no known country reaches everyone, as before.
+     */
+    static boolean reachesClub(SaveGame game, EraProfile.Event e) {
+        com.rndmodgames.futtoboru.data.Club club = game.getCurrentClub();
+        if (club == null || !e.countries().isEmpty() || e.competitions().isEmpty()) {
+            return true;
+        }
+        java.util.Set<String> mine = new java.util.HashSet<>();
+        if (club.getCountry() != null && club.getCountry().getDataId() != null) {
+            mine.add(club.getCountry().getDataId());
+        }
+        com.rndmodgames.futtoboru.data.League league = com.rndmodgames.futtoboru.engine.season.Leagues.of(game, club);
+        if (league != null && league.getCountryDataId() != null) {
+            mine.add(league.getCountryDataId());
+        }
+        for (String c : e.competitions()) {
+            String country = EraRules.competitionScope(c)[0];
+            if (country == null || mine.isEmpty() || mine.contains(country)) {
                 return true;
             }
         }
