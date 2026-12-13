@@ -335,6 +335,11 @@ public final class FormatProposal {
         }
         String id = Leagues.dataIdOf(game, leagues.get(0));
         int fromYear = Committee.season(day) + 1;
+        // REV-ASM: Historical keeps a competition's sourced sizes (they change only through HistBlock, ASM-19); the AI tables where no dated size exists
+        if (!living(game) && com.rndmodgames.futtoboru.engine.season.ReElectionManager.dataSize(game, leagues.get(0),
+                day.plusYears(1)) != null) {
+            return null;
+        }
         Integer rowSize = sizeFor(game, id, fromYear);
         int base = rowSize != null ? rowSize : leagues.get(0).getLeagueClubs().size();
         double sum = 0;

@@ -393,8 +393,7 @@ public final class Exposure {
                             k == null ? kindId : kindWord(k.kind()))
                     : LanguageModLoader.format("asm22_why_check", channelWord);
             String text = LanguageModLoader.format("asm22_exposed_text", bodyName, channelWord) + "\n\n" + why + "\n"
-                    + LanguageModLoader.format("mandate_now", LanguageModLoader.getValue(
-                            Mandate.levelKey(Mandate.stars(game, bodyId, who))));
+                    + LanguageModLoader.format("mandate_now", Mandate.words(Mandate.stars(game, bodyId, who)));
             out.add(Presidency.letter(MSG_EXPOSED, bodyId,
                     LanguageModLoader.format("asm22_exposed_title", bodyName, channelWord), text, how, today));
             out.add(Presidency.letter(MSG_PRESS, bodyId, LanguageModLoader.format("asm22_press_title", bodyName),

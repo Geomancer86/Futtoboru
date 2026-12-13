@@ -140,18 +140,27 @@ public final class Blocs {
      * present (an empty list when no club qualifies). Pure: nothing is drawn.
      */
     static Map<String, List<Long>> compute(Table table, String country, List<Club> clubs, LocalDate day) {
+        return compute(table, country, clubs, day, c -> c.getCurrentLeague().getLevel() == null ? Integer.MAX_VALUE
+                : c.getCurrentLeague().getLevel());
+    }
+
+    /** as {@link #compute(Table, String, List, LocalDate)} with the division of a club read by {@code level} (REV-ASM: a pyramid's zones carry no own level) */
+    static Map<String, List<Long>> compute(Table table, String country, List<Club> clubs, LocalDate day,
+            java.util.function.ToIntFunction<Club> level) {
         int year = day.getYear();
         List<Club> sorted = new ArrayList<>();
         for (Club c : clubs) {
-            if (c != null && c.getId() != null && c.getCurrentLeague() != null && c.getCurrentLeague().getLevel() != null) {
+            if (c != null && c.getId() != null && c.getCurrentLeague() != null && level.applyAsInt(c) != Integer.MAX_VALUE) {
                 sorted.add(c);
             }
         }
         sorted.sort(Comparator.comparing(Club::getId));
-        Map<Long, Integer> statureRank = rank(sorted, c -> -ClubStature.points(c));
+        // REV-ASM: a modern start caps every stature at the era ceiling (all equal), so ties go to the bigger ground
+        Map<Long, Integer> statureRank = rank(sorted, c -> -ClubStature.points(c),
+                c -> c.getStadium() == null || c.getStadium().getCapacity() == null ? 0 : -c.getStadium().getCapacity());
         Map<Long, Integer> balanceRank = rank(sorted,
                 c -> c.getClubBalance() == null ? 0 : -c.getClubBalance().doubleValue());
-        Long capital = capitalRegion(sorted);
+        Long capital = capitalRegion(sorted, level);
         Map<String, List<Long>> out = new LinkedHashMap<>();
         for (String bloc : table.kinds(country, year)) {
             List<Row> rules = table.rulesOf(bloc, country, year);
@@ -162,7 +171,7 @@ public final class Blocs {
                     double v;
                     switch (r.criterion) {
                     case "division":
-                        v = c.getCurrentLeague().getLevel();
+                        v = level.applyAsInt(c);
                         break;
                     case "stature-rank":
                         v = statureRank.get(c.getId());
@@ -209,8 +218,13 @@ public final class Blocs {
 
     /** 1-based rank of every club by ascending key (ties by id, the list is in id order). */
     private static Map<Long, Integer> rank(List<Club> clubs, java.util.function.ToDoubleFunction<Club> key) {
+        return rank(clubs, key, c -> 0);
+    }
+
+    private static Map<Long, Integer> rank(List<Club> clubs, java.util.function.ToDoubleFunction<Club> key,
+            java.util.function.ToDoubleFunction<Club> tie) {
         List<Club> order = new ArrayList<>(clubs);
-        order.sort(Comparator.comparingDouble(key));
+        order.sort(Comparator.comparingDouble(key).thenComparingDouble(tie));
         Map<Long, Integer> out = new HashMap<>();
         for (int i = 0; i < order.size(); i++) {
             out.put(order.get(i).getId(), i + 1);
@@ -219,10 +233,10 @@ public final class Blocs {
     }
 
     /** The region (state id) with most clubs of the top flight (level 1); the lowest id on a tie; null if none has one. */
-    private static Long capitalRegion(List<Club> clubs) {
+    private static Long capitalRegion(List<Club> clubs, java.util.function.ToIntFunction<Club> level) {
         Map<Long, Integer> n = new HashMap<>();
         for (Club c : clubs) {
-            if (c.getCurrentLeague().getLevel() <= 1 && c.getState() != null && c.getState().getId() != null) {
+            if (level.applyAsInt(c) <= 1 && c.getState() != null && c.getState().getId() != null) {
                 n.merge(c.getState().getId(), 1, Integer::sum);
             }
         }
@@ -270,7 +284,8 @@ public final class Blocs {
 
     static Map<String, List<Long>> refresh(SaveGame game, Table table, String country, LocalDate day) {
         seatLeagues(game, country);
-        Map<String, List<Long>> blocs = compute(table, country, clubsOf(game, country), day);
+        Map<String, List<Long>> blocs = compute(table, country, clubsOf(game, country), day,
+                c -> com.rndmodgames.futtoboru.engine.season.Leagues.levelOf(game, c.getCurrentLeague()));
         Map<String, String> saved = game.getBlocs();
         saved.keySet().removeIf(k -> k.startsWith(country + "/"));
         for (Map.Entry<String, List<Long>> e : blocs.entrySet()) {

@@ -255,8 +255,7 @@ public final class CleanTools {
                             LanguageModLoader.format("asm24_payback_text", bodyName,
                                     OfficeHolders.word("asm24_kind_", t.kind()),
                                     GameFormatDate.of(e.statusDay()))
-                                    + "\n" + LanguageModLoader.format("mandate_now", LanguageModLoader.getValue(
-                                            Mandate.levelKey(Mandate.stars(game, bodyId, who)))),
+                                    + "\n" + LanguageModLoader.format("mandate_now", Mandate.words(Mandate.stars(game, bodyId, who))),
                             e.key(), today);
                     sent.add(m);
                     if (messages != null) {
