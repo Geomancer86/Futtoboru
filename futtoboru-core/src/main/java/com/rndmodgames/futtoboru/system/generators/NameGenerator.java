@@ -116,6 +116,9 @@ public class NameGenerator {
         // G-04 fix: nextInt(size - 1) never drew the last name of either list
         String randomName = names.get(rng.nextInt(numberOfNames));
         String randomLastName = lastnames.get(rng.nextInt(numberOfLastnames));
+        for (int k = 1; k <= 8 && randomName.equalsIgnoreCase(randomLastName); k++) { // REV3-13: never "Antonio Antonio"
+            randomLastName = lastnames.get(rng.fork("name-same:" + k + ":" + randomName + " " + randomLastName).nextInt(numberOfLastnames));
+        }
         
         //
         String generatedName [] = new String [2]; 
@@ -125,5 +128,42 @@ public class NameGenerator {
         generatedName[1] = randomLastName;        
         
         return generatedName;
+    }
+
+    /**
+     * REV3-13: {@link #generateForCountry} for a man of a club or body that already has men ({@code taken}, each
+     * {first, last}): the draw is kept unless his first given name or his surname is one of theirs, then drawn again
+     * from named forks of {@code rng} (the source itself moves by the one draw only). The last draw stays after
+     * {@link #MAX_DISTINCT} tries.
+     */
+    public static String [] generateDistinct(Country country, int birthYear, RandomSource rng,
+            java.util.Collection<String[]> taken) {
+        String[] name = generateForCountry(country, birthYear, rng);
+        for (int k = 1; k <= MAX_DISTINCT && clashes(name, taken); k++) {
+            name = generateForCountry(country, birthYear, rng.fork("name-distinct:" + k + ":" + name[0] + " " + name[1]));
+        }
+        return name;
+    }
+
+    static final int MAX_DISTINCT = 24;
+
+    private static String head(String given) {
+        String g = given == null ? "" : given.trim();
+        int space = g.indexOf(' ');
+        return (space > 0 ? g.substring(0, space) : g).toLowerCase(java.util.Locale.ROOT);
+    }
+
+    /** @return true when the name shares a first given name or a surname with one of the men */
+    static boolean clashes(String[] name, java.util.Collection<String[]> taken) {
+        if (taken == null) {
+            return false;
+        }
+        for (String[] other : taken) {
+            if (other != null && other.length >= 2 && (head(other[0]).equals(head(name[0]))
+                    || (other[1] != null && other[1].equalsIgnoreCase(name[1])))) {
+                return true;
+            }
+        }
+        return false;
     }
 }
