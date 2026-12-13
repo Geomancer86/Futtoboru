@@ -104,12 +104,20 @@ public final class TeamSheets {
         TeamSheet sheet = club.getTeamSheet();
         if (sheet == null) {
             sheet = committeeSheet(club, available(club), null, null);
+            sheet.markSelectorPick(); // FIX-SHEET-AUTO: the selector's pick until the player changes it
             club.setTeamSheet(sheet);
             return sheet;
         }
         if (sheet.getClubId() == null) {
             sheet.setClubId(club.getId());
         }
+        pruneLeavers(sheet, club);
+        return sheet;
+    }
+
+    /** Empties the places of men no longer in the squad; a selector's pick stays the selector's (FIX-SHEET-AUTO). */
+    private static void pruneLeavers(TeamSheet sheet, Club club) {
+        boolean selector = sheet.isSelectorPick();
         Map<Long, Player> squad = squadById(club);
         for (int s = 0; s < TeamShape.SLOTS; s++) {
             Long id = sheet.getPlayerId(s);
@@ -117,7 +125,9 @@ public final class TeamSheets {
                 sheet.setPlayerId(s, null);
             }
         }
-        return sheet;
+        if (selector) {
+            sheet.markSelectorPick();
+        }
     }
 
     /**
@@ -134,13 +144,7 @@ public final class TeamSheets {
         if (sheet.getClubId() == null) {
             sheet.setClubId(club.getId());
         }
-        Map<Long, Player> squad = squadById(club);
-        for (int s = 0; s < TeamShape.SLOTS; s++) {
-            Long id = sheet.getPlayerId(s);
-            if (id != null && !squad.containsKey(id)) {
-                sheet.setPlayerId(s, null);
-            }
-        }
+        pruneLeavers(sheet, club);
         return sheet;
     }
 
@@ -148,6 +152,7 @@ public final class TeamSheets {
     public static void autoPick(Club club) {
         TeamSheet sheet = standing(club);
         SelectionModes.fill(sheet, available(club), sheet.getSelectionMode());
+        sheet.markSelectorPick(); // FIX-SHEET-AUTO: Auto-pick hands the eleven back to the selector
     }
 
     /**
@@ -158,6 +163,7 @@ public final class TeamSheets {
     public static void applyMode(Club club, com.rndmodgames.futtoboru.data.SelectionMode mode) {
         TeamSheet sheet = standing(club);
         SelectionModes.fill(sheet, available(club), mode);
+        sheet.markSelectorPick(); // FIX-SHEET-AUTO: the selector fills by this mode for every match
     }
 
     /**
@@ -167,6 +173,7 @@ public final class TeamSheets {
     public static void autoPick(Club club, SaveGame game, Match match) {
         autoPick(club);
         com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+        standing(club).markSelectorPick();
     }
 
     /** FIX-QUOTA: {@link #applyMode(Club, com.rndmodgames.futtoboru.data.SelectionMode)} within the match's foreign rules. */
@@ -174,6 +181,7 @@ public final class TeamSheets {
             Match match) {
         applyMode(club, mode);
         com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(standing(club), club, game, match);
+        standing(club).markSelectorPick();
     }
 
     /** FIX-QUOTA: {@link #bestSuggestion(Club)} within the foreign rules of {@code match} (null: no rule read). */
@@ -194,9 +202,49 @@ public final class TeamSheets {
             return frozen;
         }
         if (playerPicks(club, game, dayOf(match, game))) {
+            selectorPick(match, club, game, root);
             return standing(club);
         }
         return aiPick(match, club, game, root);
+    }
+
+    /** FIX-SHEET-AUTO: who picks the player's eleven for the next match. */
+    public enum PickedBy {
+        /** the selection committee picks again for every match (the club's committee holds selection) */
+        COMMITTEE,
+        /** the trainer picks again for every match (the top post holds selection) */
+        TRAINER,
+        /** the player picked or kept this eleven: it stays as he left it */
+        PLAYER
+    }
+
+    /** FIX-SHEET-AUTO: who picks {@code club}'s eleven on {@code day} (the player's standing sheet). */
+    public static PickedBy pickedBy(Club club, SaveGame game, java.time.LocalDate day) {
+        TeamSheet sheet = club != null ? club.getTeamSheet() : null;
+        if (sheet != null && !sheet.isSelectorPick()) {
+            return PickedBy.PLAYER;
+        }
+        return CommitteeSelection.committeeSelects(game, club, day) ? PickedBy.COMMITTEE : PickedBy.TRAINER;
+    }
+
+    /**
+     * FIX-SHEET-AUTO (D31): while the player leaves his sheet alone, the club's own selector (the committee, or the
+     * trainer where the top post picks) picks the eleven for {@code match} as an AI club's does: by the sheet's mode
+     * over its shape, from the fit first-team men, with the same seeded day's form an AI selector sees. The pick
+     * becomes the standing sheet (still the selector's). A sheet the player changed or kept is never touched.
+     */
+    public static void selectorPick(Match match, Club club, SaveGame game, RandomSource root) {
+        if (match == null || club == null || club.getTeamSheet() == null || !club.getTeamSheet().isSelectorPick()) {
+            return;
+        }
+        TeamSheet sheet = standing(club);
+        LocalDateTime on = dayOf(match, game);
+        List<Player> fit = SecondEleven.firstTeamCandidates(club, on != null ? on.toLocalDate() : null);
+        RandomSource rng = root != null ? root.fork("teamsheet:" + matchKey(match) + ":" + club.getId()) : null;
+        SelectionModes.fill(sheet, fit, sheet.getSelectionMode(), SelectionModes::condition,
+                aiForm(club, fit, rng, match, game));
+        com.rndmodgames.futtoboru.engine.recruitment.ForeignSheet.fitWithin(sheet, club, game, match);
+        sheet.markSelectorPick();
     }
 
     /**
@@ -342,6 +390,7 @@ public final class TeamSheets {
     private static TeamSheet beforeCommittee(Match match, Club club, SaveGame game, RandomSource root, boolean store) {
         TeamSheet frozen;
         if (playerPicks(club, game, dayOf(match, game))) {
+            selectorPick(match, club, game, root); // FIX-SHEET-AUTO: an untouched sheet is picked for this match
             frozen = standing(club).copy();
             // RES-01: the men on the player's second-eleven sheet that day are not the first eleven's
             LocalDateTime on = match.getMatchDateTime() != null ? match.getMatchDateTime()
@@ -368,7 +417,9 @@ public final class TeamSheets {
                 // TAC-11: the variant played is put in force; a slow change of passing game is kept
                 AiTactics.commit(club, choice, match.getMatchDateTime() != null ? match.getMatchDateTime()
                         : game != null ? game.getGameDate() : null);
-                club.setTeamSheet(frozen.copy());
+                TeamSheet kept = frozen.copy();
+                kept.markSelectorPick(); // FIX-SHEET-AUTO: a man who takes the club over finds the selector's pick
+                club.setTeamSheet(kept);
             }
         }
         frozen.setClubId(club.getId());
@@ -769,6 +820,7 @@ public final class TeamSheets {
     public static TeamSheet accept(Club club, TeamSheet sheet) {
         TeamSheet standing = sheet.copy();
         standing.setClubId(club.getId());
+        standing.markPickedByHand(); // FIX-SHEET-AUTO: the player chose this eleven
         club.setTeamSheet(standing);
         return standing;
     }

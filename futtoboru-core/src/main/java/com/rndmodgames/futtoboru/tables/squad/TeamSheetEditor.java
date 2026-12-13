@@ -225,6 +225,47 @@ public class TeamSheetEditor extends VisTable {
         }
     }
 
+    /** FIX-SHEET-AUTO: the actor name of the "picked by" line (tests) */
+    public static final String PICKED_BY_NAME = "team-sheet-picked-by";
+
+    /**
+     * FIX-SHEET-AUTO: who picks the eleven ("Picked by your trainer for each match: change it if you wish") and the one
+     * button that keeps the eleven as the player's, or hands it back to the club's selector.
+     */
+    private VisTable pickedByLine() {
+        java.time.LocalDate day = benchMatch != null && benchMatch.getMatchDateTime() != null
+                ? benchMatch.getMatchDateTime().toLocalDate()
+                : game != null && game.getGameDate() != null ? game.getGameDate().toLocalDate() : null;
+        TeamSheets.PickedBy by = TeamSheets.pickedBy(club, game, day);
+        boolean committee = com.rndmodgames.futtoboru.engine.committee.CommitteeSelection.committeeSelects(game, club,
+                day);
+        VisTable line = new VisTable(true);
+        line.setName(PICKED_BY_NAME);
+        VisLabel text = new WrapLabel(LanguageModLoader.getValue(by == TeamSheets.PickedBy.PLAYER ? "team_sheet_picked_you"
+                : by == TeamSheets.PickedBy.COMMITTEE ? "team_sheet_picked_committee" : "team_sheet_picked_trainer"));
+        text.setWrap(true);
+        text.setColor(UiTheme.color("text.secondary"));
+        line.add(text).left().width(UiTheme.size("text.wrap.narrow")).minWidth(WrapLabel.narrowest()).row();
+        VisTextButton toggle = new VisTextButton(LanguageModLoader.getValue(by != TeamSheets.PickedBy.PLAYER
+                ? "team_sheet_keep_eleven"
+                : committee ? "team_sheet_hand_back_committee" : "team_sheet_hand_back_trainer"));
+        UiTooltips.tip(toggle, by != TeamSheets.PickedBy.PLAYER ? "tip_team_sheet_keep_eleven" : "tip_team_sheet_hand_back");
+        toggle.addListener(new ChangeListener() {
+            @Override
+            public void changed(ChangeEvent event, Actor actor) {
+                if (TeamSheets.pickedBy(club, game, day) == TeamSheets.PickedBy.PLAYER) {
+                    TeamSheets.autoPick(club, game, benchMatch);
+                    sheet = TeamSheets.standing(club);
+                } else {
+                    sheet.markPickedByHand();
+                }
+                TeamSheetEditor.this.changed();
+            }
+        });
+        line.add(toggle).left();
+        return line;
+    }
+
     /** TB-10: the actor name of the board on the team sheet (tests) */
     public static final String BOARD_NAME = "team-sheet-board";
     private com.rndmodgames.futtoboru.ui.TacticBoardPanel boardPanel;
@@ -463,6 +504,10 @@ public class TeamSheetEditor extends VisTable {
             helpers.add(same).left().growX();
             tactics.add(helpers).left().padTop(UiTheme.space("xs"));
             tactics.row();
+            if (club.getTeamSheet() == sheet) {
+                tactics.add(pickedByLine()).left().padTop(UiTheme.space("xs"));
+                tactics.row();
+            }
         }
 
         // warnings, under the controls they are about

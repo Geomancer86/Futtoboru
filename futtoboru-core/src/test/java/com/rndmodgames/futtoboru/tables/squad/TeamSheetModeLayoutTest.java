@@ -133,6 +133,28 @@ class TeamSheetModeLayoutTest extends BaseTest {
     }
 
     @Test
+    void thePickedByLineSaysWhoPicksAndSitsInTheWindow() { // FIX-SHEET-AUTO
+        application.setSeed(1888L);
+        SaveGame game = NewGameFixture.newGame(application);
+        Club club = game.getCurrentClub();
+        TeamSheet sheet = TeamSheets.standing(club);
+        for (int[] size : new int[][] { { 1280, 720 }, { 2560, 1440 } }) {
+            Stage stage = stage(size[0], size[1]);
+            try {
+                TeamSheetEditor editor = new TeamSheetEditor();
+                TeamSheetHost.host(stage, editor);
+                editor.show(club, sheet, true, null);
+                validate(stage.getRoot());
+                Actor line = stage.getRoot().findActor(TeamSheetEditor.PICKED_BY_NAME);
+                assertNotNull(line, "the picked-by line at " + size[0] + "x" + size[1]);
+                assertTrue(insideWindow(line, size[0], size[1]), "inside the window at " + size[0] + "x" + size[1]);
+            } finally {
+                stage.dispose();
+            }
+        }
+    }
+
+    @Test
     void choosingAModeFillsALegalElevenAndStampsIt() {
         application.setSeed(1888L);
         SaveGame game = NewGameFixture.newGame(application);
