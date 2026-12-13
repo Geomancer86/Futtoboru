@@ -364,7 +364,7 @@ public final class RouteGoals {
         if (game == null || rule == null) {
             return;
         }
-        settle(game, rule.to(), year, picks, game.getGameDate() != null ? game.getGameDate() : LocalDate.of(year, 1, 1).atStartOfDay());
+        settle(game, rule.to(), year, picks, game.getGameDate() != null ? game.getGameDate() : LocalDate.of(year, 1, 1).atStartOfDay()); // SEASON-WINDOW-OK: a calendar year, not a season
     }
 
     /**

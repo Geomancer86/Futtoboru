@@ -117,7 +117,7 @@ public final class AiWindows {
     /** The days of {@code year} the window's slot is open (at least 1). */
     private static int slotDays(NationalData.Window w, int year) {
         int n = 0;
-        for (LocalDate d = LocalDate.of(year, 1, 1); d.getYear() == year; d = d.plusDays(1)) {
+        for (LocalDate d = LocalDate.of(year, 1, 1); d.getYear() == year; d = d.plusDays(1)) { // SEASON-WINDOW-OK: a calendar-year scan of national windows
             if (w.from() != null && !d.isBefore(w.from()) && (w.until() == null || d.isBefore(w.until()))
                     && AwayWindows.inSlot(w, d)) {
                 n++;

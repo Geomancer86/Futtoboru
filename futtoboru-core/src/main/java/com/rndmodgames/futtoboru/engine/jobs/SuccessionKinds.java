@@ -448,7 +448,7 @@ public final class SuccessionKinds implements SuccessionChoices.Provider {
             p.setCountry(country);
             p.setCurrentCountry(country);
             p.setBackgroundId(Backgrounds.idOrDefault(background));
-            p.setBirthDate(LocalDateTime.of(birthYear, 1, 1, 0, 0)
+            p.setBirthDate(LocalDateTime.of(birthYear, 1, 1, 0, 0) // SEASON-WINDOW-OK: a birth date, not a season
                     .plusDays(rng.fork("born:" + name + lastname).nextInt(365)));
             p.setReputation(Math.max(0, Math.min(100,
                     Backgrounds.startFame(Backgrounds.of(p)) + Succession.FAME_PER_RANK * rank)));

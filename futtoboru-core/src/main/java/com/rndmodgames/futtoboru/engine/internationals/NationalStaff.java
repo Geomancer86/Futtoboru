@@ -377,7 +377,7 @@ public final class NationalStaff {
 
     /** NAT-17: on 1 January the Association books the whole year's wages of the men it keeps (every side, the player's too). */
     static void renew(SaveGame game, NationalData.Posts row, String country, LocalDate day) {
-        if (row == null || day.getMonthValue() != 1 || day.getDayOfMonth() != 1) {
+        if (row == null || day.getMonthValue() != 1 || day.getDayOfMonth() != 1) { // SEASON-WINDOW-OK: the 1 January staff roll
             return;
         }
         for (Slot s : game.getNationalStaff()) {

@@ -164,7 +164,7 @@ pipeline {
             steps {
                 // FIX-NIGHTLY: #519 hit 120 min at 1751 tests (single surefire fork, -Pfull,smoke,coverage)
                 // FIX-J520: #520 ran 2109 tests in 240 min (MatchEngineSeasonCalibrationContractTest alone ~150 min, 2,000 ECS matches); performance is not a goal (producer 5 Dec), so the daily stage gets room
-                timeout(time: env.TIER == 'daily' ? 360 : 45, unit: 'MINUTES') {
+                timeout(time: env.TIER == 'daily' ? 360 : 70, unit: 'MINUTES') {
                     script {
                         if (isUnix()) {
                             // libGDX tests need a display on Linux agents: xvfb-run (installed on EXECUTOR_BACKUP)

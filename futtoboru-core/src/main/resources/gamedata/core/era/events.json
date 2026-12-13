@@ -1124,7 +1124,7 @@
     "confidence": "placeholder",
     "activation": "T",
     "earliest": "1888-01-01",
-    "coded": true,
+    "coded": false,
     "sources": [
       "https://en.wikipedia.org/wiki/Combination_game"
     ],

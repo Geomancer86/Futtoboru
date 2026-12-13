@@ -31,7 +31,7 @@ public final class CommitteeFolk {
         p.setName(m.getName());
         p.setLastname(m.getLastname());
         if (m.getBirthYear() != null) {
-            p.setBirthDate(LocalDateTime.of(m.getBirthYear(), 7, 1, 0, 0));
+            p.setBirthDate(LocalDateTime.of(m.getBirthYear(), 7, 1, 0, 0)); // SEASON-WINDOW-OK: a birth date, not a season
         }
         p.setCurrentClubId(club == null ? null : club.getId());
         p.setSeat(m);

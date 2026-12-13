@@ -236,7 +236,7 @@ public final class OfficeHolders {
         Person p = new Person();
         p.setName(first);
         p.setLastname(last);
-        p.setBirthDate(LocalDate.of(birthYear, 7, 1).atStartOfDay());
+        p.setBirthDate(LocalDate.of(birthYear, 7, 1).atStartOfDay()); // SEASON-WINDOW-OK: a birth date, not a season
         p.setCountry(country);
         game.assignId(p);
         game.getAllPersons().add(p);
