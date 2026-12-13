@@ -137,7 +137,7 @@ public final class BidForm {
                     com.rndmodgames.futtoboru.engine.recruitment.Shortlists.pounds(s.getOffer()), data());
             String key = v == TransferBudget.Verdict.OK ? "gp09b_purse_ok" : v == TransferBudget.Verdict.WARN
                     ? "gp09b_purse_warn" : "gp09b_purse_refuse";
-            VisLabel purseLine = new WrapLabel(LanguageModLoader.format(key,
+            VisLabel purseLine = new WrapLabel(LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(save, buyer, key),
                     BookMoney.text(buyer, BookMoney.toBooks(buyer, purse.left().max(java.math.BigDecimal.ZERO), today.toLocalDate()))));
             purseLine.setName(PURSE);
             purseLine.setColor(UiTheme.color(v == TransferBudget.Verdict.OK ? "text.secondary" : "accent"));

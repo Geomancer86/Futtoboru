@@ -214,7 +214,7 @@ public final class OpenBid {
         GameData budgetData = DatabaseLoader.getInstance() != null ? DatabaseLoader.getInstance().getGameData() : null;
         if (TransferBudget.verdict(game, buyer, Shortlists.pounds(offerPence), budgetData) == TransferBudget.Verdict.REFUSE) {
             return reply(game, buyer, seller, man, now, name, new Answer(Outcome.OVER_BUDGET, null, null,
-                    LanguageModLoader.format(KEY + "over_budget", LetterTokens.club(buyer), LetterTokens.player(man, name))));
+                    LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, buyer, KEY + "over_budget"), LetterTokens.club(buyer), LetterTokens.player(man, name))));
         }
         String money = TransferMoney.sellerText(buyer, seller, offerPence, day);
         String sellerT = LetterTokens.club(seller); // LINK-ALL-02
@@ -317,7 +317,8 @@ public final class OpenBid {
             Answer a) {
         if (Shortlists.isHuman(game, buyer)) {
             Signings.postAbout(game, buyer, now, Poaching.MSG_OUTCOME,
-                    LanguageModLoader.format(KEY + "title_" + a.outcome().name().toLowerCase(java.util.Locale.ROOT), name),
+                    LanguageModLoader.format(com.rndmodgames.futtoboru.engine.committee.CommitteeBodies.wording(game, buyer,
+                            KEY + "title_" + a.outcome().name().toLowerCase(java.util.Locale.ROOT)), name),
                     a.marked(), man, seller);
         }
         return a;
