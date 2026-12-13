@@ -113,7 +113,7 @@ public final class PlayLike {
                 } else {
                     state = State.AVAILABLE;
                 }
-                out.add(new Entry(id, info != null && info.name() != null ? info.name() : id, f, u, state,
+                out.add(new Entry(id, info != null && info.name() != null ? info.name() : readable(id), f, u, state,
                         state == State.AVAILABLE ? leanings.identity(id, today) : null, sourced.get(i)));
             }
         }
@@ -229,5 +229,16 @@ public final class PlayLike {
         int band = PerceptionStars.band(mark, TacticSheetView.FIT_CUTS);
         return new TacticSheetView.Rated("tac_fit_" + band, PerceptionStars.onScale(mark, TacticSheetView.FIT_CUTS),
                 mark);
+    }
+
+    /** REV65-R3: a club the game does not hold is named from its id ("derby-county" reads "Derby County"), never as the raw id */
+    static String readable(String id) {
+        StringBuilder sb = new StringBuilder();
+        for (String w : id.split("-")) {
+            if (!w.isEmpty()) {
+                sb.append(sb.length() > 0 ? " " : "").append(Character.toUpperCase(w.charAt(0))).append(w.substring(1));
+            }
+        }
+        return sb.toString();
     }
 }

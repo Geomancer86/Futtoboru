@@ -79,4 +79,10 @@ class PlayLikeTest {
             assertTrue(id.roles().contains(t.getRole(slot)));
         }
     }
+
+    @Test
+    void aClubTheGameDoesNotHoldReadsAsAName() { // REV65-R3
+        assertEquals("Derby County", PlayLike.readable("derby-county"));
+        assertEquals("Celtic", PlayLike.readable("celtic"));
+    }
 }
