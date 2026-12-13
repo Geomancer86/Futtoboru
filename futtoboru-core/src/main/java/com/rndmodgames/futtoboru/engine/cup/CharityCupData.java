@@ -16,9 +16,16 @@ public final class CharityCupData {
     /**
      * One cup. {@code startMonth}: the month of its first round (late in the season); {@code from}/{@code to}: the
      * first and last season (start year) it is held; its rounds are played in the spring after the season's start.
+     * FIX-SCO65-A: {@code organiser} is the authority's data id that ran it (its country and governing body on the
+     * Competitions screen), null when the data names none.
      */
     public record Def(String id, String name, String region, String charity, Integer founded, List<String> clubs,
-            int startMonth, int from, Integer to) {
+            int startMonth, int from, Integer to, String organiser) {
+
+        public Def(String id, String name, String region, String charity, Integer founded, List<String> clubs,
+                int startMonth, int from, Integer to) {
+            this(id, name, region, charity, founded, clubs, startMonth, from, to, null);
+        }
 
         public boolean heldIn(int season) {
             return season >= from && (to == null || season <= to);
@@ -48,7 +55,7 @@ public final class CharityCupData {
         for (DataRecord r : data.records("charity_cup", null)) {
             Def d = new Def(r.str("id"), r.str("name", r.str("id")), r.str("region", ""), r.str("charity", ""),
                     r.integer("founded"), r.refs("clubs"), r.integer("startMonth") != null ? r.integer("startMonth") : 4,
-                    r.integer("from") != null ? r.integer("from") : 0, r.integer("to"));
+                    r.integer("from") != null ? r.integer("from") : 0, r.integer("to"), r.str("organiser"));
             if (d.heldIn(season)) {
                 out.add(d);
             }

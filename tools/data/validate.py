@@ -601,7 +601,9 @@ SPECS = {
                        "confidence": ("enum:data_confidence", True), "sources": ("strs", True), "notes": ("str", False),
                        # SJ-89: kind `adjustment` = a real points change that reproduces the published table
                        # (Sunderland -2, 1890-91): one club in `clubs`, the `edition` it applies to, signed `points`
-                       "edition": ("str", False), "points": ("int", False)},
+                       "edition": ("str", False), "points": ("int", False),
+                       # FIX-SCO65-A: the competition a table/final/honour of a season before the start belongs to
+                       "competition": ("ref:competition", False)},
     # VAL-03: a sourced move of a man between two clubs inside one season (the one way he may be in two squads)
     "squad_move": {"person": ("ref:person", True), "from": ("ref:club", True), "to": ("ref:club", True),
                    "date": ("date", False), "source": ("str", True)},
@@ -1042,7 +1044,9 @@ SPECS = {
     "charity_cup": {"id": ("str", True), "name": ("str", True), "region": ("str", True), "charity": ("str", True),
                     "founded": ("int", False), "clubs": ("refs:club", True), "startMonth": ("int", True),
                     "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
-                    "sources": ("strs", True), "notes": ("str", False)},
+                    "sources": ("strs", True), "notes": ("str", False),
+                    # FIX-SCO65-A: the authority id that ran the cup (its country and body on the Competitions screen)
+                    "organiser": ("str", False)},
     "charity_tuning": {"id": ("str", True), "group": ("str", True), "key": ("str", True), "value": ("num", True),
                        "from": ("int", True), "to": ("int", False), "confidence": ("enum:data_confidence", True),
                        "sources": ("strs", True), "notes": ("str", False)},

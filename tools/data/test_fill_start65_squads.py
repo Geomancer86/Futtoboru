@@ -99,3 +99,25 @@ def test_every_1965_squad_row_has_the_ground_of_the_setup_file():
     for c in clubs:
         g = squads[c].get("ground")
         assert g and g == setup[c]["ground"] and g in grounds, c
+
+
+def test_fix_sco65a_band_unrated_rates_sourced_men_by_club_strength_and_keeps_sourced_ratings():
+    """FIX-SCO65-A: a sourced man with no rating takes his club's band; a sourced rating is untouched; idempotent."""
+    row = {"club": "x", "players": ["a-1940", "b-1941"], "ratings": {"a-1940": {"R": 0.5, "source": "RAT-E1"}}}
+    assert f.band_unrated(row, 0.9) == 1
+    assert row["ratings"]["a-1940"] == {"R": 0.5, "source": "RAT-E1"}
+    b = row["ratings"]["b-1941"]
+    assert b["source"] == f.UNRATED_SOURCE and gen_fill.rating_is_generated(b)
+    assert b == {**gen_fill.rating_for("b-1941", f.SEASON, 0.9), "source": f.UNRATED_SOURCE}
+    weak = {"club": "y", "players": ["b-1941"]}
+    f.band_unrated(weak, 0.05)
+    assert weak["ratings"]["b-1941"]["tier"] <= b["tier"]
+    assert f.band_unrated({"club": "z", "players": ["c"]}, None) == 0
+
+
+def test_fix_sco65a_game_pack_has_no_unrated_man_at_a_banded_club():
+    pct = gen_fill.load_strength(f.STRENGTH)
+    for row in _read(f.GAME_SQUADS):
+        if pct.get(row["club"]) is not None:
+            missing = [m for m in row["players"] if m not in (row.get("ratings") or {})]
+            assert not missing, (row["club"], missing)
